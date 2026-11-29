@@ -1,0 +1,33 @@
+organism: Aedes aegypti
+taxid: 7159
+assembly:
+  accession: GCA_002204515.1
+  name: AaegL5
+  aliases: [GCF_002204515.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+accepted: [mito_counts]
+notes:
+  - The mitochondrial annotation has 23 tRNA genes. CFI06_mgt21 is one beyond the usual 22.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/aedes_aegypti_lvpagwg/Aedes_aegypti_lvpagwg.AaegL5.63.gff3.gz
+    sum: 41751 5511
+    sha256: 68e368f20d4560042ffa61008ed7c8584f3310c69e066f0007732384f3387838
+    md5: 90711bd49d4a32242acc4fd85066bb5c
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/204/515/GCA_002204515.1_AaegL5.0/GCA_002204515.1_AaegL5.0_assembly_report.txt
+    md5: 642a01635cfe712269ea84c4c411bf35
+    sha256: cf496344112a94d62a6f60c596a105fba0805ed583e5e9afa4106690f9b2672b
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/aedes_aegypti_lvpagwg/pep/Aedes_aegypti_lvpagwg.AaegL5.pep.all.fa.gz
+    sum: 49063 6263
+    sha256: 3caa2fbe4b96d844415ab7c76855c103ad9ba0e482e68d6997d72473af76390c
+    md5: acd4d501a110ef18469671920ac674e4
+    retrieved: "2026-11-29"

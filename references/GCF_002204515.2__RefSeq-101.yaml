@@ -1,0 +1,31 @@
+organism: Aedes aegypti
+taxid: 7159
+assembly:
+  accession: GCF_002204515.2
+  name: AaegL5.0
+  aliases: [GCA_002204515.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_035159.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+accepted: [mito_counts]
+notes:
+  - The mitochondrial annotation has 23 tRNA genes. CFI06_mgt21 is one beyond the usual 22.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7159/101/GCF_002204515.2_AaegL5.0/GCF_002204515.2_AaegL5.0_genomic.gff.gz
+    md5: c764e3e9ee51b93f8c2dd0f2a9f08f09
+    sha256: 90af4b1766cc7173e6c896855f2bdf0ece6cd60608b4cb58a475cc17eec00a67
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7159/101/GCF_002204515.2_AaegL5.0/GCF_002204515.2_AaegL5.0_assembly_report.txt
+    md5: 942a2d0222c2c8ef3576605213d36fbe
+    sha256: b8bd555690fb7c30e0d4d45ac2e251c6d5ebdf4c64b2eddea1b40f672d229e89
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7159/101/GCF_002204515.2_AaegL5.0/GCF_002204515.2_AaegL5.0_protein.faa.gz
+    md5: 8f58517e0a31391ab5aa2cf5007ed4be
+    sha256: da53b015f5b401f00d8e0194127155d29deba1e60d0ade98d884bd7e7d7b4efb
+    retrieved: "2026-11-29"
