@@ -80,6 +80,59 @@ GCA_000002035.4__Ensembl-116	ENSDARG00000033437	rps6ka1	protein_coding
 GCA_000002035.4__Ensembl-116	ENSDARG00000060551	rps6ka5	protein_coding	
 GCA_000002035.4__Ensembl-116	ENSDARG00000101347		protein_coding	
 GCA_000002035.4__Ensembl-116	ENSDARG00000110035	si:dkey-261m9.13	protein_coding	
+GCA_000002235.4__EnsemblMetazoa-63	GeneID_373469	rps15a	protein_coding	ribosomal
+GCA_000002235.4__EnsemblMetazoa-63	GeneID_574895	rps14	protein_coding	ribosomal
+GCA_000002235.4__EnsemblMetazoa-63	LOC578192		protein_coding	ribosomal
+GCA_000002235.4__EnsemblMetazoa-63	LOC591130		protein_coding	mito_ribosomal
+GCA_000002235.4__EnsemblMetazoa-63	GeneID_373284	c3	protein_coding	
+GCA_000002235.4__EnsemblMetazoa-63	GeneID_373462	Hbox7	protein_coding	
+GCA_000002235.4__EnsemblMetazoa-63	GeneID_580868	arc1	protein_coding	
+GCA_000002235.4__EnsemblMetazoa-63	GeneID_590498	SFK5	protein_coding	
+GCA_000002235.4__EnsemblMetazoa-63	LOC115923005		lncRNA	
+GCA_000002285.4__Ensembl-116	ENSCAFG00000009742	MRPL43	protein_coding	mito_ribosomal
+GCA_000002285.4__Ensembl-116	ENSCAFG00000011191	MRPL52	protein_coding	mito_ribosomal
+GCA_000002285.4__Ensembl-116	ENSCAFG00000014657		protein_coding	mito_ribosomal
+GCA_000002285.4__Ensembl-116	ENSCAFG00000018094	RPS14	protein_coding	ribosomal
+GCA_000002285.4__Ensembl-116	ENSCAFG00000024743		protein_coding	ribosomal
+GCA_000002285.4__Ensembl-116	ENSCAFG00000029892	RPL13A	protein_coding	ribosomal
+GCA_000002285.4__Ensembl-116	ENSCAFG00000030286	GLNA2	protein_coding	hemoglobin
+GCA_000002285.4__Ensembl-116	ENSCAFG00000032615		protein_coding	hemoglobin
+GCA_000002285.4__Ensembl-116	ENSCAFG00000056652	HBQ1	protein_coding	hemoglobin
+GCA_000002285.4__Ensembl-116	ENSCAFG00000012413	RPS6KC1	protein_coding	
+GCA_000002285.4__Ensembl-116	ENSCAFG00000014494	ZC3H15	protein_coding	
+GCA_000002285.4__Ensembl-116	ENSCAFG00000015579	GPA33	protein_coding	
+GCA_000002285.4__Ensembl-116	ENSCAFG00000017543	RPS6KA5	protein_coding	
+GCA_000002285.4__Ensembl-116	ENSCAFG00000018015	PDILT	protein_coding	
+GCA_000002285.4__Ensembl-116	ENSCAFG00000028459	MT-III	protein_coding	
+GCA_000002285.4__Ensembl-116	ENSCAFG00000052650		lncRNA	
+GCA_000002765.3__EnsemblProtists-63	PF3D7_0522500	RPL17	protein_coding	mito_ribosomal
+GCA_000002765.3__EnsemblProtists-63	PF3D7_0604200		protein_coding	mito_ribosomal
+GCA_000002765.3__EnsemblProtists-63	PF3D7_1034200	RPL27	protein_coding	mito_ribosomal
+GCA_000002765.3__EnsemblProtists-63	PF3D7_1103100	RPP1	protein_coding	ribosomal
+GCA_000002765.3__EnsemblProtists-63	PF3D7_1130100	RPL38	protein_coding	ribosomal
+GCA_000002765.3__EnsemblProtists-63	PF3D7_1424400		protein_coding	ribosomal
+GCA_000002765.3__EnsemblProtists-63	PF3D7_0201800	KAHsp40	protein_coding	
+GCA_000002765.3__EnsemblProtists-63	PF3D7_0613400	RPL18	protein_coding	
+GCA_000002765.3__EnsemblProtists-63	PF3D7_0710900	RPL1	protein_coding	
+GCA_000002765.3__EnsemblProtists-63	PF3D7_0800700	SURF8.3	protein_coding	
+GCA_000002765.3__EnsemblProtists-63	PF3D7_0801600		protein_coding	
+GCA_000002765.3__EnsemblProtists-63	PF3D7_1041200	RIF	protein_coding	
+GCA_000002765.3__EnsemblProtists-63	PF3D7_API01900	RPS17	protein_coding	
+GCA_000002945.2__EnsemblFungi-63	SPAC18G6.14c	rps7	protein_coding	ribosomal
+GCA_000002945.2__EnsemblFungi-63	SPAC29A4.03c		protein_coding	mito_ribosomal
+GCA_000002945.2__EnsemblFungi-63	SPAC8C9.08	rps5	protein_coding	ribosomal
+GCA_000002945.2__EnsemblFungi-63	SPBC354.06	mrps16	protein_coding	mito_ribosomal
+GCA_000002945.2__EnsemblFungi-63	SPCC4G3.06c	mrpl4	protein_coding	mito_ribosomal
+GCA_000002945.2__EnsemblFungi-63	SPMIT.04	cox3	protein_coding	mito
+GCA_000002945.2__EnsemblFungi-63	SPMIT.11	cox2	protein_coding	mito
+GCA_000002945.2__EnsemblFungi-63	SPMITTRNAGLU.01		tRNA	mito
+GCA_000002945.2__EnsemblFungi-63	SPAC1071.01c	pta1	protein_coding	
+GCA_000002945.2__EnsemblFungi-63	SPAC24H6.09	gef1	protein_coding	
+GCA_000002945.2__EnsemblFungi-63	SPAC3G6.10c	vps51	protein_coding	
+GCA_000002945.2__EnsemblFungi-63	SPBC56F2.14	mrpl44	protein_coding	
+GCA_000002945.2__EnsemblFungi-63	SPBC83.16c		protein_coding	
+GCA_000002945.2__EnsemblFungi-63	SPNCRNA.1103	rpl902-antisense-1	ncRNA	
+GCA_000002945.2__EnsemblFungi-63	SPNCRNA.625	rps2601-antisense-1	ncRNA	
 GCA_000002985.3__Ensembl-116	WBGene00004427	rpl-15	protein_coding	ribosomal
 GCA_000002985.3__Ensembl-116	WBGene00004438	rpl-25.1	protein_coding	ribosomal
 GCA_000002985.3__Ensembl-116	WBGene00010961	nduo-2	protein_coding	mito
@@ -159,6 +212,50 @@ GCA_000224145.1__Ensembl-116	ENSCING00000025152		protein_coding
 GCA_000224145.1__GHOST-KH2013	KH.C2.28			ribosomal
 GCA_000224145.1__GHOST-KH2013	KH.C9.809			mito_ribosomal
 GCA_000224145.1__GHOST-KH2013	KH.C12.173			
+GCA_002204515.1__EnsemblMetazoa-63	AAEL000987	RpL8	protein_coding	ribosomal
+GCA_002204515.1__EnsemblMetazoa-63	AAEL009413		protein_coding	mito_ribosomal
+GCA_002204515.1__EnsemblMetazoa-63	AAEL010181	mRpL51	protein_coding	mito_ribosomal
+GCA_002204515.1__EnsemblMetazoa-63	AAEL011198	mRpL38	protein_coding	mito_ribosomal
+GCA_002204515.1__EnsemblMetazoa-63	AAEL013221	RpL10a	protein_coding	ribosomal
+GCA_002204515.1__EnsemblMetazoa-63	AAEL018678	ND5	protein_coding	mito
+GCA_002204515.1__EnsemblMetazoa-63	AAEL018680	ND4	protein_coding	mito
+GCA_002204515.1__EnsemblMetazoa-63	AAEL018691	ssu rRNA	rRNA	mito
+GCA_002204515.1__EnsemblMetazoa-63	AAEL025168		protein_coding	ribosomal
+GCA_002204515.1__EnsemblMetazoa-63	AAEL003352	RpL7ae	protein_coding	
+GCA_002204515.1__EnsemblMetazoa-63	AAEL003508		protein_coding	
+GCA_002204515.1__EnsemblMetazoa-63	AAEL008621	cdc2	protein_coding	
+GCA_002204515.1__EnsemblMetazoa-63	AAEL008800	mRpS26	protein_coding	
+GCA_002204515.1__EnsemblMetazoa-63	AAEL017104	Or121	protein_coding	
+GCA_002204515.1__EnsemblMetazoa-63	AAEL017249	SRPN24	protein_coding	
+GCA_002263795.4__Ensembl-116	ENSBTAG00000004348	MRPL21	protein_coding	mito_ribosomal
+GCA_002263795.4__Ensembl-116	ENSBTAG00000011514	MRPL44	protein_coding	mito_ribosomal
+GCA_002263795.4__Ensembl-116	ENSBTAG00000018800	RPS4X	protein_coding	ribosomal
+GCA_002263795.4__Ensembl-116	ENSBTAG00000031723	RPL6	protein_coding	ribosomal
+GCA_002263795.4__Ensembl-116	ENSBTAG00000037751	HBE4	protein_coding	hemoglobin
+GCA_002263795.4__Ensembl-116	ENSBTAG00000043549		Mt_tRNA	mito
+GCA_002263795.4__Ensembl-116	ENSBTAG00000043556	MT-CO2	protein_coding	mito
+GCA_002263795.4__Ensembl-116	ENSBTAG00000043571	MT-ND2	protein_coding	mito
+GCA_002263795.4__Ensembl-116	ENSBTAG00000048605		protein_coding	ribosomal
+GCA_002263795.4__Ensembl-116	ENSBTAG00000049600		protein_coding	hemoglobin
+GCA_002263795.4__Ensembl-116	ENSBTAG00000054835		protein_coding	mito_ribosomal
+GCA_002263795.4__Ensembl-116	ENSBTAG00000076592	HBE2	protein_coding	hemoglobin
+GCA_002263795.4__Ensembl-116	ENSBTAG00000001917	C15H11orf16	protein_coding	
+GCA_002263795.4__Ensembl-116	ENSBTAG00000001941	SEMA4D	protein_coding	
+GCA_002263795.4__Ensembl-116	ENSBTAG00000003219	FBXL7	protein_coding	
+GCA_002263795.4__Ensembl-116	ENSBTAG00000014447	RPS6KA1	protein_coding	
+GCA_002263795.4__Ensembl-116	ENSBTAG00000017639	RPS6KA3	protein_coding	
+GCA_002263795.4__Ensembl-116	ENSBTAG00000068596		lncRNA	
+GCA_002263795.4__Ensembl-116	ENSBTAG00000072629	MRPS36	protein_coding	
+GCA_003254395.2__EnsemblMetazoa-63	GeneID_100191002	Rpl41	protein_coding	ribosomal
+GCA_003254395.2__EnsemblMetazoa-63	GeneID_406126	Rps8	protein_coding	ribosomal
+GCA_003254395.2__EnsemblMetazoa-63	LOC100578551		protein_coding	mito_ribosomal
+GCA_003254395.2__EnsemblMetazoa-63	LOC726789		protein_coding	ribosomal
+GCA_003254395.2__EnsemblMetazoa-63	GeneID_100578402	Or4	protein_coding	
+GCA_003254395.2__EnsemblMetazoa-63	GeneID_406107	Gfat2	protein_coding	
+GCA_003254395.2__EnsemblMetazoa-63	GeneID_406131	Hbg3	protein_coding	
+GCA_003254395.2__EnsemblMetazoa-63	GeneID_408529	Adar	protein_coding	
+GCA_003254395.2__EnsemblMetazoa-63	GeneID_411257	Hbg2	protein_coding	
+GCA_003254395.2__EnsemblMetazoa-63	LOC726542		protein_coding	
 GCA_009617815.1__GHOST-KY21.2	KY21.Chr7.159	RPL27		ribosomal
 GCA_009617815.1__GHOST-KY21.2	KY21.Chr7.246	MRPL4		mito_ribosomal
 GCA_009617815.1__GHOST-KY21.2	KY21.MG0.21	Mitochondrial Trnk		mito
@@ -166,6 +263,129 @@ GCA_009617815.1__GHOST-KY21.2	KY21.Chr1.1523	HBS1L
 GCA_009617815.1__GHOST-KY21.2	KY21.Chr3.1704	RPS6KB1		
 GCA_009617815.1__GHOST-KY21.2	KY21.Chr8.216	HBS1L		
 GCA_009617815.1__GHOST-KY21.2	KY21.UAContig31.6			
+GCA_011100685.1__Ensembl-116	ENSCAFG00805004144	RPS11	protein_coding	ribosomal
+GCA_011100685.1__Ensembl-116	ENSCAFG00805009299	MRPL23	protein_coding	mito_ribosomal
+GCA_011100685.1__Ensembl-116	ENSCAFG00805011124		protein_coding	hemoglobin
+GCA_011100685.1__Ensembl-116	ENSCAFG00805011689		protein_coding	mito_ribosomal
+GCA_011100685.1__Ensembl-116	ENSCAFG00805015904	MRPL27	protein_coding	mito_ribosomal
+GCA_011100685.1__Ensembl-116	ENSCAFG00805020217		protein_coding	ribosomal
+GCA_011100685.1__Ensembl-116	ENSCAFG00805023398	GLNA2	protein_coding	hemoglobin
+GCA_011100685.1__Ensembl-116	ENSCAFG00805023625	GLNB2	protein_coding	hemoglobin
+GCA_011100685.1__Ensembl-116	ENSCAFG00805031378	RPL29	protein_coding	ribosomal
+GCA_011100685.1__Ensembl-116	ENSCAFG00805007759		lncRNA	
+GCA_011100685.1__Ensembl-116	ENSCAFG00805010390	HBEGF	protein_coding	
+GCA_011100685.1__Ensembl-116	ENSCAFG00805011639	FNIP1	protein_coding	
+GCA_011100685.1__Ensembl-116	ENSCAFG00805017172	RPS6KA1	protein_coding	
+GCA_011100685.1__Ensembl-116	ENSCAFG00805020996	RPS6KB1	protein_coding	
+GCA_011100685.1__Ensembl-116	ENSCAFG00805021201	SCARB1	protein_coding	
+GCA_011100685.1__Ensembl-116	ENSCAFG00805028914	RALYL	protein_coding	
+GCA_014441545.1__Ensembl-116	ENSCAFG00845001118	HBM	protein_coding	hemoglobin
+GCA_014441545.1__Ensembl-116	ENSCAFG00845001152		protein_coding	hemoglobin
+GCA_014441545.1__Ensembl-116	ENSCAFG00845002067	MRPL52	protein_coding	mito_ribosomal
+GCA_014441545.1__Ensembl-116	ENSCAFG00845007043		protein_coding	mito_ribosomal
+GCA_014441545.1__Ensembl-116	ENSCAFG00845015904	MRPL1	protein_coding	mito_ribosomal
+GCA_014441545.1__Ensembl-116	ENSCAFG00845020622	GLNB2	protein_coding	hemoglobin
+GCA_014441545.1__Ensembl-116	ENSCAFG00845023961	RPS11	protein_coding	ribosomal
+GCA_014441545.1__Ensembl-116	ENSCAFG00845024779		protein_coding	ribosomal
+GCA_014441545.1__Ensembl-116	ENSCAFG00845026390	RPS8	protein_coding	ribosomal
+GCA_014441545.1__Ensembl-116	ENSCAFG00845002832	CASP16	protein_coding	
+GCA_014441545.1__Ensembl-116	ENSCAFG00845003865	MT-III	protein_coding	
+GCA_014441545.1__Ensembl-116	ENSCAFG00845012011	SYT7	protein_coding	
+GCA_014441545.1__Ensembl-116	ENSCAFG00845020433	SPC25	protein_coding	
+GCA_014441545.1__Ensembl-116	ENSCAFG00845026336	HBP1	protein_coding	
+GCA_014441545.1__Ensembl-116	ENSCAFG00845028428		protein_coding	
+GCA_014441545.1__Ensembl-116	ENSCAFG00845029219	RPS6KA3	protein_coding	
+GCA_016699485.1__Ensembl-116	ENSGALG00010000011	ND2	protein_coding	mito
+GCA_016699485.1__Ensembl-116	ENSGALG00010000021		Mt_tRNA	mito
+GCA_016699485.1__Ensembl-116	ENSGALG00010000024	COX3	protein_coding	mito
+GCA_016699485.1__Ensembl-116	ENSGALG00010003292	GADD45GIP1	protein_coding	mito_ribosomal
+GCA_016699485.1__Ensembl-116	ENSGALG00010003868	HBBA	protein_coding	hemoglobin
+GCA_016699485.1__Ensembl-116	ENSGALG00010003928		protein_coding	mito_ribosomal
+GCA_016699485.1__Ensembl-116	ENSGALG00010009113	RPLP1	protein_coding	ribosomal
+GCA_016699485.1__Ensembl-116	ENSGALG00010015523	MRPL22	protein_coding	mito_ribosomal
+GCA_016699485.1__Ensembl-116	ENSGALG00010016315	RPS4Y1	protein_coding	ribosomal
+GCA_016699485.1__Ensembl-116	ENSGALG00010019247	HBZ	protein_coding	hemoglobin
+GCA_016699485.1__Ensembl-116	ENSGALG00010023583		protein_coding	ribosomal
+GCA_016699485.1__Ensembl-116	ENSGALG00010004639	HBS1L	protein_coding	
+GCA_016699485.1__Ensembl-116	ENSGALG00010005839	RPS6KA2	protein_coding	
+GCA_016699485.1__Ensembl-116	ENSGALG00010005935	ATP8A2	protein_coding	
+GCA_016699485.1__Ensembl-116	ENSGALG00010009081	HBP1	protein_coding	
+GCA_016699485.1__Ensembl-116	ENSGALG00010011790	AMY2A	protein_coding	
+GCA_016699485.1__Ensembl-116	ENSGALG00010022966		lncRNA	
+GCA_016699485.1__Ensembl-116	ENSGALG00010024398	PHB	protein_coding	
+GCA_016700215.2__Ensembl-116	ENSGALG00015002693	RPS3	protein_coding	ribosomal
+GCA_016700215.2__Ensembl-116	ENSGALG00015003366	HBE	protein_coding	hemoglobin
+GCA_016700215.2__Ensembl-116	ENSGALG00015017050	MRPL57	protein_coding	mito_ribosomal
+GCA_016700215.2__Ensembl-116	ENSGALG00015018616	HBZ	protein_coding	hemoglobin
+GCA_016700215.2__Ensembl-116	ENSGALG00015020935	RPS14	protein_coding	ribosomal
+GCA_016700215.2__Ensembl-116	ENSGALG00015022687		protein_coding	ribosomal
+GCA_016700215.2__Ensembl-116	ENSGALG00015023164		protein_coding	mito_ribosomal
+GCA_016700215.2__Ensembl-116	ENSGALG00015029179	MRPL17	protein_coding	mito_ribosomal
+GCA_016700215.2__Ensembl-116	ENSGALG00015004339	HBS1L	protein_coding	
+GCA_016700215.2__Ensembl-116	ENSGALG00015008738	GTDC1	protein_coding	
+GCA_016700215.2__Ensembl-116	ENSGALG00015019839		lncRNA	
+GCA_016700215.2__Ensembl-116	ENSGALG00015022960	RPS6KA1	protein_coding	
+GCA_016700215.2__Ensembl-116	ENSGALG00015023202	CLPX	protein_coding	
+GCA_016700215.2__Ensembl-116	ENSGALG00015023734	RPS6KB1	protein_coding	
+GCA_016700215.2__Ensembl-116	ENSGALG00015026351	COG1	protein_coding	
+GCA_016772045.2__Ensembl-116	ENSOARG00020041366	HBB	protein_coding	hemoglobin
+GCA_016772045.2__Ensembl-116	ENSOARG00020042321	MRPL13	protein_coding	mito_ribosomal
+GCA_016772045.2__Ensembl-116	ENSOARG00020042979		protein_coding	hemoglobin
+GCA_016772045.2__Ensembl-116	ENSOARG00020053536		protein_coding	ribosomal
+GCA_016772045.2__Ensembl-116	ENSOARG00020060540	HBE1	protein_coding	hemoglobin
+GCA_016772045.2__Ensembl-116	ENSOARG00020065009		Mt_tRNA	mito
+GCA_016772045.2__Ensembl-116	ENSOARG00020072944		protein_coding	mito_ribosomal
+GCA_016772045.2__Ensembl-116	ENSOARG00020078841	ND6	protein_coding	mito
+GCA_016772045.2__Ensembl-116	ENSOARG00020082122	rpl7	protein_coding	ribosomal
+GCA_016772045.2__Ensembl-116	ENSOARG00020091613	MRPL45	protein_coding	mito_ribosomal
+GCA_016772045.2__Ensembl-116	ENSOARG00020094032	rpl15	protein_coding	ribosomal
+GCA_016772045.2__Ensembl-116	ENSOARG00020095861	ND2	protein_coding	mito
+GCA_016772045.2__Ensembl-116	ENSOARG00020044107	HBEGF	protein_coding	
+GCA_016772045.2__Ensembl-116	ENSOARG00020052003	LRRC69	protein_coding	
+GCA_016772045.2__Ensembl-116	ENSOARG00020056095	LSM12	protein_coding	
+GCA_016772045.2__Ensembl-116	ENSOARG00020067561	RPS6KL1	protein_coding	
+GCA_016772045.2__Ensembl-116	ENSOARG00020075337	RPS6KA2	protein_coding	
+GCA_016772045.2__Ensembl-116	ENSOARG00020077471		lncRNA	
+GCA_016772045.2__Ensembl-116	ENSOARG00020084052	ZNF2	protein_coding	
+GCA_018350175.1__Ensembl-116	ENSFCTG00005001386	FAU	protein_coding	ribosomal
+GCA_018350175.1__Ensembl-116	ENSFCTG00005005853	HBZ	protein_coding	hemoglobin
+GCA_018350175.1__Ensembl-116	ENSFCTG00005005859	HBZ	protein_coding	hemoglobin
+GCA_018350175.1__Ensembl-116	ENSFCTG00005016757	rpl9	protein_coding	ribosomal
+GCA_018350175.1__Ensembl-116	ENSFCTG00005018153	MRPS33	protein_coding	mito_ribosomal
+GCA_018350175.1__Ensembl-116	ENSFCTG00005021295	MRPL9	protein_coding	mito_ribosomal
+GCA_018350175.1__Ensembl-116	ENSFCTG00005025359		protein_coding	ribosomal
+GCA_018350175.1__Ensembl-116	ENSFCTG00005026613		protein_coding	mito_ribosomal
+GCA_018350175.1__Ensembl-116	ENSFCTG00005003005	mrm2	protein_coding	
+GCA_018350175.1__Ensembl-116	ENSFCTG00005005617	RPS18	protein_coding	
+GCA_018350175.1__Ensembl-116	ENSFCTG00005011736		pseudogene	
+GCA_018350175.1__Ensembl-116	ENSFCTG00005014062	NDUFAF1	protein_coding	
+GCA_018350175.1__Ensembl-116	ENSFCTG00005020660	RNF169	protein_coding	
+GCA_018350175.1__Ensembl-116	ENSFCTG00005025773	HBEGF	protein_coding	
+GCA_018350175.1__Ensembl-116	ENSFCTG00005027918	RPS6KB2	protein_coding	
+GCA_021556685.1__Ensembl-116	ENSRNOG00055016788	Rps12l9	protein_coding	ribosomal
+GCA_021556685.1__Ensembl-116	ENSRNOG00055017187	Rps19	protein_coding	ribosomal
+GCA_021556685.1__Ensembl-116	ENSRNOG00055025804	Hbz	protein_coding	hemoglobin
+GCA_021556685.1__Ensembl-116	ENSRNOG00055027686	Hbg1	protein_coding	hemoglobin
+GCA_021556685.1__Ensembl-116	ENSRNOG00055029745	Mrpl37	protein_coding	mito_ribosomal
+GCA_021556685.1__Ensembl-116	ENSRNOG00055031643	Mrpl12	protein_coding	mito_ribosomal
+GCA_021556685.1__Ensembl-116	ENSRNOG00055007387	Rps24-ps16	protein_coding	
+GCA_021556685.1__Ensembl-116	ENSRNOG00055009660	Smco2	protein_coding	
+GCA_021556685.1__Ensembl-116	ENSRNOG00055010317	Zfp639	protein_coding	
+GCA_021556685.1__Ensembl-116	ENSRNOG00055020044	Mrpl35	protein_coding	
+GCA_021556685.1__Ensembl-116	ENSRNOG00055025406	Wfdc21	protein_coding	
+GCA_021556685.1__Ensembl-116	ENSRNOG00055029423	Rpl37al2	protein_coding	
+GCA_021556685.1__Ensembl-116	ENSRNOG00055031513		protein_coding	
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_100101195	mRpS18C	protein_coding	mito_ribosomal
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_692723	RpS25	protein_coding	ribosomal
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_692841	RpL20	protein_coding	mito_ribosomal
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_732857	RpS15A	protein_coding	ribosomal
+GCA_030269925.2__EnsemblMetazoa-63	LOC101737955		protein_coding	mito_ribosomal
+GCA_030269925.2__EnsemblMetazoa-63	LOC692701		protein_coding	ribosomal
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_100379359	CPR119	protein_coding	
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_100862842	UGT33R2	protein_coding	
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_692648	Cbz	protein_coding	
+GCA_030269925.2__EnsemblMetazoa-63	GeneID_692972	RpL7Ae	protein_coding	
+GCA_030269925.2__EnsemblMetazoa-63	LOC134199108		protein_coding	
 GCA_036323735.1__Ensembl-116	ENSRNOG00000010164	Mrps2	protein_coding	mito_ribosomal
 GCA_036323735.1__Ensembl-116	ENSRNOG00000020595	Rps11	protein_coding	ribosomal
 GCA_036323735.1__Ensembl-116	ENSRNOG00000028114	Hbq1b	pseudogene	hemoglobin
@@ -185,6 +405,40 @@ GCA_036323735.1__Ensembl-116	ENSRNOG00000051682	Zcchc9	protein_coding
 GCA_036323735.1__Ensembl-116	ENSRNOG00000059428	Rps2-ps44	protein_coding	
 GCA_036323735.1__Ensembl-116	ENSRNOG00000074854		lncRNA	
 GCA_036323735.1__Ensembl-116	ENSRNOG00000082176	Rps25l2	protein_coding	
+GCA_038396675.1__EnsemblMetazoa-63	LOC100203649		protein_coding	ribosomal
+GCA_038396675.1__EnsemblMetazoa-63	LOC136071810		protein_coding	mito_ribosomal
+GCA_038396675.1__EnsemblMetazoa-63	GeneID_100192284	ctnnb1	protein_coding	
+GCA_038396675.1__EnsemblMetazoa-63	GeneID_100203431	zic1	protein_coding	
+GCA_038396675.1__EnsemblMetazoa-63	GeneID_100207983	nowa	protein_coding	
+GCA_038396675.1__EnsemblMetazoa-63	LOC136077138		protein_coding	
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb071540		protein_coding	ribosomal
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb106440		protein_coding	mito_ribosomal
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb154030	rplT_1	protein_coding	mito_ribosomal
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb329680	rpsI	protein_coding	mito_ribosomal
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb335620	RPL26A_5	protein_coding	ribosomal
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb398590	RPS20_0	protein_coding	ribosomal
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb005420	ycf45_0	protein_coding	
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb035290	HIPP45_1	protein_coding	
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb039080	rps4	protein_coding	
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb098230		protein_coding	
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb175840	NAC12	protein_coding	
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb194130	RPL29_0	protein_coding	
+GCA_902167145.1__EnsemblPlants-63	Zm00001eb397230	RPL10_2	protein_coding	
+GCA_932526225.1__EnsemblMetazoa-63	LOC5506888		protein_coding	mito_ribosomal
+GCA_932526225.1__EnsemblMetazoa-63	LOC5521339		protein_coding	ribosomal
+GCA_932526225.1__EnsemblMetazoa-63	LOC5502327	osgep	protein_coding	
+GCA_932526225.1__EnsemblMetazoa-63	LOC5511916		protein_coding	
+GCA_932526225.1__EnsemblMetazoa-63	LOC5518046	FEN1	protein_coding	
+GCA_932526225.1__EnsemblMetazoa-63	LOC5520087	ttc36	protein_coding	
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_002152	RpS14a	protein_coding	ribosomal
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_005541		protein_coding	ribosomal
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_007877		protein_coding	mito_ribosomal
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_013048	mRpL23	protein_coding	mito_ribosomal
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_014036	RpS13	protein_coding	ribosomal
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_001393		protein_coding	
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_002466	MED20	protein_coding	
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_005127	PrBP	protein_coding	
+GCA_943734735.2__EnsemblMetazoa-63	AGAMI1_013813	Orco	protein_coding	
 GCF_000001215.4__RefSeq-FlyBase_6.54	19893538	ATP8	protein_coding	mito
 GCF_000001215.4__RefSeq-FlyBase_6.54	19893551	ND4	protein_coding	mito
 GCF_000001215.4__RefSeq-FlyBase_6.54	19893563	trnI	tRNA	mito
@@ -258,6 +512,51 @@ GCF_000002035.6__RefSeq-RS_2024_08	393775	clu	protein_coding
 GCF_000002035.6__RefSeq-RS_2024_08	562242	rps6kb1a	protein_coding	
 GCF_000002035.6__RefSeq-RS_2024_08	570115	LOC570115	protein_coding	
 GCF_000002035.6__RefSeq-RS_2024_08	777728	rps6ka1	protein_coding	
+GCF_000002235.5__RefSeq-102	115918505	LOC115918505	protein_coding	mito_ribosomal
+GCF_000002235.5__RefSeq-102	2652720	COX2	protein_coding	mito
+GCF_000002235.5__RefSeq-102	2652724	ND4	protein_coding	mito
+GCF_000002235.5__RefSeq-102	575056	LOC575056	protein_coding	ribosomal
+GCF_000002235.5__RefSeq-102	586089	LOC586089	protein_coding	mito_ribosomal
+GCF_000002235.5__RefSeq-102	588157	LOC588157	protein_coding	ribosomal
+GCF_000002235.5__RefSeq-102	100891616	LOC100891616	protein_coding	
+GCF_000002235.5__RefSeq-102	115923957	LOC115923957	protein_coding	
+GCF_000002235.5__RefSeq-102	115928742	LOC115928742	protein_coding	
+GCF_000002235.5__RefSeq-102	373462	Hbox7	protein_coding	
+GCF_000002285.5__RefSeq-106	100688637	LOC100688637	protein_coding	mito_ribosomal
+GCF_000002285.5__RefSeq-106	100855600	LOC100855600	protein_coding	hemoglobin
+GCF_000002285.5__RefSeq-106	100855634	LOC100855634	protein_coding	hemoglobin
+GCF_000002285.5__RefSeq-106	106559663	LOC106559663	protein_coding	ribosomal
+GCF_000002285.5__RefSeq-106	474877	RPS10	protein_coding	ribosomal
+GCF_000002285.5__RefSeq-106	476012	MRPL11	protein_coding	mito_ribosomal
+GCF_000002285.5__RefSeq-106	100856462	RPS6KL1	protein_coding	
+GCF_000002285.5__RefSeq-106	102151430	LOC102151430	protein_coding	
+GCF_000002285.5__RefSeq-106	480848	RPL18P	pseudogene	
+GCF_000002285.5__RefSeq-106	482132	GABRA4	protein_coding	
+GCF_000002285.5__RefSeq-106	488891	CHD1	protein_coding	
+GCF_000002285.5__RefSeq-106	612105	RPS6KA4	protein_coding	
+GCF_000002765.6__RefSeq-RS_2026_09	810928	PF3D7_1137100	protein_coding	mito_ribosomal
+GCF_000002765.6__RefSeq-RS_2026_09	811858	PF3D7_1429700	protein_coding	mito_ribosomal
+GCF_000002765.6__RefSeq-RS_2026_09	813983	PF3D7_1317800	protein_coding	ribosomal
+GCF_000002765.6__RefSeq-RS_2026_09	814024	RPS27	protein_coding	ribosomal
+GCF_000002765.6__RefSeq-RS_2026_09	3885756	RPL18	protein_coding	
+GCF_000002765.6__RefSeq-RS_2026_09	810982	RPL28	protein_coding	
+GCF_000002765.6__RefSeq-RS_2026_09	812085	PF3D7_1452800	protein_coding	
+GCF_000002765.6__RefSeq-RS_2026_09	813870	PF3D7_1361500	protein_coding	
+GCF_000002765.6__RefSeq-RS_2026_09	8445040	RPL41	protein_coding	
+GCF_000002765.6__RefSeq-RS_2026_09	9221937	GEXP13	protein_coding	
+GCF_000002945.2__RefSeq-RS_2026_11	2538893	rpp0	protein_coding	ribosomal
+GCF_000002945.2__RefSeq-RS_2026_11	2540781	rtc6	protein_coding	mito_ribosomal
+GCF_000002945.2__RefSeq-RS_2026_11	2542342	rsm19	protein_coding	ribosomal
+GCF_000002945.2__RefSeq-RS_2026_11	2542620	mrps9	protein_coding	mito_ribosomal
+GCF_000002945.2__RefSeq-RS_2026_11	90134235	cox1-I2b	protein_coding	mito
+GCF_000002945.2__RefSeq-RS_2026_11	90134251	trnQ(uug)	tRNA	mito
+GCF_000002945.2__RefSeq-RS_2026_11	90134254	atp8	protein_coding	mito
+GCF_000002945.2__RefSeq-RS_2026_11	2538991	mrpl20	protein_coding	
+GCF_000002945.2__RefSeq-RS_2026_11	2539074	pgp1	protein_coding	
+GCF_000002945.2__RefSeq-RS_2026_11	2539139	mrpl33	protein_coding	
+GCF_000002945.2__RefSeq-RS_2026_11	2539594	mrps8	protein_coding	
+GCF_000002945.2__RefSeq-RS_2026_11	2542260	any2	protein_coding	
+GCF_000002945.2__RefSeq-RS_2026_11	2542861	msa1	protein_coding	
 GCF_000002985.6__RefSeq-WormBase_WS298	171949	rpl-13	protein_coding	ribosomal
 GCF_000002985.6__RefSeq-WormBase_WS298	174631	dap-3	protein_coding	mito_ribosomal
 GCF_000002985.6__RefSeq-WormBase_WS298	177503	rps-8	protein_coding	ribosomal
@@ -286,6 +585,15 @@ GCF_000003025.6__RefSeq-106	100620614	ALOX12	protein_coding
 GCF_000003025.6__RefSeq-106	100621555	MYO3B	protein_coding	
 GCF_000003025.6__RefSeq-106	100623751	RPS6KA5	protein_coding	
 GCF_000003025.6__RefSeq-106	110257058	LOC110257058	protein_coding	
+GCF_000003815.2__RefSeq-100	118407093	LOC118407093	protein_coding	ribosomal
+GCF_000003815.2__RefSeq-100	118410242	LOC118410242	protein_coding	ribosomal
+GCF_000003815.2__RefSeq-100	118419182	LOC118419182	protein_coding	mito_ribosomal
+GCF_000003815.2__RefSeq-100	118425784	LOC118425784	protein_coding	mito_ribosomal
+GCF_000003815.2__RefSeq-100	808727	COX2	protein_coding	mito
+GCF_000003815.2__RefSeq-100	808728	ATP8	protein_coding	mito
+GCF_000003815.2__RefSeq-100	118403875	LOC118403875	protein_coding	
+GCF_000003815.2__RefSeq-100	118414633	LOC118414633	protein_coding	
+GCF_000003815.2__RefSeq-100	118430808	LOC118430808	protein_coding	
 GCF_000004195.4__RefSeq-RS_2026_09	100135132	rpl39	protein_coding	ribosomal
 GCF_000004195.4__RefSeq-RS_2026_09	3283498	COX3	protein_coding	mito
 GCF_000004195.4__RefSeq-RS_2026_09	3283501	ND4	protein_coding	mito
@@ -324,6 +632,37 @@ GCF_000224145.3__RefSeq-104	12977582	ATP6	protein_coding	mito
 GCF_000224145.3__RefSeq-104	100175040	LOC100175040	protein_coding	
 GCF_000224145.3__RefSeq-104	100180712	LOC100180712	protein_coding	
 GCF_000224145.3__RefSeq-104	100187053	LOC100187053	protein_coding	
+GCF_002204515.2__RefSeq-101	110674018	LOC110674018	protein_coding	ribosomal
+GCF_002204515.2__RefSeq-101	33307544	COX3	protein_coding	mito
+GCF_002204515.2__RefSeq-101	33307554	ND2	protein_coding	mito
+GCF_002204515.2__RefSeq-101	33307556	CFI06_mgt04	tRNA	mito
+GCF_002204515.2__RefSeq-101	5566065	LOC5566065	protein_coding	mito_ribosomal
+GCF_002204515.2__RefSeq-101	5569486	LOC5569486	protein_coding	mito_ribosomal
+GCF_002204515.2__RefSeq-101	5573413	LOC5573413	protein_coding	ribosomal
+GCF_002204515.2__RefSeq-101	5569388	LOC5569388	protein_coding	
+GCF_002204515.2__RefSeq-101	5569524	LOC5569524	protein_coding	
+GCF_002204515.2__RefSeq-101	5577633	LOC5577633	protein_coding	
+GCF_002263795.3__RefSeq-RS_2024_12	100138582	HBZ	protein_coding	hemoglobin
+GCF_002263795.3__RefSeq-RS_2024_12	101904084	LOC101904084	protein_coding	ribosomal
+GCF_002263795.3__RefSeq-RS_2024_12	282847	FAU	protein_coding	ribosomal
+GCF_002263795.3__RefSeq-RS_2024_12	513240	HBE2	protein_coding	hemoglobin
+GCF_002263795.3__RefSeq-RS_2024_12	513438	MRPS35	protein_coding	mito_ribosomal
+GCF_002263795.3__RefSeq-RS_2024_12	618357	MRPS34	protein_coding	mito_ribosomal
+GCF_002263795.3__RefSeq-RS_2024_12	493714	RPL15P	pseudogene	
+GCF_002263795.3__RefSeq-RS_2024_12	507124	UFD1	protein_coding	
+GCF_002263795.3__RefSeq-RS_2024_12	513610	MED23	protein_coding	
+GCF_002263795.3__RefSeq-RS_2024_12	515320	HBP1	protein_coding	
+GCF_002263795.3__RefSeq-RS_2024_12	533908	RPS6KA1	protein_coding	
+GCF_002263795.3__RefSeq-RS_2024_12	539237	OR7D2	protein_coding	
+GCF_003254395.2__RefSeq-104	102656685	LOC102656685	protein_coding	mito_ribosomal
+GCF_003254395.2__RefSeq-104	408515	LOC408515	protein_coding	ribosomal
+GCF_003254395.2__RefSeq-104	409129	LOC409129	protein_coding	mito_ribosomal
+GCF_003254395.2__RefSeq-104	725168	Rps14	protein_coding	ribosomal
+GCF_003254395.2__RefSeq-104	113218561	LOC113218561	protein_coding	
+GCF_003254395.2__RefSeq-104	406131	Hbg3	protein_coding	
+GCF_003254395.2__RefSeq-104	411257	Hbg2	protein_coding	
+GCF_003254395.2__RefSeq-104	725303	LOC725303	protein_coding	
+GCF_003254395.2__RefSeq-104	725363	LOC725363	protein_coding	
 GCF_009617815.1__RefSeq-RS_2026_10	149727260	LOC149727260	protein_coding	mito_ribosomal
 GCF_009617815.1__RefSeq-RS_2026_10	149729061	LOC149729061	protein_coding	ribosomal
 GCF_009617815.1__RefSeq-RS_2026_10	149733722	LOC149733722	protein_coding	mito_ribosomal
@@ -334,6 +673,96 @@ GCF_009617815.1__RefSeq-RS_2026_10	32282020	ND6	protein_coding	mito
 GCF_009617815.1__RefSeq-RS_2026_10	149727143	LOC149727143	protein_coding	
 GCF_009617815.1__RefSeq-RS_2026_10	149727802	LOC149727802	protein_coding	
 GCF_009617815.1__RefSeq-RS_2026_10	149742672	LOC149742672	protein_coding	
+GCF_009914755.1__RefSeq-RS_2026_11	29074	MRPL18	protein_coding	mito_ribosomal
+GCF_009914755.1__RefSeq-RS_2026_11	3041	HBAP1	pseudogene	hemoglobin
+GCF_009914755.1__RefSeq-RS_2026_11	3043	HBB	protein_coding	hemoglobin
+GCF_009914755.1__RefSeq-RS_2026_11	3045	HBD	protein_coding	hemoglobin
+GCF_009914755.1__RefSeq-RS_2026_11	51650	MRPS33	protein_coding	mito_ribosomal
+GCF_009914755.1__RefSeq-RS_2026_11	6155	RPL27	protein_coding	ribosomal
+GCF_009914755.1__RefSeq-RS_2026_11	6229	RPS24	protein_coding	ribosomal
+GCF_009914755.1__RefSeq-RS_2026_11	100270957	RPL22P8	pseudogene	
+GCF_009914755.1__RefSeq-RS_2026_11	107987042	LOC107987042	protein_coding	
+GCF_009914755.1__RefSeq-RS_2026_11	1743	DLST	protein_coding	
+GCF_009914755.1__RefSeq-RS_2026_11	442232	RPL17P25	pseudogene	
+GCF_009914755.1__RefSeq-RS_2026_11	645899	RPS28P4	pseudogene	
+GCF_009914755.1__RefSeq-RS_2026_11	9765	ZFYVE16	protein_coding	
+GCF_011100685.1__RefSeq-106	119872227	HBQ1	protein_coding	hemoglobin
+GCF_011100685.1__RefSeq-106	474599	RPS27A	protein_coding	ribosomal
+GCF_011100685.1__RefSeq-106	477031	RPL14	protein_coding	ribosomal
+GCF_011100685.1__RefSeq-106	479897	MRPL28	protein_coding	mito_ribosomal
+GCF_011100685.1__RefSeq-106	480784	LOC480784	protein_coding	hemoglobin
+GCF_011100685.1__RefSeq-106	607067	AURKAIP1	protein_coding	mito_ribosomal
+GCF_011100685.1__RefSeq-106	478970	FCER1A	protein_coding	
+GCF_011100685.1__RefSeq-106	480240	MRPL52	protein_coding	
+GCF_011100685.1__RefSeq-106	489526	ALDH3A1	protein_coding	
+GCF_011100685.1__RefSeq-106	489620	TP73	protein_coding	
+GCF_011100685.1__RefSeq-106	491989	RPS6KA6	protein_coding	
+GCF_011100685.1__RefSeq-106	612105	RPS6KA4	protein_coding	
+GCF_014441545.1__RefSeq-106	100685290	LOC100685290	protein_coding	ribosomal
+GCF_014441545.1__RefSeq-106	100855600	LOC100855600	protein_coding	hemoglobin
+GCF_014441545.1__RefSeq-106	106559222	RPL38	protein_coding	ribosomal
+GCF_014441545.1__RefSeq-106	477567	MRPL40	protein_coding	mito_ribosomal
+GCF_014441545.1__RefSeq-106	479341	MRPS30	protein_coding	mito_ribosomal
+GCF_014441545.1__RefSeq-106	485255	LOC485255	protein_coding	hemoglobin
+GCF_014441545.1__RefSeq-106	100855876	NSUN6	protein_coding	
+GCF_014441545.1__RefSeq-106	119869402	LOC119869402	protein_coding	
+GCF_014441545.1__RefSeq-106	119870346	IFNL3	protein_coding	
+GCF_014441545.1__RefSeq-106	477029	RPSA	protein_coding	
+GCF_014441545.1__RefSeq-106	490831	RPS6KA5	protein_coding	
+GCF_014441545.1__RefSeq-106	610499	RPS6KB2	protein_coding	
+GCF_016699485.2__RefSeq-106	395835	RPLP0	protein_coding	ribosomal
+GCF_016699485.2__RefSeq-106	396485	HBBA	protein_coding	hemoglobin
+GCF_016699485.2__RefSeq-106	415498	MRPS11	protein_coding	mito_ribosomal
+GCF_016699485.2__RefSeq-106	417823	RPL18A	protein_coding	ribosomal
+GCF_016699485.2__RefSeq-106	419079	HBBR	protein_coding	hemoglobin
+GCF_016699485.2__RefSeq-106	63549464	J6367_mgt12	tRNA	mito
+GCF_016699485.2__RefSeq-106	63549466	ATP6	protein_coding	mito
+GCF_016699485.2__RefSeq-106	63549467	COX3	protein_coding	mito
+GCF_016699485.2__RefSeq-106	770172	MRPL38	protein_coding	mito_ribosomal
+GCF_016699485.2__RefSeq-106	417637	RPS6KB1	protein_coding	
+GCF_016699485.2__RefSeq-106	417705	HBP1	protein_coding	
+GCF_016699485.2__RefSeq-106	421623	ZC3H12D	protein_coding	
+GCF_016699485.2__RefSeq-106	422656	YTHDC1	protein_coding	
+GCF_016699485.2__RefSeq-106	423358	RPS6KL1	protein_coding	
+GCF_016699485.2__RefSeq-106	429642	CDK3	protein_coding	
+GCF_016700215.2__RefSeq-106	100858296	RPL22L1	protein_coding	ribosomal
+GCF_016700215.2__RefSeq-106	107049060	HBE	protein_coding	hemoglobin
+GCF_016700215.2__RefSeq-106	107052649	MRPL36	protein_coding	mito_ribosomal
+GCF_016700215.2__RefSeq-106	121112064	LOC121112064	protein_coding	ribosomal
+GCF_016700215.2__RefSeq-106	428114	HBE1	protein_coding	hemoglobin
+GCF_016700215.2__RefSeq-106	770472	MRPS12	protein_coding	mito_ribosomal
+GCF_016700215.2__RefSeq-106	395876	F10	protein_coding	
+GCF_016700215.2__RefSeq-106	418605	RPS6KA3	protein_coding	
+GCF_016700215.2__RefSeq-106	421362	RPS6KC1	protein_coding	
+GCF_016700215.2__RefSeq-106	421694	HBS1L	protein_coding	
+GCF_016700215.2__RefSeq-106	497217	PCDHA7	protein_coding	
+GCF_016700215.2__RefSeq-106	772069	SPACA9	protein_coding	
+GCF_016772045.2__RefSeq-RS_2023_10	100135694	RPS27A	protein_coding	ribosomal
+GCF_016772045.2__RefSeq-RS_2023_10	101102145	RPS14	protein_coding	ribosomal
+GCF_016772045.2__RefSeq-RS_2023_10	101104105	MRPS21	protein_coding	mito_ribosomal
+GCF_016772045.2__RefSeq-RS_2023_10	101121393	HBQ1	protein_coding	hemoglobin
+GCF_016772045.2__RefSeq-RS_2023_10	114117223	LOC114117223	protein_coding	mito_ribosomal
+GCF_016772045.2__RefSeq-RS_2023_10	114118424	HBE1	protein_coding	hemoglobin
+GCF_016772045.2__RefSeq-RS_2023_10	101101894	NEMF	protein_coding	
+GCF_016772045.2__RefSeq-RS_2023_10	101104491	ARHGEF38	protein_coding	
+GCF_016772045.2__RefSeq-RS_2023_10	101107199	RPS6KL1	protein_coding	
+GCF_016772045.2__RefSeq-RS_2023_10	101114366	SPATC1	protein_coding	
+GCF_016772045.2__RefSeq-RS_2023_10	101117122	RPS6KA4	protein_coding	
+GCF_016772045.2__RefSeq-RS_2023_10	101118185	HBEGF	protein_coding	
+GCF_017639785.1__RefSeq-103	101822861	Mrpl46	protein_coding	mito_ribosomal
+GCF_017639785.1__RefSeq-103	101834583	Chchd1	protein_coding	mito_ribosomal
+GCF_017639785.1__RefSeq-103	121133374	LOC121133374	protein_coding	ribosomal
+GCF_017639785.1__RefSeq-103	121138876	LOC121138876	protein_coding	ribosomal
+GCF_017639785.1__RefSeq-103	121141273	LOC121141273	protein_coding	hemoglobin
+GCF_017639785.1__RefSeq-103	121144055	LOC121144055	protein_coding	hemoglobin
+GCF_017639785.1__RefSeq-103	8457926	COX2	protein_coding	mito
+GCF_017639785.1__RefSeq-103	8457930	ND3	protein_coding	mito
+GCF_017639785.1__RefSeq-103	101828841	Rps6ka6	protein_coding	
+GCF_017639785.1__RefSeq-103	101831475	Shld1	protein_coding	
+GCF_017639785.1__RefSeq-103	101832255	Hoxa1	protein_coding	
+GCF_017639785.1__RefSeq-103	101834522	Rps19bp1	protein_coding	
+GCF_017639785.1__RefSeq-103	101835002	LOC101835002	protein_coding	
+GCF_017639785.1__RefSeq-103	101844326	Rps6kc1	protein_coding	
 GCF_017654675.1__RefSeq-101	2642076	ND4L	protein_coding	mito
 GCF_017654675.1__RefSeq-101	2642078	ND5	protein_coding	mito
 GCF_017654675.1__RefSeq-101	379190	mrpl45.L	protein_coding	mito_ribosomal
@@ -358,6 +787,75 @@ GCF_018327825.1__RefSeq-RS_2026_01	445689	rs23	protein_coding	ribosomal
 GCF_018327825.1__RefSeq-RS_2026_01	100180550	LOC100180550	protein_coding	
 GCF_018327825.1__RefSeq-RS_2026_01	100186086	LOC100186086	protein_coding	
 GCF_018327825.1__RefSeq-RS_2026_01	144750539	LOC144750539	protein_coding	
+GCF_018350175.1__RefSeq-105	100169947	RPL11	protein_coding	ribosomal
+GCF_018350175.1__RefSeq-105	101086554	MRPS5	protein_coding	mito_ribosomal
+GCF_018350175.1__RefSeq-105	101091558	LOC101091558	protein_coding	hemoglobin
+GCF_018350175.1__RefSeq-105	101092708	LOC101092708	protein_coding	ribosomal
+GCF_018350175.1__RefSeq-105	101094587	MRPL33	protein_coding	mito_ribosomal
+GCF_018350175.1__RefSeq-105	101098159	LOC101098159	protein_coding	hemoglobin
+GCF_018350175.1__RefSeq-105	64985078	KEF43_t16	tRNA	mito
+GCF_018350175.1__RefSeq-105	807930	ND6	protein_coding	mito
+GCF_018350175.1__RefSeq-105	807940	ATP8	protein_coding	mito
+GCF_018350175.1__RefSeq-105	101082546	RPS6KA3	protein_coding	
+GCF_018350175.1__RefSeq-105	101085878	CNOT11	protein_coding	
+GCF_018350175.1__RefSeq-105	101086534	MRPS36	protein_coding	
+GCF_018350175.1__RefSeq-105	101087447	S100A3	protein_coding	
+GCF_018350175.1__RefSeq-105	101097074	RPS19BP1	protein_coding	
+GCF_018350175.1__RefSeq-105	123382456	LOC123382456	protein_coding	
+GCF_021556685.1__RefSeq-RS_2026_08	100361053	Hbq1b	protein_coding	hemoglobin
+GCF_021556685.1__RefSeq-RS_2026_08	120100611	LOC120100611	pseudogene	mito_ribosomal
+GCF_021556685.1__RefSeq-RS_2026_08	170605	Trni	tRNA	mito
+GCF_021556685.1__RefSeq-RS_2026_08	25632	Hba-a1	protein_coding	hemoglobin
+GCF_021556685.1__RefSeq-RS_2026_08	26194	ND2	protein_coding	mito
+GCF_021556685.1__RefSeq-RS_2026_08	26195	COX1	protein_coding	mito
+GCF_021556685.1__RefSeq-RS_2026_08	289469	Mrps18c	protein_coding	mito_ribosomal
+GCF_021556685.1__RefSeq-RS_2026_08	292964	Rpl36a	protein_coding	ribosomal
+GCF_021556685.1__RefSeq-RS_2026_08	362388	Mrpl53	protein_coding	mito_ribosomal
+GCF_021556685.1__RefSeq-RS_2026_08	500123	Rpl27al5	pseudogene	ribosomal
+GCF_021556685.1__RefSeq-RS_2026_08	81775	Rps21	protein_coding	ribosomal
+GCF_021556685.1__RefSeq-RS_2026_08	102556804	Rpl36-ps2	protein_coding	
+GCF_021556685.1__RefSeq-RS_2026_08	103690331	Rpl13l1	transcribed_pseudogene	
+GCF_021556685.1__RefSeq-RS_2026_08	120094381	Rpl27-ps3	pseudogene	
+GCF_021556685.1__RefSeq-RS_2026_08	147999447	LOC147999447	protein_coding	
+GCF_021556685.1__RefSeq-RS_2026_08	148002421	LOC148002421	protein_coding	
+GCF_021556685.1__RefSeq-RS_2026_08	64455	Rasd1	protein_coding	
+GCF_028858775.2__RefSeq-RS_2026_05	100613484	LOC100613484	protein_coding	ribosomal
+GCF_028858775.2__RefSeq-RS_2026_05	107968751	HBQ1	protein_coding	hemoglobin
+GCF_028858775.2__RefSeq-RS_2026_05	129135376	LOC129135376	protein_coding	ribosomal
+GCF_028858775.2__RefSeq-RS_2026_05	462694	MRPS10	protein_coding	mito_ribosomal
+GCF_028858775.2__RefSeq-RS_2026_05	732486	HBA2	protein_coding	hemoglobin
+GCF_028858775.2__RefSeq-RS_2026_05	747085	MRPL45	protein_coding	mito_ribosomal
+GCF_028858775.2__RefSeq-RS_2026_05	129136842	LOC129136842	protein_coding	
+GCF_028858775.2__RefSeq-RS_2026_05	456664	RPS6KA1	protein_coding	
+GCF_028858775.2__RefSeq-RS_2026_05	463015	HBS1L	protein_coding	
+GCF_028858775.2__RefSeq-RS_2026_05	463646	CDHR3	protein_coding	
+GCF_028858775.2__RefSeq-RS_2026_05	473040	OR1J2	protein_coding	
+GCF_028858775.2__RefSeq-RS_2026_05	743327	RPS6KA6	protein_coding	
+GCF_030269925.1__RefSeq-RS_2024_01	100101195	mRpS18C	protein_coding	mito_ribosomal
+GCF_030269925.1__RefSeq-RS_2024_01	101736455	LOC101736455	protein_coding	mito_ribosomal
+GCF_030269925.1__RefSeq-RS_2024_01	64985539	KEF65_t13	tRNA	mito
+GCF_030269925.1__RefSeq-RS_2024_01	693068	RpS10	protein_coding	ribosomal
+GCF_030269925.1__RefSeq-RS_2024_01	778453	RpL32	protein_coding	ribosomal
+GCF_030269925.1__RefSeq-RS_2024_01	809258	ND5	protein_coding	mito
+GCF_030269925.1__RefSeq-RS_2024_01	809260	ND4L	protein_coding	mito
+GCF_030269925.1__RefSeq-RS_2024_01	101737153	LOC101737153	protein_coding	
+GCF_030269925.1__RefSeq-RS_2024_01	101741921	LOC101741921	protein_coding	
+GCF_030269925.1__RefSeq-RS_2024_01	101742253	LOC101742253	protein_coding	
+GCF_030269925.1__RefSeq-RS_2024_01	692972	RpL7Ae	protein_coding	
+GCF_034140825.1__RefSeq-RS_2024_06	4329997	LOC4329997	protein_coding	mito_ribosomal
+GCF_034140825.1__RefSeq-RS_2024_06	4339162	LOC4339162	protein_coding	ribosomal
+GCF_034140825.1__RefSeq-RS_2024_06	4339986	LOC4339986	protein_coding	mito_ribosomal
+GCF_034140825.1__RefSeq-RS_2024_06	4346314	LOC4346314	protein_coding	ribosomal
+GCF_034140825.1__RefSeq-RS_2024_06	6450144	rps14	pseudogene	mito
+GCF_034140825.1__RefSeq-RS_2024_06	6450148	nad4L	protein_coding	mito
+GCF_034140825.1__RefSeq-RS_2024_06	6450165	trnH	tRNA	mito
+GCF_034140825.1__RefSeq-RS_2024_06	6450197	orfX	protein_coding	mito
+GCF_034140825.1__RefSeq-RS_2024_06	136354156	LOC136354156	protein_coding	
+GCF_034140825.1__RefSeq-RS_2024_06	3131422	rpl14	protein_coding	
+GCF_034140825.1__RefSeq-RS_2024_06	3131428	rpl23	protein_coding	
+GCF_034140825.1__RefSeq-RS_2024_06	3131439	rps16	protein_coding	
+GCF_034140825.1__RefSeq-RS_2024_06	4324137	LOC4324137	protein_coding	
+GCF_034140825.1__RefSeq-RS_2024_06	4324517	LOC4324517	protein_coding	
 GCF_036323735.1__RefSeq-RS_2026_08	120100611	LOC120100611	pseudogene	mito_ribosomal
 GCF_036323735.1__RefSeq-RS_2026_08	171061	Mrpl17	protein_coding	mito_ribosomal
 GCF_036323735.1__RefSeq-RS_2026_08	287168	Hbz	protein_coding	hemoglobin
@@ -372,6 +870,77 @@ GCF_036323735.1__RefSeq-RS_2026_08	498577	Rpl13a-ps11	pseudogene
 GCF_036323735.1__RefSeq-RS_2026_08	500938	Gtsf2	protein_coding	
 GCF_036323735.1__RefSeq-RS_2026_08	688515	Rpl10-ps6	pseudogene	
 GCF_036323735.1__RefSeq-RS_2026_08	81771	Rps6ka1	protein_coding	
+GCF_036512215.1__RefSeq-RS_2024_09	101246828	LOC101246828	protein_coding	ribosomal
+GCF_036512215.1__RefSeq-RS_2024_09	101254397	LOC101254397	protein_coding	mito_ribosomal
+GCF_036512215.1__RefSeq-RS_2024_09	101256335	LOC101256335	protein_coding	mito_ribosomal
+GCF_036512215.1__RefSeq-RS_2024_09	101264138	LOC101264138	protein_coding	ribosomal
+GCF_036512215.1__RefSeq-RS_2024_09	34678264	rps14	pseudogene	mito
+GCF_036512215.1__RefSeq-RS_2024_09	34678265	atp4	protein_coding	mito
+GCF_036512215.1__RefSeq-RS_2024_09	34678289	mttB	protein_coding	mito
+GCF_036512215.1__RefSeq-RS_2024_09	34678292	trnP(TGG)	tRNA	mito
+GCF_036512215.1__RefSeq-RS_2024_09	101260289	LOC101260289	protein_coding	
+GCF_036512215.1__RefSeq-RS_2024_09	101267759	LOC101267759	protein_coding	
+GCF_036512215.1__RefSeq-RS_2024_09	138346081	LOC138346081	protein_coding	
+GCF_036512215.1__RefSeq-RS_2024_09	3950382	rpl33	protein_coding	
+GCF_036512215.1__RefSeq-RS_2024_09	3950413	rps11	protein_coding	
+GCF_036512215.1__RefSeq-RS_2024_09	3950463	rps7	protein_coding	
+GCF_037890685.1__RefSeq-RS_2024_06	100199163	LOC100199163	protein_coding	ribosomal
+GCF_037890685.1__RefSeq-RS_2024_06	100202227	LOC100202227	protein_coding	ribosomal
+GCF_037890685.1__RefSeq-RS_2024_06	100202924	LOC100202924	protein_coding	mito_ribosomal
+GCF_037890685.1__RefSeq-RS_2024_06	100214416	LOC100214416	protein_coding	mito_ribosomal
+GCF_037890685.1__RefSeq-RS_2024_06	6904224	COX3	protein_coding	mito
+GCF_037890685.1__RefSeq-RS_2024_06	6904227	ATP8	protein_coding	mito
+GCF_037890685.1__RefSeq-RS_2024_06	6904229	trnW	tRNA	mito
+GCF_037890685.1__RefSeq-RS_2024_06	6904231	COX1	pseudogene	mito
+GCF_037890685.1__RefSeq-RS_2024_06	100201052	LOC100201052	protein_coding	
+GCF_037890685.1__RefSeq-RS_2024_06	100201627	LOC100201627	protein_coding	
+GCF_037890685.1__RefSeq-RS_2024_06	100206972	LOC100206972	protein_coding	
+GCF_037993035.2__RefSeq-RS_2025_03	101926697	LOC101926697	protein_coding	hemoglobin
+GCF_037993035.2__RefSeq-RS_2025_03	102128145	MRPS34	protein_coding	mito_ribosomal
+GCF_037993035.2__RefSeq-RS_2025_03	102137173	LOC102137173	protein_coding	ribosomal
+GCF_037993035.2__RefSeq-RS_2025_03	102137211	HBQ1	protein_coding	hemoglobin
+GCF_037993035.2__RefSeq-RS_2025_03	102144671	LOC102144671	protein_coding	ribosomal
+GCF_037993035.2__RefSeq-RS_2025_03	123569460	LOC123569460	protein_coding	mito_ribosomal
+GCF_037993035.2__RefSeq-RS_2025_03	101865131	ACSBG2	protein_coding	
+GCF_037993035.2__RefSeq-RS_2025_03	102119417	RPL39L	protein_coding	
+GCF_037993035.2__RefSeq-RS_2025_03	102134845	RPS6KB2	protein_coding	
+GCF_037993035.2__RefSeq-RS_2025_03	102140032	LOC102140032	protein_coding	
+GCF_037993035.2__RefSeq-RS_2025_03	102142347	RPS6KA6	protein_coding	
+GCF_037993035.2__RefSeq-RS_2025_03	102142627	MAML3	protein_coding	
+GCF_038396675.1__RefSeq-RS_2024_06	100204463	LOC100204463	protein_coding	ribosomal
+GCF_038396675.1__RefSeq-RS_2024_06	100213033	LOC100213033	protein_coding	mito_ribosomal
+GCF_038396675.1__RefSeq-RS_2024_06	100215958	LOC100215958	protein_coding	ribosomal
+GCF_038396675.1__RefSeq-RS_2024_06	136071810	LOC136071810	protein_coding	mito_ribosomal
+GCF_038396675.1__RefSeq-RS_2024_06	100206582	LOC100206582	protein_coding	
+GCF_038396675.1__RefSeq-RS_2024_06	105848860	LOC105848860	protein_coding	
+GCF_038396675.1__RefSeq-RS_2024_06	136082045	LOC136082045	protein_coding	
+GCF_040939455.1__RefSeq-RS_2025_12	105855418	RPL22L1	protein_coding	ribosomal
+GCF_040939455.1__RefSeq-RS_2025_12	105856255	LOC105856255	protein_coding	hemoglobin
+GCF_040939455.1__RefSeq-RS_2025_12	105856300	LOC105856300	protein_coding	hemoglobin
+GCF_040939455.1__RefSeq-RS_2025_12	105871639	MRPS14	protein_coding	mito_ribosomal
+GCF_040939455.1__RefSeq-RS_2025_12	105876811	MRPS12	protein_coding	mito_ribosomal
+GCF_040939455.1__RefSeq-RS_2025_12	105877742	LOC105877742	protein_coding	ribosomal
+GCF_040939455.1__RefSeq-RS_2025_12	105857221	HBS1L	protein_coding	
+GCF_040939455.1__RefSeq-RS_2025_12	105862636	HBEGF	protein_coding	
+GCF_040939455.1__RefSeq-RS_2025_12	105867475	RPS6KB2	protein_coding	
+GCF_040939455.1__RefSeq-RS_2025_12	105871585	SUGT1	protein_coding	
+GCF_040939455.1__RefSeq-RS_2025_12	105878051	CIP2A	protein_coding	
+GCF_040939455.1__RefSeq-RS_2025_12	105878278	KLRG1	protein_coding	
+GCF_041296265.1__RefSeq-RS_2024_12	100036558	HBA2	protein_coding	hemoglobin
+GCF_041296265.1__RefSeq-RS_2024_12	100064018	MRPS22	protein_coding	mito_ribosomal
+GCF_041296265.1__RefSeq-RS_2024_12	100068778	MRPL19	protein_coding	mito_ribosomal
+GCF_041296265.1__RefSeq-RS_2024_12	100068926	LOC100068926	protein_coding	hemoglobin
+GCF_041296265.1__RefSeq-RS_2024_12	100147159	RPL18A	protein_coding	ribosomal
+GCF_041296265.1__RefSeq-RS_2024_12	111772607	LOC111772607	protein_coding	ribosomal
+GCF_041296265.1__RefSeq-RS_2024_12	96552092	trnL2	tRNA	mito
+GCF_041296265.1__RefSeq-RS_2024_12	96552095	CYTB	protein_coding	mito
+GCF_041296265.1__RefSeq-RS_2024_12	96552099	ND3	protein_coding	mito
+GCF_041296265.1__RefSeq-RS_2024_12	100050279	RPS6KA4	protein_coding	
+GCF_041296265.1__RefSeq-RS_2024_12	100050383	RPS6KC1	protein_coding	
+GCF_041296265.1__RefSeq-RS_2024_12	100054008	JAK1	protein_coding	
+GCF_041296265.1__RefSeq-RS_2024_12	100058911	RPS6KA3	protein_coding	
+GCF_041296265.1__RefSeq-RS_2024_12	100061929	FAM199X	protein_coding	
+GCF_041296265.1__RefSeq-RS_2024_12	100072289	ROBO4	protein_coding	
 GCF_049306965.2__RefSeq-RS_2026_08	336710	rpl7	protein_coding	ribosomal
 GCF_049306965.2__RefSeq-RS_2026_08	393715	rps26l	protein_coding	ribosomal
 GCF_049306965.2__RefSeq-RS_2026_08	504174	ba1l	protein_coding	hemoglobin
@@ -384,6 +953,47 @@ GCF_049306965.2__RefSeq-RS_2026_08	562176	ephb2a	protein_coding
 GCF_049306965.2__RefSeq-RS_2026_08	567870	cfdp1	protein_coding	
 GCF_049306965.2__RefSeq-RS_2026_08	571285	rps6ka2	protein_coding	
 GCF_049306965.2__RefSeq-RS_2026_08	641569	zgc:123278	protein_coding	
+GCF_049350105.2__RefSeq-RS_2025_08	144340747	LOC144340747	protein_coding	ribosomal
+GCF_049350105.2__RefSeq-RS_2025_08	695196	MRPS12	protein_coding	mito_ribosomal
+GCF_049350105.2__RefSeq-RS_2025_08	715414	HBE1	protein_coding	hemoglobin
+GCF_049350105.2__RefSeq-RS_2025_08	715607	LOC715607	protein_coding	hemoglobin
+GCF_049350105.2__RefSeq-RS_2025_08	718737	LOC718737	protein_coding	ribosomal
+GCF_049350105.2__RefSeq-RS_2025_08	719314	DAP3	protein_coding	mito_ribosomal
+GCF_049350105.2__RefSeq-RS_2025_08	114672692	LOC114672692	protein_coding	
+GCF_049350105.2__RefSeq-RS_2025_08	144337204	LOC144337204	protein_coding	
+GCF_049350105.2__RefSeq-RS_2025_08	699798	RPS6KA5	protein_coding	
+GCF_049350105.2__RefSeq-RS_2025_08	700559	ENAH	protein_coding	
+GCF_049350105.2__RefSeq-RS_2025_08	704079	RPS19BP1	protein_coding	
+GCF_049350105.2__RefSeq-RS_2025_08	714794	RPS6KA1	protein_coding	
+GCF_049354715.1__RefSeq-RS_2025_12	100389093	LOC100389093	protein_coding	hemoglobin
+GCF_049354715.1__RefSeq-RS_2025_12	100394316	MRPL15	protein_coding	mito_ribosomal
+GCF_049354715.1__RefSeq-RS_2025_12	100400624	RPL10A	protein_coding	ribosomal
+GCF_049354715.1__RefSeq-RS_2025_12	100405754	LOC100405754	protein_coding	ribosomal
+GCF_049354715.1__RefSeq-RS_2025_12	100408241	MRPL1	protein_coding	mito_ribosomal
+GCF_049354715.1__RefSeq-RS_2025_12	100411327	HBE1	protein_coding	hemoglobin
+GCF_049354715.1__RefSeq-RS_2025_12	22203907	ND3	protein_coding	mito
+GCF_049354715.1__RefSeq-RS_2025_12	22203913	ND1	protein_coding	mito
+GCF_049354715.1__RefSeq-RS_2025_12	100391172	C16H8orf76	protein_coding	
+GCF_049354715.1__RefSeq-RS_2025_12	100397200	SUPT7L	protein_coding	
+GCF_049354715.1__RefSeq-RS_2025_12	100397235	COTL1	protein_coding	
+GCF_049354715.1__RefSeq-RS_2025_12	100404628	HBS1L	protein_coding	
+GCF_049354715.1__RefSeq-RS_2025_12	100404728	RPS6KC1	protein_coding	
+GCF_049354715.1__RefSeq-RS_2025_12	100407189	RPS6KA6	protein_coding	
+GCF_051225735.1__RefSeq-RS_2026_10	100337824	MRPL1	protein_coding	mito_ribosomal
+GCF_051225735.1__RefSeq-RS_2026_10	100339087	MRPS16	protein_coding	mito_ribosomal
+GCF_051225735.1__RefSeq-RS_2026_10	100352127	LOC100352127	protein_coding	hemoglobin
+GCF_051225735.1__RefSeq-RS_2026_10	103348569	RPS15A	protein_coding	ribosomal
+GCF_051225735.1__RefSeq-RS_2026_10	108176819	LOC108176819	protein_coding	ribosomal
+GCF_051225735.1__RefSeq-RS_2026_10	138846967	LOC138846967	protein_coding	hemoglobin
+GCF_051225735.1__RefSeq-RS_2026_10	64985240	KEF51_t10	tRNA	mito
+GCF_051225735.1__RefSeq-RS_2026_10	808225	ND4	protein_coding	mito
+GCF_051225735.1__RefSeq-RS_2026_10	808226	ND1	protein_coding	mito
+GCF_051225735.1__RefSeq-RS_2026_10	100338014	RPS6KA3	protein_coding	
+GCF_051225735.1__RefSeq-RS_2026_10	100338746	HBS1L	protein_coding	
+GCF_051225735.1__RefSeq-RS_2026_10	100340403	LOC100340403	protein_coding	
+GCF_051225735.1__RefSeq-RS_2026_10	100349186	RPS6KA6	protein_coding	
+GCF_051225735.1__RefSeq-RS_2026_10	100353503	TLR10	protein_coding	
+GCF_051225735.1__RefSeq-RS_2026_10	138846352	LOC138846352	protein_coding	
 GCF_052040795.2__RefSeq-RS_2026_08	100034614	mrpl54	protein_coding	mito_ribosomal
 GCF_052040795.2__RefSeq-RS_2026_08	140517	trnH	tRNA	mito
 GCF_052040795.2__RefSeq-RS_2026_08	140531	ND1	protein_coding	mito
@@ -399,6 +1009,30 @@ GCF_052040795.2__RefSeq-RS_2026_08	327179	top1b	protein_coding
 GCF_052040795.2__RefSeq-RS_2026_08	406349	rps6kb1b	protein_coding	
 GCF_052040795.2__RefSeq-RS_2026_08	777728	rps6ka1	protein_coding	
 GCF_052040795.2__RefSeq-RS_2026_08	797351	krt5	protein_coding	
+GCF_053564925.1__RefSeq-RS_2026_01	100049366	faua	protein_coding	ribosomal
+GCF_053564925.1__RefSeq-RS_2026_01	101164286	rps21	protein_coding	ribosomal
+GCF_053564925.1__RefSeq-RS_2026_01	101170468	hbae4	protein_coding	hemoglobin
+GCF_053564925.1__RefSeq-RS_2026_01	101172432	mrpl22	protein_coding	mito_ribosomal
+GCF_053564925.1__RefSeq-RS_2026_01	101174997	LOC101174997	protein_coding	hemoglobin
+GCF_053564925.1__RefSeq-RS_2026_01	111946956	mrps33	protein_coding	mito_ribosomal
+GCF_053564925.1__RefSeq-RS_2026_01	101164553	stra6	protein_coding	
+GCF_053564925.1__RefSeq-RS_2026_01	101164692	hbs1l	protein_coding	
+GCF_053564925.1__RefSeq-RS_2026_01	101166541	osbpl1a	protein_coding	
+GCF_053564925.1__RefSeq-RS_2026_01	101169648	rps6ka1	protein_coding	
+GCF_053564925.1__RefSeq-RS_2026_01	101172879	rps19bp1	protein_coding	
+GCF_053564925.1__RefSeq-RS_2026_01	105354446	LOC105354446	protein_coding	
+GCF_053883595.1__RefSeq-RS_2026_08	101696428	LOC101696428	protein_coding	hemoglobin
+GCF_053883595.1__RefSeq-RS_2026_08	101700195	Mrpl28	protein_coding	mito_ribosomal
+GCF_053883595.1__RefSeq-RS_2026_08	101702793	Rpl10	protein_coding	ribosomal
+GCF_053883595.1__RefSeq-RS_2026_08	101704937	LOC101704937	protein_coding	hemoglobin
+GCF_053883595.1__RefSeq-RS_2026_08	101711769	Chchd1	protein_coding	mito_ribosomal
+GCF_053883595.1__RefSeq-RS_2026_08	101717299	LOC101717299	protein_coding	ribosomal
+GCF_053883595.1__RefSeq-RS_2026_08	101704832	Polr3gl	protein_coding	
+GCF_053883595.1__RefSeq-RS_2026_08	101711274	Aamp	protein_coding	
+GCF_053883595.1__RefSeq-RS_2026_08	101712979	Rps6ka1	protein_coding	
+GCF_053883595.1__RefSeq-RS_2026_08	101720436	Rps6ka4	protein_coding	
+GCF_053883595.1__RefSeq-RS_2026_08	101726317	Rps6kl1	protein_coding	
+GCF_053883595.1__RefSeq-RS_2026_08	110346975	LOC110346975	protein_coding	
 GCF_054392235.1__RefSeq-RS_2026_06	100156363	MRPL24	protein_coding	mito_ribosomal
 GCF_054392235.1__RefSeq-RS_2026_06	100515788	LOC100515788	protein_coding	hemoglobin
 GCF_054392235.1__RefSeq-RS_2026_06	100519373	LOC100519373	protein_coding	ribosomal
@@ -411,3 +1045,34 @@ GCF_054392235.1__RefSeq-RS_2026_06	100523996	HRH1	protein_coding
 GCF_054392235.1__RefSeq-RS_2026_06	100622032	TRPM2	protein_coding	
 GCF_054392235.1__RefSeq-RS_2026_06	110261138	LOC110261138	protein_coding	
 GCF_054392235.1__RefSeq-RS_2026_06	397564	HBEGF	protein_coding	
+GCF_902167145.1__RefSeq-RS_2025_02	100272242	LOC100272242	protein_coding	mito_ribosomal
+GCF_902167145.1__RefSeq-RS_2025_02	100280993	LOC100280993	protein_coding	ribosomal
+GCF_902167145.1__RefSeq-RS_2025_02	100281952	LOC100281952	protein_coding	ribosomal
+GCF_902167145.1__RefSeq-RS_2025_02	100283328	LOC100283328	protein_coding	mito_ribosomal
+GCF_902167145.1__RefSeq-RS_2025_02	4055836	orf102-b	protein_coding	mito
+GCF_902167145.1__RefSeq-RS_2025_02	4055931	trnI-a2	tRNA	mito
+GCF_902167145.1__RefSeq-RS_2025_02	4055971	orfX	protein_coding	mito
+GCF_902167145.1__RefSeq-RS_2025_02	4055981	orf137-b	pseudogene	mito
+GCF_902167145.1__RefSeq-RS_2025_02	100216744	LOC100216744	protein_coding	
+GCF_902167145.1__RefSeq-RS_2025_02	103640646	LOC103640646	protein_coding	
+GCF_902167145.1__RefSeq-RS_2025_02	103644198	LOC103644198	protein_coding	
+GCF_902167145.1__RefSeq-RS_2025_02	845213	rpl14	protein_coding	
+GCF_902167145.1__RefSeq-RS_2025_02	845218	rpl22	protein_coding	
+GCF_902167145.1__RefSeq-RS_2025_02	845233	rps18	protein_coding	
+GCF_932526225.1__RefSeq-101	5509015	LOC5509015	protein_coding	ribosomal
+GCF_932526225.1__RefSeq-101	5509906	LOC5509906	protein_coding	mito_ribosomal
+GCF_932526225.1__RefSeq-101	5513136	LOC5513136	protein_coding	ribosomal
+GCF_932526225.1__RefSeq-101	5516036	LOC5516036	protein_coding	mito_ribosomal
+GCF_932526225.1__RefSeq-101	5498957	LOC5498957	protein_coding	
+GCF_932526225.1__RefSeq-101	5511108	LOC5511108	protein_coding	
+GCF_932526225.1__RefSeq-101	5521360	LOC5521360	protein_coding	
+GCF_943734735.2__RefSeq-RS_2023_12	1272436	LOC1272436	protein_coding	mito_ribosomal
+GCF_943734735.2__RefSeq-RS_2023_12	1273043	LOC1273043	protein_coding	ribosomal
+GCF_943734735.2__RefSeq-RS_2023_12	1280997	LOC1280997	protein_coding	mito_ribosomal
+GCF_943734735.2__RefSeq-RS_2023_12	1281216	LOC1281216	protein_coding	ribosomal
+GCF_943734735.2__RefSeq-RS_2023_12	85940915	ND2	protein_coding	mito
+GCF_943734735.2__RefSeq-RS_2023_12	85940920	SBT44_mgt09	tRNA	mito
+GCF_943734735.2__RefSeq-RS_2023_12	85940928	ND5	protein_coding	mito
+GCF_943734735.2__RefSeq-RS_2023_12	1270795	LOC1270795	protein_coding	
+GCF_943734735.2__RefSeq-RS_2023_12	1276042	LOC1276042	protein_coding	
+GCF_943734735.2__RefSeq-RS_2023_12	1278168	LOC1278168	protein_coding	
