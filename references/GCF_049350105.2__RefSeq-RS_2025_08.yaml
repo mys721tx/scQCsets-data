@@ -1,0 +1,32 @@
+organism: Macaca mulatta
+taxid: 9544
+assembly:
+  accession: GCF_049350105.2
+  name: T2T-MMU8v2.0
+  aliases: [GCA_049350105.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM111681.1. The RefSeq annotation leaves it out. It has no mito list.
+  - The ribosomal list has 188 genes. 79 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9544/GCF_049350105.2-RS_2025_08/GCF_049350105.2_T2T-MMU8v2.0_genomic.gff.gz
+    md5: e8bee3813ba62450dcb5b948af200550
+    sha256: bf13e27aa9c3086e8434f018ed3d30711c1e05aae0a7854e039c5a9fa384f325
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9544/GCF_049350105.2-RS_2025_08/GCF_049350105.2_T2T-MMU8v2.0_assembly_report.txt
+    md5: 033c4b3691875aca039f216d6c255ead
+    sha256: dd6bbe1ee5aca72b6f269c582b3e562867ba4dccd5425dce296bbb636740508a
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9544/GCF_049350105.2-RS_2025_08/GCF_049350105.2_T2T-MMU8v2.0_protein.faa.gz
+    md5: 63b3b4073ba746fd68df2b4336a01da5
+    sha256: fd395636f839272aa9ec5fdd3177c125426986c6af5f650b32c9302c4379fa1c
+    retrieved: "2026-11-29"
