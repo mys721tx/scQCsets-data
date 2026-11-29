@@ -6,8 +6,8 @@
 
 A snapshot lists the members of one category. Each category of
 references.yaml that has HGNC groups gets one snapshot from each source.
-Run the steps in this order: hgnc, mgi, zfin, flybase, wormbase, sgd,
-build.py, blast, and build.py again.
+Run the steps in this order: hgnc, mgi, the Alliance sources, build.py,
+blast, and build.py again.
 
 sources:
   hgnc   Writes hgnc/CATEGORY.tsv from the HGNC REST API. It holds every
@@ -17,17 +17,14 @@ sources:
          member contributes the MGI IDs in its mgd_id field. One mouse
          gene can come from several human genes. Each pair gets its own
          row.
-  zfin   Writes zfin/CATEGORY.tsv from the Alliance orthology file in
-         raw/. It reads hgnc/. Every pair of a human member with a
-         zebrafish gene is kept. The last four columns are the Alliance
+  rgd, zfin, flybase, wormbase, and sgd
+         These are the Alliance sources. Each writes SOURCE/CATEGORY.tsv
+         from the Alliance orthology file in raw/. It reads hgnc/. It
+         takes the species and categories of the reference whose
+         members are SOURCE. Every pair of a human member with a gene of
+         that species is kept. The last four columns are the Alliance
          support counts and best-score flags. The flags are read from
-         the human side. It skips the categories that no zfin
-         reference uses.
-  flybase
-         Writes flybase/CATEGORY.tsv the same way for fly genes.
-  wormbase
-         Writes wormbase/CATEGORY.tsv the same way for worm genes.
-  sgd    Writes sgd/CATEGORY.tsv the same way for yeast genes.
+         the human side.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
          are blast. It reads the human lists in bundles/. Build those
          first.
@@ -80,6 +77,7 @@ READTHROUGH = re.compile(r"description=[^;]* readthrough(;|$)")
 PROTEIN_ID = re.compile(r"protein_id=[^;]+")
 EVALUE = "1e-5"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
+ALLIANCE = ["rgd", "zfin", "flybase", "wormbase", "sgd"]
 
 
 def number(identifier: str) -> int:
@@ -340,10 +338,10 @@ def main() -> None:
     cli = parser(__doc__)
     cli.add_argument(
         "source",
-        choices=["hgnc", "mgi", "zfin", "flybase", "wormbase", "sgd", "blast"],
+        choices=["hgnc", "mgi", *ALLIANCE, "blast"],
         metavar="SOURCE",
-        help="One of hgnc, mgi, zfin, flybase, wormbase, sgd, or blast. Each "
-        "is described below.",
+        help="One of hgnc, mgi, an Alliance source, or blast. Each is described "
+        "below.",
     )
     args = cli.parse_args()
     manifest = load_manifest()
@@ -356,7 +354,7 @@ def main() -> None:
     if args.source == "blast":
         refresh_blast(manifest, list(groups))
         return
-    if args.source not in ("hgnc", "mgi"):
+    if args.source in ALLIANCE:
         used = {
             category
             for ref in manifest["references"].values()

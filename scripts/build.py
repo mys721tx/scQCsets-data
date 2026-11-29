@@ -10,12 +10,12 @@ columns gene_id, Name, and biotype.
 
 A mito list holds every gene on the sequence the bundle names as mito.
 The other lists take their members from a snapshot. The bundle names
-the snapshot directory. It is hgnc/, mgi/, zfin/, flybase/,
-wormbase/, sgd/, or blast/BUNDLE/. Run members.py to refresh them.
+the snapshot directory. It is hgnc/, mgi/, the directory of an
+Alliance source, or blast/BUNDLE/. Run members.py to refresh them.
 
-The other snapshots hold HGNC, MGI, ZFIN, FlyBase, WormBase, or SGD
-IDs. RefSeq gives those IDs in Dbxref. A RefSeq gene without one takes
-it from the other lines of its GeneID. Ensembl gives them in
+The other snapshots hold HGNC, MGI, RGD, ZFIN, FlyBase, WormBase, or
+SGD IDs. RefSeq gives those IDs in Dbxref. A RefSeq gene without one
+takes it from the other lines of its GeneID. Ensembl gives them in
 description. Ensembl fly and worm genes carry the FlyBase or WormBase ID
 as gene_id. Only genes on chromosomes and their scaffolds count. Genes
 on alternate loci and patches do not. A blast snapshot holds gene IDs of
@@ -88,6 +88,8 @@ def primary_seqids(report: Path) -> set[str]:
             field = line.rstrip("\n").split("\t")
             if len(field) > 6 and field[1] not in SKIPPED_ROLES:
                 names.update((field[0], field[4], field[6]))
+            if len(field) > 6 and field[1] == "assembled-molecule":
+                names.add(field[2])
     return names
 
 
@@ -101,6 +103,8 @@ def xref_pattern(path: Path) -> re.Pattern:
         return re.compile(r"FBgn[0-9]+")
     if column == "wb_id":
         return re.compile(r"WBGene[0-9]+")
+    if column == "rgd_id":
+        return re.compile(r"(?<=RGD:)[0-9]+|(?<=RGD Symbol%3BAcc:)[0-9]+")
     if column == "sgd_id":
         return re.compile(r"(?<=:)S[0-9]{9}")
     return re.compile(column.split("_")[0].upper() + r":[0-9]+")

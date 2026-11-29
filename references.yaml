@@ -687,3 +687,57 @@ references:
         sha256: 6534526baea6bdaae69c1a2ec1339d9f15d4ba0fe65ad58e8579cad3d0af2a0c
         md5: dc747ca264896255e63aa1f05d56dcee
         retrieved: '2026-11-29'
+  GCF_036323735.1__RefSeq-RS_2026_08:
+    organism: Rattus norvegicus
+    taxid: 10116
+    assembly:
+      accession: GCF_036323735.1
+      name: GRCr8
+      aliases: [GCA_036323735.1, rn8]
+    annotation:
+      source: RefSeq
+      release: RS_2026_08
+    mito: null
+    members: rgd
+    categories: [hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - The GenBank assembly includes the mitochondrial genome CM070413.1. The RefSeq annotation leaves it out. It has no mito list.
+      - Alliance links human ribosomal proteins to many rat retrocopies. RefSeq calls most of them pseudogenes. Ensembl calls them protein coding. All are kept.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_genomic.gff.gz
+        sha256: fbb27c7cf14deae80d24959449d4b1c6f58f0ac3dd188f3e00da21081b259901
+        md5: 06f108ab9641f498f9734642166d926e
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_assembly_report.txt
+        sha256: 20a1ff05e11bb5a1bbe8df674ccad3c2d79de627bd08b529c192bb7c2e6ba48a
+        md5: 8248d32bc30fe1ca1d80b55087fffff0
+        retrieved: '2026-11-29'
+  GCA_036323735.1__Ensembl-116:
+    organism: Rattus norvegicus
+    taxid: 10116
+    assembly:
+      accession: GCA_036323735.1
+      name: GRCr8
+      aliases: [GCF_036323735.1, rn8]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: MT
+    members: rgd
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - Alliance links human ribosomal proteins to many rat retrocopies. RefSeq calls most of them pseudogenes. Ensembl calls them protein coding. All are kept.
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/rattus_norvegicus/Rattus_norvegicus.GRCr8.116.gff3.gz
+        sum: 37281 23191
+        sha256: f7c0e56bf905c3572ba7894309cab4b974f6ba12675f6793bd6892792c99e1e4
+        md5: 08e36ff6e51cc73c840ff630bdaf302f
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_assembly_report.txt
+        sha256: 20a1ff05e11bb5a1bbe8df674ccad3c2d79de627bd08b529c192bb7c2e6ba48a
+        md5: 8248d32bc30fe1ca1d80b55087fffff0
+        retrieved: '2026-11-29'
