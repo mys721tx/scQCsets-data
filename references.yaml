@@ -104,6 +104,34 @@ track:
   - 3702  # Arabidopsis thaliana
   - 7719  # Ciona intestinalis
   - 1774208  # Ciona robusta
+  - 9544  # Macaca mulatta
+  - 9541  # Macaca fascicularis
+  - 9483  # Callithrix jacchus
+  - 9598  # Pan troglodytes
+  - 30608  # Microcebus murinus
+  - 9913  # Bos taurus
+  - 9940  # Ovis aries
+  - 9031  # Gallus gallus
+  - 9615  # Canis lupus familiaris
+  - 9685  # Felis catus
+  - 9796  # Equus caballus
+  - 9986  # Oryctolagus cuniculus
+  - 8090  # Oryzias latipes
+  - 10036  # Mesocricetus auratus
+  - 10181  # Heterocephalus glaber
+  - 45351  # Nematostella vectensis
+  - 6087  # Hydra vulgaris
+  - 7668  # Strongylocentrotus purpuratus
+  - 7739  # Branchiostoma floridae
+  - 4896  # Schizosaccharomyces pombe
+  - 7460  # Apis mellifera
+  - 7165  # Anopheles gambiae
+  - 7159  # Aedes aegypti
+  - 7091  # Bombyx mori
+  - 4530  # Oryza sativa
+  - 4577  # Zea mays
+  - 4081  # Solanum lycopersicum
+  - 5833  # Plasmodium falciparum
 # Release labels of RefSeq annotations whose names make poor labels.
 release_labels:
   Annotation submitted by TAIR and Araport: Araport11

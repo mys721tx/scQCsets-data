@@ -59,7 +59,7 @@ ENSEMBL_GENOMES = (
 VERTEBRATA = 7742
 CATEGORIES = ("mito", "hemoglobin", "ribosomal", "mito_ribosomal")
 MITO = re.compile(r"^(MT|Mt|MtDNA|Mito|chrM|M|mitochondrion(_genome)?)$", re.I)
-PLASTID = re.compile(r"^(Pt|Pltd|chloroplast|plastid)$", re.I)
+PLASTID = re.compile(r"^(Pt|Pltd|API|chloroplast|plastid|apicoplast)$", re.I)
 SEQUENCE_FILE = re.compile(r"\.(?:chromosome|primary_assembly)\.([^.]+)\.gff3\.gz$")
 
 
@@ -288,7 +288,7 @@ def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
             )
     else:
         notes.append("The assembly has no mitochondrial sequence. It has no mito list.")
-    row = organelle(rows, ("Chloroplast", "Plastid"))
+    row = organelle(rows, ("Chloroplast", "Plastid", "Apicoplast"))
     plastid = row[6] if row and row[6] != "na" else None
 
     taxid = report["organism"]["tax_id"]
