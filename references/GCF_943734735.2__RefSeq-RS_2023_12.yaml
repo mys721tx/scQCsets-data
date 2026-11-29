@@ -1,0 +1,22 @@
+organism: Anopheles gambiae
+taxid: 7165
+assembly:
+  accession: GCF_943734735.2
+  name: idAnoGambNW_F1_1
+  aliases: [GCA_943734735.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: NC_083487.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7165/GCF_943734735.2-RS_2023_12/GCF_943734735.2_idAnoGambNW_F1_1_genomic.gff.gz
+    md5: 59b24edc093b8a100cadc484f62a613d
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7165/GCF_943734735.2-RS_2023_12/GCF_943734735.2_idAnoGambNW_F1_1_assembly_report.txt
+    md5: 5cbb9df61587fb7c222dae5164f13bfd
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7165/GCF_943734735.2-RS_2023_12/GCF_943734735.2_idAnoGambNW_F1_1_protein.faa.gz
+    md5: 6bd853b11ef84818012d2d0816f1dcd7
