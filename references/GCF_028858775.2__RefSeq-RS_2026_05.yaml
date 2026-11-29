@@ -1,0 +1,26 @@
+organism: Pan troglodytes
+taxid: 9598
+assembly:
+  accession: GCF_028858775.2
+  name: NHGRI_mPanTro3-v2.1_pri
+  aliases: [GCA_028858775.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM054459.2. The RefSeq annotation leaves it out. It has no mito list.
+  - The ribosomal list has 367 genes. 81 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9598/GCF_028858775.2-RS_2026_05/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.gff.gz
+    md5: 7befd090db7fb1ecd7209f58dedee68b
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9598/GCF_028858775.2-RS_2026_05/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_assembly_report.txt
+    md5: 63795cf1c53822402bc2e39efcf3fb13
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9598/GCF_028858775.2-RS_2026_05/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_protein.faa.gz
+    md5: 75c551f7cbb98328220cfc2472535247
