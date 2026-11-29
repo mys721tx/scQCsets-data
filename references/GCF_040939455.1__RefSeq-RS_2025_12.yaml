@@ -1,0 +1,32 @@
+organism: Microcebus murinus
+taxid: 30608
+assembly:
+  accession: GCF_040939455.1
+  name: M.murinus_Inina_mat1.0
+  aliases: [GCA_040939455.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM116337.1. The RefSeq annotation leaves it out. It has no mito list.
+  - The ribosomal list has 286 genes. 77 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30608/GCF_040939455.1-RS_2025_12/GCF_040939455.1_M.murinus_Inina_mat1.0_genomic.gff.gz
+    md5: a55daacb2b888911e5363bd57dd4a267
+    sha256: 741bfa826eacd5527f63851b1eb78ceff94b0a767bd5ef229cd200ef7282f702
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30608/GCF_040939455.1-RS_2025_12/GCF_040939455.1_M.murinus_Inina_mat1.0_assembly_report.txt
+    md5: b5f09459453ae9b332ba466eb933036a
+    sha256: 142718895eae9d6d56e22474e15f97cc6325d3e2480ced332b5ae6575a9386f5
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30608/GCF_040939455.1-RS_2025_12/GCF_040939455.1_M.murinus_Inina_mat1.0_protein.faa.gz
+    md5: 8cf4fbf6ebac37a0a7a819c4d0ee6b82
+    sha256: f7495a0ff5a2700f28a253e3eb91685ce7a5943c6be34d59b8a82db406ed1119
+    retrieved: "2026-11-29"
