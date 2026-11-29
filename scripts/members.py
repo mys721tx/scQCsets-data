@@ -37,6 +37,14 @@ and its best hit T are in-paralogs. That holds when M scores higher
 against T than the gene does. M and T then duplicated after human and
 the other species split. The gene is co-orthologous to both.
 
+A bundle with a plastid sequence drops plastid proteins. A gene on the
+plastid sequence is dropped. A gene on the mito sequence is kept. A
+nuclear gene is searched against a cyanobacterium and an
+alphaproteobacterium. Plastids come from cyanobacteria. Mitochondria
+come from alphaproteobacteria. The gene is dropped when its best
+cyanobacterial hit scores higher than its best human hit and its best
+alphaproteobacterial hit. The snapshot adds both outgroup bitscores.
+
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.
   THREADS    The number of BLAST threads. The default is 4.
@@ -59,6 +67,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from build import GENE_TYPES, gff3_gene
 from common import (
     ERRORS,
     ROOT,
@@ -174,7 +183,7 @@ def proteome(ref: dict) -> dict[str, str]:
         first = words[0] if words else ""
         if source == "RefSeq":
             return gene_of.get(first, "")
-        if source == "Ensembl":
+        if source.startswith("Ensembl"):
             match = re.search(r"gene:[^ ]+", header)
             return re.sub(r"\.[0-9]+$", "", match.group()[5:]) if match else ""
         return re.sub(r"\.v[0-9].*$", "", first, count=1)
@@ -311,26 +320,103 @@ BLAST_HEADER = (
 )
 
 
+def fasta(entry: dict) -> dict[str, str]:
+    """Return the proteins of a FASTA file by the first word of each header."""
+    proteins: dict[str, str] = {}
+    name, chunks = "", []
+    for line in [*read_lines(entry), ">"]:
+        line = line.rstrip("\n")
+        if line.startswith(">"):
+            if name:
+                proteins[name] = re.sub(r"[*+]", "", "".join(chunks))
+            words = line[1:].split()
+            name, chunks = (words[0] if words else ""), []
+        else:
+            chunks.append(line)
+    return proteins
+
+
+def best_scores(blast: Blast, query: Path, database: Path) -> dict[str, float]:
+    """Return the best bitscore of each query protein."""
+    best: dict[str, float] = {}
+    for hit in blast.search(query, database):
+        best[hit[0]] = max(best.get(hit[0], float("-inf")), float(hit[5]))
+    return best
+
+
+def organelle_genes(ref: dict) -> dict[str, str]:
+    """Return the genes on the mito and plastid sequences of a GFF3."""
+    organelles = {ref.get("mito"), ref["plastid"]} - {None}
+    genes = {}
+    for line in read_lines(ref["files"]["annotation"]):
+        field = line.rstrip("\n").split("\t")
+        if len(field) > 8 and field[0] in organelles and field[2] in GENE_TYPES:
+            genes[gff3_gene(field[8], True)[0]] = field[0]
+    return genes
+
+
+def drop_plastid(
+    blast: Blast,
+    rows: list[tuple],
+    ref: dict,
+    target: dict[str, str],
+    outgroups: list[Path],
+) -> list[tuple]:
+    """Drop plastid genes by location, or by their best outgroup hit."""
+    located = organelle_genes(ref)
+    query = blast.fasta("kept", target, {row[0] for row in rows})
+    cyano, alpha = (best_scores(blast, query, db) for db in outgroups)
+    kept = []
+    for row in rows:
+        gene, human_bits = row[0], float(row[8])
+        cyano_bits = cyano.get(gene, float("-inf"))
+        alpha_bits = alpha.get(gene, float("-inf"))
+        seqid = located.get(gene)
+        if seqid == ref["plastid"]:
+            continue
+        if seqid is None and cyano_bits > max(human_bits, alpha_bits):
+            continue
+        scores = tuple(
+            score(bits) if bits > float("-inf") else ""
+            for bits in (cyano_bits, alpha_bits)
+        )
+        kept.append(row + scores)
+    return kept
+
+
+OUTGROUP_HEADER = ("cyanobacterium_bitscore", "alphaproteobacterium_bitscore")
+
+
 def refresh_blast(manifest: dict, categories: list[str]) -> None:
     references = manifest["references"]
     human_bundle = manifest["blast"]["human"]
     human = proteome(references[human_bundle])
+    resources = manifest["resources"]
     with tempfile.TemporaryDirectory(dir=os.environ.get("TMPDIR")) as scratch:
         blast = Blast(Path(scratch))
         human_db = blast.database("human", human)
+        outgroups = []
         for bundle, ref in references.items():
             if ref["members"] != "blast":
                 continue
             target = proteome(ref)
             target_db = blast.database("target", target)
+            if ref.get("plastid") and not outgroups:
+                for name in ("cyanobacterium", "alphaproteobacterium"):
+                    proteins = fasta(resources[manifest["blast"][name]])
+                    outgroups.append(blast.database(name, proteins))
             for category in ref["categories"]:
                 if category not in categories:
                     continue
                 path = ROOT / "bundles" / human_bundle / f"{category}.tsv"
                 members = {row[0]: row[1] for row in read_tsv(path)}
                 rows = reciprocal(blast, members, human, human_db, target, target_db)
+                header = BLAST_HEADER
+                if ref.get("plastid"):
+                    rows = drop_plastid(blast, rows, ref, target, outgroups)
+                    header += OUTGROUP_HEADER
                 out = ROOT / "blast" / bundle / f"{category}.tsv"
-                write_tsv(out, BLAST_HEADER, rows)
+                write_tsv(out, header, rows)
                 print(out)
 
 
