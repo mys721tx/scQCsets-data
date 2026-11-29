@@ -21,10 +21,10 @@ repository root:
 1. `uv run scripts/download.py` fetches the files into `raw/` and checks
    them.
 2. `uv run scripts/members.py hgnc` and `uv run scripts/members.py mgi`
-   refresh the HGNC and MGI snapshots. `uv run scripts/members.py zfin`,
-   `uv run scripts/members.py flybase`, and
-   `uv run scripts/members.py wormbase` project them onto zebrafish,
-   fly, and worm with Alliance orthology.
+   refresh the HGNC and MGI snapshots. The sources zfin, flybase,
+   wormbase, and sgd project them onto zebrafish, fly, worm, and yeast
+   with Alliance orthology. Run `uv run scripts/members.py SOURCE` for
+   each.
 3. `uv run scripts/build.py` writes the lists into `bundles/`.
 4. `uv run scripts/members.py blast` finds members for species that
    Alliance does not cover. Run `uv run scripts/build.py` again

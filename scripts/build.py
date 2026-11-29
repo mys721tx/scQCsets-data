@@ -11,13 +11,15 @@ columns gene_id, Name, and biotype.
 A mito list holds every gene on the sequence the bundle names as mito.
 The other lists take their members from a snapshot. The bundle names
 the snapshot directory. It is hgnc/, mgi/, zfin/, flybase/,
-wormbase/, or blast/BUNDLE/. Run members.py to refresh them.
+wormbase/, sgd/, or blast/BUNDLE/. Run members.py to refresh them.
 
-The other snapshots hold HGNC, MGI, ZFIN, FlyBase, or WormBase IDs.
-RefSeq gives those IDs in Dbxref. Ensembl gives them in description.
-Ensembl fly and worm genes carry the FlyBase or WormBase ID as gene_id. Only
-genes on chromosomes and their scaffolds count. Genes on alternate loci
-and patches do not. A blast snapshot holds gene IDs of the bundle itself.
+The other snapshots hold HGNC, MGI, ZFIN, FlyBase, WormBase, or SGD
+IDs. RefSeq gives those IDs in Dbxref. A RefSeq gene without one takes
+it from the other lines of its GeneID. Ensembl gives them in
+description. Ensembl fly and worm genes carry the FlyBase or WormBase ID
+as gene_id. Only genes on chromosomes and their scaffolds count. Genes
+on alternate loci and patches do not. A blast snapshot holds gene IDs of
+the bundle itself.
 
 The gene_id column takes Ensembl's gene_id or RefSeq's GeneID. Without
 either it takes the GFF3 ID with any "source:" prefix removed. The
@@ -99,6 +101,8 @@ def xref_pattern(path: Path) -> re.Pattern:
         return re.compile(r"FBgn[0-9]+")
     if column == "wb_id":
         return re.compile(r"WBGene[0-9]+")
+    if column == "sgd_id":
+        return re.compile(r"(?<=:)S[0-9]{9}")
     return re.compile(column.split("_")[0].upper() + r":[0-9]+")
 
 
@@ -110,7 +114,8 @@ def build(bundle: str, ref: dict, out: Path) -> None:
     if "mito" in categories and not mito:
         raise SystemExit(f"{bundle} has no mito sequence")
 
-    xref: dict[str, tuple[re.Pattern, set[str]]] = {}
+    pattern = None
+    xref: dict[str, set[str]] = {}
     ids: dict[str, set[str]] = {}
     for category in categories:
         if category == "mito":
@@ -120,7 +125,8 @@ def build(bundle: str, ref: dict, out: Path) -> None:
             ids[category] = {row[0] for row in read_tsv(path)}
         else:
             path = ROOT / members / f"{category}.tsv"
-            xref[category] = (xref_pattern(path), {row[0] for row in read_tsv(path)})
+            pattern = xref_pattern(path)
+            xref[category] = {row[0] for row in read_tsv(path)}
     primary = primary_seqids(local_path(files["assembly_report"])) if xref else set()
 
     def wants(category: str, gene_id: str, seqid: str) -> bool:
@@ -129,6 +135,9 @@ def build(bundle: str, ref: dict, out: Path) -> None:
         return gene_id in ids[category]
 
     rows: dict[str, list[tuple]] = {category: [] for category in categories}
+    # Primary genes of xref categories wait for the IDs on other lines.
+    pending: list[str] = []
+    linked: dict[str, str] = {}
     gtf: dict[str, dict[str, list]] = {category: {} for category in categories}
     for line in read_lines(files["annotation"]):
         field = line.rstrip("\n").split("\t")
@@ -147,17 +156,31 @@ def build(bundle: str, ref: dict, out: Path) -> None:
                     gene[2] = match.group(1)
             continue
         if kind not in GENE_TYPES:
+            if pattern and (gene_id := GENE_ID.search(attributes)):
+                if match := pattern.search(attributes):
+                    linked.setdefault(gene_id.group(), match.group())
             continue
+        if xref and seqid in primary:
+            pending.append(attributes)
         gene = None
         for category in categories:
             if category in xref:
-                pattern, wanted = xref[category]
-                match = pattern.search(attributes)
-                if seqid in primary and match and match.group() in wanted:
-                    rows[category].append(gff3_gene(attributes, False))
                 continue
             gene = gene or gff3_gene(attributes, True)
             if wants(category, gene[0], seqid):
+                rows[category].append(gene)
+
+    for attributes in pending:
+        if match := pattern.search(attributes):
+            xref_id = match.group()
+        elif gene_id := GENE_ID.search(attributes):
+            xref_id = linked.get(gene_id.group())
+        else:
+            continue
+        gene = None
+        for category, wanted in xref.items():
+            if xref_id in wanted:
+                gene = gene or gff3_gene(attributes, False)
                 rows[category].append(gene)
 
     for category in categories:

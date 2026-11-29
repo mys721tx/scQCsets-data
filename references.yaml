@@ -631,3 +631,59 @@ references:
         sha256: bdbf9fd4cb2961859b1fe6fdaa0349f62e93fa8d13dbcd4f044409e35c7e3dbe
         md5: 61a31ab29fc962d665351854afd35290
         retrieved: '2026-11-29'
+  GCF_000146045.2__RefSeq-SGD_R64-5-1:
+    organism: Saccharomyces cerevisiae S288C
+    taxid: 559292
+    assembly:
+      accession: GCF_000146045.2
+      name: R64
+      aliases: [GCA_000146045.2, R64-1-1, sacCer3]
+    annotation:
+      source: RefSeq
+      release: SGD_R64-5-1
+    mito: NC_001224.1
+    members: sgd
+    categories: [mito, ribosomal, mito_ribosomal]
+    notes:
+      - RefSeq takes this annotation from SGD release R64-5-1. NCBI serves it from the latest assembly directory. A new SGD release replaces the files there.
+      - The mito list has 46 genes. RefSeq leaves out the nine mitochondrial ORFs SGD calls dubious.
+      - The mito_ribosomal list has 47 genes. The yeast mitoribosome has about 80 proteins. Many have no human ortholog in Alliance.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz
+        sha256: bbcb56dec2d2a00101fb85be4752fbda9895e27023e0c5e08340fc30d0ad5510
+        md5: 1fddbd976c4ce61e8a36a3908d46c25d
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_assembly_report.txt
+        sha256: 6534526baea6bdaae69c1a2ec1339d9f15d4ba0fe65ad58e8579cad3d0af2a0c
+        md5: dc747ca264896255e63aa1f05d56dcee
+        retrieved: '2026-11-29'
+  GCA_000146045.2__Ensembl-116:
+    organism: Saccharomyces cerevisiae S288C
+    taxid: 559292
+    assembly:
+      accession: GCA_000146045.2
+      name: R64-1-1
+      aliases: [GCF_000146045.2, R64, sacCer3]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: Mito
+    members: sgd
+    categories: [mito, ribosomal, mito_ribosomal]
+    notes:
+      - The mito list has 55 genes. It includes nine mitochondrial ORFs SGD calls dubious. Ensembl gives them no Name.
+      - The mito_ribosomal list has 47 genes. The yeast mitoribosome has about 80 proteins. Many have no human ortholog in Alliance.
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/saccharomyces_cerevisiae/Saccharomyces_cerevisiae.R64-1-1.63.gff3.gz
+        sum: 06192 1066
+        sha256: 717194a9522ae6d4ad97fc499f1ee56120f03877ef23ac8ee153fc51d5d5fbe5
+        md5: 17ed999c1853e03562f89bbcaefa80b6
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_assembly_report.txt
+        sha256: 6534526baea6bdaae69c1a2ec1339d9f15d4ba0fe65ad58e8579cad3d0af2a0c
+        md5: dc747ca264896255e63aa1f05d56dcee
+        retrieved: '2026-11-29'
