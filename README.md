@@ -9,10 +9,12 @@ control. Its releases distribute the lists to
 
 ## Building
 
-`references.yaml` lists every reference genome. Each entry gives the
-assembly and its aliases, the annotation, and the mitochondrial
-sequence. It also gives the source of the members, the categories, and
-any caveats. Each file it needs has a URL and checksums.
+`references.yaml` defines the categories, the sources of members, and
+the shared files. Each reference genome has a file in `references/`
+named after its bundle ID. It gives the assembly and its aliases, the
+annotation, and the mitochondrial sequence. It also gives the source of
+the members, the categories, and any caveats. Each file it needs has a
+URL and checksums.
 
 The scripts run with [uv](https://docs.astral.sh/uv/). uv installs
 their Python dependencies. The BLAST step also needs BLAST+. Set
@@ -35,7 +37,8 @@ repository root:
 
 Releases follow semantic versioning. A major version changes the file
 layout or the list columns. A minor version adds or rebuilds lists. A
-patch version fixes notes or metadata.
+patch version fixes notes or metadata. Before version 1.0, a minor
+version can also change the layout.
 
 Pushing a tag such as `v0.1.0` runs `.github/workflows/release.yml`. It
 attaches `scQCsets-data-<tag>.tar.gz` and its sha256 to a GitHub

@@ -1,0 +1,25 @@
+organism: Danio rerio
+taxid: 7955
+assembly:
+  accession: GCF_052040795.2
+  name: GRCz13ab
+  aliases: [GCA_052040795.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_002333.2
+members: zfin
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Zebrafish red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_052040795.2-RS_2026_08/GCF_052040795.2_GRCz13ab_genomic.gff.gz
+    md5: 69a3cf090b0dd888eedc8ca121d88917
+    sha256: 763dda46efd9a65c05af78005df43cbb0a30e6abf6af03b61fdb5cb432cc9376
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_052040795.2-RS_2026_08/GCF_052040795.2_GRCz13ab_assembly_report.txt
+    md5: 399160fad64aca4d6ec435d2846e272b
+    sha256: 4c29fe88d55ac26c64cc6b0c7e6a75f636ed95547b87a115e1a9820709d10ff0
+    retrieved: "2026-11-29"

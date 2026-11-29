@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["ruamel.yaml>=0.18"]
 # ///
-"""Download the files of references.yaml into raw/ and check them.
+"""Download the files of the manifest into raw/ and check them.
 
 A file in raw/ is kept when its sha256 matches the manifest. Any other
 file is downloaded. A transfer can stop before the length the server
@@ -87,7 +87,7 @@ def main() -> None:
         "bundles",
         nargs="*",
         metavar="BUNDLE",
-        help="A bundle ID from references.yaml. Without one, every file is "
+        help="A bundle ID from references/. Without one, every file is "
         "fetched. That includes the resources.",
     )
     args = cli.parse_args()

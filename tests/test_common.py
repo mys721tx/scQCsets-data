@@ -30,19 +30,23 @@ def test_tsv_round_trip(tmp_path):
 
 
 def test_manifest_round_trip_keeps_layout(root):
-    text = (
-        "# comment\n"
-        "references:\n"
-        "  X:\n"
-        "    mito: null\n"
-        "    categories: [mito, ribosomal]\n"
-        "    notes:\n"
-        "      - One note.\n"
-        '    retrieved: "2026-11-29"\n'
+    shared = "# comment\ncategories:\n  mito:\n    location: mitochondrion\n"
+    reference = (
+        "mito: null\n"
+        "categories: [mito, ribosomal]\n"
+        "notes:\n"
+        "  - One note.\n"
+        'retrieved: "2026-11-29"\n'
     )
-    (root / "references.yaml").write_text(text)
-    common.save_manifest(common.load_manifest())
-    assert (root / "references.yaml").read_text() == text
+    (root / "references.yaml").write_text(shared)
+    (root / "references").mkdir()
+    (root / "references" / "GCF_1.1__RefSeq-1.yaml").write_text(reference)
+    manifest = common.load_manifest()
+    assert list(manifest["references"]) == ["GCF_1.1__RefSeq-1"]
+    common.save_manifest(manifest)
+    assert (root / "references.yaml").read_text() == shared
+    assert (root / "references" / "GCF_1.1__RefSeq-1.yaml").read_text() == reference
+    assert "references" in manifest
 
 
 def test_parser_splits_docstring():

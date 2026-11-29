@@ -1,0 +1,26 @@
+organism: Xenopus tropicalis
+taxid: 8364
+assembly:
+  accession: GCF_000004195.4
+  name: UCB_Xtro_10.0
+  aliases: [GCA_000004195.4, xenTro10]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_006839.1
+members: xenbase
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq names an ortholog of RPS20 rbm6.
+  - Xenopus red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_genomic.gff.gz
+    sha256: b94be7349cf1c5312a000aaf27131a299dbf4bd0eb0fce9590db9d57b448ab98
+    md5: bc5cdc2b8cb5830b2d5f08e0e62c7141
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_assembly_report.txt
+    sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
+    md5: 0fc55e6cb369979c4e981e51d1f290f2
+    retrieved: "2026-11-29"

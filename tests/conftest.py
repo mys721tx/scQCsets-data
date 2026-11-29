@@ -14,6 +14,7 @@ def root(tmp_path, monkeypatch):
         monkeypatch.setattr(module, "ROOT", tmp_path)
     monkeypatch.setattr(common, "RAW", tmp_path / "raw")
     monkeypatch.setattr(common, "MANIFEST", tmp_path / "references.yaml")
+    monkeypatch.setattr(common, "REFERENCES", tmp_path / "references")
     return tmp_path
 
 

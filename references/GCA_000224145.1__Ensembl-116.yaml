@@ -1,0 +1,31 @@
+organism: Ciona robusta
+taxid: 1774208
+assembly:
+  accession: GCA_000224145.1
+  name: KH
+  aliases: [KH]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl files KH under Ciona intestinalis. The assembly is C. robusta.
+  - MT is the complete C. robusta mitochondrial genome of 14,790 bp. It is not the KH scaffold KhM0.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/ciona_intestinalis/Ciona_intestinalis.KH.116.gff3.gz
+    sum: 55235 4584
+    sha256: 6db39332e10fd7cf95138d4060a14e579f45fd3a8c8027ddb2dc2cf4857aa38b
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/224/145/GCA_000224145.1_KH/GCA_000224145.1_KH_assembly_report.txt
+    md5: 36289f89e9da7b70ef38f126ae197d80
+    sha256: 9614a32c0a2ce30a0c16b35e394b63f92fa5ba4e8e22337c42f131f84e7f85f3
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/ciona_intestinalis/pep/Ciona_intestinalis.KH.pep.all.fa.gz
+    sum: 59763 3828
+    sha256: d1082f57ea1ce87718a7e14bc5c8053d98fab3c73a03c9ae97fc8698b0941e72
+    retrieved: "2026-11-29"

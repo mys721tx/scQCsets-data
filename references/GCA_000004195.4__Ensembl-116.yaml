@@ -1,0 +1,30 @@
+organism: Xenopus tropicalis
+taxid: 8364
+assembly:
+  accession: GCA_000004195.4
+  name: UCB_Xtro_10.0
+  aliases: [GCF_000004195.4, xenTro10]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MT
+members: xenbase
+xref_bridge: GCF_000004195.4__RefSeq-RS_2026_09
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl gives many genes an NCBI GeneID instead of a Xenbase ID. The RefSeq annotation named in xref_bridge maps them to Xenbase.
+  - Some Ensembl genes give neither ID. They are missing from the lists.
+  - Ensembl names the rps9 gene ap2a1. Its description and GeneID are those of rps9.
+  - Xenopus red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/xenopus_tropicalis/Xenopus_tropicalis.UCB_Xtro_10.0.116.gff3.gz
+    sum: 12272 16604
+    sha256: 3ba60e70291d9487f9d6a217183118480d8a577a292dcd4050724b4b699e483d
+    md5: 19d9953223abd4b79de6ec9b1309d757
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_assembly_report.txt
+    sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
+    md5: 0fc55e6cb369979c4e981e51d1f290f2
+    retrieved: "2026-11-29"

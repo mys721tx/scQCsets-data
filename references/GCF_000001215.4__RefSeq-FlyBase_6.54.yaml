@@ -1,0 +1,25 @@
+organism: Drosophila melanogaster
+taxid: 7227
+assembly:
+  accession: GCF_000001215.4
+  name: Release 6 plus ISO1 MT
+  aliases: [GCA_000001215.4, BDGP6, dm6]
+annotation:
+  source: RefSeq
+  release: FlyBase_6.54
+mito: NC_024511.2
+members: flybase
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from FlyBase release 6.54. NCBI serves it from the latest assembly directory. A new FlyBase release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_genomic.gff.gz
+    sha256: 9a372f10f86f4fe4222d070a101716b7565affdd6cb96efae249e8afa3b2c726
+    md5: 1de22f17786c44ae98d7922116967b4e
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_assembly_report.txt
+    sha256: 22bf2cefea3bf4abc56aab340bdfb32f27dcd02b78f57c0762f8f1036e7963e7
+    md5: ecb1db60e27f4f5ce3dd35fa46b4d7c6
+    retrieved: "2026-11-29"

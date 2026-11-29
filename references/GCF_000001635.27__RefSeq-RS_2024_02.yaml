@@ -1,0 +1,23 @@
+organism: Mus musculus
+taxid: 10090
+assembly:
+  accession: GCF_000001635.27
+  name: GRCm39
+  aliases: [GCA_000001635.9, mm39]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: NC_005089.1
+members: mgi
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10090/GCF_000001635.27-RS_2024_02/GCF_000001635.27_GRCm39_genomic.gff.gz
+    md5: f0bc4339da97f2301929d2028bbb35ce
+    sha256: 03c37a43729593acafc4dd5092e075155ba2944fd63d5267e09b917d917b0cf9
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10090/GCF_000001635.27-RS_2024_02/GCF_000001635.27_GRCm39_assembly_report.txt
+    md5: 1fd6ffdf5da458e9d4f4e5b82d482601
+    sha256: e3fb259bf1d1ee3b646c1f697a39c8394a6342d790fca9c1b36a8c873063ae26
+    retrieved: "2026-11-29"

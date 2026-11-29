@@ -1,0 +1,32 @@
+organism: Sus scrofa
+taxid: 9823
+assembly:
+  accession: GCF_054392235.1
+  name: Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0
+  aliases: [GCA_054392235.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM136219.1. The RefSeq annotation leaves it out. It has no mito list.
+  - This is the maternal haplotype of a Yorkshire and Landrace cross.
+  - The annotation calls many ribosomal protein retrocopies protein coding. The ribosomal lists keep them. The blast snapshot gives the identity and score of each gene.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9823/GCF_054392235.1-RS_2026_06/GCF_054392235.1_Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0_genomic.gff.gz
+    sha256: 3ebef0862955a32a1f97bff2916f0ee8d7bcb6762878be3e664b2d5be3aa0530
+    md5: 284c367c2fd949bf53cb644c091091e2
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9823/GCF_054392235.1-RS_2026_06/GCF_054392235.1_Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0_assembly_report.txt
+    sha256: fdde38ab0f724df7f03c6eb4d01a1b02fb5d2c2ecc80c5fcfd2c0f1600e99ca9
+    md5: 58966c921a5ad44b666de7e994178c38
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9823/GCF_054392235.1-RS_2026_06/GCF_054392235.1_Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0_protein.faa.gz
+    sha256: bf72b7920d477e78674d7bd016fe65e53734f5d82c863c708d0382598064939d
+    md5: 6889da7414febc1e45a2c059c97f6bec
+    retrieved: "2026-11-29"

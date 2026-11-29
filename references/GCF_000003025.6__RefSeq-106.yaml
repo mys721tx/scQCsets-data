@@ -1,0 +1,30 @@
+organism: Sus scrofa
+taxid: 9823
+assembly:
+  accession: GCF_000003025.6
+  name: Sscrofa11.1
+  aliases: [GCA_000003025.6, susScr11]
+annotation:
+  source: RefSeq
+  release: "106"
+mito: NC_000845.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/025/GCF_000003025.6_Sscrofa11.1/GCF_000003025.6_Sscrofa11.1_genomic.gff.gz
+    sha256: de0c91fa9ed0286d6f705fcff6aae84fe2deee1fdec4b748a34d1e41c1195e90
+    md5: b010f8d53476725e8a01424a0dd2cecf
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/025/GCF_000003025.6_Sscrofa11.1/GCF_000003025.6_Sscrofa11.1_assembly_report.txt
+    sha256: 69765e5937bb24d426840a7e1ed2692c441214b8f41891a4e8d3ef863fdc0b35
+    md5: ace9de71c34010a05866588880e7baa0
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/025/GCF_000003025.6_Sscrofa11.1/GCF_000003025.6_Sscrofa11.1_protein.faa.gz
+    sha256: aa61570e1b6f9236262dbac8b4059537d545574c54b5ddb1e98f294d9998d73d
+    md5: 3fbd00e2f87b7c6a84d04a6436bc30d6
+    retrieved: "2026-11-29"
+notes:
+  - The annotation calls many ribosomal protein retrocopies protein coding. The ribosomal lists keep them. The blast snapshot gives the identity and score of each gene.

@@ -1,0 +1,27 @@
+organism: Xenopus laevis
+taxid: 8355
+assembly:
+  accession: GCF_017654675.1
+  name: Xenopus_laevis_v10.1
+  aliases: [GCA_017654675.1, xenLae10]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_001573.1
+members: xenbase
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The mito list has the 13 protein-coding genes. The 22 tRNAs and 2 rRNAs of NC_001573.1 have no gene features.
+  - Alliance gives separate Xenbase genes for the L and S homeologs.
+  - Xenopus red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8355/101/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.gff.gz
+    sha256: f6839f2618d3eb7fe18fb0f6f2a983a0137e896c7ad72d9300e0714bd97f7358
+    md5: 898437cb8c6897a8fbb6cd1c53eb4be8
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8355/101/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_assembly_report.txt
+    sha256: 42af9740efdc0b0c8e05195bd3b7ec571187a21fab9f985a91c605cc05b84eb9
+    md5: 44aff3727da27b726967ab3780d693a9
+    retrieved: "2026-11-29"

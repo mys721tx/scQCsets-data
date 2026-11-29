@@ -1,0 +1,30 @@
+organism: Ciona intestinalis
+taxid: 7719
+assembly:
+  accession: GCF_018327825.1
+  name: ASM1832782v2
+  aliases: [GCA_018327825.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: NC_017929.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - This is Ciona intestinalis sensu stricto. It was formerly called type B.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7719/GCF_018327825.1-RS_2026_01/GCF_018327825.1_ASM1832782v2_genomic.gff.gz
+    md5: 5acd9a693eea48d5a944fa7f7273cf21
+    sha256: 5c4034c25db87105a176d9e80732a84588083c266a976e77e29206177359ec9d
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7719/GCF_018327825.1-RS_2026_01/GCF_018327825.1_ASM1832782v2_assembly_report.txt
+    md5: 45d8563c6523052acaa9048caf954abd
+    sha256: e902a3aa35ab83945f7287c0dd112bb91032134f8c6a18d3336885daf5f27940
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7719/GCF_018327825.1-RS_2026_01/GCF_018327825.1_ASM1832782v2_protein.faa.gz
+    md5: c6e5c34eeaa4d136bccbba7d8a36fb80
+    sha256: adca2c1225eaeffa729bdb5b734296ecc06b7909efcb48b3b3ec3d8ff0e32203
+    retrieved: "2026-11-29"

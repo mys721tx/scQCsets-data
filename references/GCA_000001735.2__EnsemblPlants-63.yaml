@@ -1,0 +1,36 @@
+organism: Arabidopsis thaliana
+taxid: 3702
+assembly:
+  accession: GCA_000001735.2
+  name: TAIR10
+  aliases: [GCF_000001735.4, TAIR10.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: Mt
+plastid: Pt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - The mito sequence Mt is the original TAIR10 sequence. It differs from the NC_037304.1 of RefSeq.
+  - The mito_ribosomal list drops plastid ribosomal proteins with the cyanobacterial outgroup. Its genes on the mito sequence stay.
+  - Most mitochondrially encoded ribosomal proteins have no BLAST hit in human. They are missing from mito_ribosomal.
+  - Some members come from human members that are not ribosomal proteins. PTCD3 brings in PPR proteins. MRPL38 brings in TFL1.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.63.gff3.gz
+    sum: 53036 9348
+    sha256: 39f97354999cc9599ee93198c196d23355f1c34162ae0b98e2b82197cf325903
+    md5: fa754c524492674cbbc8434e4937b04c
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_assembly_report.txt
+    sha256: 12ce7833ce4d38b8ad49256e5fbe8eec6b6d4f870ec39ae698f9d74bcb750e19
+    md5: a0fafa5fc5214c21f49ca3415640f033
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/arabidopsis_thaliana/pep/Arabidopsis_thaliana.TAIR10.pep.all.fa.gz
+    sum: 45574 9472
+    sha256: 084775e9ad341b0a133ff2d51c68f19a697f2d4a325cd8751ef548c418a3643d
+    md5: bd35b7acf4fa1a9852a449e048bdf871
+    retrieved: "2026-11-29"

@@ -1,0 +1,32 @@
+organism: Ciona robusta
+taxid: 1774208
+assembly:
+  accession: GCF_000224145.3
+  name: KH
+  aliases: [GCA_000224145.2, KH]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: NC_017929.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - NCBI files KH under Ciona intestinalis (taxid 7719). The assembly is C. robusta.
+  - The mitochondrial sequence NC_017929.1 is the genome of Ciona intestinalis type B. It is not the C. robusta genome.
+  - NCBI marks the assembly as superseded.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/224/145/GCF_000224145.3_KH/GCF_000224145.3_KH_genomic.gff.gz
+    md5: 3c0040d52b83f8c56875c7b8a7457d5f
+    sha256: ae046bc4b0d97f7c2985e3f0f022d543ee4dd458d3e2894a642e0ebfa0bf4fdd
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/224/145/GCF_000224145.3_KH/GCF_000224145.3_KH_assembly_report.txt
+    md5: e5b262800d830f4c5da3aa376dcf0c9b
+    sha256: 2569d2ea41bd40f35219efa7515ac96198189cda1ef97e2642a9688550100949
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/224/145/GCF_000224145.3_KH/GCF_000224145.3_KH_protein.faa.gz
+    md5: 4f3b5d07a8dbc01b37bda1a4ac21356e
+    sha256: 08ea63ee151f124495d0d0d868d43f21156b57ceea1cf288f3e87797d010abba
+    retrieved: "2026-11-29"

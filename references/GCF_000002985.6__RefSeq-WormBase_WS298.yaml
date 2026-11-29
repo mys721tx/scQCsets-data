@@ -1,0 +1,26 @@
+organism: Caenorhabditis elegans
+taxid: 6239
+assembly:
+  accession: GCF_000002985.6
+  name: WBcel235
+  aliases: [GCA_000002985.3, ce11]
+annotation:
+  source: RefSeq
+  release: WormBase_WS298
+mito: NC_001328.1
+members: wormbase
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from WormBase release WS298. NCBI serves it from the latest assembly directory. A new WormBase release replaces the files there.
+  - The mito list has 12 protein-coding genes. Nematode mitochondria lack ATP8.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/GCF_000002985.6_WBcel235_genomic.gff.gz
+    sha256: 054c0970f5210aa1c580922561456fdce89c66b7b371df1e5b737dff8a94b549
+    md5: 1656bccd184bf57434724f35bea89738
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/GCF_000002985.6_WBcel235_assembly_report.txt
+    sha256: bdbf9fd4cb2961859b1fe6fdaa0349f62e93fa8d13dbcd4f044409e35c7e3dbe
+    md5: 61a31ab29fc962d665351854afd35290
+    retrieved: "2026-11-29"

@@ -1,0 +1,28 @@
+organism: Ciona robusta
+taxid: 1774208
+assembly:
+  accession: GCF_009617815.1
+  name: ASM961781v2
+  aliases: [GCA_009617815.2, HT]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_034372.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1774208/GCF_009617815.1-RS_2026_10/GCF_009617815.1_ASM961781v2_genomic.gff.gz
+    md5: cfe6484175b8a7181331ee36dc83fe4b
+    sha256: 159fa261f291b5b273033992986f42f1cb88883461648b41fb4985acad7b7d5b
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1774208/GCF_009617815.1-RS_2026_10/GCF_009617815.1_ASM961781v2_assembly_report.txt
+    md5: b0cfef8fa19d1439de337cf541af3ddc
+    sha256: 621ff3f6b85695f42b5a4103f1749ba15e7f9e218afc9e7a10c6f21362542cef
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1774208/GCF_009617815.1-RS_2026_10/GCF_009617815.1_ASM961781v2_protein.faa.gz
+    md5: 4770931ba0ccd8deb29989f6c23ec8cc
+    sha256: 618dcb8380393b745fd6be023cc69f9c0603f1a9d141cd4c0c410982f3d09161
+    retrieved: "2026-11-29"

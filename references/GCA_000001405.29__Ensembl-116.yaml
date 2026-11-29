@@ -1,0 +1,23 @@
+organism: Homo sapiens
+taxid: 9606
+assembly:
+  accession: GCA_000001405.29
+  name: GRCh38.p14
+  aliases: [GCF_000001405.40, hg38]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MT
+members: hgnc
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/homo_sapiens/Homo_sapiens.GRCh38.116.gff3.gz
+    sum: 2333 105838
+    sha256: 08e881d96ab6385a2c31f063a018be4b2c36860b323f2724be07022deeef21ce
+    retrieved: "2026-11-28"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.29_GRCh38.p14/GCA_000001405.29_GRCh38.p14_assembly_report.txt
+    md5: 21f3ac4aa8245a99eb874082051b9dde
+    sha256: 64318ddff470b69b261a667d813210044f60d4ce654253a547db80ff73638d38
+    retrieved: "2026-11-28"

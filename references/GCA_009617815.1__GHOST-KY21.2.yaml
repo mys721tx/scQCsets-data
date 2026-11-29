@@ -1,0 +1,31 @@
+organism: Ciona robusta
+taxid: 1774208
+assembly:
+  accession: GCA_009617815.1
+  name: Ciona intestinalis HT (Hoya T-line) assembly 2019
+  aliases: [HT]
+annotation:
+  source: GHOST
+  release: KY21.2
+mito: MG0
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+citations: [10.2108/zs210102, 10.1093/gbe/evz228]
+notes:
+  - MG0 is the C. robusta mitochondrial genome AJ517314. GHOST adds it to the assembly.
+  - The annotation gives no biotypes.
+files:
+  annotation:
+    url: https://ghost.zool.kyoto-u.ac.jp/datas/HT.RefwMG0.zip
+    member: HT.KY21Gene.2.wMG0.sort.gtf
+    sha256: 40b40466d2f2627543a72f25ee240f6280f653f159d23c573a15c1a305cb40e0
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/617/815/GCA_009617815.1_Ciona_intestinalis_HT_Hoya_T-line_assembly_2019/GCA_009617815.1_Ciona_intestinalis_HT_Hoya_T-line_assembly_2019_assembly_report.txt
+    md5: fe7b8643a5682e567c5168a9103ea05a
+    sha256: 0421c7ed045211adb477aa1cf7ee72aace8180808d5d49c4c236cf2294212a77
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ghost.zool.kyoto-u.ac.jp/datas/HT.KY21Gene.protein.2.fasta.zip
+    sha256: ec0be51af6157680e726cb99fb2052ee6ce12f070cfb205fdaaa7fb31964534f
+    retrieved: "2026-11-29"

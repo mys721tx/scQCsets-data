@@ -1,0 +1,35 @@
+organism: Arabidopsis thaliana
+taxid: 3702
+assembly:
+  accession: GCF_000001735.4
+  name: TAIR10.1
+  aliases: [GCA_000001735.2, TAIR10]
+annotation:
+  source: RefSeq
+  release: Araport11
+mito: NC_037304.1
+plastid: NC_000932.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from TAIR and Araport11. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The mito sequence is the 2018 Col-0 assembly NC_037304.1. RefSeq annotates 218 unnamed ncRNA genes on it.
+  - The mito_ribosomal list drops plastid ribosomal proteins with the cyanobacterial outgroup. Its genes on the mito sequence stay.
+  - Most mitochondrially encoded ribosomal proteins have no BLAST hit in human. They are missing from mito_ribosomal.
+  - Some members come from human members that are not ribosomal proteins. PTCD3 brings in PPR proteins. MRPL38 brings in TFL1.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_genomic.gff.gz
+    sha256: d6a3aa3c00df97cf0a458608572fbe721424a4740e64e9ddef9398c4eef7db5f
+    md5: b809ab966e03e2a2d438b78656d9b409
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_assembly_report.txt
+    sha256: 12ce7833ce4d38b8ad49256e5fbe8eec6b6d4f870ec39ae698f9d74bcb750e19
+    md5: a0fafa5fc5214c21f49ca3415640f033
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_protein.faa.gz
+    sha256: 33bbaace22bf13def4ac28591d4d4954f981a65b567425da47b4f59284ed79ff
+    md5: 425cdca15f4c1e83237fd5c51313314c
+    retrieved: "2026-11-29"

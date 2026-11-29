@@ -1,0 +1,26 @@
+organism: Danio rerio
+taxid: 7955
+assembly:
+  accession: GCF_049306965.2
+  name: GRCz12tu
+  aliases: [GCA_049306965.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: zfin
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+  - Zebrafish red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_049306965.2-RS_2026_08/GCF_049306965.2_GRCz12tu_genomic.gff.gz
+    md5: e8885c2bd2135406e2b8eb31de0fcf3c
+    sha256: 47efc786a4fedfbac832a96db4c21c23cab75888ce20dfd1393e393906cc8753
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_049306965.2-RS_2026_08/GCF_049306965.2_GRCz12tu_assembly_report.txt
+    md5: 7be2868651e7f9d417e9b570690dba9a
+    sha256: c1ccd19af6e5041de6027768758de2ea9d46dcd6f83fc03af3fdbf7d62826138
+    retrieved: "2026-11-29"

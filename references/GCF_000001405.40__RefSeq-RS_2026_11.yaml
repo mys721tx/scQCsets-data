@@ -1,0 +1,28 @@
+organism: Homo sapiens
+taxid: 9606
+assembly:
+  accession: GCF_000001405.40
+  name: GRCh38.p14
+  aliases: [GCA_000001405.29, hg38]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_012920.1
+members: hgnc
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_000001405.40-RS_2026_11/GCF_000001405.40_GRCh38.p14_genomic.gff.gz
+    md5: cae698956cf5677299c8f0a7879d04bd
+    sha256: 90945e3f8d132d87c109e35ca559bca36cf5f7cbe47dffae1366f587a48a8009
+    retrieved: "2026-11-28"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_000001405.40-RS_2026_11/GCF_000001405.40_GRCh38.p14_assembly_report.txt
+    md5: 397f7f7c9f6b8c06600a74f7deb2e67f
+    sha256: 04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989
+    retrieved: "2026-11-28"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_000001405.40-RS_2026_11/GCF_000001405.40_GRCh38.p14_protein.faa.gz
+    md5: b488aaefa148fc4e8336ce340ea1f5b1
+    sha256: 06a7a492f8d435466fbd50ddfc219ed55399a9c1651150e8cb1d8e48cdd0930b
+    retrieved: "2026-11-29"

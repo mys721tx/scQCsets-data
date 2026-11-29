@@ -1,0 +1,28 @@
+organism: Caenorhabditis elegans
+taxid: 6239
+assembly:
+  accession: GCA_000002985.3
+  name: WBcel235
+  aliases: [GCF_000002985.6, ce11]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MtDNA
+members: wormbase
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - The mito list has 12 protein-coding genes. Nematode mitochondria lack ATP8.
+  - Ensembl gives older WormBase symbols, for example rla-0 for rplp-0. The genes match those of RefSeq.
+  - Ensembl gives no Name for the mitochondrial rRNA and tRNA genes.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/caenorhabditis_elegans/Caenorhabditis_elegans.WBcel235.63.gff3.gz
+    sum: 06478 8039
+    sha256: 2acc6e9ae7e5bc98b18c107893bdaf9f95515140d4ef65fbf6197aafe9fe1bd9
+    md5: 11709e5fc23445c5467294a6beeae501
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/GCF_000002985.6_WBcel235_assembly_report.txt
+    sha256: bdbf9fd4cb2961859b1fe6fdaa0349f62e93fa8d13dbcd4f044409e35c7e3dbe
+    md5: 61a31ab29fc962d665351854afd35290
+    retrieved: "2026-11-29"

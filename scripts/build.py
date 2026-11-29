@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["ruamel.yaml>=0.18"]
 # ///
-"""Build the lists of references.yaml into bundles/.
+"""Build the lists of references/ into bundles/.
 
 The annotations come from raw/. Run download.py first. Each annotation
 is read once for all of its categories. Each list is a TSV with the
@@ -205,7 +205,7 @@ def main() -> None:
         "bundles",
         nargs="*",
         metavar="BUNDLE",
-        help="A bundle ID from references.yaml. Without one, every bundle is built.",
+        help="A bundle ID from references/. Without one, every bundle is built.",
     )
     cli.add_argument(
         "--out",

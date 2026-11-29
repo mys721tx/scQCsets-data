@@ -1,0 +1,26 @@
+organism: Rattus norvegicus
+taxid: 10116
+assembly:
+  accession: GCF_036323735.1
+  name: GRCr8
+  aliases: [GCA_036323735.1, rn8]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: rgd
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM070413.1. The RefSeq annotation leaves it out. It has no mito list.
+  - Alliance links human ribosomal proteins to many rat retrocopies. RefSeq calls most of them pseudogenes. Ensembl calls them protein coding. All are kept.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_genomic.gff.gz
+    sha256: fbb27c7cf14deae80d24959449d4b1c6f58f0ac3dd188f3e00da21081b259901
+    md5: 06f108ab9641f498f9734642166d926e
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_assembly_report.txt
+    sha256: 20a1ff05e11bb5a1bbe8df674ccad3c2d79de627bd08b529c192bb7c2e6ba48a
+    md5: 8248d32bc30fe1ca1d80b55087fffff0
+    retrieved: "2026-11-29"

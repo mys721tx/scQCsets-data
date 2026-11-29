@@ -1,4 +1,7 @@
-"""Shared helpers for the scripts that read references.yaml."""
+"""Shared helpers for the scripts that read the manifest.
+
+The manifest is references.yaml and the files of references/.
+"""
 
 import argparse
 import gzip
@@ -10,6 +13,7 @@ from ruamel.yaml import YAML
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST = ROOT / "references.yaml"
+REFERENCES = ROOT / "references"
 RAW = ROOT / "raw"
 
 # Bytes that are not UTF-8 pass through unchanged.
@@ -46,11 +50,29 @@ def yaml() -> YAML:
 
 
 def load_manifest() -> dict:
-    return yaml().load(MANIFEST)
+    """Return references.yaml with every file of references/ under references.
+
+    Each file of references/ holds one reference. Its name is the bundle ID.
+    """
+    manifest = yaml().load(MANIFEST)
+    manifest["references"] = {
+        path.name.removesuffix(".yaml"): yaml().load(path)
+        for path in sorted(REFERENCES.glob("*.yaml"))
+    }
+    return manifest
 
 
 def save_manifest(manifest: dict) -> None:
-    yaml().dump(manifest, MANIFEST)
+    """Write a manifest back to references.yaml and references/."""
+    handler = yaml()
+    references = manifest.pop("references")
+    try:
+        handler.dump(manifest, MANIFEST)
+    finally:
+        manifest["references"] = references
+    REFERENCES.mkdir(exist_ok=True)
+    for bundle, ref in references.items():
+        handler.dump(ref, REFERENCES / f"{bundle}.yaml")
 
 
 def local_path(entry: dict) -> Path:
