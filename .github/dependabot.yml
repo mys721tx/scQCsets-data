@@ -18,3 +18,12 @@ updates:
       prefix: "chore"
       prefix-development: "chore"
       include: "scope"
+  - package-ecosystem: "pre-commit"
+    directory: "/"
+    schedule:
+      interval: "daily"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "chore"
+      prefix-development: "chore"
+      include: "scope"

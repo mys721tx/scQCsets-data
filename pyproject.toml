@@ -5,6 +5,9 @@ target-version = ["py310"]
 
 [tool.ruff]
 target-version = "py310"
+# pre-commit passes files by name. force-exclude keeps them under the
+# exclude settings.
+force-exclude = true
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]
