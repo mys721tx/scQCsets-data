@@ -1,0 +1,27 @@
+organism: Rattus norvegicus
+taxid: 10116
+assembly:
+  accession: GCF_021556685.1
+  name: SHRSP_T2T
+  aliases: [GCA_021556685.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_001665.2
+members: rgd
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated, pseudogenes]
+notes:
+  - The ribosomal list has 236 genes. 195 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+  - Pseudogenes make up more than a quarter of a list. 125 of 236 in ribosomal.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_021556685.1-RS_2026_08/GCF_021556685.1_SHRSP_T2T_genomic.gff.gz
+    md5: 26688479d7493e686a7b06a674ec34bd
+    sha256: 828d12749401c4c0844ac9721430198c3809c1667696e409a826c4e59e21db74
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_021556685.1-RS_2026_08/GCF_021556685.1_SHRSP_T2T_assembly_report.txt
+    md5: 5fb83f0b7837c74a7b2b5a6419cfbfbc
+    sha256: 668dfaa58d73653c43c2f231d555e391930ac2fb188fdc60b2574d417437ed72
+    retrieved: "2026-11-29"

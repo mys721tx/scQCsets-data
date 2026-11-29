@@ -1,0 +1,31 @@
+organism: Rattus norvegicus
+taxid: 10116
+assembly:
+  accession: GCA_021556685.1
+  name: UTH_Rnor_SHRSP_BbbUtx_1.0
+  aliases: [GCF_021556685.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: rgd
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [twin_mismatch]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - The hemoglobin list has 4 genes here and 12 in GCF_021556685.1__RefSeq-RS_2026_08.
+  - The ribosomal list has 45 genes here and 236 in GCF_021556685.1__RefSeq-RS_2026_08.
+  - The mito_ribosomal list has 54 genes here and 83 in GCF_021556685.1__RefSeq-RS_2026_08.
+  - The RefSeq and Ensembl annotations model these genes differently.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/rattus_norvegicus_shrspbbbutx/Rattus_norvegicus_shrspbbbutx.UTH_Rnor_SHRSP_BbbUtx_1.0.116.gff3.gz
+    sum: 53008 17746
+    sha256: e22020020a47a028f5d3db4165a8e4cd237a0e8cdb976da5e28ebeb38e8dae5f
+    md5: d05c51dbeeb5bedec31528234a765751
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/556/685/GCA_021556685.1_UTH_Rnor_SHRSP_BbbUtx_1.0/GCA_021556685.1_UTH_Rnor_SHRSP_BbbUtx_1.0_assembly_report.txt
+    md5: e0f83166da7b71917032b8c8f759f536
+    sha256: 8a5c95393755fb16c41bb7c29962a47c9c49980c5cf352e97dada86de52a0fd0
+    retrieved: "2026-11-29"
