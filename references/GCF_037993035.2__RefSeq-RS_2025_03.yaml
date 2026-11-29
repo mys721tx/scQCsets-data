@@ -1,0 +1,32 @@
+organism: Macaca fascicularis
+taxid: 9541
+assembly:
+  accession: GCF_037993035.2
+  name: T2T-MFA8v1.1
+  aliases: [GCA_037993035.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CP141340.1. The RefSeq annotation leaves it out. It has no mito list.
+  - The ribosomal list has 343 genes. 79 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9541/GCF_037993035.2-RS_2025_03/GCF_037993035.2_T2T-MFA8v1.1_genomic.gff.gz
+    md5: ea9a6bff0e30e62526a2242522610ad1
+    sha256: 6bf480976786db883f8758ca06897542006904a81005e56abdf9c067d51fb1a1
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9541/GCF_037993035.2-RS_2025_03/GCF_037993035.2_T2T-MFA8v1.1_assembly_report.txt
+    md5: fce65cfde803b1d26c8f1e4622c5330c
+    sha256: 86bfc640035e49ae4e3fc020c40c0810e52edc123cd3f90010e98a6c80243373
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9541/GCF_037993035.2-RS_2025_03/GCF_037993035.2_T2T-MFA8v1.1_protein.faa.gz
+    md5: aa9a073e046dcb72b1dea288c7c1ee28
+    sha256: df8648883c7740594785cf5f46f3ea0476ce0df0d9656d1e0d527d2aab6f7589
+    retrieved: "2026-11-29"
