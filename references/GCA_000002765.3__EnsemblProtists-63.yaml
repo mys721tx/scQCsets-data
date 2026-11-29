@@ -1,0 +1,35 @@
+organism: Plasmodium falciparum 3D7
+taxid: 36329
+assembly:
+  accession: GCA_000002765.3
+  name: GCA000002765v3
+  aliases: [GCF_000002765.6]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+accepted: [unnamed, twin_mismatch]
+notes:
+  - The annotation gives most genes of the mito_ribosomal list no Name.
+  - The mito_ribosomal list has 23 genes here and 20 in GCF_000002765.6__RefSeq-RS_2026_09.
+  - The RefSeq and Ensembl annotations model these genes differently.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/plasmodium_falciparum/Plasmodium_falciparum.GCA000002765v3.63.gff3.gz
+    sum: 3163 779
+    sha256: a1c2cda8495d9b783fe71e0c3aa6bb28982fad94657c0464baddfd46b0e019f3
+    md5: 1ff88dee4ec14a58aa6142819172b452
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/765/GCA_000002765.3_GCA_000002765/GCA_000002765.3_GCA_000002765_assembly_report.txt
+    md5: 3858a7344a1342c0a3113bf0d3977de0
+    sha256: 1687654cd970fab4db2e3ebedb1370de1f46528fb3400d5dd3461e29a2f3ea14
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/plasmodium_falciparum/pep/Plasmodium_falciparum.GCA000002765v3.pep.all.fa.gz
+    sum: 6948 2591
+    sha256: e16d872a68e38f3b79ed30278c4b00ccb408d2b52dfcf5e78ea31359f9150536
+    md5: 907236e4592d2c660b4449e0ed3328e3
+    retrieved: "2026-11-29"

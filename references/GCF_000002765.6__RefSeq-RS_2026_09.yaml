@@ -1,0 +1,31 @@
+organism: Plasmodium falciparum 3D7
+taxid: 36329
+assembly:
+  accession: GCF_000002765.6
+  name: GCA_000002765
+  aliases: [GCA_000002765.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000002765.6-RS_2026_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome LR605957.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/765/GCF_000002765.6_GCA_000002765/GCF_000002765.6_GCA_000002765_genomic.gff.gz
+    md5: 117595853f779bc95939644bd6a504a2
+    sha256: 6ebba335abc68759b2b762c20a508d226e2d80bff062aee30eb08977909254fb
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/765/GCF_000002765.6_GCA_000002765/GCF_000002765.6_GCA_000002765_assembly_report.txt
+    md5: 219c6b38702a98b9a04b9e3ffa21b1a6
+    sha256: 1ae6b1345b72bba63319700a018f1c39caf11f206db33f353d3b61288a981c42
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/765/GCF_000002765.6_GCA_000002765/GCF_000002765.6_GCA_000002765_protein.faa.gz
+    md5: 855c191eb113c8410c88853a381ec15f
+    sha256: b8812e5b41c4c78a7d980332ce57bcddfc8d0be2da93754f035428710bd1d48c
+    retrieved: "2026-11-29"
