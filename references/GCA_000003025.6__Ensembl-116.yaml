@@ -10,6 +10,7 @@ annotation:
 mito: MT
 members: blast
 categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated, twin_mismatch, unnamed]
 files:
   annotation:
     url: https://ftp.ensembl.org/pub/release-116/gff3/sus_scrofa/Sus_scrofa.Sscrofa11.1.116.gff3.gz

@@ -10,10 +10,12 @@ annotation:
 mito: NC_001224.1
 members: sgd
 categories: [mito, ribosomal, mito_ribosomal]
+accepted: [inflated]
 notes:
   - RefSeq takes this annotation from SGD release R64-5-1. NCBI serves it from the latest assembly directory. A new SGD release replaces the files there.
   - The mito list has 46 genes. RefSeq leaves out the nine mitochondrial ORFs SGD calls dubious.
   - The mito_ribosomal list has 47 genes. The yeast mitoribosome has about 80 proteins. Many have no human ortholog in Alliance.
+  - The ribosomal list has 136 genes. The whole-genome duplication of yeast left most ribosomal proteins with two paralogs.
 files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz

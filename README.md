@@ -33,6 +33,12 @@ repository root:
    Alliance does not cover. Run `uv run scripts/build.py` again
    afterwards.
 
+5. `uv run scripts/check.py` writes a review report of the lists. It
+   flags mito counts that differ from the clade, RefSeq and Ensembl
+   lists of one assembly that disagree, and lists that are empty,
+   inflated, mostly pseudogenes, or mostly unnamed. A reference lists the
+   flags that were reviewed under `accepted`.
+
 To add a genome, run `uv run scripts/add.py ACCESSION` with its RefSeq
 accession, such as `GCF_000001405.40`. It writes the files of the RefSeq
 annotation and of the Ensembl annotation of the same assembly into

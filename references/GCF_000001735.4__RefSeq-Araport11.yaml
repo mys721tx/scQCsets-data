@@ -11,12 +11,14 @@ mito: NC_037304.1
 plastid: NC_000932.1
 members: blast
 categories: [mito, ribosomal, mito_ribosomal]
+accepted: [inflated]
 notes:
   - RefSeq takes this annotation from TAIR and Araport11. NCBI serves it from the latest assembly directory. A new release replaces the files there.
   - The mito sequence is the 2018 Col-0 assembly NC_037304.1. RefSeq annotates 218 unnamed ncRNA genes on it.
   - The mito_ribosomal list drops plastid ribosomal proteins with the cyanobacterial outgroup. Its genes on the mito sequence stay.
   - Most mitochondrially encoded ribosomal proteins have no BLAST hit in human. They are missing from mito_ribosomal.
   - Some members come from human members that are not ribosomal proteins. PTCD3 brings in PPR proteins. MRPL38 brings in TFL1.
+  - The ribosomal list has about 240 genes. Each Arabidopsis ribosomal protein has a family of two to seven paralogs.
 files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_genomic.gff.gz

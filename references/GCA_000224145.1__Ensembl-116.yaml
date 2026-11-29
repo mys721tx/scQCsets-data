@@ -10,9 +10,11 @@ annotation:
 mito: MT
 members: blast
 categories: [mito, ribosomal, mito_ribosomal]
+accepted: [unnamed]
 notes:
   - Ensembl files KH under Ciona intestinalis. The assembly is C. robusta.
   - MT is the complete C. robusta mitochondrial genome of 14,790 bp. It is not the KH scaffold KhM0.
+  - Ensembl gives most KH genes no Name.
 files:
   annotation:
     url: https://ftp.ensembl.org/pub/release-116/gff3/ciona_intestinalis/Ciona_intestinalis.KH.116.gff3.gz

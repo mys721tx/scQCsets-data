@@ -11,6 +11,7 @@ mito: MT
 members: xenbase
 xref_bridge: GCF_000004195.4__RefSeq-RS_2026_09
 categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [twin_mismatch]
 notes:
   - Ensembl gives many genes an NCBI GeneID instead of a Xenbase ID. The RefSeq annotation named in xref_bridge maps them to Xenbase.
   - Some Ensembl genes give neither ID. They are missing from the lists.

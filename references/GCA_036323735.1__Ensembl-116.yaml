@@ -10,6 +10,7 @@ annotation:
 mito: MT
 members: rgd
 categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated, twin_mismatch]
 notes:
   - Alliance links human ribosomal proteins to many rat retrocopies. RefSeq calls most of them pseudogenes. Ensembl calls them protein coding. All are kept.
 files:

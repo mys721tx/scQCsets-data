@@ -10,6 +10,7 @@ annotation:
 mito: NC_001573.1
 members: xenbase
 categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [mito_counts]
 notes:
   - The mito list has the 13 protein-coding genes. The 22 tRNAs and 2 rRNAs of NC_001573.1 have no gene features.
   - Alliance gives separate Xenbase genes for the L and S homeologs.

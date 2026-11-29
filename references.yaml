@@ -2,6 +2,9 @@
 # reference genome has its own file in references/. Its name is the
 # bundle ID.
 #
+# accepted in a reference file lists the scripts/check.py flags that
+# were reviewed. The notes of the reference say why.
+#
 # Each file has a url and checksums. sha256 is computed here.
 # scripts/download.py checks it. md5 is computed here too. For NCBI files
 # it matches the md5 NCBI publishes. sum is the BSD checksum Ensembl
@@ -12,6 +15,25 @@
 categories:
   mito:
     location: mitochondrion
+    # The genes a mitochondrial genome of each clade carries. check.py
+    # flags a mito list with other counts. The first clade in the lineage
+    # of a reference applies.
+    expected:
+      - clade: 7742
+        name: Vertebrata
+        protein_coding: 13
+        rRNA: 2
+        tRNA: 22
+      - clade: 50557
+        name: Insecta
+        protein_coding: 13
+        rRNA: 2
+        tRNA: 22
+      - clade: 6231
+        name: Nematoda
+        protein_coding: 12
+        rRNA: 2
+        tRNA: 22
   hemoglobin:
     hgnc_groups: [940]
   ribosomal:
