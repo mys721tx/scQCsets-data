@@ -1,0 +1,28 @@
+organism: Equus caballus
+taxid: 9796
+assembly:
+  accession: GCF_041296265.1
+  name: TB-T2T
+  aliases: [GCA_041296265.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_091244.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9796/GCF_041296265.1-RS_2024_12/GCF_041296265.1_TB-T2T_genomic.gff.gz
+    md5: 42c22057077a2f61f18f3967e7107aea
+    sha256: dba6d357034300d5fc477d49f2e048c4a7857b7a56ce9cde958f0a690a50df0c
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9796/GCF_041296265.1-RS_2024_12/GCF_041296265.1_TB-T2T_assembly_report.txt
+    md5: a99e7ee2e6a9d2de3ae0a976397aa88e
+    sha256: 31043d81288cb124167445605d9693d531ce53d8c9c9b69b8b76353a1c9999ee
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9796/GCF_041296265.1-RS_2024_12/GCF_041296265.1_TB-T2T_protein.faa.gz
+    md5: 23489758561ee761ff86888ed4db2456
+    sha256: 43bcb806ff9eca64c3569169bf189739b8fc31f67b97edd52aa6db3b0712966e
+    retrieved: "2026-11-29"
