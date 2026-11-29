@@ -1,7 +1,12 @@
+import re
+
 import build
 import common
 import pytest
 from conftest import gff, write_gz
+
+# The members table of the real references.yaml.
+MEMBERS = common.load_manifest()["members"]
 
 REPORT = (
     "# Sequence-Name\tSequence-Role\tAssigned-Molecule\tLocation\tGenBank-Accn"
@@ -22,6 +27,10 @@ def files(name):
 def snapshot(root, directory, category, header, ids):
     path = root / directory / f"{category}.tsv"
     common.write_tsv(path, (header, "x"), [(gene, "") for gene in ids])
+
+
+def manifest(references):
+    return {"references": references, "members": MEMBERS}
 
 
 def lines(path):
@@ -45,23 +54,26 @@ def test_primary_seqids(root):
 
 
 @pytest.mark.parametrize(
-    ("column", "text", "found"),
+    ("source", "text", "found"),
     [
-        ("hgnc_id", "Dbxref=GeneID:1,HGNC:HGNC:4827", "HGNC:4827"),
-        ("mgi_id", "Acc:MGI:96021]", "MGI:96021"),
-        ("zfin_id", "Acc:ZDB-GENE-990415-1]", "ZDB-GENE-990415-1"),
-        ("fb_id", "gene_id=FBgn0000001", "FBgn0000001"),
-        ("wb_id", "WormBase:WBGene00000001", "WBGene00000001"),
-        ("sgd_id", "SGD:S000002142", "S000002142"),
-        ("rgd_id", "RGD:735105", "735105"),
-        ("rgd_id", "[Source:RGD Symbol%3BAcc:2783]", "2783"),
-        ("xenbase_id", "Acc:XB-GENE-974206]", "XB-GENE-974206"),
+        ("hgnc", "Dbxref=GeneID:1,HGNC:HGNC:4827", "HGNC:4827"),
+        ("mgi", "Acc:MGI:96021]", "MGI:96021"),
+        ("zfin", "Acc:ZDB-GENE-990415-1]", "ZDB-GENE-990415-1"),
+        ("flybase", "gene_id=FBgn0000001", "FBgn0000001"),
+        ("wormbase", "WormBase:WBGene00000001", "WBGene00000001"),
+        ("sgd", "SGD:S000002142", "S000002142"),
+        ("rgd", "RGD:735105", "735105"),
+        ("rgd", "[Source:RGD Symbol%3BAcc:2783]", "2783"),
+        ("xenbase", "Acc:XB-GENE-974206]", "XB-GENE-974206"),
     ],
 )
-def test_xref_pattern(tmp_path, column, text, found):
-    path = tmp_path / "s.tsv"
-    path.write_text(f"{column}\thgnc_id\n")
-    assert build.xref_pattern(path).search(text).group() == found
+def test_member_patterns(source, text, found):
+    assert re.search(MEMBERS[source]["pattern"], text).group() == found
+
+
+def test_alliance_sources():
+    alliance = sorted(name for name, s in MEMBERS.items() if s.get("alliance"))
+    assert alliance == ["flybase", "rgd", "sgd", "wormbase", "xenbase", "zfin"]
 
 
 def test_build_refseq(root):
@@ -129,7 +141,7 @@ def test_build_refseq(root):
     snapshot(root, "hgnc", "hemoglobin", "hgnc_id", ["HGNC:4827", "HGNC:4829"])
     ref = {"members": "hgnc", "mito": "NC_9.1", "categories": ["mito", "hemoglobin"]}
     ref["files"] = files("refseq")
-    build.build("B", {"B": ref}, root / "out")
+    build.build("B", manifest({"B": ref}), root / "out")
     assert lines(root / "out/B/hemoglobin.tsv") == [
         "gene_id\tName\tbiotype",
         "1\tHBB\tprotein_coding",
@@ -203,7 +215,7 @@ def test_build_ensembl_bridge(root):
         "files": files("ensembl"),
     }
     ensembl["xref_bridge"] = "R"
-    build.build("E", {"R": refseq, "E": ensembl}, root / "out")
+    build.build("E", manifest({"R": refseq, "E": ensembl}), root / "out")
     assert [row.split("\t")[0] for row in lines(root / "out/E/ribosomal.tsv")[1:]] == [
         "E1",
         "E2",
@@ -219,11 +231,11 @@ def test_build_gtf_blast(root):
     write_gz(root / "raw" / "ghost.gff3.gz", gtf)
     common.write_tsv(root / "blast/G/ribosomal.tsv", ("gene_id",), [("G1",)])
     ref = {"members": "blast", "categories": ["ribosomal"], "files": files("ghost")}
-    build.build("G", {"G": ref}, root / "out")
+    build.build("G", manifest({"G": ref}), root / "out")
     assert lines(root / "out/G/ribosomal.tsv")[1:] == ["G1\trpl3\tprotein_coding"]
 
 
 def test_build_needs_mito_sequence(root):
     ref = {"members": "blast", "mito": None, "categories": ["mito"], "files": {}}
     with pytest.raises(SystemExit, match="no mito sequence"):
-        build.build("B", {"B": ref}, root / "out")
+        build.build("B", manifest({"B": ref}), root / "out")

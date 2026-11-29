@@ -16,6 +16,37 @@ categories:
     hgnc_groups: [728, 729]
   mito_ribosomal:
     hgnc_groups: [646]
+# The sources of members and the pattern of their IDs in an annotation. A
+# reference names its source in members. An alliance source takes the
+# orthologs of the HGNC members from the Alliance file. Its species are
+# those of the references that name it. The blast source is not listed.
+members:
+  hgnc:
+    pattern: 'HGNC:[0-9]+'
+  mgi:
+    pattern: 'MGI:[0-9]+'
+  rgd:
+    alliance: true
+    pattern: '(?<=RGD:)[0-9]+|(?<=RGD Symbol%3BAcc:)[0-9]+'
+  zfin:
+    alliance: true
+    pattern: 'ZDB-GENE-[0-9]+-[0-9]+'
+  xenbase:
+    alliance: true
+    pattern: 'XB-GENE-[0-9]+'
+  flybase:
+    alliance: true
+    pattern: 'FBgn[0-9]+'
+  wormbase:
+    alliance: true
+    pattern: 'WBGene[0-9]+'
+  sgd:
+    alliance: true
+    pattern: '(?<=:)S[0-9]{9}'
+# Members of a category come from HGNC for human and MGI for mouse. Other
+# species use Alliance orthology when Alliance covers them. The rest use
+# BLAST against the proteins of the human reference named here. That step
+# is scripts/members.py blast.
 # Members of a category come from HGNC for human and MGI for mouse. Other
 # species use Alliance orthology when Alliance covers them. The rest use
 # BLAST against the proteins of the human reference named here. That step

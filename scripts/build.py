@@ -13,8 +13,9 @@ The other lists take their members from a snapshot. The bundle names
 the snapshot directory. It is hgnc/, mgi/, the directory of an
 Alliance source, or blast/BUNDLE/. Run members.py to refresh them.
 
-The other snapshots hold HGNC, MGI, RGD, ZFIN, Xenbase, FlyBase,
-WormBase, or SGD IDs. RefSeq gives those IDs in Dbxref. A RefSeq gene
+The other snapshots hold IDs of their source. The members table of
+references.yaml gives the pattern of each source's IDs. RefSeq gives
+those IDs in Dbxref. A RefSeq gene
 without one takes it from the other lines of its GeneID. Ensembl gives
 them in description. Ensembl fly and worm genes carry the FlyBase or
 WormBase ID as gene_id. Some Ensembl genes give an NCBI GeneID in
@@ -97,25 +98,6 @@ def primary_seqids(report: Path) -> set[str]:
     return names
 
 
-def xref_pattern(path: Path) -> re.Pattern:
-    """Return the ID pattern of a snapshot."""
-    with open(path, encoding="utf-8") as handle:
-        column = handle.readline().split("\t")[0]
-    if column == "zfin_id":
-        return re.compile(r"ZDB-GENE-[0-9]+-[0-9]+")
-    if column == "fb_id":
-        return re.compile(r"FBgn[0-9]+")
-    if column == "wb_id":
-        return re.compile(r"WBGene[0-9]+")
-    if column == "rgd_id":
-        return re.compile(r"(?<=RGD:)[0-9]+|(?<=RGD Symbol%3BAcc:)[0-9]+")
-    if column == "xenbase_id":
-        return re.compile(r"XB-GENE-[0-9]+")
-    if column == "sgd_id":
-        return re.compile(r"(?<=:)S[0-9]{9}")
-    return re.compile(column.split("_")[0].upper() + r":[0-9]+")
-
-
 def bridge_ids(ref: dict, pattern: re.Pattern) -> dict[str, str]:
     """Return the IDs a RefSeq annotation gives its GeneIDs."""
     ids: dict[str, str] = {}
@@ -125,7 +107,8 @@ def bridge_ids(ref: dict, pattern: re.Pattern) -> dict[str, str]:
     return ids
 
 
-def build(bundle: str, references: dict, out: Path) -> None:
+def build(bundle: str, manifest: dict, out: Path) -> None:
+    references = manifest["references"]
     ref = references[bundle]
     files = ref["files"]
     members = ref["members"]
@@ -145,7 +128,7 @@ def build(bundle: str, references: dict, out: Path) -> None:
             ids[category] = {row[0] for row in read_tsv(path)}
         else:
             path = ROOT / members / f"{category}.tsv"
-            pattern = xref_pattern(path)
+            pattern = re.compile(manifest["members"][members]["pattern"])
             xref[category] = {row[0] for row in read_tsv(path)}
     primary = primary_seqids(local_path(files["assembly_report"])) if xref else set()
 
@@ -232,9 +215,9 @@ def main() -> None:
         help="The directory to write the bundles into. The default is bundles/.",
     )
     args = cli.parse_args()
-    references = load_manifest()["references"]
-    for bundle in args.bundles or references:
-        build(bundle, references, args.out)
+    manifest = load_manifest()
+    for bundle in args.bundles or manifest["references"]:
+        build(bundle, manifest, args.out)
 
 
 if __name__ == "__main__":
