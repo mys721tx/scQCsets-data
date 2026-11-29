@@ -5,8 +5,10 @@
 """Download the files of references.yaml into raw/ and check them.
 
 A file in raw/ is kept when its sha256 matches the manifest. Any other
-file is downloaded. Each download gets three attempts. A download must
-match the sha256 in the manifest. A mismatched download is deleted.
+file is downloaded. A transfer can stop before the length the server
+announced. It then resumes where it stopped. Each file gets up to ten
+attempts. A download must match the sha256 in the manifest. A
+mismatched download is deleted.
 
 An entry without a sha256 is new. Its sha256, md5, and retrieved date
 are written into the manifest. Check a new entry against the checksums
@@ -31,7 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from common import RAW, load_manifest, local_path, parser, save_manifest
 
-ATTEMPTS = 3
+ATTEMPTS = 10
 
 
 def digest(path: Path, algorithm: str) -> str:
@@ -43,17 +45,38 @@ def digest(path: Path, algorithm: str) -> str:
 
 
 def fetch(url: str, path: Path) -> None:
-    """Download a URL to a path. Failed attempts are retried."""
+    """Download a URL to a path.
+
+    urllib reads a connection that closes early as a complete file. The
+    size is checked against the length the server announced. A short
+    transfer resumes with an HTTP range request.
+    """
+    path.write_bytes(b"")
+    total = None
     for attempt in range(1, ATTEMPTS + 1):
+        have = path.stat().st_size
+        headers = {"Range": f"bytes={have}-"} if have else {}
         try:
-            with urllib.request.urlopen(url, timeout=120) as response:
-                with open(path, "wb") as handle:
+            request = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(request, timeout=120) as response:
+                if response.status == 206:
+                    mode = "ab"
+                    total = int(response.headers["Content-Range"].rsplit("/", 1)[1])
+                else:
+                    mode = "wb"
+                    length = response.headers.get("Content-Length")
+                    total = int(length) if length else None
+                with open(path, mode) as handle:
                     shutil.copyfileobj(response, handle)
-            return
         except OSError:
             if attempt == ATTEMPTS:
                 raise
-            time.sleep(2 * attempt)
+            time.sleep(attempt)
+            continue
+        if total is None or path.stat().st_size == total:
+            return
+        time.sleep(attempt)
+    raise OSError(f"{url} stopped at {path.stat().st_size} of {total} bytes")
 
 
 def main() -> None:
