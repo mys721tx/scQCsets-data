@@ -1,0 +1,30 @@
+organism: Oryzias latipes
+taxid: 8090
+assembly:
+  accession: GCF_053564925.1
+  name: Olatipes_Hd-rR_3.1
+  aliases: [GCA_053564925.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome AP040394.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8090/GCF_053564925.1-RS_2026_01/GCF_053564925.1_Olatipes_Hd-rR_3.1_genomic.gff.gz
+    md5: 439a6f6ef26094f27143f5ffd898d55b
+    sha256: 1dd5ffefe55d601b8d642a92e2654db3f82c0bb2c2cdab85779f3762d023dd12
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8090/GCF_053564925.1-RS_2026_01/GCF_053564925.1_Olatipes_Hd-rR_3.1_assembly_report.txt
+    md5: 494c6f2c31e1a3f8e586c6eba8c6d2c4
+    sha256: 2730a3b7104abef5162773bf494630108cb1ddd26850d25a67cf923f1714ce27
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8090/GCF_053564925.1-RS_2026_01/GCF_053564925.1_Olatipes_Hd-rR_3.1_protein.faa.gz
+    md5: e0a6b547c065be0b926e72fba0d78164
+    sha256: aaa12b9232514b973a3936905c245b3cb34a426f8749284ba27fe712be91e9f2
+    retrieved: "2026-11-29"
