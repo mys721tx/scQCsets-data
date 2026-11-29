@@ -1,0 +1,28 @@
+organism: Branchiostoma floridae
+taxid: 7739
+assembly:
+  accession: GCF_000003815.2
+  name: Bfl_VNyyK
+  aliases: [GCA_000003815.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_000834.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7739/100/GCF_000003815.2_Bfl_VNyyK/GCF_000003815.2_Bfl_VNyyK_genomic.gff.gz
+    md5: de99a9b49c863d3ba890378536fad66e
+    sha256: df14aad495f14c4fda6b6e210ebc510839034d0785f92cc26e4b264907e42eb6
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7739/100/GCF_000003815.2_Bfl_VNyyK/GCF_000003815.2_Bfl_VNyyK_assembly_report.txt
+    md5: 2a67f2237005950b77bb9afe9dbff340
+    sha256: 3868e167faede18eaf0f3cc7d9f8175883b7dd10fef38fe3d4cabe102bdd87b5
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7739/100/GCF_000003815.2_Bfl_VNyyK/GCF_000003815.2_Bfl_VNyyK_protein.faa.gz
+    md5: a7f78c01247886a17bc100775b58b81f
+    sha256: de341da4441b5d120437e23242b794f46e9f4aaf49d2f1b465abcd4388aacd89
+    retrieved: "2026-11-29"
