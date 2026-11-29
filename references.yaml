@@ -741,3 +741,89 @@ references:
         sha256: 20a1ff05e11bb5a1bbe8df674ccad3c2d79de627bd08b529c192bb7c2e6ba48a
         md5: 8248d32bc30fe1ca1d80b55087fffff0
         retrieved: '2026-11-29'
+  GCF_000004195.4__RefSeq-RS_2026_09:
+    organism: Xenopus tropicalis
+    taxid: 8364
+    assembly:
+      accession: GCF_000004195.4
+      name: UCB_Xtro_10.0
+      aliases: [GCA_000004195.4, xenTro10]
+    annotation:
+      source: RefSeq
+      release: RS_2026_09
+    mito: NC_006839.1
+    members: xenbase
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - RefSeq names an ortholog of RPS20 rbm6.
+      - Xenopus red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_genomic.gff.gz
+        sha256: b94be7349cf1c5312a000aaf27131a299dbf4bd0eb0fce9590db9d57b448ab98
+        md5: bc5cdc2b8cb5830b2d5f08e0e62c7141
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_assembly_report.txt
+        sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
+        md5: 0fc55e6cb369979c4e981e51d1f290f2
+        retrieved: '2026-11-29'
+  GCA_000004195.4__Ensembl-116:
+    organism: Xenopus tropicalis
+    taxid: 8364
+    assembly:
+      accession: GCA_000004195.4
+      name: UCB_Xtro_10.0
+      aliases: [GCF_000004195.4, xenTro10]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: MT
+    members: xenbase
+    xref_bridge: GCF_000004195.4__RefSeq-RS_2026_09
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - Ensembl gives many genes an NCBI GeneID instead of a Xenbase ID. The RefSeq annotation named in xref_bridge maps them to Xenbase.
+      - Some Ensembl genes give neither ID. They are missing from the lists.
+      - Ensembl names the rps9 gene ap2a1. Its description and GeneID are those of rps9.
+      - Xenopus red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/xenopus_tropicalis/Xenopus_tropicalis.UCB_Xtro_10.0.116.gff3.gz
+        sum: 12272 16604
+        sha256: 3ba60e70291d9487f9d6a217183118480d8a577a292dcd4050724b4b699e483d
+        md5: 19d9953223abd4b79de6ec9b1309d757
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_assembly_report.txt
+        sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
+        md5: 0fc55e6cb369979c4e981e51d1f290f2
+        retrieved: '2026-11-29'
+  GCF_017654675.1__RefSeq-101:
+    organism: Xenopus laevis
+    taxid: 8355
+    assembly:
+      accession: GCF_017654675.1
+      name: Xenopus_laevis_v10.1
+      aliases: [GCA_017654675.1, xenLae10]
+    annotation:
+      source: RefSeq
+      release: "101"
+    mito: NC_001573.1
+    members: xenbase
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - The mito list has the 13 protein-coding genes. The 22 tRNAs and 2 rRNAs of NC_001573.1 have no gene features.
+      - Alliance gives separate Xenbase genes for the L and S homeologs.
+      - Xenopus red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8355/101/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.gff.gz
+        sha256: f6839f2618d3eb7fe18fb0f6f2a983a0137e896c7ad72d9300e0714bd97f7358
+        md5: 898437cb8c6897a8fbb6cd1c53eb4be8
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8355/101/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_assembly_report.txt
+        sha256: 42af9740efdc0b0c8e05195bd3b7ec571187a21fab9f985a91c605cc05b84eb9
+        md5: 44aff3727da27b726967ab3780d693a9
+        retrieved: '2026-11-29'

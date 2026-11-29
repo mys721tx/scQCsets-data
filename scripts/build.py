@@ -13,13 +13,16 @@ The other lists take their members from a snapshot. The bundle names
 the snapshot directory. It is hgnc/, mgi/, the directory of an
 Alliance source, or blast/BUNDLE/. Run members.py to refresh them.
 
-The other snapshots hold HGNC, MGI, RGD, ZFIN, FlyBase, WormBase, or
-SGD IDs. RefSeq gives those IDs in Dbxref. A RefSeq gene without one
-takes it from the other lines of its GeneID. Ensembl gives them in
-description. Ensembl fly and worm genes carry the FlyBase or WormBase ID
-as gene_id. Only genes on chromosomes and their scaffolds count. Genes
-on alternate loci and patches do not. A blast snapshot holds gene IDs of
-the bundle itself.
+The other snapshots hold HGNC, MGI, RGD, ZFIN, Xenbase, FlyBase,
+WormBase, or SGD IDs. RefSeq gives those IDs in Dbxref. A RefSeq gene
+without one takes it from the other lines of its GeneID. Ensembl gives
+them in description. Ensembl fly and worm genes carry the FlyBase or
+WormBase ID as gene_id. Some Ensembl genes give an NCBI GeneID in
+description instead. A bundle can name a RefSeq bundle of the same
+assembly as xref_bridge. That annotation then maps the GeneID to the ID.
+Only genes on chromosomes and their scaffolds count. Genes on alternate
+loci and patches do not. A blast snapshot holds gene IDs of the bundle
+itself.
 
 The gene_id column takes Ensembl's gene_id or RefSeq's GeneID. Without
 either it takes the GFF3 ID with any "source:" prefix removed. The
@@ -53,6 +56,7 @@ HEADER = ("gene_id", "Name", "biotype")
 GENE_TYPES = {"gene", "ncRNA_gene", "pseudogene"}
 SKIPPED_ROLES = {"alt-scaffold", "fix-patch", "novel-patch"}
 GENE_ID = re.compile(r"GeneID:[0-9]+")
+NCBI_GENE = re.compile(r"Source:NCBI gene[^%]*%3BAcc:([0-9]+)")
 GTF_ID = re.compile(r'gene_id "([^"]*)"')
 GTF_NAME = re.compile(r'gene_name "([^"]*)"')
 GTF_BIOTYPE = re.compile(r'gene_biotype "([^"]*)"')
@@ -105,12 +109,24 @@ def xref_pattern(path: Path) -> re.Pattern:
         return re.compile(r"WBGene[0-9]+")
     if column == "rgd_id":
         return re.compile(r"(?<=RGD:)[0-9]+|(?<=RGD Symbol%3BAcc:)[0-9]+")
+    if column == "xenbase_id":
+        return re.compile(r"XB-GENE-[0-9]+")
     if column == "sgd_id":
         return re.compile(r"(?<=:)S[0-9]{9}")
     return re.compile(column.split("_")[0].upper() + r":[0-9]+")
 
 
-def build(bundle: str, ref: dict, out: Path) -> None:
+def bridge_ids(ref: dict, pattern: re.Pattern) -> dict[str, str]:
+    """Return the IDs a RefSeq annotation gives its GeneIDs."""
+    ids: dict[str, str] = {}
+    for line in read_lines(ref["files"]["annotation"]):
+        if (gene_id := GENE_ID.search(line)) and (match := pattern.search(line)):
+            ids.setdefault(gene_id.group(), match.group())
+    return ids
+
+
+def build(bundle: str, references: dict, out: Path) -> None:
+    ref = references[bundle]
     files = ref["files"]
     members = ref["members"]
     mito = ref.get("mito")
@@ -133,6 +149,10 @@ def build(bundle: str, ref: dict, out: Path) -> None:
             xref[category] = {row[0] for row in read_tsv(path)}
     primary = primary_seqids(local_path(files["assembly_report"])) if xref else set()
 
+    linked: dict[str, str] = {}
+    if bridge := ref.get("xref_bridge"):
+        linked = bridge_ids(references[bridge], pattern)
+
     def wants(category: str, gene_id: str, seqid: str) -> bool:
         if category == "mito":
             return seqid == mito
@@ -141,7 +161,6 @@ def build(bundle: str, ref: dict, out: Path) -> None:
     rows: dict[str, list[tuple]] = {category: [] for category in categories}
     # Primary genes of xref categories wait for the IDs on other lines.
     pending: list[str] = []
-    linked: dict[str, str] = {}
     gtf: dict[str, dict[str, list]] = {category: {} for category in categories}
     for line in read_lines(files["annotation"]):
         field = line.rstrip("\n").split("\t")
@@ -179,6 +198,8 @@ def build(bundle: str, ref: dict, out: Path) -> None:
             xref_id = match.group()
         elif gene_id := GENE_ID.search(attributes):
             xref_id = linked.get(gene_id.group())
+        elif match := NCBI_GENE.search(attributes):
+            xref_id = linked.get("GeneID:" + match.group(1))
         else:
             continue
         gene = None
@@ -213,7 +234,7 @@ def main() -> None:
     args = cli.parse_args()
     references = load_manifest()["references"]
     for bundle in args.bundles or references:
-        build(bundle, references[bundle], args.out)
+        build(bundle, references, args.out)
 
 
 if __name__ == "__main__":

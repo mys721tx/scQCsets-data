@@ -17,12 +17,12 @@ sources:
          member contributes the MGI IDs in its mgd_id field. One mouse
          gene can come from several human genes. Each pair gets its own
          row.
-  rgd, zfin, flybase, wormbase, and sgd
+  rgd, zfin, xenbase, flybase, wormbase, and sgd
          These are the Alliance sources. Each writes SOURCE/CATEGORY.tsv
          from the Alliance orthology file in raw/. It reads hgnc/. It
-         takes the species and categories of the reference whose
+         takes the species and categories of the references whose
          members are SOURCE. Every pair of a human member with a gene of
-         that species is kept. The last four columns are the Alliance
+         those species is kept. The last four columns are the Alliance
          support counts and best-score flags. The flags are read from
          the human side.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
@@ -77,7 +77,7 @@ READTHROUGH = re.compile(r"description=[^;]* readthrough(;|$)")
 PROTEIN_ID = re.compile(r"protein_id=[^;]+")
 EVALUE = "1e-5"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
-ALLIANCE = ["rgd", "zfin", "flybase", "wormbase", "sgd"]
+ALLIANCE = ["rgd", "zfin", "xenbase", "flybase", "wormbase", "sgd"]
 
 
 def number(identifier: str) -> int:
@@ -117,10 +117,10 @@ def mgi_members(groups: list[int]) -> list[tuple[str, str]]:
 
 
 def alliance_members(
-    orthology: Path, taxid: int, members: set[str]
+    orthology: Path, taxids: set[int], members: set[str]
 ) -> tuple[str, list[tuple]]:
-    """Return the ID column and the orthologs of members in one species."""
-    taxon = f"NCBITaxon:{taxid}"
+    """Return the ID column and the orthologs of members in some species."""
+    taxa = {f"NCBITaxon:{taxid}" for taxid in taxids}
     column = ""
     rows = set()
     with gzip.open(orthology, "rt", encoding="utf-8", errors=ERRORS) as handle:
@@ -128,9 +128,9 @@ def alliance_members(
             if line.startswith("#") or line.startswith("Gene1ID"):
                 continue
             field = line.rstrip("\n").split("\t")
-            if field[0] in members and field[6] == taxon:
+            if field[0] in members and field[6] in taxa:
                 human, other, best, rev = field[0], field[4], field[11], field[12]
-            elif field[4] in members and field[2] == taxon:
+            elif field[4] in members and field[2] in taxa:
                 human, other, best, rev = field[4], field[0], field[12], field[11]
             else:
                 continue
@@ -369,14 +369,14 @@ def main() -> None:
         elif args.source == "mgi":
             write_tsv(out, ("mgi_id", "hgnc_id"), mgi_members(ids))
         else:
-            (taxid,) = {
+            taxids = {
                 ref["taxid"]
                 for ref in manifest["references"].values()
                 if ref["members"] == args.source
             }
             members = {row[0] for row in read_tsv(ROOT / "hgnc" / f"{category}.tsv")}
             orthology = local_path(manifest["resources"]["alliance_orthology"])
-            column, rows = alliance_members(orthology, taxid, members)
+            column, rows = alliance_members(orthology, taxids, members)
             header = (column, "hgnc_id", "AlgorithmsMatch", "OutOfAlgorithms")
             write_tsv(out, header + ("IsBestScore", "IsBestRevScore"), rows)
         print(out)
