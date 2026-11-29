@@ -1,0 +1,425 @@
+# Reference genomes and the files their lists are built from.
+#
+# Each file has a url and checksums. sha256 is computed here.
+# scripts/download.sh checks it. md5 is computed here too. For NCBI files
+# it matches the md5 NCBI publishes. sum is the BSD checksum Ensembl
+# publishes. retrieved is the download date. file names the local copy
+# in raw/ when it differs from the URL. member names the entry to read
+# from a zip archive.
+
+categories:
+  mito:
+    location: mitochondrion
+  hemoglobin:
+    hgnc_groups: [940]
+  ribosomal:
+    hgnc_groups: [728, 729]
+  mito_ribosomal:
+    hgnc_groups: [646]
+# Members of a category come from HGNC for human and MGI for mouse. Other
+# species use Alliance orthology when Alliance covers them. The rest use
+# scripts/rbh.sh against the proteins of the human reference named here.
+blast:
+  human: GCF_000001405.40__RefSeq-RS_2026_11
+resources:
+  alliance_orthology:
+    url: https://fms.alliancegenome.org/download/ORTHOLOGY-ALLIANCE_COMBINED.tsv.gz
+    file: ORTHOLOGY-ALLIANCE_COMBINED_9.0.0.tsv.gz
+    version: 9.0.0
+    sha256: 977ad252878d25a6cf486a9054448feff0e308e83e2fe5d6e8b6ec31c45491d4
+    retrieved: "2026-11-29"
+references:
+  GCF_000001405.40__RefSeq-RS_2026_11:
+    organism: Homo sapiens
+    taxid: 9606
+    assembly:
+      accession: GCF_000001405.40
+      name: GRCh38.p14
+      aliases: [GCA_000001405.29, hg38]
+    annotation:
+      source: RefSeq
+      release: RS_2026_11
+    mito: NC_012920.1
+    members: hgnc
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_000001405.40-RS_2026_11/GCF_000001405.40_GRCh38.p14_genomic.gff.gz
+        md5: cae698956cf5677299c8f0a7879d04bd
+        sha256: 90945e3f8d132d87c109e35ca559bca36cf5f7cbe47dffae1366f587a48a8009
+        retrieved: "2026-11-28"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_000001405.40-RS_2026_11/GCF_000001405.40_GRCh38.p14_assembly_report.txt
+        md5: 397f7f7c9f6b8c06600a74f7deb2e67f
+        sha256: 04e40091e427dae4f0c7dcc1b67792b8d4d5413903ea6b1d171840664e2da989
+        retrieved: "2026-11-28"
+      proteins:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_000001405.40-RS_2026_11/GCF_000001405.40_GRCh38.p14_protein.faa.gz
+        md5: b488aaefa148fc4e8336ce340ea1f5b1
+        sha256: 06a7a492f8d435466fbd50ddfc219ed55399a9c1651150e8cb1d8e48cdd0930b
+        retrieved: "2026-11-29"
+  GCA_000001405.29__Ensembl-116:
+    organism: Homo sapiens
+    taxid: 9606
+    assembly:
+      accession: GCA_000001405.29
+      name: GRCh38.p14
+      aliases: [GCF_000001405.40, hg38]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: MT
+    members: hgnc
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/homo_sapiens/Homo_sapiens.GRCh38.116.gff3.gz
+        sum: 2333 105838
+        sha256: 08e881d96ab6385a2c31f063a018be4b2c36860b323f2724be07022deeef21ce
+        retrieved: "2026-11-28"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/405/GCA_000001405.29_GRCh38.p14/GCA_000001405.29_GRCh38.p14_assembly_report.txt
+        md5: 21f3ac4aa8245a99eb874082051b9dde
+        sha256: 64318ddff470b69b261a667d813210044f60d4ce654253a547db80ff73638d38
+        retrieved: "2026-11-28"
+  GCF_000001635.27__RefSeq-RS_2024_02:
+    organism: Mus musculus
+    taxid: 10090
+    assembly:
+      accession: GCF_000001635.27
+      name: GRCm39
+      aliases: [GCA_000001635.9, mm39]
+    annotation:
+      source: RefSeq
+      release: RS_2024_02
+    mito: NC_005089.1
+    members: mgi
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10090/GCF_000001635.27-RS_2024_02/GCF_000001635.27_GRCm39_genomic.gff.gz
+        md5: f0bc4339da97f2301929d2028bbb35ce
+        sha256: 03c37a43729593acafc4dd5092e075155ba2944fd63d5267e09b917d917b0cf9
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10090/GCF_000001635.27-RS_2024_02/GCF_000001635.27_GRCm39_assembly_report.txt
+        md5: 1fd6ffdf5da458e9d4f4e5b82d482601
+        sha256: e3fb259bf1d1ee3b646c1f697a39c8394a6342d790fca9c1b36a8c873063ae26
+        retrieved: "2026-11-29"
+  GCA_000001635.9__Ensembl-116:
+    organism: Mus musculus
+    taxid: 10090
+    assembly:
+      accession: GCA_000001635.9
+      name: GRCm39
+      aliases: [GCF_000001635.27, mm39]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: MT
+    members: mgi
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/mus_musculus/Mus_musculus.GRCm39.116.gff3.gz
+        sum: 19956 79333
+        sha256: cece9cdee5cf260af0409c4cb4bc4f0bce5762a29d78ded6b879a1c57282c2de
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/635/GCA_000001635.9_GRCm39/GCA_000001635.9_GRCm39_assembly_report.txt
+        md5: 1fd6ffdf5da458e9d4f4e5b82d482601
+        sha256: e3fb259bf1d1ee3b646c1f697a39c8394a6342d790fca9c1b36a8c873063ae26
+        retrieved: "2026-11-29"
+  GCF_000002035.6__RefSeq-RS_2024_08:
+    organism: Danio rerio
+    taxid: 7955
+    assembly:
+      accession: GCF_000002035.6
+      name: GRCz11
+      aliases: [GCA_000002035.4, danRer11]
+    annotation:
+      source: RefSeq
+      release: RS_2024_08
+    mito: NC_002333.2
+    members: zfin
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - Zebrafish red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_000002035.6-RS_2024_08/GCF_000002035.6_GRCz11_genomic.gff.gz
+        md5: e0c3ae4b205b2b7677f18d1606115db7
+        sha256: 8f5f048346e0d9a493617472df2fbf55ed4315d9efab0394424a1f36682e8920
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_000002035.6-RS_2024_08/GCF_000002035.6_GRCz11_assembly_report.txt
+        md5: 5932e4e07e656e0b3d4a8023eb6314e3
+        sha256: 3cb6981c39180ff3301c5752f5628d65c65661f964623eeccae8b4c6656e6bc6
+        retrieved: "2026-11-29"
+  GCA_000002035.4__Ensembl-116:
+    organism: Danio rerio
+    taxid: 7955
+    assembly:
+      accession: GCA_000002035.4
+      name: GRCz11
+      aliases: [GCF_000002035.6, danRer11]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: MT
+    members: zfin
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - Zebrafish red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/danio_rerio/Danio_rerio.GRCz11.116.gff3.gz
+        sum: 55844 17038
+        sha256: 572f585869d0dc71e3a013099f93e49925048388088c2de806552f9b275bb188
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/035/GCA_000002035.4_GRCz11/GCA_000002035.4_GRCz11_assembly_report.txt
+        md5: 5932e4e07e656e0b3d4a8023eb6314e3
+        sha256: 3cb6981c39180ff3301c5752f5628d65c65661f964623eeccae8b4c6656e6bc6
+        retrieved: "2026-11-29"
+  GCF_049306965.2__RefSeq-RS_2026_08:
+    organism: Danio rerio
+    taxid: 7955
+    assembly:
+      accession: GCF_049306965.2
+      name: GRCz12tu
+      aliases: [GCA_049306965.1]
+    annotation:
+      source: RefSeq
+      release: RS_2026_08
+    mito: null
+    members: zfin
+    categories: [hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - The assembly has no mitochondrial sequence. It has no mito list.
+      - Zebrafish red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_049306965.2-RS_2026_08/GCF_049306965.2_GRCz12tu_genomic.gff.gz
+        md5: e8885c2bd2135406e2b8eb31de0fcf3c
+        sha256: 47efc786a4fedfbac832a96db4c21c23cab75888ce20dfd1393e393906cc8753
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_049306965.2-RS_2026_08/GCF_049306965.2_GRCz12tu_assembly_report.txt
+        md5: 7be2868651e7f9d417e9b570690dba9a
+        sha256: c1ccd19af6e5041de6027768758de2ea9d46dcd6f83fc03af3fdbf7d62826138
+        retrieved: "2026-11-29"
+  GCF_052040795.2__RefSeq-RS_2026_08:
+    organism: Danio rerio
+    taxid: 7955
+    assembly:
+      accession: GCF_052040795.2
+      name: GRCz13ab
+      aliases: [GCA_052040795.2]
+    annotation:
+      source: RefSeq
+      release: RS_2026_08
+    mito: NC_002333.2
+    members: zfin
+    categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+    notes:
+      - Zebrafish red blood cells are nucleated. Their hemoglobin reads come from real cells and not only from ambient RNA.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_052040795.2-RS_2026_08/GCF_052040795.2_GRCz13ab_genomic.gff.gz
+        md5: 69a3cf090b0dd888eedc8ca121d88917
+        sha256: 763dda46efd9a65c05af78005df43cbb0a30e6abf6af03b61fdb5cb432cc9376
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_052040795.2-RS_2026_08/GCF_052040795.2_GRCz13ab_assembly_report.txt
+        md5: 399160fad64aca4d6ec435d2846e272b
+        sha256: 4c29fe88d55ac26c64cc6b0c7e6a75f636ed95547b87a115e1a9820709d10ff0
+        retrieved: "2026-11-29"
+  GCF_009617815.1__RefSeq-RS_2026_10:
+    organism: Ciona robusta
+    taxid: 1774208
+    assembly:
+      accession: GCF_009617815.1
+      name: ASM961781v2
+      aliases: [GCA_009617815.2, HT]
+    annotation:
+      source: RefSeq
+      release: RS_2026_10
+    mito: NC_034372.1
+    members: blast
+    categories: [mito, ribosomal, mito_ribosomal]
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1774208/GCF_009617815.1-RS_2026_10/GCF_009617815.1_ASM961781v2_genomic.gff.gz
+        md5: cfe6484175b8a7181331ee36dc83fe4b
+        sha256: 159fa261f291b5b273033992986f42f1cb88883461648b41fb4985acad7b7d5b
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1774208/GCF_009617815.1-RS_2026_10/GCF_009617815.1_ASM961781v2_assembly_report.txt
+        md5: b0cfef8fa19d1439de337cf541af3ddc
+        sha256: 621ff3f6b85695f42b5a4103f1749ba15e7f9e218afc9e7a10c6f21362542cef
+        retrieved: "2026-11-29"
+      proteins:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1774208/GCF_009617815.1-RS_2026_10/GCF_009617815.1_ASM961781v2_protein.faa.gz
+        md5: 4770931ba0ccd8deb29989f6c23ec8cc
+        sha256: 618dcb8380393b745fd6be023cc69f9c0603f1a9d141cd4c0c410982f3d09161
+        retrieved: "2026-11-29"
+  GCA_009617815.1__GHOST-KY21.2:
+    organism: Ciona robusta
+    taxid: 1774208
+    assembly:
+      accession: GCA_009617815.1
+      name: Ciona intestinalis HT (Hoya T-line) assembly 2019
+      aliases: [HT]
+    annotation:
+      source: GHOST
+      release: KY21.2
+    mito: MG0
+    members: blast
+    categories: [mito, ribosomal, mito_ribosomal]
+    citations: [10.2108/zs210102, 10.1093/gbe/evz228]
+    notes:
+      - MG0 is the C. robusta mitochondrial genome AJ517314. GHOST adds it to the assembly.
+      - The annotation gives no biotypes.
+    files:
+      annotation:
+        url: https://ghost.zool.kyoto-u.ac.jp/datas/HT.RefwMG0.zip
+        member: HT.KY21Gene.2.wMG0.sort.gtf
+        sha256: 40b40466d2f2627543a72f25ee240f6280f653f159d23c573a15c1a305cb40e0
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/617/815/GCA_009617815.1_Ciona_intestinalis_HT_Hoya_T-line_assembly_2019/GCA_009617815.1_Ciona_intestinalis_HT_Hoya_T-line_assembly_2019_assembly_report.txt
+        md5: fe7b8643a5682e567c5168a9103ea05a
+        sha256: 0421c7ed045211adb477aa1cf7ee72aace8180808d5d49c4c236cf2294212a77
+        retrieved: "2026-11-29"
+      proteins:
+        url: https://ghost.zool.kyoto-u.ac.jp/datas/HT.KY21Gene.protein.2.fasta.zip
+        sha256: ec0be51af6157680e726cb99fb2052ee6ce12f070cfb205fdaaa7fb31964534f
+        retrieved: "2026-11-29"
+  GCF_000224145.3__RefSeq-104:
+    organism: Ciona robusta
+    taxid: 1774208
+    assembly:
+      accession: GCF_000224145.3
+      name: KH
+      aliases: [GCA_000224145.2, KH]
+    annotation:
+      source: RefSeq
+      release: "104"
+    mito: NC_017929.1
+    members: blast
+    categories: [mito, ribosomal, mito_ribosomal]
+    notes:
+      - NCBI files KH under Ciona intestinalis (taxid 7719). The assembly is C. robusta.
+      - The mitochondrial sequence NC_017929.1 is the genome of Ciona intestinalis type B. It is not the C. robusta genome.
+      - NCBI marks the assembly as superseded.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/224/145/GCF_000224145.3_KH/GCF_000224145.3_KH_genomic.gff.gz
+        md5: 3c0040d52b83f8c56875c7b8a7457d5f
+        sha256: ae046bc4b0d97f7c2985e3f0f022d543ee4dd458d3e2894a642e0ebfa0bf4fdd
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/224/145/GCF_000224145.3_KH/GCF_000224145.3_KH_assembly_report.txt
+        md5: e5b262800d830f4c5da3aa376dcf0c9b
+        sha256: 2569d2ea41bd40f35219efa7515ac96198189cda1ef97e2642a9688550100949
+        retrieved: "2026-11-29"
+      proteins:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/224/145/GCF_000224145.3_KH/GCF_000224145.3_KH_protein.faa.gz
+        md5: 4f3b5d07a8dbc01b37bda1a4ac21356e
+        sha256: 08ea63ee151f124495d0d0d868d43f21156b57ceea1cf288f3e87797d010abba
+        retrieved: "2026-11-29"
+  GCA_000224145.1__Ensembl-116:
+    organism: Ciona robusta
+    taxid: 1774208
+    assembly:
+      accession: GCA_000224145.1
+      name: KH
+      aliases: [KH]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: MT
+    members: blast
+    categories: [mito, ribosomal, mito_ribosomal]
+    notes:
+      - Ensembl files KH under Ciona intestinalis. The assembly is C. robusta.
+      - MT is the complete C. robusta mitochondrial genome of 14,790 bp. It is not the KH scaffold KhM0.
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/ciona_intestinalis/Ciona_intestinalis.KH.116.gff3.gz
+        sum: 55235 4584
+        sha256: 6db39332e10fd7cf95138d4060a14e579f45fd3a8c8027ddb2dc2cf4857aa38b
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/224/145/GCA_000224145.1_KH/GCA_000224145.1_KH_assembly_report.txt
+        md5: 36289f89e9da7b70ef38f126ae197d80
+        sha256: 9614a32c0a2ce30a0c16b35e394b63f92fa5ba4e8e22337c42f131f84e7f85f3
+        retrieved: "2026-11-29"
+      proteins:
+        url: https://ftp.ensembl.org/pub/release-116/fasta/ciona_intestinalis/pep/Ciona_intestinalis.KH.pep.all.fa.gz
+        sum: 59763 3828
+        sha256: d1082f57ea1ce87718a7e14bc5c8053d98fab3c73a03c9ae97fc8698b0941e72
+        retrieved: "2026-11-29"
+  GCA_000224145.1__GHOST-KH2013:
+    organism: Ciona robusta
+    taxid: 1774208
+    assembly:
+      accession: GCA_000224145.1
+      name: KH
+      aliases: [KH]
+    annotation:
+      source: GHOST
+      release: KH2013
+    mito: null
+    members: blast
+    categories: [ribosomal, mito_ribosomal]
+    notes:
+      - No KH release annotates mitochondrial genes. It has no mito list.
+      - The KH scaffold KhM0 is about 690 bp short of the complete C. robusta mitochondrial genome.
+      - The annotation gives no names or biotypes.
+    files:
+      annotation:
+        url: https://ghost.zool.kyoto-u.ac.jp/datas/KH.KHGene.2013.gff3.zip
+        sha256: 74e6cd6569335c10968c61c84808e7f2df51dd3d2f3a34ef85c10a225fddfc29
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/224/145/GCA_000224145.1_KH/GCA_000224145.1_KH_assembly_report.txt
+        md5: 36289f89e9da7b70ef38f126ae197d80
+        sha256: 9614a32c0a2ce30a0c16b35e394b63f92fa5ba4e8e22337c42f131f84e7f85f3
+        retrieved: "2026-11-29"
+      proteins:
+        url: https://ghost.zool.kyoto-u.ac.jp/datas/KH.KHGene.2013.Met.protein.zip
+        sha256: a77bd1f6eb84bba14c2514fc97c30b413dc2c174db629f603d3bc4a67955ab53
+        retrieved: "2026-11-29"
+  GCF_018327825.1__RefSeq-RS_2026_01:
+    organism: Ciona intestinalis
+    taxid: 7719
+    assembly:
+      accession: GCF_018327825.1
+      name: ASM1832782v2
+      aliases: [GCA_018327825.2]
+    annotation:
+      source: RefSeq
+      release: RS_2026_01
+    mito: NC_017929.1
+    members: blast
+    categories: [mito, ribosomal, mito_ribosomal]
+    notes:
+      - This is Ciona intestinalis sensu stricto. It was formerly called type B.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7719/GCF_018327825.1-RS_2026_01/GCF_018327825.1_ASM1832782v2_genomic.gff.gz
+        md5: 5acd9a693eea48d5a944fa7f7273cf21
+        sha256: 5c4034c25db87105a176d9e80732a84588083c266a976e77e29206177359ec9d
+        retrieved: "2026-11-29"
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7719/GCF_018327825.1-RS_2026_01/GCF_018327825.1_ASM1832782v2_assembly_report.txt
+        md5: 45d8563c6523052acaa9048caf954abd
+        sha256: e902a3aa35ab83945f7287c0dd112bb91032134f8c6a18d3336885daf5f27940
+        retrieved: "2026-11-29"
+      proteins:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7719/GCF_018327825.1-RS_2026_01/GCF_018327825.1_ASM1832782v2_protein.faa.gz
+        md5: c6e5c34eeaa4d136bccbba7d8a36fb80
+        sha256: adca2c1225eaeffa729bdb5b734296ecc06b7909efcb48b3b3ec3d8ff0e32203
+        retrieved: "2026-11-29"
