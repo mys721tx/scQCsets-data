@@ -103,7 +103,9 @@ def test_proteome_refseq(root):
 def test_proteome_ensembl_and_ghost(root):
     write_gz(
         root / "raw" / "e.fa.gz",
-        ">T1.1 pep gene:G1.4 transcript:T1.1\nMKV*\n>T2.1 pep gene:G1.4\nMK\n",
+        ">T1.1 pep gene:ENSG00000000001.4 transcript:T1.1\nMKV*\n"
+        ">T2.1 pep gene:ENSG00000000001.4\nMK\n"
+        ">SPAC212.11.1:pep pep gene:SPAC212.11\nMA\n",
     )
     write_gz(root / "raw" / "k.fa.gz", ">KH.C1.1.v1.A.nonSL1-1\nMA+\n")
     ensembl = {
@@ -114,7 +116,7 @@ def test_proteome_ensembl_and_ghost(root):
         "annotation": {"source": "GHOST"},
         "files": {"proteins": {"url": "https://h/k.fa.gz"}},
     }
-    assert members.proteome(ensembl) == {"G1": "MKV"}
+    assert members.proteome(ensembl) == {"ENSG00000000001": "MKV", "SPAC212.11": "MA"}
     assert members.proteome(ghost) == {"KH.C1.1": "MA"}
 
 

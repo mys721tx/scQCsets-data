@@ -86,6 +86,9 @@ PROTEIN_CODING = "gene with protein product"
 GENE_ID = re.compile(r"GeneID:[0-9]+")
 READTHROUGH = re.compile(r"description=[^;]* readthrough(;|$)")
 PROTEIN_ID = re.compile(r"protein_id=[^;]+")
+# The version of an Ensembl stable ID, such as the .2 of ENSG00000198888.2.
+# Gene IDs such as SPAC212.11 of PomBase keep their dot.
+STABLE_VERSION = re.compile(r"^([A-Za-z]+[0-9]{6,})\.[0-9]+$")
 EVALUE = "1e-5"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
 
@@ -186,7 +189,7 @@ def proteome(ref: dict) -> dict[str, str]:
             return gene_of.get(first, "")
         if source.startswith("Ensembl"):
             match = re.search(r"gene:[^ ]+", header)
-            return re.sub(r"\.[0-9]+$", "", match.group()[5:]) if match else ""
+            return STABLE_VERSION.sub(r"\1", match.group()[5:]) if match else ""
         return re.sub(r"\.v[0-9].*$", "", first, count=1)
 
     best: dict[str, str] = {}
