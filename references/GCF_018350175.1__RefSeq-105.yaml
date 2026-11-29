@@ -1,0 +1,25 @@
+organism: Felis catus
+taxid: 9685
+assembly:
+  accession: GCF_018350175.1
+  name: F.catus_Fca126_mat1.0
+  aliases: [GCA_018350175.1]
+annotation:
+  source: RefSeq
+  release: "105"
+mito: NC_001700.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The ribosomal list has 214 genes. 77 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9685/105/GCF_018350175.1_F.catus_Fca126_mat1.0/GCF_018350175.1_F.catus_Fca126_mat1.0_genomic.gff.gz
+    md5: aca35f1dd7697e8a120d818406c71d9e
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9685/105/GCF_018350175.1_F.catus_Fca126_mat1.0/GCF_018350175.1_F.catus_Fca126_mat1.0_assembly_report.txt
+    md5: a3e129691070ef01a248f6b1d3d9d46d
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9685/105/GCF_018350175.1_F.catus_Fca126_mat1.0/GCF_018350175.1_F.catus_Fca126_mat1.0_protein.faa.gz
+    md5: 291eb22c455e4aabe3d83e9e5ec23b40
