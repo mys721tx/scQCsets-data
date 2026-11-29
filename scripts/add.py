@@ -20,7 +20,8 @@ fills them.
 RefSeq annotations of NCBI live in annotation_releases/. Annotations
 that RefSeq takes from FlyBase, WormBase, SGD, or TAIR live in the
 latest assembly directory. Their release label comes from the
-annotation name. --release overrides it.
+annotation name. release_labels in references.yaml overrides it for some
+names. --release overrides both.
 
 An existing file is kept unless --force is given. --dry-run prints the
 entries instead of writing them. Read each new entry before you build
@@ -128,13 +129,15 @@ def lineage(taxid: int) -> list[int]:
     return list(nodes[0]["taxonomy"].get("lineage", [])) + [taxid]
 
 
-def release_label(name: str) -> str:
+def release_label(name: str, labels: dict | None = None) -> str:
     """Return the release label of an annotation name.
 
     GCF_000001405.40-RS_2026_11 gives RS_2026_11. NCBI Sus scrofa
     Annotation Release 106 gives 106. FlyBase Release 6.54 gives
-    FlyBase_6.54.
+    FlyBase_6.54. labels maps names to labels that override these.
     """
+    if labels and name in labels:
+        return labels[name]
     if match := re.search(r"-(RS_\d{4}_\d{2})$", name):
         return match.group(1)
     if match := re.search(r"Annotation Release (\d+)$", name):
@@ -291,7 +294,8 @@ def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
     taxid = report["organism"]["tax_id"]
     taxa = lineage(taxid)
     members = member_source(taxid, manifest)
-    label = release or release_label(report["annotation_info"]["name"])
+    labels = manifest.get("release_labels") or {}
+    label = release or release_label(report["annotation_info"]["name"], labels)
     bundle = f"{accession}__RefSeq-{label}"
     files = CommentedMap(annotation=file("_genomic.gff.gz"))
     files["assembly_report"] = report_file

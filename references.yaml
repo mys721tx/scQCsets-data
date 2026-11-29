@@ -88,6 +88,25 @@ blast:
   # alphaproteobacterial hits.
   cyanobacterium: synechocystis_proteins
   alphaproteobacterium: rickettsia_proteins
+# The NCBI taxa scripts/discover.py follows. Every current RefSeq
+# annotation of a taxon gets a reference, and so does its Ensembl twin.
+track:
+  - 9606  # Homo sapiens
+  - 10090  # Mus musculus
+  - 10116  # Rattus norvegicus
+  - 9823  # Sus scrofa
+  - 7955  # Danio rerio
+  - 8364  # Xenopus tropicalis
+  - 8355  # Xenopus laevis
+  - 7227  # Drosophila melanogaster
+  - 6239  # Caenorhabditis elegans
+  - 559292  # Saccharomyces cerevisiae S288C
+  - 3702  # Arabidopsis thaliana
+  - 7719  # Ciona intestinalis
+  - 1774208  # Ciona robusta
+# Release labels of RefSeq annotations whose names make poor labels.
+release_labels:
+  Annotation submitted by TAIR and Araport: Araport11
 resources:
   alliance_orthology:
     url: https://fms.alliancegenome.org/download/ORTHOLOGY-ALLIANCE_COMBINED.tsv.gz

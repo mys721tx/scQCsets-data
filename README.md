@@ -47,6 +47,10 @@ annotation and of the Ensembl annotation of the same assembly into
 `references/`. Read each new file and add notes on its caveats. Then run
 the steps above.
 
+`uv run scripts/discover.py` lists the RefSeq accessions whose RefSeq or
+Ensembl annotation `references/` lacks. It follows the taxa under `track`
+in `references.yaml`. Pipe its output to `add.py`.
+
 ## Releases
 
 Releases follow semantic versioning. A major version changes the file
