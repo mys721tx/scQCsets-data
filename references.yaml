@@ -521,3 +521,57 @@ references:
         md5: c6e5c34eeaa4d136bccbba7d8a36fb80
         sha256: adca2c1225eaeffa729bdb5b734296ecc06b7909efcb48b3b3ec3d8ff0e32203
         retrieved: "2026-11-29"
+  GCF_000001215.4__RefSeq-FlyBase_6.54:
+    organism: Drosophila melanogaster
+    taxid: 7227
+    assembly:
+      accession: GCF_000001215.4
+      name: Release 6 plus ISO1 MT
+      aliases: [GCA_000001215.4, BDGP6, dm6]
+    annotation:
+      source: RefSeq
+      release: FlyBase_6.54
+    mito: NC_024511.2
+    members: flybase
+    categories: [mito, ribosomal, mito_ribosomal]
+    notes:
+      - RefSeq takes this annotation from FlyBase release 6.54. NCBI serves it from the latest assembly directory. A new FlyBase release replaces the files there.
+    files:
+      annotation:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_genomic.gff.gz
+        sha256: 9a372f10f86f4fe4222d070a101716b7565affdd6cb96efae249e8afa3b2c726
+        md5: 1de22f17786c44ae98d7922116967b4e
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_assembly_report.txt
+        sha256: 22bf2cefea3bf4abc56aab340bdfb32f27dcd02b78f57c0762f8f1036e7963e7
+        md5: ecb1db60e27f4f5ce3dd35fa46b4d7c6
+        retrieved: '2026-11-29'
+  GCA_000001215.4__Ensembl-116:
+    organism: Drosophila melanogaster
+    taxid: 7227
+    assembly:
+      accession: GCA_000001215.4
+      name: BDGP6.54
+      aliases: [GCF_000001215.4, dm6]
+    annotation:
+      source: Ensembl
+      release: "116"
+    mito: mitochondrion_genome
+    members: flybase
+    categories: [mito, ribosomal, mito_ribosomal]
+    notes:
+      - Ensembl imports this annotation from FlyBase release 6.54.
+      - The mito list has 38 genes. FlyBase annotates the control region as the pseudogene mt:ori. RefSeq takes its mitochondrial genes from GenBank and leaves it out.
+    files:
+      annotation:
+        url: https://ftp.ensembl.org/pub/release-116/gff3/drosophila_melanogaster/Drosophila_melanogaster.BDGP6.54.63.gff3.gz
+        sum: 62984 5681
+        sha256: b2b46794cd1210af05b782767b6e87c7e7aa32a4ce9aa1769ef115f365fe943c
+        md5: d584fcfe46f37676c242c9c491949b09
+        retrieved: '2026-11-29'
+      assembly_report:
+        url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_assembly_report.txt
+        sha256: 22bf2cefea3bf4abc56aab340bdfb32f27dcd02b78f57c0762f8f1036e7963e7
+        md5: ecb1db60e27f4f5ce3dd35fa46b4d7c6
+        retrieved: '2026-11-29'

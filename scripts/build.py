@@ -10,13 +10,14 @@ columns gene_id, Name, and biotype.
 
 A mito list holds every gene on the sequence the bundle names as mito.
 The other lists take their members from a snapshot. The bundle names
-the snapshot directory. It is hgnc/, mgi/, zfin/, or blast/BUNDLE/.
-Run members.py to refresh them.
+the snapshot directory. It is hgnc/, mgi/, zfin/, flybase/, or
+blast/BUNDLE/. Run members.py to refresh them.
 
-The hgnc, mgi, and zfin snapshots hold HGNC, MGI, or ZFIN IDs. RefSeq
-gives those IDs in Dbxref. Ensembl gives them in description. Only genes
-on chromosomes and their scaffolds count. Genes on alternate loci and
-patches do not. A blast snapshot holds gene IDs of the bundle itself.
+The hgnc, mgi, zfin, and flybase snapshots hold HGNC, MGI, ZFIN, or
+FlyBase IDs. RefSeq gives those IDs in Dbxref. Ensembl gives them in
+description. Ensembl fly genes carry the FlyBase ID as gene_id. Only
+genes on chromosomes and their scaffolds count. Genes on alternate loci
+and patches do not. A blast snapshot holds gene IDs of the bundle itself.
 
 The gene_id column takes Ensembl's gene_id or RefSeq's GeneID. Without
 either it takes the GFF3 ID with any "source:" prefix removed. The
@@ -89,11 +90,13 @@ def primary_seqids(report: Path) -> set[str]:
 
 
 def xref_pattern(path: Path) -> re.Pattern:
-    """Return the ID pattern of an hgnc, mgi, or zfin snapshot."""
+    """Return the ID pattern of an hgnc, mgi, zfin, or flybase snapshot."""
     with open(path, encoding="utf-8") as handle:
         column = handle.readline().split("\t")[0]
     if column == "zfin_id":
         return re.compile(r"ZDB-GENE-[0-9]+-[0-9]+")
+    if column == "fb_id":
+        return re.compile(r"FBgn[0-9]+")
     return re.compile(column.split("_")[0].upper() + r":[0-9]+")
 
 

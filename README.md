@@ -22,7 +22,8 @@ repository root:
    them.
 2. `uv run scripts/members.py hgnc` and `uv run scripts/members.py mgi`
    refresh the HGNC and MGI snapshots. `uv run scripts/members.py zfin`
-   projects them onto zebrafish with Alliance orthology.
+   and `uv run scripts/members.py flybase` project them onto zebrafish
+   and fly with Alliance orthology.
 3. `uv run scripts/build.py` writes the lists into `bundles/`.
 4. `uv run scripts/members.py blast` finds members for species that
    Alliance does not cover. Run `uv run scripts/build.py` again

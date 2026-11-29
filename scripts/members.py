@@ -6,8 +6,8 @@
 
 A snapshot lists the members of one category. Each category of
 references.yaml that has HGNC groups gets one snapshot from each source.
-Run the steps in this order: hgnc, mgi, zfin, build.py, blast, and
-build.py again.
+Run the steps in this order: hgnc, mgi, zfin, flybase, build.py, blast,
+and build.py again.
 
 sources:
   hgnc   Writes hgnc/CATEGORY.tsv from the HGNC REST API. It holds every
@@ -21,7 +21,10 @@ sources:
          raw/. It reads hgnc/. Every pair of a human member with a
          zebrafish gene is kept. The last four columns are the Alliance
          support counts and best-score flags. The flags are read from
-         the human side.
+         the human side. It skips the categories that no zfin
+         reference uses.
+  flybase
+         Writes flybase/CATEGORY.tsv the same way for fly genes.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
          are blast. It reads the human lists in bundles/. Build those
          first.
@@ -334,9 +337,10 @@ def main() -> None:
     cli = parser(__doc__)
     cli.add_argument(
         "source",
-        choices=["hgnc", "mgi", "zfin", "blast"],
+        choices=["hgnc", "mgi", "zfin", "flybase", "blast"],
         metavar="SOURCE",
-        help="One of hgnc, mgi, zfin, or blast. Each is described below.",
+        help="One of hgnc, mgi, zfin, flybase, or blast. Each is described "
+        "below.",
     )
     args = cli.parse_args()
     manifest = load_manifest()
@@ -349,6 +353,14 @@ def main() -> None:
     if args.source == "blast":
         refresh_blast(manifest, list(groups))
         return
+    if args.source not in ("hgnc", "mgi"):
+        used = {
+            category
+            for ref in manifest["references"].values()
+            if ref["members"] == args.source
+            for category in ref["categories"]
+        }
+        groups = {name: ids for name, ids in groups.items() if name in used}
     for category, ids in groups.items():
         out = ROOT / args.source / f"{category}.tsv"
         if args.source == "hgnc":
@@ -359,7 +371,7 @@ def main() -> None:
             (taxid,) = {
                 ref["taxid"]
                 for ref in manifest["references"].values()
-                if ref["members"] == "zfin"
+                if ref["members"] == args.source
             }
             members = {row[0] for row in read_tsv(ROOT / "hgnc" / f"{category}.tsv")}
             orthology = local_path(manifest["resources"]["alliance_orthology"])
