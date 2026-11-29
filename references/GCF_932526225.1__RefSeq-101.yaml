@@ -1,0 +1,24 @@
+organism: Nematostella vectensis
+taxid: 45351
+assembly:
+  accession: GCF_932526225.1
+  name: jaNemVect1.1
+  aliases: [GCA_932526225.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OW052000.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45351/101/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_genomic.gff.gz
+    md5: 3d2d8c13825b1b645346cc6a0c840178
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45351/101/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_assembly_report.txt
+    md5: 892e3bf15c137a2fbce50d490db0a27a
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45351/101/GCF_932526225.1_jaNemVect1.1/GCF_932526225.1_jaNemVect1.1_protein.faa.gz
+    md5: 6a20fe5fe19217a10f9600354e353c81
