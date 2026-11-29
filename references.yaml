@@ -21,29 +21,38 @@ categories:
 # The sources of members and the pattern of their IDs in an annotation. A
 # reference names its source in members. An alliance source takes the
 # orthologs of the HGNC members from the Alliance file. Its species are
-# those of the references that name it. The blast source is not listed.
+# those of the references that name it. taxa lists the NCBI taxa that
+# scripts/add.py gives each source. Other taxa get blast.
 members:
   hgnc:
+    taxa: [9606]
     pattern: 'HGNC:[0-9]+'
   mgi:
+    taxa: [10090]
     pattern: 'MGI:[0-9]+'
   rgd:
     alliance: true
+    taxa: [10116]
     pattern: '(?<=RGD:)[0-9]+|(?<=RGD Symbol%3BAcc:)[0-9]+'
   zfin:
     alliance: true
+    taxa: [7955]
     pattern: 'ZDB-GENE-[0-9]+-[0-9]+'
   xenbase:
     alliance: true
+    taxa: [8355, 8364]
     pattern: 'XB-GENE-[0-9]+'
   flybase:
     alliance: true
+    taxa: [7227]
     pattern: 'FBgn[0-9]+'
   wormbase:
     alliance: true
+    taxa: [6239]
     pattern: 'WBGene[0-9]+'
   sgd:
     alliance: true
+    taxa: [4932, 559292]
     pattern: '(?<=:)S[0-9]{9}'
 # Members of a category come from HGNC for human and MGI for mouse. Other
 # species use Alliance orthology when Alliance covers them. The rest use

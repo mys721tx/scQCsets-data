@@ -1,0 +1,452 @@
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["ruamel.yaml>=0.18"]
+# ///
+"""Write the references/ files of a RefSeq assembly and its Ensembl twin.
+
+ACCESSION is a RefSeq assembly such as GCF_000001405.40. The NCBI
+Datasets API gives its organism, aliases, and annotation release. The
+assembly report gives its mito and plastid sequences. md5checksums.txt
+gives the md5 of each file. The Ensembl REST API then looks for a genome
+of the same taxon with the same GenBank accession number. Ensembl and
+Ensembl Genomes both count. The Ensembl CHECKSUMS files give the BSD
+sums.
+
+Hemoglobin goes to vertebrates. The members table of references.yaml
+gives the member source of a taxon. Any other taxon gets blast and a
+proteins file. The sha256 and retrieved fields stay empty. download.py
+fills them.
+
+RefSeq annotations of NCBI live in annotation_releases/. Annotations
+that RefSeq takes from FlyBase, WormBase, SGD, or TAIR live in the
+latest assembly directory. Their release label comes from the
+annotation name. --release overrides it.
+
+An existing file is kept unless --force is given. --dry-run prints the
+entries instead of writing them. Read each new entry before you build
+it. Notes on caveats are written by hand.
+
+examples:
+  uv run scripts/add.py GCF_000001405.40
+  uv run scripts/add.py --dry-run --no-ensembl GCF_000001735.4
+  uv run scripts/add.py --release Araport11 GCF_000001735.4
+"""
+
+import http.client
+import json
+import re
+import sys
+import time
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+from ruamel.yaml.comments import CommentedMap, CommentedSeq
+from ruamel.yaml.scalarstring import DoubleQuotedScalarString
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+import common  # noqa: E402
+
+DATASETS = "https://api.ncbi.nlm.nih.gov/datasets/v2"
+NCBI = "https://ftp.ncbi.nlm.nih.gov/genomes/all"
+ENSEMBL_REST = "https://rest.ensembl.org"
+ENSEMBL = "https://ftp.ensembl.org/pub/release-{release}"
+ENSEMBL_GENOMES = (
+    "https://ftp.ebi.ac.uk/ensemblgenomes/pub/{division}/release-{release}"
+)
+VERTEBRATA = 7742
+CATEGORIES = ("mito", "hemoglobin", "ribosomal", "mito_ribosomal")
+MITO = re.compile(r"^(MT|Mt|MtDNA|Mito|chrM|M|mitochondrion(_genome)?)$", re.I)
+PLASTID = re.compile(r"^(Pt|Pltd|chloroplast|plastid)$", re.I)
+SEQUENCE_FILE = re.compile(r"\.(?:chromosome|primary_assembly)\.([^.]+)\.gff3\.gz$")
+
+
+def get(url: str, attempts: int = 6) -> bytes:
+    """Return the body of a URL.
+
+    A failed request is tried again. A body cut short resumes with an HTTP
+    range request.
+    """
+    body = b""
+    for attempt in range(1, attempts + 1):
+        headers = {"Accept": "application/json"}
+        if body:
+            headers["Range"] = f"bytes={len(body)}-"
+        request = urllib.request.Request(url, headers=headers)
+        try:
+            with urllib.request.urlopen(request, timeout=120) as response:
+                if response.status != 206:
+                    body = b""
+                return body + response.read()
+        except http.client.IncompleteRead as error:
+            body += error.partial
+        except urllib.error.HTTPError as error:
+            if error.code in (400, 404) or attempt == attempts:
+                raise
+        except (OSError, http.client.HTTPException):
+            if attempt == attempts:
+                raise
+        time.sleep(attempt)
+    raise OSError(f"{url} failed after {attempts} attempts")
+
+
+def get_json(url: str):
+    return json.loads(get(url))
+
+
+def listing(url: str) -> list[str]:
+    """Return the entries of an FTP directory served over HTTPS."""
+    html = get(url).decode("utf-8", "replace")
+    return [name for name in re.findall(r'href="([^"?/][^"]*)"', html)]
+
+
+def checksums(url: str) -> dict[str, str]:
+    """Return the file names and values of an md5 or Ensembl checksum file."""
+    found = {}
+    for line in get(url).decode().splitlines():
+        field = line.split()
+        if len(field) == 2:
+            found[field[1].removeprefix("./")] = field[0]
+        elif len(field) == 3:
+            # Ensembl pads the BSD sum with zeros. cksum -o 1 does not.
+            found[field[2]] = f"{int(field[0])} {int(field[1])}"
+    return found
+
+
+def dataset_report(accession: str) -> dict:
+    """Return the NCBI Datasets report of an assembly, current or not."""
+    for query in ("", "?filters.assembly_version=all_assemblies"):
+        url = f"{DATASETS}/genome/accession/{accession}/dataset_report{query}"
+        if reports := get_json(url).get("reports"):
+            return reports[0]
+    raise SystemExit(f"NCBI Datasets has no assembly {accession}")
+
+
+def lineage(taxid: int) -> list[int]:
+    nodes = get_json(f"{DATASETS}/taxonomy/taxon/{taxid}")["taxonomy_nodes"]
+    return list(nodes[0]["taxonomy"].get("lineage", [])) + [taxid]
+
+
+def release_label(name: str) -> str:
+    """Return the release label of an annotation name.
+
+    GCF_000001405.40-RS_2026_11 gives RS_2026_11. NCBI Sus scrofa
+    Annotation Release 106 gives 106. FlyBase Release 6.54 gives
+    FlyBase_6.54.
+    """
+    if match := re.search(r"-(RS_\d{4}_\d{2})$", name):
+        return match.group(1)
+    if match := re.search(r"Annotation Release (\d+)$", name):
+        return match.group(1)
+    words = [word for word in name.split() if word != "Release"]
+    return "_".join(words)
+
+
+def genbank_report(accession: str) -> CommentedMap:
+    """Return the assembly report entry of a GenBank assembly."""
+    digits = accession[4:13]
+    base = f"{NCBI}/GCA/{digits[0:3]}/{digits[3:6]}/{digits[6:9]}/"
+    (directory,) = [e for e in listing(base) if e.startswith(f"{accession}_")]
+    directory = f"{base}{directory.rstrip('/')}/"
+    md5 = checksums(f"{directory}md5checksums.txt")
+    (name,) = [n for n in md5 if n.endswith("_assembly_report.txt")]
+    return CommentedMap(url=f"{directory}{name}", md5=md5[name])
+
+
+def refseq_directory(report: dict) -> tuple[str, bool]:
+    """Return the directory of the annotation files and whether it is pinned.
+
+    A pinned directory is an annotation release of NCBI. The latest
+    directory of the assembly is used otherwise.
+    """
+    accession = report["accession"]
+    taxid = report["organism"]["tax_id"]
+    name = report["annotation_info"]["name"]
+    candidates = []
+    if match := re.search(r"-RS_\d{4}_\d{2}$", name):
+        candidates.append(f"{NCBI}/annotation_releases/{taxid}/{name}/")
+    elif match := re.search(r"Annotation Release (\d+)$", name):
+        candidates.append(f"{NCBI}/annotation_releases/{taxid}/{match.group(1)}/")
+    digits = accession[4:13]
+    latest = f"{NCBI}/GCF/{digits[0:3]}/{digits[3:6]}/{digits[6:9]}/"
+    for pinned, base in [(True, url) for url in candidates] + [(False, latest)]:
+        try:
+            entries = listing(base)
+        except urllib.error.HTTPError:
+            continue
+        if any(entry.endswith("_genomic.gff.gz") for entry in entries):
+            return base, pinned
+        for entry in entries:
+            if entry.startswith(f"{accession}_"):
+                return f"{base}{entry.rstrip('/')}/", pinned
+    raise SystemExit(f"no annotation directory of {accession}")
+
+
+def assembly_report(url: str) -> list[list[str]]:
+    rows = []
+    for line in get(url).decode().splitlines():
+        if line and not line.startswith("#"):
+            rows.append(line.split("\t"))
+    return rows
+
+
+def organelle(rows: list[list[str]], kinds: tuple[str, ...]) -> list[str] | None:
+    """Return the report row of a mitochondrion or plastid."""
+    for row in rows:
+        if len(row) > 6 and row[3] in kinds:
+            return row
+    return None
+
+
+def flow(values) -> CommentedSeq:
+    seq = CommentedSeq(values)
+    seq.fa.set_flow_style()
+    return seq
+
+
+def member_source(taxid: int, manifest: dict) -> str:
+    for name, source in manifest["members"].items():
+        if taxid in (source.get("taxa") or []):
+            return name
+    return "blast"
+
+
+def categories(mito: str | None, taxa: list[int]) -> CommentedSeq:
+    wanted = [
+        category
+        for category in CATEGORIES
+        if (category != "mito" or mito)
+        and (category != "hemoglobin" or VERTEBRATA in taxa)
+    ]
+    return flow(wanted)
+
+
+def entry(
+    report: dict,
+    accession: str,
+    name: str,
+    aliases: list[str],
+    source: str,
+    release: str,
+    mito: str | None,
+    plastid: str | None,
+    members: str,
+    taxa: list[int],
+    notes: list[str],
+    files: dict,
+) -> CommentedMap:
+    ref = CommentedMap()
+    ref["organism"] = report["organism"]["organism_name"]
+    ref["taxid"] = report["organism"]["tax_id"]
+    ref["assembly"] = CommentedMap(
+        accession=accession, name=name, aliases=flow([a for a in aliases if a])
+    )
+    label = DoubleQuotedScalarString(release) if release.isdigit() else release
+    ref["annotation"] = CommentedMap(source=source, release=label)
+    ref["mito"] = mito
+    if plastid:
+        ref["plastid"] = plastid
+    ref["members"] = members
+    ref["categories"] = categories(mito, taxa)
+    if notes:
+        ref["notes"] = notes
+    ref["files"] = files
+    return ref
+
+
+def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
+    accession = report["accession"]
+    info = report["assembly_info"]
+    directory, pinned = refseq_directory(report)
+    md5 = checksums(f"{directory}md5checksums.txt")
+
+    def file(suffix: str) -> CommentedMap:
+        (name,) = [n for n in md5 if n.startswith(accession) and n.endswith(suffix)]
+        return CommentedMap(url=f"{directory}{name}", md5=md5[name])
+
+    report_file = file("_assembly_report.txt")
+    rows = assembly_report(report_file["url"])
+    notes = []
+    if not pinned:
+        notes.append(
+            f"RefSeq takes this annotation from {report['annotation_info']['name']}. "
+            "NCBI serves it from the latest assembly directory. A new release "
+            "replaces the files there."
+        )
+    mito = None
+    if row := organelle(rows, ("Mitochondrion",)):
+        if row[6] != "na":
+            mito = row[6]
+        else:
+            notes.append(
+                f"The GenBank assembly includes the mitochondrial genome {row[4]}. "
+                "The RefSeq annotation leaves it out. It has no mito list."
+            )
+    else:
+        notes.append("The assembly has no mitochondrial sequence. It has no mito list.")
+    row = organelle(rows, ("Chloroplast", "Plastid"))
+    plastid = row[6] if row and row[6] != "na" else None
+
+    taxid = report["organism"]["tax_id"]
+    taxa = lineage(taxid)
+    members = member_source(taxid, manifest)
+    label = release or release_label(report["annotation_info"]["name"])
+    bundle = f"{accession}__RefSeq-{label}"
+    files = CommentedMap(annotation=file("_genomic.gff.gz"))
+    files["assembly_report"] = report_file
+    # BLAST searches the proteins of its own targets and of the human reference.
+    if members == "blast" or bundle == manifest["blast"]["human"]:
+        files["proteins"] = file("_protein.faa.gz")
+    ref = entry(
+        report,
+        accession,
+        info["assembly_name"],
+        [report.get("paired_accession"), info.get("synonym")],
+        "RefSeq",
+        label,
+        mito,
+        plastid,
+        members,
+        taxa,
+        notes,
+        files,
+    )
+    return bundle, ref, taxa
+
+
+def ensembl_genome(taxid: int, genbank: str) -> dict | None:
+    """Return the Ensembl genome with the accession number of genbank."""
+    try:
+        genomes = get_json(f"{ENSEMBL_REST}/info/genomes/taxonomy/{taxid}")
+    except urllib.error.HTTPError:
+        return None
+    number = genbank.split(".")[0]
+    matches = [
+        genome
+        for genome in genomes
+        if (genome.get("assembly_accession") or "").split(".")[0] == number
+    ]
+    matches.sort(key=lambda genome: genome["division"] != "EnsemblVertebrates")
+    return matches[0] if matches else None
+
+
+def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple | None:
+    genbank = report.get("paired_accession")
+    genome = genbank and ensembl_genome(report["organism"]["tax_id"], genbank)
+    if not genome:
+        return None
+    division = genome["division"]
+    name = genome["name"]
+    if division == "EnsemblVertebrates":
+        release = str(get_json(f"{ENSEMBL_REST}/info/data")["releases"][0])
+        base = ENSEMBL.format(release=release)
+        source = "Ensembl"
+    else:
+        release = str(get_json(f"{ENSEMBL_REST}/info/eg_version")["version"])
+        short = division.removeprefix("Ensembl").lower()
+        base = ENSEMBL_GENOMES.format(division=short, release=release)
+        source = division
+
+    gff3 = f"{base}/gff3/{name}/"
+    sums = checksums(f"{gff3}CHECKSUMS")
+    (annotation,) = [
+        file
+        for file in sums
+        if re.search(r"\.[0-9]+\.gff3\.gz$", file)
+        and not re.search(r"\.(chr|abinitio|chromosome|primary_assembly)\.", file)
+    ]
+    sequences = [m.group(1) for file in sums if (m := SEQUENCE_FILE.search(file))]
+    mito = next((s for s in sequences if MITO.match(s)), None)
+    plastid = next((s for s in sequences if PLASTID.match(s)), None)
+    notes = []
+    if refseq["mito"] and not mito:
+        notes.append("Ensembl has no mitochondrial sequence file. It has no mito list.")
+
+    files = CommentedMap(
+        annotation=CommentedMap(url=f"{gff3}{annotation}", sum=sums[annotation])
+    )
+    accession = genome["assembly_accession"]
+    files["assembly_report"] = genbank_report(accession)
+    if refseq["members"] == "blast":
+        pep = f"{base}/fasta/{name}/pep/"
+        peps = checksums(f"{pep}CHECKSUMS")
+        (proteins,) = [file for file in peps if file.endswith(".pep.all.fa.gz")]
+        files["proteins"] = CommentedMap(url=f"{pep}{proteins}", sum=peps[proteins])
+    ref = entry(
+        report,
+        accession,
+        genome["assembly_name"],
+        [report["accession"], genome.get("assembly_ucsc")]
+        + list(refseq["assembly"]["aliases"][1:]),
+        source,
+        release,
+        mito,
+        plastid,
+        refseq["members"],
+        taxa,
+        notes,
+        files,
+    )
+    aliases = list(dict.fromkeys(ref["assembly"]["aliases"]))
+    ref["assembly"]["aliases"] = flow(aliases)
+    return f"{accession}__{source}-{release}", ref
+
+
+def share_aliases(refseq: CommentedMap, ensembl: CommentedMap) -> None:
+    """Give the RefSeq entry the UCSC name that only Ensembl knows."""
+    aliases = list(refseq["assembly"]["aliases"])
+    for alias in ensembl["assembly"]["aliases"]:
+        if alias not in aliases and not alias.startswith(("GCF_", "GCA_")):
+            aliases.append(alias)
+    refseq["assembly"]["aliases"] = flow(aliases)
+
+
+def main() -> None:
+    cli = common.parser(__doc__)
+    cli.add_argument(
+        "accessions", nargs="+", metavar="ACCESSION", help="A RefSeq assembly."
+    )
+    cli.add_argument(
+        "--release",
+        metavar="LABEL",
+        help="The release label of the RefSeq bundle. It overrides the label "
+        "from the annotation name.",
+    )
+    cli.add_argument(
+        "--no-ensembl", action="store_true", help="Do not look for an Ensembl twin."
+    )
+    cli.add_argument(
+        "--force", action="store_true", help="Overwrite existing reference files."
+    )
+    cli.add_argument(
+        "--dry-run", action="store_true", help="Print the entries. Write nothing."
+    )
+    args = cli.parse_args()
+    manifest = common.load_manifest()
+
+    entries = []
+    for accession in args.accessions:
+        report = dataset_report(accession)
+        bundle, ref, taxa = refseq_entry(report, manifest, args.release)
+        entries.append((bundle, ref))
+        if not args.no_ensembl and (twin := ensembl_entry(report, ref, taxa)):
+            entries.append(twin)
+            share_aliases(ref, twin[1])
+
+    handler = common.yaml()
+    for bundle, ref in entries:
+        path = common.REFERENCES / f"{bundle}.yaml"
+        if args.dry_run:
+            print(f"# {path.name}")
+            handler.dump(ref, sys.stdout)
+        elif path.exists() and not args.force:
+            print(f"kept     {path}")
+        else:
+            path.parent.mkdir(exist_ok=True)
+            handler.dump(ref, path)
+            print(f"wrote    {path}")
+
+
+if __name__ == "__main__":
+    main()

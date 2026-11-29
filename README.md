@@ -33,6 +33,12 @@ repository root:
    Alliance does not cover. Run `uv run scripts/build.py` again
    afterwards.
 
+To add a genome, run `uv run scripts/add.py ACCESSION` with its RefSeq
+accession, such as `GCF_000001405.40`. It writes the files of the RefSeq
+annotation and of the Ensembl annotation of the same assembly into
+`references/`. Read each new file and add notes on its caveats. Then run
+the steps above.
+
 ## Releases
 
 Releases follow semantic versioning. A major version changes the file
