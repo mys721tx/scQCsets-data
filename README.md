@@ -52,7 +52,7 @@ repository root:
 pip install -r requirements.txt
 black --check scripts tests
 ruff check scripts tests
-pytest
+pytest --cov=scripts
 ```
 
 ## License
