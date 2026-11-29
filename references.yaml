@@ -1,7 +1,7 @@
 # Reference genomes and the files their lists are built from.
 #
 # Each file has a url and checksums. sha256 is computed here.
-# scripts/download.sh checks it. md5 is computed here too. For NCBI files
+# scripts/download.py checks it. md5 is computed here too. For NCBI files
 # it matches the md5 NCBI publishes. sum is the BSD checksum Ensembl
 # publishes. retrieved is the download date. file names the local copy
 # in raw/ when it differs from the URL. member names the entry to read
@@ -16,9 +16,11 @@ categories:
     hgnc_groups: [728, 729]
   mito_ribosomal:
     hgnc_groups: [646]
+
 # Members of a category come from HGNC for human and MGI for mouse. Other
 # species use Alliance orthology when Alliance covers them. The rest use
-# scripts/rbh.sh against the proteins of the human reference named here.
+# BLAST against the proteins of the human reference named here. That step
+# is scripts/members.py blast.
 blast:
   human: GCF_000001405.40__RefSeq-RS_2026_11
 resources:

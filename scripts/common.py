@@ -1,0 +1,97 @@
+"""Shared helpers for the scripts that read references.yaml."""
+
+import argparse
+import gzip
+import zipfile
+from collections.abc import Iterable, Iterator
+from pathlib import Path
+
+from ruamel.yaml import YAML
+
+ROOT = Path(__file__).resolve().parent.parent
+MANIFEST = ROOT / "references.yaml"
+RAW = ROOT / "raw"
+
+# Bytes that are not UTF-8 pass through unchanged.
+ERRORS = "surrogateescape"
+
+
+def parser(doc: str) -> argparse.ArgumentParser:
+    """Return an argument parser whose help is a module docstring.
+
+    The first line of the docstring is the description. The rest is shown
+    after the options. Its line breaks are kept.
+    """
+    summary, _, details = doc.strip().partition("\n")
+    return argparse.ArgumentParser(
+        description=summary,
+        epilog=details.strip() or None,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+
+
+def represent_null(dumper, _):
+    """Write null as null. ruamel.yaml would leave the value empty."""
+    return dumper.represent_scalar("tag:yaml.org,2002:null", "null")
+
+
+def yaml() -> YAML:
+    """Return a YAML reader and writer that keeps comments and layout."""
+    handler = YAML()
+    handler.preserve_quotes = True
+    handler.width = 4096
+    handler.indent(mapping=2, sequence=4, offset=2)
+    handler.representer.add_representer(type(None), represent_null)
+    return handler
+
+
+def load_manifest() -> dict:
+    return yaml().load(MANIFEST)
+
+
+def save_manifest(manifest: dict) -> None:
+    yaml().dump(manifest, MANIFEST)
+
+
+def local_path(entry: dict) -> Path:
+    """Return the local path in raw/ of a file entry."""
+    return RAW / (entry.get("file") or entry["url"].rsplit("/", 1)[-1])
+
+
+def read_lines(entry: dict) -> Iterator[str]:
+    """Yield the decompressed lines of a file entry.
+
+    A .gz file is gunzipped. A .zip file is unzipped. The entry's member
+    names the zip entry to read. Without it every entry is read.
+    """
+    path = local_path(entry)
+    if path.suffix == ".gz":
+        with gzip.open(path, "rt", encoding="utf-8", errors=ERRORS) as handle:
+            yield from handle
+    elif path.suffix == ".zip":
+        with zipfile.ZipFile(path) as archive:
+            names = [entry["member"]] if "member" in entry else archive.namelist()
+            for name in names:
+                with archive.open(name) as handle:
+                    for line in handle:
+                        yield line.decode("utf-8", errors=ERRORS)
+    else:
+        with open(path, encoding="utf-8", errors=ERRORS) as handle:
+            yield from handle
+
+
+def read_tsv(path: Path) -> list[list[str]]:
+    """Return the rows of a TSV file without its header."""
+    with open(path, encoding="utf-8", errors=ERRORS) as handle:
+        handle.readline()
+        return [line.rstrip("\n").split("\t") for line in handle]
+
+
+def write_tsv(path: Path, header: Iterable[str], rows: Iterable[Iterable]) -> int:
+    """Write a TSV file and return its number of rows."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    lines = ["\t".join(str(value) for value in row) + "\n" for row in rows]
+    path.write_text(
+        "\t".join(header) + "\n" + "".join(lines), encoding="utf-8", errors=ERRORS
+    )
+    return len(lines)
