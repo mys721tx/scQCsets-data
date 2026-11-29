@@ -1,25 +1,30 @@
 #!/bin/sh
-# Print the genes of a gzipped GFF3 whose HGNC IDs are in a list.
-# Usage: scripts/hgnc.sh ASSEMBLY_REPORT MEMBERS.tsv ANNOTATION.gff3.gz
+# Print the genes of a gzipped GFF3 whose HGNC or MGI IDs are in a list.
+# Usage: scripts/xref.sh ASSEMBLY_REPORT MEMBERS.tsv ANNOTATION.gff3.gz
 #
-# MEMBERS.tsv is the output of scripts/hgnc_group.sh. Only genes on the
-# primary assembly count. The assembly report names those sequences.
-# RefSeq gives the HGNC ID in Dbxref. Ensembl gives it in description.
-# The output has the same columns as scripts/mito.sh.
+# The first column of MEMBERS.tsv holds the IDs. Its header is hgnc_id
+# or mgi_id. Only genes on chromosomes and their scaffolds count. Genes on
+# alternate loci and patches do not. RefSeq gives the ID in Dbxref.
+# Ensembl gives it in description. The output has the same columns as
+# scripts/mito.sh.
 set -eu
 
 gzip -dc "$3" | awk -F '\t' '
 BEGIN { OFS = "\t"; print "gene_id", "Name", "biotype" }
 FILENAME == ARGV[1] {
-    if ($0 !~ /^#/ && $8 == "Primary Assembly") {
+    if ($0 !~ /^#/ && $2 !~ /^(alt-scaffold|fix-patch|novel-patch)$/) {
         primary[$1] = 1; primary[$5] = 1; primary[$7] = 1
     }
     next
 }
-FILENAME == ARGV[2] { if (FNR > 1) member[$1] = 1; next }
+FILENAME == ARGV[2] {
+    if (FNR == 1) prefix = toupper(substr($1, 1, index($1, "_") - 1)) ":[0-9]+"
+    else member[$1] = 1
+    next
+}
 !($1 in primary) { next }
 $3 != "gene" && $3 != "ncRNA_gene" && $3 != "pseudogene" { next }
-match($9, /HGNC:[0-9]+/) && (substr($9, RSTART, RLENGTH) in member) {
+match($9, prefix) && (substr($9, RSTART, RLENGTH) in member) {
     id = ""; name = ""; biotype = ""
     n = split($9, attributes, ";")
     for (i = 1; i <= n; i++) {
