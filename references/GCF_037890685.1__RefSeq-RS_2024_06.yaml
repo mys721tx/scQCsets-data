@@ -1,0 +1,28 @@
+organism: Hydra vulgaris
+taxid: 6087
+assembly:
+  accession: GCF_037890685.1
+  name: HydraT2T_105
+  aliases: [GCA_037890685.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: NC_011220.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6087/GCF_037890685.1-RS_2024_06/GCF_037890685.1_HydraT2T_105_genomic.gff.gz
+    md5: 1495dfc421835a2d724d52dad0a50511
+    sha256: 47ca75cbd1e02e5c6c3c93d16e2504d4bb1d811dad659239a32f3c97f6b59a75
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6087/GCF_037890685.1-RS_2024_06/GCF_037890685.1_HydraT2T_105_assembly_report.txt
+    md5: 1afe776a22c12bf47fb38f0d2f242050
+    sha256: 1b4456275aec8f7f274ce1d69001c56b04b945853912cb13b491c8b226166f95
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6087/GCF_037890685.1-RS_2024_06/GCF_037890685.1_HydraT2T_105_protein.faa.gz
+    md5: ebc71b11720932d1fe7cb6c98ce7b4a2
+    sha256: f34f15f7ad4d5525d7b103c9a7d845968a426a5b395809e687f14fcbbe749fff
+    retrieved: "2026-11-29"

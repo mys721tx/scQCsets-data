@@ -1,0 +1,30 @@
+organism: Hydra vulgaris
+taxid: 6087
+assembly:
+  accession: GCF_038396675.1
+  name: HydraT2T_AEP
+  aliases: [GCA_038396675.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6087/GCF_038396675.1-RS_2024_06/GCF_038396675.1_HydraT2T_AEP_genomic.gff.gz
+    md5: f3e717c5d54f99e260f3d38c47d7b39d
+    sha256: a578f92db68ec16cdb61bb4fca07fb83a2f984cc558507cf4081b82b48e50fda
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6087/GCF_038396675.1-RS_2024_06/GCF_038396675.1_HydraT2T_AEP_assembly_report.txt
+    md5: 9d4a4db7ff4b5219e522942f05cc51a7
+    sha256: e2b88d67f7ba846199afd82529e98cbe75eaef13221c129b2f6151cd36f0b19b
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6087/GCF_038396675.1-RS_2024_06/GCF_038396675.1_HydraT2T_AEP_protein.faa.gz
+    md5: e9bb376a398c8604a02ebf638f785425
+    sha256: 40b497b81dfc44f555621e2f03004f652248f614474761d20412c146e43e3072
+    retrieved: "2026-11-29"

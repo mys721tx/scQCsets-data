@@ -1,0 +1,33 @@
+organism: Hydra vulgaris
+taxid: 6087
+assembly:
+  accession: GCA_038396675.1
+  name: HydraT2T_AEP
+  aliases: [GCF_038396675.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+accepted: [unnamed]
+notes:
+  - The annotation gives most genes of the mito_ribosomal and ribosomal lists no Name.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/hydra_vulgaris_gca038396675v1rs/Hydra_vulgaris_gca038396675v1rs.HydraT2T_AEP.63.gff3.gz
+    sum: 50775 8452
+    sha256: a1e70458ee8edda848b8b9ff22307b75b6c5ddca8ce6a7163dc4f6432b84b6d1
+    md5: e73a72d59b2011d1a14726f957cf353e
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/038/396/675/GCA_038396675.1_HydraT2T_AEP/GCA_038396675.1_HydraT2T_AEP_assembly_report.txt
+    md5: 74e088350d16dc3aed107a91115c5d8e
+    sha256: f840e19e77349931d3bf17ea10a28740254b484a4e46fcc7da0121eb4b67df37
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/hydra_vulgaris_gca038396675v1rs/pep/Hydra_vulgaris_gca038396675v1rs.HydraT2T_AEP.pep.all.fa.gz
+    sum: 44549 8647
+    sha256: 1cdf44fdace825c51d0ba4379e53a89e8204749cb8c78553fe4fbb7645ad1bef
+    md5: 34483e01e626fdcf6a254aac8f739952
+    retrieved: "2026-11-29"
