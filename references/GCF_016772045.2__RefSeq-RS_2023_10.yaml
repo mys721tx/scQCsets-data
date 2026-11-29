@@ -1,0 +1,26 @@
+organism: Ovis aries
+taxid: 9940
+assembly:
+  accession: GCF_016772045.2
+  name: ARS-UI_Ramb_v3.0
+  aliases: [GCA_016772045.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM028731.1. The RefSeq annotation leaves it out. It has no mito list.
+  - The ribosomal list has 338 genes. 76 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9940/GCF_016772045.2-RS_2023_10/GCF_016772045.2_ARS-UI_Ramb_v3.0_genomic.gff.gz
+    md5: 09b07f5d2830d6e122e932e0fcbe18a4
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9940/GCF_016772045.2-RS_2023_10/GCF_016772045.2_ARS-UI_Ramb_v3.0_assembly_report.txt
+    md5: 81ee2515e68e9017d74c311c2e6eb4c1
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9940/GCF_016772045.2-RS_2023_10/GCF_016772045.2_ARS-UI_Ramb_v3.0_protein.faa.gz
+    md5: 4255c426e6de086f8aa01baeee3c6246
