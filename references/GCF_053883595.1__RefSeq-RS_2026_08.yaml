@@ -1,0 +1,30 @@
+organism: Heterocephalus glaber
+taxid: 10181
+assembly:
+  accession: GCF_053883595.1
+  name: H.glaber_assembly_v1.0
+  aliases: [GCA_053883595.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome AP040283.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10181/GCF_053883595.1-RS_2026_08/GCF_053883595.1_H.glaber_assembly_v1.0_genomic.gff.gz
+    md5: 0906342f277d0b0ae3548c37f10aef22
+    sha256: e4e80b1e258101e136078f07df8215f19d6168da257b6a34b65b9fa5b3dfa3a0
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10181/GCF_053883595.1-RS_2026_08/GCF_053883595.1_H.glaber_assembly_v1.0_assembly_report.txt
+    md5: b5e67540b6dde4688572ef3706609233
+    sha256: 8e41613a0cf61178f21d77102e1166eb357a719c2ab198c6408cf807c963c3bb
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10181/GCF_053883595.1-RS_2026_08/GCF_053883595.1_H.glaber_assembly_v1.0_protein.faa.gz
+    md5: d643cd6441479fb0e1502083e55f3389
+    sha256: 385c30c7a5fc7d1580af41feffe32e9ef2df32faffb19533880cb52cbbe00a12
+    retrieved: "2026-11-29"
