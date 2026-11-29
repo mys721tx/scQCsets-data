@@ -1,0 +1,32 @@
+organism: Zea mays
+taxid: 4577
+assembly:
+  accession: GCF_902167145.1
+  name: Zm-B73-REFERENCE-NAM-5.0
+  aliases: [GCA_902167145.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: NC_007982.1
+plastid: NC_001666.2
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The ribosomal list has 321 genes. Each ribosomal protein of this plant has a family of paralogs.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4577/GCF_902167145.1-RS_2025_02/GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_genomic.gff.gz
+    md5: d29888159bd6df944e622b825ac658fd
+    sha256: c346640f06bfed314e00173a4fb8dc2ca85952ef9f6c82dfa3c23b3c08fe4675
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4577/GCF_902167145.1-RS_2025_02/GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_assembly_report.txt
+    md5: dc73b1beab18282f55a953185a17cb6d
+    sha256: 6d47626289fd8a25b484fbd9fc94dec3d677220d3a0e847c1116c795fb017ed4
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4577/GCF_902167145.1-RS_2025_02/GCF_902167145.1_Zm-B73-REFERENCE-NAM-5.0_protein.faa.gz
+    md5: e1b1267b87364098eb284120041342d5
+    sha256: c72c1000decf8948fcfce4c4019043d2a9072aa8c02c036001a2ca8ebe3f2886
+    retrieved: "2026-11-29"
