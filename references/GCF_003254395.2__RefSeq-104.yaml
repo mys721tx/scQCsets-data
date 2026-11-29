@@ -1,0 +1,24 @@
+organism: Apis mellifera
+taxid: 7460
+assembly:
+  accession: GCF_003254395.2
+  name: Amel_HAv3.1
+  aliases: [GCA_003254395.2]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM009947.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7460/104/GCF_003254395.2_Amel_HAv3.1/GCF_003254395.2_Amel_HAv3.1_genomic.gff.gz
+    md5: 1131d4a4996935cbee56f86fc94c185f
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7460/104/GCF_003254395.2_Amel_HAv3.1/GCF_003254395.2_Amel_HAv3.1_assembly_report.txt
+    md5: ebc3236492f6ec345b18855ba035d2e7
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7460/104/GCF_003254395.2_Amel_HAv3.1/GCF_003254395.2_Amel_HAv3.1_protein.faa.gz
+    md5: 392f5344a0432eb55fccfe2b76f92e24
