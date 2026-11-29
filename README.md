@@ -38,6 +38,8 @@ repository root:
    lists of one assembly that disagree, and lists that are empty,
    inflated, mostly pseudogenes, or mostly unnamed. A reference lists the
    flags that were reviewed under `accepted`.
+6. `uv run scripts/fixture.py` writes `fixture/genomes.tsv`. It holds
+   good and bad genes of every bundle for the tests of scqcsets.
 
 To add a genome, run `uv run scripts/add.py ACCESSION` with its RefSeq
 accession, such as `GCF_000001405.40`. It writes the files of the RefSeq
