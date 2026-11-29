@@ -23,6 +23,7 @@ examples:
 
 import datetime
 import hashlib
+import os
 import shutil
 import sys
 import time
@@ -111,7 +112,9 @@ def main() -> None:
         if path.exists() and want and digest(path, "sha256") == want:
             print(f"ok        {path}")
             continue
-        part = path.with_name(path.name + ".part")
+        # Each process gets its own partial file. Parallel runs then cannot
+        # write into the same one.
+        part = path.with_name(f"{path.name}.{os.getpid()}.part")
         fetch(entry["url"], part)
         got = digest(part, "sha256")
         if not want:

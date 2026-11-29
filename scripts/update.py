@@ -5,8 +5,9 @@
 """Add and build the new annotations of one species.
 
 TARGET is an NCBI taxid or a RefSeq accession. A taxid takes every
-current RefSeq annotation of the taxon that references/ lacks, with its
-Ensembl twin. The script then runs the pipeline on those bundles only.
+current RefSeq annotation of the taxon, with its Ensembl twin. The script
+runs the pipeline on the bundles that references/ lacks or that have no
+lists yet. A run that stopped early resumes.
 
   1. add.py writes the reference files.
   2. download.py fetches their files and the resources.
@@ -24,7 +25,6 @@ examples:
   BLAST_BIN=/usr/local/ncbi/blast/bin uv run scripts/update.py GCF_049350105.2
 """
 
-import re
 import subprocess
 import sys
 from pathlib import Path
@@ -48,21 +48,33 @@ def run(script: str, *args: str) -> str:
     return result.stdout
 
 
-def accessions(target: str, manifest: dict) -> list[str]:
+def pending(target: str, manifest: dict) -> dict[str, list[str]]:
+    """Return the accessions of a target with their unfinished bundles.
+
+    A bundle is unfinished when references/ lacks it or bundles/ has no
+    lists for it. A run that stopped early then resumes.
+    """
     if target.startswith("GCF_"):
-        return [target]
-    taxid = int(target)
+        reports = [discover.add.dataset_report(target)]
+    else:
+        reports = discover.annotations(int(target))
     labels = manifest.get("release_labels") or {}
     known = set(manifest["references"])
-    found = []
-    for report in discover.annotations(taxid):
+    found = {}
+    for report in reports:
         label = discover.add.release_label(report["annotation_info"]["name"], labels)
         bundles = [
             f"{report['accession']}__RefSeq-{label}",
             discover.ensembl_bundle(report),
         ]
-        if any(bundle and bundle not in known for bundle in bundles):
-            found.append(report["accession"])
+        unfinished = [
+            bundle
+            for bundle in bundles
+            if bundle
+            and (bundle not in known or not (common.ROOT / "bundles" / bundle).is_dir())
+        ]
+        if unfinished:
+            found[report["accession"]] = unfinished
     return found
 
 
@@ -71,13 +83,14 @@ def main() -> None:
     cli.add_argument("target", metavar="TARGET", help="A taxid or RefSeq accession.")
     args = cli.parse_args()
     manifest = common.load_manifest()
-    wanted = accessions(args.target, manifest)
+    wanted = pending(args.target, manifest)
     if not wanted:
         print("Nothing to add.")
         return
 
-    written = run("add.py", *wanted)
-    bundles = re.findall(r"^wrote +.*/references/(.+)\.yaml$", written, re.M)
+    run("add.py", *wanted)
+    known = set(common.load_manifest()["references"])
+    bundles = [b for found in wanted.values() for b in found if b in known]
     if not bundles:
         print("No new reference files.")
         return
