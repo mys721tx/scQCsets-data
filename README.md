@@ -87,6 +87,18 @@ ruff check scripts tests
 pytest --cov=scripts
 ```
 
+## Commits
+
+`.pre-commit-config.yaml` checks line endings, final newlines, links, and
+file names before each commit. It also runs black and ruff. It runs gitlint
+on each commit message. gitlint checks the title and the line widths.
+Install the hooks once:
+
+```
+uv tool install pre-commit
+pre-commit install
+```
+
 ## License
 
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)

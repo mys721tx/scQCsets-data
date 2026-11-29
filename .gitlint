@@ -1,0 +1,15 @@
+# Commit message rules that a program can check.
+[general]
+ignore-merge-commits=true
+
+[title-max-length]
+line-length=50
+
+# A conventional type, an optional scope, and no punctuation after the
+# colon. Dots and underscores may join the parts of a file name or version.
+# The project name scQCsets-data keeps its hyphen.
+[title-match-regex]
+regex=^(build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test)(\([a-z0-9-]+\))?: (scQCsets-data|[A-Za-z0-9]+([._][A-Za-z0-9]+)*)( (scQCsets-data|[A-Za-z0-9]+([._][A-Za-z0-9]+)*))*$
+
+[body-max-line-length]
+line-length=72
