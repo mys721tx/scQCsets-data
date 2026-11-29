@@ -40,6 +40,7 @@ examples:
 import re
 import sys
 from pathlib import Path
+from urllib.parse import unquote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
@@ -64,7 +65,11 @@ GTF_BIOTYPE = re.compile(r'gene_biotype "([^"]*)"')
 
 
 def gff3_gene(attributes: str, id_fallback: bool) -> tuple[str, str, str]:
-    """Return gene_id, Name, and biotype from GFF3 attributes."""
+    """Return gene_id, Name, and biotype from GFF3 attributes.
+
+    GFF3 escapes characters such as ; and , as %3B and %2C. The values are
+    decoded.
+    """
     gene_id = raw_id = name = biotype = ""
     for item in attributes.split(";"):
         key, _, value = item.partition("=")
@@ -80,7 +85,7 @@ def gff3_gene(attributes: str, id_fallback: bool) -> tuple[str, str, str]:
             biotype = value
     if not gene_id and id_fallback:
         gene_id = re.sub(r"^[^:]*:", "", raw_id, count=1)
-    return gene_id, name, biotype
+    return unquote(gene_id), unquote(name), unquote(biotype)
 
 
 def primary_seqids(report: Path) -> set[str]:

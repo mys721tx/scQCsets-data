@@ -44,6 +44,8 @@ def test_gff3_gene_sources():
     assert build.gff3_gene(refseq, False) == ("3043", "HBB", "protein_coding")
     assert build.gff3_gene("ID=gene:KH.C1.1;Name=x", True) == ("KH.C1.1", "x", "")
     assert build.gff3_gene("ID=gene:KH.C1.1", False)[0] == ""
+    escaped = "ID=gene:AT5G13550;Name=SULTR4%3B1;biotype=protein_coding"
+    assert build.gff3_gene(escaped, False)[1] == "SULTR4;1"
 
 
 def test_primary_seqids(root):
