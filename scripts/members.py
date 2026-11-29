@@ -6,8 +6,8 @@
 
 A snapshot lists the members of one category. Each category of
 references.yaml that has HGNC groups gets one snapshot from each source.
-Run the steps in this order: hgnc, mgi, zfin, flybase, build.py, blast,
-and build.py again.
+Run the steps in this order: hgnc, mgi, zfin, flybase, wormbase,
+build.py, blast, and build.py again.
 
 sources:
   hgnc   Writes hgnc/CATEGORY.tsv from the HGNC REST API. It holds every
@@ -25,6 +25,8 @@ sources:
          reference uses.
   flybase
          Writes flybase/CATEGORY.tsv the same way for fly genes.
+  wormbase
+         Writes wormbase/CATEGORY.tsv the same way for worm genes.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
          are blast. It reads the human lists in bundles/. Build those
          first.
@@ -337,10 +339,10 @@ def main() -> None:
     cli = parser(__doc__)
     cli.add_argument(
         "source",
-        choices=["hgnc", "mgi", "zfin", "flybase", "blast"],
+        choices=["hgnc", "mgi", "zfin", "flybase", "wormbase", "blast"],
         metavar="SOURCE",
-        help="One of hgnc, mgi, zfin, flybase, or blast. Each is described "
-        "below.",
+        help="One of hgnc, mgi, zfin, flybase, wormbase, or blast. Each is "
+        "described below.",
     )
     args = cli.parse_args()
     manifest = load_manifest()
