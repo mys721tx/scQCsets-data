@@ -5,9 +5,9 @@
 #
 # The first column of MEMBERS.tsv holds the IDs. Its header is hgnc_id,
 # mgi_id, or zfin_id. Only genes on chromosomes and their scaffolds
-# count. Genes on alternate loci and patches do not. RefSeq gives the ID in Dbxref.
-# Ensembl gives it in description. The output has the same columns as
-# scripts/mito.sh.
+# count. Genes on alternate loci and patches do not. RefSeq gives the ID
+# in Dbxref. Ensembl gives it in description. The output has the same
+# columns as scripts/mito.sh.
 set -eu
 
 gzip -dc "$3" | awk -F '\t' '
