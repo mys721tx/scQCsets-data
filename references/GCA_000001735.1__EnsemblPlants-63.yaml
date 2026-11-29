@@ -1,7 +1,7 @@
 organism: Arabidopsis thaliana
 taxid: 3702
 assembly:
-  accession: GCA_000001735.2
+  accession: GCA_000001735.1
   name: TAIR10
   aliases: [GCF_000001735.4, TAIR10.1]
 annotation:
@@ -24,9 +24,9 @@ files:
     md5: fa754c524492674cbbc8434e4937b04c
     retrieved: "2026-11-29"
   assembly_report:
-    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_assembly_report.txt
-    sha256: 12ce7833ce4d38b8ad49256e5fbe8eec6b6d4f870ec39ae698f9d74bcb750e19
-    md5: a0fafa5fc5214c21f49ca3415640f033
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/001/735/GCA_000001735.1_TAIR10/GCA_000001735.1_TAIR10_assembly_report.txt
+    sha256: d7747ac4f84d79c12bea5413a12a50dcb0875ceb0e75632c7738a21612e778f4
+    md5: 98d358c51b50629a84dcd89e280d4811
     retrieved: "2026-11-29"
   proteins:
     url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/arabidopsis_thaliana/pep/Arabidopsis_thaliana.TAIR10.pep.all.fa.gz
