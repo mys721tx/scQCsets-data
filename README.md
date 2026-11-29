@@ -2,6 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24658673.svg)](https://doi.org/10.5281/zenodo.24658673)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
 scQCsets-data builds gene lists for single-cell transcriptomics quality
 control. Its releases distribute the lists to
@@ -101,4 +102,9 @@ pre-commit install
 
 ## License
 
+The gene lists and the other data are under the
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)
+license. The scripts and tests are under the
+[GNU General Public License, version 3 or later](https://www.gnu.org/licenses/gpl-3.0.html).
+`LICENSE` holds both texts. Each code file names its license in an SPDX
+line.

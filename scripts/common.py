@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
 """Shared helpers for the scripts that read the manifest.
 
 The manifest is references.yaml and the files of references/.
