@@ -11,7 +11,8 @@ Ensembl twin. The script then runs the pipeline on those bundles only.
   1. add.py writes the reference files.
   2. download.py fetches their files and the resources.
   3. members.py refreshes the snapshots of their member source. A blast
-     source searches only the new bundles.
+     source searches only the new bundles. It fetches the human reference
+     first.
   4. build.py writes their lists.
   5. check.py reports their flags.
 
@@ -87,6 +88,8 @@ def main() -> None:
     for source in sorted(sources - {"blast"}):
         run("members.py", source)
     if "blast" in sources:
+        # BLAST searches the proteins of the human reference too.
+        run("download.py", manifest["blast"]["human"])
         run("members.py", "blast", *bundles)
     run("build.py", *bundles)
 
