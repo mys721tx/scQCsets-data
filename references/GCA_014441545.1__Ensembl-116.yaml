@@ -1,0 +1,29 @@
+organism: Canis lupus familiaris
+taxid: 9615
+assembly:
+  accession: GCA_014441545.1
+  name: ROS_Cfam_1.0
+  aliases: [GCF_014441545.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated, unnamed, twin_mismatch]
+notes:
+  - The ribosomal list has 370 genes. 83 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+  - The annotation gives most genes of the ribosomal list no Name.
+  - The hemoglobin list has 6 genes here and 11 in GCF_014441545.1__RefSeq-106.
+  - The ribosomal list has 370 genes here and 310 in GCF_014441545.1__RefSeq-106.
+  - The RefSeq and Ensembl annotations model these genes differently.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/canis_lupus_familiaris/Canis_lupus_familiaris.ROS_Cfam_1.0.116.gff3.gz
+    sum: 62888 16627
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/441/545/GCA_014441545.1_ROS_Cfam_1.0/GCA_014441545.1_ROS_Cfam_1.0_assembly_report.txt
+    md5: e33d67b7ea3ecbc9b2433b669d1d9b09
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/canis_lupus_familiaris/pep/Canis_lupus_familiaris.ROS_Cfam_1.0.pep.all.fa.gz
+    sum: 22785 9814

@@ -1,0 +1,26 @@
+organism: Canis lupus familiaris
+taxid: 9615
+assembly:
+  accession: GCF_011100685.1
+  name: UU_Cfam_GSD_1.0
+  aliases: [GCA_011100685.1, canFam4]
+annotation:
+  source: RefSeq
+  release: "106"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM022001.1. The RefSeq annotation leaves it out. It has no mito list.
+  - The ribosomal list has 312 genes. 75 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_011100685.1_UU_Cfam_GSD_1.0/GCF_011100685.1_UU_Cfam_GSD_1.0_genomic.gff.gz
+    md5: f820e31b2385da95a003d3fce7662560
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_011100685.1_UU_Cfam_GSD_1.0/GCF_011100685.1_UU_Cfam_GSD_1.0_assembly_report.txt
+    md5: 618e18d455c2534f10038d4c8adc78f7
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_011100685.1_UU_Cfam_GSD_1.0/GCF_011100685.1_UU_Cfam_GSD_1.0_protein.faa.gz
+    md5: 221aed6590973a6f3ea68784c6bada08

@@ -1,0 +1,26 @@
+organism: Canis lupus familiaris
+taxid: 9615
+assembly:
+  accession: GCF_000002285.5
+  name: Dog10K_Boxer_Tasha
+  aliases: [GCA_000002285.4, canFam6]
+annotation:
+  source: RefSeq
+  release: "106"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM023446.1. The RefSeq annotation leaves it out. It has no mito list.
+  - The ribosomal list has 301 genes. 74 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_000002285.5_Dog10K_Boxer_Tasha/GCF_000002285.5_Dog10K_Boxer_Tasha_genomic.gff.gz
+    md5: b69c3690f0d0c063382db999e85b395b
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_000002285.5_Dog10K_Boxer_Tasha/GCF_000002285.5_Dog10K_Boxer_Tasha_assembly_report.txt
+    md5: 8d198a72e9e610d582af352431b0e660
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_000002285.5_Dog10K_Boxer_Tasha/GCF_000002285.5_Dog10K_Boxer_Tasha_protein.faa.gz
+    md5: 594d3447bdcb525a90f65576b05c042b
