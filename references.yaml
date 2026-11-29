@@ -149,17 +149,17 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/025/GCF_000003025.6_Sscrofa11.1/GCF_000003025.6_Sscrofa11.1_genomic.gff.gz
         sha256: de0c91fa9ed0286d6f705fcff6aae84fe2deee1fdec4b748a34d1e41c1195e90
         md5: b010f8d53476725e8a01424a0dd2cecf
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/025/GCF_000003025.6_Sscrofa11.1/GCF_000003025.6_Sscrofa11.1_assembly_report.txt
         sha256: 69765e5937bb24d426840a7e1ed2692c441214b8f41891a4e8d3ef863fdc0b35
         md5: ace9de71c34010a05866588880e7baa0
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       proteins:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/025/GCF_000003025.6_Sscrofa11.1/GCF_000003025.6_Sscrofa11.1_protein.faa.gz
         sha256: aa61570e1b6f9236262dbac8b4059537d545574c54b5ddb1e98f294d9998d73d
         md5: 3fbd00e2f87b7c6a84d04a6436bc30d6
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
     notes:
       - The annotation calls many ribosomal protein retrocopies protein coding. The ribosomal lists keep them. The blast snapshot gives the identity and score of each gene.
   GCA_000003025.6__Ensembl-116:
@@ -181,18 +181,18 @@ references:
         sum: 36592 17682
         sha256: bdcba69651d4c65cf863c147954f7a8085895fe2d56f9d0164a16321e0433d29
         md5: 2eba624ed8af452649b5b25f9a109678
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/003/025/GCA_000003025.6_Sscrofa11.1/GCA_000003025.6_Sscrofa11.1_assembly_report.txt
         sha256: a10788366be1ba28d5e655a842395c097cc48eeaddf249b1705c4f9227cb0a44
         md5: 71e6a7b6558e1cb27fa85ba836376d99
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       proteins:
         url: https://ftp.ensembl.org/pub/release-116/fasta/sus_scrofa/pep/Sus_scrofa.Sscrofa11.1.pep.all.fa.gz
         sum: 41939 10134
         sha256: d0ad66a2d1830d8efae7bf67e3d264f4d4adc4e0a448a5ec713c2724650779e0
         md5: f08551201e2523ee31c90777e07d5b91
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
     notes:
       - The annotation calls many ribosomal protein retrocopies protein coding. The ribosomal lists keep them. The blast snapshot gives the identity and score of each gene.
   GCF_054392235.1__RefSeq-RS_2026_06:
@@ -217,17 +217,17 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9823/GCF_054392235.1-RS_2026_06/GCF_054392235.1_Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0_genomic.gff.gz
         sha256: 3ebef0862955a32a1f97bff2916f0ee8d7bcb6762878be3e664b2d5be3aa0530
         md5: 284c367c2fd949bf53cb644c091091e2
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9823/GCF_054392235.1-RS_2026_06/GCF_054392235.1_Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0_assembly_report.txt
         sha256: fdde38ab0f724df7f03c6eb4d01a1b02fb5d2c2ecc80c5fcfd2c0f1600e99ca9
         md5: 58966c921a5ad44b666de7e994178c38
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       proteins:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9823/GCF_054392235.1-RS_2026_06/GCF_054392235.1_Sscrofa_HxYL_maternal_Yorkshire_Landrace_v2.0_protein.faa.gz
         sha256: bf72b7920d477e78674d7bd016fe65e53734f5d82c863c708d0382598064939d
         md5: 6889da7414febc1e45a2c059c97f6bec
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCF_000002035.6__RefSeq-RS_2024_08:
     organism: Danio rerio
     taxid: 7955
@@ -541,12 +541,12 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_genomic.gff.gz
         sha256: 9a372f10f86f4fe4222d070a101716b7565affdd6cb96efae249e8afa3b2c726
         md5: 1de22f17786c44ae98d7922116967b4e
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_assembly_report.txt
         sha256: 22bf2cefea3bf4abc56aab340bdfb32f27dcd02b78f57c0762f8f1036e7963e7
         md5: ecb1db60e27f4f5ce3dd35fa46b4d7c6
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCA_000001215.4__Ensembl-116:
     organism: Drosophila melanogaster
     taxid: 7227
@@ -569,12 +569,12 @@ references:
         sum: 62984 5681
         sha256: b2b46794cd1210af05b782767b6e87c7e7aa32a4ce9aa1769ef115f365fe943c
         md5: d584fcfe46f37676c242c9c491949b09
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_assembly_report.txt
         sha256: 22bf2cefea3bf4abc56aab340bdfb32f27dcd02b78f57c0762f8f1036e7963e7
         md5: ecb1db60e27f4f5ce3dd35fa46b4d7c6
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCF_000002985.6__RefSeq-WormBase_WS298:
     organism: Caenorhabditis elegans
     taxid: 6239
@@ -596,12 +596,12 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/GCF_000002985.6_WBcel235_genomic.gff.gz
         sha256: 054c0970f5210aa1c580922561456fdce89c66b7b371df1e5b737dff8a94b549
         md5: 1656bccd184bf57434724f35bea89738
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/GCF_000002985.6_WBcel235_assembly_report.txt
         sha256: bdbf9fd4cb2961859b1fe6fdaa0349f62e93fa8d13dbcd4f044409e35c7e3dbe
         md5: 61a31ab29fc962d665351854afd35290
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCA_000002985.3__Ensembl-116:
     organism: Caenorhabditis elegans
     taxid: 6239
@@ -625,12 +625,12 @@ references:
         sum: 06478 8039
         sha256: 2acc6e9ae7e5bc98b18c107893bdaf9f95515140d4ef65fbf6197aafe9fe1bd9
         md5: 11709e5fc23445c5467294a6beeae501
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/GCF_000002985.6_WBcel235_assembly_report.txt
         sha256: bdbf9fd4cb2961859b1fe6fdaa0349f62e93fa8d13dbcd4f044409e35c7e3dbe
         md5: 61a31ab29fc962d665351854afd35290
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCF_000146045.2__RefSeq-SGD_R64-5-1:
     organism: Saccharomyces cerevisiae S288C
     taxid: 559292
@@ -653,12 +653,12 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_genomic.gff.gz
         sha256: bbcb56dec2d2a00101fb85be4752fbda9895e27023e0c5e08340fc30d0ad5510
         md5: 1fddbd976c4ce61e8a36a3908d46c25d
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_assembly_report.txt
         sha256: 6534526baea6bdaae69c1a2ec1339d9f15d4ba0fe65ad58e8579cad3d0af2a0c
         md5: dc747ca264896255e63aa1f05d56dcee
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCA_000146045.2__Ensembl-116:
     organism: Saccharomyces cerevisiae S288C
     taxid: 559292
@@ -681,12 +681,12 @@ references:
         sum: 06192 1066
         sha256: 717194a9522ae6d4ad97fc499f1ee56120f03877ef23ac8ee153fc51d5d5fbe5
         md5: 17ed999c1853e03562f89bbcaefa80b6
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_assembly_report.txt
         sha256: 6534526baea6bdaae69c1a2ec1339d9f15d4ba0fe65ad58e8579cad3d0af2a0c
         md5: dc747ca264896255e63aa1f05d56dcee
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCF_036323735.1__RefSeq-RS_2026_08:
     organism: Rattus norvegicus
     taxid: 10116
@@ -708,12 +708,12 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_genomic.gff.gz
         sha256: fbb27c7cf14deae80d24959449d4b1c6f58f0ac3dd188f3e00da21081b259901
         md5: 06f108ab9641f498f9734642166d926e
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_assembly_report.txt
         sha256: 20a1ff05e11bb5a1bbe8df674ccad3c2d79de627bd08b529c192bb7c2e6ba48a
         md5: 8248d32bc30fe1ca1d80b55087fffff0
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCA_036323735.1__Ensembl-116:
     organism: Rattus norvegicus
     taxid: 10116
@@ -735,12 +735,12 @@ references:
         sum: 37281 23191
         sha256: f7c0e56bf905c3572ba7894309cab4b974f6ba12675f6793bd6892792c99e1e4
         md5: 08e36ff6e51cc73c840ff630bdaf302f
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_assembly_report.txt
         sha256: 20a1ff05e11bb5a1bbe8df674ccad3c2d79de627bd08b529c192bb7c2e6ba48a
         md5: 8248d32bc30fe1ca1d80b55087fffff0
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCF_000004195.4__RefSeq-RS_2026_09:
     organism: Xenopus tropicalis
     taxid: 8364
@@ -762,12 +762,12 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_genomic.gff.gz
         sha256: b94be7349cf1c5312a000aaf27131a299dbf4bd0eb0fce9590db9d57b448ab98
         md5: bc5cdc2b8cb5830b2d5f08e0e62c7141
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_assembly_report.txt
         sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
         md5: 0fc55e6cb369979c4e981e51d1f290f2
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCA_000004195.4__Ensembl-116:
     organism: Xenopus tropicalis
     taxid: 8364
@@ -793,12 +793,12 @@ references:
         sum: 12272 16604
         sha256: 3ba60e70291d9487f9d6a217183118480d8a577a292dcd4050724b4b699e483d
         md5: 19d9953223abd4b79de6ec9b1309d757
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_assembly_report.txt
         sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
         md5: 0fc55e6cb369979c4e981e51d1f290f2
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
   GCF_017654675.1__RefSeq-101:
     organism: Xenopus laevis
     taxid: 8355
@@ -821,9 +821,9 @@ references:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8355/101/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_genomic.gff.gz
         sha256: f6839f2618d3eb7fe18fb0f6f2a983a0137e896c7ad72d9300e0714bd97f7358
         md5: 898437cb8c6897a8fbb6cd1c53eb4be8
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"
       assembly_report:
         url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8355/101/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_assembly_report.txt
         sha256: 42af9740efdc0b0c8e05195bd3b7ec571187a21fab9f985a91c605cc05b84eb9
         md5: 44aff3727da27b726967ab3780d693a9
-        retrieved: '2026-11-29'
+        retrieved: "2026-11-29"

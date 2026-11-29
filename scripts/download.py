@@ -29,6 +29,8 @@ import time
 import urllib.request
 from pathlib import Path
 
+from ruamel.yaml.scalarstring import DoubleQuotedScalarString
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from common import RAW, load_manifest, local_path, parser, save_manifest
@@ -111,7 +113,8 @@ def main() -> None:
             part.replace(path)
             entry["sha256"] = got
             entry["md5"] = digest(path, "md5")
-            entry["retrieved"] = datetime.date.today().isoformat()
+            today = datetime.date.today().isoformat()
+            entry["retrieved"] = DoubleQuotedScalarString(today)
             changed = True
             print(f"new       {path}")
         elif got == want:
