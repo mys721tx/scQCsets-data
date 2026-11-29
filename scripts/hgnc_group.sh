@@ -1,16 +1,14 @@
 #!/bin/sh
-# Print the protein-coding members of HGNC gene groups as a TSV.
+# Print the members of HGNC gene groups as a TSV.
 # Usage: scripts/hgnc_group.sh GROUP_ID... > members.tsv
 #
-# Members come from the HGNC REST API. A member counts as protein coding
-# when its HGNC locus type is "gene with protein product".
+# Members come from the HGNC REST API. Every member is kept, pseudogenes
+# included. The locus_type column holds the HGNC locus type.
 set -eu
 
-printf 'hgnc_id\tsymbol\n'
+printf 'hgnc_id\tsymbol\tlocus_type\n'
 for group in "$@"; do
     curl -sSf -H 'Accept: application/json' \
         "https://rest.genenames.org/fetch/gene_group_id/$group" |
-        jq -r '.response.docs[]
-            | select(.locus_type == "gene with protein product")
-            | [.hgnc_id, .symbol] | @tsv'
+        jq -r '.response.docs[] | [.hgnc_id, .symbol, .locus_type] | @tsv'
 done | sort -t : -k 2 -n -u

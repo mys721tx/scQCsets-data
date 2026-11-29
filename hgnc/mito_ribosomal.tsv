@@ -1,83 +1,83 @@
-hgnc_id	symbol
-HGNC:1176	MRPL49
-HGNC:1192	MRPL46
-HGNC:2673	DAP3
-HGNC:5359	MRPL58
-HGNC:8769	MRPS30
-HGNC:10322	MRPL23
-HGNC:10378	MRPL12
-HGNC:10379	MRPL3
-HGNC:10380	MRPS12
-HGNC:14027	MRPL39
-HGNC:14033	MRPL38
-HGNC:14034	MRPL37
-HGNC:14035	MRPL32
-HGNC:14036	MRPL30
-HGNC:14037	MRPL24
-HGNC:14042	MRPL11
-HGNC:14044	MRPL51
-HGNC:14045	MRPS26
-HGNC:14046	MRPS21
-HGNC:14047	MRPS17
-HGNC:14048	MRPS16
-HGNC:14049	MRPS14
-HGNC:14050	MRPS11
-HGNC:14051	MRPS6
-HGNC:14052	MRPL19
-HGNC:14053	MRPL17
-HGNC:14054	MRPL15
-HGNC:14055	MRPL10
-HGNC:14056	MRPL2
-HGNC:14275	MRPL1
-HGNC:14276	MRPL4
-HGNC:14277	MRPL9
-HGNC:14278	MRPL13
-HGNC:14279	MRPL14
-HGNC:14476	MRPL16
-HGNC:14477	MRPL18
-HGNC:14478	MRPL20
-HGNC:14479	MRPL21
-HGNC:14480	MRPL22
-HGNC:14483	MRPL27
-HGNC:14484	MRPL28
-HGNC:14487	MRPL33
-HGNC:14488	MRPL34
-HGNC:14489	MRPL35
-HGNC:14490	MRPL36
-HGNC:14491	MRPL40
-HGNC:14492	MRPL41
-HGNC:14493	MRPL42
-HGNC:14495	MRPS2
-HGNC:14498	MRPS5
-HGNC:14499	MRPS7
-HGNC:14501	MRPS9
-HGNC:14502	MRPS10
-HGNC:14504	MRPS15
-HGNC:14508	MRPS22
-HGNC:14509	MRPS23
-HGNC:14510	MRPS24
-HGNC:14511	MRPS25
-HGNC:14512	MRPS27
-HGNC:14513	MRPS28
-HGNC:14514	MRPL57
-HGNC:14515	MRPS18A
-HGNC:14516	MRPS18B
-HGNC:14517	MRPL43
-HGNC:16618	MRPS34
-HGNC:16632	MRPS31
-HGNC:16633	MRPS18C
-HGNC:16634	MRPS33
-HGNC:16635	MRPS35
-HGNC:16650	MRPL44
-HGNC:16651	MRPL45
-HGNC:16652	MRPL47
-HGNC:16653	MRPL48
-HGNC:16654	MRPL50
-HGNC:16655	MRPL52
-HGNC:16684	MRPL53
-HGNC:16685	MRPL54
-HGNC:16686	MRPL55
-HGNC:23518	CHCHD1
-HGNC:24114	AURKAIP1
-HGNC:24717	PTCD3
-HGNC:29996	GADD45GIP1
+hgnc_id	symbol	locus_type
+HGNC:1176	MRPL49	gene with protein product
+HGNC:1192	MRPL46	gene with protein product
+HGNC:2673	DAP3	gene with protein product
+HGNC:5359	MRPL58	gene with protein product
+HGNC:8769	MRPS30	gene with protein product
+HGNC:10322	MRPL23	gene with protein product
+HGNC:10378	MRPL12	gene with protein product
+HGNC:10379	MRPL3	gene with protein product
+HGNC:10380	MRPS12	gene with protein product
+HGNC:14027	MRPL39	gene with protein product
+HGNC:14033	MRPL38	gene with protein product
+HGNC:14034	MRPL37	gene with protein product
+HGNC:14035	MRPL32	gene with protein product
+HGNC:14036	MRPL30	gene with protein product
+HGNC:14037	MRPL24	gene with protein product
+HGNC:14042	MRPL11	gene with protein product
+HGNC:14044	MRPL51	gene with protein product
+HGNC:14045	MRPS26	gene with protein product
+HGNC:14046	MRPS21	gene with protein product
+HGNC:14047	MRPS17	gene with protein product
+HGNC:14048	MRPS16	gene with protein product
+HGNC:14049	MRPS14	gene with protein product
+HGNC:14050	MRPS11	gene with protein product
+HGNC:14051	MRPS6	gene with protein product
+HGNC:14052	MRPL19	gene with protein product
+HGNC:14053	MRPL17	gene with protein product
+HGNC:14054	MRPL15	gene with protein product
+HGNC:14055	MRPL10	gene with protein product
+HGNC:14056	MRPL2	gene with protein product
+HGNC:14275	MRPL1	gene with protein product
+HGNC:14276	MRPL4	gene with protein product
+HGNC:14277	MRPL9	gene with protein product
+HGNC:14278	MRPL13	gene with protein product
+HGNC:14279	MRPL14	gene with protein product
+HGNC:14476	MRPL16	gene with protein product
+HGNC:14477	MRPL18	gene with protein product
+HGNC:14478	MRPL20	gene with protein product
+HGNC:14479	MRPL21	gene with protein product
+HGNC:14480	MRPL22	gene with protein product
+HGNC:14483	MRPL27	gene with protein product
+HGNC:14484	MRPL28	gene with protein product
+HGNC:14487	MRPL33	gene with protein product
+HGNC:14488	MRPL34	gene with protein product
+HGNC:14489	MRPL35	gene with protein product
+HGNC:14490	MRPL36	gene with protein product
+HGNC:14491	MRPL40	gene with protein product
+HGNC:14492	MRPL41	gene with protein product
+HGNC:14493	MRPL42	gene with protein product
+HGNC:14495	MRPS2	gene with protein product
+HGNC:14498	MRPS5	gene with protein product
+HGNC:14499	MRPS7	gene with protein product
+HGNC:14501	MRPS9	gene with protein product
+HGNC:14502	MRPS10	gene with protein product
+HGNC:14504	MRPS15	gene with protein product
+HGNC:14508	MRPS22	gene with protein product
+HGNC:14509	MRPS23	gene with protein product
+HGNC:14510	MRPS24	gene with protein product
+HGNC:14511	MRPS25	gene with protein product
+HGNC:14512	MRPS27	gene with protein product
+HGNC:14513	MRPS28	gene with protein product
+HGNC:14514	MRPL57	gene with protein product
+HGNC:14515	MRPS18A	gene with protein product
+HGNC:14516	MRPS18B	gene with protein product
+HGNC:14517	MRPL43	gene with protein product
+HGNC:16618	MRPS34	gene with protein product
+HGNC:16632	MRPS31	gene with protein product
+HGNC:16633	MRPS18C	gene with protein product
+HGNC:16634	MRPS33	gene with protein product
+HGNC:16635	MRPS35	gene with protein product
+HGNC:16650	MRPL44	gene with protein product
+HGNC:16651	MRPL45	gene with protein product
+HGNC:16652	MRPL47	gene with protein product
+HGNC:16653	MRPL48	gene with protein product
+HGNC:16654	MRPL50	gene with protein product
+HGNC:16655	MRPL52	gene with protein product
+HGNC:16684	MRPL53	gene with protein product
+HGNC:16685	MRPL54	gene with protein product
+HGNC:16686	MRPL55	gene with protein product
+HGNC:23518	CHCHD1	gene with protein product
+HGNC:24114	AURKAIP1	gene with protein product
+HGNC:24717	PTCD3	gene with protein product
+HGNC:29996	GADD45GIP1	gene with protein product

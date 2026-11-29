@@ -1,90 +1,90 @@
-hgnc_id	symbol
-HGNC:3597	FAU
-HGNC:6502	RPSA
-HGNC:10298	RPL10
-HGNC:10299	RPL10A
-HGNC:10301	RPL11
-HGNC:10302	RPL12
-HGNC:10303	RPL13
-HGNC:10304	RPL13A
-HGNC:10305	RPL14
-HGNC:10306	RPL15
-HGNC:10307	RPL17
-HGNC:10310	RPL18
-HGNC:10311	RPL18A
-HGNC:10312	RPL19
-HGNC:10313	RPL21
-HGNC:10315	RPL22
-HGNC:10316	RPL23
-HGNC:10317	RPL23A
-HGNC:10325	RPL24
-HGNC:10327	RPL26
-HGNC:10328	RPL27
-HGNC:10329	RPL27A
-HGNC:10330	RPL28
-HGNC:10331	RPL29
-HGNC:10332	RPL3
-HGNC:10333	RPL30
-HGNC:10334	RPL31
-HGNC:10336	RPL32
-HGNC:10340	RPL34
-HGNC:10344	RPL35
-HGNC:10345	RPL35A
-HGNC:10346	RPL36AL
-HGNC:10347	RPL37
-HGNC:10348	RPL37A
-HGNC:10349	RPL38
-HGNC:10350	RPL39
-HGNC:10351	RPL3L
-HGNC:10353	RPL4
-HGNC:10354	RPL41
-HGNC:10359	RPL36A
-HGNC:10360	RPL5
-HGNC:10362	RPL6
-HGNC:10363	RPL7
-HGNC:10364	RPL7A
-HGNC:10368	RPL8
-HGNC:10369	RPL9
-HGNC:10371	RPLP0
-HGNC:10372	RPLP1
-HGNC:10377	RPLP2
-HGNC:10383	RPS10
-HGNC:10384	RPS11
-HGNC:10385	RPS12
-HGNC:10386	RPS13
-HGNC:10387	RPS14
-HGNC:10388	RPS15
-HGNC:10389	RPS15A
-HGNC:10396	RPS16
-HGNC:10397	RPS17
-HGNC:10401	RPS18
-HGNC:10402	RPS19
-HGNC:10404	RPS2
-HGNC:10405	RPS20
-HGNC:10409	RPS21
-HGNC:10410	RPS23
-HGNC:10411	RPS24
-HGNC:10413	RPS25
-HGNC:10414	RPS26
-HGNC:10416	RPS27
-HGNC:10417	RPS27A
-HGNC:10418	RPS28
-HGNC:10419	RPS29
-HGNC:10420	RPS3
-HGNC:10421	RPS3A
-HGNC:10424	RPS4X
-HGNC:10425	RPS4Y1
-HGNC:10426	RPS5
-HGNC:10429	RPS6
-HGNC:10440	RPS7
-HGNC:10441	RPS8
-HGNC:10442	RPS9
-HGNC:12458	UBA52
-HGNC:13631	RPL36
-HGNC:17050	RPL26L1
-HGNC:17094	RPL39L
-HGNC:17976	RPL10L
-HGNC:18476	RPS27L
-HGNC:18501	RPS4Y2
-HGNC:21370	RPL7L1
-HGNC:27610	RPL22L1
+hgnc_id	symbol	locus_type
+HGNC:3597	FAU	gene with protein product
+HGNC:6502	RPSA	gene with protein product
+HGNC:10298	RPL10	gene with protein product
+HGNC:10299	RPL10A	gene with protein product
+HGNC:10301	RPL11	gene with protein product
+HGNC:10302	RPL12	gene with protein product
+HGNC:10303	RPL13	gene with protein product
+HGNC:10304	RPL13A	gene with protein product
+HGNC:10305	RPL14	gene with protein product
+HGNC:10306	RPL15	gene with protein product
+HGNC:10307	RPL17	gene with protein product
+HGNC:10310	RPL18	gene with protein product
+HGNC:10311	RPL18A	gene with protein product
+HGNC:10312	RPL19	gene with protein product
+HGNC:10313	RPL21	gene with protein product
+HGNC:10315	RPL22	gene with protein product
+HGNC:10316	RPL23	gene with protein product
+HGNC:10317	RPL23A	gene with protein product
+HGNC:10325	RPL24	gene with protein product
+HGNC:10327	RPL26	gene with protein product
+HGNC:10328	RPL27	gene with protein product
+HGNC:10329	RPL27A	gene with protein product
+HGNC:10330	RPL28	gene with protein product
+HGNC:10331	RPL29	gene with protein product
+HGNC:10332	RPL3	gene with protein product
+HGNC:10333	RPL30	gene with protein product
+HGNC:10334	RPL31	gene with protein product
+HGNC:10336	RPL32	gene with protein product
+HGNC:10340	RPL34	gene with protein product
+HGNC:10344	RPL35	gene with protein product
+HGNC:10345	RPL35A	gene with protein product
+HGNC:10346	RPL36AL	gene with protein product
+HGNC:10347	RPL37	gene with protein product
+HGNC:10348	RPL37A	gene with protein product
+HGNC:10349	RPL38	gene with protein product
+HGNC:10350	RPL39	gene with protein product
+HGNC:10351	RPL3L	gene with protein product
+HGNC:10353	RPL4	gene with protein product
+HGNC:10354	RPL41	gene with protein product
+HGNC:10359	RPL36A	gene with protein product
+HGNC:10360	RPL5	gene with protein product
+HGNC:10362	RPL6	gene with protein product
+HGNC:10363	RPL7	gene with protein product
+HGNC:10364	RPL7A	gene with protein product
+HGNC:10368	RPL8	gene with protein product
+HGNC:10369	RPL9	gene with protein product
+HGNC:10371	RPLP0	gene with protein product
+HGNC:10372	RPLP1	gene with protein product
+HGNC:10377	RPLP2	gene with protein product
+HGNC:10383	RPS10	gene with protein product
+HGNC:10384	RPS11	gene with protein product
+HGNC:10385	RPS12	gene with protein product
+HGNC:10386	RPS13	gene with protein product
+HGNC:10387	RPS14	gene with protein product
+HGNC:10388	RPS15	gene with protein product
+HGNC:10389	RPS15A	gene with protein product
+HGNC:10396	RPS16	gene with protein product
+HGNC:10397	RPS17	gene with protein product
+HGNC:10401	RPS18	gene with protein product
+HGNC:10402	RPS19	gene with protein product
+HGNC:10404	RPS2	gene with protein product
+HGNC:10405	RPS20	gene with protein product
+HGNC:10409	RPS21	gene with protein product
+HGNC:10410	RPS23	gene with protein product
+HGNC:10411	RPS24	gene with protein product
+HGNC:10413	RPS25	gene with protein product
+HGNC:10414	RPS26	gene with protein product
+HGNC:10416	RPS27	gene with protein product
+HGNC:10417	RPS27A	gene with protein product
+HGNC:10418	RPS28	gene with protein product
+HGNC:10419	RPS29	gene with protein product
+HGNC:10420	RPS3	gene with protein product
+HGNC:10421	RPS3A	gene with protein product
+HGNC:10424	RPS4X	gene with protein product
+HGNC:10425	RPS4Y1	gene with protein product
+HGNC:10426	RPS5	gene with protein product
+HGNC:10429	RPS6	gene with protein product
+HGNC:10440	RPS7	gene with protein product
+HGNC:10441	RPS8	gene with protein product
+HGNC:10442	RPS9	gene with protein product
+HGNC:12458	UBA52	gene with protein product
+HGNC:13631	RPL36	gene with protein product
+HGNC:17050	RPL26L1	gene with protein product
+HGNC:17094	RPL39L	gene with protein product
+HGNC:17976	RPL10L	gene with protein product
+HGNC:18476	RPS27L	gene with protein product
+HGNC:18501	RPS4Y2	gene with protein product
+HGNC:21370	RPL7L1	gene with protein product
+HGNC:27610	RPL22L1	gene with protein product
