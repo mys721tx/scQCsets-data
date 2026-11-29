@@ -1,0 +1,229 @@
+import build
+import common
+import pytest
+from conftest import gff, write_gz
+
+REPORT = (
+    "# Sequence-Name\tSequence-Role\tAssigned-Molecule\tLocation\tGenBank-Accn"
+    "\tRelationship\tRefSeq-Accn\tAssembly-Unit\n"
+    "Chr1\tassembled-molecule\t1\tChromosome\tCM1.1\t=\tNC_1.1\tPrimary\n"
+    "MT\tassembled-molecule\tMT\tMitochondrion\tCM9.1\t=\tNC_9.1\tnon-nuclear\n"
+    "HSCHR1_ALT\talt-scaffold\t1\tChromosome\tKI1.1\t=\tNW_1.1\tALT_1\n"
+)
+
+
+def files(name):
+    return {
+        "annotation": {"url": f"https://h/{name}.gff3.gz"},
+        "assembly_report": {"url": "https://h/report.txt"},
+    }
+
+
+def snapshot(root, directory, category, header, ids):
+    path = root / directory / f"{category}.tsv"
+    common.write_tsv(path, (header, "x"), [(gene, "") for gene in ids])
+
+
+def lines(path):
+    return path.read_text().splitlines()
+
+
+def test_gff3_gene_sources():
+    ensembl = "ID=gene:ENSG1;Name=HBB;biotype=protein_coding;gene_id=ENSG1"
+    refseq = "ID=gene-HBB;Dbxref=GeneID:3043,HGNC:HGNC:4827;Name=HBB;gene_biotype=protein_coding"
+    assert build.gff3_gene(ensembl, False) == ("ENSG1", "HBB", "protein_coding")
+    assert build.gff3_gene(refseq, False) == ("3043", "HBB", "protein_coding")
+    assert build.gff3_gene("ID=gene:KH.C1.1;Name=x", True) == ("KH.C1.1", "x", "")
+    assert build.gff3_gene("ID=gene:KH.C1.1", False)[0] == ""
+
+
+def test_primary_seqids(root):
+    (root / "raw" / "report.txt").write_text(REPORT)
+    names = build.primary_seqids(root / "raw" / "report.txt")
+    assert {"Chr1", "CM1.1", "NC_1.1", "1", "MT"} <= names
+    assert not {"HSCHR1_ALT", "KI1.1", "NW_1.1"} & names
+
+
+@pytest.mark.parametrize(
+    ("column", "text", "found"),
+    [
+        ("hgnc_id", "Dbxref=GeneID:1,HGNC:HGNC:4827", "HGNC:4827"),
+        ("mgi_id", "Acc:MGI:96021]", "MGI:96021"),
+        ("zfin_id", "Acc:ZDB-GENE-990415-1]", "ZDB-GENE-990415-1"),
+        ("fb_id", "gene_id=FBgn0000001", "FBgn0000001"),
+        ("wb_id", "WormBase:WBGene00000001", "WBGene00000001"),
+        ("sgd_id", "SGD:S000002142", "S000002142"),
+        ("rgd_id", "RGD:735105", "735105"),
+        ("rgd_id", "[Source:RGD Symbol%3BAcc:2783]", "2783"),
+        ("xenbase_id", "Acc:XB-GENE-974206]", "XB-GENE-974206"),
+    ],
+)
+def test_xref_pattern(tmp_path, column, text, found):
+    path = tmp_path / "s.tsv"
+    path.write_text(f"{column}\thgnc_id\n")
+    assert build.xref_pattern(path).search(text).group() == found
+
+
+def test_build_refseq(root):
+    (root / "raw" / "report.txt").write_text(REPORT)
+    write_gz(
+        root / "raw" / "refseq.gff3.gz",
+        gff(
+            (
+                "NC_1.1",
+                "RefSeq",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                "ID=gene-HBB;Dbxref=GeneID:1,HGNC:HGNC:4827;Name=HBB;gene_biotype=protein_coding",
+            ),
+            (
+                "NW_1.1",
+                "RefSeq",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                "ID=gene-HBB-alt;Dbxref=GeneID:2,HGNC:HGNC:4827;Name=HBB;gene_biotype=protein_coding",
+            ),
+            (
+                "NC_1.1",
+                "RefSeq",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                "ID=gene-HBD;Dbxref=GeneID:3;Name=HBD;gene_biotype=protein_coding",
+            ),
+            (
+                "NC_1.1",
+                "RefSeq",
+                "CDS",
+                1,
+                9,
+                ".",
+                "+",
+                "0",
+                "ID=cds-1;Dbxref=GeneID:3,HGNC:HGNC:4829",
+            ),
+            (
+                "NC_9.1",
+                "RefSeq",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                "ID=gene-COX1;Dbxref=GeneID:10;Name=COX1;gene_biotype=protein_coding",
+            ),
+        ),
+    )
+    snapshot(root, "hgnc", "hemoglobin", "hgnc_id", ["HGNC:4827", "HGNC:4829"])
+    ref = {"members": "hgnc", "mito": "NC_9.1", "categories": ["mito", "hemoglobin"]}
+    ref["files"] = files("refseq")
+    build.build("B", {"B": ref}, root / "out")
+    assert lines(root / "out/B/hemoglobin.tsv") == [
+        "gene_id\tName\tbiotype",
+        "1\tHBB\tprotein_coding",
+        "3\tHBD\tprotein_coding",
+    ]
+    assert lines(root / "out/B/mito.tsv")[1:] == ["10\tCOX1\tprotein_coding"]
+
+
+def test_build_ensembl_bridge(root):
+    (root / "raw" / "report.txt").write_text(REPORT)
+    write_gz(
+        root / "raw" / "refseq.gff3.gz",
+        gff(
+            (
+                "NC_1.1",
+                "RefSeq",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                "ID=gene-rpl12;Dbxref=GeneID:493246,Xenbase:XB-GENE-1008855;Name=rpl12",
+            )
+        ),
+    )
+    write_gz(
+        root / "raw" / "ensembl.gff3.gz",
+        gff(
+            (
+                "1",
+                "ens",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                "ID=gene:E1;Name=rpl12;biotype=protein_coding;description=L12 "
+                "[Source:NCBI gene (formerly Entrezgene)%3BAcc:493246];gene_id=E1",
+            ),
+            (
+                "1",
+                "ens",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                "ID=gene:E2;Name=rpl10a;biotype=protein_coding;description=L10a "
+                "[Source:Xenbase%3BAcc:XB-GENE-974206];gene_id=E2",
+            ),
+        ),
+    )
+    snapshot(
+        root,
+        "xenbase",
+        "ribosomal",
+        "xenbase_id",
+        ["XB-GENE-1008855", "XB-GENE-974206"],
+    )
+    refseq = {
+        "members": "xenbase",
+        "categories": ["ribosomal"],
+        "files": files("refseq"),
+    }
+    ensembl = {
+        "members": "xenbase",
+        "categories": ["ribosomal"],
+        "files": files("ensembl"),
+    }
+    ensembl["xref_bridge"] = "R"
+    build.build("E", {"R": refseq, "E": ensembl}, root / "out")
+    assert [row.split("\t")[0] for row in lines(root / "out/E/ribosomal.tsv")[1:]] == [
+        "E1",
+        "E2",
+    ]
+
+
+def test_build_gtf_blast(root):
+    gtf = (
+        'KhC1\tghost\texon\t1\t9\t.\t+\t.\tgene_id "G1"; transcript_id "G1.1";\n'
+        'KhC1\tghost\tCDS\t1\t9\t.\t+\t0\tgene_id "G1"; gene_name "rpl3"; '
+        'gene_biotype "protein_coding";\n'
+    )
+    write_gz(root / "raw" / "ghost.gff3.gz", gtf)
+    common.write_tsv(root / "blast/G/ribosomal.tsv", ("gene_id",), [("G1",)])
+    ref = {"members": "blast", "categories": ["ribosomal"], "files": files("ghost")}
+    build.build("G", {"G": ref}, root / "out")
+    assert lines(root / "out/G/ribosomal.tsv")[1:] == ["G1\trpl3\tprotein_coding"]
+
+
+def test_build_needs_mito_sequence(root):
+    ref = {"members": "blast", "mito": None, "categories": ["mito"], "files": {}}
+    with pytest.raises(SystemExit, match="no mito sequence"):
+        build.build("B", {"B": ref}, root / "out")

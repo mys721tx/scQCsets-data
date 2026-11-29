@@ -1,0 +1,51 @@
+import zipfile
+
+import common
+from conftest import write_gz
+
+
+def test_read_lines_gzip(root):
+    write_gz(root / "raw" / "a.gff.gz", "x\ny\n")
+    assert list(common.read_lines({"url": "https://h/a.gff.gz"})) == ["x\n", "y\n"]
+
+
+def test_read_lines_zip_member(root):
+    with zipfile.ZipFile(root / "raw" / "b.zip", "w") as archive:
+        archive.writestr("one.gtf", "1\n")
+        archive.writestr("two.gtf", "2\n")
+    entry = {"url": "https://h/b.zip", "member": "two.gtf"}
+    assert list(common.read_lines(entry)) == ["2\n"]
+    assert list(common.read_lines({"url": "https://h/b.zip"})) == ["1\n", "2\n"]
+
+
+def test_local_path_uses_file(root):
+    entry = {"url": "https://h/latest.tsv.gz", "file": "pinned.tsv.gz"}
+    assert common.local_path(entry) == root / "raw" / "pinned.tsv.gz"
+
+
+def test_tsv_round_trip(tmp_path):
+    path = tmp_path / "sub" / "x.tsv"
+    assert common.write_tsv(path, ("a", "b"), [("1", "2"), ("3", "")]) == 2
+    assert common.read_tsv(path) == [["1", "2"], ["3", ""]]
+
+
+def test_manifest_round_trip_keeps_layout(root):
+    text = (
+        "# comment\n"
+        "references:\n"
+        "  X:\n"
+        "    mito: null\n"
+        "    categories: [mito, ribosomal]\n"
+        "    notes:\n"
+        "      - One note.\n"
+        '    retrieved: "2026-11-29"\n'
+    )
+    (root / "references.yaml").write_text(text)
+    common.save_manifest(common.load_manifest())
+    assert (root / "references.yaml").read_text() == text
+
+
+def test_parser_splits_docstring():
+    cli = common.parser("Summary line.\n\nDetails here.\n")
+    assert cli.description == "Summary line."
+    assert cli.epilog == "Details here."

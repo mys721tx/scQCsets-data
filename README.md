@@ -42,6 +42,19 @@ release. The annotated tag message becomes the release notes. Zenodo
 archives the release and gives it a DOI. It takes the citation metadata
 from `CITATION.cff`. scqcsets pins one release by its tag and sha256.
 
+## Development
+
+`requirements.txt` pins the dependencies of the scripts and their tests.
+Black formats the code. Ruff lints it. Run these checks from the
+repository root:
+
+```
+pip install -r requirements.txt
+black --check scripts tests
+ruff check scripts tests
+pytest
+```
+
 ## License
 
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)

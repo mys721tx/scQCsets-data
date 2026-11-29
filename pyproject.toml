@@ -1,0 +1,16 @@
+# Tool settings only. The scripts carry their dependencies inline and in
+# requirements.txt. Black formats. Ruff only lints.
+[tool.black]
+target-version = ["py310"]
+
+[tool.ruff]
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# Black decides line length.
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
