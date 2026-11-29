@@ -28,8 +28,8 @@ sources:
          columns are the Alliance support counts and best-score flags.
          The flags are read from the human side.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
-         are blast. It reads the human lists in bundles/. Build those
-         first.
+         are blast. Bundle IDs after the source limit it to those. It
+         reads the human lists in bundles/. Build those first.
 
 The blast search runs blastp twice with an e-value of at most 1e-5. The
 human members are searched against the bundle's proteins. Each protein
@@ -388,7 +388,9 @@ def drop_plastid(
 OUTGROUP_HEADER = ("cyanobacterium_bitscore", "alphaproteobacterium_bitscore")
 
 
-def refresh_blast(manifest: dict, categories: list[str]) -> None:
+def refresh_blast(
+    manifest: dict, categories: list[str], bundles: list[str] | None = None
+) -> None:
     references = manifest["references"]
     human_bundle = manifest["blast"]["human"]
     human = proteome(references[human_bundle])
@@ -398,7 +400,7 @@ def refresh_blast(manifest: dict, categories: list[str]) -> None:
         human_db = blast.database("human", human)
         outgroups = []
         for bundle, ref in references.items():
-            if ref["members"] != "blast":
+            if ref["members"] != "blast" or (bundles and bundle not in bundles):
                 continue
             target = proteome(ref)
             target_db = blast.database("target", target)
@@ -434,6 +436,13 @@ def main() -> None:
         help="One of hgnc, mgi, an Alliance source, or blast. Each is described "
         "below.",
     )
+    cli.add_argument(
+        "bundles",
+        nargs="*",
+        metavar="BUNDLE",
+        help="With blast, the bundles to search. Without one, every blast "
+        "bundle is searched.",
+    )
     args = cli.parse_args()
     groups = {
         name: list(category["hgnc_groups"])
@@ -442,7 +451,7 @@ def main() -> None:
     }
 
     if args.source == "blast":
-        refresh_blast(manifest, list(groups))
+        refresh_blast(manifest, list(groups), args.bundles)
         return
     if args.source in alliance:
         used = {

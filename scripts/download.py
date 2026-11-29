@@ -90,10 +90,15 @@ def main() -> None:
         help="A bundle ID from references/. Without one, every file is "
         "fetched. That includes the resources.",
     )
+    cli.add_argument(
+        "--resources",
+        action="store_true",
+        help="Also fetch the resources when bundles are given.",
+    )
     args = cli.parse_args()
     manifest = load_manifest()
     entries = []
-    if not args.bundles:
+    if not args.bundles or args.resources:
         entries += manifest["resources"].values()
     for bundle in args.bundles or manifest["references"]:
         entries += manifest["references"][bundle]["files"].values()

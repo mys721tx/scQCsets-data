@@ -51,6 +51,11 @@ the steps above.
 Ensembl annotation `references/` lacks. It follows the taxa under `track`
 in `references.yaml`. Pipe its output to `add.py`.
 
+`.github/workflows/update.yml` runs these steps each Monday. Each new
+bundle builds in its own job without keeping `raw/`. A pull request then
+collects the lists and the `check.py` report for review. Merge it and
+push a signed tag to release.
+
 ## Releases
 
 Releases follow semantic versioning. A major version changes the file
