@@ -1,0 +1,26 @@
+organism: Schizosaccharomyces pombe
+taxid: 4896
+assembly:
+  accession: GCF_000002945.2
+  name: ASM294v3
+  aliases: [GCA_000002945.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_088682.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - RefSeq takes this annotation from GCF_000002945.2-RS_2026_11. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The ribosomal list has 143 genes. Most S. pombe ribosomal proteins have two paralogs.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_genomic.gff.gz
+    md5: 917e54e5b4111da2edb1b7ac5b70b244
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_assembly_report.txt
+    md5: a9e21041fb01b252af5100ac7efc33b3
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/945/GCF_000002945.2_ASM294v3/GCF_000002945.2_ASM294v3_protein.faa.gz
+    md5: 8c8e8aecddce4eb4e3a86187c978c57a
