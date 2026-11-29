@@ -13,7 +13,10 @@ authors:
     email: ymiao@mednet.ucla.edu
     affiliation: 'University of California, Los Angeles'
     orcid: 'https://orcid.org/0000-0001-7868-7402'
-doi: 10.5281/zenodo.24658673
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24658673
+    description: Zenodo
 repository-code: 'https://github.com/mys721tx/scQCsets-data'
 abstract: >-
   Quality-control gene lists for single-cell
