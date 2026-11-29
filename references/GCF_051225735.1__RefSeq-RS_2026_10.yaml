@@ -1,0 +1,32 @@
+organism: Oryctolagus cuniculus
+taxid: 9986
+assembly:
+  accession: GCF_051225735.1
+  name: ASM5122573v1
+  aliases: [GCA_051225735.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_001913.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The hemoglobin list has 30 genes. BLAST matches most extra ones to HBZ and HBQ1. Many lie in tandem runs.
+  - The ribosomal list has 227 genes. 76 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9986/GCF_051225735.1-RS_2026_10/GCF_051225735.1_ASM5122573v1_genomic.gff.gz
+    md5: 03548f044a8b8fc38f33f8f0d90072b2
+    sha256: a24697a4fa20353ac3c9b85ed9ae5427e9192e1a8b77a7aeaf3252f42f075ddc
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9986/GCF_051225735.1-RS_2026_10/GCF_051225735.1_ASM5122573v1_assembly_report.txt
+    md5: 0ed49b2b537b892469301a4aa3520bba
+    sha256: 9a9dbad1acd6a9a77ab7ce7ac422be9a4eca890921d9624933554c74d6c25532
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9986/GCF_051225735.1-RS_2026_10/GCF_051225735.1_ASM5122573v1_protein.faa.gz
+    md5: 09599b8e2dc70a97718136e29600b263
+    sha256: c646e1a7a8b819f6fa7395b34a573814218184269ff06697188cd00835cfb527
+    retrieved: "2026-11-29"
