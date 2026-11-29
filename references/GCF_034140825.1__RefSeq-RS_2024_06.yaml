@@ -1,0 +1,26 @@
+organism: Oryza sativa Japonica Group
+taxid: 39947
+assembly:
+  accession: GCF_034140825.1
+  name: AGIS1.0
+  aliases: [GCA_034140825.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: NC_011033.1
+plastid: NC_001320.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The ribosomal list has 225 genes. 3 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39947/GCF_034140825.1-RS_2024_06/GCF_034140825.1_ASM3414082v1_genomic.gff.gz
+    md5: 7b6b314036e74cc024ebe5ceb34a54dc
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39947/GCF_034140825.1-RS_2024_06/GCF_034140825.1_ASM3414082v1_assembly_report.txt
+    md5: ef6c1c6972ef637305a9b0b608fc59b1
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39947/GCF_034140825.1-RS_2024_06/GCF_034140825.1_ASM3414082v1_protein.faa.gz
+    md5: b0f606709ed88f21940ae7f9fe6de6b9
