@@ -1,0 +1,32 @@
+organism: Mesocricetus auratus
+taxid: 10036
+assembly:
+  accession: GCF_017639785.1
+  name: BCM_Maur_2.0
+  aliases: [GCA_017639785.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: NC_013276.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [mito_counts, inflated]
+notes:
+  - The mito list has the 13 protein-coding genes. The tRNA and rRNA genes of the mitochondrial sequence have no gene features.
+  - The ribosomal list has 302 genes. 75 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10036/103/GCF_017639785.1_BCM_Maur_2.0/GCF_017639785.1_BCM_Maur_2.0_genomic.gff.gz
+    md5: 628a8723c6eb70efabed3fa5e41637eb
+    sha256: 565efa6838cdac42a91e006ecfbff4da287ee954df5c70c59d8a3e7ed852d45c
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10036/103/GCF_017639785.1_BCM_Maur_2.0/GCF_017639785.1_BCM_Maur_2.0_assembly_report.txt
+    md5: 7ee804b471b1d2f1c786d65051488123
+    sha256: 3e3ee1fe4cb3aad080c4e8673014caba2eae818b5ba8ecf070851f13b95e7e4b
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10036/103/GCF_017639785.1_BCM_Maur_2.0/GCF_017639785.1_BCM_Maur_2.0_protein.faa.gz
+    md5: 2dbbe947075a1b06a426ba3177dfc5b8
+    sha256: c62d3057aa257cf7eaad3d5a95dfc2634cfe0f257f5bbfd18d6020500b1cdcb1
+    retrieved: "2026-11-29"
