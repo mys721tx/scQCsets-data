@@ -1,0 +1,25 @@
+organism: Homo sapiens
+taxid: 9606
+assembly:
+  accession: GCF_009914755.1
+  name: T2T-CHM13v2.0
+  aliases: [GCA_009914755.4]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: hgnc
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CP068254.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_009914755.1-RS_2026_11/GCF_009914755.1_T2T-CHM13v2.0_genomic.gff.gz
+    md5: 31f20d5ce6c0eb7967bfa50bbe62cc23
+    sha256: 2dcea8e998a18269aa5909e8ffda82b70f2f4f6cb67736c2e374b71236538694
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_009914755.1-RS_2026_11/GCF_009914755.1_T2T-CHM13v2.0_assembly_report.txt
+    md5: 2a979f2ca165fdcf898be504398d6d77
+    sha256: f4ce48c1e49139f21b7194501ecc19969d51d37291b7d4a8379da57afe2d9863
+    retrieved: "2026-11-29"
