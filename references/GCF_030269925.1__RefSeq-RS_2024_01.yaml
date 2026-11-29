@@ -1,0 +1,22 @@
+organism: Bombyx mori
+taxid: 7091
+assembly:
+  accession: GCF_030269925.1
+  name: ASM3026992v2
+  aliases: [GCA_030269925.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: NC_002355.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7091/GCF_030269925.1-RS_2024_01/GCF_030269925.1_ASM3026992v2_genomic.gff.gz
+    md5: 4c48bbfbdebb98bea1f27d988a19fa19
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7091/GCF_030269925.1-RS_2024_01/GCF_030269925.1_ASM3026992v2_assembly_report.txt
+    md5: dd8373d8c70016dc530005262329b29f
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7091/GCF_030269925.1-RS_2024_01/GCF_030269925.1_ASM3026992v2_protein.faa.gz
+    md5: 940da2add061130f9de68bc5110f70d4
