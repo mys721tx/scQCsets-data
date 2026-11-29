@@ -1,0 +1,34 @@
+organism: Gallus gallus
+taxid: 9031
+assembly:
+  accession: GCA_016700215.2
+  name: bGalGal1.pat.whiteleghornlayer.GRCg7w
+  aliases: [GCF_016700215.2]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+accepted: [twin_mismatch]
+notes:
+  - The hemoglobin list has 4 genes here and 7 in GCF_016700215.2__RefSeq-106.
+  - The RefSeq and Ensembl annotations model these genes differently.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/gallus_gallus_gca016700215v2/Gallus_gallus_gca016700215v2.bGalGal1.pat.whiteleghornlayer.GRCg7w.116.gff3.gz
+    sum: 33112 16200
+    sha256: 3bc89a6b3b4af78847f0745647116df5478c07961dcefa0ea613226524b5548c
+    md5: 05ed6fe014660d741821aab6e8179ffa
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/700/215/GCA_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w_WZ/GCA_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w_WZ_assembly_report.txt
+    md5: 3615b3b5798f40352078eef8e3e00698
+    sha256: 7222f7b357679a544c0d332bbce396d95c75541b3ba4834406d0a63c5e1931e3
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/gallus_gallus_gca016700215v2/pep/Gallus_gallus_gca016700215v2.bGalGal1.pat.whiteleghornlayer.GRCg7w.pep.all.fa.gz
+    sum: 46472 8956
+    sha256: 3a827fadc25920ec60b05d8a10ccaaf7c57288cb70998ccffaa8056ed8df5aa3
+    md5: 9292ba39d54809e0eb29b39678f4f742
+    retrieved: "2026-11-29"

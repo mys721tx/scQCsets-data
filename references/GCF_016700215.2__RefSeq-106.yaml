@@ -1,0 +1,30 @@
+organism: Gallus gallus
+taxid: 9031
+assembly:
+  accession: GCF_016700215.2
+  name: bGalGal1.pat.whiteleghornlayer.GRCg7w_WZ
+  aliases: [GCA_016700215.2]
+annotation:
+  source: RefSeq
+  release: "106"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9031/106/GCF_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w/GCF_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w_genomic.gff.gz
+    md5: d06fdd88374712ea99297ff2fb553e23
+    sha256: 8209c76942e44128ad3d568cc0b46a22d2b9ea5cef3fe60bd8e6c9728797f576
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9031/106/GCF_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w/GCF_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w_assembly_report.txt
+    md5: f6775048e9dbe0977fe3f0b68848e318
+    sha256: b4e093b2d1102b35b7307a92d01c13139451e905e2e728c00c6b10dd5f84721a
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9031/106/GCF_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w/GCF_016700215.2_bGalGal1.pat.whiteleghornlayer.GRCg7w_protein.faa.gz
+    md5: 1fc9a5d552a0973db7f07635826ea667
+    sha256: 9012e5787b0d257ddcb5cbecadf41f94252a84b1fadef602f084b9ad74630049
+    retrieved: "2026-11-29"

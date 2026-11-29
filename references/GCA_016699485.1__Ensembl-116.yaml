@@ -1,0 +1,30 @@
+organism: Gallus gallus
+taxid: 9031
+assembly:
+  accession: GCA_016699485.1
+  name: bGalGal1.mat.broiler.GRCg7b
+  aliases: [GCF_016699485.2]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MT
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/gallus_gallus/Gallus_gallus.bGalGal1.mat.broiler.GRCg7b.116.gff3.gz
+    sum: 15877 16650
+    sha256: 99d878c5109862a44e3d5b6bb515764c1e60e012f21b8a13a69f9bb3dcd1c6e3
+    md5: f82f543d07bca9db9aa0d82f0ad22b22
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/699/485/GCA_016699485.1_bGalGal1.mat.broiler.GRCg7b/GCA_016699485.1_bGalGal1.mat.broiler.GRCg7b_assembly_report.txt
+    md5: 0922f21882f2ff299f3c743b96d92f88
+    sha256: e5d70e71908eb731b9ba9d00bbdb1aa65bdd7c68cc031d36beda9c7b29786b7a
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/gallus_gallus/pep/Gallus_gallus.bGalGal1.mat.broiler.GRCg7b.pep.all.fa.gz
+    sum: 60174 9281
+    sha256: 800d316a6b953b500f834435fdf172f438328a0b73fb862773a74e36a8a3efec
+    md5: beddfbf686a5a1c81184af75f05bfe9b
+    retrieved: "2026-11-29"

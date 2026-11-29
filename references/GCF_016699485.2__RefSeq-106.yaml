@@ -1,0 +1,28 @@
+organism: Gallus gallus
+taxid: 9031
+assembly:
+  accession: GCF_016699485.2
+  name: bGalGal1.mat.broiler.GRCg7b
+  aliases: [GCA_016699485.1]
+annotation:
+  source: RefSeq
+  release: "106"
+mito: NC_053523.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9031/106/GCF_016699485.2_bGalGal1.mat.broiler.GRCg7b/GCF_016699485.2_bGalGal1.mat.broiler.GRCg7b_genomic.gff.gz
+    md5: 1e9bd90ac82b43f05a4ee4efe6b036d9
+    sha256: d298f52807d16a467068a18dcf384b331b823d0861837731cc77a331e07fef72
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9031/106/GCF_016699485.2_bGalGal1.mat.broiler.GRCg7b/GCF_016699485.2_bGalGal1.mat.broiler.GRCg7b_assembly_report.txt
+    md5: 73c6b6a8402f0d80434cc56b64b3c523
+    sha256: f3b5d0a022d213bf1053bd1aa6d53a1c59ef4d2a4180c97747f9de290e15cbec
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9031/106/GCF_016699485.2_bGalGal1.mat.broiler.GRCg7b/GCF_016699485.2_bGalGal1.mat.broiler.GRCg7b_protein.faa.gz
+    md5: c0a8c8909d4b270ba461b835c9e23634
+    sha256: ca63162dd573363343fe77689f3fe81b56270086fde7e9c395966d65076e4607
+    retrieved: "2026-11-29"
