@@ -1,0 +1,32 @@
+organism: Solanum lycopersicum
+taxid: 4081
+assembly:
+  accession: GCF_036512215.1
+  name: SLM_r2.1
+  aliases: [GCA_036512215.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: NC_035963.1
+plastid: NC_007898.3
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+accepted: [inflated]
+notes:
+  - The ribosomal list has 239 genes. Each ribosomal protein of this plant has a family of paralogs.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4081/GCF_036512215.1-RS_2024_09/GCF_036512215.1_SLM_r2.1_genomic.gff.gz
+    md5: 38ace823cca47d23893310233f637504
+    sha256: be9fe21eb6576db54e880b3aa6034216e076d34c7c5700a788ef25e7f5a7d3ca
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4081/GCF_036512215.1-RS_2024_09/GCF_036512215.1_SLM_r2.1_assembly_report.txt
+    md5: 425604199153edbdbb76dd6654c3bab1
+    sha256: 1888cc152a42a2fc9dd9ee7cc507b50c358f575ab27711fe633869cce2011e30
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4081/GCF_036512215.1-RS_2024_09/GCF_036512215.1_SLM_r2.1_protein.faa.gz
+    md5: 2898310c865c19d6653c697ef3905d13
+    sha256: ccdaa2ed4e2e07a72755b2dcb185473ee3d4a927c36bfcd312e1b90a2b28c0a9
+    retrieved: "2026-11-29"
