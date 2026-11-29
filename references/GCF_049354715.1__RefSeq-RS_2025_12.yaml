@@ -1,0 +1,32 @@
+organism: Callithrix jacchus
+taxid: 9483
+assembly:
+  accession: GCF_049354715.1
+  name: calJac240_pri
+  aliases: [GCA_049354715.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NC_025586.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+accepted: [mito_counts, inflated]
+notes:
+  - The mito list has the 13 protein-coding genes. The tRNA and rRNA genes of the mitochondrial sequence have no gene features.
+  - The ribosomal list has 204 genes. 78 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9483/GCF_049354715.1-RS_2025_12/GCF_049354715.1_calJac240_pri_genomic.gff.gz
+    md5: efe810333b08da5e416f65165d6306b2
+    sha256: dc8f0e5a8e4dd7696bf2caee1c77959de8b8e076f2ca071bb9941341531acdf5
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9483/GCF_049354715.1-RS_2025_12/GCF_049354715.1_calJac240_pri_assembly_report.txt
+    md5: 7ba40971fe5437a4ca7ec61c1ea1ac1f
+    sha256: aeac48f3045d7303afe952590cd614a81df7055c40208b66baccab0989d16003
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9483/GCF_049354715.1-RS_2025_12/GCF_049354715.1_calJac240_pri_protein.faa.gz
+    md5: 82b0e413e345a44d967f8fee9d8187fa
+    sha256: 2020e074dfdb693df6fef885ed045491aa3b20c640a0ca13b98d28dea4802e68
+    retrieved: "2026-11-29"
