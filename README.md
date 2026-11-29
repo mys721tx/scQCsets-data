@@ -51,6 +51,11 @@ the steps above.
 Ensembl annotation `references/` lacks. It follows the taxa under `track`
 in `references.yaml`. Pipe its output to `add.py`.
 
+`uv run scripts/update.py TAXID` runs the whole pipeline for one species.
+It adds the species' missing annotations, fetches their files, refreshes
+their members, builds their lists, and reports their flags. It prints the
+paths to commit.
+
 `.github/workflows/update.yml` runs these steps each Monday. Each new
 bundle builds in its own job without keeping `raw/`. A pull request then
 collects the lists and the `check.py` report for review. Merge it and
