@@ -30,6 +30,18 @@ repository root:
    Alliance does not cover. Run `uv run scripts/build.py` again
    afterwards.
 
+## Releases
+
+Releases follow semantic versioning. A major version changes the file
+layout or the list columns. A minor version adds or rebuilds lists. A
+patch version fixes notes or metadata.
+
+Pushing a tag such as `v0.1.0` runs `.github/workflows/release.yml`. It
+attaches `scQCsets-data-<tag>.tar.gz` and its sha256 to a GitHub
+release. The annotated tag message becomes the release notes. Zenodo
+archives the release and gives it a DOI. It takes the citation metadata
+from `CITATION.cff`. scqcsets pins one release by its tag and sha256.
+
 ## License
 
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/)

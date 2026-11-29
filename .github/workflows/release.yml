@@ -1,0 +1,35 @@
+# Publishes a release when a tag such as v0.1.0 is pushed. The asset is
+# scQCsets-data-<tag>.tar.gz, a git archive of the tag. scqcsets pins its
+# sha256. The release notes are the tag message. Zenodo archives each
+# GitHub release and reads CITATION.cff.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build the tarball
+        run: |
+          name="scQCsets-data-${GITHUB_REF_NAME}"
+          git archive --format=tar --prefix="${name}/" "${GITHUB_REF_NAME}" \
+            | gzip -n -9 > "${name}.tar.gz"
+          sha256sum "${name}.tar.gz" > "${name}.tar.gz.sha256"
+          cat "${name}.tar.gz.sha256"
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # The checkout can leave a lightweight copy of the tag. Fetch the
+          # annotated tag for its message.
+          git fetch --force origin "+refs/tags/${GITHUB_REF_NAME}:refs/tags/${GITHUB_REF_NAME}"
+          name="scQCsets-data-${GITHUB_REF_NAME}"
+          gh release create "${GITHUB_REF_NAME}" --verify-tag --notes-from-tag \
+            "${name}.tar.gz" "${name}.tar.gz.sha256"
