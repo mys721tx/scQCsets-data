@@ -6,7 +6,7 @@
 # the combined orthology file of the Alliance of Genome Resources. Every
 # pair in it is kept. The last four columns are the Alliance support
 # counts and best-score flags. The ID column is named after the database
-# prefix of the species, such as zfin_id.
+# prefix of the species. For zebrafish it is zfin_id.
 set -eu
 
 gzip -dc "$3" | awk -F '\t' -v taxon="NCBITaxon:$1" '

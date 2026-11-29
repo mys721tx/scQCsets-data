@@ -2,8 +2,8 @@
 # Print the members of HGNC gene groups as a TSV.
 # Usage: scripts/hgnc_group.sh GROUP_ID... > members.tsv
 #
-# Members come from the HGNC REST API. Every member is kept, pseudogenes
-# included. The locus_type column holds the HGNC locus type.
+# Members come from the HGNC REST API. Every member is kept. That
+# includes pseudogenes. The locus_type column holds the HGNC locus type.
 set -eu
 
 printf 'hgnc_id\tsymbol\tlocus_type\n'

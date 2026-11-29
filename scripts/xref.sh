@@ -1,16 +1,15 @@
 #!/bin/sh
-# Print the genes of a gzipped GFF3 whose HGNC, MGI, or ZFIN IDs are in a
-# list.
-# Usage: scripts/xref.sh ASSEMBLY_REPORT MEMBERS.tsv ANNOTATION.gff3.gz
+# Print the genes of a GFF3 whose HGNC, MGI, or ZFIN IDs are in a list.
+# Usage: scripts/cat.sh ANNOTATION | scripts/xref.sh REPORT MEMBERS.tsv
 #
-# The first column of MEMBERS.tsv holds the IDs. Its header is hgnc_id,
-# mgi_id, or zfin_id. Only genes on chromosomes and their scaffolds
-# count. Genes on alternate loci and patches do not. RefSeq gives the ID
-# in Dbxref. Ensembl gives it in description. The output has the same
-# columns as scripts/mito.sh.
+# The GFF3 comes on standard input. The first column of MEMBERS.tsv holds
+# the IDs. Its header is hgnc_id, mgi_id, or zfin_id. Only genes on
+# chromosomes and their scaffolds count. Genes on alternate loci and
+# patches do not. RefSeq gives the ID in Dbxref. Ensembl gives it in
+# description. The output has the same columns as scripts/genes.awk.
 set -eu
 
-gzip -dc "$3" | awk -F '\t' '
+awk -F '\t' '
 BEGIN { OFS = "\t"; print "gene_id", "Name", "biotype" }
 FILENAME == ARGV[1] {
     if ($0 !~ /^#/ && $2 !~ /^(alt-scaffold|fix-patch|novel-patch)$/) {

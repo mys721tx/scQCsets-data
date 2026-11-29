@@ -2,8 +2,8 @@
 # Find the genes of another species whose best human hits include a member.
 # Usage: scripts/rbh.sh MEMBERS.tsv HUMAN.fa TARGET.fa > hits.tsv
 #
-# MEMBERS.tsv is a human RefSeq list, such as ribosomal.tsv. Its gene_id
-# and Name columns are read. HUMAN.fa and TARGET.fa come from
+# MEMBERS.tsv is a human RefSeq list. One example is ribosomal.tsv. Its
+# gene_id and Name columns are read. HUMAN.fa and TARGET.fa come from
 # scripts/proteome.sh. The members are searched against the target.
 # Each target protein they hit is searched against all human proteins.
 # Both searches use blastp with an e-value of at most 1e-5.
@@ -50,7 +50,7 @@ pick "$work/candidates" "$3" > "$work/candidates.fa"
 search "$work/candidates.fa" "$work/human" |
     sort -t "$tab" -k 1,1 -k 6,6gr > "$work/reverse"
 
-# Per target gene: its best member hit, then its best hit overall.
+# Print the best member hit and the best overall hit of each target gene.
 awk -F '\t' -v members="$work/members" '
 BEGIN {
     OFS = "\t"
