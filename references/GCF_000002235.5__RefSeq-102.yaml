@@ -1,0 +1,28 @@
+organism: Strongylocentrotus purpuratus
+taxid: 7668
+assembly:
+  accession: GCF_000002235.5
+  name: Spur_5.0
+  aliases: [GCA_000002235.4]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_001453.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7668/102/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_genomic.gff.gz
+    md5: 9c5ebcdb7ba3367f6cf60e2494074720
+    sha256: 67defb8557c7e4c212e5c0cc02d71cebc9db6699a012a60030fa1374731cf71c
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7668/102/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_assembly_report.txt
+    md5: 170197f742e71fd328e3bf988a451ffc
+    sha256: 99b66723fd2f0bb50037743d40cd3e46bdf734a63d63dfa609810e310a061d33
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7668/102/GCF_000002235.5_Spur_5.0/GCF_000002235.5_Spur_5.0_protein.faa.gz
+    md5: e8981b60a17ee857493b496c7765a3d2
+    sha256: a19d78364f4e79c25e9bf4316ba8668bbb13da77b911f847eaa8ef46c4a94404
+    retrieved: "2026-11-29"

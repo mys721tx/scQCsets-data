@@ -1,0 +1,34 @@
+organism: Strongylocentrotus purpuratus
+taxid: 7668
+assembly:
+  accession: GCA_000002235.4
+  name: Spur_5.0
+  aliases: [GCF_000002235.5]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+accepted: [unnamed]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - The annotation gives most genes of the mito_ribosomal and ribosomal lists no Name.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/strongylocentrotus_purpuratus/Strongylocentrotus_purpuratus.Spur_5.0.63.gff3.gz
+    sum: 23359 11583
+    sha256: 797dca05c1bd92b0ffed205f2d3b8ad4cdc63f70901fdb73e4e4b9910581b797
+    md5: ce505dd99fec16703c9e4b45f40689be
+    retrieved: "2026-11-29"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/235/GCA_000002235.4_Spur_5.0/GCA_000002235.4_Spur_5.0_assembly_report.txt
+    md5: 48c25a1875882da0dbda6868c90acf12
+    sha256: ee00c5dfd7daf6cd962e7b6d61d0c605ae1d571bf42b3b2d43109ebec0835731
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/strongylocentrotus_purpuratus/pep/Strongylocentrotus_purpuratus.Spur_5.0.pep.all.fa.gz
+    sum: 21580 11740
+    sha256: b108e79ed17d822e379c464c11728c101e678593e3e09a4588754d84b2780aba
+    md5: a7ca36e734f06abe1239044fefb6c6c3
+    retrieved: "2026-11-29"
