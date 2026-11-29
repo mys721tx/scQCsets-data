@@ -1,10 +1,11 @@
 #!/bin/sh
-# Print the genes of a gzipped GFF3 whose HGNC or MGI IDs are in a list.
+# Print the genes of a gzipped GFF3 whose HGNC, MGI, or ZFIN IDs are in a
+# list.
 # Usage: scripts/xref.sh ASSEMBLY_REPORT MEMBERS.tsv ANNOTATION.gff3.gz
 #
-# The first column of MEMBERS.tsv holds the IDs. Its header is hgnc_id
-# or mgi_id. Only genes on chromosomes and their scaffolds count. Genes on
-# alternate loci and patches do not. RefSeq gives the ID in Dbxref.
+# The first column of MEMBERS.tsv holds the IDs. Its header is hgnc_id,
+# mgi_id, or zfin_id. Only genes on chromosomes and their scaffolds
+# count. Genes on alternate loci and patches do not. RefSeq gives the ID in Dbxref.
 # Ensembl gives it in description. The output has the same columns as
 # scripts/mito.sh.
 set -eu
@@ -18,7 +19,9 @@ FILENAME == ARGV[1] {
     next
 }
 FILENAME == ARGV[2] {
-    if (FNR == 1) prefix = toupper(substr($1, 1, index($1, "_") - 1)) ":[0-9]+"
+    if (FNR == 1 && $1 == "zfin_id") prefix = "ZDB-GENE-[0-9]+-[0-9]+"
+    else if (FNR == 1)
+        prefix = toupper(substr($1, 1, index($1, "_") - 1)) ":[0-9]+"
     else member[$1] = 1
     next
 }
