@@ -52,6 +52,14 @@ the steps above.
 Ensembl annotation `references/` lacks. It follows the taxa under `track`
 in `references.yaml`. Pipe its output to `add.py`.
 
+`uv run scripts/survey.py` counts the eukaryote genomes of Ensembl,
+Ensembl Genomes, Ensembl Rapid Release, and RefSeq. It rolls each taxon
+up to its species with the NCBI taxonomy. It downloads about 350 MB into
+`raw/survey/`. It writes `survey/species.tsv` with the genomes of each
+species in each source. It also writes `survey/summary.tsv` with the
+species of each clade that one source or both cover. `--cached` reuses
+the downloads. `--out` names another output directory.
+
 `uv run scripts/update.py TAXID` runs the whole pipeline for one species.
 It adds the species' missing annotations, fetches their files, refreshes
 their members, builds their lists, and reports their flags. It prints the
