@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Download the files of the manifest into raw/ and check them.
 
 A file in raw/ is kept when its sha256 matches the manifest. Any other

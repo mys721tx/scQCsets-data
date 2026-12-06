@@ -1,10 +1,20 @@
-# Tool settings only. The scripts carry their dependencies inline and in
-# requirements.txt. Black formats. Ruff only lints.
-[tool.black]
-target-version = ["py310"]
+# uv manages the environment in .venv. uv.lock pins it. requirements.txt is
+# exported from uv.lock. Black formats. Ruff only lints.
+[project]
+name = "scqcsets-data"
+# Releases take their version from the git tag. This one never changes.
+version = "0.0.0"
+requires-python = ">=3.13"
+dependencies = ["pycurl>=7.45", "ruamel.yaml>=0.18"]
+
+[dependency-groups]
+# Black and ruff match the revisions in .pre-commit-config.yaml.
+dev = ["black==26.10.1", "pytest>=9.2.0", "pytest-cov>=7.1.0", "ruff==0.17.6"]
+
+[tool.uv]
+package = false
 
 [tool.ruff]
-target-version = "py310"
 # pre-commit passes files by name. force-exclude keeps them under the
 # exclude settings.
 force-exclude = true

@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Add and build the new annotations of one species.
 
 TARGET is an NCBI taxid or a RefSeq accession. A taxid takes every

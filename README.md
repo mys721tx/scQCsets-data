@@ -99,15 +99,25 @@ from `CITATION.cff`. scqcsets pins one release by its tag and sha256.
 
 ## Development
 
-`requirements.txt` pins the dependencies of the scripts and their tests.
-Black formats the code. Ruff lints it. Run these checks from the
-repository root:
+uv manages the environment of the scripts and their tests.
+`pyproject.toml` lists the dependencies. `uv.lock` pins them.
+`requirements.txt` pins the same versions for pip. The pre-commit hooks
+export it from `uv.lock`. Black formats the code. Ruff lints it. Run
+these checks from the repository root:
 
 ```
-pip install -r requirements.txt
-black --check scripts tests
-ruff check scripts tests
-pytest --cov=scripts
+uv sync
+uv run black --check scripts tests
+uv run ruff check scripts tests
+uv run pytest --cov=scripts
+```
+
+After a change to the dependencies, lock them and export
+`requirements.txt` again:
+
+```
+uv lock
+uv export --frozen --format requirements.txt --no-hashes --no-annotate --no-emit-project --all-groups --output-file requirements.txt
 ```
 
 ## Commits
