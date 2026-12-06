@@ -64,6 +64,11 @@ import urllib.request
 from collections.abc import Iterator
 from pathlib import Path
 
+from Bio import SeqIO
+from Bio.Seq import Seq
+from Bio.SeqIO.FastaIO import SimpleFastaParser
+from Bio.SeqRecord import SeqRecord
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from build import GENE_TYPES, gff3_gene
@@ -192,21 +197,11 @@ def proteome(ref: dict) -> dict[str, str]:
         return re.sub(r"\.v[0-9].*$", "", first, count=1)
 
     best: dict[str, str] = {}
-    gene, chunks = "", []
-
-    def flush() -> None:
-        sequence = re.sub(r"[*+]", "", "".join(chunks))
+    for header, sequence in SimpleFastaParser(read_lines(ref["files"]["proteins"])):
+        gene = gene_name(header)
+        sequence = re.sub(r"[*+]", "", sequence)
         if gene and len(sequence) > len(best.get(gene, "")):
             best[gene] = sequence
-
-    for line in read_lines(ref["files"]["proteins"]):
-        line = line.rstrip("\n")
-        if line.startswith(">"):
-            flush()
-            gene, chunks = gene_name(line[1:]), []
-        else:
-            chunks.append(line)
-    flush()
     return best
 
 
@@ -224,10 +219,13 @@ class Blast:
 
     def fasta(self, name: str, proteins: dict[str, str], ids=None) -> Path:
         path = self.work / f"{name}.fa"
+        records = (
+            SeqRecord(Seq(sequence), id=gene, description="")
+            for gene, sequence in proteins.items()
+            if ids is None or gene in ids
+        )
         with open(path, "w", encoding="utf-8", errors=ERRORS) as handle:
-            for gene, sequence in proteins.items():
-                if ids is None or gene in ids:
-                    handle.write(f">{gene}\n{sequence}\n")
+            SeqIO.write(records, handle, "fasta-2line")
         return path
 
     def database(self, name: str, proteins: dict[str, str]) -> Path:
@@ -326,16 +324,9 @@ BLAST_HEADER = (
 def fasta(entry: dict) -> dict[str, str]:
     """Return the proteins of a FASTA file by the first word of each header."""
     proteins: dict[str, str] = {}
-    name, chunks = "", []
-    for line in [*read_lines(entry), ">"]:
-        line = line.rstrip("\n")
-        if line.startswith(">"):
-            if name:
-                proteins[name] = re.sub(r"[*+]", "", "".join(chunks))
-            words = line[1:].split()
-            name, chunks = (words[0] if words else ""), []
-        else:
-            chunks.append(line)
+    for header, sequence in SimpleFastaParser(read_lines(entry)):
+        if words := header.split():
+            proteins[words[0]] = re.sub(r"[*+]", "", sequence)
     return proteins
 
 
