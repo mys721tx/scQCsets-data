@@ -1,0 +1,21 @@
+organism: Rousettus aegyptiacus
+taxid: 9407
+assembly:
+  accession: NC_007393.1
+  name: NC_007393.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007393.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rousettus aegyptiacus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007393.1&rettype=gff3&retmode=text
+    file: NC_007393.1.gff3
+    sha256: 79e941af2e287f4b28ecea1dbc00bb74b14b0039f1f6a0384397ef913cd41cff
+    md5: ea7ad0861e1d3921bbdf321409250970
+    retrieved: "2026-12-06"

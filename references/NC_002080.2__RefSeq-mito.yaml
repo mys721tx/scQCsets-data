@@ -1,0 +1,21 @@
+organism: Erinaceus europaeus
+taxid: 9365
+assembly:
+  accession: NC_002080.2
+  name: NC_002080.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002080.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Erinaceus europaeus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002080.2&rettype=gff3&retmode=text
+    file: NC_002080.2.gff3
+    sha256: d3c45aceb5977d26d58efc20c673339f68f26c4bc5e0c6d2fbed659537260c83
+    md5: 675820c6be1192cebe17cda161a44582
+    retrieved: "2026-12-06"

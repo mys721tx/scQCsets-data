@@ -1,0 +1,21 @@
+organism: Sarcophilus harrisii
+taxid: 9305
+assembly:
+  accession: NC_018788.1
+  name: NC_018788.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018788.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sarcophilus harrisii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018788.1&rettype=gff3&retmode=text
+    file: NC_018788.1.gff3
+    sha256: cfb1d6496fe2e245816af99a3c8b5305271e25709cee4fc5bca2da9d40a8fffa
+    md5: 081c95374faf973e078e72d5e3a32419
+    retrieved: "2026-12-06"

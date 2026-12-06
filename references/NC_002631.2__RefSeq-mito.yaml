@@ -1,0 +1,21 @@
+organism: Echinops telfairi
+taxid: 9371
+assembly:
+  accession: NC_002631.2
+  name: NC_002631.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002631.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Echinops telfairi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002631.2&rettype=gff3&retmode=text
+    file: NC_002631.2.gff3
+    sha256: 4db5d27c832656eb4e60eef077bc44dd29c74f7a40e7f294fd5745dc487343c7
+    md5: 4271cd37aa119a45326164bb4609cef5
+    retrieved: "2026-12-06"
