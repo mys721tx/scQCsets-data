@@ -216,6 +216,19 @@ def assembly_report(url: str) -> list[list[str]]:
     return rows
 
 
+def same_sequences(first: str, second: str) -> bool:
+    """Return whether two assembly reports list the same GenBank sequences.
+
+    A GenBank sequence accession gets a new version whenever its sequence
+    changes. Two assemblies with the same accessions hold the same sequences.
+    """
+
+    def sequences(url: str) -> list[str]:
+        return sorted(row[4] for row in assembly_report(url) if len(row) > 4)
+
+    return sequences(first) == sequences(second)
+
+
 def organelle(rows: list[list[str]], kinds: tuple[str, ...]) -> list[str] | None:
     """Return the report row of a mitochondrion or plastid."""
     for row in rows:
@@ -469,6 +482,17 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
     )
     accession = genome["assembly_accession"]
     files["assembly_report"] = genbank_report(accession)
+    names = [report["accession"], genome.get("assembly_ucsc")]
+    names += [alias for alias in refseq["assembly"]["aliases"] if alias != accession]
+    if accession != genbank and not same_sequences(
+        files["assembly_report"]["url"], genbank_report(genbank)["url"]
+    ):
+        notes.append(
+            f"Ensembl annotates {accession}. The RefSeq assembly pairs with "
+            f"{genbank}. The two hold different sequences. The entries share no "
+            "aliases."
+        )
+        names = [genome.get("assembly_ucsc")]
     if refseq["members"] == "blast":
         pep = f"{base}/fasta/{folder}/pep/"
         peps = checksums(f"{pep}CHECKSUMS")
@@ -478,8 +502,7 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
         report,
         accession,
         genome["assembly_name"],
-        [report["accession"], genome.get("assembly_ucsc")]
-        + list(refseq["assembly"]["aliases"][1:]),
+        names,
         source,
         release,
         mito,
@@ -495,10 +518,19 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
 
 
 def share_aliases(refseq: CommentedMap, ensembl: CommentedMap) -> None:
-    """Give the RefSeq entry the UCSC name that only Ensembl knows."""
+    """Give the RefSeq entry the names that only Ensembl knows.
+
+    Ensembl lists the RefSeq accession only when the two assemblies hold the
+    same sequences. Only then do they share names. RefSeq pairs with one
+    GenBank version. Ensembl can annotate another. That version is one of
+    the names.
+    """
+    accession = refseq["assembly"]["accession"]
+    if accession not in ensembl["assembly"]["aliases"]:
+        return
     aliases = list(refseq["assembly"]["aliases"])
-    for alias in ensembl["assembly"]["aliases"]:
-        if alias not in aliases and not alias.startswith(("GCF_", "GCA_")):
+    for alias in [ensembl["assembly"]["accession"], *ensembl["assembly"]["aliases"]]:
+        if alias and alias not in aliases and alias != accession:
             aliases.append(alias)
     refseq["assembly"]["aliases"] = flow(aliases)
 

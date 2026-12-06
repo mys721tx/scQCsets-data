@@ -144,10 +144,62 @@ def test_blast_species_get_proteins(network):
 
 
 def test_share_aliases():
-    refseq = {"assembly": {"aliases": ["GCA_1.1"]}}
-    ensembl = {"assembly": {"aliases": ["GCF_1.1", "ci2"]}}
+    refseq = {"assembly": {"accession": "GCF_1.1", "aliases": ["GCA_1.1"]}}
+    ensembl = {"assembly": {"accession": "GCA_1.2", "aliases": ["GCF_1.1", "ci2"]}}
     add.share_aliases(refseq, ensembl)
-    assert list(refseq["assembly"]["aliases"]) == ["GCA_1.1", "ci2"]
+    assert list(refseq["assembly"]["aliases"]) == ["GCA_1.1", "GCA_1.2", "ci2"]
+    refseq = {"assembly": {"accession": "GCF_1.1", "aliases": ["GCA_1.1"]}}
+    add.share_aliases(refseq, {"assembly": {"accession": "GCA_1.2", "aliases": []}})
+    assert refseq["assembly"]["aliases"] == ["GCA_1.1"]
+
+
+@pytest.mark.parametrize("same", [True, False])
+def test_twin_of_another_genbank_version(network, monkeypatch, same):
+    genomes = json.loads(PAGES["https://rest.ensembl.org/info/genomes/taxonomy/7955"])
+    genomes[0] = {**genomes[0], "assembly_accession": "GCA_000002035.5"}
+    monkeypatch.setitem(
+        PAGES,
+        "https://rest.ensembl.org/info/genomes/taxonomy/7955",
+        json.dumps(genomes),
+    )
+    newer = f"{GCA}GCA_000002035.5_GRCz11/"
+    report = f"{GCA}GCA_000002035.4_GRCz11/GCA_000002035.4_GRCz11_assembly_report.txt"
+    monkeypatch.setitem(
+        PAGES,
+        GCA,
+        '<a href="GCA_000002035.4_GRCz11/">x</a>'
+        '<a href="GCA_000002035.5_GRCz11/">x</a>',
+    )
+    monkeypatch.setitem(
+        PAGES,
+        f"{newer}md5checksums.txt",
+        "ee  ./GCA_000002035.5_GRCz11_assembly_report.txt\n",
+    )
+    monkeypatch.setitem(PAGES, report, ASSEMBLY_REPORT)
+    monkeypatch.setitem(
+        PAGES,
+        f"{newer}GCA_000002035.5_GRCz11_assembly_report.txt",
+        ASSEMBLY_REPORT if same else ASSEMBLY_REPORT.replace("CM1.1", "CM1.2"),
+    )
+    _, ref, taxa = add.refseq_entry(REPORT, MANIFEST, None)
+    _, ensembl = add.ensembl_entry(REPORT, ref, taxa)
+    add.share_aliases(ref, ensembl)
+    if same:
+        assert list(ensembl["assembly"]["aliases"]) == [
+            "GCF_000002035.6",
+            "GCA_000002035.4",
+            "danRer11",
+        ]
+        assert list(ref["assembly"]["aliases"]) == [
+            "GCA_000002035.4",
+            "danRer11",
+            "GCA_000002035.5",
+        ]
+        assert "notes" not in ensembl
+    else:
+        assert list(ensembl["assembly"]["aliases"]) == []
+        assert list(ref["assembly"]["aliases"]) == ["GCA_000002035.4", "danRer11"]
+        assert "different sequences" in ensembl["notes"][0]
 
 
 SEARCH = add.MITO_SEARCH.format(add.EUTILS, 9365)

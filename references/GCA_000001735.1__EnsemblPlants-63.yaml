@@ -3,7 +3,7 @@ taxid: 3702
 assembly:
   accession: GCA_000001735.1
   name: TAIR10
-  aliases: [GCF_000001735.4, TAIR10.1]
+  aliases: [TAIR10.1]
 annotation:
   source: EnsemblPlants
   release: "63"
@@ -18,6 +18,7 @@ notes:
   - Most mitochondrially encoded ribosomal proteins have no BLAST hit in human. They are missing from mito_ribosomal.
   - Some members come from human members that are not ribosomal proteins. PTCD3 brings in PPR proteins. MRPL38 brings in TFL1.
   - The ribosomal list has about 240 genes. Each Arabidopsis ribosomal protein has a family of two to seven paralogs.
+  - Ensembl annotates GCA_000001735.1. The RefSeq assembly pairs with GCA_000001735.2. The two hold different sequences. The entries share no aliases.
 files:
   annotation:
     url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/arabidopsis_thaliana/Arabidopsis_thaliana.TAIR10.63.gff3.gz

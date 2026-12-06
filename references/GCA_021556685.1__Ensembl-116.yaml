@@ -3,7 +3,7 @@ taxid: 10116
 assembly:
   accession: GCA_021556685.1
   name: UTH_Rnor_SHRSP_BbbUtx_1.0
-  aliases: [GCF_021556685.1]
+  aliases: []
 annotation:
   source: Ensembl
   release: "116"
@@ -17,6 +17,7 @@ notes:
   - The ribosomal list has 45 genes here and 236 in GCF_021556685.1__RefSeq-RS_2026_08.
   - The mito_ribosomal list has 54 genes here and 83 in GCF_021556685.1__RefSeq-RS_2026_08.
   - The RefSeq and Ensembl annotations model these genes differently.
+  - Ensembl annotates GCA_021556685.1. The RefSeq assembly pairs with GCA_021556685.2. The two hold different sequences. The entries share no aliases.
 files:
   annotation:
     url: https://ftp.ensembl.org/pub/release-116/gff3/rattus_norvegicus_shrspbbbutx/Rattus_norvegicus_shrspbbbutx.UTH_Rnor_SHRSP_BbbUtx_1.0.116.gff3.gz
