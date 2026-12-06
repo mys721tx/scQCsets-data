@@ -17,7 +17,7 @@ Ctrl-C stops the running species. update.py resumes them on the next run.
 
 The human reference and the resources are fetched once before the
 species start. Each finished species then has its downloads deleted from
-raw/. A file that another reference uses is kept. --keep-raw keeps them
+raw/. The resources and the human reference stay. --keep-raw keeps them
 all.
 
 Progress goes to stderr. A line is printed when a species starts and
@@ -146,24 +146,24 @@ def bundles_of(path: Path) -> list[str]:
     return []
 
 
-def shared_paths(manifest: dict, bundles: set[str]) -> set[Path]:
-    """Return the raw/ paths of the resources and of the other references."""
-    keep = {common.local_path(entry) for entry in manifest["resources"].values()}
-    for bundle, ref in manifest["references"].items():
-        if bundle not in bundles:
-            keep |= {common.local_path(entry) for entry in ref["files"].values()}
-    return keep
+def shared_paths(manifest: dict) -> set[Path]:
+    """Return the raw/ paths of the resources and of the human reference."""
+    human = manifest["references"][manifest["blast"]["human"]]
+    entries = [*manifest["resources"].values(), *human["files"].values()]
+    return {common.local_path(entry) for entry in entries}
 
 
 def prune(bundles: list[str]) -> int:
-    """Delete the raw/ files of bundles that no other reference uses.
+    """Delete the raw/ files of bundles. Return the number of bytes freed.
 
-    Return the number of bytes freed.
+    The resources and the human reference stay. Every species needs them.
+    The other references are not read. A file that another species shares
+    is fetched again when that species needs it.
     """
     if not bundles:
         return 0
     manifest = common.load_manifest()
-    keep = shared_paths(manifest, set(bundles))
+    keep = shared_paths(manifest)
     freed = 0
     for bundle in bundles:
         for entry in manifest["references"][bundle]["files"].values():

@@ -111,7 +111,12 @@ def twin(bundle: str, ref: dict, references: dict) -> str | None:
     if ref["annotation"]["source"] == "RefSeq":
         return None
     accessions = set(ref["assembly"].get("aliases") or [])
-    for other, candidate in references.items():
+    for other in references:
+        # A bundle ID starts with its assembly accession. Only those of the
+        # aliases are read.
+        if other.split("__")[0] not in accessions:
+            continue
+        candidate = references[other]
         if candidate["annotation"]["source"] != "RefSeq":
             continue
         same = candidate["assembly"]["accession"] in accessions
@@ -133,9 +138,8 @@ def check(
     }
     lineages: dict[int, list[int]] = {}
     results = []
-    for bundle, ref in references.items():
-        if bundle not in wanted:
-            continue
+    for bundle in [bundle for bundle in references if bundle in wanted]:
+        ref = references[bundle]
         lists = read_lists(bundle, ref)
         flags = []
         if "mito" in lists:
