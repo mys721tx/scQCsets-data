@@ -3,7 +3,7 @@ taxid: 9258
 assembly:
   accession: GCA_004115215.2
   name: mOrnAna1.p.v1
-  aliases: [GCF_004115215.2]
+  aliases: []
 annotation:
   source: Ensembl
   release: "116"
@@ -28,3 +28,5 @@ files:
     sha256: fa755056cd8bae425bd7000b54ad7d0e6c21c52211ce1dae401883d2d0c461f6
     md5: dd6feb8afc91c593220a6e663dff19b9
     retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_004115215.2. The RefSeq assembly pairs with GCA_004115215.4. The two hold different sequences. The entries share no aliases.
