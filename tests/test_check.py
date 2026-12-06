@@ -73,5 +73,8 @@ def test_check_twins_and_accepted(root):
     ]
     assert results["GCA_2.1__Ensembl-1"][0] == []
     assert results["GCA_2.1__Ensembl-1"][1][0].startswith("twin_mismatch:")
+    only = check.check(manifest, ["GCA_1.1__Ensembl-1"])
+    assert [result[0] for result in only] == ["GCA_1.1__Ensembl-1"]
+    assert only[0][2] == results["GCA_1.1__Ensembl-1"][0]
     text = check.report(check.check(manifest))
     assert "1 have new flags" in text

@@ -33,6 +33,7 @@ examples:
 import json
 import sys
 import urllib.request
+from collections.abc import Iterable
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -119,8 +120,12 @@ def twin(bundle: str, ref: dict, references: dict) -> str | None:
     return None
 
 
-def check(manifest: dict) -> list[tuple[str, dict, list[str], list[str]]]:
+def check(
+    manifest: dict, bundles: Iterable[str] | None = None
+) -> list[tuple[str, dict, list[str], list[str]]]:
+    """Return the sizes and flags of the bundles, or of every bundle."""
     references = manifest["references"]
+    wanted = set(references if bundles is None else bundles)
     expectations = manifest["categories"]["mito"].get("expected") or []
     human_bundle = manifest["blast"]["human"]
     human = {
@@ -129,6 +134,8 @@ def check(manifest: dict) -> list[tuple[str, dict, list[str], list[str]]]:
     lineages: dict[int, list[int]] = {}
     results = []
     for bundle, ref in references.items():
+        if bundle not in wanted:
+            continue
         lists = read_lists(bundle, ref)
         flags = []
         if "mito" in lists:
