@@ -176,7 +176,9 @@ def refseq_directory(report: dict) -> tuple[str, bool]:
     """Return the directory of the annotation files and whether it is pinned.
 
     A pinned directory is an annotation release of NCBI. The latest
-    directory of the assembly is used otherwise.
+    directory of the assembly is used otherwise. A release can name an
+    older version of the assembly. Its files then belong to that version.
+    The latest directory is used instead.
     """
     accession = report["accession"]
     taxid = report["organism"]["tax_id"]
@@ -193,7 +195,10 @@ def refseq_directory(report: dict) -> tuple[str, bool]:
             entries = listing(base)
         except urllib.error.HTTPError:
             continue
-        if any(entry.endswith("_genomic.gff.gz") for entry in entries):
+        if any(
+            entry.startswith(f"{accession}_") and entry.endswith("_genomic.gff.gz")
+            for entry in entries
+        ):
             return base, pinned
         for entry in entries:
             if entry.startswith(f"{accession}_"):
