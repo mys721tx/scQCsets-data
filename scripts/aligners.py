@@ -49,7 +49,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import members  # noqa: E402
-from common import load_manifest, parser, read_tsv, write_tsv  # noqa: E402
+from common import load_manifest, log, parser, read_tsv, write_tsv  # noqa: E402
 
 DEFAULT = [
     "blast",
@@ -69,18 +69,6 @@ HEADER = [
     "missed",
     "extra",
 ]
-
-START = time.monotonic()
-
-
-def log(message: str) -> None:
-    """Print a progress line to stderr after the time since the start."""
-    elapsed = int(time.monotonic() - START)
-    print(
-        f"[{elapsed // 60:3d}m{elapsed % 60:02d}s] {message}",
-        file=sys.stderr,
-        flush=True,
-    )
 
 
 def table(stdout: str) -> Iterator[list[str]]:

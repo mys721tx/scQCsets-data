@@ -54,3 +54,20 @@ def test_parser_splits_docstring():
     cli = common.parser("Summary line.\n\nDetails here.\n")
     assert cli.description == "Summary line."
     assert cli.epilog == "Details here."
+
+
+def test_save_manifest_writes_only_given_files(root):
+    (root / "references.yaml").write_text("resources: {}\n")
+    (root / "references").mkdir()
+    for bundle in ("A", "B"):
+        (root / "references" / f"{bundle}.yaml").write_text("files: {}\n")
+    manifest = common.load_manifest()
+    manifest["resources"]["r"] = "new"
+    manifest["references"]["A"]["note"] = "a"
+    manifest["references"]["B"]["note"] = "b"
+    common.save_manifest(manifest, ["A"], top=False)
+    assert (root / "references.yaml").read_text() == "resources: {}\n"
+    assert "note: a" in (root / "references" / "A.yaml").read_text()
+    assert "note" not in (root / "references" / "B.yaml").read_text()
+    common.save_manifest(manifest, [])
+    assert "r: new" in (root / "references.yaml").read_text()

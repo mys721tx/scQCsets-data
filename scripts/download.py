@@ -99,15 +99,18 @@ def main() -> None:
     )
     args = cli.parse_args()
     manifest = load_manifest()
+    # Each entry comes with its bundle. A resource has the bundle None.
     entries = []
     if not args.bundles or args.resources:
-        entries += manifest["resources"].values()
+        entries += [(None, entry) for entry in manifest["resources"].values()]
     for bundle in args.bundles or manifest["references"]:
-        entries += manifest["references"][bundle]["files"].values()
+        files = manifest["references"][bundle]["files"].values()
+        entries += [(bundle, entry) for entry in files]
 
     RAW.mkdir(exist_ok=True)
-    changed = failed = False
-    for entry in entries:
+    changed: set[str | None] = set()
+    failed = False
+    for bundle, entry in entries:
         path = local_path(entry)
         want = entry.get("sha256")
         if path.exists() and want and digest(path, "sha256") == want:
@@ -124,7 +127,7 @@ def main() -> None:
             entry["md5"] = digest(path, "md5")
             today = datetime.date.today().isoformat()
             entry["retrieved"] = DoubleQuotedScalarString(today)
-            changed = True
+            changed.add(bundle)
             print(f"new       {path}")
         elif got == want:
             part.replace(path)
@@ -134,7 +137,10 @@ def main() -> None:
             print(f"MISMATCH  {path}", file=sys.stderr)
             failed = True
     if changed:
-        save_manifest(manifest)
+        # Only the changed files are written. Parallel runs on other
+        # bundles then keep their own changes.
+        bundles = sorted(bundle for bundle in changed if bundle)
+        save_manifest(manifest, bundles, top=None in changed)
     sys.exit(1 if failed else 0)
 
 

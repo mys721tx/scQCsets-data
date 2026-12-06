@@ -39,14 +39,15 @@ import discover  # noqa: E402
 SCRIPTS = Path(__file__).resolve().parent
 
 
-def run(script: str, *args: str) -> str:
-    """Run a script of this directory. Return its output."""
+def run(script: str, *args: str) -> None:
+    """Run a script of this directory.
+
+    Its output is passed on line by line as it comes. A log then shows
+    the step that is running.
+    """
     command = [sys.executable, str(SCRIPTS / script), *args]
     print("$", " ".join(command[1:]), flush=True)
-    result = subprocess.run(command, check=True, capture_output=True, text=True)
-    sys.stdout.write(result.stdout)
-    sys.stderr.write(result.stderr)
-    return result.stdout
+    subprocess.run(command, check=True, stdout=sys.stdout, stderr=sys.stderr)
 
 
 def pending(target: str, manifest: dict) -> dict[str, list[str]]:
@@ -107,7 +108,7 @@ def main() -> None:
         run("members.py", "blast", *bundles)
     run("build.py", *bundles)
 
-    results = [r for r in check.check(manifest) if r[0] in bundles]
+    results = check.check(manifest, bundles)
     print()
     for bundle, sizes, new, _ in results:
         print(bundle, sizes)

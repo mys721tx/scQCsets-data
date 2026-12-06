@@ -6,6 +6,8 @@ The manifest is references.yaml and the files of references/.
 
 import argparse
 import gzip
+import sys
+import time
 import zipfile
 from collections.abc import Iterable, Iterator
 from pathlib import Path
@@ -19,6 +21,27 @@ RAW = ROOT / "raw"
 
 # Bytes that are not UTF-8 pass through unchanged.
 ERRORS = "surrogateescape"
+
+START = time.monotonic()
+
+
+def clock(seconds: float) -> str:
+    """Format seconds as hours, minutes, and seconds like 1h02m03s."""
+    seconds = int(seconds)
+    hours, rest = divmod(seconds, 3600)
+    minutes, seconds = divmod(rest, 60)
+    return (
+        f"{hours}h{minutes:02d}m{seconds:02d}s"
+        if hours
+        else f"{minutes}m{seconds:02d}s"
+    )
+
+
+def log(message: str) -> None:
+    """Print a progress line to stderr after the time since the start."""
+    print(
+        f"[{clock(time.monotonic() - START):>9}] {message}", file=sys.stderr, flush=True
+    )
 
 
 def parser(doc: str) -> argparse.ArgumentParser:
@@ -63,17 +86,26 @@ def load_manifest() -> dict:
     return manifest
 
 
-def save_manifest(manifest: dict) -> None:
-    """Write a manifest back to references.yaml and references/."""
+def save_manifest(
+    manifest: dict, bundles: Iterable[str] | None = None, top: bool = True
+) -> None:
+    """Write a manifest back to references.yaml and references/.
+
+    bundles limits the files of references/ that are written. top=False
+    leaves references.yaml alone. Runs in parallel then write only the
+    files they changed.
+    """
     handler = yaml()
-    references = manifest.pop("references")
-    try:
-        handler.dump(manifest, MANIFEST)
-    finally:
-        manifest["references"] = references
+    references = manifest["references"]
+    if top:
+        del manifest["references"]
+        try:
+            handler.dump(manifest, MANIFEST)
+        finally:
+            manifest["references"] = references
     REFERENCES.mkdir(exist_ok=True)
-    for bundle, ref in references.items():
-        handler.dump(ref, REFERENCES / f"{bundle}.yaml")
+    for bundle in references if bundles is None else bundles:
+        handler.dump(references[bundle], REFERENCES / f"{bundle}.yaml")
 
 
 def local_path(entry: dict) -> Path:
