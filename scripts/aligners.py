@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Time the blast step of members.py with BLAST, DIAMOND, and MMseqs2.
 
 Each aligner runs the whole search of members.py blast on the given

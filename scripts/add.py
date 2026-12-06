@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Write the references/ files of a RefSeq assembly and its Ensembl twin.
 
 ACCESSION is a RefSeq assembly such as GCF_000001405.40, or a RefSeq

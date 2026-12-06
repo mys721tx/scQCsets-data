@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Run update.py on many species at once.
 
 The species come from survey/species.tsv, which survey.py writes. Only

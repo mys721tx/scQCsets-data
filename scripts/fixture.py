@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Write the good and bad genes of every bundle to fixture/genomes.tsv.
 
 scqcsets tests annotate() with this fixture. It copies the fixture of

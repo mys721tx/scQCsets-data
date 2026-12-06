@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["pycurl>=7.45", "ruamel.yaml>=0.18"]
-# ///
 """Count the eukaryote genomes of Ensembl and RefSeq for each species.
 
 The script downloads the species lists of Ensembl and Ensembl Genomes.

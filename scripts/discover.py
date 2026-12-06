@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Find the RefSeq and Ensembl annotations that references/ lacks.
 
 The NCBI Datasets API lists every current RefSeq annotation of each taxon
