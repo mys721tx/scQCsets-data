@@ -1,0 +1,30 @@
+organism: Sapajus apella
+taxid: 9515
+assembly:
+  accession: GCF_009761245.1
+  name: GSC_monkey_1.0
+  aliases: [GCA_009761245.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9515/100/GCF_009761245.1_GSC_monkey_1.0/GCF_009761245.1_GSC_monkey_1.0_genomic.gff.gz
+    md5: 09daa9dbae976c437dc8392cec3ba8e0
+    sha256: f53e279bc325dca000cbaeb9ca555fea5a66f86d49938f639a2ac1517fed7621
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9515/100/GCF_009761245.1_GSC_monkey_1.0/GCF_009761245.1_GSC_monkey_1.0_assembly_report.txt
+    md5: 9a5e81170e22e7fa9ad971fee8b981ce
+    sha256: 53f347d2d7c8a079879f6af5a8b76ca9439bc7d2b59b0998e1a283baa6ac29a4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9515/100/GCF_009761245.1_GSC_monkey_1.0/GCF_009761245.1_GSC_monkey_1.0_protein.faa.gz
+    md5: b16451f3c775a69ae0c6ef052ecccf15
+    sha256: d5f53434f6ee19914f38985b7000eeb260eb00c14b59f9f8c2b8dacf1abd0583
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Papio anubis
+taxid: 9555
+assembly:
+  accession: NC_020006.2
+  name: NC_020006.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020006.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Papio anubis isolate east mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020006.2&rettype=gff3&retmode=text
+    file: NC_020006.2.gff3
+    sha256: dbc3436269066a18b3ba32540d8573467c8f6d1fff3ec30c92c2a6d7ed4dc812
+    md5: 824221f9afd2636baddb48544eea6eb2
+    retrieved: "2026-12-06"

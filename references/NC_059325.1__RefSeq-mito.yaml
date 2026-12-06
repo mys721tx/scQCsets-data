@@ -1,0 +1,21 @@
+organism: Lemur catta
+taxid: 9447
+assembly:
+  accession: NC_059325.1
+  name: NC_059325.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_059325.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lemur catta isolate mLemCat1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_059325.1&rettype=gff3&retmode=text
+    file: NC_059325.1.gff3
+    sha256: f033da24bc67d0a23f2cf054b94dac00ec9782a15aa8d61e964725dfebb8d7b9
+    md5: fd79cca42be6fc49cb5ff5ff324cd79c
+    retrieved: "2026-12-06"

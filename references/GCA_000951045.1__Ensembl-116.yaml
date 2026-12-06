@@ -1,0 +1,30 @@
+organism: Mandrillus leucophaeus
+taxid: 9568
+assembly:
+  accession: GCA_000951045.1
+  name: Mleu.le_1.0
+  aliases: [GCF_000951045.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/mandrillus_leucophaeus/Mandrillus_leucophaeus.Mleu.le_1.0.116.gff3.gz
+    sum: 19469 12635
+    sha256: 610ae39770811be8a1aa7aa3264d18100baf00fbc04e58200e839124f63843e4
+    md5: 6395db3c78ffdf7e3fe991398b3e17df
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/951/045/GCA_000951045.1_Mleu.le_1.0/GCA_000951045.1_Mleu.le_1.0_assembly_report.txt
+    md5: 16603e0fb3ede21e000e44e49881d4a6
+    sha256: 19774503eb5b91893871ca99c88b6d65d56489fd8beaa097f357e221089408db
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/mandrillus_leucophaeus/pep/Mandrillus_leucophaeus.Mleu.le_1.0.pep.all.fa.gz
+    sum: 40376 9082
+    sha256: 1e17d4285f9606fbe7badf0c7fe5cbc4d753b0f8b8acf04e510ffc66c113ed5e
+    md5: dcc44e5e274084a5b0cae746269eecf0
+    retrieved: "2026-12-06"

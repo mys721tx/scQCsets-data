@@ -1,0 +1,21 @@
+organism: Macaca mulatta
+taxid: 9544
+assembly:
+  accession: NC_005943.1
+  name: NC_005943.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005943.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macaca mulatta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005943.1&rettype=gff3&retmode=text
+    file: NC_005943.1.gff3
+    sha256: e92f3d609576a38d0ed729ea38614ed18d709e003665b273194377bd445ec9e3
+    md5: d1f3e046e43ae68f5f69c14d2084a0f1
+    retrieved: "2026-12-06"

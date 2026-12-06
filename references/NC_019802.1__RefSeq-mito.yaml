@@ -1,0 +1,21 @@
+organism: Theropithecus gelada
+taxid: 9565
+assembly:
+  accession: NC_019802.1
+  name: NC_019802.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_019802.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Theropithecus gelada mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_019802.1&rettype=gff3&retmode=text
+    file: NC_019802.1.gff3
+    sha256: ffb9e91d149229b17f0263c2f79b73a2c6a3e4bd5671d9ab9cc6e81e08332cc2
+    md5: b8ae212edaa4f8c5face7e6765aadd14
+    retrieved: "2026-12-06"

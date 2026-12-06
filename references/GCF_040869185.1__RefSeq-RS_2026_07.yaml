@@ -1,0 +1,28 @@
+organism: Theropithecus gelada
+taxid: 9565
+assembly:
+  accession: GCF_040869185.1
+  name: ASM4086918v1
+  aliases: [GCA_040869185.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_019802.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9565/GCF_040869185.1-RS_2026_07/GCF_040869185.1_ASM4086918v1_genomic.gff.gz
+    md5: 598ca9a201eb301c429541171360c691
+    sha256: 0006ef081225846362bc0575a23d768f50349d19ba8d4b1cdf8087d09730f8f5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9565/GCF_040869185.1-RS_2026_07/GCF_040869185.1_ASM4086918v1_assembly_report.txt
+    md5: bd0df424a89c1f5d9c71ca23eae3706b
+    sha256: 00b47b499bab1c37d3e6a8f7a83e0f1f9f66ecb005ba8d93604de733855c49d7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9565/GCF_040869185.1-RS_2026_07/GCF_040869185.1_ASM4086918v1_protein.faa.gz
+    md5: 9c840a3a655755c314a010084f249528
+    sha256: 6e22282f0ef7cd1deba7da6ac2597adacd065f82f8483e9454d35cd7eeb097e9
+    retrieved: "2026-12-06"

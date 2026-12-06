@@ -1,0 +1,30 @@
+organism: Mandrillus leucophaeus
+taxid: 9568
+assembly:
+  accession: GCF_000951045.1
+  name: Mleu.le_1.0
+  aliases: [GCA_000951045.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9568/100/GCF_000951045.1_Mleu.le_1.0/GCF_000951045.1_Mleu.le_1.0_genomic.gff.gz
+    md5: 4f3088388ba0d93c23abf5edf8364a52
+    sha256: b36b106c289abcb4e417b253cbbd8160fb7020c1897a20a82b7410242ffcdb77
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9568/100/GCF_000951045.1_Mleu.le_1.0/GCF_000951045.1_Mleu.le_1.0_assembly_report.txt
+    md5: 24832ddd390c977b7982ce8b3750d131
+    sha256: 4f948a9cd59018dff5494e97267d05a9d4a8bf05f30cf2dff718d6ac9360ac3f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9568/100/GCF_000951045.1_Mleu.le_1.0/GCF_000951045.1_Mleu.le_1.0_protein.faa.gz
+    md5: 7a3cd7a79a046c84923a6a3e10996600
+    sha256: 5e8b9d3169e14bf9740680c69b9fa9ef8f9621ec30fa33ca5f8bdd91a21e457c
+    retrieved: "2026-12-06"

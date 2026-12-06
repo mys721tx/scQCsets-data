@@ -1,0 +1,21 @@
+organism: Macaca mulatta vestita
+taxid: 2008792
+assembly:
+  accession: NC_037466.1
+  name: NC_037466.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037466.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macaca mulatta vestita mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037466.1&rettype=gff3&retmode=text
+    file: NC_037466.1.gff3
+    sha256: 43a35d0e91ee6b8b2fc41a566fe5f7dfe396a9a240e8047662fc115a9a0bc987
+    md5: af5c0fca05355d61ad0f08e849a108cf
+    retrieved: "2026-12-06"

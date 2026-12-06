@@ -1,0 +1,28 @@
+organism: Papio anubis
+taxid: 9555
+assembly:
+  accession: GCF_008728515.1
+  name: Panubis1.0
+  aliases: [GCA_008728515.1]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: NC_020006.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9555/104/GCF_008728515.1_Panubis1.0/GCF_008728515.1_Panubis1.0_genomic.gff.gz
+    md5: a46908614a5fce6546575119db5bfd81
+    sha256: 4f2c002fd205f46b29068cdf627e84a85f8c4932669a47e8918a2b256a159202
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9555/104/GCF_008728515.1_Panubis1.0/GCF_008728515.1_Panubis1.0_assembly_report.txt
+    md5: b70a618fca0562710467f0aa3ef965e7
+    sha256: b0ad3b187fe30106368bca7fa0110891f0b3f696484fd9183ed25c8d7da7fe7f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9555/104/GCF_008728515.1_Panubis1.0/GCF_008728515.1_Panubis1.0_protein.faa.gz
+    md5: 682d68ce7523e741f41b3ae34964287c
+    sha256: 7257de3194302a03aa9d7cfb310ff33abb0295b7c07f045e659c3fede885a833
+    retrieved: "2026-12-06"

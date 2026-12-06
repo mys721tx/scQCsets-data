@@ -1,0 +1,21 @@
+organism: Macaca nemestrina
+taxid: 9545
+assembly:
+  accession: NC_026976.1
+  name: NC_026976.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026976.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macaca nemestrina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026976.1&rettype=gff3&retmode=text
+    file: NC_026976.1.gff3
+    sha256: f2b9ad9058a8a77a8f773bf47ce6799ad717a32d35efaa2b74b5e4a98b51fc3a
+    md5: e8a9bf6a0e7d0039f8f12a874b52ff7e
+    retrieved: "2026-12-06"

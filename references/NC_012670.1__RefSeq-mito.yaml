@@ -1,0 +1,21 @@
+organism: Macaca fascicularis
+taxid: 9541
+assembly:
+  accession: NC_012670.1
+  name: NC_012670.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012670.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macaca fascicularis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012670.1&rettype=gff3&retmode=text
+    file: NC_012670.1.gff3
+    sha256: 93a4f69e418119f1474637bf87bf7f3eb19330e81dced8e000d9317d6c885532
+    md5: 7bdae4dba434f7e7e71bc571c7dc6375
+    retrieved: "2026-12-06"

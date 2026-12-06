@@ -1,0 +1,28 @@
+organism: Lemur catta
+taxid: 9447
+assembly:
+  accession: GCF_020740605.2
+  name: mLemCat1.pri
+  aliases: [GCA_020740605.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_059325.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9447/100/GCF_020740605.2_mLemCat1.pri/GCF_020740605.2_mLemCat1.pri_genomic.gff.gz
+    md5: 1c7b77d3c61f72aa6169c708186cb347
+    sha256: 938c5ace265d4d24c9b58995d04b4635699b7094911df3b086b3c4986cbc1ed3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9447/100/GCF_020740605.2_mLemCat1.pri/GCF_020740605.2_mLemCat1.pri_assembly_report.txt
+    md5: 2e3fda33c39a6fd58843dcf07287271f
+    sha256: 654bffd274bbe8b888818b05847469eb8cbe85c2fbea4aa829a7bb0cc023b99f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9447/100/GCF_020740605.2_mLemCat1.pri/GCF_020740605.2_mLemCat1.pri_protein.faa.gz
+    md5: 5324ef13438102789f2a0f2719a2f497
+    sha256: d7908837850607edf564ada71d275cdf948cd737b4bb67061a58c78e49afae08
+    retrieved: "2026-12-06"
