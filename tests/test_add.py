@@ -196,3 +196,33 @@ def test_mito_entry(network, monkeypatch):
     assert ref["files"]["annotation"]["file"] == "NC_002080.2.gff3"
     assert "id=NC_002080.2&rettype=gff3" in ref["files"]["annotation"]["url"]
     assert "complete genome" in ref["notes"][0]
+
+
+def test_ensembl_genomes_collection(network, monkeypatch):
+    base = "https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63"
+    name = "cryptomonas_paramecium_gca_000194455"
+    folder = f"protists_cryptophyta1_collection/{name}"
+    report = {**REPORT, "organism": {**REPORT["organism"], "tax_id": 2898}}
+    genome = {
+        "name": name,
+        "division": "EnsemblProtists",
+        "assembly_accession": "GCA_000002035.4",
+        "assembly_name": "ASM19445v1",
+        "assembly_ucsc": None,
+    }
+    pages = {
+        "https://rest.ensembl.org/info/genomes/taxonomy/2898": json.dumps([genome]),
+        "https://rest.ensembl.org/info/eg_version": json.dumps({"version": 63}),
+        f"{base}/species_EnsemblProtists.txt": (
+            "#name\tspecies\t" + "x\t" * 11 + "core_db\n"
+            f"C\t{name}\t" + "x\t" * 11 + "protists_cryptophyta1_collection_core_63\n"
+        ),
+        f"{base}/gff3/{folder}/CHECKSUMS": "33386 34 C.ASM19445v1.63.gff3.gz\n",
+    }
+    for url, page in pages.items():
+        monkeypatch.setitem(PAGES, url, page)
+    _, ref, taxa = add.refseq_entry(REPORT, MANIFEST, None)
+    twin, ensembl = add.ensembl_entry(report, ref, taxa)
+    assert twin == "GCA_000002035.4__EnsemblProtists-63"
+    url = ensembl["files"]["annotation"]["url"]
+    assert url == f"{base}/gff3/{folder}/C.ASM19445v1.63.gff3.gz"
