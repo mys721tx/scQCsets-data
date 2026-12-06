@@ -1,0 +1,30 @@
+organism: Notamacropus eugenii
+taxid: 9315
+assembly:
+  accession: GCF_028372415.1
+  name: mMacEug1.pri_v2
+  aliases: [GCA_028372415.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM051844.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9315/GCF_028372415.1-RS_2025_03/GCF_028372415.1_mMacEug1.pri_v2_genomic.gff.gz
+    md5: 71a3d1a548d8c2fcad929f07ec5805e6
+    sha256: 12775b190dd624cfc67ebe8bd5bca354c6d618898661ce131527672c1e379ad5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9315/GCF_028372415.1-RS_2025_03/GCF_028372415.1_mMacEug1.pri_v2_assembly_report.txt
+    md5: efd1618f451a0bd585b30e28a6c43ee6
+    sha256: ad10244658ff9b34a2456f0977668d41cdcf9e9db10da34a2b3480f400ab12f3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9315/GCF_028372415.1-RS_2025_03/GCF_028372415.1_mMacEug1.pri_v2_protein.faa.gz
+    md5: ce0a4b01a6d6828140ff1973caecf633
+    sha256: 223101a5976b9dcff5788b5589f552b10eb61052d422b71ea7931f25bd67a064
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Desmodus rotundus
+taxid: 9430
+assembly:
+  accession: GCF_022682495.2
+  name: HLdesRot8A.1
+  aliases: [GCA_022682495.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: NC_022423.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9430/GCF_022682495.2-RS_2025_02/GCF_022682495.2_HLdesRot8A.1_genomic.gff.gz
+    md5: 03c2c5bd2bda730237c99efd50a920c8
+    sha256: d3ed843c69e226a5ee5b830d4c99fbb5d5fa537d0cea623cd2a0b2df2718cfc6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9430/GCF_022682495.2-RS_2025_02/GCF_022682495.2_HLdesRot8A.1_assembly_report.txt
+    md5: 3033a98bd999bb3f635630dc538f9d60
+    sha256: 95f320a29560161daa9d6b5ad941062fabda0a589efde5681b515cffcc40fa49
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9430/GCF_022682495.2-RS_2025_02/GCF_022682495.2_HLdesRot8A.1_protein.faa.gz
+    md5: 2716d88fb8b32ca5fce31324235d024c
+    sha256: c8519c2c44fe4624cf415ebdded87207f3fe84e156ed9e47cc57c4b00264fccf
+    retrieved: "2026-12-06"

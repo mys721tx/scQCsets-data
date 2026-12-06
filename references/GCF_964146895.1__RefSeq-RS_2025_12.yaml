@@ -1,0 +1,30 @@
+organism: Miniopterus schreibersii
+taxid: 9433
+assembly:
+  accession: GCF_964146895.1
+  name: mMinSch1.hap1.2
+  aliases: [GCA_964146895.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NW_027669850.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964146895.1-RS_2025_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/146/895/GCF_964146895.1_mMinSch1.hap1.2/GCF_964146895.1_mMinSch1.hap1.2_genomic.gff.gz
+    md5: 1e8ee2cc942789d3aec99b29984024de
+    sha256: 5e752e1b07b2b2cc8db6ff4b56a69d661071c241fa5e12343f403c7540b8a1a2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/146/895/GCF_964146895.1_mMinSch1.hap1.2/GCF_964146895.1_mMinSch1.hap1.2_assembly_report.txt
+    md5: b6d9724abf1431a1b2db0ce696823e79
+    sha256: f5a15ce5b5d0f9c2eaeb439f7c6f048219d55ef8345be89b94757822b50a6622
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/146/895/GCF_964146895.1_mMinSch1.hap1.2/GCF_964146895.1_mMinSch1.hap1.2_protein.faa.gz
+    md5: 4402a77dbe5842d6d96b67cbdb3ab217
+    sha256: 9ff22c63a3c5add6965216c7d7a8166972d7eb7fae12966ca64d737698ba0342
+    retrieved: "2026-12-06"

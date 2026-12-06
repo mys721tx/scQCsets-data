@@ -1,0 +1,30 @@
+organism: Dasypus novemcinctus
+taxid: 9361
+assembly:
+  accession: GCF_030445035.2
+  name: mDasNov1.1.hap2
+  aliases: [GCA_030445035.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM059779.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9361/GCF_030445035.2-RS_2025_01/GCF_030445035.2_mDasNov1.1.hap2_genomic.gff.gz
+    md5: e4b8af3e9451328991df6aa5aebe877a
+    sha256: 34a6cb2f31696f9fabdfdd156011c85914c40fe540389463859b3df5e48e0f73
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9361/GCF_030445035.2-RS_2025_01/GCF_030445035.2_mDasNov1.1.hap2_assembly_report.txt
+    md5: c7ad7fbd9a9f6d3df0f301c10dae8151
+    sha256: 7b6da66d691e31ffc531023412cd6f08a9820942c65b304d768eccec70f37848
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9361/GCF_030445035.2-RS_2025_01/GCF_030445035.2_mDasNov1.1.hap2_protein.faa.gz
+    md5: 883095cd894a8345e18522cf30044f10
+    sha256: bcbc5718e7260a1c5e21ba1f0c5c5a42bff0465410895a0a4d39a2bb230c2aa2
+    retrieved: "2026-12-06"

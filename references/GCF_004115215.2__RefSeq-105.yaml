@@ -1,0 +1,30 @@
+organism: Ornithorhynchus anatinus
+taxid: 9258
+assembly:
+  accession: GCF_004115215.2
+  name: mOrnAna1.pri.v4
+  aliases: [GCA_004115215.4]
+annotation:
+  source: RefSeq
+  release: "105"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM016609.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9258/105/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_genomic.gff.gz
+    md5: f8067c4003f324cf115349f834043a6f
+    sha256: d72c3b17daeae11f1ae5e8a27061cc72887188b14b1bf584fc18af4c6fdfb977
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9258/105/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_assembly_report.txt
+    md5: c7c667cfa603fbc39dce7a6e7b0380cb
+    sha256: a53451e4f876ef9fcbd95031b5d933f4d3187cc12c028b9d2e7511c8b8db9191
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9258/105/GCF_004115215.2_mOrnAna1.pri.v4/GCF_004115215.2_mOrnAna1.pri.v4_protein.faa.gz
+    md5: 15730c66cf4ce14a09e8efdd12bbbfcb
+    sha256: 7dc9f2a949ba76fcdd3068311c344ff67ad3c652880c44105936b4fc4fb3d0b2
+    retrieved: "2026-12-06"

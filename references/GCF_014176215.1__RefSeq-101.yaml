@@ -1,0 +1,30 @@
+organism: Rousettus aegyptiacus
+taxid: 9407
+assembly:
+  accession: GCF_014176215.1
+  name: mRouAeg1.p
+  aliases: [GCA_014176215.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM024382.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9407/101/GCF_014176215.1_mRouAeg1.p/GCF_014176215.1_mRouAeg1.p_genomic.gff.gz
+    md5: 0d3b5ae116d66e4f77025af9619596f4
+    sha256: e7a93f4a34d1e9e56d1c18d417cd3d9ea146a533ff3c6fce9cb48af336a4aa0f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9407/101/GCF_014176215.1_mRouAeg1.p/GCF_014176215.1_mRouAeg1.p_assembly_report.txt
+    md5: 7943da97bf91df3cd243af4f5d37a560
+    sha256: 0e808beaeb05b64729b06b278b588abdbb3fe1ea13b7ead7edce7da250e82cad
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9407/101/GCF_014176215.1_mRouAeg1.p/GCF_014176215.1_mRouAeg1.p_protein.faa.gz
+    md5: a1bee166dee46eecbc91b33323072d55
+    sha256: ea254cce4b95fe9d1801e4da14949c2e4d7df4a92b1d41815df3602969615a5a
+    retrieved: "2026-12-06"

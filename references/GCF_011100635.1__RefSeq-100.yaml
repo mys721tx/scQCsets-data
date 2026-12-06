@@ -1,0 +1,30 @@
+organism: Trichosurus vulpecula
+taxid: 9337
+assembly:
+  accession: GCF_011100635.1
+  name: mTriVul1.pri
+  aliases: [GCA_011100635.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM021960.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9337/100/GCF_011100635.1_mTriVul1.pri/GCF_011100635.1_mTriVul1.pri_genomic.gff.gz
+    md5: 4fb4fe6fa15afff9058e66a228219eed
+    sha256: 5ab15b2525ecc386806d1b32e7e8af307e9eab8c4c95d159a2370b4869df3eaf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9337/100/GCF_011100635.1_mTriVul1.pri/GCF_011100635.1_mTriVul1.pri_assembly_report.txt
+    md5: 60761eeed49b2797e6c79360b0103487
+    sha256: 0f36932d1697b1017230c92ef75d21a7f46acdd2ce87b2231371de912ddbe24d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9337/100/GCF_011100635.1_mTriVul1.pri/GCF_011100635.1_mTriVul1.pri_protein.faa.gz
+    md5: 4aa83bdf8f9e4d430080151f795424e9
+    sha256: d9d0e61ce6be90819b67c2ce88eb8d19484aa34c6a8a5b057a5047190414e9f7
+    retrieved: "2026-12-06"
