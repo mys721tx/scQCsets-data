@@ -3,7 +3,7 @@ taxid: 4896
 assembly:
   accession: GCA_000002945.2
   name: ASM294v2
-  aliases: [GCF_000002945.2]
+  aliases: []
 annotation:
   source: EnsemblFungi
   release: "63"
@@ -15,6 +15,7 @@ notes:
   - The ribosomal list has 143 genes. Most S. pombe ribosomal proteins have two paralogs.
   - The mito list has 51 genes here and 39 in GCF_000002945.2__RefSeq-RS_2026_11.
   - The RefSeq and Ensembl annotations model these genes differently.
+  - Ensembl annotates GCA_000002945.2. The RefSeq assembly pairs with GCA_000002945.3. The two hold different sequences. The entries share no aliases.
 files:
   annotation:
     url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/schizosaccharomyces_pombe/Schizosaccharomyces_pombe.ASM294v2.63.gff3.gz

@@ -3,7 +3,7 @@ taxid: 1774208
 assembly:
   accession: GCA_000224145.1
   name: KH
-  aliases: [KH]
+  aliases: []
 annotation:
   source: Ensembl
   release: "116"
@@ -15,6 +15,7 @@ notes:
   - Ensembl files KH under Ciona intestinalis. The assembly is C. robusta.
   - MT is the complete C. robusta mitochondrial genome of 14,790 bp. It is not the KH scaffold KhM0.
   - Ensembl gives most KH genes no Name.
+  - Ensembl annotates GCA_000224145.1. The RefSeq assembly pairs with GCA_000224145.2. The two hold different sequences. The entries share no aliases.
 files:
   annotation:
     url: https://ftp.ensembl.org/pub/release-116/gff3/ciona_intestinalis/Ciona_intestinalis.KH.116.gff3.gz
