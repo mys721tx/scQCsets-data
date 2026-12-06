@@ -1,0 +1,30 @@
+organism: Symphalangus syndactylus
+taxid: 9590
+assembly:
+  accession: GCF_028878055.3
+  name: NHGRI_mSymSyn1-v2.1_pri
+  aliases: [GCA_028878055.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM079791.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9590/GCF_028878055.3-RS_2026_05/GCF_028878055.3_NHGRI_mSymSyn1-v2.1_pri_genomic.gff.gz
+    md5: b171a5eb5b08971cd6feb68da84bdd93
+    sha256: fae0c0a814844c50d7aa9b031a1ac8b03f27eed62fe42a3a9a2b00fb765958cf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9590/GCF_028878055.3-RS_2026_05/GCF_028878055.3_NHGRI_mSymSyn1-v2.1_pri_assembly_report.txt
+    md5: d2d4e46808f1885fb2c7faeae823eb35
+    sha256: 41827ea8c129f4debfde5ce3a8916c904792db3a51cc5d9f701486c597f586b6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9590/GCF_028878055.3-RS_2026_05/GCF_028878055.3_NHGRI_mSymSyn1-v2.1_pri_protein.faa.gz
+    md5: d3553674bf0883b0979bbd28fb12dd84
+    sha256: d8b9b2d904bb714f2e18e2351c82b32f99c032d23b203eedbaa903ada631459e
+    retrieved: "2026-12-06"

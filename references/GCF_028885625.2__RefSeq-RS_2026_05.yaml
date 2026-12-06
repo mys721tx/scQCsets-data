@@ -1,0 +1,30 @@
+organism: Pongo pygmaeus
+taxid: 9600
+assembly:
+  accession: GCF_028885625.2
+  name: NHGRI_mPonPyg2-v2.1_pri
+  aliases: [GCA_028885625.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM054655.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9600/GCF_028885625.2-RS_2026_05/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri_genomic.gff.gz
+    md5: ab438d6cbf1df1bf984fdf53c520e180
+    sha256: 1535471197c6e58abbad22386dee59bd13fda42b56c1da8930d98a3b257d5b5e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9600/GCF_028885625.2-RS_2026_05/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri_assembly_report.txt
+    md5: 636d2bf51897aee1efeead1532433c43
+    sha256: 31c9c715ec792d0df27d1beb04015e9491f085e4132c4a70803e7e4043ec6946
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9600/GCF_028885625.2-RS_2026_05/GCF_028885625.2_NHGRI_mPonPyg2-v2.1_pri_protein.faa.gz
+    md5: 052c00ffba9f138d4f454d83ee750fff
+    sha256: aa60d8956c71101fdb28e992164b1e9d92001e38391c65f7476294b8bfbfae07
+    retrieved: "2026-12-06"

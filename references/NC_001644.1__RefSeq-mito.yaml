@@ -1,0 +1,21 @@
+organism: Pan paniscus
+taxid: 9597
+assembly:
+  accession: NC_001644.1
+  name: NC_001644.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001644.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pan paniscus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001644.1&rettype=gff3&retmode=text
+    file: NC_001644.1.gff3
+    sha256: 3222f7d39ed7a58c8ef3f1ab28a0d543f6178e65e65dc1b7c0efc908725b7f08
+    md5: eadf24bb91590ab7ec139cf998593acc
+    retrieved: "2026-12-06"

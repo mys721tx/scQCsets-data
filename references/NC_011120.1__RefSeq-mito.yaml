@@ -1,0 +1,21 @@
+organism: Gorilla gorilla gorilla
+taxid: 9595
+assembly:
+  accession: NC_011120.1
+  name: NC_011120.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011120.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gorilla gorilla gorilla mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011120.1&rettype=gff3&retmode=text
+    file: NC_011120.1.gff3
+    sha256: e1c4c880dbf00677595d30e17a196482418e025b79bc6ec8f74aa5d0d3643920
+    md5: 41d233704ca3ef38c06c9b3f6c9ba69f
+    retrieved: "2026-12-06"
