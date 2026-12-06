@@ -42,6 +42,7 @@ examples:
   uv run scripts/add.py NC_012920.1
 """
 
+import functools
 import http.client
 import json
 import re
@@ -402,6 +403,26 @@ def ensembl_genome(taxid: int, genbank: str) -> dict | None:
     return matches[0] if matches else None
 
 
+@functools.cache
+def ensembl_folders(base: str, division: str) -> dict[str, str]:
+    """Return the folder of each genome of an Ensembl Genomes release.
+
+    Ensembl Genomes groups many small genomes into collections. Their
+    files sit in the folder of the collection.
+    """
+    folders = {}
+    for line in get(f"{base}/species_{division}.txt").decode().splitlines()[1:]:
+        field = line.split("\t")
+        if len(field) < 14:
+            continue
+        name = field[1]
+        if match := re.match(r"(.+_collection)_core_", field[13]):
+            folders[name] = f"{match.group(1)}/{name}"
+        else:
+            folders[name] = name
+    return folders
+
+
 def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple | None:
     genbank = report.get("paired_accession")
     genome = genbank and ensembl_genome(report["organism"]["tax_id"], genbank)
@@ -413,13 +434,15 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
         release = str(get_json(f"{ENSEMBL_REST}/info/data")["releases"][0])
         base = ENSEMBL.format(release=release)
         source = "Ensembl"
+        folder = name
     else:
         release = str(get_json(f"{ENSEMBL_REST}/info/eg_version")["version"])
         short = division.removeprefix("Ensembl").lower()
         base = ENSEMBL_GENOMES.format(division=short, release=release)
         source = division
+        folder = ensembl_folders(base, division).get(name, name)
 
-    gff3 = f"{base}/gff3/{name}/"
+    gff3 = f"{base}/gff3/{folder}/"
     sums = checksums(f"{gff3}CHECKSUMS")
     (annotation,) = [
         file
@@ -440,7 +463,7 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
     accession = genome["assembly_accession"]
     files["assembly_report"] = genbank_report(accession)
     if refseq["members"] == "blast":
-        pep = f"{base}/fasta/{name}/pep/"
+        pep = f"{base}/fasta/{folder}/pep/"
         peps = checksums(f"{pep}CHECKSUMS")
         (proteins,) = [file for file in peps if file.endswith(".pep.all.fa.gz")]
         files["proteins"] = CommentedMap(url=f"{pep}{proteins}", sum=peps[proteins])
