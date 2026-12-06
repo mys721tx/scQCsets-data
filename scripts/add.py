@@ -81,8 +81,10 @@ SEQUENCE_FILE = re.compile(r"\.(?:chromosome|primary_assembly)\.([^.]+)\.gff3\.g
 def get(url: str, attempts: int = 6) -> bytes:
     """Return the body of a URL.
 
-    A failed request is tried again. A body cut short resumes with an HTTP
-    range request.
+    A failed request is tried again. The wait doubles after each try. It
+    stops growing at a minute. A busy server such as the Ensembl FTP can
+    refuse connections for longer than a few seconds. A body cut short
+    resumes with an HTTP range request.
     """
     body = b""
     for attempt in range(1, attempts + 1):
@@ -103,7 +105,7 @@ def get(url: str, attempts: int = 6) -> bytes:
         except (OSError, http.client.HTTPException):
             if attempt == attempts:
                 raise
-        time.sleep(attempt)
+        time.sleep(min(2**attempt, 60))
     raise OSError(f"{url} failed after {attempts} attempts")
 
 
