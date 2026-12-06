@@ -1,0 +1,30 @@
+organism: Gorilla gorilla gorilla
+taxid: 9595
+assembly:
+  accession: GCF_029281585.2
+  name: NHGRI_mGorGor1-v2.1_pri
+  aliases: [GCA_029281585.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM082747.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9595/GCF_029281585.2-RS_2025_04/GCF_029281585.2_NHGRI_mGorGor1-v2.1_pri_genomic.gff.gz
+    md5: df6a49bb2ea56ed997d29c2914475f69
+    sha256: d74e2c79d469b69df0aae25896d73bfc7b29f23904e05100750644a7bc0effd6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9595/GCF_029281585.2-RS_2025_04/GCF_029281585.2_NHGRI_mGorGor1-v2.1_pri_assembly_report.txt
+    md5: ba068b2f271a83adc5255cab7618805f
+    sha256: b5712c41d3f299fef0ff720eaa648e9941b534fcf3b5d774d7f495d4712e213b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9595/GCF_029281585.2-RS_2025_04/GCF_029281585.2_NHGRI_mGorGor1-v2.1_pri_protein.faa.gz
+    md5: dd31c6ebcc3ccf787cec009cd9b1fc87
+    sha256: 9c76f3ab6434b0779b9bdf99f584d60fdc167908f49f2ed4d82428614c7e9c7c
+    retrieved: "2026-12-06"

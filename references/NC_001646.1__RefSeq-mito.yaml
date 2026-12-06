@@ -1,0 +1,21 @@
+organism: Pongo pygmaeus
+taxid: 9600
+assembly:
+  accession: NC_001646.1
+  name: NC_001646.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001646.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pongo pygmaeus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001646.1&rettype=gff3&retmode=text
+    file: NC_001646.1.gff3
+    sha256: 365a12629b09cf2760713a56cdf16b6eb2aa087c14854223c2466cae235c91d1
+    md5: 18539970c6dd05964d234b525460cb93
+    retrieved: "2026-12-06"

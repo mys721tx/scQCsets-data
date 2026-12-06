@@ -1,0 +1,21 @@
+organism: Pan troglodytes
+taxid: 9598
+assembly:
+  accession: NC_001643.1
+  name: NC_001643.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001643.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pan troglodytes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001643.1&rettype=gff3&retmode=text
+    file: NC_001643.1.gff3
+    sha256: 97eb188fff8103e49c1751ba08b36f1794ad5151c4a574be1d2dee2f353a9c19
+    md5: c8522e3eb3c63d8853d4b5939cad680e
+    retrieved: "2026-12-06"

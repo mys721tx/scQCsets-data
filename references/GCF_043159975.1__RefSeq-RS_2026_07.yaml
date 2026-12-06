@@ -1,0 +1,30 @@
+organism: Macaca nemestrina
+taxid: 9545
+assembly:
+  accession: GCF_043159975.1
+  name: mMacNem.hap1
+  aliases: [GCA_043159975.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM091553.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9545/GCF_043159975.1-RS_2026_07/GCF_043159975.1_mMacNem.hap1_genomic.gff.gz
+    md5: c46278e6368e519cf3c8fb39fa7a04b8
+    sha256: 955769f327acfade2e2fd892d9a9b022a70dafa9cde17c59a7feea1fb790425d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9545/GCF_043159975.1-RS_2026_07/GCF_043159975.1_mMacNem.hap1_assembly_report.txt
+    md5: 435df898e337b6b2acc1938b76883d95
+    sha256: 15c794c49b903c63c1fe4c6eb1171cb7320f885ac7404d04113bd04b64383705
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9545/GCF_043159975.1-RS_2026_07/GCF_043159975.1_mMacNem.hap1_protein.faa.gz
+    md5: b59322cbba4832957bc095dead86974b
+    sha256: 7b7e65fea4fdea8300d8cf655079451d94415dce3bd29358530a8d982d3ba83f
+    retrieved: "2026-12-06"

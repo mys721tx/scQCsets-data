@@ -1,0 +1,21 @@
+organism: Cercocebus atys
+taxid: 9531
+assembly:
+  accession: NC_028592.1
+  name: NC_028592.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028592.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cercocebus atys mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028592.1&rettype=gff3&retmode=text
+    file: NC_028592.1.gff3
+    sha256: 0c5147c860d330c82eaf165630ef6032d0cf264b5ffb7ee9d56ae2cbb757d1c9
+    md5: b2fe055acdfaf98c6ab89e95eb758825
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Pan paniscus
+taxid: 9597
+assembly:
+  accession: GCF_029289425.2
+  name: NHGRI_mPanPan1-v2.1_pri
+  aliases: [GCA_029289425.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM055497.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9597/GCF_029289425.2-RS_2026_05/GCF_029289425.2_NHGRI_mPanPan1-v2.1_pri_genomic.gff.gz
+    md5: 859601f8b2c47d595cc33f64b4ae930c
+    sha256: b602fb723a18329eb7f7dc964c95b4c7674ae9dee48ddeb75fe729fc036ae171
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9597/GCF_029289425.2-RS_2026_05/GCF_029289425.2_NHGRI_mPanPan1-v2.1_pri_assembly_report.txt
+    md5: a7e4696821af6a2338c79f2b4865bbeb
+    sha256: 6e46b657a0051d577fff2343ead5e058d40bde2f3830f8972fa3a9090d10e527
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9597/GCF_029289425.2-RS_2026_05/GCF_029289425.2_NHGRI_mPanPan1-v2.1_pri_protein.faa.gz
+    md5: 14bc2756daa585eaddac0004ee8f818e
+    sha256: 18827f030d88d19da74fc5d01e2675bee8676e681283fe757422cce46c8196e8
+    retrieved: "2026-12-06"

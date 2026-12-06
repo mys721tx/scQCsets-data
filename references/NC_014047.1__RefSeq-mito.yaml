@@ -1,0 +1,21 @@
+organism: Symphalangus syndactylus
+taxid: 9590
+assembly:
+  accession: NC_014047.1
+  name: NC_014047.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014047.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Symphalangus syndactylus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014047.1&rettype=gff3&retmode=text
+    file: NC_014047.1.gff3
+    sha256: 871e46fd085acd12f293e5c31a05558d9f0913d73123b10358dcb321c4c065eb
+    md5: 6088567578c759eff29912c7ea7a3afb
+    retrieved: "2026-12-06"
