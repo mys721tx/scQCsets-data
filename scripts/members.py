@@ -88,8 +88,10 @@ GENE_ID = re.compile(r"GeneID:[0-9]+")
 READTHROUGH = re.compile(r"description=[^;]* readthrough(;|$)")
 PROTEIN_ID = re.compile(r"protein_id=[^;]+")
 # The version of an Ensembl stable ID such as the .2 of ENSG00000198888.2.
+# The mouse strain IDs of the Mouse Genomes Project, such as
+# MGP_PahariEiJ_G0012678.1, have underscores in their prefix.
 # Gene IDs such as SPAC212.11 of PomBase keep their dot.
-STABLE_VERSION = re.compile(r"^([A-Za-z]+[0-9]{6,})\.[0-9]+$")
+STABLE_VERSION = re.compile(r"^([A-Za-z][A-Za-z_]*[0-9]{6,})\.[0-9]+$")
 EVALUE = "1e-5"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
 
