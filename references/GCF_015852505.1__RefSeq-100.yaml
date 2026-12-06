@@ -1,0 +1,30 @@
+organism: Tachyglossus aculeatus
+taxid: 9261
+assembly:
+  accession: GCF_015852505.1
+  name: mTacAcu1.pri
+  aliases: [GCA_015852505.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM027631.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9261/100/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_genomic.gff.gz
+    md5: e4e1dc1dcb8fd3729f6bce166d543246
+    sha256: 450af1efca767e43aa96af9c3d81ded3b69266cfd71c5a0bcb64449a31ca2522
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9261/100/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_assembly_report.txt
+    md5: 7d2c01dfee429ece01e3191ddac06865
+    sha256: bb29470ad3027ea4af4a67a671dba75a9dab36b6d187276abd3c29ea4d281c4c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9261/100/GCF_015852505.1_mTacAcu1.pri/GCF_015852505.1_mTacAcu1.pri_protein.faa.gz
+    md5: 31d31b2585d460bbf67d330e8aefa4b9
+    sha256: b9adb0b86a68ccb5e147f565bc37f799710ad966d49862404bbdff9648caee02
+    retrieved: "2026-12-06"

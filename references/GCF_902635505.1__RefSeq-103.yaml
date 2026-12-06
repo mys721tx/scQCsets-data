@@ -1,0 +1,28 @@
+organism: Sarcophilus harrisii
+taxid: 9305
+assembly:
+  accession: GCF_902635505.1
+  name: mSarHar1.11
+  aliases: [GCA_902635505.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: NC_018788.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9305/103/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_genomic.gff.gz
+    md5: 8b1d77bbd996d924e31b9abc7d18e7da
+    sha256: d73d14a427e88e57b0d06bcb9990dea73e9668609d0e35bf0aba5cc41b43c64c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9305/103/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_assembly_report.txt
+    md5: 207e7461280e7c265941de4f8558e0ef
+    sha256: e535cb91be880e0ed4ad1c9a6af6397e6fb1cfc3286eb9e06d9deea1fc551c04
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9305/103/GCF_902635505.1_mSarHar1.11/GCF_902635505.1_mSarHar1.11_protein.faa.gz
+    md5: dc86a687cab71e4c94a48570af6f9888
+    sha256: 55333b6f6f697c60be17fe170aed7e6533aa4cad2c3e21ea36a1fc12cac814e5
+    retrieved: "2026-12-06"

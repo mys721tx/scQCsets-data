@@ -1,0 +1,28 @@
+organism: Pteropus alecto
+taxid: 9402
+assembly:
+  accession: GCF_000325575.1
+  name: ASM32557v1
+  aliases: [GCA_000325575.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_023122.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9402/102/GCF_000325575.1_ASM32557v1/GCF_000325575.1_ASM32557v1_genomic.gff.gz
+    md5: b616d1f7bcf564a9ec9f32b8a48a5295
+    sha256: d5e7a48acecb9bafa523da5fb43a3b360d21ced04bdc5ab9e3ffdaf4e60ef9ef
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9402/102/GCF_000325575.1_ASM32557v1/GCF_000325575.1_ASM32557v1_assembly_report.txt
+    md5: 45fdfedc09f0eec70cc489538ca7e21a
+    sha256: 03e70529b75e7e55b0c68751926857a885f20fdeae4080e34ab1421edc717854
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9402/102/GCF_000325575.1_ASM32557v1/GCF_000325575.1_ASM32557v1_protein.faa.gz
+    md5: 4186cc1563aeb779934bd84c3ed5d387
+    sha256: b6c46cb9de362939c5900fbcdb7594cc090feb94be589694638a76fc2b89085d
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Sminthopsis crassicaudata
+taxid: 9301
+assembly:
+  accession: GCF_048593235.1
+  name: ASM4859323v1
+  aliases: [GCA_048593235.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: NC_007631.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9301/GCF_048593235.1-RS_2025_05/GCF_048593235.1_ASM4859323v1_genomic.gff.gz
+    md5: 067fafbc37d75065f922d4f99ddf7f28
+    sha256: af85b9377e375edb09af8ad2c7848c1e6bdebea54682fb5e8941cc713079da8c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9301/GCF_048593235.1-RS_2025_05/GCF_048593235.1_ASM4859323v1_assembly_report.txt
+    md5: f488989f48125f04dff790b77a5b99ee
+    sha256: a7ab0e7c7321c7b869b8436986d3b3f0272d185834e5f1183cbb38c03133609d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9301/GCF_048593235.1-RS_2025_05/GCF_048593235.1_ASM4859323v1_protein.faa.gz
+    md5: 96329ffdfe19c8f9092f1f7c0a693ef9
+    sha256: 8a40751b51df5c36c5aecec8b24cf21fe73772490a945b666529d372a261cd02
+    retrieved: "2026-12-06"
