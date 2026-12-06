@@ -106,6 +106,7 @@ def test_run(tmp_path, monkeypatch, capsys):
     scripts.mkdir()
     (scripts / "update.py").write_text(UPDATE)
     monkeypatch.setattr(batch, "SCRIPTS", scripts)
+    monkeypatch.setattr(batch.common, "RAW", tmp_path)
     args = argparse.Namespace(jobs=2, keep_raw=True, every=0)
     queue = [batch.Species(taxid) for taxid in ("1", "2", "3")]
     progress = batch.run(queue, args, tmp_path / "batch")
@@ -118,6 +119,7 @@ def test_run(tmp_path, monkeypatch, capsys):
     assert "FAILED 2 in" in err
     assert "in download.py: $ scripts/download.py" in err
     assert "3/3 done, 1 failed, 0 running" in err
+    assert "GB" in err.split("running, raw/ holds ")[1]
 
 
 def test_interrupt(tmp_path, monkeypatch):
