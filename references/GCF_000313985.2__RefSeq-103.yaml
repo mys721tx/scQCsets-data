@@ -1,0 +1,28 @@
+organism: Echinops telfairi
+taxid: 9371
+assembly:
+  accession: GCF_000313985.2
+  name: ASM31398v2
+  aliases: [GCA_000313985.2]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: NC_002631.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9371/103/GCF_000313985.2_ASM31398v2/GCF_000313985.2_ASM31398v2_genomic.gff.gz
+    md5: c927adca67944f449362151368d1979d
+    sha256: 5ca10b27ce07d5f4c8c4b8222a3eeeafdfca3681a41678094b272c9771dbe0b0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9371/103/GCF_000313985.2_ASM31398v2/GCF_000313985.2_ASM31398v2_assembly_report.txt
+    md5: 1199bd94a52ec62c598603c8c72a0cc3
+    sha256: c5cefdcd130013dbbb74b352fbac59c2443743c2d7e14cdf894b531388f09c79
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9371/103/GCF_000313985.2_ASM31398v2/GCF_000313985.2_ASM31398v2_protein.faa.gz
+    md5: 9e0d750c3cb46c306ac6e468d9189408
+    sha256: 6d4dc9892224a5e4291e73ff9fb7c4ee771a9dd20619aa5af7345b9f7bec817e
+    retrieved: "2026-12-06"

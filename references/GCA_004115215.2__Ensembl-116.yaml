@@ -1,0 +1,30 @@
+organism: Ornithorhynchus anatinus
+taxid: 9258
+assembly:
+  accession: GCA_004115215.2
+  name: mOrnAna1.p.v1
+  aliases: [GCF_004115215.2]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/ornithorhynchus_anatinus/Ornithorhynchus_anatinus.mOrnAna1.p.v1.116.gff3.gz
+    sum: 31019 16693
+    sha256: 7c562e1839147f9ddb4f4772fd8bdca347c7ec4b30439598ba435175afbac77b
+    md5: c5d47732b88dc966bff289a05e174d00
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/115/215/GCA_004115215.2_mOrnAna1.p.v1/GCA_004115215.2_mOrnAna1.p.v1_assembly_report.txt
+    md5: 37f63c180a5a74220d60d941004bfb84
+    sha256: 54eadef0719ee0035df0567843838ee67a06d3d5b5a65d2e318eec35f9ed19d2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/ornithorhynchus_anatinus/pep/Ornithorhynchus_anatinus.mOrnAna1.p.v1.pep.all.fa.gz
+    sum: 3447 8571
+    sha256: fa755056cd8bae425bd7000b54ad7d0e6c21c52211ce1dae401883d2d0c461f6
+    md5: dd6feb8afc91c593220a6e663dff19b9
+    retrieved: "2026-12-06"

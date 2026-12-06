@@ -1,0 +1,28 @@
+organism: Artibeus jamaicensis
+taxid: 9417
+assembly:
+  accession: GCF_021234435.1
+  name: CSHL_Jam_final
+  aliases: [GCA_021234435.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_002009.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9417/GCF_021234435.1-RS_2023_03/GCF_021234435.1_CSHL_Jam_final_genomic.gff.gz
+    md5: 5d202718a130973da74d82b86dc1ea92
+    sha256: 8539efdff5c15bf7774a187ca2cfd5d4b90e46c5a0f6345c3d83b168d9ab9ae0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9417/GCF_021234435.1-RS_2023_03/GCF_021234435.1_CSHL_Jam_final_assembly_report.txt
+    md5: 3dc552106b3e67745c1fe743a2f2fe4f
+    sha256: 96eed06f2c5816cfd03a6d802e522ff4e991170269aede808a743fbf6fbc8bc8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9417/GCF_021234435.1-RS_2023_03/GCF_021234435.1_CSHL_Jam_final_protein.faa.gz
+    md5: 06cffc9dd920741b1d8d3dab9edcb4e9
+    sha256: f4429758cd7014e2587d4ac574b2ad84ff059641286d176ff16de8a54d84ecca
+    retrieved: "2026-12-06"
