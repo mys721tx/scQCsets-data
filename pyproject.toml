@@ -5,7 +5,11 @@ name = "scqcsets-data"
 # Releases take their version from the git tag. This one never changes.
 version = "0.0.0"
 requires-python = ">=3.13"
-dependencies = ["pycurl>=7.45", "ruamel.yaml>=0.18"]
+dependencies = [
+    "biopython>=1.85",
+    "pycurl>=7.45",
+    "ruamel.yaml>=0.18",
+]
 
 [dependency-groups]
 # Black and ruff match the revisions in .pre-commit-config.yaml.
