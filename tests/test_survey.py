@@ -1,6 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import io
-import json
 import tarfile
 
 import pycurl
@@ -71,11 +70,8 @@ def test_place():
 
 def test_survey():
     result = survey.Survey(taxonomy())
-    for taxid in survey.ensembl_taxa(ensembl(9606, 63221, 562, 9605)):
+    for taxid in survey.ensembl_taxa(ensembl(9606, 63221, 562, 9605, 99)):
         result.add(taxid, "ensembl")
-    metadata = json.dumps([{"taxonomy_id": 99}])
-    for taxid in survey.rapid_release_taxa(metadata):
-        result.add(taxid, "rapid_release")
     counted = result.add_refseq(
         survey.refseq_genomes(
             refseq(
@@ -89,15 +85,15 @@ def test_survey():
     )
     assert counted == (4, 3)
     assert list(result.rows()) == [
-        [4932, "", "fungi", 0, 1, 1, 0, "GCF_4.1"],
-        [9606, "Homo sapiens", "mammals", 2, 0, 2, 2, "GCF_1.1"],
+        [4932, "", "fungi", 1, 1, 0, "GCF_4.1"],
+        [9606, "Homo sapiens", "mammals", 2, 2, 2, "GCF_1.1"],
     ]
     assert result.unplaced == {"ensembl": 1}
     summary = {
         row[0]: dict(zip(survey.SUMMARY, row, strict=True)) for row in result.summary()
     }
     assert summary["mammals"]["annotated_both"] == 1
-    assert summary["fungi"]["ensembl"] == 0
+    assert summary["fungi"]["ensembl"] == 1
     assert summary["fungi"]["both"] == 1
     assert summary["fungi"]["annotated_either"] == 1
     assert summary["total"]["species"] == 2
@@ -128,8 +124,8 @@ def test_download(tmp_path, monkeypatch, capsys):
     (tmp_path / "ensembl.txt").write_text("cached")
     survey.download(tmp_path, cached=True)
     err = capsys.readouterr().err
-    assert "download 1/5 cached ensembl.txt" in err
-    assert "download 2/5 fetching https://ftp.ensemblgenomes" in err
+    assert "download 1/4 cached ensembl.txt" in err
+    assert "download 2/4 fetching https://ftp.ensemblgenomes" in err
     assert "fetched taxdump.tar.gz (1.0 MB in 0s)" in err
     assert (tmp_path / "taxdump.tar.gz").stat().st_size == 10**6
     assert not list(tmp_path.glob("*.part"))

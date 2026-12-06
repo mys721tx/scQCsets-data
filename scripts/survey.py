@@ -5,9 +5,9 @@
 # ///
 """Count the eukaryote genomes of Ensembl and RefSeq for each species.
 
-The script downloads the species lists of Ensembl, Ensembl Genomes, and
-Ensembl Rapid Release. It also downloads the RefSeq assembly summary and
-the NCBI taxonomy into raw/survey/. The NCBI taxonomy rolls each taxon ID
+The script downloads the species lists of Ensembl and Ensembl Genomes.
+It also downloads the RefSeq assembly summary and the NCBI taxonomy into
+raw/survey/. Ensembl Rapid Release is left out. The NCBI taxonomy rolls each taxon ID
 up to its species. A species with several strains or assemblies thus
 counts once. Taxa outside Eukaryota are dropped.
 
@@ -31,7 +31,6 @@ examples:
 
 import csv
 import io
-import json
 import os
 import sys
 import tarfile
@@ -49,7 +48,6 @@ from common import RAW, ROOT, log, parser, write_tsv  # noqa: E402
 SOURCES = {
     "ensembl.txt": "https://ftp.ensembl.org/pub/current/species_EnsemblVertebrates.txt",
     "ensemblgenomes.txt": "https://ftp.ensemblgenomes.ebi.ac.uk/pub/current/species.txt",
-    "rapid_release.json": "https://ftp.ensembl.org/pub/rapid-release/species_metadata.json",
     "assembly_summary_refseq.txt": "https://ftp.ncbi.nlm.nih.gov/genomes/refseq/assembly_summary_refseq.txt",
     "taxdump.tar.gz": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz",
 }
@@ -76,7 +74,7 @@ CLADES = {
     EUKARYOTA: "other eukaryotes",
 }
 
-COLUMNS = ["ensembl", "rapid_release", "refseq", "refseq_annotated"]
+COLUMNS = ["ensembl", "refseq", "refseq_annotated"]
 
 HEADER = [
     "species_taxid",
@@ -90,7 +88,6 @@ SUMMARY = [
     "clade",
     "species",
     "ensembl",
-    "ensembl_any",
     "refseq",
     "refseq_annotated",
     "both",
@@ -164,12 +161,6 @@ def ensembl_taxa(lines: Iterable[str]) -> Iterator[int]:
             yield int(row[3])
 
 
-def rapid_release_taxa(text: str) -> Iterator[int]:
-    """Yield the taxon ID of each genome of the Rapid Release metadata."""
-    for genome in json.loads(text):
-        yield int(genome["taxonomy_id"])
-
-
 def refseq_genomes(lines: Iterable[str]) -> Iterator[tuple[int, str, bool, bool]]:
     """Yield the latest assemblies of the RefSeq assembly summary.
 
@@ -238,13 +229,12 @@ class Survey:
         """Count the species of each clade in each source and in both."""
         totals = {clade: Counter() for clade in [*CLADES.values(), "total"]}
         for species, counts in self.counts.items():
-            ensembl = bool(counts["ensembl"] or counts["rapid_release"])
+            ensembl = bool(counts["ensembl"])
             refseq = bool(counts["refseq"])
             annotated = bool(counts["refseq_annotated"])
             flags = {
                 "species": True,
-                "ensembl": bool(counts["ensembl"]),
-                "ensembl_any": ensembl,
+                "ensembl": ensembl,
                 "refseq": refseq,
                 "refseq_annotated": annotated,
                 "both": ensembl and refseq,
@@ -359,8 +349,6 @@ def survey(directory: Path) -> Survey:
     for name in ("ensembl.txt", "ensemblgenomes.txt"):
         with open(directory / name, encoding="utf-8") as handle:
             tally(result, ensembl_taxa(handle), "ensembl", name)
-    text = (directory / "rapid_release.json").read_text(encoding="utf-8")
-    tally(result, rapid_release_taxa(text), "rapid_release", "rapid_release.json")
     name = "assembly_summary_refseq.txt"
     with open(directory / name, encoding="utf-8") as handle:
         read, kept = result.add_refseq(refseq_genomes(handle))
