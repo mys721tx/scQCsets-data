@@ -1,0 +1,21 @@
+organism: Tachyglossus aculeatus
+taxid: 9261
+assembly:
+  accession: NC_003321.1
+  name: NC_003321.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003321.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tachyglossus aculeatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003321.1&rettype=gff3&retmode=text
+    file: NC_003321.1.gff3
+    sha256: 92115e69e63530198cdeee694bc983aac8f86d2dd468e97291bdf724e2410b3d
+    md5: a97e2665826f335ac4147db45ee66ef5
+    retrieved: "2026-12-06"

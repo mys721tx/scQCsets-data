@@ -1,0 +1,21 @@
+organism: Dasypus novemcinctus
+taxid: 9361
+assembly:
+  accession: NC_001821.1
+  name: NC_001821.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001821.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dasypus novemcinctus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001821.1&rettype=gff3&retmode=text
+    file: NC_001821.1.gff3
+    sha256: 12fd4102767cef0eb379c664e6b98e1643c7d67dd03a63962504d10498291ce1
+    md5: 9a60d00a895ed1cc9ffc8990d66aa5e5
+    retrieved: "2026-12-06"
