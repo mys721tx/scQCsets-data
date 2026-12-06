@@ -1,0 +1,21 @@
+organism: Pteropus alecto
+taxid: 9402
+assembly:
+  accession: NC_023122.1
+  name: NC_023122.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023122.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pteropus alecto mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023122.1&rettype=gff3&retmode=text
+    file: NC_023122.1.gff3
+    sha256: 36d94c0bf97e223a7572f5dd6f3bfe13d7a8d74c9174a0cd02aaa55b61f389f3
+    md5: 478c72d976f4e0584df27a521d5a6190
+    retrieved: "2026-12-06"

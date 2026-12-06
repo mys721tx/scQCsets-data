@@ -1,0 +1,21 @@
+organism: Artibeus jamaicensis
+taxid: 9417
+assembly:
+  accession: NC_002009.1
+  name: NC_002009.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002009.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Artibeus jamaicensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002009.1&rettype=gff3&retmode=text
+    file: NC_002009.1.gff3
+    sha256: 8e22170f2ce534bc3db1e37fccf317b94f5c62054202b3060c0213d1be5519a1
+    md5: 35c29552203a95819f6569218b593e64
+    retrieved: "2026-12-06"
