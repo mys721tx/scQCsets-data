@@ -22,7 +22,8 @@ all.
 
 Progress goes to stderr. A line is printed when a species starts and
 when it ends. Every minute a line gives the counts and the time left.
-It also gives the step and the last log line of each running species.
+It also gives the size of raw/, and the step and the last log line of
+each running species.
 
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.
@@ -174,6 +175,11 @@ def prune(bundles: list[str]) -> int:
     return freed
 
 
+def raw_size() -> int:
+    """Return the bytes of the files in raw/."""
+    return sum(path.stat().st_size for path in common.RAW.rglob("*") if path.is_file())
+
+
 def prefetch(directory: Path) -> None:
     """Fetch the human reference and the resources once for every species."""
     human = common.load_manifest()["blast"]["human"]
@@ -261,7 +267,7 @@ def run(queue: list[Species], args, directory: Path) -> Progress:
                 if ok:
                     note = f"{len(bundles)} bundles"
                     if not args.keep_raw and bundles:
-                        note += f", freed {prune(bundles) / 1e9:.1f} GB"
+                        note += f", freed {prune(bundles) / 1e6:.0f} MB"
                     log(
                         f"done {label(job.species)} in {clock(seconds)}, {note}. {progress.line(len(running))}"
                     )
@@ -272,7 +278,8 @@ def run(queue: list[Species], args, directory: Path) -> Progress:
                     )
             if time.monotonic() - last_report >= args.every:
                 last_report = time.monotonic()
-                log(progress.line(len(running)))
+                gigabytes = raw_size() / 1e9
+                log(f"{progress.line(len(running))}, raw/ holds {gigabytes:.1f} GB")
                 for job in running:
                     script, last = step(job.log)
                     elapsed = clock(time.monotonic() - job.began)
