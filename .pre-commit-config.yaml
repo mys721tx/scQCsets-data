@@ -1,5 +1,6 @@
 # pre-commit install sets up both hooks. Before each commit the file
-# checks fix line endings and catch broken links and names. Black formats
+# checks fix line endings and catch broken links and names. uv keeps
+# uv.lock and requirements.txt in step with pyproject.toml. Black formats
 # the code and ruff lints it. gitlint checks each commit message.
 default_install_hook_types: [pre-commit, commit-msg]
 repos:
@@ -14,6 +15,12 @@ repos:
       - id: check-merge-conflict
       - id: check-illegal-windows-names
       - id: check-case-conflict
+  - repo: https://github.com/astral-sh/uv-pre-commit
+    rev: 0.13.13
+    hooks:
+      - id: uv-lock
+      - id: uv-export
+        args: [--frozen, --format, requirements.txt, --no-hashes, --no-annotate, --no-emit-project, --all-groups, --output-file, requirements.txt]
   - repo: https://github.com/psf/black-pre-commit-mirror
     rev: 26.10.1
     hooks:

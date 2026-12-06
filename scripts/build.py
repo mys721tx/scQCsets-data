@@ -1,8 +1,4 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# /// script
-# requires-python = ">=3.10"
-# dependencies = ["ruamel.yaml>=0.18"]
-# ///
 """Build the lists of references/ into bundles/.
 
 The annotations come from raw/. Run download.py first. Each annotation
