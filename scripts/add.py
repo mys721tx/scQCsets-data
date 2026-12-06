@@ -5,13 +5,20 @@
 # ///
 """Write the references/ files of a RefSeq assembly and its Ensembl twin.
 
-ACCESSION is a RefSeq assembly such as GCF_000001405.40. The NCBI
+ACCESSION is a RefSeq assembly such as GCF_000001405.40, or a RefSeq
+mitochondrial genome such as NC_012920.1. The NCBI
 Datasets API gives its organism, aliases, and annotation release. The
 assembly report gives its mito and plastid sequences. md5checksums.txt
 gives the md5 of each file. The Ensembl REST API then looks for a genome
 of the same taxon with the same GenBank accession number. Ensembl and
 Ensembl Genomes both count. The Ensembl CHECKSUMS files give the BSD
 sums.
+
+A mitochondrial genome gets a bundle of its own with only a mito list.
+Its bundle ID is ACCESSION__RefSeq-mito. NCBI E-utilities give its
+organism and its annotation as GFF3. The genes keep the GeneIDs of the
+record. An assembly may use another mitochondrial sequence. Its own mito
+list is kept apart.
 
 Hemoglobin goes to vertebrates. The members table of references.yaml
 gives the member source of a taxon. Any other taxon gets blast and a
@@ -32,6 +39,7 @@ examples:
   uv run scripts/add.py GCF_000001405.40
   uv run scripts/add.py --dry-run --no-ensembl GCF_000001735.4
   uv run scripts/add.py --release Araport11 GCF_000001735.4
+  uv run scripts/add.py NC_012920.1
 """
 
 import http.client
@@ -51,6 +59,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common  # noqa: E402
 
 DATASETS = "https://api.ncbi.nlm.nih.gov/datasets/v2"
+EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
+MITO_SEARCH = (
+    "{}/esearch.fcgi?db=nuccore&retmode=json&retmax=500"
+    "&term=txid{}[Organism:exp]+AND+mitochondrion[filter]+AND+refseq[filter]"
+)
 NCBI = "https://ftp.ncbi.nlm.nih.gov/genomes/all"
 ENSEMBL_REST = "https://rest.ensembl.org"
 ENSEMBL = "https://ftp.ensembl.org/pub/release-{release}"
@@ -320,6 +333,59 @@ def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
     return bundle, ref, taxa
 
 
+def mito_bundle(accession: str) -> str:
+    """Return the bundle ID of a RefSeq mitochondrial genome."""
+    return f"{accession}__RefSeq-mito"
+
+
+def summaries(ids: list[str]) -> list[dict]:
+    """Return the E-utilities summaries of nuccore records."""
+    url = f"{EUTILS}/esummary.fcgi?db=nuccore&retmode=json&id={','.join(ids)}"
+    result = get_json(url)["result"]
+    return [result[uid] for uid in result["uids"]]
+
+
+def mito_records(taxid: int) -> list[str]:
+    """Return the RefSeq mitochondrial genomes of a taxon.
+
+    The taxa under it count too. A species then gets the genomes of its
+    subspecies.
+    """
+    ids = get_json(MITO_SEARCH.format(EUTILS, taxid))["esearchresult"]["idlist"]
+    if not ids:
+        return []
+    return sorted(
+        doc["accessionversion"]
+        for doc in summaries(ids)
+        if doc["accessionversion"].startswith("NC_")
+        and doc.get("genome") == "mitochondrion"
+    )
+
+
+def mito_entry(accession: str) -> tuple[str, CommentedMap]:
+    """Return the bundle ID and entry of a RefSeq mitochondrial genome."""
+    (doc,) = summaries([accession])
+    ref = CommentedMap()
+    ref["organism"] = doc["organism"]
+    ref["taxid"] = int(doc["taxid"])
+    ref["assembly"] = CommentedMap(
+        accession=accession, name=accession, aliases=flow([])
+    )
+    ref["annotation"] = CommentedMap(source="RefSeq", release="mito")
+    ref["mito"] = accession
+    ref["members"] = None
+    ref["categories"] = flow(["mito"])
+    ref["notes"] = [
+        f'NCBI titles the record "{doc["title"]}". It is kept apart from the '
+        "assemblies of the species. Its genes keep the GeneIDs of the record."
+    ]
+    url = f"{EUTILS}/efetch.fcgi?db=nuccore&id={accession}&rettype=gff3&retmode=text"
+    ref["files"] = CommentedMap(
+        annotation=CommentedMap(url=url, file=f"{accession}.gff3")
+    )
+    return mito_bundle(accession), ref
+
+
 def ensembl_genome(taxid: int, genbank: str) -> dict | None:
     """Return the Ensembl genome with the accession number of genbank."""
     try:
@@ -410,7 +476,10 @@ def share_aliases(refseq: CommentedMap, ensembl: CommentedMap) -> None:
 def main() -> None:
     cli = common.parser(__doc__)
     cli.add_argument(
-        "accessions", nargs="+", metavar="ACCESSION", help="A RefSeq assembly."
+        "accessions",
+        nargs="+",
+        metavar="ACCESSION",
+        help="A RefSeq assembly or mitochondrial genome.",
     )
     cli.add_argument(
         "--release",
@@ -432,6 +501,9 @@ def main() -> None:
 
     entries = []
     for accession in args.accessions:
+        if accession.startswith("NC_"):
+            entries.append(mito_entry(accession))
+            continue
         report = dataset_report(accession)
         bundle, ref, taxa = refseq_entry(report, manifest, args.release)
         entries.append((bundle, ref))

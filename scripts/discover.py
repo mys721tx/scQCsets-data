@@ -8,8 +8,9 @@
 The NCBI Datasets API lists every current RefSeq annotation of each taxon
 under track in references.yaml. The Ensembl REST API gives the twin of
 each. A missing bundle ID means a new genome, a new RefSeq annotation
-release, or a new Ensembl release. The output has one RefSeq accession
-for each line. add.py takes it.
+release, or a new Ensembl release. NCBI E-utilities give the RefSeq
+mitochondrial genomes of each taxon. Each gets a bundle of its own. The
+output has one RefSeq accession for each line. add.py takes it.
 
 --json writes the accessions and the missing bundle IDs as JSON instead.
 
@@ -74,6 +75,9 @@ def missing(manifest: dict) -> list[tuple[str, list[str]]]:
             bundles = [f"{accession}__RefSeq-{label}", ensembl_bundle(report)]
             if lacking := [b for b in bundles if b and b not in known]:
                 found.append((accession, lacking))
+        for accession in add.mito_records(taxid):
+            if (bundle := add.mito_bundle(accession)) not in known:
+                found.append((accession, [bundle]))
     return found
 
 

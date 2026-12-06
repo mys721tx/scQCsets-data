@@ -148,3 +148,51 @@ def test_share_aliases():
     ensembl = {"assembly": {"aliases": ["GCF_1.1", "ci2"]}}
     add.share_aliases(refseq, ensembl)
     assert list(refseq["assembly"]["aliases"]) == ["GCA_1.1", "ci2"]
+
+
+SEARCH = add.MITO_SEARCH.format(add.EUTILS, 9365)
+SUMMARY = f"{add.EUTILS}/esummary.fcgi?db=nuccore&retmode=json&id="
+
+
+def summary(*docs):
+    return json.dumps(
+        {"result": {"uids": [d["uid"] for d in docs], **{d["uid"]: d for d in docs}}}
+    )
+
+
+HEDGEHOG = {
+    "uid": "1",
+    "accessionversion": "NC_002080.2",
+    "genome": "mitochondrion",
+    "organism": "Erinaceus europaeus",
+    "taxid": 9365,
+    "title": "Erinaceus europaeus mitochondrion, complete genome",
+}
+
+
+def test_mito_records(network, monkeypatch):
+    monkeypatch.setitem(
+        PAGES, SEARCH, json.dumps({"esearchresult": {"idlist": ["1", "2", "3"]}})
+    )
+    other = {**HEDGEHOG, "uid": "2", "accessionversion": "NW_1.1"}
+    plastid = {**HEDGEHOG, "uid": "3", "accessionversion": "NC_3.1", "genome": "x"}
+    monkeypatch.setitem(PAGES, SUMMARY + "1,2,3", summary(HEDGEHOG, other, plastid))
+    assert add.mito_records(9365) == ["NC_002080.2"]
+    monkeypatch.setitem(PAGES, SEARCH, json.dumps({"esearchresult": {"idlist": []}}))
+    assert add.mito_records(9365) == []
+
+
+def test_mito_entry(network, monkeypatch):
+    monkeypatch.setitem(PAGES, SUMMARY + "NC_002080.2", summary(HEDGEHOG))
+    bundle, ref = add.mito_entry("NC_002080.2")
+    assert bundle == "NC_002080.2__RefSeq-mito"
+    assert (ref["organism"], ref["taxid"], ref["mito"]) == (
+        "Erinaceus europaeus",
+        9365,
+        "NC_002080.2",
+    )
+    assert ref["members"] is None
+    assert list(ref["categories"]) == ["mito"]
+    assert ref["files"]["annotation"]["file"] == "NC_002080.2.gff3"
+    assert "id=NC_002080.2&rettype=gff3" in ref["files"]["annotation"]["url"]
+    assert "complete genome" in ref["notes"][0]

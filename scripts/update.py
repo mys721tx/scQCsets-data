@@ -6,9 +6,10 @@
 """Add and build the new annotations of one species.
 
 TARGET is an NCBI taxid or a RefSeq accession. A taxid takes every
-current RefSeq annotation of the taxon, with its Ensembl twin. The script
-runs the pipeline on the bundles that references/ lacks or that have no
-lists yet. A run that stopped early resumes.
+current RefSeq annotation of the taxon, with its Ensembl twin. Either
+also takes the RefSeq mitochondrial genomes of the taxon. Each is a
+bundle of its own. The script runs the pipeline on the bundles that
+references/ lacks or that have no lists yet. A run that stopped early resumes.
 
   1. add.py writes the reference files.
   2. download.py fetches their files and the resources.
@@ -58,8 +59,10 @@ def pending(target: str, manifest: dict) -> dict[str, list[str]]:
     """
     if target.startswith("GCF_"):
         reports = [discover.add.dataset_report(target)]
+        taxid = reports[0]["organism"]["tax_id"]
     else:
         reports = discover.annotations(int(target))
+        taxid = int(target)
     labels = manifest.get("release_labels") or {}
     known = set(manifest["references"])
     found = {}
@@ -77,6 +80,10 @@ def pending(target: str, manifest: dict) -> dict[str, list[str]]:
         ]
         if unfinished:
             found[report["accession"]] = unfinished
+    for accession in discover.add.mito_records(taxid):
+        bundle = discover.add.mito_bundle(accession)
+        if bundle not in known or not (common.ROOT / "bundles" / bundle).is_dir():
+            found[accession] = [bundle]
     return found
 
 
@@ -99,7 +106,9 @@ def main() -> None:
     run("download.py", "--resources", *bundles)
 
     manifest = common.load_manifest()
+    # A mitochondrial genome has no member source.
     sources = {manifest["references"][bundle]["members"] for bundle in bundles}
+    sources.discard(None)
     for source in sorted(sources - {"blast"}):
         run("members.py", source)
     if "blast" in sources:
@@ -117,8 +126,9 @@ def main() -> None:
     paths = [f"references/{b}.yaml" for b in bundles] + [
         f"bundles/{b}" for b in bundles
     ]
-    if "blast" in sources:
-        paths += [f"blast/{b}" for b in bundles]
+    paths += [
+        f"blast/{b}" for b in bundles if manifest["references"][b]["members"] == "blast"
+    ]
     paths += sorted(sources - {"blast"})
     print("\nCommit:", " ".join(paths))
 

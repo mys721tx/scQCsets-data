@@ -48,9 +48,16 @@ annotation and of the Ensembl annotation of the same assembly into
 `references/`. Read each new file and add notes on its caveats. Then run
 the steps above.
 
+`add.py` also takes a RefSeq mitochondrial genome such as `NC_012920.1`.
+It gets a bundle of its own with only a mito list. Its bundle ID is
+`NC_012920.1__RefSeq-mito`. The genes keep the GeneIDs of the record.
+An assembly may annotate another mitochondrial sequence or leave it out.
+Its own mito list stays apart.
+
 `uv run scripts/discover.py` lists the RefSeq accessions whose RefSeq or
-Ensembl annotation `references/` lacks. It follows the taxa under `track`
-in `references.yaml`. Pipe its output to `add.py`.
+Ensembl annotation `references/` lacks. It also lists the RefSeq
+mitochondrial genomes of each taxon that `references/` lacks. It follows
+the taxa under `track` in `references.yaml`. Pipe its output to `add.py`.
 
 `uv run scripts/survey.py` counts the eukaryote genomes of Ensembl,
 Ensembl Genomes, and RefSeq. It rolls each taxon
@@ -68,9 +75,9 @@ those that ended well. The downloads of a finished species are deleted
 unless `--keep-raw` is given. Progress goes to stderr each minute.
 
 `uv run scripts/update.py TAXID` runs the whole pipeline for one species.
-It adds the species' missing annotations, fetches their files, refreshes
-their members, builds their lists, and reports their flags. It prints the
-paths to commit.
+It adds the species' missing annotations and RefSeq mitochondrial
+genomes. It fetches their files, refreshes their members, builds their
+lists, and reports their flags. It prints the paths to commit.
 
 `.github/workflows/update.yml` runs these steps each Monday. Each new
 bundle builds in its own job without keeping `raw/`. A pull request then
