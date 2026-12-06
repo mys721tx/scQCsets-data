@@ -60,6 +60,13 @@ species in each source. It also writes `survey/summary.tsv` with the
 species of each clade that one source or both cover. `--cached` reuses
 the downloads. `--out` names another output directory.
 
+`uv run scripts/batch.py` runs `update.py` on every species of
+`survey/species.tsv` that has a RefSeq genome. `--jobs` sets how many
+species run at once. Each species logs to `raw/batch/logs/`.
+`raw/batch/status.tsv` records the species that ended. A new run skips
+those that ended well. The downloads of a finished species are deleted
+unless `--keep-raw` is given. Progress goes to stderr each minute.
+
 `uv run scripts/update.py TAXID` runs the whole pipeline for one species.
 It adds the species' missing annotations, fetches their files, refreshes
 their members, builds their lists, and reports their flags. It prints the

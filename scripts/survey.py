@@ -44,7 +44,7 @@ import pycurl
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from common import RAW, ROOT, parser, write_tsv  # noqa: E402
+from common import RAW, ROOT, log, parser, write_tsv  # noqa: E402
 
 SOURCES = {
     "ensembl.txt": "https://ftp.ensembl.org/pub/current/species_EnsemblVertebrates.txt",
@@ -63,8 +63,6 @@ ATTEMPTS = 10
 # fails. It then resumes.
 LOW_SPEED = 1024
 LOW_TIME = 60
-
-START = time.monotonic()
 
 EUKARYOTA = 2759
 
@@ -261,16 +259,6 @@ class Survey:
             [clade, *(counts[key] for key in SUMMARY[1:])]
             for clade, counts in totals.items()
         ]
-
-
-def log(message: str) -> None:
-    """Print a progress line to stderr after the time since the start."""
-    elapsed = int(time.monotonic() - START)
-    print(
-        f"[{elapsed // 60:3d}m{elapsed % 60:02d}s] {message}",
-        file=sys.stderr,
-        flush=True,
-    )
 
 
 def megabytes(path: Path) -> str:
