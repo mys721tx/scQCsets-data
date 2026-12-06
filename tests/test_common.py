@@ -2,6 +2,7 @@
 import zipfile
 
 import common
+import pytest
 from conftest import write_gz
 
 
@@ -71,3 +72,26 @@ def test_save_manifest_writes_only_given_files(root):
     assert "note" not in (root / "references" / "B.yaml").read_text()
     common.save_manifest(manifest, [])
     assert "r: new" in (root / "references.yaml").read_text()
+
+
+def test_references_read_on_use(root):
+    (root / "references.yaml").write_text("resources: {}\n")
+    (root / "references").mkdir()
+    (root / "references" / "B.yaml").write_text("taxid: 2\n")
+    (root / "references" / "A.yaml").write_text("taxid: 1\n")
+    (root / "references" / "Broken.yaml").write_text("not: [valid")
+    references = common.load_manifest()["references"]
+    assert list(references) == ["A", "B", "Broken"]
+    assert len(references) == 3 and "A" in references and "Z" not in references
+    assert references.loaded == {}
+    assert references["B"]["taxid"] == 2
+    assert list(references.loaded) == ["B"]
+    with pytest.raises(KeyError):
+        references["Z"]
+    references["C"] = {"taxid": 3}
+    del references["Broken"]
+    assert list(references) == ["A", "B", "C"]
+    manifest = {"references": references}
+    common.save_manifest(manifest, top=False)
+    assert (root / "references" / "C.yaml").read_text() == "taxid: 3\n"
+    assert "A" not in references.loaded
