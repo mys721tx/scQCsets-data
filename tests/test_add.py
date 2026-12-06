@@ -226,3 +226,12 @@ def test_ensembl_genomes_collection(network, monkeypatch):
     assert twin == "GCA_000002035.4__EnsemblProtists-63"
     url = ensembl["files"]["annotation"]["url"]
     assert url == f"{base}/gff3/{folder}/C.ASM19445v1.63.gff3.gz"
+
+
+def test_release_of_an_older_version_is_skipped(network, monkeypatch):
+    latest = "https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/035/"
+    folder = f"{latest}{PREFIX}/"
+    old = PREFIX.replace(".6_", ".5_")
+    monkeypatch.setitem(PAGES, RS, f'<a href="{old}_genomic.gff.gz">x</a>')
+    monkeypatch.setitem(PAGES, latest, f'<a href="{PREFIX}/">x</a>')
+    assert add.refseq_directory(REPORT) == (folder, False)
