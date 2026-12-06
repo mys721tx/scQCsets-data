@@ -242,3 +242,59 @@ def test_build_needs_mito_sequence(root):
     ref = {"members": "blast", "mito": None, "categories": ["mito"], "files": {}}
     with pytest.raises(SystemExit, match="no mito sequence"):
         build.build("B", manifest({"B": ref}), root / "out")
+
+
+def test_build_mito_record(root):
+    text = "##gff-version 3\n" + gff(
+        ["NC_5.1", "RefSeq", "region", 1, 99, ".", "+", ".", "ID=NC_5.1:1..99"],
+        [
+            "NC_5.1",
+            "RefSeq",
+            "gene",
+            1,
+            9,
+            ".",
+            "+",
+            ".",
+            "ID=gene-ND1;Dbxref=GeneID:11;Name=ND1;gene_biotype=protein_coding",
+        ],
+        [
+            "NC_5.1",
+            "RefSeq",
+            "CDS",
+            1,
+            9,
+            ".",
+            "+",
+            "0",
+            "ID=cds-1;Parent=gene-ND1;Dbxref=GeneID:11",
+        ],
+        [
+            "NC_5.1",
+            "RefSeq",
+            "gene",
+            10,
+            20,
+            ".",
+            "+",
+            ".",
+            "ID=gene-trnF;Dbxref=GeneID:12;Name=trnF;gene_biotype=tRNA",
+        ],
+    )
+    (root / "raw" / "NC_5.1.gff3").write_text(text)
+    ref = {
+        "members": None,
+        "mito": "NC_5.1",
+        "categories": ["mito"],
+        "files": {
+            "annotation": {
+                "url": "https://h/efetch.fcgi?id=NC_5.1",
+                "file": "NC_5.1.gff3",
+            }
+        },
+    }
+    build.build("NC_5.1__RefSeq-mito", manifest({"NC_5.1__RefSeq-mito": ref}), root)
+    assert lines(root / "NC_5.1__RefSeq-mito/mito.tsv")[1:] == [
+        "11\tND1\tprotein_coding",
+        "12\ttrnF\ttRNA",
+    ]

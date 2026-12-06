@@ -32,6 +32,16 @@ def test_missing(monkeypatch):
             {"division": "EnsemblVertebrates", "assembly_accession": "GCA_1.1"}
         ],
         f"{add.ENSEMBL_REST}/info/data": {"releases": [117]},
+        add.MITO_SEARCH.format(add.EUTILS, 7955): {
+            "esearchresult": {"idlist": ["5", "6"]}
+        },
+        f"{add.EUTILS}/esummary.fcgi?db=nuccore&retmode=json&id=5,6": {
+            "result": {
+                "uids": ["5", "6"],
+                "5": {"accessionversion": "NC_5.1", "genome": "mitochondrion"},
+                "6": {"accessionversion": "NC_6.1", "genome": "mitochondrion"},
+            }
+        },
     }
     monkeypatch.setattr(add, "get", lambda url: json.dumps(pages[url]).encode())
     manifest = {
@@ -41,6 +51,10 @@ def test_missing(monkeypatch):
             "GCF_1.1__RefSeq-RS_2026_08": {},
             "GCA_1.1__Ensembl-116": {},
             "GCF_2.1__RefSeq-Araport11": {},
+            "NC_5.1__RefSeq-mito": {},
         },
     }
-    assert discover.missing(manifest) == [("GCF_1.1", ["GCA_1.1__Ensembl-117"])]
+    assert discover.missing(manifest) == [
+        ("GCF_1.1", ["GCA_1.1__Ensembl-117"]),
+        ("NC_6.1", ["NC_6.1__RefSeq-mito"]),
+    ]
