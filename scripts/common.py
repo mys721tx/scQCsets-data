@@ -9,7 +9,7 @@ import gzip
 import sys
 import time
 import zipfile
-from collections.abc import Iterable, Iterator
+from collections.abc import Iterable, Iterator, MutableMapping
 from pathlib import Path
 
 from ruamel.yaml import YAML
@@ -73,16 +73,52 @@ def yaml() -> YAML:
     return handler
 
 
-def load_manifest() -> dict:
-    """Return references.yaml with every file of references/ under references.
+class References(MutableMapping):
+    """The files of references/, each read when its bundle is first used.
 
-    Each file of references/ holds one reference. Its name is the bundle ID.
+    Each file holds one reference. Its name is the bundle ID. Listing the
+    bundles reads no file. A script that needs a few bundles then reads
+    only those, however many references/ holds.
+    """
+
+    def __init__(self, directory: Path) -> None:
+        self.directory = directory
+        names = sorted(path.name for path in directory.glob("*.yaml"))
+        self.bundles = dict.fromkeys(name.removesuffix(".yaml") for name in names)
+        self.loaded: dict[str, dict] = {}
+
+    def __getitem__(self, bundle: str) -> dict:
+        if bundle not in self.loaded:
+            if bundle not in self.bundles:
+                raise KeyError(bundle)
+            self.loaded[bundle] = yaml().load(self.directory / f"{bundle}.yaml")
+        return self.loaded[bundle]
+
+    def __setitem__(self, bundle: str, ref: dict) -> None:
+        self.bundles[bundle] = None
+        self.loaded[bundle] = ref
+
+    def __delitem__(self, bundle: str) -> None:
+        del self.bundles[bundle]
+        self.loaded.pop(bundle, None)
+
+    def __iter__(self) -> Iterator[str]:
+        return iter(list(self.bundles))
+
+    def __len__(self) -> int:
+        return len(self.bundles)
+
+    def __contains__(self, bundle: object) -> bool:
+        return bundle in self.bundles
+
+
+def load_manifest() -> dict:
+    """Return references.yaml with the files of references/ under references.
+
+    The files are read only when used. See References.
     """
     manifest = yaml().load(MANIFEST)
-    manifest["references"] = {
-        path.name.removesuffix(".yaml"): yaml().load(path)
-        for path in sorted(REFERENCES.glob("*.yaml"))
-    }
+    manifest["references"] = References(REFERENCES)
     return manifest
 
 
@@ -91,9 +127,10 @@ def save_manifest(
 ) -> None:
     """Write a manifest back to references.yaml and references/.
 
-    bundles limits the files of references/ that are written. top=False
-    leaves references.yaml alone. Runs in parallel then write only the
-    files they changed.
+    bundles limits the files of references/ that are written. Without it,
+    every reference that was read is written. top=False leaves
+    references.yaml alone. Runs in parallel then write only the files they
+    changed.
     """
     handler = yaml()
     references = manifest["references"]
@@ -104,7 +141,9 @@ def save_manifest(
         finally:
             manifest["references"] = references
     REFERENCES.mkdir(exist_ok=True)
-    for bundle in references if bundles is None else bundles:
+    if bundles is None:
+        bundles = getattr(references, "loaded", references)
+    for bundle in bundles:
         handler.dump(references[bundle], REFERENCES / f"{bundle}.yaml")
 
 

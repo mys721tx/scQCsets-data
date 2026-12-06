@@ -57,21 +57,24 @@ def test_step(tmp_path):
 
 def test_prune(root):
     common.yaml().dump(
-        {"resources": {"r": {"url": "https://x/shared.gz"}}}, root / "references.yaml"
+        {"resources": {"r": {"url": "https://x/shared.gz"}}, "blast": {"human": "H"}},
+        root / "references.yaml",
     )
     (root / "references").mkdir()
     for bundle, names in {
-        "A": ["a.gz", "both.gz", "shared.gz"],
-        "B": ["both.gz", "b.gz"],
+        "H": ["human.gz"],
+        "A": ["a.gz", "shared.gz", "human.gz"],
+        "B": ["b.gz"],
     }.items():
         files = {name: {"url": f"https://x/{name}"} for name in names}
         common.yaml().dump({"files": files}, root / "references" / f"{bundle}.yaml")
-    for name in ("a.gz", "both.gz", "shared.gz", "b.gz"):
+    (root / "references" / "C.yaml").write_text("not: [valid")
+    for name in ("a.gz", "shared.gz", "human.gz", "b.gz"):
         (root / "raw" / name).write_bytes(b"x" * 10)
     assert batch.prune(["A"]) == 10
     assert sorted(path.name for path in (root / "raw").iterdir()) == [
         "b.gz",
-        "both.gz",
+        "human.gz",
         "shared.gz",
     ]
     assert batch.prune([]) == 0

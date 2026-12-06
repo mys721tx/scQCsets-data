@@ -403,8 +403,9 @@ def refresh_blast(
         blast = Blast(Path(scratch))
         human_db = blast.database("human", human)
         outgroups = []
-        for bundle, ref in references.items():
-            if ref["members"] != "blast" or (bundles and bundle not in bundles):
+        for bundle in bundles or references:
+            ref = references[bundle]
+            if ref["members"] != "blast":
                 continue
             target = proteome(ref)
             target_db = blast.database("target", target)
