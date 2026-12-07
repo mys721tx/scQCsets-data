@@ -24,7 +24,9 @@ fills them.
 RefSeq annotations of NCBI live in annotation_releases/. Annotations
 that RefSeq takes from FlyBase, WormBase, SGD, or TAIR live in the
 latest assembly directory. Their release label comes from the
-annotation name. release_labels in references.yaml overrides it for some
+annotation name. An annotation from any other submitter gets the date
+NCBI released it. Submitter names can hold any character. One holds a
+slash. release_labels in references.yaml overrides it for some
 names. --release overrides both.
 
 An existing file is kept unless --force is given. --dry-run prints the
@@ -142,19 +144,25 @@ def lineage(taxid: int) -> list[int]:
     return list(nodes[0]["taxonomy"].get("lineage", [])) + [taxid]
 
 
-def release_label(name: str, labels: dict | None = None) -> str:
-    """Return the release label of an annotation name.
+def release_label(info: dict, labels: dict | None = None) -> str:
+    """Return the release label of the annotation_info of a dataset report.
 
-    GCF_000001405.40-RS_2026_11 gives RS_2026_11. NCBI Sus scrofa
-    Annotation Release 106 gives 106. FlyBase Release 6.54 gives
-    FlyBase_6.54. labels maps names to labels that override these.
+    The label comes from the name. GCF_000001405.40-RS_2026_11 gives
+    RS_2026_11. NCBI Sus scrofa Annotation Release 106 gives 106. FlyBase
+    Release 6.54 gives FlyBase_6.54. An annotation submitted by any
+    submitter gives its release date. 2021-12-10 is one. The reference
+    notes keep the name of the submitter. labels maps names to labels that
+    override these.
     """
+    name = info["name"]
     if labels and name in labels:
         return labels[name]
     if match := re.search(r"-(RS_\d{4}_\d{2})$", name):
         return match.group(1)
     if match := re.search(r"Annotation Release (\d+)$", name):
         return match.group(1)
+    if name.startswith("Annotation submitted by "):
+        return info["release_date"]
     words = [word for word in name.split() if word != "Release"]
     return "_".join(words)
 
@@ -276,7 +284,9 @@ def entry(
     ref["assembly"] = CommentedMap(
         accession=accession, name=name, aliases=flow([a for a in aliases if a])
     )
-    label = DoubleQuotedScalarString(release) if release.isdigit() else release
+    # YAML reads 106 as a number and 2021-12-10 as a date. Quotes keep them text.
+    quoted = re.fullmatch(r"[0-9-]+", release)
+    label = DoubleQuotedScalarString(release) if quoted else release
     ref["annotation"] = CommentedMap(source=source, release=label)
     ref["mito"] = mito
     if plastid:
@@ -326,7 +336,7 @@ def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
     taxa = lineage(taxid)
     members = member_source(taxid, manifest)
     labels = manifest.get("release_labels") or {}
-    label = release or release_label(report["annotation_info"]["name"], labels)
+    label = release or release_label(report["annotation_info"], labels)
     bundle = f"{accession}__RefSeq-{label}"
     files = CommentedMap(annotation=file("_genomic.gff.gz"))
     files["assembly_report"] = report_file
