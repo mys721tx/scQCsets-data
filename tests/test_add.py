@@ -1,8 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+import io
 import json
 import urllib.error
 
 import add
+import common
 import pytest
 
 REPORT = {
@@ -81,10 +83,33 @@ MANIFEST = {
         ("NCBI Sus scrofa Annotation Release 106", "106"),
         ("FlyBase Release 6.54", "FlyBase_6.54"),
         ("WormBase WS298", "WormBase_WS298"),
+        ("Annotation submitted by Université Laval", "2021-12-10"),
+        ("Annotation submitted by LNBR/CNPEM", "2021-12-10"),
     ],
 )
 def test_release_label(name, label):
-    assert add.release_label(name) == label
+    assert add.release_label({"name": name, "release_date": "2021-12-10"}) == label
+
+
+def test_dated_release_stays_text():
+    report = {"organism": {"organism_name": "x", "tax_id": 1}}
+    ref = add.entry(
+        report,
+        "GCF_1.1",
+        "a",
+        [],
+        "RefSeq",
+        "2021-12-10",
+        None,
+        None,
+        "blast",
+        [1],
+        [],
+        {},
+    )
+    stream = io.StringIO()
+    common.yaml().dump(ref, stream)
+    assert 'release: "2021-12-10"' in stream.getvalue()
 
 
 def test_checksums_strip_padding(monkeypatch):

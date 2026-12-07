@@ -67,7 +67,7 @@ def missing(manifest: dict) -> list[tuple[str, list[str]]]:
     for taxid in manifest.get("track") or []:
         for report in annotations(taxid):
             accession = report["accession"]
-            label = add.release_label(report["annotation_info"]["name"], labels)
+            label = add.release_label(report["annotation_info"], labels)
             bundles = [f"{accession}__RefSeq-{label}", ensembl_bundle(report)]
             if lacking := [b for b in bundles if b and b not in known]:
                 found.append((accession, lacking))
