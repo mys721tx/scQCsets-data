@@ -50,28 +50,31 @@ def test_step(tmp_path):
         "$ /a/scripts/download.py --resources B\nfetched raw/y\n\n"
     )
     assert batch.step(path) == ("download.py", "fetched raw/y")
-    path.write_text("x\nCommit: references/B1.yaml references/B2.yaml bundles/B1\n")
-    assert batch.bundles_of(path) == ["B1", "B2"]
+    path.write_text(
+        "x\nCommit: references/G/B1.yaml references/G/B2.yaml bundles/G/B1\n"
+    )
+    assert batch.bundles_of(path) == ["G/B1", "G/B2"]
     assert batch.bundles_of(tmp_path / "missing.log") == []
 
 
 def test_prune(root):
     common.yaml().dump(
-        {"resources": {"r": {"url": "https://x/shared.gz"}}, "blast": {"human": "H"}},
+        {"resources": {"r": {"url": "https://x/shared.gz"}}, "blast": {"human": "G/H"}},
         root / "references.yaml",
     )
-    (root / "references").mkdir()
+    (root / "references" / "G").mkdir(parents=True)
     for bundle, names in {
         "H": ["human.gz"],
         "A": ["a.gz", "shared.gz", "human.gz"],
         "B": ["b.gz"],
     }.items():
         files = {name: {"url": f"https://x/{name}"} for name in names}
-        common.yaml().dump({"files": files}, root / "references" / f"{bundle}.yaml")
-    (root / "references" / "C.yaml").write_text("not: [valid")
+        path = root / "references" / "G" / f"{bundle}.yaml"
+        common.yaml().dump({"files": files}, path)
+    (root / "references" / "G" / "C.yaml").write_text("not: [valid")
     for name in ("a.gz", "shared.gz", "human.gz", "b.gz"):
         (root / "raw" / name).write_bytes(b"x" * 10)
-    assert batch.prune(["A"]) == 10
+    assert batch.prune(["G/A"]) == 10
     assert sorted(path.name for path in (root / "raw").iterdir()) == [
         "b.gz",
         "human.gz",

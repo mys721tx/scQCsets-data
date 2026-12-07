@@ -14,9 +14,9 @@ def test_pending_takes_mito_records(root, monkeypatch):
     monkeypatch.setattr(
         update.discover.add, "mito_records", lambda taxid: ["NC_1.1", "NC_2.1"]
     )
-    (root / "bundles" / "NC_1.1__RefSeq-mito").mkdir(parents=True)
-    manifest = {"references": {"NC_1.1__RefSeq-mito": {}}}
+    (root / "bundles" / "NC_1.1" / "RefSeq").mkdir(parents=True)
+    manifest = {"references": {"NC_1.1/RefSeq": {}}}
     assert update.pending("9365", manifest) == {
-        "GCF_1.1": ["GCF_1.1__RefSeq-RS_2026_01"],
-        "NC_2.1": ["NC_2.1__RefSeq-mito"],
+        "GCF_1.1": ["GCF_1.1/RefSeq-RS_2026_01"],
+        "NC_2.1": ["NC_2.1/RefSeq"],
     }

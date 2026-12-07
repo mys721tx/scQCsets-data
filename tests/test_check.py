@@ -41,18 +41,20 @@ def reference(source, accession, aliases, categories, **extra):
 
 def test_check_twins_and_accepted(root):
     references = {
-        "GCF_1.1__RefSeq-1": reference("RefSeq", "GCF_1.1", ["GCA_1.1"], ["ribosomal"]),
-        "GCA_1.1__Ensembl-1": reference(
+        "GCA_1.1/RefSeq-1": reference("RefSeq", "GCF_1.1", ["GCA_1.1"], ["ribosomal"]),
+        "GCA_1.1/Ensembl-1": reference(
             "Ensembl", "GCA_1.1", ["GCF_1.1"], ["ribosomal"]
         ),
-        "GCA_2.1__Ensembl-1": reference(
-            "Ensembl", "GCA_2.1", ["GCF_1.1"], ["ribosomal"], accepted=["twin_mismatch"]
+        "GCA_1.1/GHOST-1": reference(
+            "GHOST", "GCA_1.1", [], ["ribosomal"], accepted=["twin_mismatch"]
         ),
+        "GCA_2.1/Ensembl-1": reference("Ensembl", "GCA_2.1", [], ["ribosomal"]),
     }
     sizes = {
-        "GCF_1.1__RefSeq-1": 89,
-        "GCA_1.1__Ensembl-1": 60,
-        "GCA_2.1__Ensembl-1": 60,
+        "GCA_1.1/RefSeq-1": 89,
+        "GCA_1.1/Ensembl-1": 60,
+        "GCA_1.1/GHOST-1": 60,
+        "GCA_2.1/Ensembl-1": 60,
     }
     for bundle, n in sizes.items():
         rows = [(str(i), f"RPL{i}", "protein_coding") for i in range(n)]
@@ -64,17 +66,19 @@ def test_check_twins_and_accepted(root):
     manifest = {
         "references": references,
         "categories": {"mito": {}},
-        "blast": {"human": "GCF_1.1__RefSeq-1"},
+        "blast": {"human": "GCA_1.1/RefSeq-1"},
     }
     results = {bundle: (new, old) for bundle, _, new, old in check.check(manifest)}
-    assert results["GCF_1.1__RefSeq-1"] == ([], [])
-    assert results["GCA_1.1__Ensembl-1"][0] == [
-        "twin_mismatch: ribosomal 60 here, 89 in GCF_1.1__RefSeq-1"
+    assert results["GCA_1.1/RefSeq-1"] == ([], [])
+    assert results["GCA_1.1/Ensembl-1"][0] == [
+        "twin_mismatch: ribosomal 60 here, 89 in GCA_1.1/RefSeq-1"
     ]
-    assert results["GCA_2.1__Ensembl-1"][0] == []
-    assert results["GCA_2.1__Ensembl-1"][1][0].startswith("twin_mismatch:")
-    only = check.check(manifest, ["GCA_1.1__Ensembl-1"])
-    assert [result[0] for result in only] == ["GCA_1.1__Ensembl-1"]
-    assert only[0][2] == results["GCA_1.1__Ensembl-1"][0]
+    assert results["GCA_1.1/GHOST-1"][0] == []
+    assert results["GCA_1.1/GHOST-1"][1][0].startswith("twin_mismatch:")
+    # Another folder holds another assembly. It has no twin.
+    assert results["GCA_2.1/Ensembl-1"] == ([], [])
+    only = check.check(manifest, ["GCA_1.1/Ensembl-1"])
+    assert [result[0] for result in only] == ["GCA_1.1/Ensembl-1"]
+    assert only[0][2] == results["GCA_1.1/Ensembl-1"][0]
     text = check.report(check.check(manifest))
     assert "1 have new flags" in text
