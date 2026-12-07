@@ -1,0 +1,31 @@
+organism: Nematocida major
+taxid: 1912982
+assembly:
+  accession: GCF_021653875.1
+  name: ASM2165387v1
+  aliases: [GCA_021653875.1]
+annotation:
+  source: RefSeq
+  release: "2022-05-06"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Toronto. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/653/875/GCF_021653875.1_ASM2165387v1/GCF_021653875.1_ASM2165387v1_genomic.gff.gz
+    md5: 94b5c07d7a8a4a593d1b2d746ddbb1f3
+    sha256: fb73c61f5bc7f37115a357383725ce60db544b3e7b77af037463a3c88409a9e1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/653/875/GCF_021653875.1_ASM2165387v1/GCF_021653875.1_ASM2165387v1_assembly_report.txt
+    md5: 6d7bb74971669c78acb179a06c6ac34f
+    sha256: d88d87d7dbf244fc9080958a06e1b4d8e90f6112b0a495df75cb577786dc50aa
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/653/875/GCF_021653875.1_ASM2165387v1/GCF_021653875.1_ASM2165387v1_protein.faa.gz
+    md5: a740ea7a68ef91e1449e6d3e9bc8c6b4
+    sha256: 0c7df4d0a05dc9ed793aab269bb2da7d6d2f2e324cd935a893da8bb865de0572
+    retrieved: "2026-12-07"

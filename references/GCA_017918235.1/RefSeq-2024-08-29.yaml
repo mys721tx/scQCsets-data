@@ -1,0 +1,31 @@
+organism: Porcisia hertigi
+taxid: 2761500
+assembly:
+  accession: GCF_017918235.1
+  name: LU_Pher_1.0
+  aliases: [GCA_017918235.1]
+annotation:
+  source: RefSeq
+  release: "2024-08-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Lancaster University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/918/235/GCF_017918235.1_LU_Pher_1.0/GCF_017918235.1_LU_Pher_1.0_genomic.gff.gz
+    md5: 6134898b2a2f23a3b658038bd34aabd2
+    sha256: 9c74d81791acc22d51970bbbfb74f49b47d8719b0372460ceb0a6a31c8b9ce5f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/918/235/GCF_017918235.1_LU_Pher_1.0/GCF_017918235.1_LU_Pher_1.0_assembly_report.txt
+    md5: 7eb3c887e962e94e73fd16183e5ddf7b
+    sha256: 8aa21a2ec555a14b1a6e0df4d305fa18e324f989920c6801b6872cfd9f092608
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/918/235/GCF_017918235.1_LU_Pher_1.0/GCF_017918235.1_LU_Pher_1.0_protein.faa.gz
+    md5: d3aa8bd45b7c9a1f2706b4aea8e0625c
+    sha256: af6687c53513da7a1b7dbbf994c691fff794edce3ec4d7538edd9e9bc860b68d
+    retrieved: "2026-12-07"

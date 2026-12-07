@@ -1,0 +1,31 @@
+organism: Alternaria infectoria
+taxid: 45303
+assembly:
+  accession: GCF_024043175.1
+  name: ASM2404317v1
+  aliases: [GCA_024043175.1]
+annotation:
+  source: RefSeq
+  release: "2022-11-01"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Cornell University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/043/175/GCF_024043175.1_ASM2404317v1/GCF_024043175.1_ASM2404317v1_genomic.gff.gz
+    md5: 31f964c55abfd3c5caaa7b871fdbe691
+    sha256: f62c67b9a7e2c1104f10323b7950a4b9814c7db50d246d6c4b6f926090814200
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/043/175/GCF_024043175.1_ASM2404317v1/GCF_024043175.1_ASM2404317v1_assembly_report.txt
+    md5: 8a41a7b0078e783f4cfeb5c6752db16c
+    sha256: c9d52ec9726e4966b83eb2187bc0c02489422bdfe5634a575e6e86606cfcf958
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/043/175/GCF_024043175.1_ASM2404317v1/GCF_024043175.1_ASM2404317v1_protein.faa.gz
+    md5: 265ef07faf6030bdb1d7efa82cd67c77
+    sha256: 2a20b94acf73e9e8e106cd69aa45742805759b4a8af52911eac070007cc1718e
+    retrieved: "2026-12-06"

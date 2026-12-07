@@ -1,0 +1,31 @@
+organism: Lipomyces chichibuensis
+taxid: 1546026
+assembly:
+  accession: GCF_038497645.1
+  name: Lipchi1
+  aliases: [GCA_038497645.1]
+annotation:
+  source: RefSeq
+  release: "2024-07-31"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/645/GCF_038497645.1_Lipchi1/GCF_038497645.1_Lipchi1_genomic.gff.gz
+    md5: ea52466b947026e4a51bd26cd32a898d
+    sha256: 4204d5de3738bf8899acb35d1a3a38eb8c86ece06a1fbcb3f27702cdb2683ba3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/645/GCF_038497645.1_Lipchi1/GCF_038497645.1_Lipchi1_assembly_report.txt
+    md5: bdce31adfc5b84172b1dbf166607c18b
+    sha256: 936ef2eef2dc21db0730706c1af936787f4ed5fe39486280df88c8d232d09dd3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/645/GCF_038497645.1_Lipchi1/GCF_038497645.1_Lipchi1_protein.faa.gz
+    md5: 085a30705cd991bba50cda84af3aff8b
+    sha256: 6d66184d9415cd533e6ff70a2c902205b6ab38aeb06918a37b04a701dc98df2c
+    retrieved: "2026-12-07"

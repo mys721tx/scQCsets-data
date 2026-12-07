@@ -1,0 +1,31 @@
+organism: Paramecium tetraurelia strain d4-2
+taxid: 412030
+assembly:
+  accession: GCF_000141845.1
+  name: ASM14184v1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/141/845/GCF_000141845.1_ASM14184v1/GCF_000141845.1_ASM14184v1_genomic.gff.gz
+    md5: ff393a3f483769dd78b3f593dfad7007
+    sha256: 126e0e716ed3737c5ad21effe2004b6325f8ececdaa1b89b01d2ae5b322c6b45
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/141/845/GCF_000141845.1_ASM14184v1/GCF_000141845.1_ASM14184v1_assembly_report.txt
+    md5: af338b4f52889b1538e28d15a4f128fa
+    sha256: 0e8dd00aa23960e0e5105bc423108f1b7d6a436528af2b8cd6988077741b47ab
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/141/845/GCF_000141845.1_ASM14184v1/GCF_000141845.1_ASM14184v1_protein.faa.gz
+    md5: 9df9e4d08ea925fb945c0cf9d94adbdc
+    sha256: e88f3c50982d0efdeec6e2b5dbb15e337f764837f5996b4e9cb3150cf37c38eb
+    retrieved: "2026-12-06"

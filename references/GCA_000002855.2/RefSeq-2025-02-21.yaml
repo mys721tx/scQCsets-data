@@ -1,0 +1,31 @@
+organism: Aspergillus niger
+taxid: 5061
+assembly:
+  accession: GCF_000002855.4
+  name: ASM285v2
+  aliases: [GCA_000002855.2]
+annotation:
+  source: RefSeq
+  release: "2025-02-21"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DSM, The Netherlands. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/855/GCF_000002855.4_ASM285v2/GCF_000002855.4_ASM285v2_genomic.gff.gz
+    md5: 37c007247643b73a07362bc51c38eac6
+    sha256: 84252e223aa6c4f480cc3e110806352260c2b013d72a95cd4a021bbdfdf253d4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/855/GCF_000002855.4_ASM285v2/GCF_000002855.4_ASM285v2_assembly_report.txt
+    md5: ad9cfcd335f174de0a094813490477b5
+    sha256: ffb3a0fc30f8e5976db46893412523d2971fca981e036ab2f4fc11800952ab34
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/855/GCF_000002855.4_ASM285v2/GCF_000002855.4_ASM285v2_protein.faa.gz
+    md5: 97c89ef1412af51ea2a3c820796ac2f2
+    sha256: 4001d961a15bbde8203dc2beeeb6155871a5a3a4ec9db668ec70984ce012a54d
+    retrieved: "2026-12-06"

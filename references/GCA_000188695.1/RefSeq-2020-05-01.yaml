@@ -1,0 +1,31 @@
+organism: Salpingoeca rosetta
+taxid: 946362
+assembly:
+  accession: GCF_000188695.1
+  name: Proterospongia_sp_ATCC50818
+  aliases: [GCA_000188695.1]
+annotation:
+  source: RefSeq
+  release: "2020-05-01"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/188/695/GCF_000188695.1_Proterospongia_sp_ATCC50818/GCF_000188695.1_Proterospongia_sp_ATCC50818_genomic.gff.gz
+    md5: c99eabae2f2754c004dfae9a56feab03
+    sha256: e600137de5839cc528723b56e517e010b55ffc26e7ddecc039cab35edbbc542e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/188/695/GCF_000188695.1_Proterospongia_sp_ATCC50818/GCF_000188695.1_Proterospongia_sp_ATCC50818_assembly_report.txt
+    md5: b4bfbad30675f15e152f58957d5478b9
+    sha256: 9e0b662b57d7ddca1b54c7c7f0b9c69412fb3ace9ef78ffd2de54b002e861760
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/188/695/GCF_000188695.1_Proterospongia_sp_ATCC50818/GCF_000188695.1_Proterospongia_sp_ATCC50818_protein.faa.gz
+    md5: bbe9c47f0f5cc2e532c4642c1413db05
+    sha256: f463cf0ef03b8e9f42811a9287165231a05c22f031024959fcda696d04592091
+    retrieved: "2026-12-07"

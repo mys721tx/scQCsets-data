@@ -1,0 +1,31 @@
+organism: Vairimorpha necatrix
+taxid: 6039
+assembly:
+  accession: GCF_036630325.1
+  name: ASM3663032v1
+  aliases: [GCA_036630325.1]
+annotation:
+  source: RefSeq
+  release: "2024-05-23"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Umea University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/630/325/GCF_036630325.1_ASM3663032v1/GCF_036630325.1_ASM3663032v1_genomic.gff.gz
+    md5: 4ba299df4989fe35772a8e6d76cd77f8
+    sha256: e56b800b7ee888e6c9480be8414089e1f66f6140481eb725742394492171283a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/630/325/GCF_036630325.1_ASM3663032v1/GCF_036630325.1_ASM3663032v1_assembly_report.txt
+    md5: 0e6b6aa78f7ca654e3fa70d1c16c5e43
+    sha256: cb068be40f54186fb3e1b483060a61e2cb41bdcd9b21f45b6b0789c9f550004b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/630/325/GCF_036630325.1_ASM3663032v1/GCF_036630325.1_ASM3663032v1_protein.faa.gz
+    md5: 6968492878f881577e38479aede967f0
+    sha256: e0be48fa5e6b5ea5ccba8856735261f741517f96542b895c28b0fa0ce21cd106
+    retrieved: "2026-12-06"

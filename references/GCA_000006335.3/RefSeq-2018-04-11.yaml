@@ -1,0 +1,30 @@
+organism: Candida tropicalis MYA-3404
+taxid: 294747
+assembly:
+  accession: GCF_000006335.3
+  name: ASM633v3
+  aliases: [GCA_000006335.3]
+annotation:
+  source: RefSeq
+  release: "2018-04-11"
+mito: NW_003020054.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/335/GCF_000006335.3_ASM633v3/GCF_000006335.3_ASM633v3_genomic.gff.gz
+    md5: bc7d151da77ee5a53192b8401bda4935
+    sha256: 41798c0e1ba309ed84230e22eb33ee6efbf8cfce587bc25d4e771ba03fab984b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/335/GCF_000006335.3_ASM633v3/GCF_000006335.3_ASM633v3_assembly_report.txt
+    md5: 1fd6a2077253d5b1f1dcbe2d8cbaaec1
+    sha256: a2ce8c47a0f1e5ca564e7b7ba94b265148fb578b1202d01dcc873c2f97f208ed
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/335/GCF_000006335.3_ASM633v3/GCF_000006335.3_ASM633v3_protein.faa.gz
+    md5: 3e92fc0daa96b88bc6bd97e51de63c40
+    sha256: 0334ad64732ba057ff4196ada0bf83304fb4a772a7876ae97ffa3ddd79f4439e
+    retrieved: "2026-12-06"

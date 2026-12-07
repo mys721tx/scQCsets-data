@@ -1,0 +1,32 @@
+organism: Plasmodium reichenowi
+taxid: 5854
+assembly:
+  accession: GCF_001601855.1
+  name: ASM160185v1
+  aliases: [GCA_001601855.1]
+annotation:
+  source: RefSeq
+  release: "2017-02-17"
+mito: null
+plastid: NW_017962150.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/601/855/GCF_001601855.1_ASM160185v1/GCF_001601855.1_ASM160185v1_genomic.gff.gz
+    md5: 79778b81b001a49c5bd9ac6f8448b96f
+    sha256: fe1a07ccb58d66e9db1c5c16bfaaf21f46074bd827aa019dea9e33dd0417aecb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/601/855/GCF_001601855.1_ASM160185v1/GCF_001601855.1_ASM160185v1_assembly_report.txt
+    md5: 7be15a6c374b8b066533c9d0ecd8e69a
+    sha256: a1c05ad4c045e70189c212ddf694399d3ced306651ebdb2a356fa4e31ab7483c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/601/855/GCF_001601855.1_ASM160185v1/GCF_001601855.1_ASM160185v1_protein.faa.gz
+    md5: 9d73aaae898c54fac2e1b9c9e80f3512
+    sha256: e985766d6a09eb5723371a372463438ac09aae62d108698d3fee04b0c71ca4ee
+    retrieved: "2026-12-06"

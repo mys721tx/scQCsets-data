@@ -1,0 +1,31 @@
+organism: Eimeria mitis
+taxid: 44415
+assembly:
+  accession: GCF_000499745.2
+  name: EMH001
+  aliases: [GCA_000499745.2]
+annotation:
+  source: RefSeq
+  release: "2020-12-03"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WTSI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/499/745/GCF_000499745.2_EMH001/GCF_000499745.2_EMH001_genomic.gff.gz
+    md5: 180f208cce3b1cf436e1697bb89f3d69
+    sha256: 285f840a826bfefbe1d3bdd71ecfac50f4f41669ff0529384ff8eef452a27847
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/499/745/GCF_000499745.2_EMH001/GCF_000499745.2_EMH001_assembly_report.txt
+    md5: 454ed2b714f7569bb3cff1f8072dd4e1
+    sha256: 98b0fd0f3460e262a492caefb3314f37a537eac7c58d82fe3c83954b46f70113
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/499/745/GCF_000499745.2_EMH001/GCF_000499745.2_EMH001_protein.faa.gz
+    md5: e794ccb02be49af7c16bb1b195c1a1e5
+    sha256: fbf6137d6f933315543fc5b050739d8b1e4208a9f9f74f487ee29742861689e6
+    retrieved: "2026-12-06"

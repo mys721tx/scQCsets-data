@@ -1,0 +1,31 @@
+organism: Lindgomyces ingoldianus
+taxid: 673940
+assembly:
+  accession: GCF_010093535.1
+  name: Linin1
+  aliases: [GCA_010093535.1]
+annotation:
+  source: RefSeq
+  release: "2020-04-21"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/535/GCF_010093535.1_Linin1/GCF_010093535.1_Linin1_genomic.gff.gz
+    md5: b78e13a08cd8513e22c4c1eeafb0e22f
+    sha256: 114201940d378ec5840f589268a055306a8a1059a016bfd03b887d359b71664d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/535/GCF_010093535.1_Linin1/GCF_010093535.1_Linin1_assembly_report.txt
+    md5: a9ca9a190cf922abbfe91f085c5deb41
+    sha256: 00d7426c61315fa7fe1143dcf43092484583b208dccb78d709ad88f754bda661
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/535/GCF_010093535.1_Linin1/GCF_010093535.1_Linin1_protein.faa.gz
+    md5: eeb2bb293a80b9296a0ee3c2e12ae430
+    sha256: 2e3c08c1876f74400da6e4b640d9087c49fd7823c75abe842d985cfcdb669c41
+    retrieved: "2026-12-07"

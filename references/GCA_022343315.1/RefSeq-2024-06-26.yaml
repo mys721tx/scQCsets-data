@@ -1,0 +1,31 @@
+organism: Plenodomus lingam
+taxid: 5022
+assembly:
+  accession: GCF_022343315.1
+  name: CAIQ.LM.1
+  aliases: [GCA_022343315.1]
+annotation:
+  source: RefSeq
+  release: "2024-06-26"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Chinese Academy of Inspection and Quarantine. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/343/315/GCF_022343315.1_CAIQ.LM.1/GCF_022343315.1_CAIQ.LM.1_genomic.gff.gz
+    md5: df1281020af343dc3adfdf5dcedae7a0
+    sha256: 3c110a0c0c44c55f5aa80361c279d4f8c89e36e5adbab467f824144aaa14eddb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/343/315/GCF_022343315.1_CAIQ.LM.1/GCF_022343315.1_CAIQ.LM.1_assembly_report.txt
+    md5: 0aaf7f34e09fe69c2e5cf6c6c56d5200
+    sha256: c72d5ff6e1222930777c7d652035778540bbc916fe429e7aa421f9b2843e80e0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/343/315/GCF_022343315.1_CAIQ.LM.1/GCF_022343315.1_CAIQ.LM.1_protein.faa.gz
+    md5: 0f21af2646326c025cc35deabae281fa
+    sha256: 7c46d5a90f16321e9f65ffc1f6de0dc21363711d2e252a37c124969b6644d741
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Plasmodium malariae
+taxid: 5858
+assembly:
+  accession: GCF_900090045.1
+  name: PmUG01
+  aliases: [GCA_900090045.1]
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: null
+plastid: NC_031401.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WTSI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome LT594637.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/090/045/GCF_900090045.1_PmUG01/GCF_900090045.1_PmUG01_genomic.gff.gz
+    md5: 7ad4e8a872ae24aea7fd2ccc2de4aebc
+    sha256: 6c2847155190a46b2cf7124cace6ff3d2ba24e2b9d6413c028cd2277730fd798
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/090/045/GCF_900090045.1_PmUG01/GCF_900090045.1_PmUG01_assembly_report.txt
+    md5: 382b4768681cc7b8e75b8ca6732bbc65
+    sha256: ebc31d743893c2c3eb2b0dcccbf9679949ecaddca8ef5fef4560ae3c4d03de55
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/090/045/GCF_900090045.1_PmUG01/GCF_900090045.1_PmUG01_protein.faa.gz
+    md5: 04036dfccce820da32661ebe8459dc13
+    sha256: 41ee523b29ae91494a166cd4c5753ab6cf6a03a054dbe3108ce42984ecdb7bdc
+    retrieved: "2026-12-06"

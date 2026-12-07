@@ -1,0 +1,31 @@
+organism: Colletotrichum godetiae
+taxid: 1209918
+assembly:
+  accession: GCF_030913485.1
+  name: Colgo1
+  aliases: [GCA_030913485.1]
+annotation:
+  source: RefSeq
+  release: "2023-10-30"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/913/485/GCF_030913485.1_Colgo1/GCF_030913485.1_Colgo1_genomic.gff.gz
+    md5: 373e2844c9cc03308e8310dc607f3542
+    sha256: 689a786b598702991c7987d7d31c6132d37556779715bc9d119b84718dee05ad
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/913/485/GCF_030913485.1_Colgo1/GCF_030913485.1_Colgo1_assembly_report.txt
+    md5: 473c5e3e50a5f4ad7e3f08e604b0a1d5
+    sha256: c3dc1690f853ed78be0ad1f187a19dcfbd07d5ab31768dd6ec173ce25d95087e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/913/485/GCF_030913485.1_Colgo1/GCF_030913485.1_Colgo1_protein.faa.gz
+    md5: db3cf7b370eda3cce90ba5bc3aed1872
+    sha256: 363d093d7d5e19082baec47df304eb4e125b8216e4b0635751079d0b83a6183f
+    retrieved: "2026-12-07"

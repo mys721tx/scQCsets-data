@@ -1,0 +1,31 @@
+organism: Saccharomycodes ludwigii
+taxid: 36035
+assembly:
+  accession: GCF_020623625.1
+  name: UHD_SCDLUD_16
+  aliases: [GCA_020623625.1]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Heidelberg. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/623/625/GCF_020623625.1_UHD_SCDLUD_16/GCF_020623625.1_UHD_SCDLUD_16_genomic.gff.gz
+    md5: 5641808203361e5de016cd12ea05a492
+    sha256: e346fd401add9d61c48d8f16f0d9aed5debdc31055814ad91f200f2f67724c2c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/623/625/GCF_020623625.1_UHD_SCDLUD_16/GCF_020623625.1_UHD_SCDLUD_16_assembly_report.txt
+    md5: f904bd2d33ac5e7db27153724ee15077
+    sha256: c5bc33597eb458111bdd9735c51bcdc5257e1f03f46ddf571c8db3d05f8c077f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/623/625/GCF_020623625.1_UHD_SCDLUD_16/GCF_020623625.1_UHD_SCDLUD_16_protein.faa.gz
+    md5: 834fba18b5e30648618b7d5a145919b2
+    sha256: 5d9f72e5b636a12646c4c3b16134825141ed99bd1b47d2691e88ff329355ae7d
+    retrieved: "2026-12-06"

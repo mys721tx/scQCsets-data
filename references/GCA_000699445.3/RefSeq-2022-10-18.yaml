@@ -1,0 +1,31 @@
+organism: Schistosoma haematobium
+taxid: 6185
+assembly:
+  accession: GCF_000699445.3
+  name: UoM_Shae.V3
+  aliases: [GCA_000699445.3]
+annotation:
+  source: RefSeq
+  release: "2022-10-18"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by The University of Melbourne. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/445/GCF_000699445.3_UoM_Shae.V3/GCF_000699445.3_UoM_Shae.V3_genomic.gff.gz
+    md5: cb02371d8ff21e1c9d3ec07ec40ae24a
+    sha256: 76e329cd6fc54364ef27ef3fd5f8f6f78ba2e29ecc90c8ff59be498afb9296a1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/445/GCF_000699445.3_UoM_Shae.V3/GCF_000699445.3_UoM_Shae.V3_assembly_report.txt
+    md5: bfd090df0e3c22bde8b9a3b4da8c4ec8
+    sha256: 5598086251757865b782509ced4278ffba4de3a7b1e3273247043786b201d2f6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/699/445/GCF_000699445.3_UoM_Shae.V3/GCF_000699445.3_UoM_Shae.V3_protein.faa.gz
+    md5: 8737c04396d9ba7640e30311c814e8ae
+    sha256: 3d6ed3d7d2038dd98e5b383e00c9e69e4275302c02264f90a71a2d38a66f2d5c
+    retrieved: "2026-12-06"

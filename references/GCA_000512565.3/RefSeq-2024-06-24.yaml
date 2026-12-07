@@ -1,0 +1,31 @@
+organism: Kwoniella dejecticola CBS 10117
+taxid: 1296121
+assembly:
+  accession: GCF_000512565.2
+  name: ASM51256v3
+  aliases: [GCA_000512565.3]
+annotation:
+  source: RefSeq
+  release: "2024-06-24"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/512/565/GCF_000512565.2_ASM51256v3/GCF_000512565.2_ASM51256v3_genomic.gff.gz
+    md5: 3f6c08532c71606593ee4e95c9722dd7
+    sha256: 30d35af83a45c68587d4ee1d50dd2769de4ac54c672704008cb2c1c4b1baf657
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/512/565/GCF_000512565.2_ASM51256v3/GCF_000512565.2_ASM51256v3_assembly_report.txt
+    md5: 301c89fac36e8fb1a1c6231a4df1f1e6
+    sha256: 16abf6bab7c50ae3ce48b8d3d9cd068f52422129d6b208246595120979bcc254
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/512/565/GCF_000512565.2_ASM51256v3/GCF_000512565.2_ASM51256v3_protein.faa.gz
+    md5: eed3155dfc3be2894d8bd678ef5c13ec
+    sha256: 8e4a5aab1618dc50e9085cbd52aaed5f7d85e4b4382a2cb399e501b299872564
+    retrieved: "2026-12-07"

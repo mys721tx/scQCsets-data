@@ -1,0 +1,31 @@
+organism: Thalassiosira pseudonana CCMP1335
+taxid: 296543
+assembly:
+  accession: GCF_000149405.2
+  name: ASM14940v2
+  aliases: [GCA_000149405.2]
+annotation:
+  source: RefSeq
+  release: "2017-06-18"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Diatom Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/405/GCF_000149405.2_ASM14940v2/GCF_000149405.2_ASM14940v2_genomic.gff.gz
+    md5: 1510b4d4b64c11a4ab939f7d0e2b4598
+    sha256: a0f1b4490406ee8254ad0bb4e997cffd4074df6ede8ad11e47bfbe5f0f1a83a3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/405/GCF_000149405.2_ASM14940v2/GCF_000149405.2_ASM14940v2_assembly_report.txt
+    md5: 50197d4393533b6f7b8569e57eab61e7
+    sha256: bda78e41570c173671420fdd237dbdb24902fe4262081c48608259c318f6dbe9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/405/GCF_000149405.2_ASM14940v2/GCF_000149405.2_ASM14940v2_protein.faa.gz
+    md5: 1c68ecfdcd33b5ef872f1ec90e3938bc
+    sha256: 1adaae788c0e678083d047ac8a75a0ae1806c8b97b4002033e9e18e5736f1b97
+    retrieved: "2026-12-06"

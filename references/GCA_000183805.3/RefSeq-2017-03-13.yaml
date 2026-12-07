@@ -1,0 +1,31 @@
+organism: Loa loa
+taxid: 7209
+assembly:
+  accession: GCF_000183805.2
+  name: Loa_loa_V3.1
+  aliases: [GCA_000183805.3]
+annotation:
+  source: RefSeq
+  release: "2017-03-13"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/183/805/GCF_000183805.2_Loa_loa_V3.1/GCF_000183805.2_Loa_loa_V3.1_genomic.gff.gz
+    md5: 6457f49210f612337b3bde3ef5532ddb
+    sha256: ccaba73f36d8174d60e5c0a3715eefa1b573709de9004f394b844f58304127cb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/183/805/GCF_000183805.2_Loa_loa_V3.1/GCF_000183805.2_Loa_loa_V3.1_assembly_report.txt
+    md5: 4237750c7ed636467d16f5ad6c3db4e6
+    sha256: 4547ece35fc6875769de5fd33b92d59aedd198ef8cf60198327c215f6adf1651
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/183/805/GCF_000183805.2_Loa_loa_V3.1/GCF_000183805.2_Loa_loa_V3.1_protein.faa.gz
+    md5: 76696415259d35557ae1e7ea6995d644
+    sha256: 6e1933a6a30d30a9a54c8db6e4ff49180d61f5b4a8eeaa170b2320249d8279db
+    retrieved: "2026-12-06"

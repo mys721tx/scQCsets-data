@@ -1,0 +1,31 @@
+organism: Ramularia collo-cygni
+taxid: 112498
+assembly:
+  accession: GCF_900074925.1
+  name: version 1
+  aliases: [GCA_900074925.1]
+annotation:
+  source: RefSeq
+  release: "2018-02-01"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Technische Universitat Munchen - WZW. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/074/925/GCF_900074925.1_version_1/GCF_900074925.1_version_1_genomic.gff.gz
+    md5: a23b7e211392214bd97252c0f6b05a0e
+    sha256: c58b4cdf5a0b6603211ccbe3d7ad7a5a0006f286c4e95fccfb7428125a0890b5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/074/925/GCF_900074925.1_version_1/GCF_900074925.1_version_1_assembly_report.txt
+    md5: dc0dc4eb153d9382e8e34013d4470cc0
+    sha256: cd45b42b5b2fb8684033a554ffd4964dbb716e461e939a9a3f7504d6e8790ba4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/074/925/GCF_900074925.1_version_1/GCF_900074925.1_version_1_protein.faa.gz
+    md5: a6fc6913d8ebd62814e4eae659eb89f5
+    sha256: 7e69f5ec19e5193e65bd3e2a37bcc800b1d96773f86c1e61695b9c1dda9340b4
+    retrieved: "2026-12-07"

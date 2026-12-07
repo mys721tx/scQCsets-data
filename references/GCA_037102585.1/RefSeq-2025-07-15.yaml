@@ -1,0 +1,31 @@
+organism: Saccharomycopsis crataegensis
+taxid: 43959
+assembly:
+  accession: GCF_037102585.1
+  name: ASM3710258v1
+  aliases: [GCA_037102585.1]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Uemura Lab, Graduate School of Biostudies, Kyoto University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/102/585/GCF_037102585.1_ASM3710258v1/GCF_037102585.1_ASM3710258v1_genomic.gff.gz
+    md5: d62e486af14170723640a7b6a64bdd9f
+    sha256: c9f2ba5d434b180ae3432ce72901e29cd2a75d0f161a133e64179c44592701d5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/102/585/GCF_037102585.1_ASM3710258v1/GCF_037102585.1_ASM3710258v1_assembly_report.txt
+    md5: 4a0d06f7eb99e1f7a70bbbe9f2e33355
+    sha256: 738dc47bc29ec972441aca69ee5384c8e4d1229cbde049d86ae60692e6fbbfbf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/037/102/585/GCF_037102585.1_ASM3710258v1/GCF_037102585.1_ASM3710258v1_protein.faa.gz
+    md5: 7f332e4410c597633f8e332e63878a28
+    sha256: 9b3ea19be95943acf3f3f25b0432ced8e61f37767f65115e86898b4310a27e71
+    retrieved: "2026-12-06"

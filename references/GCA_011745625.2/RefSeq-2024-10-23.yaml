@@ -1,0 +1,31 @@
+organism: Cladosporium halotolerans
+taxid: 1052096
+assembly:
+  accession: GCF_011745625.1
+  name: ASM1174562v2
+  aliases: [GCA_011745625.2]
+annotation:
+  source: RefSeq
+  release: "2024-10-23"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Hellenic Centre of Marine Research (HCMR). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/745/625/GCF_011745625.1_ASM1174562v2/GCF_011745625.1_ASM1174562v2_genomic.gff.gz
+    md5: d7c92d0555062fbbaa57dcf0d812d7f9
+    sha256: 4c390914f384852e8da414ac5caf25940737cbf16f6e922190a6d88d9f1e3c3b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/745/625/GCF_011745625.1_ASM1174562v2/GCF_011745625.1_ASM1174562v2_assembly_report.txt
+    md5: d175a331439e5b24ddb949fd7b2a3c40
+    sha256: 01d5a80caf5e892b6df8ccd59bdd128a4b0df93fa9661e71bc04e1fe1ab3cb0e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/745/625/GCF_011745625.1_ASM1174562v2/GCF_011745625.1_ASM1174562v2_protein.faa.gz
+    md5: 02791772612505bb064129ccb2d4ff65
+    sha256: 8586690be8ca07cb11ed58c87465121684a3c9e902b4be46d3a98d2a14407ea5
+    retrieved: "2026-12-07"

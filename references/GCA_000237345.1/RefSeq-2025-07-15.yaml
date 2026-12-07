@@ -1,0 +1,31 @@
+organism: Naumovozyma castellii
+taxid: 27288
+assembly:
+  accession: GCF_000237345.1
+  name: ASM23734v1
+  aliases: [GCA_000237345.1]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Wolfe Laboratory, Smurfit Institute of Genetics, Trinity College Dublin. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/237/345/GCF_000237345.1_ASM23734v1/GCF_000237345.1_ASM23734v1_genomic.gff.gz
+    md5: cdd7ede5022ae7dc7879064601e404cd
+    sha256: a2456f59f943fd5cf757735583f0257157a60621281c4f5b289c0b6b659fcae3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/237/345/GCF_000237345.1_ASM23734v1/GCF_000237345.1_ASM23734v1_assembly_report.txt
+    md5: 5f48ae60a0b90921752b93d5f69ce0ae
+    sha256: b35b02d5e4fad79839af23529a75ddc98f11a76bf7790c62f0dee93473793f32
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/237/345/GCF_000237345.1_ASM23734v1/GCF_000237345.1_ASM23734v1_protein.faa.gz
+    md5: ddedc953319fd56408dc1d07c9e990c1
+    sha256: 88d60ffc3d6bc13e046303cdfc71a1dd57ec405c80301cd1cf3164c15c0a55d5
+    retrieved: "2026-12-06"

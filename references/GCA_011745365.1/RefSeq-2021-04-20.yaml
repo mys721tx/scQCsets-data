@@ -1,0 +1,31 @@
+organism: Cryphonectria parasitica EP155
+taxid: 660469
+assembly:
+  accession: GCF_011745365.1
+  name: Crypa2
+  aliases: [GCA_011745365.1]
+annotation:
+  source: RefSeq
+  release: "2021-04-20"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/745/365/GCF_011745365.1_Crypa2/GCF_011745365.1_Crypa2_genomic.gff.gz
+    md5: ef71de567e1447d936acf160ba3a9dba
+    sha256: 549db3924b2bf78beb644b509d1226305d1b1629e4d5b22c496d9d87888a48ca
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/745/365/GCF_011745365.1_Crypa2/GCF_011745365.1_Crypa2_assembly_report.txt
+    md5: 67cb11a1ee27a0a8b927716bef393ac1
+    sha256: 7b19ec74a856d77ae9afd2e42b8c1680f96594cd66221bae15e71f345160f7e7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/745/365/GCF_011745365.1_Crypa2/GCF_011745365.1_Crypa2_protein.faa.gz
+    md5: 71aed6cfdfcaff592cb937a94e6cd6fc
+    sha256: 004ec1c8088d363acc49411717874b7e54b09af0dd49af30376c781b37c7ffa7
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Puccinia striiformis f. sp. tritici
+taxid: 168172
+assembly:
+  accession: GCF_021901695.1
+  name: Pst134E36_v1_pri
+  aliases: [GCA_021901695.1]
+annotation:
+  source: RefSeq
+  release: "2023-12-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Australian National University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_genomic.gff.gz
+    md5: a7b04b3b52094135c9a3e742139a028a
+    sha256: e685e2977e57a0da06a971c476798640b1613dd040a6b39246ee20c74eca01eb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_assembly_report.txt
+    md5: 4dc8abc88a9587e1fab5ef00bd361db3
+    sha256: 0a4169583e896517e5958af8c075231d6f96040b9d337b4bc298521a7a1194af
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/901/695/GCF_021901695.1_Pst134E36_v1_pri/GCF_021901695.1_Pst134E36_v1_pri_protein.faa.gz
+    md5: f3d6e7dc925afd72c5e89d826ca9f6a0
+    sha256: 407709b05c9a92605d711c84bb8aa3cda0b2301995fe3e5ffd4e67151369d941
+    retrieved: "2026-12-06"

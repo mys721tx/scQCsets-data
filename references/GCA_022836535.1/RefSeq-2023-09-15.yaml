@@ -1,0 +1,31 @@
+organism: Colletotrichum spaethianum
+taxid: 700344
+assembly:
+  accession: GCF_022836535.1
+  name: Cspa_1.0
+  aliases: [GCA_022836535.1]
+annotation:
+  source: RefSeq
+  release: "2023-09-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by The University of Tokyo. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/836/535/GCF_022836535.1_Cspa_1.0/GCF_022836535.1_Cspa_1.0_genomic.gff.gz
+    md5: f3af341838d3000e918abb4f31d2d703
+    sha256: 1470f663c461fbd673e348fc47935cfd8724b6c54072636825b75c85843e6bc9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/836/535/GCF_022836535.1_Cspa_1.0/GCF_022836535.1_Cspa_1.0_assembly_report.txt
+    md5: f2570a7fc33013a4d12919c48097c736
+    sha256: b7a7f6d126c434a451957479ef511d7d69ec9b77d1c09c2b70618a8e087f64bf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/836/535/GCF_022836535.1_Cspa_1.0/GCF_022836535.1_Cspa_1.0_protein.faa.gz
+    md5: ec118db1a01b2c726dc38f32b9410add
+    sha256: 9e49b935a81c04469083429636be0fe489a097974f94bb203865084c8f078047
+    retrieved: "2026-12-07"

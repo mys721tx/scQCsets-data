@@ -1,0 +1,31 @@
+organism: Plasmodium adleri (nom. inval.)
+taxid: 880535
+assembly:
+  accession: GCF_900097015.1
+  name: PADLG01
+  aliases: [GCA_900097015.1]
+annotation:
+  source: RefSeq
+  release: "2020-09-19"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WTSI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/097/015/GCF_900097015.1_PADLG01/GCF_900097015.1_PADLG01_genomic.gff.gz
+    md5: fc01da88839b9f92246d52d9a60ab067
+    sha256: 307c0f35d5811e238f889462dcdb4f34775c0216ca77d68ffa6a72066b4e7500
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/097/015/GCF_900097015.1_PADLG01/GCF_900097015.1_PADLG01_assembly_report.txt
+    md5: 5e57369fe78dcbf149cd8afa421c42db
+    sha256: 1ecd404ad9982a2f6750a087a7d929a7ad355d3ef88f773e30e34c82e7b67d28
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/097/015/GCF_900097015.1_PADLG01/GCF_900097015.1_PADLG01_protein.faa.gz
+    md5: a8e81e67b1a80d6e5846e15927a74028
+    sha256: 1dc4bd214ca4a4d3e1075ba5337c6864e41365507ab4214441b92eaab51a2985
+    retrieved: "2026-12-07"

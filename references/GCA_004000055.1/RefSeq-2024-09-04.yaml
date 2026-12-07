@@ -1,0 +1,31 @@
+organism: Arthrobotrys flagrans
+taxid: 97331
+assembly:
+  accession: GCF_004000055.1
+  name: DF_1.0
+  aliases: [GCA_004000055.1]
+annotation:
+  source: RefSeq
+  release: "2024-09-04"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Institute for Applied Biosciences. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/000/055/GCF_004000055.1_DF_1.0/GCF_004000055.1_DF_1.0_genomic.gff.gz
+    md5: 1ab38e1e837b9e6c888fd86f37deef68
+    sha256: c8bc7baad7aa8c2c7c005cd21f522d2415c96fb39e08f12612ad174d83c952b3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/000/055/GCF_004000055.1_DF_1.0/GCF_004000055.1_DF_1.0_assembly_report.txt
+    md5: 0b055bd800332b0944bcfc7c160cb330
+    sha256: 8956910ae1a2943175d1681df58e3a8a4c14bb38740dd38da6d71db1919ec274
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/000/055/GCF_004000055.1_DF_1.0/GCF_004000055.1_DF_1.0_protein.faa.gz
+    md5: ce64123094d1a3bd3bf86af183a70301
+    sha256: 02e5db9c28b34e9a1c660827a92d0aa794172278872d007e7ddff59c5730d63c
+    retrieved: "2026-12-07"

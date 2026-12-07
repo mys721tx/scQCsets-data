@@ -1,0 +1,30 @@
+organism: Eremothecium gossypii ATCC 10895
+taxid: 284811
+assembly:
+  accession: GCF_000091025.4
+  name: ASM9102v4
+  aliases: [GCA_000091025.4]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: NC_005789.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Biozentrum, University of Basel, Switzerland. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/025/GCF_000091025.4_ASM9102v4/GCF_000091025.4_ASM9102v4_genomic.gff.gz
+    md5: fc04a31a2380749d66e6dd19de7b6532
+    sha256: d6575b41ba56fc0b281b9e456129754ee7470a93444df4ea04ac97bba8711f3f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/025/GCF_000091025.4_ASM9102v4/GCF_000091025.4_ASM9102v4_assembly_report.txt
+    md5: 8875701caf19fece643508bdbdf60188
+    sha256: 7a62c3cae209e6b1ab38f064e8050392883e1b63971394c98247ab29180ce4c6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/025/GCF_000091025.4_ASM9102v4/GCF_000091025.4_ASM9102v4_protein.faa.gz
+    md5: 22b8ace5f01298c5bc52bfd6d36619e3
+    sha256: 71e4269528f18892a18be75dfaab30d0f69a8c527b879b6260b93e0e472c30bd
+    retrieved: "2026-12-06"

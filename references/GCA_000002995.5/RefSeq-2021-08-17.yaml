@@ -1,0 +1,31 @@
+organism: Brugia malayi
+taxid: 6279
+assembly:
+  accession: GCF_000002995.4
+  name: B_malayi-4.0
+  aliases: [GCA_000002995.5]
+annotation:
+  source: RefSeq
+  release: "2021-08-17"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WormBase group, EBI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/995/GCF_000002995.4_B_malayi-4.0/GCF_000002995.4_B_malayi-4.0_genomic.gff.gz
+    md5: 54d77a06c5e6256f526af38a5220c006
+    sha256: 173d00051ef7b02cb2391669eca8301b77d91bded88662be354df8eee0d0cb85
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/995/GCF_000002995.4_B_malayi-4.0/GCF_000002995.4_B_malayi-4.0_assembly_report.txt
+    md5: 30842c702af4b85684c3111bbef66e63
+    sha256: caee911e3a6c7c0b1d7be3e969163cb34a9fb2cff562913e6a74ac85bb6a7965
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/995/GCF_000002995.4_B_malayi-4.0/GCF_000002995.4_B_malayi-4.0_protein.faa.gz
+    md5: e1a25fdeb6cbb9f927f971b391c8a66e
+    sha256: 1bbfffbf0b9b93267c97d4e27358ca153f497312f1c76e338d78c5d61d300bd0
+    retrieved: "2026-12-06"

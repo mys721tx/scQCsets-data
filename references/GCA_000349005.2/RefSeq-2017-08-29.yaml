@@ -1,0 +1,31 @@
+organism: Pneumocystis murina B123
+taxid: 1069680
+assembly:
+  accession: GCF_000349005.2
+  name: Pneumo_murina_B123_V4
+  aliases: [GCA_000349005.2]
+annotation:
+  source: RefSeq
+  release: "2017-08-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/349/005/GCF_000349005.2_Pneumo_murina_B123_V4/GCF_000349005.2_Pneumo_murina_B123_V4_genomic.gff.gz
+    md5: fd689e335e2b83b67e34fac60dacfe44
+    sha256: f2cdaf1f95308fb866f8e328ba6230ca1534a63abb1d69520b888cd39d22c0bc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/349/005/GCF_000349005.2_Pneumo_murina_B123_V4/GCF_000349005.2_Pneumo_murina_B123_V4_assembly_report.txt
+    md5: 69aa66a24733a4ab228f20e908c79fd1
+    sha256: eacde06fd6f172e935ef34f4a1533925e128a102c57cf97e3f862b0f49163d62
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/349/005/GCF_000349005.2_Pneumo_murina_B123_V4/GCF_000349005.2_Pneumo_murina_B123_V4_protein.faa.gz
+    md5: 3b94bb384c08cdcd3e1cb0cca25ae912
+    sha256: 95da41aadb51340b277c725cf33a3be7d0445d940b421310ee7ea093c3cd6dd2
+    retrieved: "2026-12-07"

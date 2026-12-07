@@ -1,0 +1,31 @@
+organism: Fusarium graminearum PH-1
+taxid: 229533
+assembly:
+  accession: GCF_000240135.3
+  name: ASM24013v3
+  aliases: [GCA_000240135.3]
+annotation:
+  source: RefSeq
+  release: "2024-01-02"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by International Gibberella zeae Genomics Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome DS231694.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_genomic.gff.gz
+    md5: 12c855528bb8466e8956cb62e96a3c04
+    sha256: 19c55d3269f2674827c19038311cebb567264b6a79e08232457994f2c6cf080e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_assembly_report.txt
+    md5: 37914d69f6f0a8d5110dcbabc87e3910
+    sha256: e32fb82bb3340a25213b00092ac0f75ef229de747a0d0911a352df7d9b47583f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/135/GCF_000240135.3_ASM24013v3/GCF_000240135.3_ASM24013v3_protein.faa.gz
+    md5: 1dd55910020a86224fc93dc20fdd3660
+    sha256: 46204ed0dbba2397798a9c93878e7ac337fc744a77a2f31a0bb601bf5adfed9a
+    retrieved: "2026-12-06"

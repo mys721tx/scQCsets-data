@@ -1,0 +1,31 @@
+organism: Eremothecium sinecaudum
+taxid: 45286
+assembly:
+  accession: GCF_001548555.1
+  name: ASM154855v1
+  aliases: [GCA_001548555.1]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Duke University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP014249.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/548/555/GCF_001548555.1_ASM154855v1/GCF_001548555.1_ASM154855v1_genomic.gff.gz
+    md5: 7ea807193dd0306676dd5af4a4058b48
+    sha256: 879570292038cc6838b9668cd98b4ddf2b86f638ff258d2063367bf8682b1ecb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/548/555/GCF_001548555.1_ASM154855v1/GCF_001548555.1_ASM154855v1_assembly_report.txt
+    md5: c18e325e1d064f2676299ba3f7e2a72f
+    sha256: add8e0d53a756d773e2372749fd7df93a323aa7b435884a0091a439b511f8b41
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/548/555/GCF_001548555.1_ASM154855v1/GCF_001548555.1_ASM154855v1_protein.faa.gz
+    md5: 5f00c341c958f5a10d9c8710d67ba164
+    sha256: bc4ce8429bd53cc3139f2819d8dbbe69071d993378dab4ea0c026ed923740385
+    retrieved: "2026-12-06"

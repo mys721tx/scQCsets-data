@@ -1,0 +1,31 @@
+organism: Cryptococcus gattii WM276
+taxid: 367775
+assembly:
+  accession: GCF_000185945.1
+  name: ASM18594v1
+  aliases: [GCA_000185945.1]
+annotation:
+  source: RefSeq
+  release: "2023-04-14"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Canada's Michael Smith Genome Sciences Centre. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/185/945/GCF_000185945.1_ASM18594v1/GCF_000185945.1_ASM18594v1_genomic.gff.gz
+    md5: 0b66a950b1059f6b8a93f58c99b8acc8
+    sha256: c963f5401fd4b8a74d7dfbaecadb50c2222f7016db95440b8dd4a9064de4c037
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/185/945/GCF_000185945.1_ASM18594v1/GCF_000185945.1_ASM18594v1_assembly_report.txt
+    md5: b8a2c2c5bd750ffc625eb0097eab97bc
+    sha256: fcf59631d7553dea7f0b3b6e882947786edade593a7adc8e0e857cbd8eacb603
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/185/945/GCF_000185945.1_ASM18594v1/GCF_000185945.1_ASM18594v1_protein.faa.gz
+    md5: fbc3454e5234a0360e3d6a5e7c642f77
+    sha256: e66b7121963776c338a7a35bba6cda578478e8ba1bb4492b4076f4a79f0f5bdd
+    retrieved: "2026-12-06"

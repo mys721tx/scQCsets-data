@@ -1,0 +1,31 @@
+organism: Alternaria ventricosa
+taxid: 1187951
+assembly:
+  accession: GCF_023758065.1
+  name: ASM2375806v1
+  aliases: [GCA_023758065.1]
+annotation:
+  source: RefSeq
+  release: "2022-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Cornell University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/065/GCF_023758065.1_ASM2375806v1/GCF_023758065.1_ASM2375806v1_genomic.gff.gz
+    md5: 6e9a8029d2be91e90916e77f29cbcb6d
+    sha256: e7385981589eb52e195b052b8e0ecff8017e7063d3f76a0080cc408fddd533f0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/065/GCF_023758065.1_ASM2375806v1/GCF_023758065.1_ASM2375806v1_assembly_report.txt
+    md5: c0df4d5461fdd8c1398a22ea929e697d
+    sha256: 7fd4fc68c61d3033929ed0f3a5ebfda772154b7f43d7c3dd656a99f9b70ccb01
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/065/GCF_023758065.1_ASM2375806v1/GCF_023758065.1_ASM2375806v1_protein.faa.gz
+    md5: 007cc6e875702b4190379f40009ca386
+    sha256: 3d3dee5f1b56f36b4448e424bca4b46ae1b27dd21fac199ede5646c7ee38f60d
+    retrieved: "2026-12-07"

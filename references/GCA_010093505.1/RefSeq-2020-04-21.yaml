@@ -1,0 +1,31 @@
+organism: Neohortaea acidophila
+taxid: 245834
+assembly:
+  accession: GCF_010093505.1
+  name: Horac1
+  aliases: [GCA_010093505.1]
+annotation:
+  source: RefSeq
+  release: "2020-04-21"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/505/GCF_010093505.1_Horac1/GCF_010093505.1_Horac1_genomic.gff.gz
+    md5: adc56cf26fd64fd6b8d8eb1f06c91fb7
+    sha256: 15c87bc8380e39ffcfe6e580e2c51f132e383c05a333c13b951003b99cec7328
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/505/GCF_010093505.1_Horac1/GCF_010093505.1_Horac1_assembly_report.txt
+    md5: 5cb407389383302f2c4676dd7f2c8725
+    sha256: fd054d4e8af99b1d97cebaf86be70dbccb0d95f937065d1d50de9ad3de828042
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/505/GCF_010093505.1_Horac1/GCF_010093505.1_Horac1_protein.faa.gz
+    md5: 069d0f11200156bdfc73c1f2d7283579
+    sha256: ef9e4c892d66c663435389640425a137029726253eb4b36e9e1dbad1bae47489
+    retrieved: "2026-12-07"

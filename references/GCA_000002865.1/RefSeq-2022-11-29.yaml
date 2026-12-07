@@ -1,0 +1,30 @@
+organism: Monosiga brevicollis MX1
+taxid: 431895
+assembly:
+  accession: GCF_000002865.3
+  name: V1.0
+  aliases: [GCA_000002865.1]
+annotation:
+  source: RefSeq
+  release: "2022-11-29"
+mito: NC_004309.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/865/GCF_000002865.3_V1.0/GCF_000002865.3_V1.0_genomic.gff.gz
+    md5: f2e5e44cea709c173c29890226179968
+    sha256: a1e8b37ae73bb622e8a3faf01cb0ef23715bfd19199fc2096942eb711260d055
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/865/GCF_000002865.3_V1.0/GCF_000002865.3_V1.0_assembly_report.txt
+    md5: 97ab1588492a9e0454e1ca6d6b8bb910
+    sha256: 74d5301b6f3e757c552b182de1a30a740b9f3551ae575fe0cb7e401c764fdb29
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/865/GCF_000002865.3_V1.0/GCF_000002865.3_V1.0_protein.faa.gz
+    md5: 26334acfae26a2b92da2ffd5fd9948a8
+    sha256: 21430df6efdb0ad73e309cd62a67d66b7519e6fd09bc1f302efa88fc9ecc0a2f
+    retrieved: "2026-12-07"
