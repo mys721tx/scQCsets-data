@@ -11,7 +11,9 @@ DIAMOND sensitivity such as default, sensitive, very-sensitive, or
 ultra-sensitive. SENSITIVITY is the -s value of MMseqs2. It runs from 1
 to 7.5.
 
-Every aligner asks for an e-value of at most 1e-5 and 50 hits a query.
+Every aligner asks for an e-value of at most 1e-5. MMseqs2 cannot set
+the database size. Its e-values count every protein.
+
 The bundles must be downloaded first. Their human lists in bundles/ must
 be built. Nothing in blast/ is written.
 
@@ -67,6 +69,19 @@ HEADER = [
 ]
 
 
+def execute(command: list) -> str:
+    """Run a command and return its stdout. A failure raises with its stderr."""
+    result = subprocess.run(command, capture_output=True, text=True)
+    if result.returncode:
+        raise RuntimeError(f"{command[0]} failed: {result.stderr.strip()}")
+    return result.stdout
+
+
+def empty(query: Path) -> bool:
+    """Tell whether a query file has no record. DIAMOND refuses such a file."""
+    return query.exists() and query.stat().st_size == 0
+
+
 def table(stdout: str) -> Iterator[list[str]]:
     for line in stdout.splitlines():
         if line:
@@ -90,19 +105,25 @@ class Diamond(members.Blast):
         )
         return path
 
-    def search(self, query: Path, database: Path) -> Iterator[list[str]]:
-        result = subprocess.run(
+    def search(
+        self,
+        query: Path,
+        database: Path,
+        targets: str = members.REVERSE_TARGETS,
+        dbsize: int | None = None,
+    ) -> Iterator[list[str]]:
+        if empty(query):
+            return
+        stdout = execute(
             [self.program("diamond"), "blastp", "--quiet"]
             + ([] if self.mode == "default" else [f"--{self.mode}"])
             + ["--query", query, "--db", database, "--tmpdir", self.work]
-            + ["--evalue", members.EVALUE, "--max-target-seqs", "50"]
+            + ["--evalue", members.EVALUE, "--max-target-seqs", targets]
+            + (["--dbsize", str(dbsize)] if dbsize else [])
             + ["--threads", self.threads, "--outfmt"]
-            + members.BLAST_FIELDS.split(),
-            check=True,
-            capture_output=True,
-            text=True,
+            + members.BLAST_FIELDS.split()
         )
-        yield from table(result.stdout)
+        yield from table(stdout)
 
 
 class MMseqs(members.Blast):
@@ -124,15 +145,22 @@ class MMseqs(members.Blast):
         )
         return path
 
-    def search(self, query: Path, database: Path) -> Iterator[list[str]]:
+    def search(
+        self,
+        query: Path,
+        database: Path,
+        targets: str = members.REVERSE_TARGETS,
+        dbsize: int | None = None,
+    ) -> Iterator[list[str]]:
+        if empty(query):
+            return
         out = self.work / "hits.m8"
-        subprocess.run(
+        execute(
             [self.program("mmseqs"), "easy-search", "-v", "1"]
             + [query, database, out, self.work / "mmseqs_tmp"]
             + ["-s", self.sensitivity, "-e", members.EVALUE]
-            + ["--max-accept", "50", "--threads", self.threads]
-            + ["--format-output", self.FIELDS],
-            check=True,
+            + ["--max-accept", targets, "--threads", self.threads]
+            + ["--format-output", self.FIELDS]
         )
         yield from table(out.read_text(encoding="utf-8"))
         out.unlink()
@@ -166,9 +194,15 @@ class Timed:
         self.seconds += time.monotonic() - began
         return path
 
-    def search(self, query: Path, database: Path) -> list[list[str]]:
+    def search(
+        self,
+        query: Path,
+        database: Path,
+        targets: str = members.REVERSE_TARGETS,
+        dbsize: int | None = None,
+    ) -> list[list[str]]:
         began = time.monotonic()
-        hits = list(self.inner.search(query, database))
+        hits = list(self.inner.search(query, database, targets, dbsize))
         self.seconds += time.monotonic() - began
         return hits
 
@@ -215,7 +249,7 @@ def run(
     for number, bundle in enumerate(bundles, 1):
         log(f"{spec} bundle {number}/{len(bundles)} {bundle}")
         ref = references[bundle]
-        target = loaded[bundle]
+        target, gene_of = loaded[bundle]
         target_db = timed.database("target", target)
         results = {}
         for category in ref["categories"]:
@@ -224,7 +258,14 @@ def run(
                 continue
             group = {row[0]: row[1] for row in read_tsv(path)}
             rows = members.reciprocal(
-                timed, group, loaded["human"], human_db, target, target_db
+                timed,
+                group,
+                loaded["human"],
+                human_db,
+                target,
+                target_db,
+                gene_of,
+                members.gene_residues(target, gene_of),
             )
             if ref.get("plastid"):
                 rows = members.drop_plastid(timed, rows, ref, target, outgroups)
@@ -266,7 +307,7 @@ def main() -> None:
     log("reading proteomes")
     loaded = {"human": members.proteome(references[manifest["blast"]["human"]])}
     for bundle in bundles:
-        loaded[bundle] = members.proteome(references[bundle])
+        loaded[bundle] = members.keyed(references[bundle])[:2]
     log(f"read {len(loaded)} proteomes")
 
     rows = []

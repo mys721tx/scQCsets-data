@@ -28,7 +28,7 @@ class FakeBlast:
     def fasta(self, name, proteins, ids=None):
         return name
 
-    def search(self, query, database):
+    def search(self, query, database, targets="50", dbsize=None):
         return [hit.split() for hit in self.hits.get((query, database), [])]
 
 
@@ -126,6 +126,23 @@ def test_proteome_ensembl_and_ghost(root):
     assert members.proteome(ghost) == {"KH.C1.1": "MA"}
 
 
+def test_proteins_keep_each_sequence_once(root):
+    write_gz(
+        root / "raw" / "y.fa.gz",
+        ">KY.C1.1.v1.SL1-1\nMA*\n>KY.C1.1.v1.SL2-1\nMA\n"
+        ">KY.C1.1.v2.SL1-1\nMKVLL\n>KY.C1.2.v1.SL1-1\nMA\n",
+    )
+    ghost = {
+        "annotation": {"source": "GHOST"},
+        "files": {"proteins": {"url": "https://h/y.fa.gz"}},
+    }
+    assert members.proteins(ghost) == [
+        ("KY.C1.1", "KY.C1.1.v1.SL1-1", "MA"),
+        ("KY.C1.1", "KY.C1.1.v2.SL1-1", "MKVLL"),
+        ("KY.C1.2", "KY.C1.2.v1.SL1-1", "MA"),
+    ]
+
+
 def test_fasta(root):
     write_gz(root / "raw" / "o.faa.gz", ">WP_1 x\nMK\nV*\n>WP_2\nA\n")
     assert members.fasta({"url": "https://h/o.faa.gz"}) == {"WP_1": "MKV", "WP_2": "A"}
@@ -143,11 +160,32 @@ def test_reciprocal_in_paralog_rule():
         ],
         ("rivals", "H"): ["H1 H2 0 0 0 150", "H1 H3 0 0 0 50"],
     }
-    rows = members.reciprocal(FakeBlast(hits), {"H1": "RPSA"}, {}, "H", {}, "T")
-    assert [(row[0], row[7], row[9]) for row in rows] == [
-        ("T1", "H1", ""),
-        ("T2", "H2", "150"),
+    gene_of = {"T1": "G1", "T2": "G2", "T3": "G3"}
+    rows = members.reciprocal(
+        FakeBlast(hits), {"H1": "RPSA"}, {}, "H", {}, "T", gene_of
+    )
+    assert [(row[0], row[1], row[8], row[10]) for row in rows] == [
+        ("G1", "T1", "H1", ""),
+        ("G2", "T2", "H2", "150"),
     ]
+
+
+def test_reciprocal_keeps_a_gene_by_any_protein():
+    # G1 has a member model T1 and a longer neighbor T2 under one gene ID.
+    hits = {
+        ("members", "T"): ["H1 T1 0 0 0 90", "H1 T2 0 0 0 30", "H1 T3 0 0 0 80"],
+        ("candidates", "H"): [
+            "T1 H1 50 100 1e-20 90",
+            "T2 H9 50 100 1e-20 300",
+            "T2 H1 30 100 1e-5 30",
+            "T3 H1 50 100 1e-20 80",
+        ],
+    }
+    gene_of = {"T1": "G1", "T2": "G1", "T3": "G1"}
+    rows = members.reciprocal(
+        FakeBlast(hits), {"H1": "RPSA"}, {}, "H", {}, "T", gene_of
+    )
+    assert [(row[0], row[1], row[7]) for row in rows] == [("G1", "T1", "90")]
 
 
 def test_drop_plastid(monkeypatch):
@@ -155,7 +193,7 @@ def test_drop_plastid(monkeypatch):
         members, "organelle_genes", lambda ref: {"P1": "Pt", "M1": "Mt"}
     )
     rows = [
-        (gene, "H", "n", "", "", "", "", "H", bits, "")
+        (gene, gene, "H", "n", "", "", "", "", "H", bits, "")
         for gene, bits in [("N1", "50"), ("N2", "50"), ("P1", "90"), ("M1", "10")]
     ]
     hits = {
@@ -164,7 +202,26 @@ def test_drop_plastid(monkeypatch):
     }
     ref = {"mito": "Mt", "plastid": "Pt"}
     kept = members.drop_plastid(FakeBlast(hits), rows, ref, {}, ["cyano", "alpha"])
-    assert [(row[0], row[10], row[11]) for row in kept] == [
+    assert [(row[0], row[11], row[12]) for row in kept] == [
         ("N2", "40", "45"),
         ("M1", "99", ""),
     ]
+
+
+def test_gene_residues_count_the_longest_protein_once():
+    target = {"p0": "MA", "p1": "MKVLL", "p2": "MAAA"}
+    gene_of = {"p0": "G1", "p1": "G1", "p2": "G2"}
+    assert members.gene_residues(target, gene_of) == 9
+
+
+def test_reciprocal_sizes_the_first_search_only():
+    sizes = []
+
+    class Sized(FakeBlast):
+        def search(self, query, database, targets="50", dbsize=None):
+            sizes.append((query, dbsize))
+            return super().search(query, database)
+
+    hits = {("members", "T"): ["H1 T1 0 0 0 90"]}
+    members.reciprocal(Sized(hits), {"H1": "RPSA"}, {}, "H", {}, "T", {}, 9)
+    assert sizes == [("members", 9), ("candidates", None)]
