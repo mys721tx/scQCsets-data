@@ -15,7 +15,7 @@ The exit status is 1 when any download fails its check.
 
 examples:
   uv run scripts/download.py
-  uv run scripts/download.py GCF_000001405.40__RefSeq-RS_2026_11
+  uv run scripts/download.py GCA_000001405.29/RefSeq-RS_2026_11
 """
 
 import datetime

@@ -30,7 +30,7 @@ the source does not give stay empty.
 
 examples:
   uv run scripts/build.py
-  uv run scripts/build.py GCF_000001405.40__RefSeq-RS_2026_11
+  uv run scripts/build.py GCA_000001405.29/RefSeq-RS_2026_11
   uv run scripts/build.py --out /tmp/bundles
 """
 

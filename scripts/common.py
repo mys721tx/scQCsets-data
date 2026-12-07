@@ -76,15 +76,18 @@ def yaml() -> YAML:
 class References(MutableMapping):
     """The files of references/. Each is read when its bundle is first used.
 
-    Each file holds one reference. Its name is the bundle ID. Listing the
-    bundles reads no file. A script that needs a few bundles then reads
+    Each file holds one reference. Its path below references/ is the bundle
+    ID. GCA_000001405.29/RefSeq-RS_2026_11.yaml is one. Listing the bundles
+    reads no file. A script that needs a few bundles then reads
     only those. The size of references/ costs it nothing.
     """
 
     def __init__(self, directory: Path) -> None:
         self.directory = directory
-        names = sorted(path.name for path in directory.glob("*.yaml"))
-        self.bundles = dict.fromkeys(name.removesuffix(".yaml") for name in names)
+        paths = sorted(directory.glob("*/*.yaml"))
+        self.bundles = dict.fromkeys(
+            path.relative_to(directory).with_suffix("").as_posix() for path in paths
+        )
         self.loaded: dict[str, dict] = {}
 
     def __getitem__(self, bundle: str) -> dict:
@@ -140,11 +143,12 @@ def save_manifest(
             handler.dump(manifest, MANIFEST)
         finally:
             manifest["references"] = references
-    REFERENCES.mkdir(exist_ok=True)
     if bundles is None:
         bundles = getattr(references, "loaded", references)
     for bundle in bundles:
-        handler.dump(references[bundle], REFERENCES / f"{bundle}.yaml")
+        path = REFERENCES / f"{bundle}.yaml"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        handler.dump(references[bundle], path)
 
 
 def local_path(entry: dict) -> Path:

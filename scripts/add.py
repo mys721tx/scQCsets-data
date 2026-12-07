@@ -10,8 +10,14 @@ of the same taxon with the same GenBank accession number. Ensembl and
 Ensembl Genomes both count. The Ensembl CHECKSUMS files give the BSD
 sums.
 
+A bundle ID is ASSEMBLY/SOURCE-RELEASE. ASSEMBLY is the GenBank
+accession of the assembly. The RefSeq and Ensembl annotations of one
+assembly sit in one folder. A RefSeq assembly without a GenBank pair
+keeps its own accession. GCA_000001405.29/RefSeq-RS_2026_11 is an
+example.
+
 A mitochondrial genome gets a bundle of its own with only a mito list.
-Its bundle ID is ACCESSION__RefSeq-mito. NCBI E-utilities give its
+Its bundle ID is ACCESSION/RefSeq. NCBI E-utilities give its
 organism and its annotation as GFF3. The genes keep the GeneIDs of the
 record. An assembly may use another mitochondrial sequence. Its own mito
 list is kept apart.
@@ -337,7 +343,7 @@ def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
     members = member_source(taxid, manifest)
     labels = manifest.get("release_labels") or {}
     label = release or release_label(report["annotation_info"], labels)
-    bundle = f"{accession}__RefSeq-{label}"
+    bundle = refseq_bundle(report, label)
     files = CommentedMap(annotation=file("_genomic.gff.gz"))
     files["assembly_report"] = report_file
     # BLAST searches the proteins of its own targets and of the human reference.
@@ -360,9 +366,14 @@ def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
     return bundle, ref, taxa
 
 
+def refseq_bundle(report: dict, label: str) -> str:
+    """Return the bundle ID of the RefSeq annotation of a dataset report."""
+    return f"{report.get('paired_accession') or report['accession']}/RefSeq-{label}"
+
+
 def mito_bundle(accession: str) -> str:
     """Return the bundle ID of a RefSeq mitochondrial genome."""
-    return f"{accession}__RefSeq-mito"
+    return f"{accession}/RefSeq"
 
 
 def summaries(ids: list[str]) -> list[dict]:
@@ -490,9 +501,11 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
     files["assembly_report"] = genbank_report(accession)
     names = [report["accession"], genome.get("assembly_ucsc")]
     names += [alias for alias in refseq["assembly"]["aliases"] if alias != accession]
+    home = genbank
     if accession != genbank and not same_sequences(
         files["assembly_report"]["url"], genbank_report(genbank)["url"]
     ):
+        home = accession
         notes.append(
             f"Ensembl annotates {accession}. The RefSeq assembly pairs with "
             f"{genbank}. The two hold different sequences. The entries share no "
@@ -520,7 +533,7 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
     )
     aliases = list(dict.fromkeys(ref["assembly"]["aliases"]))
     ref["assembly"]["aliases"] = flow(aliases)
-    return f"{accession}__{source}-{release}", ref
+    return f"{home}/{source}-{release}", ref
 
 
 def share_aliases(refseq: CommentedMap, ensembl: CommentedMap) -> None:
@@ -588,7 +601,7 @@ def main() -> None:
         elif path.exists() and not args.force:
             print(f"kept     {path}")
         else:
-            path.parent.mkdir(exist_ok=True)
+            path.parent.mkdir(parents=True, exist_ok=True)
             handler.dump(ref, path)
             print(f"wrote    {path}")
 

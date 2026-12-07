@@ -48,13 +48,13 @@ def test_missing(monkeypatch):
         "track": [7955],
         "release_labels": {"Annotation submitted by TAIR and Araport": "Araport11"},
         "references": {
-            "GCF_1.1__RefSeq-RS_2026_08": {},
-            "GCA_1.1__Ensembl-116": {},
-            "GCF_2.1__RefSeq-Araport11": {},
-            "NC_5.1__RefSeq-mito": {},
+            "GCA_1.1/RefSeq-RS_2026_08": {},
+            "GCA_1.1/Ensembl-116": {},
+            "GCF_2.1/RefSeq-Araport11": {},
+            "NC_5.1/RefSeq": {},
         },
     }
     assert discover.missing(manifest) == [
-        ("GCF_1.1", ["GCA_1.1__Ensembl-117"]),
-        ("NC_6.1", ["NC_6.1__RefSeq-mito"]),
+        ("GCF_1.1", ["GCA_1.1/Ensembl-117"]),
+        ("NC_6.1", ["NC_6.1/RefSeq"]),
     ]

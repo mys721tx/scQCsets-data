@@ -293,8 +293,8 @@ def test_build_mito_record(root):
             }
         },
     }
-    build.build("NC_5.1__RefSeq-mito", manifest({"NC_5.1__RefSeq-mito": ref}), root)
-    assert lines(root / "NC_5.1__RefSeq-mito/mito.tsv")[1:] == [
+    build.build("NC_5.1/RefSeq", manifest({"NC_5.1/RefSeq": ref}), root)
+    assert lines(root / "NC_5.1/RefSeq/mito.tsv")[1:] == [
         "11\tND1\tprotein_coding",
         "12\ttrnF\ttRNA",
     ]

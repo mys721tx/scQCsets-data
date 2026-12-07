@@ -65,7 +65,7 @@ def pending(target: str, manifest: dict) -> dict[str, list[str]]:
     for report in reports:
         label = discover.add.release_label(report["annotation_info"], labels)
         bundles = [
-            f"{report['accession']}__RefSeq-{label}",
+            discover.add.refseq_bundle(report, label),
             discover.ensembl_bundle(report),
         ]
         unfinished = [

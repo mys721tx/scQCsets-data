@@ -41,13 +41,14 @@ def test_manifest_round_trip_keeps_layout(root):
         'retrieved: "2026-11-29"\n'
     )
     (root / "references.yaml").write_text(shared)
-    (root / "references").mkdir()
-    (root / "references" / "GCF_1.1__RefSeq-1.yaml").write_text(reference)
+    path = root / "references" / "GCA_1.1" / "RefSeq-1.yaml"
+    path.parent.mkdir(parents=True)
+    path.write_text(reference)
     manifest = common.load_manifest()
-    assert list(manifest["references"]) == ["GCF_1.1__RefSeq-1"]
+    assert list(manifest["references"]) == ["GCA_1.1/RefSeq-1"]
     common.save_manifest(manifest)
     assert (root / "references.yaml").read_text() == shared
-    assert (root / "references" / "GCF_1.1__RefSeq-1.yaml").read_text() == reference
+    assert path.read_text() == reference
     assert "references" in manifest
 
 
@@ -59,39 +60,41 @@ def test_parser_splits_docstring():
 
 def test_save_manifest_writes_only_given_files(root):
     (root / "references.yaml").write_text("resources: {}\n")
-    (root / "references").mkdir()
-    for bundle in ("A", "B"):
-        (root / "references" / f"{bundle}.yaml").write_text("files: {}\n")
+    (root / "references" / "G").mkdir(parents=True)
+    for name in ("A", "B"):
+        (root / "references" / "G" / f"{name}.yaml").write_text("files: {}\n")
     manifest = common.load_manifest()
     manifest["resources"]["r"] = "new"
-    manifest["references"]["A"]["note"] = "a"
-    manifest["references"]["B"]["note"] = "b"
-    common.save_manifest(manifest, ["A"], top=False)
+    manifest["references"]["G/A"]["note"] = "a"
+    manifest["references"]["G/B"]["note"] = "b"
+    common.save_manifest(manifest, ["G/A"], top=False)
     assert (root / "references.yaml").read_text() == "resources: {}\n"
-    assert "note: a" in (root / "references" / "A.yaml").read_text()
-    assert "note" not in (root / "references" / "B.yaml").read_text()
+    assert "note: a" in (root / "references" / "G" / "A.yaml").read_text()
+    assert "note" not in (root / "references" / "G" / "B.yaml").read_text()
     common.save_manifest(manifest, [])
     assert "r: new" in (root / "references.yaml").read_text()
 
 
 def test_references_read_on_use(root):
     (root / "references.yaml").write_text("resources: {}\n")
-    (root / "references").mkdir()
-    (root / "references" / "B.yaml").write_text("taxid: 2\n")
-    (root / "references" / "A.yaml").write_text("taxid: 1\n")
-    (root / "references" / "Broken.yaml").write_text("not: [valid")
+    folder = root / "references" / "G"
+    folder.mkdir(parents=True)
+    (folder / "B.yaml").write_text("taxid: 2\n")
+    (folder / "A.yaml").write_text("taxid: 1\n")
+    (folder / "Broken.yaml").write_text("not: [valid")
     references = common.load_manifest()["references"]
-    assert list(references) == ["A", "B", "Broken"]
-    assert len(references) == 3 and "A" in references and "Z" not in references
+    assert list(references) == ["G/A", "G/B", "G/Broken"]
+    assert len(references) == 3 and "G/A" in references and "G/Z" not in references
     assert references.loaded == {}
-    assert references["B"]["taxid"] == 2
-    assert list(references.loaded) == ["B"]
+    assert references["G/B"]["taxid"] == 2
+    assert list(references.loaded) == ["G/B"]
     with pytest.raises(KeyError):
-        references["Z"]
-    references["C"] = {"taxid": 3}
-    del references["Broken"]
-    assert list(references) == ["A", "B", "C"]
+        references["G/Z"]
+    # A new bundle of a new assembly gets a new folder.
+    references["H/C"] = {"taxid": 3}
+    del references["G/Broken"]
+    assert list(references) == ["G/A", "G/B", "H/C"]
     manifest = {"references": references}
     common.save_manifest(manifest, top=False)
-    assert (root / "references" / "C.yaml").read_text() == "taxid: 3\n"
-    assert "A" not in references.loaded
+    assert (root / "references" / "H" / "C.yaml").read_text() == "taxid: 3\n"
+    assert "G/A" not in references.loaded

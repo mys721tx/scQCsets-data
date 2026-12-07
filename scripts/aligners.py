@@ -28,7 +28,7 @@ environment:
   THREADS      The number of threads of each aligner. The default is 4.
 
 examples:
-  uv run scripts/aligners.py GCF_000002945.2__RefSeq-RS_2026_11
+  uv run scripts/aligners.py GCA_000002945.3/RefSeq-RS_2026_11
   THREADS=64 uv run scripts/aligners.py --out aligners.tsv \\
       --aligners blast diamond:very-sensitive mmseqs:7.5 BUNDLE...
 """

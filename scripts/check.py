@@ -103,20 +103,21 @@ def list_flags(category: str, rows: list[list[str]], human: int | None) -> list[
 
 
 def twin(bundle: str, ref: dict, references: dict) -> str | None:
-    """Return the RefSeq bundle of an Ensembl bundle's assembly."""
+    """Return the RefSeq bundle of an Ensembl bundle's assembly.
+
+    The annotations of one assembly share the folder of a bundle ID. Only
+    the bundles of that folder are read.
+    """
     if ref["annotation"]["source"] == "RefSeq":
         return None
-    accessions = set(ref["assembly"].get("aliases") or [])
+    folder = bundle.split("/")[0]
     for other in references:
-        # A bundle ID starts with its assembly accession. Only those of the
-        # aliases are read.
-        if other.split("__")[0] not in accessions:
+        if other == bundle or other.split("/")[0] != folder:
             continue
         candidate = references[other]
         if candidate["annotation"]["source"] != "RefSeq":
             continue
-        same = candidate["assembly"]["accession"] in accessions
-        if same and candidate["taxid"] == ref["taxid"]:
+        if candidate["taxid"] == ref["taxid"]:
             return other
     return None
 
