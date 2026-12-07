@@ -1,0 +1,31 @@
+organism: Bipolaris zeicola 26-R-13
+taxid: 930089
+assembly:
+  accession: GCF_000523435.1
+  name: Cochliobolus carbonum v1.0
+  aliases: [GCA_000523435.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JGI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/523/435/GCF_000523435.1_Cochliobolus_carbonum_v1.0/GCF_000523435.1_Cochliobolus_carbonum_v1.0_genomic.gff.gz
+    md5: 17d36dfd0f0ea49080e09b85d4de908a
+    sha256: 496fc27e12f238cdbc0276bc69514766d81a1002ca70f3c60fcd193de6503d05
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/523/435/GCF_000523435.1_Cochliobolus_carbonum_v1.0/GCF_000523435.1_Cochliobolus_carbonum_v1.0_assembly_report.txt
+    md5: 47572cab03d990c8fbc6fcd75369d7dd
+    sha256: c8b179347f3e10ac80b41f03d6c91880c37952b3c11c531019ad03ad62e0717b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/523/435/GCF_000523435.1_Cochliobolus_carbonum_v1.0/GCF_000523435.1_Cochliobolus_carbonum_v1.0_protein.faa.gz
+    md5: 73715ee2e6b95fb42fbee4a1d2035db2
+    sha256: 524422a507b523735a1e7d2655da503f6fc54c6b0ef86c64df577dd07216b6d8
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Gregarina niphandrodes
+taxid: 110365
+assembly:
+  accession: GCF_000223845.1
+  name: GNI3
+  aliases: [GCA_000223845.4]
+annotation:
+  source: RefSeq
+  release: "2015-01-21"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/223/845/GCF_000223845.1_GNI3/GCF_000223845.1_GNI3_genomic.gff.gz
+    md5: 366cb10c2d474aa9e952c294e348165c
+    sha256: fc5adc2379925662729173f98cd02be2e65dd343f72b627b40548b69255a40e9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/223/845/GCF_000223845.1_GNI3/GCF_000223845.1_GNI3_assembly_report.txt
+    md5: 9c5cfd20a73a63984e5652fbfe38fb49
+    sha256: 1cd4be9bd015adcfda3c2808b4de083ea69a5a97b1f9416d6b8b4ef8a2273ab0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/223/845/GCF_000223845.1_GNI3/GCF_000223845.1_GNI3_protein.faa.gz
+    md5: 59980322499a0925e5cf53bcbe886031
+    sha256: 1f9ef72930ef695e71c145ff8de64d75b8fc9dfe229121a45b8a56572c15b6a2
+    retrieved: "2026-12-07"

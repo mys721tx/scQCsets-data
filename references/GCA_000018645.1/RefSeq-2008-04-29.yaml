@@ -1,0 +1,30 @@
+organism: Hemiselmis andersenii
+taxid: 464988
+assembly:
+  accession: GCF_000018645.1
+  name: ASM1864v1
+  aliases: [GCA_000018645.1]
+annotation:
+  source: RefSeq
+  release: "2008-04-29"
+mito: NC_010637.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/018/645/GCF_000018645.1_ASM1864v1/GCF_000018645.1_ASM1864v1_genomic.gff.gz
+    md5: 2b9f1641953a53fee399521eadbaff09
+    sha256: f88f9b640249f9d392dbc25d734de6b6846106f9e2f4af51f95f93393346a48b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/018/645/GCF_000018645.1_ASM1864v1/GCF_000018645.1_ASM1864v1_assembly_report.txt
+    md5: e63df137029818a3be0826eedbaefeab
+    sha256: a40f780b248e93bcb70b3941771866390a627e562fd2d2c0e878be59fd8a5250
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/018/645/GCF_000018645.1_ASM1864v1/GCF_000018645.1_ASM1864v1_protein.faa.gz
+    md5: dea6acfb153d296cf618561bc62d977b
+    sha256: 840c38c1ff34b3cad9565655e3dac55ca6f25fa865f51e825d8899d3a32ada69
+    retrieved: "2026-12-07"

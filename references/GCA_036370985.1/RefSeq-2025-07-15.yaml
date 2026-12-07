@@ -1,0 +1,31 @@
+organism: Arxiozyma heterogenica
+taxid: 278026
+assembly:
+  accession: GCF_036370985.1
+  name: Kaz3
+  aliases: [GCA_036370985.1]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Weizmann Institute of Science. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/370/985/GCF_036370985.1_Kaz3/GCF_036370985.1_Kaz3_genomic.gff.gz
+    md5: 45db7283c60e6cab4cfa0735781f4a66
+    sha256: 7fe0e77c8756d447ecb8dcac21b26c99632a00641ad940468bdc545dbe138085
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/370/985/GCF_036370985.1_Kaz3/GCF_036370985.1_Kaz3_assembly_report.txt
+    md5: 16442d7fb50eb9507a7aecdf702d2048
+    sha256: e9225baaaf4d0a7f668f64be5c29677024ad3d25cab37a9148e5c7d3bd2c3df0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/370/985/GCF_036370985.1_Kaz3/GCF_036370985.1_Kaz3_protein.faa.gz
+    md5: d0b06a9906fcbfc788e86fc45a0ae614
+    sha256: a7a018b8e3903fa1295cd8c2aa56305b3da9e9a7c8dd9624c7751428cd40bdf2
+    retrieved: "2026-12-07"

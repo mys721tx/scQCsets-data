@@ -1,0 +1,31 @@
+organism: Trypanosoma brucei brucei TREU927
+taxid: 185431
+assembly:
+  accession: GCF_000002445.2
+  name: ASM244v1
+  aliases: [GCA_000002445.1]
+annotation:
+  source: RefSeq
+  release: "2018-04-13"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Trypanosoma brucei consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/445/GCF_000002445.2_ASM244v1/GCF_000002445.2_ASM244v1_genomic.gff.gz
+    md5: 804983e9d4b3aa6a328b8cb2297fa532
+    sha256: ca504e60da79e49e131266d52fa6432ee92c29038b5ff5069d66e01a55284813
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/445/GCF_000002445.2_ASM244v1/GCF_000002445.2_ASM244v1_assembly_report.txt
+    md5: b7df04b569e60f0f5c599048b1290cd5
+    sha256: a6a5ec9ad2d7a59277c1d5b03af2ea378462424ee9de4d960e9c79d799cb0119
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/445/GCF_000002445.2_ASM244v1/GCF_000002445.2_ASM244v1_protein.faa.gz
+    md5: 08e53f725ca3869bf20e467e93281cde
+    sha256: 260b861157cddbef17a69238dbd8c20d1abcbda6bf3955a3301f59bb9aedf28a
+    retrieved: "2026-12-06"

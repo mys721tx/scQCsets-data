@@ -1,0 +1,31 @@
+organism: Aspergillus undulatus
+taxid: 1810928
+assembly:
+  accession: GCF_047715775.1
+  name: Aspund1_1
+  aliases: [GCA_047715775.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/775/GCF_047715775.1_Aspund1_1/GCF_047715775.1_Aspund1_1_genomic.gff.gz
+    md5: 556746f4bc568a34c1e6834d1f68e3cd
+    sha256: 24f7c134cfe71cf32f5e0085b3b7fa86273f124e7ff0a13de6a4579f04ecaf3c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/775/GCF_047715775.1_Aspund1_1/GCF_047715775.1_Aspund1_1_assembly_report.txt
+    md5: b70980e6f5ec027542d8ff9c92407b09
+    sha256: b21ed89fe8b3911a65ec0b0c57c8b5416ef8819e4cc27d4469a1014f9fb7a555
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/775/GCF_047715775.1_Aspund1_1/GCF_047715775.1_Aspund1_1_protein.faa.gz
+    md5: e0c629d1c0cfdcf402943d0cf93e21c0
+    sha256: a6f6eadc14f6eced9dc58318193aca507e0f2078f4c9124483e07b4d813be4cd
+    retrieved: "2026-12-07"

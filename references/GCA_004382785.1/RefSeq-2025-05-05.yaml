@@ -1,0 +1,31 @@
+organism: Trichoderma ghanense
+taxid: 65468
+assembly:
+  accession: GCF_004382785.1
+  name: ASM438278v1
+  aliases: [GCA_004382785.1]
+annotation:
+  source: RefSeq
+  release: "2025-05-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Embrapa Agroenergia. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/382/785/GCF_004382785.1_ASM438278v1/GCF_004382785.1_ASM438278v1_genomic.gff.gz
+    md5: 2f02c87e0c5b80db69adfe08186da3f1
+    sha256: 92689ca8e2230464f475a28d716d74b5a0acd0fa23394304c1589101081f005f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/382/785/GCF_004382785.1_ASM438278v1/GCF_004382785.1_ASM438278v1_assembly_report.txt
+    md5: 9956d820f27c5090dc84c02953949f01
+    sha256: a3a2633e616caa0272dcc0842b433128014f7a873d04e39fde39473bdf73ed5e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/382/785/GCF_004382785.1_ASM438278v1/GCF_004382785.1_ASM438278v1_protein.faa.gz
+    md5: e3afcbc44d0688197b8cf5824ca50e73
+    sha256: 7f5a9d0b629067d250382fb65d691682639154b616393679ab97377eb59c0d2a
+    retrieved: "2026-12-07"

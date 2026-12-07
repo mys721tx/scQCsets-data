@@ -1,0 +1,31 @@
+organism: Fonsecaea monophora
+taxid: 254056
+assembly:
+  accession: GCF_001642475.1
+  name: ASM164247v1
+  aliases: [GCA_001642475.1]
+annotation:
+  source: RefSeq
+  release: "2017-10-03"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Federal University of Parana. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/475/GCF_001642475.1_ASM164247v1/GCF_001642475.1_ASM164247v1_genomic.gff.gz
+    md5: 8f8edcb782ba0bd88eda179fc6f1da1a
+    sha256: 512ffc3abc7f867ca4cf3418ad2cf48b8ab95f179a46119633df1703a4ce39c2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/475/GCF_001642475.1_ASM164247v1/GCF_001642475.1_ASM164247v1_assembly_report.txt
+    md5: 443883ded499c33c67b6dae787c12f11
+    sha256: 58e7a7b77135d0dc16cae9f1d09dc7164a3ca897a0619b8b77e1d3b7af8d4be5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/475/GCF_001642475.1_ASM164247v1/GCF_001642475.1_ASM164247v1_protein.faa.gz
+    md5: 3b8c841c67e1cb921b06615156050127
+    sha256: 51c3d96b41ca8ba023861e37638d0d9330b950b7d83c80df9ea923eefb539104
+    retrieved: "2026-12-07"

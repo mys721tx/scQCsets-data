@@ -1,0 +1,31 @@
+organism: Paracoccidioides brasiliensis
+taxid: 121759
+assembly:
+  accession: GCF_000150735.1
+  name: Paracocci_br_Pb18_V2
+  aliases: [GCA_000150735.2]
+annotation:
+  source: RefSeq
+  release: "2022-04-18"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/735/GCF_000150735.1_Paracocci_br_Pb18_V2/GCF_000150735.1_Paracocci_br_Pb18_V2_genomic.gff.gz
+    md5: 8a78716d915f5dfee586747ffb793388
+    sha256: a7553bb18f12f6e6010b7ce59d0a8dc1b4b7b7e55f1baed104bca43e765244f5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/735/GCF_000150735.1_Paracocci_br_Pb18_V2/GCF_000150735.1_Paracocci_br_Pb18_V2_assembly_report.txt
+    md5: 2b6f5d6c094dabaf4cb5503d12a4104d
+    sha256: 6220b87cefa33d063cd78f3e6891f16c6b6d65c68209c7c7300fee9837a4aa95
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/735/GCF_000150735.1_Paracocci_br_Pb18_V2/GCF_000150735.1_Paracocci_br_Pb18_V2_protein.faa.gz
+    md5: 6c733755c5dc60cbb559f6d286ab934a
+    sha256: f0607de347d4ad2f14fc1930b853605390b3deae4a4adc79c3f2ff730adfec51
+    retrieved: "2026-12-07"

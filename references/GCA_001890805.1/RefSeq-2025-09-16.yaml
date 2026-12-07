@@ -1,0 +1,31 @@
+organism: Aspergillus glaucus CBS 516.65
+taxid: 1160497
+assembly:
+  accession: GCF_001890805.1
+  name: Aspgl1
+  aliases: [GCA_001890805.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/805/GCF_001890805.1_Aspgl1/GCF_001890805.1_Aspgl1_genomic.gff.gz
+    md5: f16644b8cedd5f0eb9a9c4c8f1a8fb74
+    sha256: cb7f949d5d872c9a14b54eb5ad2a7137fd78307322834b1c97df840307bb318d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/805/GCF_001890805.1_Aspgl1/GCF_001890805.1_Aspgl1_assembly_report.txt
+    md5: df344563ca55f19b331725ee3ba1d61c
+    sha256: 561f24774e3992cba7a08e533fad9df82e6a22599c7366414ff2b39acc8698d5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/805/GCF_001890805.1_Aspgl1/GCF_001890805.1_Aspgl1_protein.faa.gz
+    md5: 24b0241ec72caea9ff4f9cab9531e85a
+    sha256: 4e9d42722267cc21e567e0ad87353c0ccbd643a49639b3d8034df58166ddbc9c
+    retrieved: "2026-12-06"

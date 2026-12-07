@@ -1,0 +1,31 @@
+organism: Lachnellula hyalina
+taxid: 1316788
+assembly:
+  accession: GCF_007821495.1
+  name: CFIA_Lhya_EG2017
+  aliases: [GCA_007821495.1]
+annotation:
+  source: RefSeq
+  release: "2019-10-09"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Canadian Food Inspection Agency (CFIA). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/821/495/GCF_007821495.1_CFIA_Lhya_EG2017/GCF_007821495.1_CFIA_Lhya_EG2017_genomic.gff.gz
+    md5: a4fb06c02b7a105036c40f357afe1d1c
+    sha256: 44064a882166afa3ffb6a1c0342474c4cf4c759b487014312a994ed7dd3bd19d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/821/495/GCF_007821495.1_CFIA_Lhya_EG2017/GCF_007821495.1_CFIA_Lhya_EG2017_assembly_report.txt
+    md5: 93c669fe79b5b78f944fa74800cbe3fb
+    sha256: 44e4925d8a5ac79711322ec4af02da498d34b9094b5f11a9aaafbabf908bf678
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/821/495/GCF_007821495.1_CFIA_Lhya_EG2017/GCF_007821495.1_CFIA_Lhya_EG2017_protein.faa.gz
+    md5: a61599ecce50d30a90872188a3c82bcd
+    sha256: 197bc596df74f65edabb6696fa08c10ac22b028217ec1cf50134bb5413aaeb18
+    retrieved: "2026-12-07"

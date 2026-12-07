@@ -1,0 +1,30 @@
+organism: Apiospora kogelbergensis
+taxid: 1337665
+assembly:
+  accession: GCF_038363985.1
+  name: ASM3836398v1
+  aliases: [GCA_038363985.1]
+annotation:
+  source: RefSeq
+  release: "2024-07-31"
+mito: NW_027117421.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Aalborg university. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/363/985/GCF_038363985.1_ASM3836398v1/GCF_038363985.1_ASM3836398v1_genomic.gff.gz
+    md5: 74d768df829bb296ebb9246c47397e55
+    sha256: 22aad146a3d49e2ce6d391ff65829f85f437bdcc84ae51c4baf3e3d1f0ce8c61
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/363/985/GCF_038363985.1_ASM3836398v1/GCF_038363985.1_ASM3836398v1_assembly_report.txt
+    md5: c639b6aa4406dbc2328a917cccf0a0e6
+    sha256: 7bc98e7a23deb793b84146eaf5bfe6551aa2b2cb6b67f866f6122b922d6c0ef3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/363/985/GCF_038363985.1_ASM3836398v1/GCF_038363985.1_ASM3836398v1_protein.faa.gz
+    md5: f1b600d7fa1baf1c7e9db078ecc60b6d
+    sha256: 076a029c01d45fe2d50804dee7e97629750f42fa81855f4228a98dc6240e1538
+    retrieved: "2026-12-07"

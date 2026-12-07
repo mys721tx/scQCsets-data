@@ -1,0 +1,31 @@
+organism: Exophiala viscosa
+taxid: 2486360
+assembly:
+  accession: GCF_022695815.1
+  name: EurotioJF033F_1
+  aliases: [GCA_022695815.1]
+annotation:
+  source: RefSeq
+  release: "2024-02-06"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/695/815/GCF_022695815.1_EurotioJF033F_1/GCF_022695815.1_EurotioJF033F_1_genomic.gff.gz
+    md5: 55f94a4828cd98b33b18719bd909f27f
+    sha256: ed59c2edecf8ba1f36508c0e7f95b855d4be6326d1c6b4b77100223398c843be
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/695/815/GCF_022695815.1_EurotioJF033F_1/GCF_022695815.1_EurotioJF033F_1_assembly_report.txt
+    md5: 85e0767a8b30c76858a1fa12c7235580
+    sha256: feb956572a683b5e39273192ba1974c84323bba8f83ee61e3e574b819957c2ed
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/695/815/GCF_022695815.1_EurotioJF033F_1/GCF_022695815.1_EurotioJF033F_1_protein.faa.gz
+    md5: 04f90e5839b223a07e98bff61f4b03b2
+    sha256: 7c2eaf32627fb1c5fb32c7e95a1f20ec7e759a103846e738834dc5c357fbe4c0
+    retrieved: "2026-12-07"

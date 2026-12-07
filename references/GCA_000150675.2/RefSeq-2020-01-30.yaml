@@ -1,0 +1,30 @@
+organism: Verticillium dahliae VdLs.17
+taxid: 498257
+assembly:
+  accession: GCF_000150675.1
+  name: ASM15067v2
+  aliases: [GCA_000150675.2]
+annotation:
+  source: RefSeq
+  release: "2020-01-30"
+mito: NW_009276970.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/675/GCF_000150675.1_ASM15067v2/GCF_000150675.1_ASM15067v2_genomic.gff.gz
+    md5: b758c209f73199efe9ea5f9fcd9f1958
+    sha256: 48c6b54fc080d939a0dbd7b9e6dba0412b41edfcc1a097a2e0a2623565ac6dad
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/675/GCF_000150675.1_ASM15067v2/GCF_000150675.1_ASM15067v2_assembly_report.txt
+    md5: 1de4b144baa1fa7061e78a0ddfdfd115
+    sha256: 74dfab463a4f183054a824f7057fed60a1358b3881bf6a1467e02f3cd94d6250
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/675/GCF_000150675.1_ASM15067v2/GCF_000150675.1_ASM15067v2_protein.faa.gz
+    md5: 006528dd2a2ca77ec86eecb41b37844c
+    sha256: 5efca91ed87400fbf8d664d34a69ae277c6473c51950a303e340443860b14d0a
+    retrieved: "2026-12-06"

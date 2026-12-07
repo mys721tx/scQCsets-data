@@ -1,0 +1,31 @@
+organism: Cryptococcus bacillisporus CA1280
+taxid: 1296109
+assembly:
+  accession: GCF_000836335.1
+  name: ASM83633v2
+  aliases: [GCA_000836335.2]
+annotation:
+  source: RefSeq
+  release: "2024-07-31"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/335/GCF_000836335.1_ASM83633v2/GCF_000836335.1_ASM83633v2_genomic.gff.gz
+    md5: d8aab6307a5ad990559c9461387fee35
+    sha256: d335d850ae43617763f8d172b9c9799bce5f7c1516a33dbff293ddcd2721385a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/335/GCF_000836335.1_ASM83633v2/GCF_000836335.1_ASM83633v2_assembly_report.txt
+    md5: 5d7b678657c1e35bcbb4b263148f9697
+    sha256: 1bb9fc777a86179f8a8ae2dc05d279bbbbec325304960a6f40e590db709ac067
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/335/GCF_000836335.1_ASM83633v2/GCF_000836335.1_ASM83633v2_protein.faa.gz
+    md5: 1aed510237566909edff0b7607421ea6
+    sha256: b38a103e66483e33c44ac5001ac2462ee23d325fe954a35f69a6f05082be2d77
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Plasmodium gaboni
+taxid: 647221
+assembly:
+  accession: GCF_001602025.1
+  name: ASM160202v1
+  aliases: [GCA_001602025.1]
+annotation:
+  source: RefSeq
+  release: "2016-10-21"
+mito: null
+plastid: NW_017385168.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/602/025/GCF_001602025.1_ASM160202v1/GCF_001602025.1_ASM160202v1_genomic.gff.gz
+    md5: 917d9972794fc67518cbf7bcdea0ccb1
+    sha256: f4dff4f29ae875d1f2f4304c0d26eca4796fb63cb06dae8a366850008f0c81b5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/602/025/GCF_001602025.1_ASM160202v1/GCF_001602025.1_ASM160202v1_assembly_report.txt
+    md5: f2044077aeb81baaead4e1def9283256
+    sha256: 49dc27efd253cafd641dec89a36ba6d1f4354e94116d8f1bc08fb221b76f019f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/602/025/GCF_001602025.1_ASM160202v1/GCF_001602025.1_ASM160202v1_protein.faa.gz
+    md5: 8a90c310dd4fe999698beb13cecd1dd5
+    sha256: 49937ffc9d9f77d1f4a11aebeb9c7594d5bc9eac94fe6f4c10a7758dc6b1ee08
+    retrieved: "2026-12-07"

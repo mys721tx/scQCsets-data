@@ -1,0 +1,30 @@
+organism: Coccidioides immitis RS
+taxid: 246410
+assembly:
+  accession: GCF_000149335.2
+  name: ASM14933v2
+  aliases: [GCA_000149335.2]
+annotation:
+  source: RefSeq
+  release: "2022-05-02"
+mito: NW_004504306.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/335/GCF_000149335.2_ASM14933v2/GCF_000149335.2_ASM14933v2_genomic.gff.gz
+    md5: 56e74662999e428112485b980642bb6f
+    sha256: 7a4d351dd0049da26d19222974415ab8bde34a132a164bea18b11961db986d2e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/335/GCF_000149335.2_ASM14933v2/GCF_000149335.2_ASM14933v2_assembly_report.txt
+    md5: bf8ee9d7d24d0bc4cab4743d8d8051f5
+    sha256: 7ec13305b6f7a2641a41e147acc7ca0b50035fbcdb4aca2b5a9191f5a031778f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/335/GCF_000149335.2_ASM14933v2/GCF_000149335.2_ASM14933v2_protein.faa.gz
+    md5: 94a97f49345896d9e2cdbc3cd1f22ebb
+    sha256: 927d60dfccc64646ab79d589ea1b3b1749aef6e8f8636ceae72a7f5eacc81403
+    retrieved: "2026-12-06"

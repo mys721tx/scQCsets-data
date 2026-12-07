@@ -1,0 +1,31 @@
+organism: Aspergillus uvarum CBS 121591
+taxid: 1448315
+assembly:
+  accession: GCF_003184745.1
+  name: Aspuva1
+  aliases: [GCA_003184745.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/745/GCF_003184745.1_Aspuva1/GCF_003184745.1_Aspuva1_genomic.gff.gz
+    md5: 912215500a6002f9f30ec90723fffd17
+    sha256: a4a06e4942b10607963c11e72e3b6756b45bb34ecd1e8f1457425b72b0592846
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/745/GCF_003184745.1_Aspuva1/GCF_003184745.1_Aspuva1_assembly_report.txt
+    md5: 95db0d23c2abec8d46070f43ad156d01
+    sha256: ea5a9f4584231bcfafd1e942637da90792787e1bcb2ddf70e79f1849d4f1ce3b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/745/GCF_003184745.1_Aspuva1/GCF_003184745.1_Aspuva1_protein.faa.gz
+    md5: 403ef2218df76647a17715049f58bcff
+    sha256: d0b43bb465cb1fbc1fb642f3527a66eea9af64fd11bdd718485f5fa6dedabeb4
+    retrieved: "2026-12-07"

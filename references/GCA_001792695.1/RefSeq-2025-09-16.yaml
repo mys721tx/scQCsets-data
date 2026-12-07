@@ -1,0 +1,31 @@
+organism: Aspergillus bombycis
+taxid: 109264
+assembly:
+  accession: GCF_001792695.1
+  name: ASM179269v1
+  aliases: [GCA_001792695.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by USDA-ARS-SRRC. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/792/695/GCF_001792695.1_ASM179269v1/GCF_001792695.1_ASM179269v1_genomic.gff.gz
+    md5: 36c30477153dfe97f0cc27e1a92ab18a
+    sha256: 2f11f3485a25414eaa11777cf98d6ccf4ab6fb0c4321dadede1aba1d78f3df9b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/792/695/GCF_001792695.1_ASM179269v1/GCF_001792695.1_ASM179269v1_assembly_report.txt
+    md5: b0bbbd7b1a571b73f2798f67e38bd921
+    sha256: 74a161bf31e911ba02ee96f0377f1a30b67fa62a373a49067b8e20ede115e23a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/792/695/GCF_001792695.1_ASM179269v1/GCF_001792695.1_ASM179269v1_protein.faa.gz
+    md5: 760956d43bef088a257dacaa6e9b2550
+    sha256: b9d44b1b4122a13ed351edf3a5a19d393978a96cd3876f60d7294329115d20f7
+    retrieved: "2026-12-07"

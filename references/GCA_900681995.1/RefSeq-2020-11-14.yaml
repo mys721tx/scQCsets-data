@@ -1,0 +1,31 @@
+organism: Plasmodium vinckei vinckei
+taxid: 54757
+assembly:
+  accession: GCF_900681995.1
+  name: PVVCY_v1
+  aliases: [GCA_900681995.1]
+annotation:
+  source: RefSeq
+  release: "2020-11-14"
+mito: NW_023618545.1
+plastid: NW_023618544.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by KAUST. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/681/995/GCF_900681995.1_PVVCY_v1/GCF_900681995.1_PVVCY_v1_genomic.gff.gz
+    md5: 9599c40f476400a01cef5aff9043cee8
+    sha256: 2effd69b0848d90ef49220130f03cf8debe5659e553025d4237f6a13f947c161
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/681/995/GCF_900681995.1_PVVCY_v1/GCF_900681995.1_PVVCY_v1_assembly_report.txt
+    md5: 97df2e4f86240e7ecfb6267f46ce5d89
+    sha256: f03db9eb9fb0a7de4ac7eaf62220ad3f3053c392606dec1480f922b4e397da59
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/681/995/GCF_900681995.1_PVVCY_v1/GCF_900681995.1_PVVCY_v1_protein.faa.gz
+    md5: e41fe377fc3d32456f1fad996c1f12f1
+    sha256: 73a2888ae8003a3de6a5a0e5cf034c66fdfd40edfb49a2cb2ab7bfa1a6a6cca9
+    retrieved: "2026-12-06"

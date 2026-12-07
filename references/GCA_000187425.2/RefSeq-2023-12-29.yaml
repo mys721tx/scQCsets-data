@@ -1,0 +1,31 @@
+organism: Metarhizium robertsii ARSEF 23
+taxid: 655844
+assembly:
+  accession: GCF_000187425.2
+  name: MAA 2.0
+  aliases: [GCA_000187425.2]
+annotation:
+  source: RefSeq
+  release: "2023-12-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Metarhizium genome sequencing Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/187/425/GCF_000187425.2_MAA_2.0/GCF_000187425.2_MAA_2.0_genomic.gff.gz
+    md5: eb96b6c28224e9d0d9fc911892b5ed0f
+    sha256: 4a5fb57fb4f2db44b41a15ac9b474e07d1a04940dfae7131116c815099814c93
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/187/425/GCF_000187425.2_MAA_2.0/GCF_000187425.2_MAA_2.0_assembly_report.txt
+    md5: e9672804e6efe5d1945d7f6da8b9c671
+    sha256: c02e250eccdceba2bac5a3bc419014b8e3cdcd9408a41ad66bab99260fbe060d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/187/425/GCF_000187425.2_MAA_2.0/GCF_000187425.2_MAA_2.0_protein.faa.gz
+    md5: 5ca87153a39d0a6d08e8472b18eba056
+    sha256: 31ad82678f970f53409759cc1cac781492279a4ef3a5e7e97f76537b02ef03b1
+    retrieved: "2026-12-07"

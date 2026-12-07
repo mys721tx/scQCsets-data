@@ -1,0 +1,31 @@
+organism: Suillus bovinus
+taxid: 48563
+assembly:
+  accession: GCF_016758785.1
+  name: Suibov1
+  aliases: [GCA_016758785.1]
+annotation:
+  source: RefSeq
+  release: "2021-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/758/785/GCF_016758785.1_Suibov1/GCF_016758785.1_Suibov1_genomic.gff.gz
+    md5: a9f5d0a1f6324fac093d23a0eaeae277
+    sha256: d9d98e1fbb0a15ec006462fb35e03c4dad3868d60ac61faca7ca01358d44ce00
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/758/785/GCF_016758785.1_Suibov1/GCF_016758785.1_Suibov1_assembly_report.txt
+    md5: da039f7317c77cb237e3f4bdd95b9e0f
+    sha256: 4456a34feea64501621e9d141e7e5bd0e8156d1ff63ab54f7cbede13db1deba3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/758/785/GCF_016758785.1_Suibov1/GCF_016758785.1_Suibov1_protein.faa.gz
+    md5: a66dba09d8f64b55cd6ab17bac719cb1
+    sha256: 9960ffe2af9e6c956db96358bdc48cf4d1fad2f11aaa69783f62b29e55a3a5a3
+    retrieved: "2026-12-06"

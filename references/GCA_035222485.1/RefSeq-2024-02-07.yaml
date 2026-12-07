@@ -1,0 +1,30 @@
+organism: Podospora pseudoanserina
+taxid: 2609844
+assembly:
+  accession: GCF_035222485.1
+  name: CBS124.78p_1.0
+  aliases: [GCA_035222485.1]
+annotation:
+  source: RefSeq
+  release: "2024-02-07"
+mito: NW_026946670.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Uppsala University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/222/485/GCF_035222485.1_CBS124.78p_1.0/GCF_035222485.1_CBS124.78p_1.0_genomic.gff.gz
+    md5: 7623f5f296ec5085a112688beb8fe865
+    sha256: 1fdb3a22f7a8c519f67aca3a6be670e304efbf4dcd135e7044d1efce91aa0e4b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/222/485/GCF_035222485.1_CBS124.78p_1.0/GCF_035222485.1_CBS124.78p_1.0_assembly_report.txt
+    md5: 105ffde63f3c7a60f0d627b3727fe2d8
+    sha256: ba479c939bd6307d6c9083e7365491238ec47600c4271cae65e692ff9963ae11
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/222/485/GCF_035222485.1_CBS124.78p_1.0/GCF_035222485.1_CBS124.78p_1.0_protein.faa.gz
+    md5: 859e03a6c59e7e9d2a2a7eab136d143b
+    sha256: 2e72a574b535f4a464450fed933c53903a913530e11d326ee6bfeffc93731d09
+    retrieved: "2026-12-07"

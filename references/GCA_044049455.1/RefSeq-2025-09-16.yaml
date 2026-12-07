@@ -1,0 +1,31 @@
+organism: Aspergillus lucknowensis
+taxid: 176173
+assembly:
+  accession: GCF_044049455.1
+  name: Aspluc1
+  aliases: [GCA_044049455.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/044/049/455/GCF_044049455.1_Aspluc1/GCF_044049455.1_Aspluc1_genomic.gff.gz
+    md5: b1f9586280d249ab05c7acc66e510973
+    sha256: f7b63cc7fd5de1d7c834b0c04822e45618ab2d7dce57bc207fb4f23ac03e3460
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/044/049/455/GCF_044049455.1_Aspluc1/GCF_044049455.1_Aspluc1_assembly_report.txt
+    md5: c6c79b988074671548a592e83fe61ed2
+    sha256: 8807559432e2a82f8cda04f7eaa8a08ec3e029e35286063afe65b60518407c2d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/044/049/455/GCF_044049455.1_Aspluc1/GCF_044049455.1_Aspluc1_protein.faa.gz
+    md5: b7f24b2449b9c2827f2ae4d833c35c26
+    sha256: 3b146234118cb6f2720bbf63b5d21430f2f9ca5d4904cea11b33396d566739af
+    retrieved: "2026-12-07"

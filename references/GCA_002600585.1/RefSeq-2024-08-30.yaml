@@ -1,0 +1,31 @@
+organism: Cystoisospora suis
+taxid: 483139
+assembly:
+  accession: GCF_002600585.1
+  name: ASM260058v1
+  aliases: [GCA_002600585.1]
+annotation:
+  source: RefSeq
+  release: "2024-08-30"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Institute of Parasitology - Vetmeduni Vienna. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/600/585/GCF_002600585.1_ASM260058v1/GCF_002600585.1_ASM260058v1_genomic.gff.gz
+    md5: c76889cc95ca968b754ee4ac29e8d278
+    sha256: b6b0c68b854aaddab1a06425f1f0ce475c8c47a5e555e2b03a7cca27ae0513a8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/600/585/GCF_002600585.1_ASM260058v1/GCF_002600585.1_ASM260058v1_assembly_report.txt
+    md5: 9b73d7c3a1ea9c5759b2aae1a7bef7cf
+    sha256: 3440579683ac81de92e531b1a1caa409752c3aab0d5bfc35351bd98c7e6b2b56
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/600/585/GCF_002600585.1_ASM260058v1/GCF_002600585.1_ASM260058v1_protein.faa.gz
+    md5: f925704036bd3060577444603d19d1a8
+    sha256: 05e6b0d4b34aacb839f9c8aad8870fff0d5a53bf9004c69e449dbb66677290b9
+    retrieved: "2026-12-07"

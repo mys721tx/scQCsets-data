@@ -1,0 +1,31 @@
+organism: Trichoderma aggressivum f. europaeum
+taxid: 173218
+assembly:
+  accession: GCF_033847375.1
+  name: Triagg1
+  aliases: [GCA_033847375.1]
+annotation:
+  source: RefSeq
+  release: "2024-02-07"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Utrecht University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/847/375/GCF_033847375.1_Triagg1/GCF_033847375.1_Triagg1_genomic.gff.gz
+    md5: a8aa8d3980dd9daf5c1684a92e093c6b
+    sha256: f459da7dcb09e6d42c0bd16417e9f35af36b8701e77deaba19ff529b72a41ec5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/847/375/GCF_033847375.1_Triagg1/GCF_033847375.1_Triagg1_assembly_report.txt
+    md5: 83d59d22370c614f87cb99e328b9d121
+    sha256: 53c04bd8a46ae4ff30b074027a1cb1988a380430a5c712e8dc9559bac6375672
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/847/375/GCF_033847375.1_Triagg1/GCF_033847375.1_Triagg1_protein.faa.gz
+    md5: 14999178f17f6811f00ebec3b99fd02a
+    sha256: a47cb79c22fdb4df3d70a18b018b21f365f53c63791faac0915ed32648ce13a1
+    retrieved: "2026-12-07"

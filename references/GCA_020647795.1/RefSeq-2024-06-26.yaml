@@ -1,0 +1,31 @@
+organism: Trichoderma atroviride
+taxid: 63577
+assembly:
+  accession: GCF_020647795.1
+  name: ASM2064779v1
+  aliases: [GCA_020647795.1]
+annotation:
+  source: RefSeq
+  release: "2024-06-26"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Academia Sinica. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP084942.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/647/795/GCF_020647795.1_ASM2064779v1/GCF_020647795.1_ASM2064779v1_genomic.gff.gz
+    md5: ff4e6ba431ae7450903cea49c3009c66
+    sha256: 2072a0825c59bfdd199ff7905a06e4aa376f3d01999e6e5124b13b645155f58b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/647/795/GCF_020647795.1_ASM2064779v1/GCF_020647795.1_ASM2064779v1_assembly_report.txt
+    md5: d78a00faad45bcc8f2a22a4530b5de6e
+    sha256: 0ecaf0e22cd22dcb774acb4d4a3e883ec70013a6f46102b158a7ea60d1c1cffa
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/647/795/GCF_020647795.1_ASM2064779v1/GCF_020647795.1_ASM2064779v1_protein.faa.gz
+    md5: 72c856e3a9ef3fcec313ba15e8970fec
+    sha256: df8eff3fe12bd30f686d881307a8833763d5783dbc129e8b3b6a72d43df7b61b
+    retrieved: "2026-12-07"

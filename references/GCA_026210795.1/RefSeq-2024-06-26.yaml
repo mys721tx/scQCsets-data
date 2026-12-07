@@ -1,0 +1,31 @@
+organism: Rhizophagus irregularis
+taxid: 588596
+assembly:
+  accession: GCF_026210795.1
+  name: ASM2621079v1
+  aliases: [GCA_026210795.1]
+annotation:
+  source: RefSeq
+  release: "2024-06-26"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Royal Botanic Gardens Kew. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_genomic.gff.gz
+    md5: 383e402277af50e899e1b418e5129fe5
+    sha256: d29ed1e5aeec5403ad7207140e32f3abc1930f79a97aa5b72cde9dfe0fd82d80
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_assembly_report.txt
+    md5: 19d7e1ea338e050d5431f7da37e68bf8
+    sha256: 7e728fa2f42a9312c410785b4a00859a31cadb1f835f87a66294e9af322fa696
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/210/795/GCF_026210795.1_ASM2621079v1/GCF_026210795.1_ASM2621079v1_protein.faa.gz
+    md5: 5a991ba5811cac0419b3b745c588ead9
+    sha256: 007cc7e72df439d252a1c22379bb6f2ee49c14fa6f8f461a8d888aba4e41a016
+    retrieved: "2026-12-07"

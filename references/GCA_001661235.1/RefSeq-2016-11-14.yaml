@@ -1,0 +1,31 @@
+organism: Pichia membranifaciens NRRL Y-2026
+taxid: 763406
+assembly:
+  accession: GCF_001661235.1
+  name: Picme2
+  aliases: [GCA_001661235.1]
+annotation:
+  source: RefSeq
+  release: "2016-11-14"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/235/GCF_001661235.1_Picme2/GCF_001661235.1_Picme2_genomic.gff.gz
+    md5: c55561f77a7410aeed1565c152eacc27
+    sha256: 4b7563c9661de8b7689d64609d4752c262768397a27def2f33813bb19fa77b88
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/235/GCF_001661235.1_Picme2/GCF_001661235.1_Picme2_assembly_report.txt
+    md5: b0dc0a8bf853aab227cd694543f1129d
+    sha256: a612e8454139a29311397861fdb8cedad1e9562d586a4177d227c352b20edba1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/235/GCF_001661235.1_Picme2/GCF_001661235.1_Picme2_protein.faa.gz
+    md5: 00470c26e8be5a5b0cf9996b18ef5766
+    sha256: b939c30dafafef7d4263af989aea4c6d8fa927f53a2f1145b88062515845c001
+    retrieved: "2026-12-06"

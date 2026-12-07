@@ -1,0 +1,31 @@
+organism: Plasmodium inui San Antonio 1
+taxid: 1237626
+assembly:
+  accession: GCF_000524495.1
+  name: Plas_inui_San_Antonio_1_V1
+  aliases: [GCA_000524495.1]
+annotation:
+  source: RefSeq
+  release: "2014-08-08"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/524/495/GCF_000524495.1_Plas_inui_San_Antonio_1_V1/GCF_000524495.1_Plas_inui_San_Antonio_1_V1_genomic.gff.gz
+    md5: 8772fad0cb82197b34430a2c42a73307
+    sha256: 965c81ee6750b2cf7fbaa67e357d46da48b6c39dced71d474331ce3a4254c921
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/524/495/GCF_000524495.1_Plas_inui_San_Antonio_1_V1/GCF_000524495.1_Plas_inui_San_Antonio_1_V1_assembly_report.txt
+    md5: 719c622a80c34464230ff53eb8774c53
+    sha256: c315edeb163aafb0bfd81387cde5cf959bc594963d24ea36bdb3b3d297966de9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/524/495/GCF_000524495.1_Plas_inui_San_Antonio_1_V1/GCF_000524495.1_Plas_inui_San_Antonio_1_V1_protein.faa.gz
+    md5: 534c3a9b7c9f94ca4344b44abb294e31
+    sha256: c7f3f41aee4e5455442ca1d36e1a9d09fb419dc86ce39ed6b7c502e9ef568d4a
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Cryptococcus tetragattii IND107
+taxid: 1296105
+assembly:
+  accession: GCF_000835755.1
+  name: ASM83575v2
+  aliases: [GCA_000835755.2]
+annotation:
+  source: RefSeq
+  release: "2024-07-31"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/835/755/GCF_000835755.1_ASM83575v2/GCF_000835755.1_ASM83575v2_genomic.gff.gz
+    md5: dfa09f88a22c741740d8ab753ce65682
+    sha256: a5a674283d15d6f6f6c2c624c33579f3519cfceba80b632ac8260778c9fe7c0c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/835/755/GCF_000835755.1_ASM83575v2/GCF_000835755.1_ASM83575v2_assembly_report.txt
+    md5: b2e5db4137496d40a49b48e558bbf087
+    sha256: cbd01c9241772e24592c6c872d08cf2957e147e718da37caf3ece8be2150b7d8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/835/755/GCF_000835755.1_ASM83575v2/GCF_000835755.1_ASM83575v2_protein.faa.gz
+    md5: 55661c7974656e87aa7fa9c32ffc2ad2
+    sha256: 5a22c1c26638bfe24d85c8143cf29ed1653bf7d9d46d70e298f06d8eb4eab3b7
+    retrieved: "2026-12-07"

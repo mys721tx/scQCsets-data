@@ -1,0 +1,31 @@
+organism: Exophiala spinifera
+taxid: 91928
+assembly:
+  accession: GCF_000836115.1
+  name: Exop_spin_CBS89968_V1
+  aliases: [GCA_000836115.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/115/GCF_000836115.1_Exop_spin_CBS89968_V1/GCF_000836115.1_Exop_spin_CBS89968_V1_genomic.gff.gz
+    md5: fefc2f9e2134144bca0e6c0234104ca6
+    sha256: 43967d14c26232ddcd4e6780e238d8af27c56467e45d757ee8ceef439e10bf03
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/115/GCF_000836115.1_Exop_spin_CBS89968_V1/GCF_000836115.1_Exop_spin_CBS89968_V1_assembly_report.txt
+    md5: 327a36859ab6fe3d622d08fa5face618
+    sha256: bde96fa205067eff78afae8df47423b17d400ccb913293051dd6fb0a510356e5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/115/GCF_000836115.1_Exop_spin_CBS89968_V1/GCF_000836115.1_Exop_spin_CBS89968_V1_protein.faa.gz
+    md5: e8f47346898a049f9267d196ae297023
+    sha256: 056badfbbfc0f6979dc41f74819f5fcddc9dd0b86556d83fc20bbe1ea3f1ec59
+    retrieved: "2026-12-07"

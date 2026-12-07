@@ -1,0 +1,30 @@
+organism: Theileria annulata
+taxid: 5874
+assembly:
+  accession: GCF_000003225.4
+  name: ASM322v1
+  aliases: [GCA_000003225.1]
+annotation:
+  source: RefSeq
+  release: "2021-02-01"
+mito: NT_167255.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by The Sanger Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/225/GCF_000003225.4_ASM322v1/GCF_000003225.4_ASM322v1_genomic.gff.gz
+    md5: d092ea1ff2415153ceab29194570245b
+    sha256: 411151e2e19bbadb0675ac94fc4f7bfa20832d0606fe2f06b9c88a757ca6fad6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/225/GCF_000003225.4_ASM322v1/GCF_000003225.4_ASM322v1_assembly_report.txt
+    md5: c3775382c585f63df9ebe4b1e59481f0
+    sha256: bc62681b895828566f042bf8f9519fc4bd684ee77dab1a8af0f9d84ccbef0277
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/003/225/GCF_000003225.4_ASM322v1/GCF_000003225.4_ASM322v1_protein.faa.gz
+    md5: b9d1dc5f0cec9ae5d45ff779f82198d4
+    sha256: 2d51ed8fc07ec1ad6dd0d668ed95af70833515954029499351771ca443b97182
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Fusarium mangiferae
+taxid: 192010
+assembly:
+  accession: GCF_900044065.1
+  name: Genome assembly version 1
+  aliases: [GCA_900044065.1]
+annotation:
+  source: RefSeq
+  release: "2023-12-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Institute of Bioinformatics and Systems Biology. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/044/065/GCF_900044065.1_Genome_assembly_version_1/GCF_900044065.1_Genome_assembly_version_1_genomic.gff.gz
+    md5: 518076ab26942b5f9f6f6bdad00ce379
+    sha256: c9dc4bb6550c49440a23f2f98d87d6cf484ab32646d49f68970bb852d56d124f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/044/065/GCF_900044065.1_Genome_assembly_version_1/GCF_900044065.1_Genome_assembly_version_1_assembly_report.txt
+    md5: e3ecd4b1dfbe698148b6cf9207e76955
+    sha256: abb2927afc715b9410947f4adea572eba4077de355ef14215d12efa75a814661
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/044/065/GCF_900044065.1_Genome_assembly_version_1/GCF_900044065.1_Genome_assembly_version_1_protein.faa.gz
+    md5: e789477d12d5ff873fd7f5efc1f39347
+    sha256: 9423378878e9c63ac4c526e5a442d807b0bb347c1431a7389bf105ce75e4a0e0
+    retrieved: "2026-12-07"

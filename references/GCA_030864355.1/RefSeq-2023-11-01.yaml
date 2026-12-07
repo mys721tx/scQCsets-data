@@ -1,0 +1,31 @@
+organism: Cutaneotrichosporon cavernicola
+taxid: 279322
+assembly:
+  accession: GCF_030864355.1
+  name: ASM3086435v1
+  aliases: [GCA_030864355.1]
+annotation:
+  source: RefSeq
+  release: "2023-11-01"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Tokyo University of Agriculture. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome AP028220.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/864/355/GCF_030864355.1_ASM3086435v1/GCF_030864355.1_ASM3086435v1_genomic.gff.gz
+    md5: f73f74616d8d3d2f2ba16cc231103c4b
+    sha256: 67f11f0f154cdabc6563e3ff9f552b451257b44b6aa953964aff37e6d4822b08
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/864/355/GCF_030864355.1_ASM3086435v1/GCF_030864355.1_ASM3086435v1_assembly_report.txt
+    md5: 65d3609a67123099a695de35eac6245f
+    sha256: 95f2c40cc75a5ed89cbb717c9c1cd3b08555c9f5d891a986c404be8b89d51d7e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/864/355/GCF_030864355.1_ASM3086435v1/GCF_030864355.1_ASM3086435v1_protein.faa.gz
+    md5: 18ea55aec12d4c1f9629f4006640f7cb
+    sha256: 10d23dc5b99fe51153dc64c426e8d9568bc92ae9e98289ad23913e1c07cebec4
+    retrieved: "2026-12-07"

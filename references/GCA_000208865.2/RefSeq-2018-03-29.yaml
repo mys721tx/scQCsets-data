@@ -1,0 +1,31 @@
+organism: Neospora caninum
+taxid: 29176
+assembly:
+  accession: GCF_000208865.1
+  name: ASM20886v2
+  aliases: [GCA_000208865.2]
+annotation:
+  source: RefSeq
+  release: "2018-03-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Wellcome Trust Sanger Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/208/865/GCF_000208865.1_ASM20886v2/GCF_000208865.1_ASM20886v2_genomic.gff.gz
+    md5: 077c3de7a5eb02cdfe6b335cc7947ba2
+    sha256: 90d00e96c3314b10ca38ab83cd8f40e9e45d86b8d1e2274ad5683af5d82a7b3b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/208/865/GCF_000208865.1_ASM20886v2/GCF_000208865.1_ASM20886v2_assembly_report.txt
+    md5: b441d3ceeb584ba61c1c5e390b490a1a
+    sha256: eb9329dc7e267ea9d8d6d09b1a3325d8d95fa0b3dc12833008ca4cfa26cf5aa2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/208/865/GCF_000208865.1_ASM20886v2/GCF_000208865.1_ASM20886v2_protein.faa.gz
+    md5: df52ecec3d92f7abd8ab40a041255ec8
+    sha256: df7160d87363a5d829ebc077b28f339510baa6f1c81540879c6646fa6229dea2
+    retrieved: "2026-12-06"

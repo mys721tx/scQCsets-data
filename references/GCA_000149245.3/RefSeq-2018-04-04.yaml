@@ -1,0 +1,30 @@
+organism: Cryptococcus neoformans H99
+taxid: 235443
+assembly:
+  accession: GCF_000149245.1
+  name: CNA3
+  aliases: [GCA_000149245.3]
+annotation:
+  source: RefSeq
+  release: "2018-04-04"
+mito: NC_018792.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_genomic.gff.gz
+    md5: 3dda352247d3169dd8e344855d89eb42
+    sha256: 69ee173098c9135e1d4f5dcf5584cfdef304e0aa07bff61d715b558089519cf3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_assembly_report.txt
+    md5: e6a4c32a6159ebe33ebfff28105afa09
+    sha256: fd7136860a9e8767eb058f93cc657ee456270d817d4dd21a91c604d296d826e1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/245/GCF_000149245.1_CNA3/GCF_000149245.1_CNA3_protein.faa.gz
+    md5: b0807cffe8ebcd23df7117192ece5a64
+    sha256: 51f144995320185864454aa23725da6292f4c4d65bfbebbf26c1353883c1f1d6
+    retrieved: "2026-12-06"

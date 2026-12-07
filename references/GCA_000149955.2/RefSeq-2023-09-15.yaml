@@ -1,0 +1,31 @@
+organism: Fusarium oxysporum f. sp. lycopersici 4287
+taxid: 426428
+assembly:
+  accession: GCF_000149955.1
+  name: ASM14995v2
+  aliases: [GCA_000149955.2]
+annotation:
+  source: RefSeq
+  release: "2023-09-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome DS231810.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/955/GCF_000149955.1_ASM14995v2/GCF_000149955.1_ASM14995v2_genomic.gff.gz
+    md5: 0e976ea13eddfab1255b1e3edb07e728
+    sha256: fd218cb59e1d8c953a768fb9df5c6cb1ff5ca4945c1e6146b71d17e2e041481b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/955/GCF_000149955.1_ASM14995v2/GCF_000149955.1_ASM14995v2_assembly_report.txt
+    md5: 645e364ea13db15f1702f317fc0813b6
+    sha256: f614e1e3097b85ebb3c2b557a23cc633cad2692bb55dfee6a7259700dd53348b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/955/GCF_000149955.1_ASM14995v2/GCF_000149955.1_ASM14995v2_protein.faa.gz
+    md5: 1835db5f02ab6df29d98dbf272ee33a2
+    sha256: ccda8eb4df8460fc94c64184309a7c8e0a8aa7d428b25c1264d9ed1c70b452d7
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Echinococcus granulosus
+taxid: 6210
+assembly:
+  accession: GCF_000524195.1
+  name: ASM52419v1
+  aliases: [GCA_000524195.1]
+annotation:
+  source: RefSeq
+  release: "2018-04-04"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Chinese National Human Genome Center at Shanghai. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/524/195/GCF_000524195.1_ASM52419v1/GCF_000524195.1_ASM52419v1_genomic.gff.gz
+    md5: ae122e1f78a3427fce3e1e4a060cac1f
+    sha256: 736c67708dc0829d6558c41c98fbb279016266c95448eb8a795a3dece171e38c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/524/195/GCF_000524195.1_ASM52419v1/GCF_000524195.1_ASM52419v1_assembly_report.txt
+    md5: 12249f494be8874fe8c14774f487cc58
+    sha256: c7857e812893b6093f8efec1263a49ef9d77c0043f2981c57c24b19b76f43390
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/524/195/GCF_000524195.1_ASM52419v1/GCF_000524195.1_ASM52419v1_protein.faa.gz
+    md5: a3c331192864da79a87b99dee06155e5
+    sha256: 4e4bd51e4750bd488a0aeca9feb729fb78b38cc18d776ee62cf74094331d05cb
+    retrieved: "2026-12-06"

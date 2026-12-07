@@ -1,0 +1,31 @@
+organism: Mytilinidion resinicola
+taxid: 574789
+assembly:
+  accession: GCF_010093595.1
+  name: Mytre1
+  aliases: [GCA_010093595.1]
+annotation:
+  source: RefSeq
+  release: "2020-04-21"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/595/GCF_010093595.1_Mytre1/GCF_010093595.1_Mytre1_genomic.gff.gz
+    md5: 5b6a05401ade420e49f4ab39bcf6366e
+    sha256: f92b6f6fc3b5e8a9a107b69d57f1fe5a06899a134895a84f76672e76180dab8e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/595/GCF_010093595.1_Mytre1/GCF_010093595.1_Mytre1_assembly_report.txt
+    md5: 6903e93996bf55ae99f2710b65eed689
+    sha256: c7b33381041a265a5dfa2c5c4495e2ff3f5e0e3a62376f1f87417b73ca4d8c01
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/093/595/GCF_010093595.1_Mytre1/GCF_010093595.1_Mytre1_protein.faa.gz
+    md5: 41b29dfa2e5a743229591200f49a23ba
+    sha256: 1c82fb1ef3a1fd1e6c47d0f4e1246ec08af2da3db81b32f52388810c6a764391
+    retrieved: "2026-12-07"

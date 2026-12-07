@@ -1,0 +1,31 @@
+organism: Alternaria triticimaculans
+taxid: 297637
+assembly:
+  accession: GCF_023758025.1
+  name: ASM2375802v1
+  aliases: [GCA_023758025.1]
+annotation:
+  source: RefSeq
+  release: "2022-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Cornell University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/025/GCF_023758025.1_ASM2375802v1/GCF_023758025.1_ASM2375802v1_genomic.gff.gz
+    md5: eee5254c691254e5b5c3de010128aac0
+    sha256: 184058c26d65d566edde9adf7b53534372ceb82194b3dde34e203f21e76729c8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/025/GCF_023758025.1_ASM2375802v1/GCF_023758025.1_ASM2375802v1_assembly_report.txt
+    md5: c1eeed0acc222fe47bbb072d27a15755
+    sha256: 9ccf9f3899b83097558a30773262a96c026bba756f40d11fa1f7e744a8bb4243
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/025/GCF_023758025.1_ASM2375802v1/GCF_023758025.1_ASM2375802v1_protein.faa.gz
+    md5: f5b4e059cb6465aa80a9b5126ebe2adb
+    sha256: 884330ea78c2795d49d41d4246f5eb01ab1443a0ab7564f5dfe682b5a8ac7e96
+    retrieved: "2026-12-07"

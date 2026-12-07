@@ -1,0 +1,31 @@
+organism: Rhizomucor pusillus
+taxid: 4840
+assembly:
+  accession: GCF_041956525.1
+  name: Rhipu1
+  aliases: [GCA_041956525.1]
+annotation:
+  source: RefSeq
+  release: "2024-10-23"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/525/GCF_041956525.1_Rhipu1/GCF_041956525.1_Rhipu1_genomic.gff.gz
+    md5: f3da3af7a58801e420bb82fa195132dd
+    sha256: cedb854ccb2112cd8e5ee3809cfe38bce7037dae1d2abe7ae9cfe4f264a3d17f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/525/GCF_041956525.1_Rhipu1/GCF_041956525.1_Rhipu1_assembly_report.txt
+    md5: 7ab70f470679a79e83e09178024e59cc
+    sha256: 19d192530ddee01675adefd9f6727ebe3e2062e749e7b49f28aae84d3e99f241
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/525/GCF_041956525.1_Rhipu1/GCF_041956525.1_Rhipu1_protein.faa.gz
+    md5: d0bcddce61aa49a0c39efee3ef8afade
+    sha256: 48dd2ce6b67c2ef6b13226899270a6e5faf9acdc54cc36b3228fdaf984bc8d1a
+    retrieved: "2026-12-06"

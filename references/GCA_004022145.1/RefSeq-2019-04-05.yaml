@@ -1,0 +1,31 @@
+organism: Paecilomyces variotii
+taxid: 264951
+assembly:
+  accession: GCF_004022145.1
+  name: Paevar1
+  aliases: [GCA_004022145.1]
+annotation:
+  source: RefSeq
+  release: "2019-04-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/022/145/GCF_004022145.1_Paevar1/GCF_004022145.1_Paevar1_genomic.gff.gz
+    md5: d7d868fb7451772f54781129f1b95abf
+    sha256: 9416b201d0d1df46cda52859fef8c95f1896d5a6086211564f23883c5b67b120
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/022/145/GCF_004022145.1_Paevar1/GCF_004022145.1_Paevar1_assembly_report.txt
+    md5: 854ef57d5bfd1afb889d456a70011ae5
+    sha256: 3a3cf82b1435126fa7200c7319997a170e4e9c5b2be880bd6ce9d67daa333728
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/022/145/GCF_004022145.1_Paevar1/GCF_004022145.1_Paevar1_protein.faa.gz
+    md5: 5c115fac7232283a233c990e27c22f60
+    sha256: cefab554c665f095bd9df5c41abd4c44e1d5698b39b6c54f071370573c3b5d1f
+    retrieved: "2026-12-07"

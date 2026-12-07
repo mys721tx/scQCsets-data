@@ -1,0 +1,31 @@
+organism: Naumovozyma dairenensis CBS 421
+taxid: 1071378
+assembly:
+  accession: GCF_000227115.2
+  name: ASM22711v2
+  aliases: [GCA_000227115.2]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Wolfe Laboratory, Smurfit Institute of Genetics, Trinity College Dublin, Ireland. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/227/115/GCF_000227115.2_ASM22711v2/GCF_000227115.2_ASM22711v2_genomic.gff.gz
+    md5: bd92a08c215f46929b390a7d02b6bb86
+    sha256: 13c5a41a190e8ba06f82539e37ec4151d02618d9c018392953d9c83561b05ddc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/227/115/GCF_000227115.2_ASM22711v2/GCF_000227115.2_ASM22711v2_assembly_report.txt
+    md5: f2ec165eb1298cfcb31d63fa3d4bc7b7
+    sha256: f3e0c1b393f85256f7321db95298378f47780c8a13416c479683c2df3fbab118
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/227/115/GCF_000227115.2_ASM22711v2/GCF_000227115.2_ASM22711v2_protein.faa.gz
+    md5: 67e1380b453488b54680cc9e0e642b8c
+    sha256: 773dcb2ab4c7b657a5de3541ae1311770eb4cb35d299b5d480c2f91a9307069b
+    retrieved: "2026-12-06"
