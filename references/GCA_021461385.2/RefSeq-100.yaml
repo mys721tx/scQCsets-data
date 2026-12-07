@@ -1,0 +1,28 @@
+organism: Schistocerca piceifrons
+taxid: 274613
+assembly:
+  accession: GCF_021461385.2
+  name: iqSchPice1.1
+  aliases: [GCA_021461385.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_061053.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/274613/100/GCF_021461385.2_iqSchPice1.1/GCF_021461385.2_iqSchPice1.1_genomic.gff.gz
+    md5: d155fe2cc495839f5e54d0e6f72a7a86
+    sha256: a013258c04dcdd8d56ba252999bda79e5ffbed5bd086215ca5f1df0d5ec8810f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/274613/100/GCF_021461385.2_iqSchPice1.1/GCF_021461385.2_iqSchPice1.1_assembly_report.txt
+    md5: b15f9c0e94abd7b3baced52d8553a796
+    sha256: 746b0cafb1d82885ffe0121a9e554f80e2a3c5805004f7f410735cc62f24bb08
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/274613/100/GCF_021461385.2_iqSchPice1.1/GCF_021461385.2_iqSchPice1.1_protein.faa.gz
+    md5: e2f6e361d9b18809dc5aeb4d1845f351
+    sha256: 10da2ffc6f072178f1f0bb546859dc051e142e48a0c370553ca7e909869022f4
+    retrieved: "2026-12-07"

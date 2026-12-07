@@ -1,0 +1,21 @@
+organism: Schistocerca piceifrons
+taxid: 274613
+assembly:
+  accession: NC_061053.1
+  name: NC_061053.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_061053.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schistocerca piceifrons mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_061053.1&rettype=gff3&retmode=text
+    file: NC_061053.1.gff3
+    sha256: b4638a65302559414bfaabc911b51df956ead5dd27b5fa2d109da90251d8c13b
+    md5: a333fd4ee4a2cecfad4f42f9f62531c4
+    retrieved: "2026-12-07"

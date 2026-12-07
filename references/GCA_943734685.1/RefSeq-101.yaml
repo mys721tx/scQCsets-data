@@ -1,0 +1,28 @@
+organism: Anopheles coluzzii
+taxid: 1518534
+assembly:
+  accession: GCF_943734685.1
+  name: AcolN3
+  aliases: [GCA_943734685.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_064604.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1518534/101/GCF_943734685.1_AcolN3/GCF_943734685.1_AcolN3_genomic.gff.gz
+    md5: 4c506ba770401a248afb0faee590cd68
+    sha256: 6636acc8685bddbdcba48303449a3f8e8dcb879db6de5529305a32c36052d4e1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1518534/101/GCF_943734685.1_AcolN3/GCF_943734685.1_AcolN3_assembly_report.txt
+    md5: 5318c85a7796dcb37c59c1a4eefcb138
+    sha256: 9fa464e1b8ea4b6482624dc7a7e9f531c9720dd028958a8a6791565aa789c653
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1518534/101/GCF_943734685.1_AcolN3/GCF_943734685.1_AcolN3_protein.faa.gz
+    md5: 28590efc3147577fc24c74d33e54ebb4
+    sha256: 56a962a1ce66b22fe09b6ad76ed0e2c55b26c064fd8db086206e4712a663e2c0
+    retrieved: "2026-12-07"

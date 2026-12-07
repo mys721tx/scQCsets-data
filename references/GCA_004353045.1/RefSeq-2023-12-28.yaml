@@ -1,0 +1,31 @@
+organism: Thyridium curvatum
+taxid: 1093900
+assembly:
+  accession: GCF_004353045.1
+  name: ASM435304v1
+  aliases: [GCA_004353045.1]
+annotation:
+  source: RefSeq
+  release: "2023-12-28"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by UES / AFRL. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/353/045/GCF_004353045.1_ASM435304v1/GCF_004353045.1_ASM435304v1_genomic.gff.gz
+    md5: 27609439a0e23440619e88ba299f65b5
+    sha256: 56d1b9fc582eda7e6f3df50038ffc9d844f2f406eb05c943bbc97839f03ca8ff
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/353/045/GCF_004353045.1_ASM435304v1/GCF_004353045.1_ASM435304v1_assembly_report.txt
+    md5: 13a1b6cf0ea76f4fcd0347361520f9b9
+    sha256: 4d3e025665c60b402a680333455f7f6753e1f2232f1f9bc4b855d2a89861c8ff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/353/045/GCF_004353045.1_ASM435304v1/GCF_004353045.1_ASM435304v1_protein.faa.gz
+    md5: fac4d4c3c3e7e8803e9227d256f3c0c4
+    sha256: 1278f27158f17560b2cc69cfd13fae8b616835c9df2ef983cda8b2d1bb65243f
+    retrieved: "2026-12-07"

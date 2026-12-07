@@ -1,0 +1,30 @@
+organism: Jaminaea rosea
+taxid: 1569628
+assembly:
+  accession: GCA_003144245.1
+  name: Jamsp1
+  aliases: [GCF_003144245.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/jaminaea_rosea_gca_003144245/Jaminaea_rosea_gca_003144245.Jamsp1.63.gff3.gz
+    sum: 48507 796
+    sha256: b1bf2d9a8ce107817858d48adaf2a8cd615eca7182b53d3ad60919ad89c3efb8
+    md5: a2e5ca9e1af5f940c69629b14f07402a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/144/245/GCA_003144245.1_Jamsp1/GCA_003144245.1_Jamsp1_assembly_report.txt
+    md5: 3baef8f504d4179a1d81c88894049fb2
+    sha256: 52d7277d98f858340cecafd5af7f6072b7cac64f3c40be72698c05d3699f24fa
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/jaminaea_rosea_gca_003144245/pep/Jaminaea_rosea_gca_003144245.Jamsp1.pep.all.fa.gz
+    sum: 3472 2435
+    sha256: b999ccc94262abaf3f62c9404879fcf500a4538dce365d973991f92fa3f16685
+    md5: 10bdc843217223bc358d0aa6230f5789
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Verruconis gallopava
+taxid: 253628
+assembly:
+  accession: GCA_000836295.1
+  name: O_gall_CBS43764
+  aliases: [GCF_000836295.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota2_collection/verruconis_gallopava_gca_000836295/Verruconis_gallopava_gca_000836295.O_gall_CBS43764.63.gff3.gz
+    sum: 54981 1288
+    sha256: e09e57d0e023f04291ce924859530c3182414a8bea4f65b593177b7080fd20b6
+    md5: 3aa3ff073dd7d8aae624b33708123be1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/836/295/GCA_000836295.1_O_gall_CBS43764/GCA_000836295.1_O_gall_CBS43764_assembly_report.txt
+    md5: d9e19a45ea6b36e8acf592dcb2731b8e
+    sha256: 0bec83b10c766af23a349f004bcdf33fe33a79f04514d11b9e39baf0391f9996
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota2_collection/verruconis_gallopava_gca_000836295/pep/Verruconis_gallopava_gca_000836295.O_gall_CBS43764.pep.all.fa.gz
+    sum: 40489 3248
+    sha256: 224a89aa5108efd83d143695aa0df90afc67250027de06cd7f8961c543f6b308
+    md5: 3131a95c77336f1197e982f0d7c7599d
+    retrieved: "2026-12-07"

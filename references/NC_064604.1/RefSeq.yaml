@@ -1,0 +1,21 @@
+organism: Anopheles coluzzii
+taxid: 1518534
+assembly:
+  accession: NC_064604.1
+  name: NC_064604.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064604.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles coluzzii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064604.1&rettype=gff3&retmode=text
+    file: NC_064604.1.gff3
+    sha256: 062fd2ce9d9e378abf61724c74dd5e8eb1c7f0d601e3f53a36dc2e3309ddea0a
+    md5: 0c59fab9cbcf025ca7c3d9690927a6b0
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Verruconis gallopava
+taxid: 253628
+assembly:
+  accession: GCF_000836295.1
+  name: O_gall_CBS43764
+  aliases: [GCA_000836295.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/295/GCF_000836295.1_O_gall_CBS43764/GCF_000836295.1_O_gall_CBS43764_genomic.gff.gz
+    md5: 1430c4587b7f9f7d42fdcc24af10c4b7
+    sha256: d11d798a219c337e99d5c2bab8341d48be8a49f5a806a907da9490e63f95e2fa
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/295/GCF_000836295.1_O_gall_CBS43764/GCF_000836295.1_O_gall_CBS43764_assembly_report.txt
+    md5: d9e19a45ea6b36e8acf592dcb2731b8e
+    sha256: 0bec83b10c766af23a349f004bcdf33fe33a79f04514d11b9e39baf0391f9996
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/836/295/GCF_000836295.1_O_gall_CBS43764/GCF_000836295.1_O_gall_CBS43764_protein.faa.gz
+    md5: e54cfa789b283db74a99bb6deed0e87c
+    sha256: 80518cd8613e04563568083b59d6cc41ffbd9e90f7d16d42625c71eb75170f1d
+    retrieved: "2026-12-07"

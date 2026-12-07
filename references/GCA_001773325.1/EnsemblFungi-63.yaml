@@ -1,0 +1,30 @@
+organism: Penicillium arizonense
+taxid: 1835702
+assembly:
+  accession: GCA_001773325.1
+  name: ASM177332v1
+  aliases: [GCF_001773325.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/penicillium_arizonense_gca_001773325/Penicillium_arizonense_gca_001773325.ASM177332v1.63.gff3.gz
+    sum: 31474 1405
+    sha256: 47c71e4f14ceedd9bbc390b8bc5aa36736111c89c16d78504980394a0a8c1a0f
+    md5: fad08544f4b4f758031409d1cb5707a1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/773/325/GCA_001773325.1_ASM177332v1/GCA_001773325.1_ASM177332v1_assembly_report.txt
+    md5: 30ceedc7f9c3653ee6c09980d0a2fa81
+    sha256: ae663da9b620d7261ff7b31c8a539f32607a4c97f4a09066b104c6c5b514be1c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/penicillium_arizonense_gca_001773325/pep/Penicillium_arizonense_gca_001773325.ASM177332v1.pep.all.fa.gz
+    sum: 7269 3808
+    sha256: 30ca484e47517f47776916f3bee217de269098e2a2841f70e4162a563b04b30b
+    md5: 089cc82970d6e20cf6a2011356a480b3
+    retrieved: "2026-12-07"
