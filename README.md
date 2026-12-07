@@ -11,8 +11,12 @@ control. Its releases distribute the lists to
 ## Building
 
 `references.yaml` defines the categories, the sources of members, and
-the shared files. Each reference genome has a file in `references/`
-named after its bundle ID. It gives the assembly and its aliases, the
+the shared files. Each reference genome has a file in `references/`. Its
+path is the bundle ID. A bundle ID names the assembly by its GenBank
+accession and then the source and release of the annotation. The RefSeq
+and Ensembl annotations of one assembly share its folder.
+`GCA_000001405.29/RefSeq-RS_2026_11` and `GCA_000001405.29/Ensembl-116`
+are an example. The file gives the assembly and its aliases, the
 annotation, and the mitochondrial sequence. It also gives the source of
 the members, the categories, and any caveats. Each file it needs has a
 URL and checksums.
@@ -50,7 +54,7 @@ the steps above.
 
 `add.py` also takes a RefSeq mitochondrial genome, such as `NC_012920.1`.
 It gets a bundle of its own with only a mito list. Its bundle ID is
-`NC_012920.1__RefSeq-mito`. The genes keep the GeneIDs of the record.
+`NC_012920.1/RefSeq`. The genes keep the GeneIDs of the record.
 An assembly may annotate another mitochondrial sequence or leave it out.
 Its own mito list stays apart.
 

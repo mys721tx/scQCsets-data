@@ -72,7 +72,7 @@ def network(monkeypatch):
 
 MANIFEST = {
     "members": {"hgnc": {"taxa": [9606]}, "zfin": {"alliance": True, "taxa": [7955]}},
-    "blast": {"human": "GCF_000001405.40__RefSeq-RS_2026_11"},
+    "blast": {"human": "GCA_000001405.29/RefSeq-RS_2026_11"},
 }
 
 
@@ -89,6 +89,12 @@ MANIFEST = {
 )
 def test_release_label(name, label):
     assert add.release_label({"name": name, "release_date": "2021-12-10"}) == label
+
+
+def test_refseq_bundle():
+    report = {"accession": "GCF_1.2", "paired_accession": "GCA_1.3"}
+    assert add.refseq_bundle(report, "RS_2026_11") == "GCA_1.3/RefSeq-RS_2026_11"
+    assert add.refseq_bundle({"accession": "GCF_1.2"}, "1") == "GCF_1.2/RefSeq-1"
 
 
 def test_dated_release_stays_text():
@@ -131,7 +137,7 @@ def test_categories():
 
 def test_refseq_and_ensembl_entries(network):
     bundle, ref, taxa = add.refseq_entry(REPORT, MANIFEST, None)
-    assert bundle == "GCF_000002035.6__RefSeq-RS_2024_08"
+    assert bundle == "GCA_000002035.4/RefSeq-RS_2024_08"
     assert ref["mito"] == "NC_002333.2"
     assert ref["members"] == "zfin"
     assert list(ref["categories"]) == list(add.CATEGORIES)
@@ -141,7 +147,7 @@ def test_refseq_and_ensembl_entries(network):
     assert "notes" not in ref
 
     twin, ensembl = add.ensembl_entry(REPORT, ref, taxa)
-    assert twin == "GCA_000002035.4__Ensembl-116"
+    assert twin == "GCA_000002035.4/Ensembl-116"
     assert ensembl["mito"] == "MT"
     assert ensembl["annotation"]["release"] == "116"
     assert ensembl["files"]["annotation"]["sum"] == "55844 17038"
@@ -207,8 +213,11 @@ def test_twin_of_another_genbank_version(network, monkeypatch, same):
         ASSEMBLY_REPORT if same else ASSEMBLY_REPORT.replace("CM1.1", "CM1.2"),
     )
     _, ref, taxa = add.refseq_entry(REPORT, MANIFEST, None)
-    _, ensembl = add.ensembl_entry(REPORT, ref, taxa)
+    twin, ensembl = add.ensembl_entry(REPORT, ref, taxa)
     add.share_aliases(ref, ensembl)
+    # The same sequences put both annotations in the folder of the RefSeq pair.
+    folder = "GCA_000002035.4" if same else "GCA_000002035.5"
+    assert twin == f"{folder}/Ensembl-116"
     if same:
         assert list(ensembl["assembly"]["aliases"]) == [
             "GCF_000002035.6",
@@ -262,7 +271,7 @@ def test_mito_records(network, monkeypatch):
 def test_mito_entry(network, monkeypatch):
     monkeypatch.setitem(PAGES, SUMMARY + "NC_002080.2", summary(HEDGEHOG))
     bundle, ref = add.mito_entry("NC_002080.2")
-    assert bundle == "NC_002080.2__RefSeq-mito"
+    assert bundle == "NC_002080.2/RefSeq"
     assert (ref["organism"], ref["taxid"], ref["mito"]) == (
         "Erinaceus europaeus",
         9365,
@@ -300,7 +309,7 @@ def test_ensembl_genomes_collection(network, monkeypatch):
         monkeypatch.setitem(PAGES, url, page)
     _, ref, taxa = add.refseq_entry(REPORT, MANIFEST, None)
     twin, ensembl = add.ensembl_entry(report, ref, taxa)
-    assert twin == "GCA_000002035.4__EnsemblProtists-63"
+    assert twin == "GCA_000002035.4/EnsemblProtists-63"
     url = ensembl["files"]["annotation"]["url"]
     assert url == f"{base}/gff3/{folder}/C.ASM19445v1.63.gff3.gz"
 

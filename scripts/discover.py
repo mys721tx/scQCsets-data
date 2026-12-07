@@ -56,7 +56,13 @@ def ensembl_bundle(report: dict) -> str | None:
     else:
         release = add.get_json(f"{add.ENSEMBL_REST}/info/eg_version")["version"]
         source = division
-    return f"{genome['assembly_accession']}__{source}-{release}"
+    # An Ensembl assembly with the sequences of the RefSeq pair shares its folder.
+    home = genome["assembly_accession"]
+    if home != genbank and add.same_sequences(
+        add.genbank_report(home)["url"], add.genbank_report(genbank)["url"]
+    ):
+        home = genbank
+    return f"{home}/{source}-{release}"
 
 
 def missing(manifest: dict) -> list[tuple[str, list[str]]]:
@@ -68,7 +74,7 @@ def missing(manifest: dict) -> list[tuple[str, list[str]]]:
         for report in annotations(taxid):
             accession = report["accession"]
             label = add.release_label(report["annotation_info"], labels)
-            bundles = [f"{accession}__RefSeq-{label}", ensembl_bundle(report)]
+            bundles = [add.refseq_bundle(report, label), ensembl_bundle(report)]
             if lacking := [b for b in bundles if b and b not in known]:
                 found.append((accession, lacking))
         for accession in add.mito_records(taxid):
