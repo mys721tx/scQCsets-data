@@ -1,0 +1,29 @@
+organism: Raphanus sativus
+taxid: 3726
+assembly:
+  accession: GCF_000801105.2
+  name: ASM80110v3
+  aliases: [GCA_000801105.3]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: NC_018551.1
+plastid: NC_024469.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3726/GCF_000801105.2-RS_2023_06/GCF_000801105.2_ASM80110v3_genomic.gff.gz
+    md5: f2bc59b0a001f0f0fc0a0f1f29558617
+    sha256: 021213af8d8dc03666cf09dc6871fac5d158a549b9c5e1dd3c435c2386546a04
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3726/GCF_000801105.2-RS_2023_06/GCF_000801105.2_ASM80110v3_assembly_report.txt
+    md5: 09b5e44be3edd3b8e08c6ebde09a5cb7
+    sha256: 0e32f55697304508b52033b656ae8b6ec6f0ff6b317a40bc07d7c5ff2db2e990
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3726/GCF_000801105.2-RS_2023_06/GCF_000801105.2_ASM80110v3_protein.faa.gz
+    md5: 8592e5290ac1adb3ba0b7394532a7e57
+    sha256: 3500f342489436b1a2b593eb5fd06477dcaf7e2d8bf208d221541d93a031fa67
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Drosophila innubila
+taxid: 198719
+assembly:
+  accession: GCA_004354385.1
+  name: UK_Dinn_1.0
+  aliases: [GCF_004354385.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_innubila_gca004354385v1rs/Drosophila_innubila_gca004354385v1rs.UK_Dinn_1.0.63.gff3.gz
+    sum: 2100 3651
+    sha256: bfeba598038122bdcc585b1a79bad48d1eee1d4f1dadc84bb359534bda291137
+    md5: ad82ba944e8c3406a5b21974332beb59
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/354/385/GCA_004354385.1_UK_Dinn_1.0/GCA_004354385.1_UK_Dinn_1.0_assembly_report.txt
+    md5: 4ab331e1bc3ded8dfcd513a9f5e2e003
+    sha256: 1e396d73952f423bb0e89636faec51907ccd33482c66408860fba0c2d6d835f6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_innubila_gca004354385v1rs/pep/Drosophila_innubila_gca004354385v1rs.UK_Dinn_1.0.pep.all.fa.gz
+    sum: 5275 5560
+    sha256: 3ee09e4d9f76fb232a9540154c1cd427bc6214f52cc669993c180435d10bd411
+    md5: 1659cba37a092784746a95dfb32836b1
+    retrieved: "2026-12-07"

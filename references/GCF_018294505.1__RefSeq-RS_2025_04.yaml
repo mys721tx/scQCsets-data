@@ -1,0 +1,28 @@
+organism: Triticum aestivum
+taxid: 4565
+assembly:
+  accession: GCF_018294505.1
+  name: IWGSC CS RefSeq v2.1
+  aliases: [GCA_018294505.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_036024.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4565/GCF_018294505.1-RS_2025_04/GCF_018294505.1_IWGSC_CS_RefSeq_v2.1_genomic.gff.gz
+    md5: 7da4695a4c418a89ba76086aecce25fb
+    sha256: b0269672ce0af2b06c24fb8b63764a7a1493562bcc276d5bae91a8233c33595f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4565/GCF_018294505.1-RS_2025_04/GCF_018294505.1_IWGSC_CS_RefSeq_v2.1_assembly_report.txt
+    md5: d384ff37656b5066e3fd6db4ac0b8e9d
+    sha256: e14b11d4d61d3cb6b03a9e5eb25d7ba1e6d1782833bbfd37e71c2a7cf5ef989c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4565/GCF_018294505.1-RS_2025_04/GCF_018294505.1_IWGSC_CS_RefSeq_v2.1_protein.faa.gz
+    md5: b5a38f93f7a449c5891eb2943b6e58e1
+    sha256: 78ae716454bbce2a516880cc2046899602f71d49b6f2802626ab45f62a216a0a
+    retrieved: "2026-12-06"

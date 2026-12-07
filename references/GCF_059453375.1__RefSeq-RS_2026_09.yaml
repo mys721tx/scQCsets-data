@@ -1,0 +1,30 @@
+organism: Lepisosteus platostomus
+taxid: 572540
+assembly:
+  accession: GCF_059453375.1
+  name: fLepPlt1.hap1
+  aliases: [GCA_059453375.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM182813.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/572540/GCF_059453375.1-RS_2026_09/GCF_059453375.1_fLepPlt1.hap1_genomic.gff.gz
+    md5: 65e6cf48e6a8a29568fdb8e50ad8914d
+    sha256: 75bdbc1c001131903d455cbd5e1488b993c840addfe7d83e62917c13e740a0a5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/572540/GCF_059453375.1-RS_2026_09/GCF_059453375.1_fLepPlt1.hap1_assembly_report.txt
+    md5: ddaa1e0e55ef5729ae1eb12eb56ad11e
+    sha256: 9739cd6c0f425b47969bc254c66132925eb2137e36161208ac717afa77fb5193
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/572540/GCF_059453375.1-RS_2026_09/GCF_059453375.1_fLepPlt1.hap1_protein.faa.gz
+    md5: 10c0091fe329e7db5baa3edd1510f2d8
+    sha256: ab8b859c50ee851e6e5dd1a4ceac0dc83abd30ee3ddc608074860d722cbcd93e
+    retrieved: "2026-12-07"

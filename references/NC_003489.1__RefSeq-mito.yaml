@@ -1,0 +1,21 @@
+organism: Ictalurus punctatus
+taxid: 7998
+assembly:
+  accession: NC_003489.1
+  name: NC_003489.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003489.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ictalurus punctatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003489.1&rettype=gff3&retmode=text
+    file: NC_003489.1.gff3
+    sha256: a6665e3c2fc5a4844a51ce3ef18d635669bf7c64de10bcbc74919edc7df8e4c3
+    md5: 649ba6cc520f9756e4966b2634869d57
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Pseudogymnoascus destructans
+taxid: 655981
+assembly:
+  accession: NC_033907.1
+  name: NC_033907.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_033907.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pseudogymnoascus destructans strain 20631-21 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_033907.1&rettype=gff3&retmode=text
+    file: NC_033907.1.gff3
+    sha256: cc1005341cee4d35cccff1993d675a85818c1e2e640b8da84546feba76292213
+    md5: 2ed8c60b1c9f3102e44653275513507d
+    retrieved: "2026-12-07"

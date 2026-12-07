@@ -1,0 +1,30 @@
+organism: Eschscholzia californica
+taxid: 3467
+assembly:
+  accession: GCF_041429995.1
+  name: dmEscCali1.0.p
+  aliases: [GCA_041429995.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JBCEGH010000330.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3467/GCF_041429995.1-RS_2026_07/GCF_041429995.1_dmEscCali1.0.p_genomic.gff.gz
+    md5: dc5f8bb6c97d98664828254f4a25ad95
+    sha256: 9fd77fa447acaff5b852a3ee846496fd9ff7061549090e62e8b5d84b245c7e71
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3467/GCF_041429995.1-RS_2026_07/GCF_041429995.1_dmEscCali1.0.p_assembly_report.txt
+    md5: ca72c10f1a1396315921b8b87670f4d0
+    sha256: ea6d8075287d282008115c99e774c5cfd4102beb733d06a021c92d9ef7276817
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3467/GCF_041429995.1-RS_2026_07/GCF_041429995.1_dmEscCali1.0.p_protein.faa.gz
+    md5: ef9b45b74bf6f4479627aadfd12ea57c
+    sha256: c5c98ae9a1df915ff32e717247ea1cb57c147b2d58c125c90263ba269e3a0a3c
+    retrieved: "2026-12-06"

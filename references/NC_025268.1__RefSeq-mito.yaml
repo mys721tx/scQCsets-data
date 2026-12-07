@@ -1,0 +1,21 @@
+organism: Mus caroli
+taxid: 10089
+assembly:
+  accession: NC_025268.1
+  name: NC_025268.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025268.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mus caroli isolate R5231 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025268.1&rettype=gff3&retmode=text
+    file: NC_025268.1.gff3
+    sha256: 7c86053d893f015a7aa11910c210c5a0e7ac3382b4bd2138c990be96e1b2c2a7
+    md5: 1cdb791e1d57c1a1d4cb7a69b7ab46a5
+    retrieved: "2026-12-06"

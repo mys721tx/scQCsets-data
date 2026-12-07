@@ -1,0 +1,21 @@
+organism: Meyerozyma guilliermondii
+taxid: 4929
+assembly:
+  accession: NC_022154.1
+  name: NC_022154.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022154.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Meyerozyma guilliermondii strain CBS 2030 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022154.1&rettype=gff3&retmode=text
+    file: NC_022154.1.gff3
+    sha256: c8fe0f95d977c5c44b0083cb9c57956f649083b891ecaff9a9f38f1efef3ba0e
+    md5: 4c6b938c58312d64bb0932601a84409a
+    retrieved: "2026-12-06"

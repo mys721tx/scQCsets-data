@@ -1,0 +1,21 @@
+organism: Sinocyclocheilus anshuiensis
+taxid: 1608454
+assembly:
+  accession: NC_027169.1
+  name: NC_027169.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027169.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sinocyclocheilus anshuiensis mitochondrion,complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027169.1&rettype=gff3&retmode=text
+    file: NC_027169.1.gff3
+    sha256: 7267b890f13c3cae79424f3fb23301a57e680bb76c7af93086ad96d3dc6135a6
+    md5: 503c1b892266ccd7e3af0d42a641e6be
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Sorghum bicolor
+taxid: 4558
+assembly:
+  accession: NC_008360.1
+  name: NC_008360.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008360.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sorghum bicolor mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008360.1&rettype=gff3&retmode=text
+    file: NC_008360.1.gff3
+    sha256: b0518510644381b52cbe701d84e0a3202a09e8e63ffe89a9e8ad4ec95fcb2302
+    md5: 8ed4a9351bdba3611beef36a6cb3793c
+    retrieved: "2026-12-06"

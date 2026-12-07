@@ -1,0 +1,30 @@
+organism: Lobosporangium transversale
+taxid: 64571
+assembly:
+  accession: GCA_002105155.1
+  name: Lobtra1
+  aliases: [GCF_002105155.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_mucoromycota1_collection/lobosporangium_transversale_gca_002105155/Lobosporangium_transversale_gca_002105155.Lobtra1.63.gff3.gz
+    sum: 20841 1805
+    sha256: e6c8f2febec7f5284df8c8263124223c4a5638b13e6c7b91911f39ed195d78aa
+    md5: 481b3e1c2186e95dcc77ae748a087d95
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/105/155/GCA_002105155.1_Lobtra1/GCA_002105155.1_Lobtra1_assembly_report.txt
+    md5: afd084d6aa0334146782320fd61cbf69
+    sha256: 152b270174db39c64e6d2f32c34abf103b321c165f7ba218388334e8688af6b8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_mucoromycota1_collection/lobosporangium_transversale_gca_002105155/pep/Lobosporangium_transversale_gca_002105155.Lobtra1.pep.all.fa.gz
+    sum: 62125 3726
+    sha256: 9b38520b8ff3758e537040cdc2ce498d59bfbe9d3b7f6b4f02c73227ff09add5
+    md5: a1e34ed04cfb48501d4e7d2497f54771
+    retrieved: "2026-12-07"

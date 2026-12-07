@@ -1,0 +1,31 @@
+organism: Clavispora lusitaniae
+taxid: 36911
+assembly:
+  accession: GCF_014636115.1
+  name: ASM1463611v1
+  aliases: [GCA_014636115.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_014636115.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CM025806.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/636/115/GCF_014636115.1_ASM1463611v1/GCF_014636115.1_ASM1463611v1_genomic.gff.gz
+    md5: fb8398d4f4e33ddb01ec76a5bfaf9f1e
+    sha256: c388283839a87666be643b7d7acf80af1ba1a2ffe53f4d8efc0475d53da1a0e7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/636/115/GCF_014636115.1_ASM1463611v1/GCF_014636115.1_ASM1463611v1_assembly_report.txt
+    md5: ed96abee127f33e2a805de7b33f9855a
+    sha256: 22f7370aa67ed3ba38ac75589ab62c20818b2cb20e1679f928663ce562b4ba41
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/636/115/GCF_014636115.1_ASM1463611v1/GCF_014636115.1_ASM1463611v1_protein.faa.gz
+    md5: b081b48d45ea0f64a2eae6105350c4fc
+    sha256: e7fdeecae747415c6679511e4944cd608161ba1f8cea403bf090ee2686910f1c
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Penicillium riverlandense
+taxid: 1903569
+assembly:
+  accession: GCF_028828495.1
+  name: ASM2882849v1
+  aliases: [GCA_028828495.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643202.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028828495.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/495/GCF_028828495.1_ASM2882849v1/GCF_028828495.1_ASM2882849v1_genomic.gff.gz
+    md5: 289cf4d739cd8191432813f2b596be2f
+    sha256: d314131eeef2429591271d297db915198035e4d734eb7e0d3775ddb248d7e722
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/495/GCF_028828495.1_ASM2882849v1/GCF_028828495.1_ASM2882849v1_assembly_report.txt
+    md5: 474dcbe51a72a71f924ec88dab5d7e8a
+    sha256: 30eac647d501dc8a39a4db71c67aaa02b6c4b6b0c38868a6231b59b6239a8f08
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/495/GCF_028828495.1_ASM2882849v1/GCF_028828495.1_ASM2882849v1_protein.faa.gz
+    md5: 2df9f07ec8cc8acee710f8f3c1801018
+    sha256: b5fff308bb8ffa095d6e2b939554bf968e38ffc285cecf02edc522bbe860a887
+    retrieved: "2026-12-07"

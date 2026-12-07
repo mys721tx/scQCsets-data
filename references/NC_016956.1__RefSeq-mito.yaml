@@ -1,0 +1,21 @@
+organism: Periplaneta americana
+taxid: 6978
+assembly:
+  accession: NC_016956.1
+  name: NC_016956.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016956.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Periplaneta americana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016956.1&rettype=gff3&retmode=text
+    file: NC_016956.1.gff3
+    sha256: 9bdea9a25c1a764321c6f9501241ea2d65af6f1ee6987b3cb852ab02d21e03bd
+    md5: 9fa68f2a17492692e2702de9786f582a
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Plecotus auritus
+taxid: 61862
+assembly:
+  accession: GCF_963455305.1
+  name: mPleAur1.1
+  aliases: [GCA_963455305.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963455305.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OY734038.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/455/305/GCF_963455305.1_mPleAur1.1/GCF_963455305.1_mPleAur1.1_genomic.gff.gz
+    md5: c8b20add9812f5355f7338ef4d721247
+    sha256: 325853cf4f20058c0f8cd919d5804b995c3e0d35f00bfd1ff9d758af1bb98fb2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/455/305/GCF_963455305.1_mPleAur1.1/GCF_963455305.1_mPleAur1.1_assembly_report.txt
+    md5: 16193c47fd6664d718ca7d28a28eda5e
+    sha256: e3814f02a0106ca0c5eec5ea1b44cc10cf1abcb6c73eaec1db0c51dc4c815a8e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/455/305/GCF_963455305.1_mPleAur1.1/GCF_963455305.1_mPleAur1.1_protein.faa.gz
+    md5: 1d29249ef19da2210e45396bc49a42f3
+    sha256: b470fb1776b5ffd6fe4208b8c0e084c2579ee0058f1922b29e11329fbacf08ca
+    retrieved: "2026-12-07"

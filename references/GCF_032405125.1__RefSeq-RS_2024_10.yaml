@@ -1,0 +1,28 @@
+organism: Capricornis sumatraensis
+taxid: 34865
+assembly:
+  accession: GCF_032405125.1
+  name: serow.2
+  aliases: [GCA_032405125.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: NC_020629.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34865/GCF_032405125.1-RS_2024_10/GCF_032405125.1_serow.2_genomic.gff.gz
+    md5: 908eb793d2f81765e49e4798d9864c8a
+    sha256: d25f9c3209622edf9a2c4f0f22c2ea92fed0d7c189f3b70d90fc2b89296dddff
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34865/GCF_032405125.1-RS_2024_10/GCF_032405125.1_serow.2_assembly_report.txt
+    md5: 190e0574b4d454782060f9a6851261d7
+    sha256: 4bd287877ef3d4ee4718927b6e5cbc98bc6aba62039b2a1689ade63b3030911f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34865/GCF_032405125.1-RS_2024_10/GCF_032405125.1_serow.2_protein.faa.gz
+    md5: bc3d324e981fc81d2a27e8b655572e20
+    sha256: f722f9307e6a9eb80f2cf40ccee3fccf4da1e54ac1eaa19a135e351bd8c75955
+    retrieved: "2026-12-06"

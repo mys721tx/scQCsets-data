@@ -1,0 +1,31 @@
+organism: Penicillium psychrofluorescens
+taxid: 3158075
+assembly:
+  accession: GCF_964197705.1
+  name: Pfluo_KMR99
+  aliases: [GCA_964197705.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964197705.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ078167.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/197/705/GCF_964197705.1_Pfluo_KMR99/GCF_964197705.1_Pfluo_KMR99_genomic.gff.gz
+    md5: dc787e82d09cb7e74216f3d4cefb5a1e
+    sha256: bccb30ed5042d34a772da100d828e7f3ac2977bd541d0d0cf4f76481790d10ac
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/197/705/GCF_964197705.1_Pfluo_KMR99/GCF_964197705.1_Pfluo_KMR99_assembly_report.txt
+    md5: b13ea948be1395dd8296b8fabd6e402c
+    sha256: c15649edb6e4808fbd4804aadba45eb7b350f53d41e74bb4f5f301c4596dc271
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/197/705/GCF_964197705.1_Pfluo_KMR99/GCF_964197705.1_Pfluo_KMR99_protein.faa.gz
+    md5: 726323d36b2a52d973d88f7ec4bcbad0
+    sha256: 498f8d65cd3ea8e801a032892c3c5e9bed43d9c7ef316e31cafb666121553e7e
+    retrieved: "2026-12-07"

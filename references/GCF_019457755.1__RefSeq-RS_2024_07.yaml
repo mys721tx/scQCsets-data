@@ -1,0 +1,30 @@
+organism: Venturia canescens
+taxid: 32260
+assembly:
+  accession: GCF_019457755.1
+  name: ASM1945775v1
+  aliases: [GCA_019457755.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32260/GCF_019457755.1-RS_2024_07/GCF_019457755.1_ASM1945775v1_genomic.gff.gz
+    md5: 17069ab7391a8ecf57d2236d8bbfdd2b
+    sha256: 69629130dab2199b2111d1a0f74a62bc5ad35ffa200bcebd4585181b5a97c0a0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32260/GCF_019457755.1-RS_2024_07/GCF_019457755.1_ASM1945775v1_assembly_report.txt
+    md5: 500dd37cc315112edf89c333636b7e67
+    sha256: a801e5b3039c811711b944ac452d7562b967449b3ecf09e36ec35d23a0e73a70
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32260/GCF_019457755.1-RS_2024_07/GCF_019457755.1_ASM1945775v1_protein.faa.gz
+    md5: ec3b2d71b786372aeefe72bcfc81757b
+    sha256: 8f5f12a2ee087058bf5077d6ade82ee241773cab3655da0f5d76d8ee9721c182
+    retrieved: "2026-12-06"

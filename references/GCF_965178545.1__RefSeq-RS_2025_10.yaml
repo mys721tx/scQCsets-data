@@ -1,0 +1,30 @@
+organism: Coloeus monedula
+taxid: 30423
+assembly:
+  accession: GCF_965178545.1
+  name: bColMon1.hap1.1
+  aliases: [GCA_965178545.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_028120144.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965178545.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/178/545/GCF_965178545.1_bColMon1.hap1.1/GCF_965178545.1_bColMon1.hap1.1_genomic.gff.gz
+    md5: f6e6a918549d49c6636b8bace325eba8
+    sha256: 33eaad837215bb5730061e53aba7c067adb8ad73dc1d932736b6c9e2b8d42f51
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/178/545/GCF_965178545.1_bColMon1.hap1.1/GCF_965178545.1_bColMon1.hap1.1_assembly_report.txt
+    md5: 546e5f52c84131af0502138dfbb28edf
+    sha256: 9885d2d835c2cd41b48846509f5afc95b88e720275dfd9f4b70e50099a12a5e8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/178/545/GCF_965178545.1_bColMon1.hap1.1/GCF_965178545.1_bColMon1.hap1.1_protein.faa.gz
+    md5: 44065bdd113a2f82cd2db055a2a93d70
+    sha256: 66ba5d09b51b50d5edf8d45c75b022bff43f2179ee4d009d90be977ffaee4fb9
+    retrieved: "2026-12-06"

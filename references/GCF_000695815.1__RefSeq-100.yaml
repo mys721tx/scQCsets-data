@@ -1,0 +1,30 @@
+organism: Acanthisitta chloris
+taxid: 57068
+assembly:
+  accession: GCF_000695815.1
+  name: ASM69581v1
+  aliases: [GCA_000695815.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57068/100/GCF_000695815.1_ASM69581v1/GCF_000695815.1_ASM69581v1_genomic.gff.gz
+    md5: 5ce804b8a3555c3b09fe5c2f57e11bb0
+    sha256: 9e717d2d2f8157bb101a0596bc83b42fda3a0c39eddc406cbafc42ffe10abb04
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57068/100/GCF_000695815.1_ASM69581v1/GCF_000695815.1_ASM69581v1_assembly_report.txt
+    md5: 4b0bd5d443da3aefea1c383a6e78d7be
+    sha256: a1103b27f718ac1a61bf400d23b3936c6d56f64f311d5c97f2eed2f1129cc653
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57068/100/GCF_000695815.1_ASM69581v1/GCF_000695815.1_ASM69581v1_protein.faa.gz
+    md5: f1428589ef76ed3af33867d408a35553
+    sha256: 2473a9afccb47f6884fab1adc06bfa776beb1db38e432257ab00e206a04fc237
+    retrieved: "2026-12-07"

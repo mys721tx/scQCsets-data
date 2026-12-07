@@ -1,0 +1,28 @@
+organism: Galleria mellonella
+taxid: 7137
+assembly:
+  accession: GCF_026898425.1
+  name: CSIRO_AGI_GalMel_v1
+  aliases: [GCA_026898425.1]
+annotation:
+  source: RefSeq
+  release: RS_2022_12
+mito: NC_028532.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7137/GCF_026898425.1-RS_2022_12/GCF_026898425.1_CSIRO_AGI_GalMel_v1_genomic.gff.gz
+    md5: d70d657d4c9d414f363288e6176d7f7a
+    sha256: dd5c75d23a69f25b8275cabb9e97852b8a6f4ac102c7341d328df1e468828def
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7137/GCF_026898425.1-RS_2022_12/GCF_026898425.1_CSIRO_AGI_GalMel_v1_assembly_report.txt
+    md5: 40b32a798b7ee8523f280143df5935b5
+    sha256: 43b9179c0c3eb48ffa841ea420f079216b4ce06c3c1338776bdf50236131934d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7137/GCF_026898425.1-RS_2022_12/GCF_026898425.1_CSIRO_AGI_GalMel_v1_protein.faa.gz
+    md5: 866463fcde6fe355733dbb395e821c23
+    sha256: 90789b6c58c69c3233e4b9cc17886af2d538e230bd0a351bc317e391c9f9971e
+    retrieved: "2026-12-06"

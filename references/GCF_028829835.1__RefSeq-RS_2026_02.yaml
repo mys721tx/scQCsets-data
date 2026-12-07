@@ -1,0 +1,30 @@
+organism: Penicillium mononematosum
+taxid: 268346
+assembly:
+  accession: GCF_028829835.1
+  name: ASM2882983v1
+  aliases: [GCA_028829835.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643274.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028829835.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/835/GCF_028829835.1_ASM2882983v1/GCF_028829835.1_ASM2882983v1_genomic.gff.gz
+    md5: 785989c6927641000a53be604683d319
+    sha256: 203760814d6e6ac704e9582b9de2366860c3f8a4057a5ef5e23a5e5709aca5d1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/835/GCF_028829835.1_ASM2882983v1/GCF_028829835.1_ASM2882983v1_assembly_report.txt
+    md5: 38e9db943262baf1010344a4bd4c11ba
+    sha256: e7e914fa2ba4cb919604fe9cd141d226d48c7b2b0a3e85a29f279aaf93268a4c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/835/GCF_028829835.1_ASM2882983v1/GCF_028829835.1_ASM2882983v1_protein.faa.gz
+    md5: 145174c77b545bfd6070317ac990b010
+    sha256: 9e2f049784df828f01589f814f505ae40f165efb7c9160cc2110fa591b680287
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Phaeoacremonium minimum UCRPA7
+taxid: 1286976
+assembly:
+  accession: GCF_000392275.1
+  name: UCRPA7V03
+  aliases: [GCA_000392275.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_UC_Davis
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by UC Davis. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/392/275/GCF_000392275.1_UCRPA7V03/GCF_000392275.1_UCRPA7V03_genomic.gff.gz
+    md5: 90d03742e9132dc0ec3acdc255375dce
+    sha256: 3448035e36019a75413a8719ae1c4220ecb7d37263346d937d398ae2a427f389
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/392/275/GCF_000392275.1_UCRPA7V03/GCF_000392275.1_UCRPA7V03_assembly_report.txt
+    md5: 6c357f87d47abe54a0cb516716f9ba8f
+    sha256: 3ebaf767eb3f3cf89bf30465019fccc9a050bff7bb82eaecc8c2f19d0b1b1d2f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/392/275/GCF_000392275.1_UCRPA7V03/GCF_000392275.1_UCRPA7V03_protein.faa.gz
+    md5: 8cf322d4d9433a78dbc04d1759db80f5
+    sha256: 45da239410307086d2bfdaee3b464b2453fa28080b44431a7cfd5a1242f08174
+    retrieved: "2026-12-07"

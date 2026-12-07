@@ -1,0 +1,28 @@
+organism: Amblyomma maculatum
+taxid: 34609
+assembly:
+  accession: GCF_055883805.1
+  name: ASM5588380v1
+  aliases: [GCA_055883805.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_067898.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34609/GCF_055883805.1-RS_2026_06/GCF_055883805.1_ASM5588380v1_genomic.gff.gz
+    md5: 12624f451a73445088bc5c926d450d4c
+    sha256: 4decd4e338a38318b483bc0ee937fcf2f929e6da832267a8fe3c55bf31c76e06
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34609/GCF_055883805.1-RS_2026_06/GCF_055883805.1_ASM5588380v1_assembly_report.txt
+    md5: 68fd7021e20de94dfd36945f42b8f332
+    sha256: 08f7610053130efadf45269014cb83a4b2aeda8f85e9fe3a56b0223b68378940
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34609/GCF_055883805.1-RS_2026_06/GCF_055883805.1_ASM5588380v1_protein.faa.gz
+    md5: 3255482737269906a4f02c23fafd2a48
+    sha256: 0eb5af3573a5f7913cdae2a05a403eec5c677269ff82b6fde259c4ea47b7db40
+    retrieved: "2026-12-06"

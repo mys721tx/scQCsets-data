@@ -1,0 +1,21 @@
+organism: Rosa chinensis
+taxid: 74649
+assembly:
+  accession: NC_065236.1
+  name: NC_065236.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065236.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rosa chinensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065236.1&rettype=gff3&retmode=text
+    file: NC_065236.1.gff3
+    sha256: 0dd5e5cbaf0af42146d0f98d9a5758db88742694c63c1f33d3c749073f0ed827
+    md5: dbb06abcb750c206ec61404ccc3bce8f
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Mirounga leonina
+taxid: 9715
+assembly:
+  accession: GCF_011800145.1
+  name: KU_Mleo_1.0
+  aliases: [GCA_011800145.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_008422.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9715/100/GCF_011800145.1_KU_Mleo_1.0/GCF_011800145.1_KU_Mleo_1.0_genomic.gff.gz
+    md5: ddad742892aa425616318e667a534e10
+    sha256: d50eeda4f542de57bc11e0ccc46692e9ec71f4ad17b49231e09cac82a266fcf3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9715/100/GCF_011800145.1_KU_Mleo_1.0/GCF_011800145.1_KU_Mleo_1.0_assembly_report.txt
+    md5: 7f9a764dbc388c97be81acf5a4f69b65
+    sha256: fd8f4737ea0298ada745924373d804a72d564d798633e8f26ac90ac4f500c377
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9715/100/GCF_011800145.1_KU_Mleo_1.0/GCF_011800145.1_KU_Mleo_1.0_protein.faa.gz
+    md5: a5ec96eaf43f4def5e524870ff2d5fd9
+    sha256: ae9b56b947e46961939dadb93f191fbe938f081696748755ebd573dd3f175b05
+    retrieved: "2026-12-06"

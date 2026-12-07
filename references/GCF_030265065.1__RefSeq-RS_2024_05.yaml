@@ -1,0 +1,30 @@
+organism: Corythoichthys intestinalis
+taxid: 161448
+assembly:
+  accession: GCF_030265065.1
+  name: ASM3026506v1
+  aliases: [GCA_030265065.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161448/GCF_030265065.1-RS_2024_05/GCF_030265065.1_ASM3026506v1_genomic.gff.gz
+    md5: 9954b3f28e5d462037c6efcbf7d74fd6
+    sha256: 9f781bebb44812b02f9dceae4df89de30b45ba660d10d6ae5d02ad756ae47d77
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161448/GCF_030265065.1-RS_2024_05/GCF_030265065.1_ASM3026506v1_assembly_report.txt
+    md5: a7f898afc1f45395c1de4ae3cfe47c89
+    sha256: 624de0843724777266594b23c7acf6560d4bd231a1987a484843cfcea9cde2e5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161448/GCF_030265065.1-RS_2024_05/GCF_030265065.1_ASM3026506v1_protein.faa.gz
+    md5: c4d9a73821cbe80f4b2b769f54512fa3
+    sha256: 9610a0fa135d347aefe72ec2ce4862cb265ab054964f549ab3644d52fe59dff7
+    retrieved: "2026-12-07"

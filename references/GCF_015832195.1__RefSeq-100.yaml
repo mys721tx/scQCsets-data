@@ -1,0 +1,28 @@
+organism: Motacilla alba alba
+taxid: 1094192
+assembly:
+  accession: GCF_015832195.1
+  name: Motacilla_alba_V1.0_pri
+  aliases: [GCA_015832195.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_029229.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1094192/100/GCF_015832195.1_Motacilla_alba_V1.0_pri/GCF_015832195.1_Motacilla_alba_V1.0_pri_genomic.gff.gz
+    md5: 77be5cf524a989eb022f687cfe4ffc60
+    sha256: d7b3b78b812963825b33a8e3af082e4229cc4c8840ce1e63a407a238138d48a1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1094192/100/GCF_015832195.1_Motacilla_alba_V1.0_pri/GCF_015832195.1_Motacilla_alba_V1.0_pri_assembly_report.txt
+    md5: 1829f74d4ce428fe155c7945a11a4832
+    sha256: 478ad72f0a9e44a7058a382d90ddf7d11ba32a1140833a8a24719e0c49fd979d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1094192/100/GCF_015832195.1_Motacilla_alba_V1.0_pri/GCF_015832195.1_Motacilla_alba_V1.0_pri_protein.faa.gz
+    md5: 3a9144d97142b1543308facd1e48e37c
+    sha256: 47f2197dbee5e728a9d11124198963d41da67747c0719ba79af1a474fbd03d4a
+    retrieved: "2026-12-06"

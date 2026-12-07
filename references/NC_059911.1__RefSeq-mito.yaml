@@ -1,0 +1,21 @@
+organism: Penicillium canescens
+taxid: 5083
+assembly:
+  accession: NC_059911.1
+  name: NC_059911.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_059911.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Penicillium canescens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_059911.1&rettype=gff3&retmode=text
+    file: NC_059911.1.gff3
+    sha256: 694c4c70afb729ced225fc90f4692138015516bc9225d4b527ac973e69028458
+    md5: bf989752296d927b2be45ebd642a003c
+    retrieved: "2026-12-06"

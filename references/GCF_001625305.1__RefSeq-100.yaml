@@ -1,0 +1,28 @@
+organism: Branchiostoma belcheri
+taxid: 7741
+assembly:
+  accession: GCF_001625305.1
+  name: Haploidv18h27
+  aliases: [GCA_001625305.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_004537.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7741/100/GCF_001625305.1_Haploidv18h27/GCF_001625305.1_Haploidv18h27_genomic.gff.gz
+    md5: 730efb9ad3f4414070b08d6f129df9ac
+    sha256: 67f0424eb27bcb5d277fc15f02bfe3b8171f9c5bfd24bf901d05aa5616823c04
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7741/100/GCF_001625305.1_Haploidv18h27/GCF_001625305.1_Haploidv18h27_assembly_report.txt
+    md5: e94f2dfdd0c6aa64f1c4459256428d38
+    sha256: da6b2218f7400aa1f5239c32e589a4ecb0c426f53d6ad2d83136eaf857ae5a9e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7741/100/GCF_001625305.1_Haploidv18h27/GCF_001625305.1_Haploidv18h27_protein.faa.gz
+    md5: 360be09fde82704864c2fa08ef7d1611
+    sha256: e074b96d9bc65854c36abbde4a28f62d3ed828c74cb9c520fbbbc46fd3a70374
+    retrieved: "2026-12-06"

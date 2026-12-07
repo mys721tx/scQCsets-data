@@ -1,0 +1,28 @@
+organism: Nannospalax galili
+taxid: 1026970
+assembly:
+  accession: GCF_000622305.1
+  name: S.galili_v1.0
+  aliases: [GCA_000622305.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_020754.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1026970/102/GCF_000622305.1_S.galili_v1.0/GCF_000622305.1_S.galili_v1.0_genomic.gff.gz
+    md5: b2fa31f28705da6f00f88ff7d5232422
+    sha256: 4ac2607983d2a3eb30a42c8ebac32da2b117790699f2de96d1d4d6a652490dc0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1026970/102/GCF_000622305.1_S.galili_v1.0/GCF_000622305.1_S.galili_v1.0_assembly_report.txt
+    md5: c9c8eb3be1b5c3946fc3d146a4cb0e19
+    sha256: 78911d87fabf145dd86ae6236f7ddcfedc4a8d3a33cf975a525d09f311d78bb7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1026970/102/GCF_000622305.1_S.galili_v1.0/GCF_000622305.1_S.galili_v1.0_protein.faa.gz
+    md5: e7b789f88b3eabe45f716a90d1f5c837
+    sha256: b5f938c47832a065b5bbbbfb19f862d0e46c7280664bf5960ae3763a30d18391
+    retrieved: "2026-12-07"

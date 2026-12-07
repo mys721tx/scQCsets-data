@@ -1,0 +1,21 @@
+organism: Candida albicans SC5314
+taxid: 237561
+assembly:
+  accession: NC_002653.1
+  name: NC_002653.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002653.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida albicans SC5314 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002653.1&rettype=gff3&retmode=text
+    file: NC_002653.1.gff3
+    sha256: 56852de54a9aa631d807b03cd823b2cb89e4d074f14e157ec702a4b8f7efe5e6
+    md5: 5e63d35d693844e28bbd279147e000d2
+    retrieved: "2026-12-06"

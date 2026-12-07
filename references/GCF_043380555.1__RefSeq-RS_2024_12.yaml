@@ -1,0 +1,28 @@
+organism: Nothobranchius furzeri
+taxid: 105023
+assembly:
+  accession: GCF_043380555.1
+  name: NfurGRZ-RIMD1
+  aliases: [GCA_043380555.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_011814.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105023/GCF_043380555.1-RS_2024_12/GCF_043380555.1_NfurGRZ-RIMD1_genomic.gff.gz
+    md5: 26f6d817ec4ca7c4211180de9073a6a7
+    sha256: 1e90d1b25735c203fe10c582a866097d0ee38df64d0c4b1b616782e0e465205c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105023/GCF_043380555.1-RS_2024_12/GCF_043380555.1_NfurGRZ-RIMD1_assembly_report.txt
+    md5: d1a2b2e2f2977d42ddb7cee90c9799f7
+    sha256: 1b0721f33da26adf861c97cc8db4d9d2d6c6d3b9714a0f10aecc4e24a0192c87
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105023/GCF_043380555.1-RS_2024_12/GCF_043380555.1_NfurGRZ-RIMD1_protein.faa.gz
+    md5: fe37521b883169365529b3a9dbfbc4b3
+    sha256: bf4d2a7d495381be15abc8aa5bdb1113b4317c16e13b32eea1ffd415667483e8
+    retrieved: "2026-12-07"

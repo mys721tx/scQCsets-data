@@ -1,0 +1,28 @@
+organism: Anopheles marshallii
+taxid: 1521116
+assembly:
+  accession: GCF_943734725.1
+  name: idAnoMarsDA_429_01
+  aliases: [GCA_943734725.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_064607.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1521116/GCF_943734725.1-RS_2023_02/GCF_943734725.1_idAnoMarsDA_429_01_genomic.gff.gz
+    md5: e4b9e7b5fb3a18d559a9530bbfaa66d9
+    sha256: 6c69eba58fd97903e4cede4a4946cff52b0f4ed40f34f51a512341deedc15df5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1521116/GCF_943734725.1-RS_2023_02/GCF_943734725.1_idAnoMarsDA_429_01_assembly_report.txt
+    md5: 3a4968be74e99edf56a600cc759ad265
+    sha256: 6ed3026d4fd51ac9e4cd8f50ff514a4b05aac67c1dd7c8968bcae4610a8069ec
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1521116/GCF_943734725.1-RS_2023_02/GCF_943734725.1_idAnoMarsDA_429_01_protein.faa.gz
+    md5: 21ea48bc503cd6d485d0df0aed16c43e
+    sha256: e7fd5c0e0c0db344b5fd38b00309cb0f157e2cd00410ae03b2e89b82838ab861
+    retrieved: "2026-12-07"

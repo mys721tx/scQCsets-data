@@ -1,0 +1,21 @@
+organism: Panthera leo persica
+taxid: 83386
+assembly:
+  accession: NC_018053.1
+  name: NC_018053.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018053.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Panthera leo persica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018053.1&rettype=gff3&retmode=text
+    file: NC_018053.1.gff3
+    sha256: 2e127228eb7518af407bc9d0210ad58bd87b262c67545a692a630792d0fa0e34
+    md5: cc0a612afb3cea7669d64dc0a96517ac
+    retrieved: "2026-12-06"

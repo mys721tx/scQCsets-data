@@ -1,0 +1,30 @@
+organism: Rhinolophus hipposideros
+taxid: 77218
+assembly:
+  accession: GCF_964194185.1
+  name: mRhiHip2.hap1.1
+  aliases: [GCA_964194185.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NW_027669499.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964194185.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/194/185/GCF_964194185.1_mRhiHip2.hap1.1/GCF_964194185.1_mRhiHip2.hap1.1_genomic.gff.gz
+    md5: bf60d969cdbb5d9965af88507f4ef978
+    sha256: 541ba50352d13fc0ae8e0769485dfd856fa934dc7467faa27fb73b86c13fdf7e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/194/185/GCF_964194185.1_mRhiHip2.hap1.1/GCF_964194185.1_mRhiHip2.hap1.1_assembly_report.txt
+    md5: 88858c4450454e7915626de043ad3ad7
+    sha256: 6c388b618b9a6211d0675039c250b7204997b71ef646557dcd7bc57772e7d56f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/194/185/GCF_964194185.1_mRhiHip2.hap1.1/GCF_964194185.1_mRhiHip2.hap1.1_protein.faa.gz
+    md5: f09ca45116e12f751e4bf3d1ddabfbac
+    sha256: 5f77dd4065d73183155f282444dec993f39523cda7984b3dddf5d45e939802d2
+    retrieved: "2026-12-07"

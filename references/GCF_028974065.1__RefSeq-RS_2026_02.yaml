@@ -1,0 +1,31 @@
+organism: Penicillium cinerascens
+taxid: 70096
+assembly:
+  accession: GCF_028974065.1
+  name: ASM2897406v1
+  aliases: [GCA_028974065.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028974065.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/974/065/GCF_028974065.1_ASM2897406v1/GCF_028974065.1_ASM2897406v1_genomic.gff.gz
+    md5: c54cac9edd18fdd4cddc62ce9cb4aefa
+    sha256: d085707a7c1a785c45bb479461eac6a95c9c906a0ff15e097da98d08914f8531
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/974/065/GCF_028974065.1_ASM2897406v1/GCF_028974065.1_ASM2897406v1_assembly_report.txt
+    md5: eb1b1b998c32e04f5690c0081c706c7a
+    sha256: d90ac668815ab9b082a472bdce8197d6dfe178e27d2eff8a8baeef83b0172eec
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/974/065/GCF_028974065.1_ASM2897406v1/GCF_028974065.1_ASM2897406v1_protein.faa.gz
+    md5: a627ad6e43438e35a9d385403d504ada
+    sha256: 28a48e443a770353e6ae72cb0fd26f9a9e7cb90676646227010fdb719477d294
+    retrieved: "2026-12-07"

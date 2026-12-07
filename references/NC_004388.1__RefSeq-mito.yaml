@@ -1,0 +1,21 @@
+organism: Gambusia affinis
+taxid: 33528
+assembly:
+  accession: NC_004388.1
+  name: NC_004388.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004388.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gambusia affinis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004388.1&rettype=gff3&retmode=text
+    file: NC_004388.1.gff3
+    sha256: f41c9550572a08eb15b91e6bea328cf6f9320773ff0ec784b7084cd17744417b
+    md5: 0bf19b03c822f0cb9b346929c05e06ae
+    retrieved: "2026-12-06"

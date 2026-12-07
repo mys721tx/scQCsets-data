@@ -1,0 +1,21 @@
+organism: Chrysemys picta
+taxid: 8479
+assembly:
+  accession: NC_002073.3
+  name: NC_002073.3
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002073.3
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chrysemys picta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002073.3&rettype=gff3&retmode=text
+    file: NC_002073.3.gff3
+    sha256: 3f03c0d14b8de9c98b4d31fc34d1f0f1bc10b1fdb0c342b1044fd6b4518bfacd
+    md5: 91fa31e25fbfc63b2bc6cc16bf3207ff
+    retrieved: "2026-12-06"

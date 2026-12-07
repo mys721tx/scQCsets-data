@@ -1,0 +1,21 @@
+organism: Apis laboriosa
+taxid: 183418
+assembly:
+  accession: NC_036155.2
+  name: NC_036155.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036155.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Apis laboriosa mitochondrial DNA, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036155.2&rettype=gff3&retmode=text
+    file: NC_036155.2.gff3
+    sha256: da69563282d2d7961c30c8ef32f84a1e0afeb327295bd5273cf87d0bd7ac93d5
+    md5: 84b586762d1c8b03da508f97608e5bae
+    retrieved: "2026-12-07"

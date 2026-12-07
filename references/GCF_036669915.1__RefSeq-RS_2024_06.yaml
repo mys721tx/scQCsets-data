@@ -1,0 +1,30 @@
+organism: Pocillopora verrucosa
+taxid: 203993
+assembly:
+  accession: GCF_036669915.1
+  name: ASM3666991v2
+  aliases: [GCA_036669915.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/203993/GCF_036669915.1-RS_2024_06/GCF_036669915.1_ASM3666991v2_genomic.gff.gz
+    md5: 340bdb550c7edaeac2ba3f3e05057db4
+    sha256: 9450c26bf3cecf194bcc2ed17a0216da83c90b45814b8f8bc1ebe013e8347b9c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/203993/GCF_036669915.1-RS_2024_06/GCF_036669915.1_ASM3666991v2_assembly_report.txt
+    md5: 0630ef60ae88c87e132b820b5a33bc56
+    sha256: 155f311f2d06bca24b3b5dd42f4a8dcec47d26bc52b59fdd5d8a30f69ce816bb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/203993/GCF_036669915.1-RS_2024_06/GCF_036669915.1_ASM3666991v2_protein.faa.gz
+    md5: f824d190b7897297b74806db4e812030
+    sha256: 836a1da02a7a4253a1a4f22b7d4ef96f22f9b25d7d2e902a3f4ac20ab90d79bc
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Nannospalax galili
+taxid: 1026970
+assembly:
+  accession: GCA_000622305.1
+  name: S.galili_v1.0
+  aliases: [GCF_000622305.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/nannospalax_galili/Nannospalax_galili.S.galili_v1.0.116.gff3.gz
+    sum: 24787 13112
+    sha256: d320b083b20e48a5282a979f18d86a9e5a8148cb90da45dd50c3775a1b9eeb0c
+    md5: 1c80903ee3d51ece647471f14a76fc2c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/622/305/GCA_000622305.1_S.galili_v1.0/GCA_000622305.1_S.galili_v1.0_assembly_report.txt
+    md5: 2ab282eda9ce16bdfdf50f8e4bc4a6f8
+    sha256: a3d93ddca54be37c624426c26e2ca3e6977274bcb97a0a6bed0d55f6de67df86
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/nannospalax_galili/pep/Nannospalax_galili.S.galili_v1.0.pep.all.fa.gz
+    sum: 3717 7639
+    sha256: 00f6e6a1cb0c36cbcff9b8ef09424ab408a696b08e99f1f3c9c395dff0015c42
+    md5: b145c4397bbb575e0e6a299f36fc929f
+    retrieved: "2026-12-07"

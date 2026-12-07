@@ -1,0 +1,21 @@
+organism: Purpureocillium lilacinum
+taxid: 33203
+assembly:
+  accession: NC_056378.1
+  name: NC_056378.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_056378.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Purpureocillium lilacinum strain WS1608 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_056378.1&rettype=gff3&retmode=text
+    file: NC_056378.1.gff3
+    sha256: f8430a52d31e781ad69f163a5a1aa290c291e8cc2f388d5256c2936ef560b987
+    md5: ebe16bcfc5dbab3b17b1a00df50d42c2
+    retrieved: "2026-12-06"

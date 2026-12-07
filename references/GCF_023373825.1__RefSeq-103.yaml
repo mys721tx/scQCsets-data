@@ -1,0 +1,28 @@
+organism: Bactrocera dorsalis
+taxid: 27457
+assembly:
+  accession: GCF_023373825.1
+  name: ASM2337382v1
+  aliases: [GCA_023373825.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: NC_008748.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27457/103/GCF_023373825.1_ASM2337382v1/GCF_023373825.1_ASM2337382v1_genomic.gff.gz
+    md5: ce1627eb7f9cd57954319add0af0e2c4
+    sha256: 099106542b43b54e9472f87cc8a5d3bdead305d16af17374db6a55f2504edb6b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27457/103/GCF_023373825.1_ASM2337382v1/GCF_023373825.1_ASM2337382v1_assembly_report.txt
+    md5: 45194dbf3da854f1e0bf24a42d46d4b0
+    sha256: 802e7227017ae53c4eb89a78ec941ca09405954cde88bd351d8322773bcc162b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27457/103/GCF_023373825.1_ASM2337382v1/GCF_023373825.1_ASM2337382v1_protein.faa.gz
+    md5: 17aea83efddb856169b9c18bee30ff22
+    sha256: e79fefc5c90938c15e25d0d5210c9f417fff28a1cbb764d88d2efec540738cad
+    retrieved: "2026-12-06"

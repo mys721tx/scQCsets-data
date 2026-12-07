@@ -1,0 +1,30 @@
+organism: Drosophila virilis
+taxid: 7244
+assembly:
+  accession: GCF_030788295.1
+  name: Dvir_AGI_RSII-ME
+  aliases: [GCA_030788295.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7244/GCF_030788295.1-RS_2024_12/GCF_030788295.1_Dvir_AGI_RSII-ME_genomic.gff.gz
+    md5: da8d313b613f82dd3314af11fa819554
+    sha256: 2ef2eedb7eec0b6c04f8a253ab3bea4175c68746f88af75e6028733c462b4728
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7244/GCF_030788295.1-RS_2024_12/GCF_030788295.1_Dvir_AGI_RSII-ME_assembly_report.txt
+    md5: 0a32d74fd50ac35657e372e9b1c53ba4
+    sha256: 1e1999cb38104b2b4d8ee49cd89f9bbb0dc86d4201dc742820bdfb4b5883c836
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7244/GCF_030788295.1-RS_2024_12/GCF_030788295.1_Dvir_AGI_RSII-ME_protein.faa.gz
+    md5: e125179fd9234a66ebdac3f1febab0a6
+    sha256: da1a9e1dd293e6e03626be456bfd06e4bd9f4f5eae27659ef1ff438f8986e7c2
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Crotalus viridis
+taxid: 8739
+assembly:
+  accession: GCF_059756665.1
+  name: UTA_croVir_4.1
+  aliases: [GCA_059756665.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM186161.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8739/GCF_059756665.1-RS_2026_11/GCF_059756665.1_UTA_croVir_4.1_genomic.gff.gz
+    md5: 8086134010ced27622cda467b77b9bd0
+    sha256: 9be21506b512f10d3f8d874b89cb6c3a24473e9d839d33902f04391f99c744ff
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8739/GCF_059756665.1-RS_2026_11/GCF_059756665.1_UTA_croVir_4.1_assembly_report.txt
+    md5: eedde36396b991892e6125cd5381d35c
+    sha256: fcc207e265ae0697dcc130d6377e6bc2dcf08cce144a18913faf4ecb2a6d6a9d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8739/GCF_059756665.1-RS_2026_11/GCF_059756665.1_UTA_croVir_4.1_protein.faa.gz
+    md5: 0ac3dcfefca2aabae74be19ca5180180
+    sha256: b79169e190df311f8117a1fe00bc594eb83568ead4cab9468036105436490c71
+    retrieved: "2026-12-06"

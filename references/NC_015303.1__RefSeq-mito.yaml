@@ -1,0 +1,21 @@
+organism: Plasmodium berghei
+taxid: 5821
+assembly:
+  accession: NC_015303.1
+  name: NC_015303.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015303.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plasmodium berghei mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015303.1&rettype=gff3&retmode=text
+    file: NC_015303.1.gff3
+    sha256: 548e31781e6d64dfcf03fd542d98f84a02e943808c89b3678936362395ab59b6
+    md5: 8bef3b69ff32dfcc840ee2c41b4c17da
+    retrieved: "2026-12-06"

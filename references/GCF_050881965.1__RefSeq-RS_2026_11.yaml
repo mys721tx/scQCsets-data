@@ -1,0 +1,28 @@
+organism: Cyprinus carpio
+taxid: 7962
+assembly:
+  accession: GCF_050881965.1
+  name: ASM5088196v1
+  aliases: [GCA_050881965.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_001606.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7962/GCF_050881965.1-RS_2026_11/GCF_050881965.1_ASM5088196v1_genomic.gff.gz
+    md5: 16df4ab8d70b1e01142f2cd364bca777
+    sha256: 5fe70b7d27ae339b214e4ea753bbc1c50784f5af4d9504ef3e6e6fe22d264720
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7962/GCF_050881965.1-RS_2026_11/GCF_050881965.1_ASM5088196v1_assembly_report.txt
+    md5: 5bc12d0ea506490f12c34687859562c7
+    sha256: aae7f111c9c07e8b2b85643d36de35eb7951689ebf077474a0e7aef434761806
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7962/GCF_050881965.1-RS_2026_11/GCF_050881965.1_ASM5088196v1_protein.faa.gz
+    md5: 554f1aca8a457ac5e473c9b7eea9cee0
+    sha256: 0144838ee94cdb2b9045f7373ddb65859b6418f12e7e54b49112ee1f33bbc9d8
+    retrieved: "2026-12-06"

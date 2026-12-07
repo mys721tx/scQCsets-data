@@ -1,0 +1,28 @@
+organism: Misgurnus anguillicaudatus
+taxid: 75329
+assembly:
+  accession: GCF_027580225.2
+  name: ASM2758022v2
+  aliases: [GCA_027580225.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_011209.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75329/GCF_027580225.2-RS_2025_04/GCF_027580225.2_ASM2758022v2_genomic.gff.gz
+    md5: 853ac43d9f329d3abea017e784d00762
+    sha256: 2c94879f8166ea24fa9e1d79c0725535325f425ee308bd4e9b893e1b5e682f34
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75329/GCF_027580225.2-RS_2025_04/GCF_027580225.2_ASM2758022v2_assembly_report.txt
+    md5: 617a55177ae317d088207116fbed6c83
+    sha256: 57ba9bdc79c400239c02f54d291fc52a9eaa642a0d96f7ba3db34fb775f055a5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75329/GCF_027580225.2-RS_2025_04/GCF_027580225.2_ASM2758022v2_protein.faa.gz
+    md5: 459c1ce4535a907f1484b9de595db843
+    sha256: 80f7c9cf0ca90037107830dfefb6f98021ea794e63f44296809b4d5506003302
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Brachionichthys hirsutus
+taxid: 412623
+assembly:
+  accession: NC_137527.1
+  name: NC_137527.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_137527.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brachionichthys hirsutus isolate HB-005 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_137527.1&rettype=gff3&retmode=text
+    file: NC_137527.1.gff3
+    sha256: 35be3e0e72b7e30c6071ed0b1d610c5f717b7440e67ae293af43bc96b9bcd170
+    md5: 26abd2af377539b5cea70f87b6e39c81
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Perkinsus marinus ATCC 50983
+taxid: 423536
+assembly:
+  accession: GCA_000006405.1
+  name: JCVI_PMG_1.0
+  aliases: [GCF_000006405.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/perkinsus_marinus_atcc_50983_gca_000006405/Perkinsus_marinus_atcc_50983_gca_000006405.JCVI_PMG_1.0.63.gff3.gz
+    sum: 49512 5482
+    sha256: 932c8775f9d5b642d5ada683a03b73567e4a8b922648f64d0fe14f6c128fcc27
+    md5: 702d63a8a91bef997ae61afe6f9e1688
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/006/405/GCA_000006405.1_JCVI_PMG_1.0/GCA_000006405.1_JCVI_PMG_1.0_assembly_report.txt
+    md5: c63b03bbb79edef8d640dde7fc0c3f3f
+    sha256: c1a52c301f7d56cfb543321b66bbe0517bc355e1fee33bfae3ed85e68701b4bf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/perkinsus_marinus_atcc_50983_gca_000006405/pep/Perkinsus_marinus_atcc_50983_gca_000006405.JCVI_PMG_1.0.pep.all.fa.gz
+    sum: 58774 5232
+    sha256: 4873b3ffc01d8facc813c80d27790172e6f9fd28b4c871972098bd53043d6150
+    md5: 7f8437b94e253d5ac9b3d9d8c32f1ce9
+    retrieved: "2026-12-06"

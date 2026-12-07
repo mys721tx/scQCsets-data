@@ -1,0 +1,21 @@
+organism: Gossypium raimondii
+taxid: 29730
+assembly:
+  accession: NC_029998.1
+  name: NC_029998.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029998.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gossypium raimondii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029998.1&rettype=gff3&retmode=text
+    file: NC_029998.1.gff3
+    sha256: b28c709d2e8ca57184e38100790a65ce9c7542b481b350aa6ef82f4f2434407c
+    md5: ad7ca7b3c042c030bfa95b58f20d94ad
+    retrieved: "2026-12-06"

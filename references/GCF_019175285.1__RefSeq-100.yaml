@@ -1,0 +1,30 @@
+organism: Sceloporus undulatus
+taxid: 8520
+assembly:
+  accession: GCF_019175285.1
+  name: SceUnd_v1.1
+  aliases: [GCA_019175285.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8520/100/GCF_019175285.1_SceUnd_v1.1/GCF_019175285.1_SceUnd_v1.1_genomic.gff.gz
+    md5: fd41243a6c5b0bbc12bdbaca25cbeb79
+    sha256: 474f617b3a7881de69542869694221366c0d4aab73b4eabd8ab6822c53090b5b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8520/100/GCF_019175285.1_SceUnd_v1.1/GCF_019175285.1_SceUnd_v1.1_assembly_report.txt
+    md5: 0fd1d2cb6a4dbb63766671b79243e7c3
+    sha256: a9a2bc145f685831e1a45fdbdb977b665183ba6bb179301f9d57680f8463657a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8520/100/GCF_019175285.1_SceUnd_v1.1/GCF_019175285.1_SceUnd_v1.1_protein.faa.gz
+    md5: 92e04a8c3248d014bb5c2cbb90462c7b
+    sha256: 868bc433423713e066a50529c7c26f6f993c85417fe611c26de11d766d371dfd
+    retrieved: "2026-12-06"

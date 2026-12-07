@@ -1,0 +1,30 @@
+organism: Naumovozyma castellii
+taxid: 27288
+assembly:
+  accession: GCA_000237345.1
+  name: ASM23734v1
+  aliases: [GCF_000237345.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/naumovozyma_castellii_cbs_4309_gca_000237345/Naumovozyma_castellii_cbs_4309_gca_000237345.ASM23734v1.63.gff3.gz
+    sum: 7113 342
+    sha256: a34fdffad4451de603a6e39775eb654dabd806eacd7bd6b852af6a4ce1492c4f
+    md5: a6a68aa457b6694172f05b32e4281b5c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/237/345/GCA_000237345.1_ASM23734v1/GCA_000237345.1_ASM23734v1_assembly_report.txt
+    md5: 5f48ae60a0b90921752b93d5f69ce0ae
+    sha256: b35b02d5e4fad79839af23529a75ddc98f11a76bf7790c62f0dee93473793f32
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/naumovozyma_castellii_cbs_4309_gca_000237345/pep/Naumovozyma_castellii_cbs_4309_gca_000237345.ASM23734v1.pep.all.fa.gz
+    sum: 49704 1809
+    sha256: d6702965cc1dbac0c1bfc3e00aa2cbda7b8095aa13a50e520971036160242528
+    md5: 36e0cdb4da9d72ec4455eb6162c2acd3
+    retrieved: "2026-12-06"

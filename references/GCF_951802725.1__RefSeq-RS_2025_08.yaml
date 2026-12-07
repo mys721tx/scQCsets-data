@@ -1,0 +1,31 @@
+organism: Rutilus rutilus
+taxid: 48668
+assembly:
+  accession: GCF_951802725.1
+  name: fRutRut2.1
+  aliases: [GCA_951802725.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_951802725.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX637958.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/802/725/GCF_951802725.1_fRutRut2.1/GCF_951802725.1_fRutRut2.1_genomic.gff.gz
+    md5: 324d4774747655d8eacf432e67858d38
+    sha256: fa2a8e7409c129ac025d498017c61d0da62488375956cdf4c58818110449e409
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/802/725/GCF_951802725.1_fRutRut2.1/GCF_951802725.1_fRutRut2.1_assembly_report.txt
+    md5: 965be5d76e7da7b11f7005b7b99c8db9
+    sha256: e2d95430af362e25eb89249f585051079a60015c317fe10d5c80b936275da126
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/802/725/GCF_951802725.1_fRutRut2.1/GCF_951802725.1_fRutRut2.1_protein.faa.gz
+    md5: baad8118db97a1dd3f4ad4193f67af24
+    sha256: 57b1090fec69b92c020727558fbc1c183df7940c89ac73a999a469b4d3c9c327
+    retrieved: "2026-12-06"

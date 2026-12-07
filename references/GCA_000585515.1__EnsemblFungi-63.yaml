@@ -1,0 +1,30 @@
+organism: Cladophialophora yegresii CBS 114405
+taxid: 1182544
+assembly:
+  accession: GCA_000585515.1
+  name: Clad_yegr_CBS_114405_V1
+  aliases: [GCF_000585515.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/cladophialophora_yegresii_cbs_114405_gca_000585515/Cladophialophora_yegresii_cbs_114405_gca_000585515.Clad_yegr_CBS_114405_V1.63.gff3.gz
+    sum: 16988 909
+    sha256: 68bc7d5716e9727b1007ef55650c23da805f6a5e7beb03b73bcc39723b403c84
+    md5: 52e0dc6c6435e60e41d1657eedfacf84
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/585/515/GCA_000585515.1_Clad_yegr_CBS_114405_V1/GCA_000585515.1_Clad_yegr_CBS_114405_V1_assembly_report.txt
+    md5: 79fc86d20edf2c1def2a9e53b00324dd
+    sha256: de8f9112c67a0b134464dcf506bb606bb1ace9190fd4586a365f7659a1bdd218
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/cladophialophora_yegresii_cbs_114405_gca_000585515/pep/Cladophialophora_yegresii_cbs_114405_gca_000585515.Clad_yegr_CBS_114405_V1.pep.all.fa.gz
+    sum: 20563 3300
+    sha256: e7df157e3929715edde0443056575bc11090ec1301b55cd62bfa15294af06324
+    md5: a6aaf0317bd1eac952e500fb37b4f614
+    retrieved: "2026-12-07"

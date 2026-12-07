@@ -1,0 +1,30 @@
+organism: Rhagoletis pomonella
+taxid: 28610
+assembly:
+  accession: GCA_013731165.1
+  name: Rhpom_1.0
+  aliases: [GCF_013731165.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/rhagoletis_pomonella_gca013731165v1/Rhagoletis_pomonella_gca013731165v1.Rhpom_1.0.63.gff3.gz
+    sum: 29573 6362
+    sha256: f83609e87a472c4241ea17fe74439b391fab08a4229528c36f6420d3885f4a82
+    md5: d716436b07860999cc745294caaa1219
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/731/165/GCA_013731165.1_Rhpom_1.0/GCA_013731165.1_Rhpom_1.0_assembly_report.txt
+    md5: 9bbda3adbddcd3418902b44cb1af902a
+    sha256: 32aedb15b2499865232cd9ea77a1b80b233017e7f561569e489f5d4ae05bbfcb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/rhagoletis_pomonella_gca013731165v1/pep/Rhagoletis_pomonella_gca013731165v1.Rhpom_1.0.pep.all.fa.gz
+    sum: 34328 8161
+    sha256: 7c62701491875a3746c75919e1161a6f4970e28e09b270b7f2c7f0f7606b5f5a
+    md5: 122f91617dfffd9c57b5ecd5622dc819
+    retrieved: "2026-12-06"

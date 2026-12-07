@@ -1,0 +1,30 @@
+organism: Vollenhovia emeryi
+taxid: 411798
+assembly:
+  accession: GCF_000949405.1
+  name: V.emery_V1.0
+  aliases: [GCA_000949405.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/411798/100/GCF_000949405.1_V.emery_V1.0/GCF_000949405.1_V.emery_V1.0_genomic.gff.gz
+    md5: c86569a05fca8be6e4b390eb3ef885a4
+    sha256: 353e42011b90ef1572eb32a3b875027e4e358bb0b808ed084753babca8a63c08
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/411798/100/GCF_000949405.1_V.emery_V1.0/GCF_000949405.1_V.emery_V1.0_assembly_report.txt
+    md5: f483f850872e90cf2a0d05f7217f8008
+    sha256: 949de26ba4b1611d7156dd31ec892b71ee101eb4a6bbf92db008d095727e16c4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/411798/100/GCF_000949405.1_V.emery_V1.0/GCF_000949405.1_V.emery_V1.0_protein.faa.gz
+    md5: ed43450941e8276c76fb8b3875a5d17d
+    sha256: 1942d6dda418ddf9b76be9e190d2a80b246c7ef1f77b204e8cba1356d6eec49e
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Caenorhabditis remanei
+taxid: 31234
+assembly:
+  accession: GCF_010183535.1
+  name: CRPX506
+  aliases: [GCA_010183535.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Oregon
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Oregon. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CM021150.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/183/535/GCF_010183535.1_CRPX506/GCF_010183535.1_CRPX506_genomic.gff.gz
+    md5: 9909069eba5265f350c0e9e82fbd68f6
+    sha256: 06756e9a9605cefc4bc8d287c23b63131dcaea02dc81ab137c1efadfcbb92b64
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/183/535/GCF_010183535.1_CRPX506/GCF_010183535.1_CRPX506_assembly_report.txt
+    md5: acadae6dbe851553da7ebd72213240c7
+    sha256: a407ecd3d469cd98d3a30c3398df0e82fdee077c652b31a9194a30eedf55fc03
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/183/535/GCF_010183535.1_CRPX506/GCF_010183535.1_CRPX506_protein.faa.gz
+    md5: f0389423a7d6146289411178279b5fd3
+    sha256: b9d288c1547ab1c6136c6765603d73b570bbc1b824958cefdcad3ea0f562daa9
+    retrieved: "2026-12-06"

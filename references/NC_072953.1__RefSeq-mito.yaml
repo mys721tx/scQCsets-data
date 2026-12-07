@@ -1,0 +1,21 @@
+organism: Deroceras laeve
+taxid: 147581
+assembly:
+  accession: NC_072953.1
+  name: NC_072953.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_072953.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Deroceras laeve mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_072953.1&rettype=gff3&retmode=text
+    file: NC_072953.1.gff3
+    sha256: c6dc712743d6b09359f654a7f05f3f4ee7fd5cb3c6921e1e668ddb773f149865
+    md5: af71a29437e3a00051dca70984a4db47
+    retrieved: "2026-12-07"

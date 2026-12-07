@@ -1,0 +1,30 @@
+organism: Photinus pyralis
+taxid: 7054
+assembly:
+  accession: GCA_008802855.1
+  name: Ppyr1.3
+  aliases: [GCF_008802855.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/photinus_pyralis_gca008802855v1rs/Photinus_pyralis_gca008802855v1rs.Ppyr1.3.63.gff3.gz
+    sum: 33577 6808
+    sha256: c175177869a9e27bb4bc8cbf0ddec4d1f6e2eeafddbf4b3359c7a611a3d8fa6a
+    md5: 273c01be3cc485e2cca4854bbe893ce6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/802/855/GCA_008802855.1_Ppyr1.3/GCA_008802855.1_Ppyr1.3_assembly_report.txt
+    md5: 20aeb9971278fa1b6dab2ddc8f1e0613
+    sha256: f519d99cfbfd712f7f302d89056f91cf405d03a18afde703e3fc025db22da6e1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/photinus_pyralis_gca008802855v1rs/pep/Photinus_pyralis_gca008802855v1rs.Ppyr1.3.pep.all.fa.gz
+    sum: 44006 8033
+    sha256: 9da141b98a0fbe51bc533a128d4240141119c8d5974b5029cb0d7f624f3bfeed
+    md5: 553eece2dac4a8c81cbfd0b795cfc981
+    retrieved: "2026-12-06"

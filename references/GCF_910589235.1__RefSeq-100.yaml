@@ -1,0 +1,30 @@
+organism: Vespa crabro
+taxid: 7445
+assembly:
+  accession: GCF_910589235.1
+  name: iyVesCrab1.2
+  aliases: [GCA_910589235.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OU342425.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7445/100/GCF_910589235.1_iyVesCrab1.2/GCF_910589235.1_iyVesCrab1.2_genomic.gff.gz
+    md5: c504f710c4a62cd9db2fa9a6177affbc
+    sha256: fa5993961dc1b3a0a704c6fe29607302fe03d7f5231a7e7f0ef258bc419bf114
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7445/100/GCF_910589235.1_iyVesCrab1.2/GCF_910589235.1_iyVesCrab1.2_assembly_report.txt
+    md5: ef6bceee81eb6750954c077d2aea346a
+    sha256: 03575c8c29c11cd8e5d8ed8915026c6e1db6d91baa8a1e5f4838909da248dc3b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7445/100/GCF_910589235.1_iyVesCrab1.2/GCF_910589235.1_iyVesCrab1.2_protein.faa.gz
+    md5: f0e2ef35c9b961a23cfa9ee0c1db6b25
+    sha256: 7230cfc85fca1dd85313f99690385363c2adf22f7c10fd52f5785d4ff040edff
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Vicugna pacos
+taxid: 30538
+assembly:
+  accession: GCF_048564905.1
+  name: VicPac4
+  aliases: [GCA_048564905.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM108757.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30538/GCF_048564905.1-RS_2025_04/GCF_048564905.1_VicPac4_genomic.gff.gz
+    md5: 2dbd479406b24555f6c9f7498077a95d
+    sha256: be5b6ba39e203ced09a6fdcfceb368168dbb5013541cfe658af2428e0a28de97
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30538/GCF_048564905.1-RS_2025_04/GCF_048564905.1_VicPac4_assembly_report.txt
+    md5: 4db11a808b98ecf2b2d186d99a1da3d1
+    sha256: 2332b7c5f832477b7eee0d1c1b1a714a39fd4961ce41428d720f059f31938316
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30538/GCF_048564905.1-RS_2025_04/GCF_048564905.1_VicPac4_protein.faa.gz
+    md5: edcbb932aafb0b9850a337fe252412c3
+    sha256: 7124646e5e046bbd7ee9f33753cfd1b500b5d75e8ff82f1453b488d068fff9fb
+    retrieved: "2026-12-06"

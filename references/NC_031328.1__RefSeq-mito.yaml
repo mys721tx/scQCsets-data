@@ -1,0 +1,21 @@
+organism: Babesia microti
+taxid: 5868
+assembly:
+  accession: NC_031328.1
+  name: NC_031328.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031328.1
+members: null
+categories: [mito]
+notes:
+  - 'NCBI titles the record "Babesia microti mitochondrial DNA, genome structure type-II, complete sequence, strain: Munich". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.'
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031328.1&rettype=gff3&retmode=text
+    file: NC_031328.1.gff3
+    sha256: e31a51b35acdc5cf2be4a362b2894f248b555ca72302326fd33c5c8dfe5da03f
+    md5: 0215695a99f89b9ee3485bbfd1b9d4d2
+    retrieved: "2026-12-06"

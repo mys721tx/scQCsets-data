@@ -1,0 +1,30 @@
+organism: Williopsis jadinii
+taxid: 4903
+assembly:
+  accession: GCA_001661405.1
+  name: Cybja1
+  aliases: [GCF_001661405.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/cyberlindnera_jadinii_nrrl_y_1542_gca_001661405/Cyberlindnera_jadinii_nrrl_y_1542_gca_001661405.Cybja1.63.gff3.gz
+    sum: 42502 559
+    sha256: 36750b01593d25ba08abf6bd7e54e09662b9f6c7e5aea3e815c081171bc0122c
+    md5: 5a898a3ea5dbb6435e5e4b92b3c8ff80
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/661/405/GCA_001661405.1_Cybja1/GCA_001661405.1_Cybja1_assembly_report.txt
+    md5: 5130a61163439d5696e1022f367959c0
+    sha256: 6391550188ce522cacd12b5c76d7c32c0e27bfe00f3202f9e2fd86fbe14e82f4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/cyberlindnera_jadinii_nrrl_y_1542_gca_001661405/pep/Cyberlindnera_jadinii_nrrl_y_1542_gca_001661405.Cybja1.pep.all.fa.gz
+    sum: 417 1792
+    sha256: 766bace43fb5735b9f301222e53b84df2ef2d941a0d487d89885248ecf74441e
+    md5: 59b79e5056a5138d5c42b4a589fbdc90
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Pieris napi napi
+taxid: 596640
+assembly:
+  accession: NC_061692.1
+  name: NC_061692.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_061692.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pieris napi napi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_061692.1&rettype=gff3&retmode=text
+    file: NC_061692.1.gff3
+    sha256: f71c378c814052f5bbac5c948fc3ec65423cac5245e1f25844e662f4816bf8f5
+    md5: ab0aef8014be5c50f7fd8f1d299b18a2
+    retrieved: "2026-12-07"

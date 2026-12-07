@@ -1,0 +1,21 @@
+organism: Phlebotomus papatasi
+taxid: 29031
+assembly:
+  accession: NC_028042.1
+  name: NC_028042.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028042.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phlebotomus papatasi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028042.1&rettype=gff3&retmode=text
+    file: NC_028042.1.gff3
+    sha256: c10ff9a8fb34dc4184deeb6c1650541dfc6ed242fae2a6d09e26f973c2b86cb8
+    md5: 75736be5571bb54c6cc598d1a9ee674b
+    retrieved: "2026-12-06"

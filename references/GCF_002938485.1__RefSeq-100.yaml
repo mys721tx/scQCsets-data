@@ -1,0 +1,28 @@
+organism: Sitophilus oryzae
+taxid: 7048
+assembly:
+  accession: GCF_002938485.1
+  name: Soryzae_2.0
+  aliases: [GCA_002938485.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_030765.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7048/100/GCF_002938485.1_Soryzae_2.0/GCF_002938485.1_Soryzae_2.0_genomic.gff.gz
+    md5: e819fa0f0946134e4b0d326ed1600354
+    sha256: 55982f4077e153df7a14fbdd1b9bb0b54e65d0f08a02024581fb0a8e9e0e3bb3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7048/100/GCF_002938485.1_Soryzae_2.0/GCF_002938485.1_Soryzae_2.0_assembly_report.txt
+    md5: 72c1ed3f0b61c29b238f4990152d0ed0
+    sha256: 053049ffd19406084a5262d530074aa7f6c3334442a56f9a087a61aba8913a80
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7048/100/GCF_002938485.1_Soryzae_2.0/GCF_002938485.1_Soryzae_2.0_protein.faa.gz
+    md5: 3a83263584d5aba83cc543e78a510f76
+    sha256: c11ea31c9963cf6ec86d61e12f758bebc84a14d05cb87140766d691e3788e5db
+    retrieved: "2026-12-06"

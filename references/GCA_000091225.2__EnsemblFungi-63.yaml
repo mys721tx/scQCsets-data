@@ -1,0 +1,30 @@
+organism: Encephalitozoon cuniculi GB-M1
+taxid: 284813
+assembly:
+  accession: GCA_000091225.2
+  name: ASM9122v2
+  aliases: [GCF_000091225.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_microsporidia1_collection/encephalitozoon_cuniculi_gb_m1_gca_000091225/Encephalitozoon_cuniculi_gb_m1_gca_000091225.ASM9122v2.63.gff3.gz
+    sum: 20152 151
+    sha256: c657a4e328afe8d1ccdaffd9235281d0b0fee0fd84c7fb6ecf7c5a338451d4a9
+    md5: 1c4b9207fb70e5a96c2ae6bc4e5234fe
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/091/225/GCA_000091225.2_ASM9122v2/GCA_000091225.2_ASM9122v2_assembly_report.txt
+    md5: e8218da01053168f10c4009f2b8982ea
+    sha256: 0ee6084cea1c176c76bff6e773e18b020dec2fb9b7bfeec103df2f866dab9d21
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_microsporidia1_collection/encephalitozoon_cuniculi_gb_m1_gca_000091225/pep/Encephalitozoon_cuniculi_gb_m1_gca_000091225.ASM9122v2.pep.all.fa.gz
+    sum: 14078 504
+    sha256: cbbcc124d4fb5be96c6a3d0d220fb2b118e8d18ce57a594ff6731f85d82e5c6d
+    md5: e22da2eef14b665ecf86af62df187b65
+    retrieved: "2026-12-06"

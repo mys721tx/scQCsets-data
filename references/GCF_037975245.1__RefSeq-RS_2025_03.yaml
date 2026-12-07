@@ -1,0 +1,28 @@
+organism: Apostichopus japonicus
+taxid: 307972
+assembly:
+  accession: GCF_037975245.1
+  name: ASM3797524v1
+  aliases: [GCA_037975245.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_012616.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307972/GCF_037975245.1-RS_2025_03/GCF_037975245.1_ASM3797524v1_genomic.gff.gz
+    md5: 9cd23e655b56477a6307474782cd24c9
+    sha256: 694c2d707c93ed7982041b39bbd7bf5a6ccb4913142e758345ab22b6db27e30e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307972/GCF_037975245.1-RS_2025_03/GCF_037975245.1_ASM3797524v1_assembly_report.txt
+    md5: 1ee29a1d7aae00d063ebf3a0e76e06d2
+    sha256: b7ca74491213cfc4e264cb7008802e39d229151b33d3c685be84b588e312dc25
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307972/GCF_037975245.1-RS_2025_03/GCF_037975245.1_ASM3797524v1_protein.faa.gz
+    md5: 5db88b8675c6848e94bb401133492312
+    sha256: 954c42f9ffbe3048400c425bdbd9d6e0d7cfe4ad2a42e85536b89fa31d8ac237
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Pungitius pungitius
+taxid: 134920
+assembly:
+  accession: NC_011571.1
+  name: NC_011571.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011571.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pungitius pungitius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011571.1&rettype=gff3&retmode=text
+    file: NC_011571.1.gff3
+    sha256: 8993a94b47d65663e9466ab35623a38c32f918e056a1f49df3f9b4cba21d89c5
+    md5: 527baa2df7cdef63347c95a6459ebeac
+    retrieved: "2026-12-07"

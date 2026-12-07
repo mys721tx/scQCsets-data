@@ -1,0 +1,21 @@
+organism: Nanorana parkeri
+taxid: 125878
+assembly:
+  accession: NC_026789.1
+  name: NC_026789.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026789.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nanorana parkeri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026789.1&rettype=gff3&retmode=text
+    file: NC_026789.1.gff3
+    sha256: d2d395f0752ca00d3490728ce1f426e35df788afd6bc7bce1a4e51be7524e355
+    md5: 2ccf250a26e5d4f0937ccf8c15398d59
+    retrieved: "2026-12-07"

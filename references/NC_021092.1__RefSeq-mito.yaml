@@ -1,0 +1,21 @@
+organism: Vigna angularis
+taxid: 3914
+assembly:
+  accession: NC_021092.1
+  name: NC_021092.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021092.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vigna angularis mitochondrial DNA, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021092.1&rettype=gff3&retmode=text
+    file: NC_021092.1.gff3
+    sha256: 100df1776c2e9ffb54629732deec805ff72e6fc17305ed2fd2bc8657a4345ac0
+    md5: 077b0f3a2a0550fa31d4e0163ddb255a
+    retrieved: "2026-12-06"

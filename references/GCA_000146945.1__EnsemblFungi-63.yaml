@@ -1,0 +1,33 @@
+organism: Sclerotinia sclerotiorum 1980 UF-70
+taxid: 665079
+assembly:
+  accession: GCA_000146945.1
+  name: ASM14694v1
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_000146945.1. The RefSeq assembly pairs with GCA_000146945.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/sclerotinia_sclerotiorum/Sclerotinia_sclerotiorum.ASM14694v1.63.gff3.gz
+    sum: 40933 1117
+    sha256: 1232c7a651abb8a6b70d8a1bad4ea135dce80f113c67f18f6c253c191cec375a
+    md5: 2cea74286d4749647749ff90ea0a79f9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/146/945/GCA_000146945.1_ASM14694v1/GCA_000146945.1_ASM14694v1_assembly_report.txt
+    md5: c15702069fb91fec1b6a8570327e0041
+    sha256: d8ce833a7a8dac02c26f5793cd4d7e15d276fc0e53f13f9feb6d1b6e7e0a6740
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/sclerotinia_sclerotiorum/pep/Sclerotinia_sclerotiorum.ASM14694v1.pep.all.fa.gz
+    sum: 41999 2528
+    sha256: ec07b0bf16692ae01d7d5f0e8cef2865dd863353665f7c8f306e770392b5382d
+    md5: 099ec6ed5e7ec2848d90580a829820dd
+    retrieved: "2026-12-06"

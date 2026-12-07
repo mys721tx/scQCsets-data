@@ -1,0 +1,21 @@
+organism: Rhizophagus irregularis
+taxid: 588596
+assembly:
+  accession: NC_014489.1
+  name: NC_014489.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014489.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Glomus irregulare mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014489.1&rettype=gff3&retmode=text
+    file: NC_014489.1.gff3
+    sha256: 2c0163418b6e8943618851c07385445fa2d7a70f5f87aeed4f0194b36ff29835
+    md5: 11796c189093cfa94314ff61afccbd88
+    retrieved: "2026-12-07"

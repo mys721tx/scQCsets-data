@@ -1,0 +1,30 @@
+organism: Tyto alba
+taxid: 56313
+assembly:
+  accession: GCF_018691265.1
+  name: T.alba_DEE_v4.0
+  aliases: [GCA_018691265.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56313/102/GCF_018691265.1_T.alba_DEE_v4.0/GCF_018691265.1_T.alba_DEE_v4.0_genomic.gff.gz
+    md5: a81fc33992070edfe7f4a6bd7e20e174
+    sha256: e22fe35222316f5a9bcdd738367dd60e034e9d8d50a39909ae5da9162ebd9ecc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56313/102/GCF_018691265.1_T.alba_DEE_v4.0/GCF_018691265.1_T.alba_DEE_v4.0_assembly_report.txt
+    md5: 9b0c52e41e61d349ca4a19801554365a
+    sha256: 4e0bb919bbbff517bf780220c627355b536cf1209bad5cf81defaf09c348bbdc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56313/102/GCF_018691265.1_T.alba_DEE_v4.0/GCF_018691265.1_T.alba_DEE_v4.0_protein.faa.gz
+    md5: d011ed067a5cfeaf5a47c4b5e520f2d4
+    sha256: 99211fc0708efa7112fc8fead501119cc27fb8c9a26427b94faf93a01a067e87
+    retrieved: "2026-12-07"

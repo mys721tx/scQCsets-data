@@ -1,0 +1,30 @@
+organism: Lepidochelys kempii
+taxid: 8472
+assembly:
+  accession: GCF_965140285.1
+  name: rLepKem1.hap1
+  aliases: [GCA_965140285.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8472/GCF_965140285.1-RS_2026_01/GCF_965140285.1_rLepKem1.hap1_genomic.gff.gz
+    md5: 6d8602afcb6fce81fc55437cfc38c85e
+    sha256: fc7024a964daa464207251258924bb1bc1397f1b6e7b95b4b9d6de36a80104d3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8472/GCF_965140285.1-RS_2026_01/GCF_965140285.1_rLepKem1.hap1_assembly_report.txt
+    md5: 6dbae8834bbc68db0dec1c42d28a8bcc
+    sha256: d7a8bb643a2607232930dbe6cdcff2a4c7516acd0af5dccae07d03c4337c005c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8472/GCF_965140285.1-RS_2026_01/GCF_965140285.1_rLepKem1.hap1_protein.faa.gz
+    md5: 35617cfcf684abada0558287ccfa95eb
+    sha256: df40a987628f0f8d29275301000b2a420b7c6d1e80e060b4643b0eebb45dcbdc
+    retrieved: "2026-12-06"

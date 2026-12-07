@@ -1,0 +1,21 @@
+organism: Colius striatus
+taxid: 57412
+assembly:
+  accession: NC_052772.1
+  name: NC_052772.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_052772.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Colius striatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_052772.1&rettype=gff3&retmode=text
+    file: NC_052772.1.gff3
+    sha256: 1692a4fbddaa5b157d0353b87acf918a2ddd01de1068cd964d57fa0653989fe8
+    md5: 0c56433cf329df1ba54e91cccb7f848a
+    retrieved: "2026-12-07"

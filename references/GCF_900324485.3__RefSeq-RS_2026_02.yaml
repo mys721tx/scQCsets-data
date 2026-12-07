@@ -1,0 +1,30 @@
+organism: Mastacembelus armatus
+taxid: 205130
+assembly:
+  accession: GCF_900324485.3
+  name: fMasArm1.3
+  aliases: [GCA_900324485.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OD909578.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/205130/GCF_900324485.3-RS_2026_02/GCF_900324485.3_fMasArm1.3_genomic.gff.gz
+    md5: c33ca385c771bb6bbd355c7aafa57539
+    sha256: ebf4d71d4c9b7397689aacd5126687130aae515de4ac31828509a8766e5cf81c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/205130/GCF_900324485.3-RS_2026_02/GCF_900324485.3_fMasArm1.3_assembly_report.txt
+    md5: 132919350939857c4879b5f4fdd02820
+    sha256: 10a9f6a2499caf2c55e252547b0905ab822ba1104ec41a21ecb6eb3421768dcc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/205130/GCF_900324485.3-RS_2026_02/GCF_900324485.3_fMasArm1.3_protein.faa.gz
+    md5: d29588af50bd00fca7b41027afdc24de
+    sha256: 9f77d0576235443be33f399ffa6ff97967e803aabf91287fcc2831b3e9e172ad
+    retrieved: "2026-12-07"

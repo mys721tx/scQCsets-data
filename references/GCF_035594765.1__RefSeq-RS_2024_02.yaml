@@ -1,0 +1,30 @@
+organism: Anolis carolinensis
+taxid: 28377
+assembly:
+  accession: GCF_035594765.1
+  name: rAnoCar3.1.pri
+  aliases: [GCA_035594765.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM069440.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28377/GCF_035594765.1-RS_2024_02/GCF_035594765.1_rAnoCar3.1.pri_genomic.gff.gz
+    md5: 7ba7d3f20fab8ddcb15571c7804eb955
+    sha256: 49a7638aab0dc3d39bfb4113cb27b1909d2bac524759e8760e42d6f29d65f281
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28377/GCF_035594765.1-RS_2024_02/GCF_035594765.1_rAnoCar3.1.pri_assembly_report.txt
+    md5: 0ed53abc203e831fa4599d3a3d4078e6
+    sha256: 9aa69610033538ce805538029fe4fdde69ec691e17ddf5175e23f34a1a1f551e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28377/GCF_035594765.1-RS_2024_02/GCF_035594765.1_rAnoCar3.1.pri_protein.faa.gz
+    md5: a206a8cd88ef96bcf0ae83492701cfa0
+    sha256: c89c71d448cf963e943079eeb02df0f42f71a631693252a3004defbb04dbd760
+    retrieved: "2026-12-06"

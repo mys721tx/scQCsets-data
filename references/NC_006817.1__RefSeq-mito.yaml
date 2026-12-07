@@ -1,0 +1,21 @@
+organism: Aedes albopictus
+taxid: 7160
+assembly:
+  accession: NC_006817.1
+  name: NC_006817.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006817.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aedes albopictus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006817.1&rettype=gff3&retmode=text
+    file: NC_006817.1.gff3
+    sha256: a3316b72f7c8c962d45004bed2bb4e6a4233ba6941d0ecdd0da48304dca1b49f
+    md5: c84db090fc1088b875d26fc1c20051bc
+    retrieved: "2026-12-06"

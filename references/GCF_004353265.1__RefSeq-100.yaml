@@ -1,0 +1,31 @@
+organism: Vitis riparia
+taxid: 96939
+assembly:
+  accession: GCF_004353265.1
+  name: EGFV_Vit.rip_1.0
+  aliases: [GCA_004353265.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_039680.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/96939/100/GCF_004353265.1_EGFV_Vit.rip_1.0/GCF_004353265.1_EGFV_Vit.rip_1.0_genomic.gff.gz
+    md5: 6c23d369ca46998e8cc14a885a5705b9
+    sha256: 988d977ca036393179a2f6d3cb700f214cf3c9f5b5f441a4dc00d502bc288158
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/96939/100/GCF_004353265.1_EGFV_Vit.rip_1.0/GCF_004353265.1_EGFV_Vit.rip_1.0_assembly_report.txt
+    md5: f2f91ed686111239ad782b8f6a87d633
+    sha256: dc2315ac32efaefc87981b026fd6b46cf77ea6c8479fd874fb055c755bdec4d2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/96939/100/GCF_004353265.1_EGFV_Vit.rip_1.0/GCF_004353265.1_EGFV_Vit.rip_1.0_protein.faa.gz
+    md5: f183b7705f9dedf79dea583da3117195
+    sha256: 7536674010871c8b2618d2f376fec28570463ad34d923fc0b83e7ddcb71d65f7
+    retrieved: "2026-12-07"

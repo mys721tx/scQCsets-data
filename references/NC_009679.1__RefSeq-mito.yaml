@@ -1,0 +1,21 @@
+organism: Penaeus chinensis
+taxid: 139456
+assembly:
+  accession: NC_009679.1
+  name: NC_009679.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009679.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fenneropenaeus chinensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009679.1&rettype=gff3&retmode=text
+    file: NC_009679.1.gff3
+    sha256: 70815e2804277f680716bce11fd2b842beb75b3d615c9c252df38f9d52985c44
+    md5: 93ba249b97fcb8de657a2925867b3db0
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Drosophila bipectinata
+taxid: 42026
+assembly:
+  accession: GCA_030179905.2
+  name: DbipHiC1v2
+  aliases: [GCF_030179905.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_bipectinata_gca030179905v2rs/Drosophila_bipectinata_gca030179905v2rs.DbipHiC1v2.63.gff3.gz
+    sum: 36097 4686
+    sha256: 1fe344e439116d67dbd46405725347454fe6e27b280502d549d333f3ebbfb4db
+    md5: 064e05f1839c8ebb2a368b35ea51b8e3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/179/905/GCA_030179905.2_DbipHiC1v2/GCA_030179905.2_DbipHiC1v2_assembly_report.txt
+    md5: 9acbcc8f0005000546fe707420393782
+    sha256: 2e70fbcc25c415abc30b863e6ca8491ec75465fcd43e548c17c7bc63ce74f47f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_bipectinata_gca030179905v2rs/pep/Drosophila_bipectinata_gca030179905v2rs.DbipHiC1v2.pep.all.fa.gz
+    sum: 25767 6394
+    sha256: 6cca40dd9cad86d38f778bcd2f9518d9fa43f3da38585d4927024e8c4a84121e
+    md5: 8fd7e361cf97f38083f3e50db117bc18
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Leishmania enriettii
+taxid: 5663
+assembly:
+  accession: GCF_017916305.1
+  name: LU_Lenr_1.0
+  aliases: [GCA_017916305.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Lancaster_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Lancaster University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/916/305/GCF_017916305.1_LU_Lenr_1.0/GCF_017916305.1_LU_Lenr_1.0_genomic.gff.gz
+    md5: 8a0b9b1abbd097d32e0e3238651a58ff
+    sha256: abd4c97c7b7279b2d83ccff3f462b08b58e2b5951943167aa7af279b2c22ea23
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/916/305/GCF_017916305.1_LU_Lenr_1.0/GCF_017916305.1_LU_Lenr_1.0_assembly_report.txt
+    md5: 312f80500aa3c8b0592a2f76a8891042
+    sha256: e4e041c19c173b983967a62ae76a931de30269fd1103770772502fce49be905c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/916/305/GCF_017916305.1_LU_Lenr_1.0/GCF_017916305.1_LU_Lenr_1.0_protein.faa.gz
+    md5: 51281cfe33ca665e05f993c6e954870c
+    sha256: 4db9ece08096553aadd819802593377af658109536a6cec9da57e825428e9128
+    retrieved: "2026-12-06"

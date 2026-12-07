@@ -1,0 +1,21 @@
+organism: Anopheles funestus
+taxid: 62324
+assembly:
+  accession: NC_064603.1
+  name: NC_064603.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064603.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles funestus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064603.1&rettype=gff3&retmode=text
+    file: NC_064603.1.gff3
+    sha256: fa3907972cf01d0f508e731786975c9d6e846b5d0f5e80d24cf2509d47171dfa
+    md5: 048c95aa915510858f9c957a324f8519
+    retrieved: "2026-12-07"

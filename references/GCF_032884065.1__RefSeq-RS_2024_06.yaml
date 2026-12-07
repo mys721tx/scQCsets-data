@@ -1,0 +1,28 @@
+organism: Artemia franciscana
+taxid: 6661
+assembly:
+  accession: GCF_032884065.1
+  name: ASM3288406v1
+  aliases: [GCA_032884065.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: NC_001620.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6661/GCF_032884065.1-RS_2024_06/GCF_032884065.1_ASM3288406v1_genomic.gff.gz
+    md5: 3823b462dd324a07d154615501503654
+    sha256: 9d352f20c39e40a117278f02eb6291e6e525758845a8cc768be554571cda057b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6661/GCF_032884065.1-RS_2024_06/GCF_032884065.1_ASM3288406v1_assembly_report.txt
+    md5: d7d8d1faa0f764580bc27152fa49378c
+    sha256: ee4a803472ea376e95cab8d8a2fb6e1775c203ca2b1c5c900ab49101e59608f8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6661/GCF_032884065.1-RS_2024_06/GCF_032884065.1_ASM3288406v1_protein.faa.gz
+    md5: 51814dc11f6a3547ffe8e2f9304ec300
+    sha256: 7467e1b690a2d1580a1256ee9495f496ffa9e7a0caf9f903b28f16d9aadc7654
+    retrieved: "2026-12-06"

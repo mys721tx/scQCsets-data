@@ -1,0 +1,21 @@
+organism: Pyricularia oryzae
+taxid: 318829
+assembly:
+  accession: NC_066489.1
+  name: NC_066489.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066489.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pyricularia oryzae strain Guy11 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066489.1&rettype=gff3&retmode=text
+    file: NC_066489.1.gff3
+    sha256: dfee5c5b9b5c8a7bb6fc986d3aed7c3cefe425acd82e8ea8bfec48cb23294fe7
+    md5: 388a0ba319a6ee7ec1c49c9c72483cab
+    retrieved: "2026-12-07"

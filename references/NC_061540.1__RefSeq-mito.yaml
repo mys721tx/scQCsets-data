@@ -1,0 +1,21 @@
+organism: Purpureocillium takamizusanense
+taxid: 2060973
+assembly:
+  accession: NC_061540.1
+  name: NC_061540.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_061540.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Purpureocillium takamizusanense isolate PT3 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_061540.1&rettype=gff3&retmode=text
+    file: NC_061540.1.gff3
+    sha256: 09bcff5cd5f5fdfb9fa490a6531b387a0b7d4734d67bd8c1a566799fef5ea431
+    md5: 9bf784da52e294a5b0c90448d279e664
+    retrieved: "2026-12-07"

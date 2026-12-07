@@ -1,0 +1,28 @@
+organism: Xyrauchen texanus
+taxid: 154827
+assembly:
+  accession: GCF_025860055.1
+  name: RBS_HiC_50CHRs
+  aliases: [GCA_025860055.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_010234.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/154827/GCF_025860055.1-RS_2023_02/GCF_025860055.1_RBS_HiC_50CHRs_genomic.gff.gz
+    md5: fa5101c07467b19c921316695a60a1da
+    sha256: 34c3bdb170ed841276adaae5e2c4e6aa6cea2a1e58be8f6192db08e8508478f7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/154827/GCF_025860055.1-RS_2023_02/GCF_025860055.1_RBS_HiC_50CHRs_assembly_report.txt
+    md5: 6062e85e13ebc8922426b0f5fd0afb25
+    sha256: 9289397dc7c2cd3eea2eb918d63d6c2ec171a8a14b5cdf47d4679d31f57b505a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/154827/GCF_025860055.1-RS_2023_02/GCF_025860055.1_RBS_HiC_50CHRs_protein.faa.gz
+    md5: e4005d069a05fc839e1a5e30d2401621
+    sha256: 7a9eae00e906dd9df6c1122f598423cbe006ac98d1a65fe6cc9409400e031751
+    retrieved: "2026-12-07"

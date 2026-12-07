@@ -1,0 +1,30 @@
+organism: Microchirus variegatus
+taxid: 90074
+assembly:
+  accession: GCF_963457635.1
+  name: fMicVar1.1
+  aliases: [GCA_963457635.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_028154617.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963457635.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/457/635/GCF_963457635.1_fMicVar1.1/GCF_963457635.1_fMicVar1.1_genomic.gff.gz
+    md5: 131071de65fa7676c298293190d66faa
+    sha256: 548cf2f0e6ba4f998b12a1f51a3abda0310f9075bff89b0701c11e44e9049fe4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/457/635/GCF_963457635.1_fMicVar1.1/GCF_963457635.1_fMicVar1.1_assembly_report.txt
+    md5: e257b7d6e4e4d76208aa0c6ba9c7de88
+    sha256: ea52baba1ca7a137cf129de937a3975ef98e68e50140e32bdd47965fc6dbce6b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/457/635/GCF_963457635.1_fMicVar1.1/GCF_963457635.1_fMicVar1.1_protein.faa.gz
+    md5: 1f3225054e9416e921a317a6315ac292
+    sha256: b73681fee0c2e99be9dc335a0b698b803b4d6ce2fc8fa1c713d6d059bf2d1112
+    retrieved: "2026-12-07"

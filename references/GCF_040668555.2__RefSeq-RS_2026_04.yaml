@@ -1,0 +1,30 @@
+organism: Bombus flavifrons
+taxid: 103934
+assembly:
+  accession: GCF_040668555.2
+  name: iyBomFlav1_principal
+  aliases: [GCA_040668555.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103934/GCF_040668555.2-RS_2026_04/GCF_040668555.2_iyBomFlav1_principal_genomic.gff.gz
+    md5: a206238403497e217bd2c71b75031d47
+    sha256: 760e07f41ab7865f46e568805f4a441dacfca44b527e7b302daa3d7a498bd8d0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103934/GCF_040668555.2-RS_2026_04/GCF_040668555.2_iyBomFlav1_principal_assembly_report.txt
+    md5: e4d5a25c2f8e4244a0bb3d85e29a100d
+    sha256: 68d4e473e43582463ab3bde6fa2163ac3e5e7d3ba331299376d03639618f7c7c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103934/GCF_040668555.2-RS_2026_04/GCF_040668555.2_iyBomFlav1_principal_protein.faa.gz
+    md5: 6425a464ca81753617c8b0ee962924df
+    sha256: b2cce73e0cbb38de8a747d0f75515a5bb516d0178f8d1e69dd8bc9ebd9096fa6
+    retrieved: "2026-12-07"

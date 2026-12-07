@@ -1,0 +1,30 @@
+organism: Debaryomyces fabryi
+taxid: 58627
+assembly:
+  accession: GCF_001447935.2
+  name: debFab1.1
+  aliases: [GCA_001447935.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Natural_Resources_and_Life_Sciences,_Vienna
+mito: NW_015385880.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Natural Resources and Life Sciences, Vienna. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/447/935/GCF_001447935.2_debFab1.1/GCF_001447935.2_debFab1.1_genomic.gff.gz
+    md5: 26f82227542521304048888adff0fe38
+    sha256: d7830ec4b51365308b4cf1f11b85e67fcfb76401ca2a7e1c3667b6fcddea8a0e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/447/935/GCF_001447935.2_debFab1.1/GCF_001447935.2_debFab1.1_assembly_report.txt
+    md5: f46aef6b55c4c59a8b5e863cdb5b1d62
+    sha256: a7d1f34b82ffb6042f733929f7335b3ad20590c46e4f556b6b5677566239f14c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/447/935/GCF_001447935.2_debFab1.1/GCF_001447935.2_debFab1.1_protein.faa.gz
+    md5: 73e121f7e3a5649f0f06fc3021b5133f
+    sha256: 5c37c69515465a11754e1c0a676336f37a3e0945854d8e6acf540f5414982504
+    retrieved: "2026-12-07"

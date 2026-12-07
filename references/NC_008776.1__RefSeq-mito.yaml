@@ -1,0 +1,21 @@
+organism: Heloderma suspectum
+taxid: 8554
+assembly:
+  accession: NC_008776.1
+  name: NC_008776.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008776.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Heloderma suspectum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008776.1&rettype=gff3&retmode=text
+    file: NC_008776.1.gff3
+    sha256: 4d2a1bfcd820b7d163dd599eea8cd8ffa3393cd9bf62385b6c076c55bf21d1c2
+    md5: 80c1d3eb57a5a4d3d1477e6fd09e689a
+    retrieved: "2026-12-06"

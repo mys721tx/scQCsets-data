@@ -1,0 +1,30 @@
+organism: Papaver somniferum
+taxid: 3469
+assembly:
+  accession: GCA_003573695.1
+  name: ASM357369v1
+  aliases: [GCF_003573695.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/papaver_somniferum/Papaver_somniferum.ASM357369v1.63.gff3.gz
+    sum: 29422 7861
+    sha256: 064b278e23ab04bfa28557edd8fe8212ccf04cdb0997fd94eaa22417a68126d6
+    md5: d200aa1d480d15560a78cc12fa7360f9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/573/695/GCA_003573695.1_ASM357369v1/GCA_003573695.1_ASM357369v1_assembly_report.txt
+    md5: 152c3a38dacd12e50f3a40656870b641
+    sha256: 92c283f09badd4d4c28cb07cf0e67d2d32b724143f2099b5b1d877f2e615e695
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/papaver_somniferum/pep/Papaver_somniferum.ASM357369v1.pep.all.fa.gz
+    sum: 59159 10623
+    sha256: c1aaed54d96954121ce058870ca44979772f95269fdde75caf3ce162410cc587
+    md5: 398205bf9b588d84809710ed5843f69d
+    retrieved: "2026-12-06"

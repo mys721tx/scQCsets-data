@@ -1,0 +1,30 @@
+organism: Trichoderma citrinoviride
+taxid: 58853
+assembly:
+  accession: GCA_003025115.1
+  name: Trici v4.0
+  aliases: [GCF_003025115.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/trichoderma_citrinoviride_gca_003025115/Trichoderma_citrinoviride_gca_003025115.Trici_v4.0.63.gff3.gz
+    sum: 35389 1174
+    sha256: d036283e898c679b9b3db000deb3694e6c19132b3c5598197b5a12819944dfb7
+    md5: 5b6682660a361f8a3accff8fdf4c11e1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/025/115/GCA_003025115.1_Trici_v4.0/GCA_003025115.1_Trici_v4.0_assembly_report.txt
+    md5: 6814a0a5a0539232162f0af1187afb13
+    sha256: c7e08b5ea116692cc6f384f014a2b8ef46b234a06ce23ea304d3688a6d095b20
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/trichoderma_citrinoviride_gca_003025115/pep/Trichoderma_citrinoviride_gca_003025115.Trici_v4.0.pep.all.fa.gz
+    sum: 50499 3185
+    sha256: 01852b69111dba0cdcaa4a4c26d52a322a0b97daaf83849a1342865061fe96da
+    md5: 2a055bca4a586a41ed85e1bd58b88f5a
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Brassica rapa
+taxid: 3711
+assembly:
+  accession: GCF_000309985.3
+  name: CAAS_Brap_v3.01
+  aliases: [GCA_000309985.3]
+annotation:
+  source: RefSeq
+  release: NCBI_Brassica_rapa_Updated_Annotation_103.20201202
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Brassica rapa Updated Annotation Release 103.20201202. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/309/985/GCF_000309985.3_CAAS_Brap_v3.01/GCF_000309985.3_CAAS_Brap_v3.01_genomic.gff.gz
+    md5: 899a2ffff201679be39421bddbbe71cc
+    sha256: fe620103e518dee9f5f758e1ab88758d309a5ff5b4474f11c485478912c771b0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/309/985/GCF_000309985.3_CAAS_Brap_v3.01/GCF_000309985.3_CAAS_Brap_v3.01_assembly_report.txt
+    md5: 3eb6e88d53baf3b9eca2f887cc3fe025
+    sha256: f4804aaca94f361d457db9aa28de27c17e7ffcb8e1a03dd1c740c690d072168c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/309/985/GCF_000309985.3_CAAS_Brap_v3.01/GCF_000309985.3_CAAS_Brap_v3.01_protein.faa.gz
+    md5: e3615a278cbaff39ce6c7cd9c2f27dd4
+    sha256: a2971478e062c62e5d3515e3a826d771fa7849ed17bb0f3da4bbb39959d975b5
+    retrieved: "2026-12-06"

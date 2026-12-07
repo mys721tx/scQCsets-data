@@ -1,0 +1,30 @@
+organism: Gigantopelta aegis
+taxid: 1735272
+assembly:
+  accession: GCA_016097555.1
+  name: Gae_host_genome
+  aliases: [GCF_016097555.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/gigantopelta_aegis_gca016097555v1/Gigantopelta_aegis_gca016097555v1.Gae_host_genome.63.gff3.gz
+    sum: 13167 9558
+    sha256: 25f50dcccfc28bf28f1209695a91eceac59ceaa625cd497f5beb03dd48856c11
+    md5: 3a20b4036e4b922ace440c3a08889ea2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/097/555/GCA_016097555.1_Gae_host_genome/GCA_016097555.1_Gae_host_genome_assembly_report.txt
+    md5: f35c1e500a782d203aa6a9e1c03c3495
+    sha256: 7d16c34f2dc0689c608b2c519d2da30541b33cd24abdc2152175e1c43dd7da6f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/gigantopelta_aegis_gca016097555v1/pep/Gigantopelta_aegis_gca016097555v1.Gae_host_genome.pep.all.fa.gz
+    sum: 34445 8986
+    sha256: a553ba6238b3e563dbbd49ee6110e0340900a0b1ea038d0ecb350be69e81fae7
+    md5: 5e02cb6e86e9aae9733d080a616bfd5f
+    retrieved: "2026-12-07"

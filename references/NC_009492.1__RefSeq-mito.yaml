@@ -1,0 +1,21 @@
+organism: Ailuropoda melanoleuca
+taxid: 9646
+assembly:
+  accession: NC_009492.1
+  name: NC_009492.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009492.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ailuropoda melanoleuca mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009492.1&rettype=gff3&retmode=text
+    file: NC_009492.1.gff3
+    sha256: b859c8f14a8d9f5eede77813c11aaa731558281461791813f81b3c004d109678
+    md5: b9e4deca56283cfe025907ba84aae6a2
+    retrieved: "2026-12-06"

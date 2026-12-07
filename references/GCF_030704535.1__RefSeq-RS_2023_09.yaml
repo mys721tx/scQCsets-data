@@ -1,0 +1,29 @@
+organism: Vitis vinifera
+taxid: 29760
+assembly:
+  accession: GCF_030704535.1
+  name: ASM3070453v1
+  aliases: [GCA_030704535.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: NC_012119.1
+plastid: NC_007957.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29760/GCF_030704535.1-RS_2023_09/GCF_030704535.1_ASM3070453v1_genomic.gff.gz
+    md5: 7f6dccee870e47ff809e673c2733ad1c
+    sha256: 5c49e248550465cc85d3c49dd5c106fce2d737a6c427ba4c495b55387124fbc5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29760/GCF_030704535.1-RS_2023_09/GCF_030704535.1_ASM3070453v1_assembly_report.txt
+    md5: 4605d8869e5c699a3ce1fd349b3e83c9
+    sha256: 8e4390fa332d9abdbbc1e8d48e566f971c3627339e7575a80acb7226d96227af
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29760/GCF_030704535.1-RS_2023_09/GCF_030704535.1_ASM3070453v1_protein.faa.gz
+    md5: 1d4e9105be653cca60e86995ff7d0c20
+    sha256: d8e722fc385688c932cbf2359c29a31422a7a0e06a575e83af11d01523dab6b5
+    retrieved: "2026-12-06"

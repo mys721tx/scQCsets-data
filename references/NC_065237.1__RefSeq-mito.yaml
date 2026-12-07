@@ -1,0 +1,21 @@
+organism: Rosa rugosa
+taxid: 74645
+assembly:
+  accession: NC_065237.1
+  name: NC_065237.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065237.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rosa rugosa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065237.1&rettype=gff3&retmode=text
+    file: NC_065237.1.gff3
+    sha256: 2f37e0db8d2da2d34ffee6e43a2199705a3695a2ffbfef6683aa2e26218ae1d2
+    md5: c861ca8a5beec23d290053fbd515ec3c
+    retrieved: "2026-12-07"

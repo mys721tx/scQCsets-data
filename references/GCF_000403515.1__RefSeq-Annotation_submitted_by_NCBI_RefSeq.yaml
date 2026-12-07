@@ -1,0 +1,31 @@
+organism: Pseudozyma hubeiensis SY62
+taxid: 1305764
+assembly:
+  accession: GCF_000403515.1
+  name: ASM40351v1
+  aliases: [GCA_000403515.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/403/515/GCF_000403515.1_ASM40351v1/GCF_000403515.1_ASM40351v1_genomic.gff.gz
+    md5: 55d58a8907fe632d0b120f28c6344f4f
+    sha256: 65104d6ee4d95b1832912e96d35495eed2dfc28dd86493d7d6ff4486869ec5ad
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/403/515/GCF_000403515.1_ASM40351v1/GCF_000403515.1_ASM40351v1_assembly_report.txt
+    md5: c3645441c6317013af230a66f9fec055
+    sha256: e18a13a0358855a9d99e686f1461b60c88c53fec817cb5e0df3f52e1ac82e3db
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/403/515/GCF_000403515.1_ASM40351v1/GCF_000403515.1_ASM40351v1_protein.faa.gz
+    md5: baff7c7eb8695af3df5d46f22b43ec7d
+    sha256: f3e9d520b0961053a1b6d0651840ea3e600a7888f833fe0482420f20117e6698
+    retrieved: "2026-12-07"

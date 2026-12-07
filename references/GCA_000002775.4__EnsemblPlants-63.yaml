@@ -1,0 +1,30 @@
+organism: Populus trichocarpa
+taxid: 3694
+assembly:
+  accession: GCA_000002775.4
+  name: Pop_tri_v4
+  aliases: [GCF_000002775.5]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/populus_trichocarpa/Populus_trichocarpa.Pop_tri_v4.63.gff3.gz
+    sum: 27924 9450
+    sha256: 29175a7cf371a33e0dacc57f85df75b97c15bc179c0dfe35f09a1df57734a594
+    md5: 040bc848a24abf038cef74d994339f5b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/775/GCA_000002775.4_P.trichocarpa_v4.1/GCA_000002775.4_P.trichocarpa_v4.1_assembly_report.txt
+    md5: 747b3a97ab6031c4f9df3dd3b54099c1
+    sha256: 8d081ba8db437dd0ecef58d3d6d24cd18a4a068120060e3d682344d99665edbe
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/populus_trichocarpa/pep/Populus_trichocarpa.Pop_tri_v4.pep.all.fa.gz
+    sum: 44792 10872
+    sha256: 452ec38900c7659c7b340c3c2c2eed4b94cc84fb449f7d380f3f83ddf6b7e3c4
+    md5: d2065602deb1cf67d1c852686a08a819
+    retrieved: "2026-12-06"

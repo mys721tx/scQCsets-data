@@ -1,0 +1,21 @@
+organism: Lodderomyces oxycetoniae
+taxid: 497107
+assembly:
+  accession: NC_022162.1
+  name: NC_022162.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022162.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida oxycetoniae strain AS2.3656 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022162.1&rettype=gff3&retmode=text
+    file: NC_022162.1.gff3
+    sha256: 1f68252c7dd804134a423efc280ebcbafa1df15788e481ebd087c00d777912d4
+    md5: 8505465b376877f90aee46ee59eb4ceb
+    retrieved: "2026-12-07"

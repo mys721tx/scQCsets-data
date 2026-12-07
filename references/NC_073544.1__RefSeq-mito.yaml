@@ -1,0 +1,21 @@
+organism: Pollicipes pollicipes
+taxid: 41117
+assembly:
+  accession: NC_073544.1
+  name: NC_073544.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_073544.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pollicipes pollicipes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_073544.1&rettype=gff3&retmode=text
+    file: NC_073544.1.gff3
+    sha256: 31bf878e17022c7e65970819e76934ac165eade74b2a598e0dc5944c32992133
+    md5: e6415ae0f6ddff08fed2dd08565f5486
+    retrieved: "2026-12-06"

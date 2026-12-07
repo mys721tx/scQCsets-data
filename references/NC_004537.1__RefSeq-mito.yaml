@@ -1,0 +1,21 @@
+organism: Branchiostoma belcheri
+taxid: 7741
+assembly:
+  accession: NC_004537.1
+  name: NC_004537.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004537.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Branchiostoma belcheri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004537.1&rettype=gff3&retmode=text
+    file: NC_004537.1.gff3
+    sha256: 7b47d4603c437e78ef18212a02bbcb67ee2b194bf23b2e4ea31386bb546581a3
+    md5: 74f5e67c7e1112fac388f01aa5b22f11
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Lucilia cuprina
+taxid: 7375
+assembly:
+  accession: GCF_022045245.1
+  name: ASM2204524v1
+  aliases: [GCA_022045245.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAKMAP010008458.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7375/101/GCF_022045245.1_ASM2204524v1/GCF_022045245.1_ASM2204524v1_genomic.gff.gz
+    md5: 7b43d871de7a49cd0b08e03aa6f53d46
+    sha256: 6ce78d5dc9ffe6ab842b18c002b2ff25c8a363085f4a19790d547428f41d77d5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7375/101/GCF_022045245.1_ASM2204524v1/GCF_022045245.1_ASM2204524v1_assembly_report.txt
+    md5: 942ba60dc2cc924e2e8411526e770d87
+    sha256: 05cf0de37f29ef119a768658c2589c30bea774b42e3aaea49b18ffd6d8c40f40
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7375/101/GCF_022045245.1_ASM2204524v1/GCF_022045245.1_ASM2204524v1_protein.faa.gz
+    md5: 75e541523656fe221eb2b9af2fcc589a
+    sha256: 8498237283b4d113ed18b6bbc522848925c9a1163bed75cbc33642b89b150dc1
+    retrieved: "2026-12-06"

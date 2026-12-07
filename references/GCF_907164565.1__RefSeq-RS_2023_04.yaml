@@ -1,0 +1,28 @@
+organism: Psammomys obesus
+taxid: 48139
+assembly:
+  accession: GCF_907164565.1
+  name: mPsaObe1.curated_primary_1811
+  aliases: [GCA_907164565.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: NC_037509.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48139/GCF_907164565.1-RS_2023_04/GCF_907164565.1_mPsaObe1.curated_primary_1811_genomic.gff.gz
+    md5: 7ffff762e57b34ba52c4885126305300
+    sha256: 0fc76f024cf1ccb2f5b27eceb100103594b5835e454a2b0a2048129e54cd711d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48139/GCF_907164565.1-RS_2023_04/GCF_907164565.1_mPsaObe1.curated_primary_1811_assembly_report.txt
+    md5: b373ee72f7a4db19a8614f219b2f48cd
+    sha256: b282119b78c9dca2c74df7cbde4499aaf0be46ff39d12627bb852fce1f011fe6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48139/GCF_907164565.1-RS_2023_04/GCF_907164565.1_mPsaObe1.curated_primary_1811_protein.faa.gz
+    md5: 9593f131e5f32e6af563e7bdf81afb8b
+    sha256: 8ada1390e66e9db6f2a5a079256444748916bef15232483c2507a3e0631a7ed4
+    retrieved: "2026-12-06"

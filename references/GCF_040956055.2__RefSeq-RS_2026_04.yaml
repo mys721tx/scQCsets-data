@@ -1,0 +1,28 @@
+organism: Brachionichthys hirsutus
+taxid: 412623
+assembly:
+  accession: GCF_040956055.2
+  name: CSIRO-AGI_Bhir_v1
+  aliases: [GCA_040956055.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_137527.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/412623/GCF_040956055.2-RS_2026_04/GCF_040956055.2_CSIRO-AGI_Bhir_v1_genomic.gff.gz
+    md5: ae220dfaba9b0f84b31b94432cd73095
+    sha256: 6d3706b9801552b189f5f138786d404fb3153889c60e37be7cd9c12da5c88bdb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/412623/GCF_040956055.2-RS_2026_04/GCF_040956055.2_CSIRO-AGI_Bhir_v1_assembly_report.txt
+    md5: f369a7807cff86480d0120c7616f83fd
+    sha256: 1ec742d2118e08090eaa1f2511382c2c9253baa9b65032fd99b34ad5d3880e3c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/412623/GCF_040956055.2-RS_2026_04/GCF_040956055.2_CSIRO-AGI_Bhir_v1_protein.faa.gz
+    md5: 1115c572d22ff104e69a4b32e69eb860
+    sha256: 540bb9fc17322b02c53d3c02688d4ebe02b18a1a97634fa78ac2b0242d6840df
+    retrieved: "2026-12-07"

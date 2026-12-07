@@ -1,0 +1,31 @@
+organism: Alternaria conjuncta
+taxid: 181017
+assembly:
+  accession: GCF_024043145.1
+  name: ASM2404314v1
+  aliases: [GCA_024043145.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Cornell_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Cornell University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/043/145/GCF_024043145.1_ASM2404314v1/GCF_024043145.1_ASM2404314v1_genomic.gff.gz
+    md5: 2930fb94a850ee16d7630f016a836ef1
+    sha256: 22a091c48ec8e0485deb103b633e956e4283794ba7b3c7c37024fda83f9d4af3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/043/145/GCF_024043145.1_ASM2404314v1/GCF_024043145.1_ASM2404314v1_assembly_report.txt
+    md5: 1c9a87da2b5d5df2af79e9c1aed224d2
+    sha256: 9ac023305b973551880e36fc9f002ab9fb595254b0b5d80c703ef105565d9e73
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/043/145/GCF_024043145.1_ASM2404314v1/GCF_024043145.1_ASM2404314v1_protein.faa.gz
+    md5: 705489bdcd8794952a4375b1077a3b65
+    sha256: 673c33763be939a17e63a3b48f6b97cab56882582bdf2940fc0bf504a9401d77
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Botryllus schlosseri
+taxid: 30301
+assembly:
+  accession: GCF_051294905.1
+  name: Bs_hap1
+  aliases: [GCA_051294905.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NC_021463.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30301/GCF_051294905.1-RS_2026_02/GCF_051294905.1_Bs_hap1_genomic.gff.gz
+    md5: 813c3a47116e566d6220f3025e1378e9
+    sha256: 2e9c6fa310919a88e42668d7c60fe21d0b55e26d2e6267f689b082d3ff4edca7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30301/GCF_051294905.1-RS_2026_02/GCF_051294905.1_Bs_hap1_assembly_report.txt
+    md5: 9ef18bab6368e5670f17f204ac4c9c94
+    sha256: 69ff58bcb326bd83c39ca5d9805511070129e0efd8b4ffbd306749cb87127668
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30301/GCF_051294905.1-RS_2026_02/GCF_051294905.1_Bs_hap1_protein.faa.gz
+    md5: 419aa97f8eaa76f66d85488d7ebd3c52
+    sha256: fcf6aba072f98623ccb4e7974043ce5ca1c4a0ad0a2e1835469f23f2a172abf8
+    retrieved: "2026-12-06"

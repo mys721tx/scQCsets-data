@@ -1,0 +1,21 @@
+organism: Carassius carassius
+taxid: 217509
+assembly:
+  accession: NC_006291.1
+  name: NC_006291.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006291.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Carassius carassius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006291.1&rettype=gff3&retmode=text
+    file: NC_006291.1.gff3
+    sha256: a2e06d5aa1fa99ac6a438071a31e8ecca33d63c2ffa9cdd5ddda1140488bfd88
+    md5: 1901dd7db673e0b2f5ae4c1f03cb77fc
+    retrieved: "2026-12-07"

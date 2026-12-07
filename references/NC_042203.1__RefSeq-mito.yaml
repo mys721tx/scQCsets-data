@@ -1,0 +1,21 @@
+organism: Etheostoma spectabile
+taxid: 54343
+assembly:
+  accession: NC_042203.1
+  name: NC_042203.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042203.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Etheostoma spectabile mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042203.1&rettype=gff3&retmode=text
+    file: NC_042203.1.gff3
+    sha256: 14302ee2c55155cf49cd640ba3f6db9053ee4d72b2c7ecec7ffbf429c34dcca4
+    md5: f0afae7c4aa8df457fc4a67095b2e590
+    retrieved: "2026-12-07"

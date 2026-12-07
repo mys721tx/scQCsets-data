@@ -1,0 +1,31 @@
+organism: Blastocystis hominis
+taxid: 12968
+assembly:
+  accession: GCF_000151665.1
+  name: ASM15166v1
+  aliases: [GCA_000151665.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/665/GCF_000151665.1_ASM15166v1/GCF_000151665.1_ASM15166v1_genomic.gff.gz
+    md5: 23a776bb2dcc0f05bddc3576316b350a
+    sha256: 11634ccbc991b9e1eba13623d504e91041acd6dda9e7921b690fc9c72c402af6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/665/GCF_000151665.1_ASM15166v1/GCF_000151665.1_ASM15166v1_assembly_report.txt
+    md5: e5565c677def08c443b45a4988b33879
+    sha256: f8af7e085c086bc2e3740157ae511d135dedc5f4e75ed446449bf4381ff32f77
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/665/GCF_000151665.1_ASM15166v1/GCF_000151665.1_ASM15166v1_protein.faa.gz
+    md5: c2c8fcf1c2a89889a356f8ff18807f87
+    sha256: 9d4754f3d82c62c8459fa685f72d05b4cbe81d302fd827cac573d90b1f48e31c
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Halyomorpha halys
+taxid: 286706
+assembly:
+  accession: GCA_000696795.3
+  name: Hhal_1.1
+  aliases: [GCF_000696795.3]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/halyomorpha_halys_gca000696795v3rs/Halyomorpha_halys_gca000696795v3rs.Hhal_1.1.63.gff3.gz
+    sum: 27104 7393
+    sha256: a170a6ad275e56a8df9593d68d0ea2c5d44b722c3839974e48923a916b977e6b
+    md5: 21cdc815ac83f364c8b5037b06d7bdc3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/696/795/GCA_000696795.3_Hhal_1.1/GCA_000696795.3_Hhal_1.1_assembly_report.txt
+    md5: edc836a32b9196d3213a07fa049f9e69
+    sha256: 27abf2e4038ea16218b9b20b1ddb3a2afbd68fca2f262c25add9e92297c81287
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/halyomorpha_halys_gca000696795v3rs/pep/Halyomorpha_halys_gca000696795v3rs.Hhal_1.1.pep.all.fa.gz
+    sum: 13344 5949
+    sha256: be786cb537889442f2a558bbbdfb0f5906d8641a44b0215b0332620fc64753fc
+    md5: f35f5ce216a13ee791480eb580892aa6
+    retrieved: "2026-12-07"

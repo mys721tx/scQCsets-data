@@ -1,0 +1,31 @@
+organism: Curcuma longa
+taxid: 136217
+assembly:
+  accession: GCF_044706935.1
+  name: ITB_CL_G26_1.1
+  aliases: [GCA_044706935.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+plastid: NC_042886.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/136217/GCF_044706935.1-RS_2025_06/GCF_044706935.1_ITB_CL_G26_1.1_genomic.gff.gz
+    md5: c9cafc5c97e25d3e48e655c16c309c64
+    sha256: cb3368077dd17c69a883688367a32db34585057accd9a5132c90b931983a6f11
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/136217/GCF_044706935.1-RS_2025_06/GCF_044706935.1_ITB_CL_G26_1.1_assembly_report.txt
+    md5: c76c9075337d6b0863f9320bb9906f04
+    sha256: 9e24aee040fb0a6b1d8006aa4847999873915f72ed51a53f11f4ce84b61f272b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/136217/GCF_044706935.1-RS_2025_06/GCF_044706935.1_ITB_CL_G26_1.1_protein.faa.gz
+    md5: e3705dbfe85f2a19f0aa48463c85aae1
+    sha256: b6e92743f190ca5a72c8c6363adc40ff70d605a871a3c9e771d971762a43bbcc
+    retrieved: "2026-12-07"

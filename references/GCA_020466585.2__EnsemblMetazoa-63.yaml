@@ -1,0 +1,30 @@
+organism: Dendroctonus ponderosae
+taxid: 77166
+assembly:
+  accession: GCA_020466585.2
+  name: Dpon_F_20191213v2
+  aliases: [GCF_020466585.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/dendroctonus_ponderosae_gca020466585v2rs/Dendroctonus_ponderosae_gca020466585v2rs.Dpon_F_20191213v2.63.gff3.gz
+    sum: 31437 5701
+    sha256: b2695191013b4b5acee716b5796b853601b32b1c3385b933f600fbac7166d3f3
+    md5: 685210b3e75fc1aca805b99063e84ce5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/466/585/GCA_020466585.2_Dpon_F_20191213v2/GCA_020466585.2_Dpon_F_20191213v2_assembly_report.txt
+    md5: 7784ee783723291fa266e969bdfa032a
+    sha256: e3984e44e389cf829fbfe225fd2e70e9695aac959a78df1871dd5110622d0908
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/dendroctonus_ponderosae_gca020466585v2rs/pep/Dendroctonus_ponderosae_gca020466585v2rs.Dpon_F_20191213v2.pep.all.fa.gz
+    sum: 3119 5595
+    sha256: 9cf4e9df272250821395f131b7f5ecf0737413417b96ebe6e692fdbceaee0f1d
+    md5: 06ce646153a28f362175bda0c5efbdcc
+    retrieved: "2026-12-07"

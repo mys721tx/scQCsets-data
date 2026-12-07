@@ -1,0 +1,30 @@
+organism: Lucilia sericata
+taxid: 13632
+assembly:
+  accession: GCF_015586225.1
+  name: ASM1558622v1
+  aliases: [GCA_015586225.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM027232.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13632/100/GCF_015586225.1_ASM1558622v1/GCF_015586225.1_ASM1558622v1_genomic.gff.gz
+    md5: 114517a59412d175dd85ee9ccaab5e20
+    sha256: d9829ec796da879caa4db1e7f2d2c52ba23d9a6052b285e3242252f34ba375a5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13632/100/GCF_015586225.1_ASM1558622v1/GCF_015586225.1_ASM1558622v1_assembly_report.txt
+    md5: b47d3d4e5c29e56f6550778841896352
+    sha256: d8dd5f838bdb7383de545ef2f57a1030218d51ff577795aeb156ae211a9d1ccd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13632/100/GCF_015586225.1_ASM1558622v1/GCF_015586225.1_ASM1558622v1_protein.faa.gz
+    md5: 8001ed02874ca8eda1b020406f2fe8f0
+    sha256: c0d150d79beac6bbd25a7b152b96ab371bf9c3c8552a1bc82fd4810f0a0298db
+    retrieved: "2026-12-06"

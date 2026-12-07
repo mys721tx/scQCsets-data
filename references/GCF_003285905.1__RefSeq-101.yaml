@@ -1,0 +1,30 @@
+organism: Drosophila hydei
+taxid: 7224
+assembly:
+  accession: GCF_003285905.1
+  name: DhydRS2
+  aliases: [GCA_003285905.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7224/101/GCF_003285905.1_DhydRS2/GCF_003285905.1_DhydRS2_genomic.gff.gz
+    md5: 0837e6d8dfc2320aecf957b2ecc43783
+    sha256: 18dbb15954653b05180498a07f8666555ea13f3d485b6c4eefb5f878c97fe22c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7224/101/GCF_003285905.1_DhydRS2/GCF_003285905.1_DhydRS2_assembly_report.txt
+    md5: 5c1aa1749fa329d7bc63c2ab9c2f0a98
+    sha256: 8ce2c434d5441dfadc32f74d72f502e0caf898db782b7aa0dcf236f209d46f43
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7224/101/GCF_003285905.1_DhydRS2/GCF_003285905.1_DhydRS2_protein.faa.gz
+    md5: dfa4911328b418951b1abae0e2677169
+    sha256: 66b758203e981bf778621e4ccfcd6296e2b7436e420fccde48644919c414a529
+    retrieved: "2026-12-06"

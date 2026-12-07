@@ -1,0 +1,21 @@
+organism: Manduca sexta
+taxid: 7130
+assembly:
+  accession: NC_010266.1
+  name: NC_010266.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010266.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Manduca sexta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010266.1&rettype=gff3&retmode=text
+    file: NC_010266.1.gff3
+    sha256: 5e94827ade509f6244e0637e302b1dad6776039d699ea623e82d1ff8ca2c5dec
+    md5: 6697f65110554dcd5f13db3f7d8e4066
+    retrieved: "2026-12-06"

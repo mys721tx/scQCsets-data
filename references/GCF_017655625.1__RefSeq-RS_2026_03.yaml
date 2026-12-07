@@ -1,0 +1,31 @@
+organism: Lodderomyces metapsilosis
+taxid: 273372
+assembly:
+  accession: GCF_017655625.1
+  name: BP57
+  aliases: [GCA_017655625.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_017655625.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/655/625/GCF_017655625.1_BP57/GCF_017655625.1_BP57_genomic.gff.gz
+    md5: 89b72cb4939cc4e4e2493f2d696d3f7d
+    sha256: 950072cc67f78b713085f141a382625d82955b0e8739445c59e5dd69de097e23
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/655/625/GCF_017655625.1_BP57/GCF_017655625.1_BP57_assembly_report.txt
+    md5: 3dd5ceb469ce4efdcc4f0673341562fa
+    sha256: aa23f00c7ba152fa0fcf009f888e84900c212ea4219037506213b75cd799115e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/655/625/GCF_017655625.1_BP57/GCF_017655625.1_BP57_protein.faa.gz
+    md5: 093ee3b93d0a3b7551ca7748db43aeeb
+    sha256: b14f750354f5875a375ef5e0ddf8536077d8b089602fd2600f0dd7554e5912d8
+    retrieved: "2026-12-07"

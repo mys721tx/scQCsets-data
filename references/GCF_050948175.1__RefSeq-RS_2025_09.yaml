@@ -1,0 +1,30 @@
+organism: Xylocopa sonorina
+taxid: 1818115
+assembly:
+  accession: GCF_050948175.1
+  name: iyXylSono1_principal
+  aliases: [GCA_050948175.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1818115/GCF_050948175.1-RS_2025_09/GCF_050948175.1_iyXylSono1_principal_genomic.gff.gz
+    md5: b33815fbfbbfcb798878d77bc9f1068d
+    sha256: c9a5e850e840b264d7ece1f311fe5353c7639304e56625309fee20969f50e9e7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1818115/GCF_050948175.1-RS_2025_09/GCF_050948175.1_iyXylSono1_principal_assembly_report.txt
+    md5: 5afc9f7132036217d8d5bacf878aa5f6
+    sha256: 40e72af2c1def88da07fe21ae15bf6409238634e1023301ee177152e3df7d8d8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1818115/GCF_050948175.1-RS_2025_09/GCF_050948175.1_iyXylSono1_principal_protein.faa.gz
+    md5: 9292fab39212aea86d3a88f1a5ae7053
+    sha256: 846bf0dc6dde22f0319656097b8ccf9cf9a5f3f155083324e83171e4c86dc455
+    retrieved: "2026-12-07"

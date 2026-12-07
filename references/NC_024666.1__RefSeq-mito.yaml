@@ -1,0 +1,21 @@
+organism: Galdieria sulphuraria
+taxid: 130081
+assembly:
+  accession: NC_024666.1
+  name: NC_024666.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024666.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Galdieria sulphuraria strain 074W mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024666.1&rettype=gff3&retmode=text
+    file: NC_024666.1.gff3
+    sha256: 34c47c96ab749ffd7383e199d244c83e7ff359126b9bb7c39f140fe57d672463
+    md5: 8195078658fa6d531b127712d46838a9
+    retrieved: "2026-12-07"

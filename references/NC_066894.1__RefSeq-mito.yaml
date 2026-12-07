@@ -1,0 +1,21 @@
+organism: Theobroma cacao
+taxid: 3641
+assembly:
+  accession: NC_066894.1
+  name: NC_066894.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066894.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Theobroma cacao isolate B cultivar Pound 7 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066894.1&rettype=gff3&retmode=text
+    file: NC_066894.1.gff3
+    sha256: d410a948c6692f14646b4221221c693af9fc1d25949528cf28fa5f7758d9a998
+    md5: 2933b5ee68ab04857091ee46aca2da7b
+    retrieved: "2026-12-06"

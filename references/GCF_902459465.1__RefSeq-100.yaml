@@ -1,0 +1,30 @@
+organism: Asterias rubens
+taxid: 7604
+assembly:
+  accession: GCF_902459465.1
+  name: eAstRub1.3
+  aliases: [GCA_902459465.3]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LR745847.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7604/100/GCF_902459465.1_eAstRub1.3/GCF_902459465.1_eAstRub1.3_genomic.gff.gz
+    md5: 7ff45778897bc3e1a77079417d2b91ce
+    sha256: 03bde6bb34938d410a562f850ff503a9c5d3c68ed4129020d914ca6fe2c8964d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7604/100/GCF_902459465.1_eAstRub1.3/GCF_902459465.1_eAstRub1.3_assembly_report.txt
+    md5: bf92140ba3851db16290870cb91cc6e6
+    sha256: 3065eb221a181e5cc125e8c9a258e2dbe88ca8537a4f62d6c3cb6369ca6521c7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7604/100/GCF_902459465.1_eAstRub1.3/GCF_902459465.1_eAstRub1.3_protein.faa.gz
+    md5: 83999c39b4b22646d792f2eb92078052
+    sha256: 03cc7bbbab0174c48776c2704351da1e4546234f1f74c64b336ee5608116f08a
+    retrieved: "2026-12-06"

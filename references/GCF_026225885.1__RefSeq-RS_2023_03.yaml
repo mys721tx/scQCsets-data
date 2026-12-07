@@ -1,0 +1,30 @@
+organism: Hylaeus anthracinus
+taxid: 313031
+assembly:
+  accession: GCF_026225885.1
+  name: UHH_iyHylAnth1.0_haploid
+  aliases: [GCA_026225885.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/313031/GCF_026225885.1-RS_2023_03/GCF_026225885.1_UHH_iyHylAnth1.0_haploid_genomic.gff.gz
+    md5: 58a56eb012d8c3b02a5b2bfc7daf45c5
+    sha256: f8e5142a0739564be6c3024b8be08cfe0f14d48d38d783b314a6d03c6b766bb7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/313031/GCF_026225885.1-RS_2023_03/GCF_026225885.1_UHH_iyHylAnth1.0_haploid_assembly_report.txt
+    md5: 7e18d6ce268a04a89170dfb13fe87bf2
+    sha256: 9ea0c4c253cc695a267c152a8d293d7538f546cfb207d18c4f9f48d33d1e7900
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/313031/GCF_026225885.1-RS_2023_03/GCF_026225885.1_UHH_iyHylAnth1.0_haploid_protein.faa.gz
+    md5: 1eb4ccacd25406911e5859a7a4a195f3
+    sha256: 8de74a79035276f4dc7f5d4c1ba25e7aef043fe01c0d2bef97ad7ed80a7c1002
+    retrieved: "2026-12-07"

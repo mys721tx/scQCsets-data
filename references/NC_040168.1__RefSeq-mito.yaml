@@ -1,0 +1,21 @@
+organism: Halichondria panicea
+taxid: 6063
+assembly:
+  accession: NC_040168.1
+  name: NC_040168.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_040168.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Halichondria panicea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_040168.1&rettype=gff3&retmode=text
+    file: NC_040168.1.gff3
+    sha256: fd830d1974b7e423292a52423709329b2f77b4299fd577f8900b47b0f6259368
+    md5: 632594c909cf772d471baddb2aa6ca45
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Hirsutella rhossiliensis
+taxid: 111463
+assembly:
+  accession: NC_030164.1
+  name: NC_030164.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030164.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hirsutella rhossiliensis isolate USA-87-5 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030164.1&rettype=gff3&retmode=text
+    file: NC_030164.1.gff3
+    sha256: 047131a058457487cad047bfae44a3249b8d42726b6a4c2d86a842e5b10dc46f
+    md5: 7405a0f792a259268cfbefd4f3b69f08
+    retrieved: "2026-12-07"

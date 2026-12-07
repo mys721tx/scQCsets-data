@@ -1,0 +1,28 @@
+organism: Halyomorpha halys
+taxid: 286706
+assembly:
+  accession: GCF_000696795.3
+  name: Hhal_1.1
+  aliases: [GCA_000696795.3]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: NC_013272.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286706/GCF_000696795.3-RS_2024_07/GCF_000696795.3_Hhal_1.1_genomic.gff.gz
+    md5: 17fdc7972e0565a4727ee8902b1875ad
+    sha256: f9cb46e1941aa7ef3c27fec7e1dc5a9dbce0b47f1288d5fa9dd889d4ff50067f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286706/GCF_000696795.3-RS_2024_07/GCF_000696795.3_Hhal_1.1_assembly_report.txt
+    md5: c363b2b2ba0a25279caac8f70affee8b
+    sha256: ab24f344d100efc428eebed1605b9e542d228d6971aa950c23acf53343a11b91
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286706/GCF_000696795.3-RS_2024_07/GCF_000696795.3_Hhal_1.1_protein.faa.gz
+    md5: a4456e8bd456cce908159e910df1bafe
+    sha256: 44b966f53ec789da3ebc93dcfbb3a294db290db0e4a333b2a2f7b5f414e7e2d6
+    retrieved: "2026-12-07"

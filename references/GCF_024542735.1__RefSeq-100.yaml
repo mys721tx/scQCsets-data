@@ -1,0 +1,30 @@
+organism: Bombus huntii
+taxid: 85661
+assembly:
+  accession: GCF_024542735.1
+  name: iyBomHunt1.1
+  aliases: [GCA_024542735.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85661/100/GCF_024542735.1_iyBomHunt1.1/GCF_024542735.1_iyBomHunt1.1_genomic.gff.gz
+    md5: ea9424dfefde51563128431a4175c741
+    sha256: 937ceea985917e4c8be08174e27659da5b16f1b3481d4489192e3ff5d3ec6c9f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85661/100/GCF_024542735.1_iyBomHunt1.1/GCF_024542735.1_iyBomHunt1.1_assembly_report.txt
+    md5: d4b6dc05cd9c051dd830585ea113b3cf
+    sha256: e1c9805652bcc6f1b1e87963714e98dca2fa31409451065d0da1f4cbbf5e2cb5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85661/100/GCF_024542735.1_iyBomHunt1.1/GCF_024542735.1_iyBomHunt1.1_protein.faa.gz
+    md5: 95f78bfeaa97020f20bff87e9932d271
+    sha256: ff11a8848fbe14e033b187aeb0ce0c6826e4e49e76d06223014428c0a1765f31
+    retrieved: "2026-12-07"

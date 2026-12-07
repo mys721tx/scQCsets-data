@@ -1,0 +1,21 @@
+organism: Trichoplax adhaerens
+taxid: 10228
+assembly:
+  accession: NC_008151.3
+  name: NC_008151.3
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008151.3
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trichoplax adhaerens isolate Grell Red Sea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008151.3&rettype=gff3&retmode=text
+    file: NC_008151.3.gff3
+    sha256: 533444c4ed2800d095b6b7a08a3f346e81bc0006005efb10708ede9161cf6010
+    md5: 28660e0a24172cdb73504f6115c79698
+    retrieved: "2026-12-06"

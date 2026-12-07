@@ -1,0 +1,28 @@
+organism: Vombatus ursinus
+taxid: 29139
+assembly:
+  accession: GCF_900497805.2
+  name: bare-nosed wombat genome assembly
+  aliases: [GCA_900497805.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_003322.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29139/100/GCF_900497805.2_bare-nosed_wombat_genome_assembly/GCF_900497805.2_bare-nosed_wombat_genome_assembly_genomic.gff.gz
+    md5: 2436cb2f502c53e545ac35efddc66901
+    sha256: 2c5527b8dd7b9de7315cff772bdd7d84c7f6f90306e638203fb346bbe2aa0105
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29139/100/GCF_900497805.2_bare-nosed_wombat_genome_assembly/GCF_900497805.2_bare-nosed_wombat_genome_assembly_assembly_report.txt
+    md5: fba4d54c4865ca5d091c685d7f43d4fd
+    sha256: 7220c5546e73f3b4a9644f59fb0c82224fa91ffc4153040069e8fbc0046e0394
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29139/100/GCF_900497805.2_bare-nosed_wombat_genome_assembly/GCF_900497805.2_bare-nosed_wombat_genome_assembly_protein.faa.gz
+    md5: 70a2dc46919184fb8869fed5723ca16b
+    sha256: aa2e2c79d25e09be1b225af1c05b7092009fab12f9cd6ece9816c6d93e8545ba
+    retrieved: "2026-12-06"

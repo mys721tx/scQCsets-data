@@ -1,0 +1,28 @@
+organism: Onychostruthus taczanowskii
+taxid: 356909
+assembly:
+  accession: GCF_017590055.1
+  name: ASM1759005v1
+  aliases: [GCA_017590055.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_025914.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/356909/100/GCF_017590055.1_ASM1759005v1/GCF_017590055.1_ASM1759005v1_genomic.gff.gz
+    md5: 1686e498b33a0c76230b072e27f3edd7
+    sha256: 65614c7cf9385868df3821509395fcbd976a61606c82ed6c7943dc8c50acd75b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/356909/100/GCF_017590055.1_ASM1759005v1/GCF_017590055.1_ASM1759005v1_assembly_report.txt
+    md5: c99c76158b9670678511a06777a280ea
+    sha256: fca820f5d4996dca7ecf0607356b46c96f397cea4d20c1e81a2bf8be039146e2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/356909/100/GCF_017590055.1_ASM1759005v1/GCF_017590055.1_ASM1759005v1_protein.faa.gz
+    md5: 71fd99a00d34c7432c135411bd7207b1
+    sha256: 4df9009de8f6b0ce70e71f76c83412d59c1c56da251e9543f7f2643fc4929dae
+    retrieved: "2026-12-07"

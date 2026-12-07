@@ -1,0 +1,21 @@
+organism: Gadus morhua
+taxid: 8049
+assembly:
+  accession: NC_002081.1
+  name: NC_002081.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002081.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gadus morhua mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002081.1&rettype=gff3&retmode=text
+    file: NC_002081.1.gff3
+    sha256: 0b6827913b23fd4b07c0b501d5564e1f5b1365ffc6bb2a342de1eb7ea7a9557a
+    md5: 85047f9bd5202fbdea6ea31325763ad4
+    retrieved: "2026-12-06"

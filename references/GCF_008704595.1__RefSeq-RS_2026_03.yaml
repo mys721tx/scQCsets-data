@@ -1,0 +1,31 @@
+organism: Diutina rugosa
+taxid: 5481
+assembly:
+  accession: GCF_008704595.1
+  name: ASM870459v1
+  aliases: [GCA_008704595.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_008704595.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/704/595/GCF_008704595.1_ASM870459v1/GCF_008704595.1_ASM870459v1_genomic.gff.gz
+    md5: cc158864ec6782353530b52527a74116
+    sha256: 439d143c96140acd59d1c70055f2815ff06b266038a6d31236eb85dc6b18ef28
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/704/595/GCF_008704595.1_ASM870459v1/GCF_008704595.1_ASM870459v1_assembly_report.txt
+    md5: 49fadbec6e713b3a71415d1cfb6df16e
+    sha256: 1c87d8497783e73af1198b119b4eb18eed6bd9d20dfc504ab9c8b641df062642
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/704/595/GCF_008704595.1_ASM870459v1/GCF_008704595.1_ASM870459v1_protein.faa.gz
+    md5: 8b0ac939a8c541d9e134a878601074be
+    sha256: 86c75b98fcc9edf9fa0e34c169d9d0d22340878588bcebc2487380c5c87e6943
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Lampetra planeri
+taxid: 7750
+assembly:
+  accession: GCF_965212315.1
+  name: kcLamPlan1.2.h2
+  aliases: [GCA_965212315.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7750/GCF_965212315.1-RS_2026_01/GCF_965212315.1_kcLamPlan1.2.h2_genomic.gff.gz
+    md5: 35477e1f51c552e2e874f048f21cb138
+    sha256: 6fe2e6f02184624ca9e59057eccd2412279d1f21441e7a45dabe26a1a87c680c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7750/GCF_965212315.1-RS_2026_01/GCF_965212315.1_kcLamPlan1.2.h2_assembly_report.txt
+    md5: dd8ef295fcc28f849d873fb47fa78bd1
+    sha256: e4a6625ebfb252f731721abd3cd53ad9c61023640e0ae5e19de38f755c2fb98f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7750/GCF_965212315.1-RS_2026_01/GCF_965212315.1_kcLamPlan1.2.h2_protein.faa.gz
+    md5: 7995c4abe606f0febccfd024e5a00ee7
+    sha256: 08cbed7decc7e73e7bb9dd77e71e2f0010096fab91eccc2915b5b7ad5e397fa8
+    retrieved: "2026-12-06"

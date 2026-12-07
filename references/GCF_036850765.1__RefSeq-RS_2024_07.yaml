@@ -1,0 +1,30 @@
+organism: Saccopteryx bilineata
+taxid: 59482
+assembly:
+  accession: GCF_036850765.1
+  name: mSacBil1_pri_phased_curated
+  aliases: [GCA_036850765.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM072282.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59482/GCF_036850765.1-RS_2024_07/GCF_036850765.1_mSacBil1_pri_phased_curated_genomic.gff.gz
+    md5: a30ab0a455c040d98cbe0a73b18899c7
+    sha256: daa7670cd4362cebd193aa61e52d3b285ec3895a41259983eaf4d26173481f92
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59482/GCF_036850765.1-RS_2024_07/GCF_036850765.1_mSacBil1_pri_phased_curated_assembly_report.txt
+    md5: 41117563da9e50e754196c296159f1ec
+    sha256: c2954654a0b1c442f3ea5e6281048c1c272c39152c22bc53b324c36cb990737c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59482/GCF_036850765.1-RS_2024_07/GCF_036850765.1_mSacBil1_pri_phased_curated_protein.faa.gz
+    md5: 848de0917142121095bac1358cf807af
+    sha256: d904831631b71b07c45c9395595ec577b4db0b587516550d0015006c990a3556
+    retrieved: "2026-12-07"

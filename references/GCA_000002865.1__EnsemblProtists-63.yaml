@@ -1,0 +1,32 @@
+organism: Monosiga brevicollis MX1
+taxid: 431895
+assembly:
+  accession: GCA_000002865.1
+  name: V1.0
+  aliases: [GCF_000002865.3]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_choanoflagellida1_collection/monosiga_brevicollis_mx1_gca_000002865/Monosiga_brevicollis_mx1_gca_000002865.V1.0.63.gff3.gz
+    sum: 8239 1987
+    sha256: 625df1cc86f0b29a96e9e0247222c9fb3dc585c1f7dcd87d266dad57008a9d56
+    md5: dbb8bae35b0c3e3930b57b6d66a4e5d0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/865/GCA_000002865.1_V1.0/GCA_000002865.1_V1.0_assembly_report.txt
+    md5: b8cc779ba841d44dee08dbd594f540ed
+    sha256: a44e7efe18e23def45a371321f9ee05c6e56661ff007b1e19543d5295c7ba684
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_choanoflagellida1_collection/monosiga_brevicollis_mx1_gca_000002865/pep/Monosiga_brevicollis_mx1_gca_000002865.V1.0.pep.all.fa.gz
+    sum: 25845 3485
+    sha256: c0e73f84d1498b9a4ef5d60534cb6dd7d4655622725c7b174c04e0022700bd53
+    md5: 504540d718ce8a40fbffdfe580376e59
+    retrieved: "2026-12-07"

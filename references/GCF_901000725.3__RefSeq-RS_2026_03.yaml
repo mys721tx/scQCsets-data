@@ -1,0 +1,30 @@
+organism: Takifugu rubripes
+taxid: 31033
+assembly:
+  accession: GCF_901000725.3
+  name: fTakRub1.3
+  aliases: [GCA_901000725.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OD909576.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31033/GCF_901000725.3-RS_2026_03/GCF_901000725.3_fTakRub1.3_genomic.gff.gz
+    md5: ddb5cf065793fb7e4d94bf4d43077b33
+    sha256: ac34e249ec4d46a1eba4a3ba0e1b2b66bbfe8a52216329d7f115a4f7e1925a75
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31033/GCF_901000725.3-RS_2026_03/GCF_901000725.3_fTakRub1.3_assembly_report.txt
+    md5: 74b904280a802a2683ce576a6a8c2015
+    sha256: e8d6ff168632e7fcfa98051f4dbef8a7284abb675284b14536a6fb654f942727
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31033/GCF_901000725.3-RS_2026_03/GCF_901000725.3_fTakRub1.3_protein.faa.gz
+    md5: a0fe2015fa7662060bef47ba84f99816
+    sha256: 7955454ce0a9f20e30e73665f358257a894af95484b60763e01d0d32a3d8d5b2
+    retrieved: "2026-12-06"

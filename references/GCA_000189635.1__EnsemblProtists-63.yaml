@@ -1,0 +1,30 @@
+organism: Tetrahymena thermophila SB210
+taxid: 312017
+assembly:
+  accession: GCA_000189635.1
+  name: JCVI-TTA1-2.2
+  aliases: [GCF_000189635.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/tetrahymena_thermophila/Tetrahymena_thermophila.JCVI-TTA1-2.2.63.gff3.gz
+    sum: 26690 3823
+    sha256: 8e63ca4282b2ce152b94040bcb37dc395984a5e09e549f51f8e1ccd64aea201d
+    md5: 7e496ef86da0a913084e3befde9ad4b9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/189/635/GCA_000189635.1_JCVI-TTA1-2.2/GCA_000189635.1_JCVI-TTA1-2.2_assembly_report.txt
+    md5: f296e35b5741bcc4fc7e96ea4cd9f407
+    sha256: cf8d7959bc3fd98485163e4b78c500b8db60b8e597e2f741dc9092f6c0e0817f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/tetrahymena_thermophila/pep/Tetrahymena_thermophila.JCVI-TTA1-2.2.pep.all.fa.gz
+    sum: 16764 10022
+    sha256: 41982e0e8f51d6694c56a04bc354f60b452cb73c1e0f075b573543e420b6084c
+    md5: bf0cd2094538af69268a0eea33b34c7d
+    retrieved: "2026-12-06"

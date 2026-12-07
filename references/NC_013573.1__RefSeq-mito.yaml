@@ -1,0 +1,21 @@
+organism: Dendronephthya gigantea
+taxid: 151771
+assembly:
+  accession: NC_013573.1
+  name: NC_013573.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013573.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dendronephthya gigantea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013573.1&rettype=gff3&retmode=text
+    file: NC_013573.1.gff3
+    sha256: a73a3823c3a2d9b7bf1caa424166bc92faef05d1bb122110eb4911b4cd138b92
+    md5: d1853f0032569c3f7891b72018f9e181
+    retrieved: "2026-12-07"

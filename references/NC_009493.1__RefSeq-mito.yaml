@@ -1,0 +1,21 @@
+organism: Fusarium graminearum
+taxid: 5518
+assembly:
+  accession: NC_009493.1
+  name: NC_009493.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009493.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fusarium graminearum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009493.1&rettype=gff3&retmode=text
+    file: NC_009493.1.gff3
+    sha256: 7b4d1d2f9e2f1764191d1c2c425aecf04eb96aeabfac6764b17758d29acd0dd1
+    md5: 5e1c41f07ca95d75b41bdf1b34e534ad
+    retrieved: "2026-12-06"

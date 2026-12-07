@@ -1,0 +1,21 @@
+organism: Plecotus auritus
+taxid: 61862
+assembly:
+  accession: NC_015484.1
+  name: NC_015484.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015484.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plecotus auritus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015484.1&rettype=gff3&retmode=text
+    file: NC_015484.1.gff3
+    sha256: c3eeb6680fef6ce64b67d074837d189fb4b2a6ce9ff691fb77e4f0434e2ac63c
+    md5: dd37ef168124fa26056fbc6187ef1922
+    retrieved: "2026-12-07"

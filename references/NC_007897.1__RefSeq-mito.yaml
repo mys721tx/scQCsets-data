@@ -1,0 +1,21 @@
+organism: Taeniopygia guttata
+taxid: 59729
+assembly:
+  accession: NC_007897.1
+  name: NC_007897.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007897.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Taeniopygia guttata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007897.1&rettype=gff3&retmode=text
+    file: NC_007897.1.gff3
+    sha256: 68b6749328604011254d0f93f0874214a7911643cee7b9324d9db1a1c397beaa
+    md5: 2d35ab1674f6d72278b3d34912d3126f
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Guillardia theta CCMP2712
+taxid: 905079
+assembly:
+  accession: GCA_000315625.1
+  name: Guith1
+  aliases: [GCF_000315625.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+plastid: Pt
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/guillardia_theta/Guillardia_theta.Guith1.63.gff3.gz
+    sum: 50247 4720
+    sha256: c91604b62fa32d6e1c7b7f39d924a9f4b81e49f55bf3a527d5e5135e495e985e
+    md5: 43dec43745bfc2d66e9ab9669dd37005
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/315/625/GCA_000315625.1_Guith1/GCA_000315625.1_Guith1_assembly_report.txt
+    md5: 403d617e9aff2a0d6561629366303140
+    sha256: 4ab1dd7fba1924e2dca1d8a05ab05a4812367399ec031861a968a235293a21e8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/guillardia_theta/pep/Guillardia_theta.Guith1.pep.all.fa.gz
+    sum: 32079 6728
+    sha256: ffc1b8bf6c33346d2c6eda0b9741e9f301e1f0b253f80b181445450b4a608cbe
+    md5: 9698bcf96ca5234e42bb9992aa872349
+    retrieved: "2026-12-07"

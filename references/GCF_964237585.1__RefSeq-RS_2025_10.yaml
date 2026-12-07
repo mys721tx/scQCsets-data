@@ -1,0 +1,31 @@
+organism: Gallinula chloropus
+taxid: 9123
+assembly:
+  accession: GCF_964237585.1
+  name: bGalChl1.hap1.1
+  aliases: [GCA_964237585.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964237585.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ175178.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/237/585/GCF_964237585.1_bGalChl1.hap1.1/GCF_964237585.1_bGalChl1.hap1.1_genomic.gff.gz
+    md5: 415d0480d5a2d7e83056af9245d973a1
+    sha256: e4147fe391c6e6558c9e627a17fe48199749db6ce89561c596c5d9ed232aec5d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/237/585/GCF_964237585.1_bGalChl1.hap1.1/GCF_964237585.1_bGalChl1.hap1.1_assembly_report.txt
+    md5: 56748262367722e8ddf0fca3031ff36b
+    sha256: 7ff1ace209f4f53f2c5d4ec1e01f12ca67c0ad515f4ff3e633241b58df57b1ab
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/237/585/GCF_964237585.1_bGalChl1.hap1.1/GCF_964237585.1_bGalChl1.hap1.1_protein.faa.gz
+    md5: a4d13e757f5351fab2d8c8b7882928d0
+    sha256: 3be1fca6d1e18939f681a9af0b51f40d1286105188690a0c6d0acc426d68a80e
+    retrieved: "2026-12-06"

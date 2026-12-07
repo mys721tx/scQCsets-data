@@ -1,0 +1,21 @@
+organism: Micropterus dolomieu
+taxid: 147949
+assembly:
+  accession: NC_011361.1
+  name: NC_011361.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011361.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Micropterus dolomieu mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011361.1&rettype=gff3&retmode=text
+    file: NC_011361.1.gff3
+    sha256: 6e66f7ec214a4bd063448b1b0aa2408869d54f889d478522e1e7a326b5c8bf44
+    md5: fe73b53f68a279fdbbc1bde9c070bfb6
+    retrieved: "2026-12-07"

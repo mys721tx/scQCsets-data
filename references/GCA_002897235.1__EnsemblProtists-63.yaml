@@ -1,0 +1,30 @@
+organism: Babesia ovata
+taxid: 189622
+assembly:
+  accession: GCA_002897235.1
+  name: Bovata_7.1
+  aliases: [GCF_002897235.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/babesia_ovata_gca_002897235/Babesia_ovata_gca_002897235.Bovata_7.1.63.gff3.gz
+    sum: 9834 539
+    sha256: c210aa230ca32ff97e4e9206e0013c8cba059f939f0aff1b0183ea3b7886473a
+    md5: 5e8c1e820a98d16730b8422543b5f983
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/897/235/GCA_002897235.1_Bovata_7.1/GCA_002897235.1_Bovata_7.1_assembly_report.txt
+    md5: bf1c804ec11c3b169c184cd92e2c3687
+    sha256: 8d71a2531f785b222f7cf302572ff9c624c64624003dec5e79f7ee48dd35a335
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/babesia_ovata_gca_002897235/pep/Babesia_ovata_gca_002897235.Bovata_7.1.pep.all.fa.gz
+    sum: 64607 2066
+    sha256: ea6d0accf6400ede34ca5b07d9053ea94aa4b30a237620d1c0ee09d8b497a317
+    md5: b11e2fbe8b5e4f4198ba77b064ec5994
+    retrieved: "2026-12-07"

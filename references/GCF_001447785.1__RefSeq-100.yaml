@@ -1,0 +1,28 @@
+organism: Gekko japonicus
+taxid: 146911
+assembly:
+  accession: GCF_001447785.1
+  name: Gekko_japonicus_V1.1
+  aliases: [GCA_001447785.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_028035.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/146911/100/GCF_001447785.1_Gekko_japonicus_V1.1/GCF_001447785.1_Gekko_japonicus_V1.1_genomic.gff.gz
+    md5: 342239dc05f0f65d99da243216757856
+    sha256: c73f8db25fbffc33e6821b04f7e2f14b28c8657cf867b82e44c5c00c1306ab5f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/146911/100/GCF_001447785.1_Gekko_japonicus_V1.1/GCF_001447785.1_Gekko_japonicus_V1.1_assembly_report.txt
+    md5: ecec41f7dc25b6417694d2fd09c5c9e5
+    sha256: 7a6182abb0a63d8bd1089e834d81cfae64b3ad2f6e6f208f21d8d2fa19f46063
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/146911/100/GCF_001447785.1_Gekko_japonicus_V1.1/GCF_001447785.1_Gekko_japonicus_V1.1_protein.faa.gz
+    md5: efaf45e087972cf7f365a27f5d852277
+    sha256: 15eb566d5822affd8d69f15013f721e020f73584f007504def566dad1bd285c5
+    retrieved: "2026-12-07"

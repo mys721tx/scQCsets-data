@@ -1,0 +1,21 @@
+organism: Anser anser
+taxid: 8843
+assembly:
+  accession: NC_011196.1
+  name: NC_011196.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011196.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anser anser mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011196.1&rettype=gff3&retmode=text
+    file: NC_011196.1.gff3
+    sha256: cf06ac0185a0fe41d9d07258bd2eb81081589c5fe12b0616a5a2e80f7cbfaa65
+    md5: f9e86a79e049a54397b5e9694339b4c5
+    retrieved: "2026-12-06"

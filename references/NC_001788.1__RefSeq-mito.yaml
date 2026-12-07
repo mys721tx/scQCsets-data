@@ -1,0 +1,21 @@
+organism: Equus asinus
+taxid: 9793
+assembly:
+  accession: NC_001788.1
+  name: NC_001788.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001788.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Equus asinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001788.1&rettype=gff3&retmode=text
+    file: NC_001788.1.gff3
+    sha256: b4df99c0ebc597c976a58cef2729e14bf790376168286250e0f10adb3f126c1b
+    md5: db64debba08e5bbdef884784d4660ce3
+    retrieved: "2026-12-06"

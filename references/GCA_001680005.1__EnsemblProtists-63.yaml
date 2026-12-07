@@ -1,0 +1,30 @@
+organism: Plasmodium coatneyi
+taxid: 208452
+assembly:
+  accession: GCA_001680005.1
+  name: ASM168000v1
+  aliases: [GCF_001680005.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_coatneyi_gca_001680005/Plasmodium_coatneyi_gca_001680005.ASM168000v1.63.gff3.gz
+    sum: 22463 614
+    sha256: 5fcbaf2abbce08f420c510626c59800ee2025595a2bebfd59f9467352a8c6f87
+    md5: d1836c7fe6cc6d92cf21c4bf97e3c536
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/680/005/GCA_001680005.1_ASM168000v1/GCA_001680005.1_ASM168000v1_assembly_report.txt
+    md5: 6b5a5d1a844489bbdf3be13436fd9cde
+    sha256: cb13b48d5efb5d2940eabc424b35ff19f4f8ec1dc7edaeb26897f2e093a4ef4a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_coatneyi_gca_001680005/pep/Plasmodium_coatneyi_gca_001680005.ASM168000v1.pep.all.fa.gz
+    sum: 38267 2490
+    sha256: 1ee46d274af2afe9cac164af214d1c70653815080f3ff97b7f90832ece9b4cdf
+    md5: e94587916c9bdf506d0203ee845233ef
+    retrieved: "2026-12-07"

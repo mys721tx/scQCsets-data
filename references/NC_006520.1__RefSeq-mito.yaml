@@ -1,0 +1,21 @@
+organism: Macrotis lagotis
+taxid: 92651
+assembly:
+  accession: NC_006520.1
+  name: NC_006520.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006520.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macrotis lagotis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006520.1&rettype=gff3&retmode=text
+    file: NC_006520.1.gff3
+    sha256: f91c2120b9503a35e13d0a32e3b6aa2dc29a1a3e18e36abb1f351906a81e7636
+    md5: fa16dd3319d443d427bbe363acfede2e
+    retrieved: "2026-12-07"

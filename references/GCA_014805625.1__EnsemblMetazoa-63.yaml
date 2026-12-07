@@ -1,0 +1,30 @@
+organism: Glossina fuscipes
+taxid: 7396
+assembly:
+  accession: GCA_014805625.1
+  name: Yale_Gfus_2
+  aliases: [GCF_014805625.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/glossina_fuscipes/Glossina_fuscipes.Yale_Gfus_2.63.gff3.gz
+    sum: 18049 4626
+    sha256: a7bb96eae9874c940ae18a29980825a927d2b03ec4953dc0447d341f074041df
+    md5: 337ebbff817937b144cf17bd5e5b5d7e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/805/625/GCA_014805625.1_Yale_Gfus_2/GCA_014805625.1_Yale_Gfus_2_assembly_report.txt
+    md5: ecdf74077ca84f0db7532d636b520652
+    sha256: 7145fa182c4c61f1bdb0fd1c004ffaca970b55f790a7cbc37124ce5bd6067f7d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/glossina_fuscipes/pep/Glossina_fuscipes.Yale_Gfus_2.pep.all.fa.gz
+    sum: 59553 5668
+    sha256: 50c6a281404e1eb5f5069dd48267628851ff6e495ae05f89fbec30a470a9b889
+    md5: 015c01fb78ef841a7d37fd9dd6f8b70b
+    retrieved: "2026-12-06"

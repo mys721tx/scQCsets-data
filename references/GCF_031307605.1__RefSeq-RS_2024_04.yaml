@@ -1,0 +1,28 @@
+organism: Tribolium castaneum
+taxid: 7070
+assembly:
+  accession: GCF_031307605.1
+  name: icTriCast1.1
+  aliases: [GCA_031307605.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: NC_003081.2
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7070/GCF_031307605.1-RS_2024_04/GCF_031307605.1_icTriCast1.1_genomic.gff.gz
+    md5: 35af061e90bb08faa87258fc4a51e794
+    sha256: 6f8605abcf599d3e29ed57d062d35a8e978a668f6f39fa999b28e648a29f290a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7070/GCF_031307605.1-RS_2024_04/GCF_031307605.1_icTriCast1.1_assembly_report.txt
+    md5: 0c8b98fc5893ef36236bb3dd87ae7d13
+    sha256: 37296797cf7782e6ea1d39ed64395b32e9854fd4288d47f129d095b10bf6a3f0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7070/GCF_031307605.1-RS_2024_04/GCF_031307605.1_icTriCast1.1_protein.faa.gz
+    md5: 6c90a0fc6999198633de8669a8a1c22e
+    sha256: 3a0e01f0a641c719fb63b665ff458064a163bf8285416518fbd779f77bb9925e
+    retrieved: "2026-12-06"

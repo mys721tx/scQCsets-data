@@ -1,0 +1,30 @@
+organism: Mytilus californianus
+taxid: 6549
+assembly:
+  accession: GCA_021869535.1
+  name: xbMytCali1.0.p
+  aliases: [GCF_021869535.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/mytilus_californianus_gca021869535v1rs/Mytilus_californianus_gca021869535v1rs.xbMytCali1.0.p.63.gff3.gz
+    sum: 14848 15133
+    sha256: 8a89ab4efd808f1efe4695869a02498bb3723d29a575955ddac62b5f7e98c0eb
+    md5: 0d4198e697af64e48d2179cb92cbc1b2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/869/535/GCA_021869535.1_xbMytCali1.0.p/GCA_021869535.1_xbMytCali1.0.p_assembly_report.txt
+    md5: 3f0552e45414b8e45719f020c0529709
+    sha256: 7c8c2771cc4cb7cd6646ff2555a1813c7e0c29facaf38df46b514975f4c10383
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/mytilus_californianus_gca021869535v1rs/pep/Mytilus_californianus_gca021869535v1rs.xbMytCali1.0.p.pep.all.fa.gz
+    sum: 17042 11662
+    sha256: 3fb607e134ebd7828ede186ccf0ce4000a6ecc90ccae5eca399201fab0df8f2a
+    md5: 914844e452a5c326cad6d8621df15989
+    retrieved: "2026-12-06"

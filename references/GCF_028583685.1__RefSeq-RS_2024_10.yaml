@@ -1,0 +1,28 @@
+organism: Petaurus breviceps papuanus
+taxid: 3040969
+assembly:
+  accession: GCF_028583685.1
+  name: PetGlider_PUasm1.0
+  aliases: [GCA_028583685.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: NC_008135.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3040969/GCF_028583685.1-RS_2024_10/GCF_028583685.1_PetGlider_PUasm1.0_genomic.gff.gz
+    md5: 8d3bd3021387bac448c23aac534cbe9f
+    sha256: e4961210aa93e469f0203ef157ba237929622b4ed71b5f469132f939f209cba2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3040969/GCF_028583685.1-RS_2024_10/GCF_028583685.1_PetGlider_PUasm1.0_assembly_report.txt
+    md5: 7dbc75e770a61d914e8f8450ed246545
+    sha256: 2a3fadb6d10ff0db1a0201d0f6794676735b5b5a4575c9fe932ee33a0d7b67f3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3040969/GCF_028583685.1-RS_2024_10/GCF_028583685.1_PetGlider_PUasm1.0_protein.faa.gz
+    md5: a1ac0909d2ec03fe353ca9c8ae309802
+    sha256: 1b8c2a47143089eb30f3b066944e4c06b4e3f76232be31749e301a0ca307dca5
+    retrieved: "2026-12-06"

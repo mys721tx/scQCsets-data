@@ -1,0 +1,28 @@
+organism: Peromyscus leucopus
+taxid: 10041
+assembly:
+  accession: GCF_004664715.2
+  name: UCI_PerLeu_2.1
+  aliases: [GCA_004664715.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_037180.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10041/101/GCF_004664715.2_UCI_PerLeu_2.1/GCF_004664715.2_UCI_PerLeu_2.1_genomic.gff.gz
+    md5: 2cadcac8a0e76d979431dcc471070510
+    sha256: 7a74fdeea1ed8fc5a474d5c9901bb04497bf6685b3c3d826aed1fe5c2ed1f340
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10041/101/GCF_004664715.2_UCI_PerLeu_2.1/GCF_004664715.2_UCI_PerLeu_2.1_assembly_report.txt
+    md5: 4ed86add0f73d20a83d3f8055fdd6f39
+    sha256: b4e2cf10377701448b8ae40e8b4d74d8d51921ab82ae262f975748e42ca757ea
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10041/101/GCF_004664715.2_UCI_PerLeu_2.1/GCF_004664715.2_UCI_PerLeu_2.1_protein.faa.gz
+    md5: 8f83f69f372537c31f088a4212a0b226
+    sha256: d887b3eb7ab6488194f099b35237b6c0274be9d81d96a9772cf9fd98acf94ada
+    retrieved: "2026-12-06"

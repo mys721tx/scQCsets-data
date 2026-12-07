@@ -1,0 +1,32 @@
+organism: Uncinocarpus reesii 1704
+taxid: 336963
+assembly:
+  accession: GCA_000003515.2
+  name: ASM351v2
+  aliases: [GCF_000003515.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/uncinocarpus_reesii_1704_gca_000003515/Uncinocarpus_reesii_1704_gca_000003515.ASM351v2.63.gff3.gz
+    sum: 55128 882
+    sha256: 42e327c7ca0a5a9d057701208308369d6ce3ee6ba64f8bbd93f3ebd83335f25e
+    md5: e6521e28eced83c0bbe1bc0ecdf90cc9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/003/515/GCA_000003515.2_ASM351v2/GCA_000003515.2_ASM351v2_assembly_report.txt
+    md5: b37b6051edfd5dd96ee22090d6ffad59
+    sha256: dff26bd5279b4a9c166e17968b648228799ff84d94d3955291d8b98d25850ca0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/uncinocarpus_reesii_1704_gca_000003515/pep/Uncinocarpus_reesii_1704_gca_000003515.ASM351v2.pep.all.fa.gz
+    sum: 29231 2503
+    sha256: 064e2841902699e1f2e8657cdf1022eadcfd8b75023c2332c5b1eeced7268f9a
+    md5: cbbba9383fd540917675f43d64d5e9e4
+    retrieved: "2026-12-06"

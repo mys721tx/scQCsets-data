@@ -1,0 +1,21 @@
+organism: Aulostomus chinensis
+taxid: 150448
+assembly:
+  accession: NC_010269.1
+  name: NC_010269.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010269.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aulostomus chinensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010269.1&rettype=gff3&retmode=text
+    file: NC_010269.1.gff3
+    sha256: 37aaa8066069210b4b8b12c2e7499dd0e9da4de2d5a33a5c21c0c0d330b56c5a
+    md5: 49d97204a653937a15fef3e128e22361
+    retrieved: "2026-12-07"

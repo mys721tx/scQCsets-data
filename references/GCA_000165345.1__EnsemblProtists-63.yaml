@@ -1,0 +1,30 @@
+organism: Cryptosporidium parvum Iowa II
+taxid: 353152
+assembly:
+  accession: GCA_000165345.1
+  name: ASM16534v1
+  aliases: [GCF_000165345.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/cryptosporidium_parvum_iowa_ii_gca_000165345/Cryptosporidium_parvum_iowa_ii_gca_000165345.ASM16534v1.63.gff3.gz
+    sum: 5721 289
+    sha256: c922b1c6c1601bf3b27940e3cc55e6236e027bbb690bf186b45fda8cca4f8aff
+    md5: af4350d0daca7a3c1a1d9da992caae1c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/165/345/GCA_000165345.1_ASM16534v1/GCA_000165345.1_ASM16534v1_assembly_report.txt
+    md5: 84a8af89c78ab4c3af5879e9a9862cdf
+    sha256: 26eea55baf611578d48d33be0401e3dfeee803392e0328ae6173a5875a941231
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/cryptosporidium_parvum_iowa_ii_gca_000165345/pep/Cryptosporidium_parvum_iowa_ii_gca_000165345.ASM16534v1.pep.all.fa.gz
+    sum: 65413 1523
+    sha256: 3ad491b5831c42066971d1db1ed2a7de6e917a76f75c395ea5eaaacf37cf401e
+    md5: b7d5b09e9f8a455b4cff5cdbd7a3f086
+    retrieved: "2026-12-06"

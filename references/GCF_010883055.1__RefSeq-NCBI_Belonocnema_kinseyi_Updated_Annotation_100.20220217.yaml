@@ -1,0 +1,31 @@
+organism: Belonocnema kinseyi
+taxid: 2817044
+assembly:
+  accession: GCF_010883055.1
+  name: B_treatae_v1
+  aliases: [GCA_010883055.1]
+annotation:
+  source: RefSeq
+  release: NCBI_Belonocnema_kinseyi_Updated_Annotation_100.20220217
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Belonocnema kinseyi Updated Annotation Release 100.20220217. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/883/055/GCF_010883055.1_B_treatae_v1/GCF_010883055.1_B_treatae_v1_genomic.gff.gz
+    md5: 6b11ca3f09d0f93f8e8a16cfae80f1a9
+    sha256: ed95fec049114295ff93492973d1092b2f82f30aadd572ab25d744206a2ccdb6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/883/055/GCF_010883055.1_B_treatae_v1/GCF_010883055.1_B_treatae_v1_assembly_report.txt
+    md5: 31d6f3ee9f840303468485f37a67d3f8
+    sha256: c8363ca8af39be55339476274445765a5386fe2b2507f36085cbe9f6f03f5174
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/883/055/GCF_010883055.1_B_treatae_v1/GCF_010883055.1_B_treatae_v1_protein.faa.gz
+    md5: a07d91b1e62e909270e4908493fe7b69
+    sha256: 400e990edc2e760773f8b95c83e4eb824d484503c083879b4e4cd4253ab7e99d
+    retrieved: "2026-12-07"

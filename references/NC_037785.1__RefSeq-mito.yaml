@@ -1,0 +1,21 @@
+organism: Lytechinus variegatus
+taxid: 7654
+assembly:
+  accession: NC_037785.1
+  name: NC_037785.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037785.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lytechinus variegatus isolate Lv4 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037785.1&rettype=gff3&retmode=text
+    file: NC_037785.1.gff3
+    sha256: 9b2f74b5a235dd3e37520c0085bf7538d0792cbc638a8a86a992c07effd994e8
+    md5: 7aa917eee8356896d9054d6112273c71
+    retrieved: "2026-12-06"

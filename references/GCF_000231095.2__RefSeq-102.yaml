@@ -1,0 +1,31 @@
+organism: Oryza brachyantha
+taxid: 4533
+assembly:
+  accession: GCF_000231095.2
+  name: ObraRS2
+  aliases: [GCA_000231095.3]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+plastid: NC_030596.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4533/102/GCF_000231095.2_ObraRS2/GCF_000231095.2_ObraRS2_genomic.gff.gz
+    md5: 2883776f38004d9e9026e5dcb5b4d83a
+    sha256: 25a587cd8f9ffd05c283e1b583b7875db28665e52d1eeea1ae286f12c75cb807
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4533/102/GCF_000231095.2_ObraRS2/GCF_000231095.2_ObraRS2_assembly_report.txt
+    md5: d83064480af7c243191b0b05df3e49fd
+    sha256: 41d441fd9e27ec8cde17654f519a531d5a607196738be375daa8cc40982f1b49
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4533/102/GCF_000231095.2_ObraRS2/GCF_000231095.2_ObraRS2_protein.faa.gz
+    md5: 61ea6ad5b8e61f55b04dc1f1d6290c06
+    sha256: e5cdb7b3002c3798b8c15fa2dcb136775d4e7a30ebe3f6da3b6e4a1bd24e19c5
+    retrieved: "2026-12-06"

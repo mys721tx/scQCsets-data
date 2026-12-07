@@ -1,0 +1,30 @@
+organism: Dermacentor silvarum
+taxid: 543639
+assembly:
+  accession: GCF_013339745.2
+  name: BIME_Dsil_1.4
+  aliases: [GCA_013339745.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM023495.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/543639/101/GCF_013339745.2_BIME_Dsil_1.4/GCF_013339745.2_BIME_Dsil_1.4_genomic.gff.gz
+    md5: 1ce68ea4346c34bb4d8b3d16f21166ac
+    sha256: 7c09cbd3ea9c73a7feef4f6c7189907ce0051fa1dd64f3b669406a0f99e5980a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/543639/101/GCF_013339745.2_BIME_Dsil_1.4/GCF_013339745.2_BIME_Dsil_1.4_assembly_report.txt
+    md5: 9c5c6065ca485abbe152319dfc44869c
+    sha256: c2391e068be37eb1c4ef16cf823381fd1b662e8ac5cee5d9255826bb23574d01
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/543639/101/GCF_013339745.2_BIME_Dsil_1.4/GCF_013339745.2_BIME_Dsil_1.4_protein.faa.gz
+    md5: cba171c18aeeb114631830bdb1b3a69f
+    sha256: e6e6aedf7cc66eb418b6ff1bf0c9bcb6a85296b6691f757da3170e6c04d384be
+    retrieved: "2026-12-07"

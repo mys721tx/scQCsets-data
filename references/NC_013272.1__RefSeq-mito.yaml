@@ -1,0 +1,21 @@
+organism: Halyomorpha halys
+taxid: 286706
+assembly:
+  accession: NC_013272.1
+  name: NC_013272.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013272.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Halyomorpha halys mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013272.1&rettype=gff3&retmode=text
+    file: NC_013272.1.gff3
+    sha256: 67ad0d01bbfa4b515849befa9bfd1c309ac35dda8b4311b3b244446d65187988
+    md5: 9f7aa03d579c1042fcf362c354279ef8
+    retrieved: "2026-12-07"

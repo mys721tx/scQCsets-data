@@ -1,0 +1,31 @@
+organism: Panicum virgatum
+taxid: 38727
+assembly:
+  accession: GCF_016808335.1
+  name: P.virgatum_v5
+  aliases: [GCA_016808335.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_015990.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38727/100/GCF_016808335.1_P.virgatum_v5/GCF_016808335.1_P.virgatum_v5_genomic.gff.gz
+    md5: 86e672d06cb9e82f3b99e5d9c891a55f
+    sha256: 4a71326f80c628e25b8401a05d7ed9d3306c34bd2a6ebc6fac9ef3cf4ee7e9aa
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38727/100/GCF_016808335.1_P.virgatum_v5/GCF_016808335.1_P.virgatum_v5_assembly_report.txt
+    md5: 885b5917c6650d42416f9561d9bf2a5e
+    sha256: 2598156567dde279882783cd6b46f261ba5e442f01316fa1e565525183f9e381
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38727/100/GCF_016808335.1_P.virgatum_v5/GCF_016808335.1_P.virgatum_v5_protein.faa.gz
+    md5: 75f8de64f50cc433b2aa966df9e06d77
+    sha256: 2a9d3a1092d26c7704526f8ab678c1edc330f707cd7b9630d7adc010f389587a
+    retrieved: "2026-12-06"

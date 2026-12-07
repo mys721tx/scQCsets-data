@@ -1,0 +1,30 @@
+organism: Vittaforma corneae ATCC 50505
+taxid: 993615
+assembly:
+  accession: GCA_000231115.1
+  name: Vitt_corn_V1
+  aliases: [GCF_000231115.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_microsporidia1_collection/vittaforma_corneae_atcc_50505_gca_000231115/Vittaforma_corneae_atcc_50505_gca_000231115.Vitt_corn_V1.63.gff3.gz
+    sum: 49487 142
+    sha256: 09501c06acbaaacd7222e8596703762046fa344b1eb46fec1e967a3440404617
+    md5: f2f54c300b71ae6a13b512dacecf5f75
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/231/115/GCA_000231115.1_Vitt_corn_V1/GCA_000231115.1_Vitt_corn_V1_assembly_report.txt
+    md5: 5b0c55d4906edccba147df84069486f3
+    sha256: 28c0dda5cb3805f25f90c17c5dfdb7fe1add63c05bb3e4edd46e5caaad20fc94
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_microsporidia1_collection/vittaforma_corneae_atcc_50505_gca_000231115/pep/Vittaforma_corneae_atcc_50505_gca_000231115.Vitt_corn_V1.pep.all.fa.gz
+    sum: 47744 488
+    sha256: 6627e8798e9e7f4b06c825ff60bb0533c0a56d6061a651aefec592c70bf4d083
+    md5: 4497a33ead12f50fb42233c3013168eb
+    retrieved: "2026-12-06"

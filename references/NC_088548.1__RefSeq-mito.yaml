@@ -1,0 +1,21 @@
+organism: Colletotrichum jinshuiense
+taxid: 2283408
+assembly:
+  accession: NC_088548.1
+  name: NC_088548.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_088548.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Colletotrichum jinshuiense mitochondrion, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_088548.1&rettype=gff3&retmode=text
+    file: NC_088548.1.gff3
+    sha256: 0aca8886cdc3dca90b571934a243a8d431a5c0dfbb1137eec1106cfac2d24343
+    md5: d16d328030be9fd660c3c6e5d5f2dcc1
+    retrieved: "2026-12-07"

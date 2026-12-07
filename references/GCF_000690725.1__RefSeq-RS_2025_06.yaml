@@ -1,0 +1,30 @@
+organism: Stegastes partitus
+taxid: 144197
+assembly:
+  accession: GCF_000690725.1
+  name: Stegastes_partitus-1.0.2
+  aliases: [GCA_000690725.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/144197/GCF_000690725.1-RS_2025_06/GCF_000690725.1_Stegastes_partitus-1.0.2_genomic.gff.gz
+    md5: ba9e4167234d7795040ce38803029b3d
+    sha256: da0aef2038c02fb7d8f618f11d46cff70ed03fbd1dc6e8792dc64c6862985e22
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/144197/GCF_000690725.1-RS_2025_06/GCF_000690725.1_Stegastes_partitus-1.0.2_assembly_report.txt
+    md5: 283f06ea347064907fa52d60e0d9d9c7
+    sha256: c7ffce9e6d2b1b33cd5c0bda1da976dc8343c2ddf753e1b5f955e0e0e517d3d4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/144197/GCF_000690725.1-RS_2025_06/GCF_000690725.1_Stegastes_partitus-1.0.2_protein.faa.gz
+    md5: ca139c63bd4e724c25e155115924992e
+    sha256: 9990b770354ab8e2acbec6a440f7d5d347081830d3e34093b3a88caf9ea9b47f
+    retrieved: "2026-12-07"

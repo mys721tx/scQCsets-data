@@ -1,0 +1,21 @@
+organism: Martes martes
+taxid: 29065
+assembly:
+  accession: NC_021749.1
+  name: NC_021749.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021749.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Martes martes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021749.1&rettype=gff3&retmode=text
+    file: NC_021749.1.gff3
+    sha256: c9044850dd97e95313e9b84378de1f7ff285a00a05ea72f12a03d58616e00f64
+    md5: b8d5d96a69859ff94a25d042daa83c0a
+    retrieved: "2026-12-06"

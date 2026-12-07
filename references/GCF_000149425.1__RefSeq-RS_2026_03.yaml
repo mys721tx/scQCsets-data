@@ -1,0 +1,31 @@
+organism: Meyerozyma guilliermondii ATCC 6260
+taxid: 294746
+assembly:
+  accession: GCF_000149425.1
+  name: ASM14942v1
+  aliases: [GCA_000149425.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000149425.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/425/GCF_000149425.1_ASM14942v1/GCF_000149425.1_ASM14942v1_genomic.gff.gz
+    md5: a8e56e2c4aefed05f6748196bc97c0ef
+    sha256: 4b89d6ca5d01bae5f20bccedef0375eaa0f25f6bca01e5f98eca1c12a5de5811
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/425/GCF_000149425.1_ASM14942v1/GCF_000149425.1_ASM14942v1_assembly_report.txt
+    md5: 51cfb422b9abb9df3e48685a1a75edee
+    sha256: ce8328fa7ae8208ff8d00e8ba45f27f55ccf322f03b276e149c96b26dce317ef
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/425/GCF_000149425.1_ASM14942v1/GCF_000149425.1_ASM14942v1_protein.faa.gz
+    md5: f6f99edc7e89d41902fcf1d49841cd26
+    sha256: 102a79aca408810d1c6720adfddb8ebd60e0f4da829aee67af5638c7fd75908c
+    retrieved: "2026-12-06"

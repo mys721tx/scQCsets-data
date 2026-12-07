@@ -1,0 +1,21 @@
+organism: Cnephaeus nilssonii
+taxid: 3371016
+assembly:
+  accession: NC_084105.1
+  name: NC_084105.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_084105.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eptesicus nilssonii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_084105.1&rettype=gff3&retmode=text
+    file: NC_084105.1.gff3
+    sha256: 6c9a24bd9e1070cce2f66e1fb691f98cbdfc9ffd2bd6ea831e85fd6d89118ef0
+    md5: 3775a958df1f7496818f5f713499da19
+    retrieved: "2026-12-07"

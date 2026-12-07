@@ -1,0 +1,31 @@
+organism: Volvox carteri f. nagariensis
+taxid: 3068
+assembly:
+  accession: GCF_000143455.1
+  name: v1.0
+  aliases: [GCA_000143455.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_US_DOE_Joint_Genome_Institute_(JGI-PGF)
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by US DOE Joint Genome Institute (JGI-PGF). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/455/GCF_000143455.1_v1.0/GCF_000143455.1_v1.0_genomic.gff.gz
+    md5: bbf9837241fc3c9f84ae6af459ea2932
+    sha256: a0649c948d8c019aef34c57029112d325875c74d2682243f187bb180c6164a6e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/455/GCF_000143455.1_v1.0/GCF_000143455.1_v1.0_assembly_report.txt
+    md5: 1e880c1f11b422cc42c24c1c7384a638
+    sha256: 508b8ecc7fa7e974075bde1d22faad59263a48b3e3a36f958221570b412a1abe
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/455/GCF_000143455.1_v1.0/GCF_000143455.1_v1.0_protein.faa.gz
+    md5: 8414733523bb20848c85c29bea607605
+    sha256: dabb49924719a2e5b3e8a16a0193ed183dc92ca1f92510dfbbcd8d15782bca99
+    retrieved: "2026-12-06"

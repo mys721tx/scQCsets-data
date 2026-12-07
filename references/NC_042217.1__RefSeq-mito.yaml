@@ -1,0 +1,21 @@
+organism: Mesoplodon mirus
+taxid: 52113
+assembly:
+  accession: NC_042217.1
+  name: NC_042217.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042217.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mesoplodon mirus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042217.1&rettype=gff3&retmode=text
+    file: NC_042217.1.gff3
+    sha256: 8fdaaa63f633a7325fece842c07bf54838b8a5b460407035eba683e5a0ac0683
+    md5: d5b42bfe9dfdf9da3d5ad6a30ddcd9c8
+    retrieved: "2026-12-07"

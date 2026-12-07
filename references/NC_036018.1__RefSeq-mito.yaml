@@ -1,0 +1,21 @@
+organism: Mastomys coucha
+taxid: 35658
+assembly:
+  accession: NC_036018.1
+  name: NC_036018.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036018.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mastomys coucha mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036018.1&rettype=gff3&retmode=text
+    file: NC_036018.1.gff3
+    sha256: 28155ec8da5a6581580b8687c52ee3c4a86351f660518d040d5f0d04bb5eac5c
+    md5: 76e1f45ba3a31fc02b0fe94591cc62fc
+    retrieved: "2026-12-06"

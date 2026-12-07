@@ -1,0 +1,21 @@
+organism: Chiloscyllium punctatum
+taxid: 137246
+assembly:
+  accession: NC_016686.1
+  name: NC_016686.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016686.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chiloscyllium punctatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016686.1&rettype=gff3&retmode=text
+    file: NC_016686.1.gff3
+    sha256: b9d38374d01bacf11558cc90eac1e228e2405f506a0a1dbcf9354d3f0e2b6f82
+    md5: 05d5ef278e9a777b54fc8e81ca8edb5d
+    retrieved: "2026-12-07"

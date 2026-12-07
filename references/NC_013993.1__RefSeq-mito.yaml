@@ -1,0 +1,21 @@
+organism: Homo sapiens subsp. 'Denisova'
+taxid: 741158
+assembly:
+  accession: NC_013993.1
+  name: NC_013993.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013993.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Homo sp. Altai mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013993.1&rettype=gff3&retmode=text
+    file: NC_013993.1.gff3
+    sha256: 46f3468ae714f73ecc10f5a4353829f258a80f0a04c58408b4a59bd0b8de5674
+    md5: a29d2e79ee1fd8ef3b63b22ad98512bf
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Ipomoea triloba
+taxid: 35885
+assembly:
+  accession: GCA_003576645.1
+  name: ASM357664v1
+  aliases: [GCF_003576645.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/ipomoea_triloba/Ipomoea_triloba.ASM357664v1.63.gff3.gz
+    sum: 14832 8032
+    sha256: 4b5c0ba1ac521ad446c676728137579fd97eb587da692e1d10e4ea79cbaec5aa
+    md5: 8ed5b09d4f0e34568772a039f0064704
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/576/645/GCA_003576645.1_ASM357664v1/GCA_003576645.1_ASM357664v1_assembly_report.txt
+    md5: 1babe89331765c31f80087cb84595836
+    sha256: dcd66ff4f1942b06b39de6b5ea46e125aeec6d2d2c8dd69eae116bb2ac48efe2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/ipomoea_triloba/pep/Ipomoea_triloba.ASM357664v1.pep.all.fa.gz
+    sum: 57125 9530
+    sha256: 1ab8cc1fa3ff985355e77d8cb64bec9411cfc98a82d19143e32fcf5e9b5ff1be
+    md5: 6791a6986309299518699127bb602783
+    retrieved: "2026-12-06"

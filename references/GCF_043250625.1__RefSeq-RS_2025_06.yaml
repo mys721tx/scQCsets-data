@@ -1,0 +1,28 @@
+organism: Sebastes fasciatus
+taxid: 394691
+assembly:
+  accession: GCF_043250625.1
+  name: fSebFas1.pri
+  aliases: [GCA_043250625.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_036048.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/394691/GCF_043250625.1-RS_2025_06/GCF_043250625.1_fSebFas1.pri_genomic.gff.gz
+    md5: 741b4f1b62ee135ce80de399a05e2c9e
+    sha256: 025b1d5da0bdb6ee11326c13cba6135678af04f5ec0fa32f3c2d93beca79500a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/394691/GCF_043250625.1-RS_2025_06/GCF_043250625.1_fSebFas1.pri_assembly_report.txt
+    md5: 3119bebe64c017828fc90ec76f09c96e
+    sha256: 681b42cfd1348e618e2cc135044e7dd21df948d1824633af5e3e5a45492e9aea
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/394691/GCF_043250625.1-RS_2025_06/GCF_043250625.1_fSebFas1.pri_protein.faa.gz
+    md5: bc07cc91aa00cd063df42036b2158610
+    sha256: ca86ae6475973585c2c507ba8c3746f2554780abbb18370aadf1587e89f39e84
+    retrieved: "2026-12-07"

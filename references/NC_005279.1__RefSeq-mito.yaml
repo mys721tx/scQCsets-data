@@ -1,0 +1,21 @@
+organism: Monodon monoceros
+taxid: 40151
+assembly:
+  accession: NC_005279.1
+  name: NC_005279.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005279.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Monodon monoceros mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005279.1&rettype=gff3&retmode=text
+    file: NC_005279.1.gff3
+    sha256: 1476fd040d122ccc3bbfdc2e3430c1af05d68bfa2b787c2e04e51dd6c8dd3428
+    md5: 94ca7aa39f1d08e7c79582e50f848137
+    retrieved: "2026-12-06"

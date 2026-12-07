@@ -1,0 +1,30 @@
+organism: Penicillium cosmopolitanum
+taxid: 1131564
+assembly:
+  accession: GCF_028827165.1
+  name: ASM2882716v1
+  aliases: [GCA_028827165.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026622680.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827165.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/165/GCF_028827165.1_ASM2882716v1/GCF_028827165.1_ASM2882716v1_genomic.gff.gz
+    md5: 0848b0c3d42cb35f8d7263c4a8796359
+    sha256: c04d3bf4a78ad2c0d05bff5e4e4de5c00a10b8274e938d2fb4349e681468ecd8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/165/GCF_028827165.1_ASM2882716v1/GCF_028827165.1_ASM2882716v1_assembly_report.txt
+    md5: c7a5b911cd65145b5d4ead61098c5580
+    sha256: 355435694695846e0a20b86bdeb22cdb99e2afa11eb9aa3bf4734171611cf37f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/165/GCF_028827165.1_ASM2882716v1/GCF_028827165.1_ASM2882716v1_protein.faa.gz
+    md5: 4df00ea3fbc67d403ccbec45ba2ec9ad
+    sha256: 0cb1d549f5312ee7fb8953f79dba9c7f622331fa74d859d5234716a324468198
+    retrieved: "2026-12-07"

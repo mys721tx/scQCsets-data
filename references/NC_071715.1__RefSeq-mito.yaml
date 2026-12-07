@@ -1,0 +1,21 @@
+organism: Anastrepha obliqua
+taxid: 95512
+assembly:
+  accession: NC_071715.1
+  name: NC_071715.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_071715.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anastrepha obliqua isolate Colombia 03 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_071715.1&rettype=gff3&retmode=text
+    file: NC_071715.1.gff3
+    sha256: 889b3d8fad4eb398900eccbebbb6881f677c3a2c3a856a758e6ef51e12c8c8fe
+    md5: 5fdcbba1efe77e7f9151b877c916cadb
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Micromonas pusilla CCMP1545
+taxid: 564608
+assembly:
+  accession: GCF_000151265.4
+  name: Micromonas pusilla CCMP1545 v2.0
+  aliases: [GCA_000151265.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Micromonas_Genome_Consortium
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Micromonas Genome Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/265/GCF_000151265.4_Micromonas_pusilla_CCMP1545_v2.0/GCF_000151265.4_Micromonas_pusilla_CCMP1545_v2.0_genomic.gff.gz
+    md5: 822168e36ee93f0f59ee9c9b9444e571
+    sha256: 733674537e321b13238cdbec7431c2e5eb1705876878d32297bf12a150db8b02
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/265/GCF_000151265.4_Micromonas_pusilla_CCMP1545_v2.0/GCF_000151265.4_Micromonas_pusilla_CCMP1545_v2.0_assembly_report.txt
+    md5: b4068b2bc7a71278dacf60e08e301748
+    sha256: 0a295a62b67a8a33fb6101b38144c20f9923f27365c56314e14e1dd0895c1ac6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/265/GCF_000151265.4_Micromonas_pusilla_CCMP1545_v2.0/GCF_000151265.4_Micromonas_pusilla_CCMP1545_v2.0_protein.faa.gz
+    md5: 96b03ed4bba2b64b842eb4b0c2afb435
+    sha256: 05b74faab2fd40c90cf0a3b6287bc9c9340a575dee2cddd2b81ee83f995f3479
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Canis lupus signatus
+taxid: 425934
+assembly:
+  accession: NC_060652.1
+  name: NC_060652.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_060652.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Canis lupus signatus isolate Cl-H119 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_060652.1&rettype=gff3&retmode=text
+    file: NC_060652.1.gff3
+    sha256: 3031ece9f2740a50d8d4f904726d442f854c06015568b5f5e6f35e10f7851cbe
+    md5: 522adfd864b8144f929006c9b6397d3b
+    retrieved: "2026-12-06"

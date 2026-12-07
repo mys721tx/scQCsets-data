@@ -1,0 +1,30 @@
+organism: Melospiza melodia melodia
+taxid: 1914991
+assembly:
+  accession: GCF_035770615.1
+  name: bMelMel2.pri
+  aliases: [GCA_035770615.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM069588.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1914991/GCF_035770615.1-RS_2024_02/GCF_035770615.1_bMelMel2.pri_genomic.gff.gz
+    md5: 9b44b07b318953e7d1b5ead824f20ded
+    sha256: 252584080bbd8ba05b6dc2ef5a3bbc7794d283385e6ae2edb948fe7d892d03ca
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1914991/GCF_035770615.1-RS_2024_02/GCF_035770615.1_bMelMel2.pri_assembly_report.txt
+    md5: f313e01ec1eaaf1ebc6a582c22690bb9
+    sha256: 985ab0b3af62ae6b67bb3983a8a40c85e1d7cffa14d0061c550419dd21bbd849
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1914991/GCF_035770615.1-RS_2024_02/GCF_035770615.1_bMelMel2.pri_protein.faa.gz
+    md5: ee4206c2d9ccd367ffc93feacc12d835
+    sha256: e637c85363b33f5dd4ff57064d11058b4dc3123d4a4aab34e41a1921125a49bc
+    retrieved: "2026-12-06"

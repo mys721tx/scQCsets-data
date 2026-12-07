@@ -1,0 +1,30 @@
+organism: Zalophus californianus
+taxid: 9704
+assembly:
+  accession: GCF_009762305.2
+  name: mZalCal1.pri.v2
+  aliases: [GCA_009762305.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM019821.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9704/101/GCF_009762305.2_mZalCal1.pri.v2/GCF_009762305.2_mZalCal1.pri.v2_genomic.gff.gz
+    md5: d645e1d4027a53941569db2cf73b6ec8
+    sha256: 8fff04ad34cecad430ecb4e959691808463366b89707fb3655caaae9519775b4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9704/101/GCF_009762305.2_mZalCal1.pri.v2/GCF_009762305.2_mZalCal1.pri.v2_assembly_report.txt
+    md5: 5832801398beb11e71adf96bb4eb7248
+    sha256: 8fa5101c85ca42582fbd231407010a0f4f0e3765ff0edccbb38c4934ea8693ee
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9704/101/GCF_009762305.2_mZalCal1.pri.v2/GCF_009762305.2_mZalCal1.pri.v2_protein.faa.gz
+    md5: 0318acac6d19764399e3dd36c53679d0
+    sha256: 43816b19b2f72d12c8b598f1e25a5914223cd7ad6b8399b2312d489358aa1881
+    retrieved: "2026-12-06"

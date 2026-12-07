@@ -1,0 +1,30 @@
+organism: Apiospora phragmitis
+taxid: 2905665
+assembly:
+  accession: GCF_038363925.1
+  name: ASM3836392v1
+  aliases: [GCA_038363925.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Aalborg_university
+mito: NW_027117415.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Aalborg university. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/363/925/GCF_038363925.1_ASM3836392v1/GCF_038363925.1_ASM3836392v1_genomic.gff.gz
+    md5: 228bcfa125e3c958a84d5849ac7adfcd
+    sha256: 11132f2cd3c4f2b0bd340f3c4e154367ba606a6c009fbec8ba8441d11faddf6b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/363/925/GCF_038363925.1_ASM3836392v1/GCF_038363925.1_ASM3836392v1_assembly_report.txt
+    md5: 66ef077d25f7850ff38d00e315787a10
+    sha256: 955e0b407c8ddbda9c5daff83d79fadf96def67e520edfdd5744b6317c43c983
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/363/925/GCF_038363925.1_ASM3836392v1/GCF_038363925.1_ASM3836392v1_protein.faa.gz
+    md5: df0632f2a3c24bc6d6ecef173ed50adc
+    sha256: 25ec8e7e852e955f469213614f181ef7f5fff27c48b5a5188fb1b3ea50e3253f
+    retrieved: "2026-12-07"

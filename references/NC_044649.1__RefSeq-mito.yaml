@@ -1,0 +1,21 @@
+organism: Leuresthes tenuis
+taxid: 355514
+assembly:
+  accession: NC_044649.1
+  name: NC_044649.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044649.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Leuresthes tenuis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044649.1&rettype=gff3&retmode=text
+    file: NC_044649.1.gff3
+    sha256: 1a9b50ed30f1b5e60f6655b5adb9f23f049dd8f7cbe5d0802fc0c145a952a121
+    md5: 8cc64a3b7d93a9c05148aff85d4ae01b
+    retrieved: "2026-12-07"

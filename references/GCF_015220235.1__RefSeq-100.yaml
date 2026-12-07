@@ -1,0 +1,30 @@
+organism: Choloepus didactylus
+taxid: 27675
+assembly:
+  accession: GCF_015220235.1
+  name: mChoDid1.pri
+  aliases: [GCA_015220235.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM026720.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27675/100/GCF_015220235.1_mChoDid1.pri/GCF_015220235.1_mChoDid1.pri_genomic.gff.gz
+    md5: 5437c54e915091d0ad38039dcef63dd1
+    sha256: 00e2a9cae656bfe6405c05d0c1f9257d12ec2726daa7e824e1214bbad0243dbe
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27675/100/GCF_015220235.1_mChoDid1.pri/GCF_015220235.1_mChoDid1.pri_assembly_report.txt
+    md5: 263f50ba96c8aa7038f9efe486b0e582
+    sha256: 2917a406831f6d34c392983ff838dcf8554a9255fa7a62629e0e1b36f6e76b48
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27675/100/GCF_015220235.1_mChoDid1.pri/GCF_015220235.1_mChoDid1.pri_protein.faa.gz
+    md5: 269b1cfb2d0743ff72415a8b8ad68dd2
+    sha256: e13987e0d3baef4a23b56066e63f23d79d6a220ee996776a50974551db93d024
+    retrieved: "2026-12-06"

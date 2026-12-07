@@ -1,0 +1,21 @@
+organism: Necator americanus
+taxid: 51031
+assembly:
+  accession: NC_003416.2
+  name: NC_003416.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003416.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Necator americanus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003416.2&rettype=gff3&retmode=text
+    file: NC_003416.2.gff3
+    sha256: a6c52ba96731c2b287d001ae98acd6d0514b67d3fa69747051b16f69ff610e1e
+    md5: b5c94a5d9239d3eacb8ebf56d74f4191
+    retrieved: "2026-12-07"

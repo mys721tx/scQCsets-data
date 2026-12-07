@@ -1,0 +1,30 @@
+organism: Rissa tridactyla
+taxid: 75485
+assembly:
+  accession: GCF_028500815.1
+  name: bRisTri1.patW.cur.20221130
+  aliases: [GCA_028500815.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75485/GCF_028500815.1-RS_2023_03/GCF_028500815.1_bRisTri1.patW.cur.20221130_genomic.gff.gz
+    md5: a739692e368496a58e7917755ea39375
+    sha256: f8d562fe5e467e6e55efb00a3343007986146218be6ade32c3ab027850c5a756
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75485/GCF_028500815.1-RS_2023_03/GCF_028500815.1_bRisTri1.patW.cur.20221130_assembly_report.txt
+    md5: 5a8131e370bf1ca5204228b048ea7540
+    sha256: 643223f986e3c54c339d25615c96f17966218c8e8893c16ff942c661b9aea302
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75485/GCF_028500815.1-RS_2023_03/GCF_028500815.1_bRisTri1.patW.cur.20221130_protein.faa.gz
+    md5: ed02c77514c2706ea91bb87bc72a71a1
+    sha256: 56bf21525bd9d3cdcafbe7eedcf2de48d6699d360e2052566bb5d9a9dc9edc4c
+    retrieved: "2026-12-07"

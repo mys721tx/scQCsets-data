@@ -1,0 +1,30 @@
+organism: Pygocentrus nattereri
+taxid: 42514
+assembly:
+  accession: GCA_015220715.1
+  name: fPygNat1.pri
+  aliases: [GCF_015220715.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/pygocentrus_nattereri/Pygocentrus_nattereri.fPygNat1.pri.116.gff3.gz
+    sum: 31461 24280
+    sha256: 2fd6e2c0c84d6aaa02b53e78d7e56e269b057c05f3bdff25ed28fb9a039fdc61
+    md5: c873fced277810044c9fdca71dfdd2e6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/220/715/GCA_015220715.1_fPygNat1.pri/GCA_015220715.1_fPygNat1.pri_assembly_report.txt
+    md5: 1dfa1fbd5e72e66498cbcebdcaaba6e6
+    sha256: d2d343ef488ddb0b9f94d9cdb39104f43a41465e09cc05d3bdd14c2920e40c15
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/pygocentrus_nattereri/pep/Pygocentrus_nattereri.fPygNat1.pri.pep.all.fa.gz
+    sum: 65292 14679
+    sha256: 40700ca020298a1a2f93d5a06a0b3a48c2d595e462548972e9ce0c8ce485b9c9
+    md5: daf102e51a7a146e5d8639a5c8a2ddd5
+    retrieved: "2026-12-06"

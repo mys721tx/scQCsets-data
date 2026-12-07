@@ -1,0 +1,31 @@
+organism: Sciurus vulgaris
+taxid: 55149
+assembly:
+  accession: GCF_902686455.1
+  name: mSciVul1.2
+  aliases: [GCA_902686455.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_902686455.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome LR822068.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/455/GCF_902686455.1_mSciVul1.2/GCF_902686455.1_mSciVul1.2_genomic.gff.gz
+    md5: 64e56504fc17eec0f53ae772b077d44b
+    sha256: 2b3e82c1926aba1205662abf204bf3cc118f4c61c5e7e96b230641beb868d7d6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/455/GCF_902686455.1_mSciVul1.2/GCF_902686455.1_mSciVul1.2_assembly_report.txt
+    md5: 6197f1ff86baa509bb8224a3c1099749
+    sha256: fa12e8d9c65c68e654c39b209f8980f38358169976574e24e05d7aa5e266081b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/902/686/455/GCF_902686455.1_mSciVul1.2/GCF_902686455.1_mSciVul1.2_protein.faa.gz
+    md5: ab1765ec0b2982da7a7e233ea9741e0c
+    sha256: bf79c9f4ea32574f1c7ad513b820b8bb5b727d15dc7c980bd4344ddc786062e1
+    retrieved: "2026-12-07"

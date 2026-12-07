@@ -1,0 +1,30 @@
+organism: Gregarina niphandrodes
+taxid: 110365
+assembly:
+  accession: GCA_000223845.4
+  name: GNI3
+  aliases: [GCF_000223845.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/gregarina_niphandrodes_gca_000223845/Gregarina_niphandrodes_gca_000223845.GNI3.63.gff3.gz
+    sum: 22454 587
+    sha256: 25b502f0c28c779ae80bb5a329ac4f574da3e07bc4ae546bbe986a826cd5fc2e
+    md5: f3728a4701af6d5e79204b4fb0957278
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/223/845/GCA_000223845.4_GNI3/GCA_000223845.4_GNI3_assembly_report.txt
+    md5: 9c5cfd20a73a63984e5652fbfe38fb49
+    sha256: 1cd4be9bd015adcfda3c2808b4de083ea69a5a97b1f9416d6b8b4ef8a2273ab0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/gregarina_niphandrodes_gca_000223845/pep/Gregarina_niphandrodes_gca_000223845.GNI3.pep.all.fa.gz
+    sum: 49403 1923
+    sha256: a1861af8256faf9b921f278e250b530772a4d480610c292e45dcef8ea03b7894
+    md5: 9658d609a281d3042cc69f9a0e090c98
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Panicum hallii
+taxid: 206008
+assembly:
+  accession: GCA_002211085.2
+  name: PHallii_v3.1
+  aliases: [GCF_002211085.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/panicum_hallii_fil2/Panicum_hallii_fil2.PHallii_v3.1.63.gff3.gz
+    sum: 59176 6506
+    sha256: 319ff40b2c3398876aa8caa41f2927593f442a028d0cbcdaed1ed60603e8ec8c
+    md5: 08b82ce62c3fe5d14cce1e88b85999ab
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/211/085/GCA_002211085.2_PHallii_v3.1/GCA_002211085.2_PHallii_v3.1_assembly_report.txt
+    md5: 1baf7254d8db76f487dad8e05b2d766c
+    sha256: d58dcf2f75dcd40f26391fdae3605cc37d14d8498f001ac844700b8a95266661
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/panicum_hallii_fil2/pep/Panicum_hallii_fil2.PHallii_v3.1.pep.all.fa.gz
+    sum: 1763 9091
+    sha256: 064d63685852add00c13b7500806e32364242f9938c314cc2997197485faedee
+    md5: a8ddb0b80ddb4cbe54891aae9ded9d97
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Rhopalosiphum maidis
+taxid: 43146
+assembly:
+  accession: GCF_003676215.2
+  name: ASM367621v3
+  aliases: [GCA_003676215.3]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43146/101/GCF_003676215.2_ASM367621v3/GCF_003676215.2_ASM367621v3_genomic.gff.gz
+    md5: 054b06b4910f71bba6ac20ad3d790f34
+    sha256: 3c4927fcf2fece60a98fd17bc3e67385901e5bc5cc6d4e2c4356f69b41034483
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43146/101/GCF_003676215.2_ASM367621v3/GCF_003676215.2_ASM367621v3_assembly_report.txt
+    md5: 45f7bddb09d58c66655dbb2a7995c413
+    sha256: 74394ffd3844d36ead417043f1405c4c100564f4bca7c7554cc5cb418888fc9d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43146/101/GCF_003676215.2_ASM367621v3/GCF_003676215.2_ASM367621v3_protein.faa.gz
+    md5: c6d7443d78980d4c620c133e7cb0c5b1
+    sha256: 4c435493820830fc57d4d86d8073556c5634f24a1618a9a2d51da04230e57afb
+    retrieved: "2026-12-06"

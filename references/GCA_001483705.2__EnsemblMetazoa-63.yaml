@@ -1,0 +1,30 @@
+organism: Eufriesea mexicana
+taxid: 516756
+assembly:
+  accession: GCA_001483705.2
+  name: ASM148370v2
+  aliases: [GCF_001483705.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/eufriesea_mexicana_gca001483705v2rs/Eufriesea_mexicana_gca001483705v2rs.ASM148370v2.63.gff3.gz
+    sum: 53919 8342
+    sha256: 38f6408806463aa51f94934fcabd3aef930a52af93b7a79985c8dd0d8ef782d6
+    md5: 747192370e2c68423295059bf37d90e3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/483/705/GCA_001483705.2_ASM148370v2/GCA_001483705.2_ASM148370v2_assembly_report.txt
+    md5: 5e5c1cecac0372baa9533b61cffb0239
+    sha256: b6dfeca21061d9214ed11f25a1ec46fc9422597ccd4cb5d348ee896fef293659
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/eufriesea_mexicana_gca001483705v2rs/pep/Eufriesea_mexicana_gca001483705v2rs.ASM148370v2.pep.all.fa.gz
+    sum: 14294 4572
+    sha256: 41861f3cd65cd27c588c1e59830ea6959093cbae64dcd58b4a2377871ed26f9c
+    md5: 87edfb50cd6321c281098f24d5d9da0e
+    retrieved: "2026-12-07"

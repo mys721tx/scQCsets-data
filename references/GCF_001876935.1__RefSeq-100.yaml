@@ -1,0 +1,30 @@
+organism: Asparagus officinalis
+taxid: 4686
+assembly:
+  accession: GCF_001876935.1
+  name: Aspof.V1
+  aliases: [GCA_001876935.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4686/100/GCF_001876935.1_Aspof.V1/GCF_001876935.1_Aspof.V1_genomic.gff.gz
+    md5: bd53ebe4594d55d58e4c2ae0a38e7739
+    sha256: cfb70dc6407fa9318067a6ec54bd8d8d6936d37a289e7579280dc0dd72849638
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4686/100/GCF_001876935.1_Aspof.V1/GCF_001876935.1_Aspof.V1_assembly_report.txt
+    md5: b0efb9e8ef00e3ad66e66acbfdc43c25
+    sha256: c868f666a23b14430e98def62c6fa511d220cf8ab0d51ef93989b72a32cf4bfe
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4686/100/GCF_001876935.1_Aspof.V1/GCF_001876935.1_Aspof.V1_protein.faa.gz
+    md5: b0b63cb05d641c665cb246768df84c69
+    sha256: f51739cfc103e1ea3a47d19f61f2b79e36331e76c7f2c59d2a05edff2e304cef
+    retrieved: "2026-12-06"

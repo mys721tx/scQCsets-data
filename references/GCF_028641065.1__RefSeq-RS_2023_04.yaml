@@ -1,0 +1,28 @@
+organism: Leucoraja erinaceus
+taxid: 7782
+assembly:
+  accession: GCF_028641065.1
+  name: Leri_hhj_1
+  aliases: [GCA_028641065.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: NC_016429.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7782/GCF_028641065.1-RS_2023_04/GCF_028641065.1_Leri_hhj_1_genomic.gff.gz
+    md5: 9f8246aaa389ba7314f5cb491c97c3e8
+    sha256: 5b6a9dd02610b566cfe6248d70289e5f1ea628d2ae2707878eec8c16baa423c3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7782/GCF_028641065.1-RS_2023_04/GCF_028641065.1_Leri_hhj_1_assembly_report.txt
+    md5: eba7a54bd107e0a0ade7b929d078d2c8
+    sha256: 14ec1d3154ce1cb0afd0ec172d97cc9cbed70e1f9d69b439a968eb65ed27034a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7782/GCF_028641065.1-RS_2023_04/GCF_028641065.1_Leri_hhj_1_protein.faa.gz
+    md5: 714b1b8b31bdd16b74fee0c692e7194a
+    sha256: 941df3a393c7e3375e6e1ee618767ba39138d029329221b5673d89b96b0edcd9
+    retrieved: "2026-12-06"

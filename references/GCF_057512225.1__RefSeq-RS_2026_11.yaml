@@ -1,0 +1,31 @@
+organism: Brasenia schreberi
+taxid: 4424
+assembly:
+  accession: GCF_057512225.1
+  name: ASM5751222v1
+  aliases: [GCA_057512225.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+plastid: NC_031343.2
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4424/GCF_057512225.1-RS_2026_11/GCF_057512225.1_ASM5751222v1_genomic.gff.gz
+    md5: 0134aebbfa4ca6178cb40db5300f9e46
+    sha256: 0691f0282e453520a51ab8c582f7a4153a8c29d2f451fbb7e8afeec3c68c5029
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4424/GCF_057512225.1-RS_2026_11/GCF_057512225.1_ASM5751222v1_assembly_report.txt
+    md5: f05d1735f5845e367aa9d7d7f912d880
+    sha256: 3225c7ef04af53bc0ee0d806016bb684c007b9e52e0436d2105c3bcf4e545907
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4424/GCF_057512225.1-RS_2026_11/GCF_057512225.1_ASM5751222v1_protein.faa.gz
+    md5: fb6aa6da8aefb8c4603c360f16fe9883
+    sha256: ac18feb6acb366875e8e97191914d0961bf37deec6fc5c14eca691e83edd4305
+    retrieved: "2026-12-06"

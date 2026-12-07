@@ -1,0 +1,30 @@
+organism: Saimiri boliviensis
+taxid: 27679
+assembly:
+  accession: GCF_048565385.1
+  name: mSaiBol1.pri
+  aliases: [GCA_048565385.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM109032.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27679/GCF_048565385.1-RS_2025_06/GCF_048565385.1_mSaiBol1.pri_genomic.gff.gz
+    md5: 0b931ef508855be686d2aa9a01c882d0
+    sha256: f707dba5bdddd1b9388bf27304dc54efa2f37170413bcc4767a190c94ecdd0d4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27679/GCF_048565385.1-RS_2025_06/GCF_048565385.1_mSaiBol1.pri_assembly_report.txt
+    md5: ef7f2d61d7747db4f0e2a916d6619841
+    sha256: af03b8666d54f5aed2d4314caafba736ba037ff57235ea37f593670498bf4537
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27679/GCF_048565385.1-RS_2025_06/GCF_048565385.1_mSaiBol1.pri_protein.faa.gz
+    md5: 7e6c1dab4759e0e313b7dc5a94d7d0b4
+    sha256: 51243b4834d16eb8793cb5b71391c008f39d29ba36afa3e7b3f73974d4d7e03a
+    retrieved: "2026-12-06"

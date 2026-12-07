@@ -1,0 +1,28 @@
+organism: Bos grunniens
+taxid: 30521
+assembly:
+  accession: GCF_055505025.1
+  name: Bosgru_T2T1.0
+  aliases: [GCA_055505025.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_006380.3
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30521/GCF_055505025.1-RS_2026_07/GCF_055505025.1_Bosgru_T2T1.0_genomic.gff.gz
+    md5: 2f9d3062cc346dd14f61dcd7b6533b50
+    sha256: cea43bb771ca08b9bf4d191c79dc86502df74f10a8667311b16c46204d24a9bb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30521/GCF_055505025.1-RS_2026_07/GCF_055505025.1_Bosgru_T2T1.0_assembly_report.txt
+    md5: 7f990d4b9d8fb5f1555150c53dc1463c
+    sha256: 559aec8d3060dbe371093a16b614a0048f27a2b489d527ec4dfebf1fee351b22
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30521/GCF_055505025.1-RS_2026_07/GCF_055505025.1_Bosgru_T2T1.0_protein.faa.gz
+    md5: 00facbd6b3f4618ddb896965197354e3
+    sha256: fe05f1aaff0c3b79c2106c91125d90649cbd7020583c50853aa4d9bc327f43b4
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Pleurotus ostreatus
+taxid: 5322
+assembly:
+  accession: NC_009905.1
+  name: NC_009905.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009905.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pleurotus ostreatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009905.1&rettype=gff3&retmode=text
+    file: NC_009905.1.gff3
+    sha256: 2e2dbf1f62ddfc6e5ff175033e2b0007b99df72a1a33f1112e866b40bfa97ef2
+    md5: 49791445766ce66c9322949c3dacf4e1
+    retrieved: "2026-12-06"

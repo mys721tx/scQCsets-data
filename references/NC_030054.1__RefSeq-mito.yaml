@@ -1,0 +1,21 @@
+organism: Anomaloglossus baeobatrachus
+taxid: 238106
+assembly:
+  accession: NC_030054.1
+  name: NC_030054.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030054.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anomaloglossus baeobatrachus voucher AF2590 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030054.1&rettype=gff3&retmode=text
+    file: NC_030054.1.gff3
+    sha256: df783f064b3bc212bc2720eea7c117a0ec5ca3faf0f9faa15b902b60ade74a37
+    md5: 5347b7f39a0bddec2d0da44421e590c8
+    retrieved: "2026-12-07"

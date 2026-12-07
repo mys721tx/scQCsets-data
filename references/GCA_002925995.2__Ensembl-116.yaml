@@ -1,0 +1,30 @@
+organism: Terrapene triunguis
+taxid: 2587831
+assembly:
+  accession: GCA_002925995.2
+  name: T_m_triunguis-2.0
+  aliases: [GCF_002925995.2]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/terrapene_carolina_triunguis/Terrapene_carolina_triunguis.T_m_triunguis-2.0.116.gff3.gz
+    sum: 46301 12372
+    sha256: 7c9add8628fe02bc141cc11b9cc92c6526c298d1445e2d3a96ac9269e4b65c62
+    md5: 8bb6d0a641743c133850879d6ce071df
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/925/995/GCA_002925995.2_T_m_triunguis-2.0/GCA_002925995.2_T_m_triunguis-2.0_assembly_report.txt
+    md5: e47221ec7efb1c8b0326393417642cfc
+    sha256: caf34512ca72f5eb3801acf31fc9d38638b429e66fb81b9a3fa9cecd81abcfc8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/terrapene_carolina_triunguis/pep/Terrapene_carolina_triunguis.T_m_triunguis-2.0.pep.all.fa.gz
+    sum: 59507 8659
+    sha256: ec9b301cdf2ad019dc905c57da27fb6fe889fd7c34704963ca6e37cfc7a67f4e
+    md5: 309bebab513355638485f5938df05b75
+    retrieved: "2026-12-07"

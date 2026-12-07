@@ -1,0 +1,28 @@
+organism: Macrobrachium nipponense
+taxid: 159736
+assembly:
+  accession: GCF_015104395.2
+  name: ASM1510439v2
+  aliases: [GCA_015104395.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: NC_015073.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159736/GCF_015104395.2-RS_2024_03/GCF_015104395.2_ASM1510439v2_genomic.gff.gz
+    md5: 60ee0e97a330710f5aed85007d2e8a5f
+    sha256: e07f328caa8b45c842fd968b7d777d192bec4c9443d1e79d7c93c188fe2268ab
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159736/GCF_015104395.2-RS_2024_03/GCF_015104395.2_ASM1510439v2_assembly_report.txt
+    md5: 447b93569ae43ddd1098760b95f530fc
+    sha256: a23396eaa62380f7d2b1751b840b21d6b5f8595cab2a007a51929dff62e8a492
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159736/GCF_015104395.2-RS_2024_03/GCF_015104395.2_ASM1510439v2_protein.faa.gz
+    md5: e520d2fedc349fe5179e13a6f731cdde
+    sha256: 80b5528245b2ae961586121d60fb1307c297554108aca626547306287027f346
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Crocodylus porosus
+taxid: 8502
+assembly:
+  accession: GCA_001723895.1
+  name: CroPor_comp1
+  aliases: [GCF_001723895.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/crocodylus_porosus/Crocodylus_porosus.CroPor_comp1.116.gff3.gz
+    sum: 1393 9759
+    sha256: ff8cf9fc21b5d439d48a5135be8288e5c8611a650bb29523fe47f742375b6f95
+    md5: e148821184160f2a3c41b5dfa52b1db1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/723/895/GCA_001723895.1_CroPor_comp1/GCA_001723895.1_CroPor_comp1_assembly_report.txt
+    md5: f9fb948f64e1f7fb76a5f192eb68522b
+    sha256: fdc6c1187cc5b72d90fa8568999cf1a5abc86a3538d1a48d047019af4ff564a4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/crocodylus_porosus/pep/Crocodylus_porosus.CroPor_comp1.pep.all.fa.gz
+    sum: 45872 7187
+    sha256: 6e3e44762fda1f75da86fa6c6d194c1a3f70b40c6ef7350477cecdeaa3226254
+    md5: af5e966e066c1b2b933ecd9933ad5273
+    retrieved: "2026-12-06"

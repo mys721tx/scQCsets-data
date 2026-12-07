@@ -1,0 +1,31 @@
+organism: Sparassis crispa
+taxid: 139825
+assembly:
+  accession: GCF_003851025.1
+  name: SCP_1.1
+  aliases: [GCA_003851025.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Department_of_Pediatric_Cardiology,_Tokyo_Women's_Medical_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Department of Pediatric Cardiology, Tokyo Women's Medical University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/851/025/GCF_003851025.1_SCP_1.1/GCF_003851025.1_SCP_1.1_genomic.gff.gz
+    md5: 953921962166a4673d8098aa72698bda
+    sha256: 90c74946df8fe69e445f030d68ce7e51bd69cb73c8e3cfc6b7c20a5e8d60e678
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/851/025/GCF_003851025.1_SCP_1.1/GCF_003851025.1_SCP_1.1_assembly_report.txt
+    md5: 040bdf384c94b0a8240bcedde78a3e3c
+    sha256: d829d191e42c606e5ae0c7ee1bf9ff473d1fd4d85f4485d39a8599acd92bbad2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/851/025/GCF_003851025.1_SCP_1.1/GCF_003851025.1_SCP_1.1_protein.faa.gz
+    md5: 3e351dce4388018a0afd4e0049e80133
+    sha256: 91e5012935ddce2c8504cc514987a1bc296a1da62b6ad5c5fa129b8df249f132
+    retrieved: "2026-12-07"

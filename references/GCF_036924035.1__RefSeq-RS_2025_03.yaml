@@ -1,0 +1,28 @@
+organism: Leuresthes tenuis
+taxid: 355514
+assembly:
+  accession: GCF_036924035.1
+  name: fLeuTen1.0.hap1
+  aliases: [GCA_036924035.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_044649.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/355514/GCF_036924035.1-RS_2025_03/GCF_036924035.1_fLeuTen1.0.hap1_genomic.gff.gz
+    md5: babdbf6461e0086afa1b23523a043924
+    sha256: 5ddd1f8dfd272f426e116e8b8101123831884fff95ac4ecf684442e7a5bf6aad
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/355514/GCF_036924035.1-RS_2025_03/GCF_036924035.1_fLeuTen1.0.hap1_assembly_report.txt
+    md5: e5c5f9e236aa37ec4fff82d301df45f0
+    sha256: 4431e8c77175ec0ee44d6a4f7dc50c58252b6509b542355ac1e6066839bdd1cb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/355514/GCF_036924035.1-RS_2025_03/GCF_036924035.1_fLeuTen1.0.hap1_protein.faa.gz
+    md5: 82174dc37885344d74ff36803ee0f294
+    sha256: dd6c64954acfe8550208f0b31a8337db5361d16fb8cd11fc96e24c0d1ca55d68
+    retrieved: "2026-12-07"

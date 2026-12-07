@@ -1,0 +1,21 @@
+organism: Fusarium verticillioides
+taxid: 117187
+assembly:
+  accession: NC_016687.1
+  name: NC_016687.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016687.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gibberella moniliformis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016687.1&rettype=gff3&retmode=text
+    file: NC_016687.1.gff3
+    sha256: a65ad92b80927bceadb09e022b4df9f126453652a0b45041e600273f5076db0f
+    md5: bbfa32b4f5e13e3c9049afdc74b1f294
+    retrieved: "2026-12-07"

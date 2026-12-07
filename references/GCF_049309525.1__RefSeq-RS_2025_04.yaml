@@ -1,0 +1,30 @@
+organism: Garra rufa
+taxid: 137080
+assembly:
+  accession: GCF_049309525.1
+  name: GarRuf1.0
+  aliases: [GCA_049309525.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM111582.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137080/GCF_049309525.1-RS_2025_04/GCF_049309525.1_GarRuf1.0_genomic.gff.gz
+    md5: 72bfe4f41b86135bda7fa2ce7685e9bd
+    sha256: 82658a93ec3cf7eb305e0d78354b266a59d764d1283c3f8c1db0899d417f9ec6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137080/GCF_049309525.1-RS_2025_04/GCF_049309525.1_GarRuf1.0_assembly_report.txt
+    md5: 2a8d6d2edf5733f0d10d5e94e3fd9067
+    sha256: f60945562659d1aeebc5b1cd6e025eed37c6ec0760a3f70e24b308579c677c03
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137080/GCF_049309525.1-RS_2025_04/GCF_049309525.1_GarRuf1.0_protein.faa.gz
+    md5: 33ec5237050f33bda47772e3d10f3c29
+    sha256: 777b6898f1cb7598f770415974bce10d20b57757ce2f06f634ebb577e26b49ea
+    retrieved: "2026-12-07"

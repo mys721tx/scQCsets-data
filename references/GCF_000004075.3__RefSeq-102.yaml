@@ -1,0 +1,29 @@
+organism: Cucumis sativus
+taxid: 3659
+assembly:
+  accession: GCF_000004075.3
+  name: Cucumber_9930_V3
+  aliases: [GCA_000004075.3]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_016005.1
+plastid: NC_007144.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3659/102/GCF_000004075.3_Cucumber_9930_V3/GCF_000004075.3_Cucumber_9930_V3_genomic.gff.gz
+    md5: 9bd5406ff608cc3f32914586d8190ed5
+    sha256: 919f38ac0a759e2df099fae94cfc3bda40eb205757a7a3450209b454e0475b30
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3659/102/GCF_000004075.3_Cucumber_9930_V3/GCF_000004075.3_Cucumber_9930_V3_assembly_report.txt
+    md5: 2ef91abc9393493597de5fcd95f57581
+    sha256: 51304c3acd47a35131b30bbebb56afffa7ec5fe6387f10247ce3fd56ed81b677
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3659/102/GCF_000004075.3_Cucumber_9930_V3/GCF_000004075.3_Cucumber_9930_V3_protein.faa.gz
+    md5: d85cdeff43502959a2ade32b57fc13c7
+    sha256: 4a241cf26baf9a23fb09d232704f1275a31758ed45be3ffe1bba00756d5a2164
+    retrieved: "2026-12-06"

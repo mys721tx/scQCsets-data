@@ -1,0 +1,21 @@
+organism: Lates calcarifer
+taxid: 8187
+assembly:
+  accession: NC_007439.1
+  name: NC_007439.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007439.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lates calcarifer mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007439.1&rettype=gff3&retmode=text
+    file: NC_007439.1.gff3
+    sha256: 89da445d00ac416d73946a58cea05389d272767348d4fdae0607ca3ec9e1a871
+    md5: af43dd0eb60615c7b4b5567c7b5a3d6e
+    retrieved: "2026-12-06"

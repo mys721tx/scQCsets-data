@@ -1,0 +1,30 @@
+organism: Schizosaccharomyces japonicus yFS275
+taxid: 402676
+assembly:
+  accession: GCA_000149845.2
+  name: SJ5
+  aliases: [GCF_000149845.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/schizosaccharomyces_japonicus/Schizosaccharomyces_japonicus.GCA_000149845.2.63.gff3.gz
+    sum: 52912 651
+    sha256: 1da822f2fcbe67737f49211641526ea2b289a4ba98d4f6d8f478a375cb671a7e
+    md5: f37c80674739d322a75cedeaf17d33f3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/149/845/GCA_000149845.2_SJ5/GCA_000149845.2_SJ5_assembly_report.txt
+    md5: 7914cff11892e86201a45cd4b19f8e5e
+    sha256: ac1ed3b5fbd7b0cbfe9e4dccecb543a1562dcb36e341308ee8fc582959eee520
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/schizosaccharomyces_japonicus/pep/Schizosaccharomyces_japonicus.GCA_000149845.2.pep.all.fa.gz
+    sum: 60720 1591
+    sha256: dee544b215c05746a814bcdc37a3e59ff2b98bfd7cc75a9b088bab2c7d201827
+    md5: 23494a3fd109392424cacabc8200d23d
+    retrieved: "2026-12-06"

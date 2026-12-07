@@ -1,0 +1,21 @@
+organism: Mus musculus domesticus
+taxid: 10092
+assembly:
+  accession: NC_006914.1
+  name: NC_006914.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006914.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mus musculus domesticus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006914.1&rettype=gff3&retmode=text
+    file: NC_006914.1.gff3
+    sha256: 17305d81f627a1149f28052cd39db19387fa6d046687a0775a8ca263fef0965c
+    md5: 3feb8e4d1e2496984c3a083e7260f461
+    retrieved: "2026-12-06"

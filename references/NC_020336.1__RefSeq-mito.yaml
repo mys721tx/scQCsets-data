@@ -1,0 +1,21 @@
+organism: Hippocampus comes
+taxid: 109280
+assembly:
+  accession: NC_020336.1
+  name: NC_020336.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020336.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hippocampus comes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020336.1&rettype=gff3&retmode=text
+    file: NC_020336.1.gff3
+    sha256: 2f54df67c14ae47ab145795b804d821205db7d45a0516046633541dff3a019b1
+    md5: 09d494987d5f8416d5d8cb5f7fc9f477
+    retrieved: "2026-12-07"

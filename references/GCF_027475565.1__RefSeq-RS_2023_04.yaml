@@ -1,0 +1,30 @@
+organism: Acinonyx jubatus
+taxid: 32536
+assembly:
+  accession: GCF_027475565.1
+  name: VMU_Ajub_asm_v1.0
+  aliases: [GCA_027475565.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM050222.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32536/GCF_027475565.1-RS_2023_04/GCF_027475565.1_VMU_Ajub_asm_v1.0_genomic.gff.gz
+    md5: ad2657b1747ae021c166bcb6447e6409
+    sha256: 0d6fb4c6886a96aca04a52488f33c230a285dd446187dc4930c0b98427dfd14c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32536/GCF_027475565.1-RS_2023_04/GCF_027475565.1_VMU_Ajub_asm_v1.0_assembly_report.txt
+    md5: 3675f2c2780cc8bdf8da526b03e2b12b
+    sha256: 9f1825452ba7d12152ec3fb33925a35359ab1fe82a3978f703754cfe9ba1e59e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32536/GCF_027475565.1-RS_2023_04/GCF_027475565.1_VMU_Ajub_asm_v1.0_protein.faa.gz
+    md5: 3df75475eecc7fd03e8a06b1023a5ea7
+    sha256: b733ff76d6136e8ab7448846c1fab926a0a08f7e7fcefe7ffb7dacd78bb41c01
+    retrieved: "2026-12-06"

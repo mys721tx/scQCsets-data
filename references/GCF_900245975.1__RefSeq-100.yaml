@@ -1,0 +1,30 @@
+organism: Drosophila guanche
+taxid: 7266
+assembly:
+  accession: GCF_900245975.1
+  name: DGUA_6
+  aliases: [GCA_900245975.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LS398100.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7266/100/GCF_900245975.1_DGUA_6/GCF_900245975.1_DGUA_6_genomic.gff.gz
+    md5: 012df035c31ee2fc626f7b007f9bdc7a
+    sha256: 7796d3359310754d33d21c8622ec8598a7be7b029efaeb2a3013fe53ae76d36f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7266/100/GCF_900245975.1_DGUA_6/GCF_900245975.1_DGUA_6_assembly_report.txt
+    md5: cfdb7bbd197cbc1acf5c6fbbedf86eb0
+    sha256: 01a774d8ce69d921821174cd07e8acfa219a319870de96ce43289a9766e12d03
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7266/100/GCF_900245975.1_DGUA_6/GCF_900245975.1_DGUA_6_protein.faa.gz
+    md5: 6dd8a178f35c4c51b4bb1b6fe3ee7e87
+    sha256: 6f186945164da42da5da3a2d0e81ef3d8dae4b84fdf3d7bcfde76ec37710d518
+    retrieved: "2026-12-06"

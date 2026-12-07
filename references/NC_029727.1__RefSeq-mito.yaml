@@ -1,0 +1,21 @@
+organism: Myzus persicae
+taxid: 13164
+assembly:
+  accession: NC_029727.1
+  name: NC_029727.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029727.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Myzus persicae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029727.1&rettype=gff3&retmode=text
+    file: NC_029727.1.gff3
+    sha256: 18a24ace67fc6d4c2f0db33aa6a7fe683527d8d14d281148c7cf64221dba80e7
+    md5: 1b6c27e395046e7ff6015132439aa969
+    retrieved: "2026-12-06"

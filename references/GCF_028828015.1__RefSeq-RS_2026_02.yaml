@@ -1,0 +1,30 @@
+organism: Penicillium pulvis
+taxid: 1562058
+assembly:
+  accession: GCF_028828015.1
+  name: ASM2882801v1
+  aliases: [GCA_028828015.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643073.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028828015.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/015/GCF_028828015.1_ASM2882801v1/GCF_028828015.1_ASM2882801v1_genomic.gff.gz
+    md5: 71a679a33a88d90118b7424515c0002c
+    sha256: cf1f1ab713700cf9d9f3ac8e1e720b7e8952223a9d606745383d7706872f8c41
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/015/GCF_028828015.1_ASM2882801v1/GCF_028828015.1_ASM2882801v1_assembly_report.txt
+    md5: 3ddc67914dd736accd2cf66a55774ce8
+    sha256: 3ae9a6ba113d9e884cbf60546db7054633fa99850b303ca5c2f7bba84e131443
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/015/GCF_028828015.1_ASM2882801v1/GCF_028828015.1_ASM2882801v1_protein.faa.gz
+    md5: 9913e3f411aca1b303ebd2c5b06fbaad
+    sha256: bc97a0ce01b22caea2b0b24455b6fc11e976dc2561fa0c054d6b79a09863ea12
+    retrieved: "2026-12-07"

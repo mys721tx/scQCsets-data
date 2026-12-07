@@ -1,0 +1,21 @@
+organism: Thecamonas trahens
+taxid: 529818
+assembly:
+  accession: NC_026452.1
+  name: NC_026452.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026452.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Thecamonas trahens strain ATCC 50062 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026452.1&rettype=gff3&retmode=text
+    file: NC_026452.1.gff3
+    sha256: fd7c19937724864c838242ff312cb1dfbff915630aeb03138d8f3a07a1181a0a
+    md5: a914bb95fdec0b20b984c9bf07cbae74
+    retrieved: "2026-12-07"

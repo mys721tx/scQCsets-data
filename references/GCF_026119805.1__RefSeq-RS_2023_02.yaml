@@ -1,0 +1,30 @@
+organism: Tympanuchus pallidicinctus
+taxid: 109042
+assembly:
+  accession: GCF_026119805.1
+  name: pur_lepc_1.0
+  aliases: [GCA_026119805.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109042/GCF_026119805.1-RS_2023_02/GCF_026119805.1_pur_lepc_1.0_genomic.gff.gz
+    md5: 65142434f56f3cf3dac21075d75939a4
+    sha256: b30f9d8b6ca6c879c67fdce6979fea8fdef727dd5d94676c31bb129c9bb43a49
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109042/GCF_026119805.1-RS_2023_02/GCF_026119805.1_pur_lepc_1.0_assembly_report.txt
+    md5: e11a5a69202866c90669b5554d99cf7f
+    sha256: c719a2812508ef6a185f08401febcd0fcd3176f12cf5a7f61f83ad1513b54dd0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109042/GCF_026119805.1-RS_2023_02/GCF_026119805.1_pur_lepc_1.0_protein.faa.gz
+    md5: d985fdcd8579006115698db089620ed4
+    sha256: d9cce038ebc42d9330a43a2f4dab2493bda15abe3cdc324b743ce2736b2200de
+    retrieved: "2026-12-07"

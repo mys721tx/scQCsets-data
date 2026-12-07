@@ -1,0 +1,30 @@
+organism: Salvelinus namaycush
+taxid: 8040
+assembly:
+  accession: GCF_016432855.1
+  name: SaNama_1.0
+  aliases: [GCA_016432855.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM028292.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8040/100/GCF_016432855.1_SaNama_1.0/GCF_016432855.1_SaNama_1.0_genomic.gff.gz
+    md5: b3c500d3a1162b90b474f47d4698e304
+    sha256: f8396bb7fa8dc080ca284c52b0877bdc0a54f296356957044a9622d1221e656a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8040/100/GCF_016432855.1_SaNama_1.0/GCF_016432855.1_SaNama_1.0_assembly_report.txt
+    md5: fba24d08cbb77d741c57d743504ca432
+    sha256: b39defb2a5cf45c8f2466971e9769bc48a2984a96c7d704b903ecc9abe097e56
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8040/100/GCF_016432855.1_SaNama_1.0/GCF_016432855.1_SaNama_1.0_protein.faa.gz
+    md5: fd075aac7d2f221a590e69df73ee0732
+    sha256: 65dec9d1d2613a87bbdfe85d91f60e721b92801b788c6a2598fd7b2aa69726ef
+    retrieved: "2026-12-06"

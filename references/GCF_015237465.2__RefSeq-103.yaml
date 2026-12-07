@@ -1,0 +1,28 @@
+organism: Chelonia mydas
+taxid: 8469
+assembly:
+  accession: GCF_015237465.2
+  name: rCheMyd1.pri.v2
+  aliases: [GCA_015237465.2]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: NC_000886.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8469/103/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_genomic.gff.gz
+    md5: 9bb74230740ed7ccdc3441fa3107b8c8
+    sha256: 6b2cf7eccf415ef9e4bda2141803f57f36405c20097d5c0b1561d47fe511d83e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8469/103/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_assembly_report.txt
+    md5: 257dec390f1f8e513ce7f8477485f091
+    sha256: 3705f4033e008777a260f0d7bb12c948407f3f32ebfcd70c8f2e045f466dd21e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8469/103/GCF_015237465.2_rCheMyd1.pri.v2/GCF_015237465.2_rCheMyd1.pri.v2_protein.faa.gz
+    md5: 9801353e5308f0ac5ccd579a69d58749
+    sha256: 3ad6d130de4032a3f5490778dc9b00383a903f530bb1e6c645ae4b2e5206d729
+    retrieved: "2026-12-06"

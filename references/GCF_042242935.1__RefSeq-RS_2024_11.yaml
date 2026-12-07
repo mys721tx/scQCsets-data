@@ -1,0 +1,30 @@
+organism: Bactrocera oleae
+taxid: 104688
+assembly:
+  accession: GCF_042242935.1
+  name: idBacOlea1
+  aliases: [GCA_042242935.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM090314.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/104688/GCF_042242935.1-RS_2024_11/GCF_042242935.1_idBacOlea1_genomic.gff.gz
+    md5: 63d7df7ca569eb7bdbc4fddcb5faf5a3
+    sha256: d7c307cb468034152d4ceade00866b3c5d7848cfefe3369604a1dca456a53719
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/104688/GCF_042242935.1-RS_2024_11/GCF_042242935.1_idBacOlea1_assembly_report.txt
+    md5: 6b683e5aa6dcce80820a4974675430a4
+    sha256: 6254db3f82947264a61af991c0fd52fec3f215c6bf5353be18fd4d637686533c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/104688/GCF_042242935.1-RS_2024_11/GCF_042242935.1_idBacOlea1_protein.faa.gz
+    md5: 6d91bfe9744b657f6a65ef129647ce0a
+    sha256: 58f22d61d0a6f71b6f9fd5f41f53180e5df70e767f4d7ffc4321eb332c30b885
+    retrieved: "2026-12-07"

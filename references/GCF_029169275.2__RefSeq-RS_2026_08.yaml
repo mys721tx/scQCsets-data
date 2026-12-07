@@ -1,0 +1,28 @@
+organism: Apis cerana
+taxid: 7461
+assembly:
+  accession: GCF_029169275.2
+  name: AcerK_1.0
+  aliases: [GCA_029169275.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_141594.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7461/GCF_029169275.2-RS_2026_08/GCF_029169275.2_AcerK_1.0_genomic.gff.gz
+    md5: 9d4ee249c601403af0d193238e34f4f0
+    sha256: fc8704cd836873da09a0536b7c36c834a04c6dd1122b1d915ec02b9d8445f32e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7461/GCF_029169275.2-RS_2026_08/GCF_029169275.2_AcerK_1.0_assembly_report.txt
+    md5: b248b57ea26648b1bd1f791a3e021519
+    sha256: 753697cfcd8c7fd6f2a8e75501073e8277b3d48cf562c41caa1c38701b76d9cf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7461/GCF_029169275.2-RS_2026_08/GCF_029169275.2_AcerK_1.0_protein.faa.gz
+    md5: 2be44474192685fe2661a6b71e3ff7f6
+    sha256: 46170cc54d26f925ae93df381501eac72ac36bde31cdf0639c761b0c556a68d1
+    retrieved: "2026-12-06"

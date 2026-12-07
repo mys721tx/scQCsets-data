@@ -1,0 +1,30 @@
+organism: Cladophialophora psammophila CBS 110553
+taxid: 1182543
+assembly:
+  accession: GCA_000585535.1
+  name: Clad_psam_CBS_110553_V1
+  aliases: [GCF_000585535.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/cladophialophora_psammophila_cbs_110553_gca_000585535/Cladophialophora_psammophila_cbs_110553_gca_000585535.Clad_psam_CBS_110553_V1.63.gff3.gz
+    sum: 39508 1259
+    sha256: b86e3e2b5d29d0e26d77f62ce87e532b57f45acbf4c83724bd17780a2f093b07
+    md5: 26f9d8aebe4ea1fd4deaafc8beaa20ba
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/585/535/GCA_000585535.1_Clad_psam_CBS_110553_V1/GCA_000585535.1_Clad_psam_CBS_110553_V1_assembly_report.txt
+    md5: 648f22df6b943bc4370e251b612d6201
+    sha256: a66b7e4008620814e725543266d7ab49354cc55fe877aecc9d380e58dc1a2f15
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/cladophialophora_psammophila_cbs_110553_gca_000585535/pep/Cladophialophora_psammophila_cbs_110553_gca_000585535.Clad_psam_CBS_110553_V1.pep.all.fa.gz
+    sum: 27849 4220
+    sha256: 5d644d7db09ae6d6dd5232cd3e2bf5f0fe1c11f9cf71cb98380e9397503c07d9
+    md5: ac6a0941bf17bd85b12d643b1c998087
+    retrieved: "2026-12-07"

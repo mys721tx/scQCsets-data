@@ -1,0 +1,28 @@
+organism: Homalodisca vitripennis
+taxid: 197043
+assembly:
+  accession: GCF_021130785.1
+  name: UT_GWSS_2.1
+  aliases: [GCA_021130785.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_006899.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/197043/100/GCF_021130785.1_UT_GWSS_2.1/GCF_021130785.1_UT_GWSS_2.1_genomic.gff.gz
+    md5: 81028e8aba65f8fb9b356f4e8fc4c26f
+    sha256: 8704f6be65c60706c75d91efef1c0b33723e3c2d8ed23079ffcfb10e993985c7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/197043/100/GCF_021130785.1_UT_GWSS_2.1/GCF_021130785.1_UT_GWSS_2.1_assembly_report.txt
+    md5: f053955e029b6df0a9415527f3cc36e3
+    sha256: 6a913e55290acbbdc5ad18ef8a860cf5c60c997ed098db22b85893fdb4437e0f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/197043/100/GCF_021130785.1_UT_GWSS_2.1/GCF_021130785.1_UT_GWSS_2.1_protein.faa.gz
+    md5: 51a8d7585cf1e8d7f5d9717770155899
+    sha256: ff5cfaec5bd3c403d5361c7917ccc551873a8c4a0be665e3b6f77e0f2259b24b
+    retrieved: "2026-12-07"

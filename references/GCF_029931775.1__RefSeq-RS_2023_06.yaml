@@ -1,0 +1,30 @@
+organism: Euleptes europaea
+taxid: 460621
+assembly:
+  accession: GCF_029931775.1
+  name: rEulEur1.hap1
+  aliases: [GCA_029931775.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JARABC010000592.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/460621/GCF_029931775.1-RS_2023_06/GCF_029931775.1_rEulEur1.hap1_genomic.gff.gz
+    md5: 6f9a2f39e3643e8d6dd15844aa708e05
+    sha256: b44c0ab4f88270f5c842aa8547b5582eeb5f80570e6af50b7d8189e72a68989b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/460621/GCF_029931775.1-RS_2023_06/GCF_029931775.1_rEulEur1.hap1_assembly_report.txt
+    md5: 68e1cecd1b04ee52927db90f84e77636
+    sha256: aaeb4f8549bf5363f2ccb4dae89140e5e597b5144854235001c1556f981004c3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/460621/GCF_029931775.1-RS_2023_06/GCF_029931775.1_rEulEur1.hap1_protein.faa.gz
+    md5: b4e2eab1268384db353154e1e03502cb
+    sha256: 488d3becc3a7e4e1cf39e0af81183f6988f1173b6d6bd421f0ce4ad7be46e1f6
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Poecile atricapillus
+taxid: 48891
+assembly:
+  accession: NC_024867.1
+  name: NC_024867.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024867.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Poecile atricapilla voucher MMNH 47022 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024867.1&rettype=gff3&retmode=text
+    file: NC_024867.1.gff3
+    sha256: 63a3959fa07ff12c83b44ebbe9ae15a26091aaf1c5a6847648ffb4237a64e294
+    md5: e5c0f2ceae862a19b3ee75eb30ea593b
+    retrieved: "2026-12-07"

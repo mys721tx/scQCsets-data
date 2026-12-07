@@ -1,0 +1,21 @@
+organism: Gavia stellata
+taxid: 37040
+assembly:
+  accession: NC_007007.1
+  name: NC_007007.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007007.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gavia stellata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007007.1&rettype=gff3&retmode=text
+    file: NC_007007.1.gff3
+    sha256: 9efdf834b45184f23588a9afdfda31b07cbd89a79a3dfd4372926a4ba8d2c902
+    md5: 1d2b22372d01d777174ed197316f00d8
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Ogataea polymorpha
+taxid: 460523
+assembly:
+  accession: NC_014805.1
+  name: NC_014805.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014805.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ogataea angusta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014805.1&rettype=gff3&retmode=text
+    file: NC_014805.1.gff3
+    sha256: 4221985ffd8d633a8d353a73b3bb60c16621e1d20c771cb31d0c2071506ec334
+    md5: 7dae871ecc23ca37c3c036d68b475b88
+    retrieved: "2026-12-07"

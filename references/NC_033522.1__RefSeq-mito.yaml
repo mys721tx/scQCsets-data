@@ -1,0 +1,21 @@
+organism: Diadema setosum
+taxid: 31175
+assembly:
+  accession: NC_033522.1
+  name: NC_033522.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_033522.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Diadema setosum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_033522.1&rettype=gff3&retmode=text
+    file: NC_033522.1.gff3
+    sha256: 8b349b35f237aa406ff809dc69f84ff2170443857a33105d180e8f4511d1f422
+    md5: a9f6db2b2fccc2b7884ee32c7ab2e10e
+    retrieved: "2026-12-06"

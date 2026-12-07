@@ -1,0 +1,28 @@
+organism: Plodia interpunctella
+taxid: 58824
+assembly:
+  accession: GCF_027563975.2
+  name: ilPloInte3.2
+  aliases: [GCA_027563975.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: NC_027961.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/58824/GCF_027563975.2-RS_2024_04/GCF_027563975.2_ilPloInte3.2_genomic.gff.gz
+    md5: 1af85dc1794dd1d164d94057af5b09c0
+    sha256: 4084b557b46919602d212bd41909b20376953e76d3ede697122cfa2cf5013c0d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/58824/GCF_027563975.2-RS_2024_04/GCF_027563975.2_ilPloInte3.2_assembly_report.txt
+    md5: af798ccffa881778ff65e0ad380c6f4d
+    sha256: 710c80ed43f57657a9debc845835ef30653b8b6cf49c4a45741db9378a1b97c2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/58824/GCF_027563975.2-RS_2024_04/GCF_027563975.2_ilPloInte3.2_protein.faa.gz
+    md5: a9378f6806025dd5d2dd554450c1d0ee
+    sha256: 9a7351025147b019e7ce09a4187f0d7ac09de937d74c41f8d1b5541cec4fa314
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Jatropha curcas
+taxid: 180498
+assembly:
+  accession: GCF_041381405.1
+  name: XTBG_Jcur_1.0
+  aliases: [GCA_041381405.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+plastid: NC_012224.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180498/GCF_041381405.1-RS_2026_10/GCF_041381405.1_XTBG_Jcur_1.0_genomic.gff.gz
+    md5: 395a7196f71245aef8b9c9e9017a2c6a
+    sha256: ad0bea6fe5df674580e1314f3c63d73583d897e0eced819fa3f5b2b2f72e1a9d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180498/GCF_041381405.1-RS_2026_10/GCF_041381405.1_XTBG_Jcur_1.0_assembly_report.txt
+    md5: 94d9ed3faef897e8153a98867c69fcf9
+    sha256: c8165d460f137b1948be763aecc46cf1d0e9cba446ede4f93cb752e5c3f335fe
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180498/GCF_041381405.1-RS_2026_10/GCF_041381405.1_XTBG_Jcur_1.0_protein.faa.gz
+    md5: bee31a676541f8e381b4d62b12990452
+    sha256: ebdceaa234a5683a96e5930ecc825f0f7043b6e96371f0bac29e7cf73eeedab0
+    retrieved: "2026-12-07"

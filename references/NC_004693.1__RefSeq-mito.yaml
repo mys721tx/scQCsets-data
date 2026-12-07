@@ -1,0 +1,21 @@
+organism: Chanos chanos
+taxid: 29144
+assembly:
+  accession: NC_004693.1
+  name: NC_004693.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004693.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chanos chanos mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004693.1&rettype=gff3&retmode=text
+    file: NC_004693.1.gff3
+    sha256: 7302e135c5df7e669286246c6bd346620c9068bde467a165314b34016a6d19ab
+    md5: 4a4f1ff1d9703c8dfcf4b300b2a4445a
+    retrieved: "2026-12-06"

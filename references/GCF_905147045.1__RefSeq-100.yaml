@@ -1,0 +1,30 @@
+organism: Nymphalis io
+taxid: 171585
+assembly:
+  accession: GCF_905147045.1
+  name: ilAglIoxx1.1
+  aliases: [GCA_905147045.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LR989926.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171585/100/GCF_905147045.1_ilAglIoxx1.1/GCF_905147045.1_ilAglIoxx1.1_genomic.gff.gz
+    md5: 6c466a519efe5344de199cc19975136a
+    sha256: 4d6b18119a8dfbd74d4580c878898bad5f503c82223a28d0bffa53a2fba51060
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171585/100/GCF_905147045.1_ilAglIoxx1.1/GCF_905147045.1_ilAglIoxx1.1_assembly_report.txt
+    md5: 38c7df97c8e87bef84946b390e23577f
+    sha256: 6476b52458ef770656bb2abc2c04b548b421e2ac2e04606d5d6cb5c2584ed8ee
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171585/100/GCF_905147045.1_ilAglIoxx1.1/GCF_905147045.1_ilAglIoxx1.1_protein.faa.gz
+    md5: a991eddcf0d76415b4ba6f3b58f257bc
+    sha256: 4c3495008fe73fb50697a447d851c95b5cbb1dfc5eed91bb3bf342ae6e3ddf86
+    retrieved: "2026-12-07"

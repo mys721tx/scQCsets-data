@@ -1,0 +1,21 @@
+organism: Gallus gallus spadiceus
+taxid: 208524
+assembly:
+  accession: NC_040902.1
+  name: NC_040902.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_040902.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gallus gallus spadiceus isolate YP19903 breed Red jungle fowl mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_040902.1&rettype=gff3&retmode=text
+    file: NC_040902.1.gff3
+    sha256: e947b2749059cc99a2d506479c1ef2696a62cd6c662b98afc6e1f20cb4e18148
+    md5: 1c41e6ecd8f80c9651eb0ff1b281fa75
+    retrieved: "2026-12-06"

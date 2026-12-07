@@ -1,0 +1,21 @@
+organism: Ricinus communis
+taxid: 3988
+assembly:
+  accession: NC_015141.1
+  name: NC_015141.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015141.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ricinus communis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015141.1&rettype=gff3&retmode=text
+    file: NC_015141.1.gff3
+    sha256: 97010d0e38db2b7c3009800c97947f04f76addb06df154089da93266a403c0d0
+    md5: 8e31aad30c5c770d73205033238fe3a2
+    retrieved: "2026-12-06"

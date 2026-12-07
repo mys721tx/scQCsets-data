@@ -1,0 +1,21 @@
+organism: Aspergillus caelatus
+taxid: 61420
+assembly:
+  accession: NC_066208.1
+  name: NC_066208.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066208.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus caelatus culture CBS:763.97 strain CBS 763.97 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066208.1&rettype=gff3&retmode=text
+    file: NC_066208.1.gff3
+    sha256: cf26ad4237c4ee75f632a227d9e5e297a13909c3067319ff0f2d1bf5c4ee9874
+    md5: 5dbf4f224848169df909c8635051de8c
+    retrieved: "2026-12-07"

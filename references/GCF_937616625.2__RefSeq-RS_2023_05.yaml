@@ -1,0 +1,30 @@
+organism: Mercurialis annua
+taxid: 3986
+assembly:
+  accession: GCF_937616625.2
+  name: ddMerAnnu1.2
+  aliases: [GCA_937616625.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX359233.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3986/GCF_937616625.2-RS_2023_05/GCF_937616625.2_ddMerAnnu1.2_genomic.gff.gz
+    md5: 5891cfe20d5a845aaa1683b84307f7f1
+    sha256: dcd6d1f19724ec944ff6f90dace21f15e85192375a5c6a96d722c641ef31f514
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3986/GCF_937616625.2-RS_2023_05/GCF_937616625.2_ddMerAnnu1.2_assembly_report.txt
+    md5: bf1251cbc545ec3d9f2489adf1a65c25
+    sha256: 710080fb14cbca6c8542ede0c85fa18a5a79bc6c8d159904531194d172648b62
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3986/GCF_937616625.2-RS_2023_05/GCF_937616625.2_ddMerAnnu1.2_protein.faa.gz
+    md5: 4d2827aff71ddf22b68bb756b201634c
+    sha256: a3e17cecc2d8d46845fe1365f12871c4d66840e1d6803f56dc1eb782ada375d6
+    retrieved: "2026-12-06"

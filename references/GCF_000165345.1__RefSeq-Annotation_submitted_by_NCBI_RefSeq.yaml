@@ -1,0 +1,31 @@
+organism: Cryptosporidium parvum Iowa II
+taxid: 353152
+assembly:
+  accession: GCF_000165345.1
+  name: ASM16534v1
+  aliases: [GCA_000165345.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/345/GCF_000165345.1_ASM16534v1/GCF_000165345.1_ASM16534v1_genomic.gff.gz
+    md5: ffa69939ec84386569358de0945f4778
+    sha256: 033190c406549ef80b557db088473715d6df9bcc251580aed1c62a6268243d89
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/345/GCF_000165345.1_ASM16534v1/GCF_000165345.1_ASM16534v1_assembly_report.txt
+    md5: 84a8af89c78ab4c3af5879e9a9862cdf
+    sha256: 26eea55baf611578d48d33be0401e3dfeee803392e0328ae6173a5875a941231
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/165/345/GCF_000165345.1_ASM16534v1/GCF_000165345.1_ASM16534v1_protein.faa.gz
+    md5: d749e392463d99d1f4e6e63185de648e
+    sha256: cf247907bfee7ed3fadae3fe258f56b5a8f5f484cde578860a65cd95d2a3a0e5
+    retrieved: "2026-12-06"

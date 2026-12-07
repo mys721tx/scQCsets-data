@@ -1,0 +1,21 @@
+organism: Cygnus atratus
+taxid: 8868
+assembly:
+  accession: NC_012843.1
+  name: NC_012843.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012843.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cygnus atratus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012843.1&rettype=gff3&retmode=text
+    file: NC_012843.1.gff3
+    sha256: 886cc3e1cf05e48ee75168ef1fa79966731f955122e7a34c2c77f3bede0d7824
+    md5: 78fba32fa62222f14c82f71ffa28eebe
+    retrieved: "2026-12-06"

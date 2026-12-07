@@ -1,0 +1,21 @@
+organism: Phocoena sinus
+taxid: 42100
+assembly:
+  accession: NC_053751.1
+  name: NC_053751.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053751.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phocoena sinus isolate 4394 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053751.1&rettype=gff3&retmode=text
+    file: NC_053751.1.gff3
+    sha256: 3daeaedc24c7f5165dc5c8eb57fa546ca4f7cbd629317da6e1f4168ad6b34af7
+    md5: 5df88992696980f558885018032d52ce
+    retrieved: "2026-12-06"

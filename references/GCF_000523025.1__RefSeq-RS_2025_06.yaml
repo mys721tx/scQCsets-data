@@ -1,0 +1,28 @@
+organism: Cynoglossus semilaevis
+taxid: 244447
+assembly:
+  accession: GCF_000523025.1
+  name: Cse_v1.0
+  aliases: [GCA_000523025.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_012825.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/244447/GCF_000523025.1-RS_2025_06/GCF_000523025.1_Cse_v1.0_genomic.gff.gz
+    md5: c04d954307257cbf6889ca797b0fafd8
+    sha256: 9f2e89d2f2454054c54cfd4a4e3afb41e58c585cd7f8aacfb0c88c5a2ceb6f61
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/244447/GCF_000523025.1-RS_2025_06/GCF_000523025.1_Cse_v1.0_assembly_report.txt
+    md5: 1477be0677392d3ec9e8fc7e4bcc9dde
+    sha256: aa85988322f15698599ad7e411629fa6d6da86967941803c4fdff1403bc417a4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/244447/GCF_000523025.1-RS_2025_06/GCF_000523025.1_Cse_v1.0_protein.faa.gz
+    md5: ed8a08238374ba7bf4517aadf70db0a8
+    sha256: b1a274c7baa71d056aa90d74efa5d1bd97ee717579248f2dbe6abc6865bfd7a3
+    retrieved: "2026-12-07"

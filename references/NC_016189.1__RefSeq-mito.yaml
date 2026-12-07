@@ -1,0 +1,21 @@
+organism: Prionailurus bengalensis euptilurus
+taxid: 300877
+assembly:
+  accession: NC_016189.1
+  name: NC_016189.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016189.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Prionailurus bengalensis euptilurus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016189.1&rettype=gff3&retmode=text
+    file: NC_016189.1.gff3
+    sha256: 04996a0461547cffc70939c37a3d3b8b6279c710de11598a2cedc41e10eb89de
+    md5: 868d89b27b5e235059e0f70e4dcbcf89
+    retrieved: "2026-12-06"

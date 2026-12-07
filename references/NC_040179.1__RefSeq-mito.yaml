@@ -1,0 +1,21 @@
+organism: Bremia lactucae
+taxid: 4779
+assembly:
+  accession: NC_040179.1
+  name: NC_040179.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_040179.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bremia lactucae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_040179.1&rettype=gff3&retmode=text
+    file: NC_040179.1.gff3
+    sha256: 4486ac020f5f3760f737b168008b5bcc9b1a432e33bfdc2c31583bf3ca7d6e06
+    md5: b33a2e20e8dfd4bd602f9c392e8cacc7
+    retrieved: "2026-12-06"

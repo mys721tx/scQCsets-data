@@ -1,0 +1,28 @@
+organism: Saccopteryx leptura
+taxid: 249018
+assembly:
+  accession: GCF_036850995.1
+  name: mSacLep1_pri_phased_curated
+  aliases: [GCA_036850995.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: NC_036421.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/249018/GCF_036850995.1-RS_2024_07/GCF_036850995.1_mSacLep1_pri_phased_curated_genomic.gff.gz
+    md5: 590c3864f7fe13c352e84926f8afe49a
+    sha256: 50cf5156e9d8d2e5f0fcb41674b93b6806d591e9469d35f370a1775d441d5b27
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/249018/GCF_036850995.1-RS_2024_07/GCF_036850995.1_mSacLep1_pri_phased_curated_assembly_report.txt
+    md5: b482520a23a2bf476c60a9a39e69d9d6
+    sha256: 18a8a6341dd7c038c068371ffe707b0b6d306002d7e904bee5cca7bd34ad33ad
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/249018/GCF_036850995.1-RS_2024_07/GCF_036850995.1_mSacLep1_pri_phased_curated_protein.faa.gz
+    md5: a08702244dada198fa643832c6a02acd
+    sha256: afcf6c42ef1e4ed945753154564b6f447d3b51c05e395ca51e8d4e0c22b3a7b0
+    retrieved: "2026-12-07"

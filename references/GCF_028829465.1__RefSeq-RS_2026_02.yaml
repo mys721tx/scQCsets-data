@@ -1,0 +1,30 @@
+organism: Penicillium soppii
+taxid: 69789
+assembly:
+  accession: GCF_028829465.1
+  name: ASM2882946v1
+  aliases: [GCA_028829465.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643238.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028829465.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/465/GCF_028829465.1_ASM2882946v1/GCF_028829465.1_ASM2882946v1_genomic.gff.gz
+    md5: 3c1c377d1d3e3e42c90e42b74086c424
+    sha256: 4d821cc506abdca219bd70df171090fca32240c77e50429d0f87353224732378
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/465/GCF_028829465.1_ASM2882946v1/GCF_028829465.1_ASM2882946v1_assembly_report.txt
+    md5: 514dff8294d8009092047929a54f99ab
+    sha256: 8fb035b18399ef11d53876bf7a0ae86f3accdd8cbdd5c371bfbfe44d6ab0278e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/465/GCF_028829465.1_ASM2882946v1/GCF_028829465.1_ASM2882946v1_protein.faa.gz
+    md5: 3f56fcd28a4a3047845b5d97dd734d70
+    sha256: 799addfb77f95cb8f24f077297d52243a5b553865754efde5d87ba09bf8bfc1c
+    retrieved: "2026-12-07"

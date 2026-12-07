@@ -1,0 +1,21 @@
+organism: Oreochromis aureus
+taxid: 47969
+assembly:
+  accession: NC_013750.1
+  name: NC_013750.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013750.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oreochromis aureus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013750.1&rettype=gff3&retmode=text
+    file: NC_013750.1.gff3
+    sha256: 3f41d07f40f1ea1866a15de89dc37b6e1feaf7aaa2df0b0f8717946b477de4ef
+    md5: 9866bc2b218ad639112f721a5f2531c2
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Anoplopoma fimbria
+taxid: 229290
+assembly:
+  accession: GCF_027596085.1
+  name: Afim_UVic_2022
+  aliases: [GCA_027596085.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/229290/GCF_027596085.1-RS_2023_03/GCF_027596085.1_Afim_UVic_2022_genomic.gff.gz
+    md5: 4e0e4f6dc8b35889ebc2eca5030d4263
+    sha256: 96fd3ab5b11a0dfdca013aed3bb54a4a22a299d7af86015a41ad603edccf1242
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/229290/GCF_027596085.1-RS_2023_03/GCF_027596085.1_Afim_UVic_2022_assembly_report.txt
+    md5: 1b74148040e2f9bb16a73977758d6572
+    sha256: f9c48a88b40f8af2445a20994754c16ea4e888c6884a2fa480795650ad3e3f9e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/229290/GCF_027596085.1-RS_2023_03/GCF_027596085.1_Afim_UVic_2022_protein.faa.gz
+    md5: 6c8b83f368ac2fa4a968ac537a48c9bd
+    sha256: 831479162ecf2d3a4c2e7ef71c1880e95aeed8484833c4d9c826bc26ace7072d
+    retrieved: "2026-12-07"

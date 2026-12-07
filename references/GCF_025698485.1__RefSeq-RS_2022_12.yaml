@@ -1,0 +1,29 @@
+organism: Gossypium arboreum
+taxid: 29729
+assembly:
+  accession: GCF_025698485.1
+  name: ASM2569848v2
+  aliases: [GCA_025698485.2]
+annotation:
+  source: RefSeq
+  release: RS_2022_12
+mito: NC_035073.1
+plastid: NC_016712.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29729/GCF_025698485.1-RS_2022_12/GCF_025698485.1_ASM2569848v2_genomic.gff.gz
+    md5: f73521a8460a4b4e059aea9c2e63fc8c
+    sha256: a2888cb2baefe9673ff8680c0e4e2d67e9b1c370ac5f8a146d5bc2adac73d23f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29729/GCF_025698485.1-RS_2022_12/GCF_025698485.1_ASM2569848v2_assembly_report.txt
+    md5: 07e0ccb3501477fbad761704718805ea
+    sha256: 644e2bb0565fb9c43601a72d36e956f1afe5f8c6660997380a2c400ed6d4b509
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29729/GCF_025698485.1-RS_2022_12/GCF_025698485.1_ASM2569848v2_protein.faa.gz
+    md5: 3bd3611d742ad7d89fa7837bb8431c89
+    sha256: d4b6aaa7f0a19244f9f268323f483fb9f84f9f13c06b335174f5769430b17e07
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Pholcus phalangioides
+taxid: 6932
+assembly:
+  accession: GCF_987345545.1
+  name: Ppha-v1.0
+  aliases: [GCA_987345545.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ505647.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6932/GCF_987345545.1-RS_2026_10/GCF_987345545.1_Ppha-v1.0_genomic.gff.gz
+    md5: e2fd084c960d4ac9a85577ff4c89969c
+    sha256: bfc58a4ea7a9e5d0920c6fdaa2efb7d16959b3cad8c56c04d01ad4cc7fff4894
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6932/GCF_987345545.1-RS_2026_10/GCF_987345545.1_Ppha-v1.0_assembly_report.txt
+    md5: 172c807c54f998a99fbe3d4bb6806251
+    sha256: f51140ca15ac3609e471de7f0d361020737d32e2072c00e2b97f37fca52c882f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6932/GCF_987345545.1-RS_2026_10/GCF_987345545.1_Ppha-v1.0_protein.faa.gz
+    md5: 503bde77484c534530c49f0c2548197a
+    sha256: 86e216e35645f6e9007eaac2bd18e1bd65a44f8d6d913dcc376621a3fe0af956
+    retrieved: "2026-12-06"

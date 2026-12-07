@@ -1,0 +1,21 @@
+organism: Helicoverpa zea
+taxid: 7113
+assembly:
+  accession: NC_061507.1
+  name: NC_061507.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_061507.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Helicoverpa zea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_061507.1&rettype=gff3&retmode=text
+    file: NC_061507.1.gff3
+    sha256: ee686b89921475237a1daa7c07bcf849e69b9471cf7f5e713f6678699ab6ee17
+    md5: 2d29789dd638e1d9058dd4ea44375da0
+    retrieved: "2026-12-06"

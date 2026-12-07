@@ -1,0 +1,30 @@
+organism: Encephalitozoon romaleae SJ-2008
+taxid: 1178016
+assembly:
+  accession: GCA_000280035.2
+  name: ASM28003v2
+  aliases: [GCF_000280035.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_microsporidia1_collection/encephalitozoon_romaleae_sj_2008_gca_000280035/Encephalitozoon_romaleae_sj_2008_gca_000280035.ASM28003v2.63.gff3.gz
+    sum: 28451 121
+    sha256: 24d80d6f5875ddff3f5f3dc7f0cc9aa77797cf9eaab5fe95d4ed768765404fdc
+    md5: b1c8381a894b3eb66973a424d4a89e1d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/280/035/GCA_000280035.2_ASM28003v2/GCA_000280035.2_ASM28003v2_assembly_report.txt
+    md5: b5ea3822bd50e4c152f6f0d90961680f
+    sha256: 56893037bd0770bb43ba28c1811db029baf290ff4eaca5716ff30f88e22607fc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_microsporidia1_collection/encephalitozoon_romaleae_sj_2008_gca_000280035/pep/Encephalitozoon_romaleae_sj_2008_gca_000280035.ASM28003v2.pep.all.fa.gz
+    sum: 55784 458
+    sha256: c76d2c5bd78a572bd97b62c7705868c22efe7531bd69bccef9a3aa6277507780
+    md5: 6037076d45dcb67254fcad8efd5dab65
+    retrieved: "2026-12-07"

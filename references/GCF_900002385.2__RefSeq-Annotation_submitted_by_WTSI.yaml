@@ -1,0 +1,31 @@
+organism: Plasmodium yoelii
+taxid: 5861
+assembly:
+  accession: GCF_900002385.2
+  name: GCA_900002385
+  aliases: [GCA_900002385.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_WTSI
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WTSI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome LM993670.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/002/385/GCF_900002385.2_GCA_900002385/GCF_900002385.2_GCA_900002385_genomic.gff.gz
+    md5: cfc35e1e2d1bc72d9611262497cd4a8a
+    sha256: e1da3d9d980134a245c748d1612f30226b057ca7e3af8341457dea6255f81f93
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/002/385/GCF_900002385.2_GCA_900002385/GCF_900002385.2_GCA_900002385_assembly_report.txt
+    md5: deae631ebb79ec8cefcda956ba3d336d
+    sha256: fbcd37aa47e36560ccdb92c7f10f8e9406c7a05caec17eb613a74e7cc95b0364
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/002/385/GCF_900002385.2_GCA_900002385/GCF_900002385.2_GCA_900002385_protein.faa.gz
+    md5: d4112e03012184dd772a8669c4d3ce67
+    sha256: 4309075064f9703b9ab9b1df245d58e4f226d12e717ab43b26efe3e68b3b363c
+    retrieved: "2026-12-06"

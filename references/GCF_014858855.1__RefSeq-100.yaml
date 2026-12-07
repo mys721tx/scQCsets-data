@@ -1,0 +1,28 @@
+organism: Bufo gargarizans
+taxid: 30331
+assembly:
+  accession: GCF_014858855.1
+  name: ASM1485885v1
+  aliases: [GCA_014858855.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_008410.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30331/100/GCF_014858855.1_ASM1485885v1/GCF_014858855.1_ASM1485885v1_genomic.gff.gz
+    md5: 6d44a2f3a1f9c7f49bcc6e489ed30bb3
+    sha256: 27ec23a38eef86ee813a2771888f97aca9b128c869002e9bb84cf5ea867e65ee
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30331/100/GCF_014858855.1_ASM1485885v1/GCF_014858855.1_ASM1485885v1_assembly_report.txt
+    md5: e66f0680f373bbf89c1b030c715b50e0
+    sha256: 9ded7fc5ce8d0fbe9d7f0f4f5c22899543f72e59ec616850f8f81235438c30df
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30331/100/GCF_014858855.1_ASM1485885v1/GCF_014858855.1_ASM1485885v1_protein.faa.gz
+    md5: 350d9e0b9e122191816e231ff222693a
+    sha256: ce41887ce31b78c3e71e23160c37ebf433a478e0249d4ad142be965dfa1844b1
+    retrieved: "2026-12-06"

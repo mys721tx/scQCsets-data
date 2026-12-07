@@ -1,0 +1,28 @@
+organism: Bos javanicus
+taxid: 9906
+assembly:
+  accession: GCF_032452875.1
+  name: ARS-OSU_banteng_1.0
+  aliases: [GCA_032452875.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: NC_012706.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9906/GCF_032452875.1-RS_2023_12/GCF_032452875.1_ARS-OSU_banteng_1.0_genomic.gff.gz
+    md5: 39aa313003e00e363c3843d0dcd207a2
+    sha256: 75607a42ef49eb610d0f61008337f4f0827f29f30c4232fc91ddbb97cc203851
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9906/GCF_032452875.1-RS_2023_12/GCF_032452875.1_ARS-OSU_banteng_1.0_assembly_report.txt
+    md5: cbeaf1ac14d70d537547a19de3f0df46
+    sha256: b08dc0b4a5334139e4caeb4cc79c9fddc44fc1ea3a5a4fdf5ca1819d6f4f2cc5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9906/GCF_032452875.1-RS_2023_12/GCF_032452875.1_ARS-OSU_banteng_1.0_protein.faa.gz
+    md5: 26ff43c5dab8a1c227bedc13cadb6656
+    sha256: b267cbf40c8168e9926a8532e24587efd5a6efe64c61bb99b867312b68957908
+    retrieved: "2026-12-06"

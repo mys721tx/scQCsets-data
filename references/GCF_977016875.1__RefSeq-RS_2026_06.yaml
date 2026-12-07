@@ -1,0 +1,28 @@
+organism: Pavona decussata
+taxid: 227230
+assembly:
+  accession: GCF_977016875.1
+  name: jaPavDecu1.1
+  aliases: [GCA_977016875.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_026527.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/227230/GCF_977016875.1-RS_2026_06/GCF_977016875.1_jaPavDecu1.1_genomic.gff.gz
+    md5: 07b19fe3ef5cbbc9e55ef491f32d2acf
+    sha256: fc903a7b4b47ff8fea221d5dcf5bca6fadb921e5a9704ccc88d737c9e8a89ca6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/227230/GCF_977016875.1-RS_2026_06/GCF_977016875.1_jaPavDecu1.1_assembly_report.txt
+    md5: 7db075dc37ceabeeaf63f2a76fcd785c
+    sha256: 4d8c5fb424c903514c435d34097c314a5db7f4877f11d8c8a700a40591502f1a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/227230/GCF_977016875.1-RS_2026_06/GCF_977016875.1_jaPavDecu1.1_protein.faa.gz
+    md5: f65a2d9b472d2cfb205a4e49428eda2a
+    sha256: 863c11df1d47efab027e13233c272212e77211d2d4dc7eb8caddf745e02fb9fe
+    retrieved: "2026-12-07"

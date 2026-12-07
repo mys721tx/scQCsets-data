@@ -1,0 +1,30 @@
+organism: Bombus impatiens
+taxid: 132113
+assembly:
+  accession: GCA_000188095.4
+  name: BIMP_2.2
+  aliases: [GCF_000188095.3]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/bombus_impatiens/Bombus_impatiens.BIMP_2.2.63.gff3.gz
+    sum: 26248 6021
+    sha256: 1ea4ba47bbe796b309ef658616b45bd69b78f3c75e439af03e3fda8ccefa48dd
+    md5: 587f5377000a6d43564e1d3546544005
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/188/095/GCA_000188095.4_BIMP_2.2/GCA_000188095.4_BIMP_2.2_assembly_report.txt
+    md5: 38385b481575bfb997386da00094342e
+    sha256: a67d78bca1763e698fbdcb9d524709696c6d9ce8a8dcd45c4811d2d26498ed9f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/bombus_impatiens/pep/Bombus_impatiens.BIMP_2.2.pep.all.fa.gz
+    sum: 12032 5294
+    sha256: 020c0b990dfacecf32748da5aaf48d6dace6ecca8803c51a758e1339d5e7f1dc
+    md5: e37fa652f26f4e5124b441fc97209094
+    retrieved: "2026-12-07"

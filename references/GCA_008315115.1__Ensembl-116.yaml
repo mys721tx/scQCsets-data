@@ -1,0 +1,33 @@
+organism: Sander lucioperca
+taxid: 283035
+assembly:
+  accession: GCA_008315115.1
+  name: SLUC_FBN_1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_008315115.1. The RefSeq assembly pairs with GCA_008315115.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/sander_lucioperca/Sander_lucioperca.SLUC_FBN_1.116.gff3.gz
+    sum: 16709 19178
+    sha256: f01c6ab01d51cfe0fe9603068e33b99ec02a3b643e453501e4d1cc37b7fb48ac
+    md5: 54aad54dde29874a3dcd98480acf9c8b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/315/115/GCA_008315115.1_SLUC_FBN_1/GCA_008315115.1_SLUC_FBN_1_assembly_report.txt
+    md5: c6a366998b5cc6ae833112dc01891027
+    sha256: 60edf8a915b28ea3c11f78f3b728a4fb0d7644155e33d736b0ad1e07ff1b1839
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/sander_lucioperca/pep/Sander_lucioperca.SLUC_FBN_1.pep.all.fa.gz
+    sum: 39698 12470
+    sha256: a1243734dd7fef5657ca9adf43cf02724ebd65b9c17b1f0b64559fdec3220021
+    md5: d323fe058e2b314f9214a2a4117fc905
+    retrieved: "2026-12-07"

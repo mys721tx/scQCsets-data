@@ -1,0 +1,21 @@
+organism: Manis javanica
+taxid: 9974
+assembly:
+  accession: NC_026781.1
+  name: NC_026781.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026781.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Manis javanica isolate T298 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026781.1&rettype=gff3&retmode=text
+    file: NC_026781.1.gff3
+    sha256: 18ba31bf231d85f6ff47f7919a2a4af0859cf563f01f990abc8afd77f97d1dbd
+    md5: 0b1c912de701f27bfaf642331d61fa08
+    retrieved: "2026-12-06"

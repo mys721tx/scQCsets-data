@@ -1,0 +1,30 @@
+organism: Kalmanozyma brasiliensis GHG001
+taxid: 1365824
+assembly:
+  accession: GCA_000497045.1
+  name: PSEUBRA1
+  aliases: [GCF_000497045.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/kalmanozyma_brasiliensis_ghg001_gca_000497045/Kalmanozyma_brasiliensis_ghg001_gca_000497045.PSEUBRA1.63.gff3.gz
+    sum: 32849 465
+    sha256: 4692125d5dbe43d6b2ff4fbc0078676b432471a8f423e7629b4b85b2f34e3cf2
+    md5: ee7ddbf27d9cc4277e387e500510dd01
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/497/045/GCA_000497045.1_PSEUBRA1/GCA_000497045.1_PSEUBRA1_assembly_report.txt
+    md5: 33d4925238fc8cc6aa918dede51ed23c
+    sha256: 18e514a2763346e9c7313b556e133bd2bc479d389e45785ee67d1bc9d7be2fc3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/kalmanozyma_brasiliensis_ghg001_gca_000497045/pep/Kalmanozyma_brasiliensis_ghg001_gca_000497045.PSEUBRA1.pep.all.fa.gz
+    sum: 43450 2143
+    sha256: 5f35d1a9ccc84cd80061f1d188ed8642efccb8b9a7ca4a2908f8e7dec3893b75
+    md5: a2646a47566a61df46c12aea36574657
+    retrieved: "2026-12-07"

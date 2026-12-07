@@ -1,0 +1,21 @@
+organism: Oscarella lobularis
+taxid: 121494
+assembly:
+  accession: NC_014863.1
+  name: NC_014863.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014863.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oscarella lobularis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014863.1&rettype=gff3&retmode=text
+    file: NC_014863.1.gff3
+    sha256: bab92fce9304d4f1986363d9c2c318eabc8ffaf38c056c1bc709b72d92f3e12c
+    md5: 2b9f126ed2836384fc0576b3e3b7df5a
+    retrieved: "2026-12-07"

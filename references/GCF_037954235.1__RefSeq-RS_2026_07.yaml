@@ -1,0 +1,28 @@
+organism: Aulostomus chinensis
+taxid: 150448
+assembly:
+  accession: GCF_037954235.1
+  name: RoL_Achi_v1.0
+  aliases: [GCA_037954235.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_010269.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150448/GCF_037954235.1-RS_2026_07/GCF_037954235.1_RoL_Achi_v1.0_genomic.gff.gz
+    md5: 20ec70b5414ec9b37f53229851e189b5
+    sha256: f3d207472a41ca9a7c7b3ef6ce35eb7d7ed663aeaaaf9bb7978c53635a8c1106
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150448/GCF_037954235.1-RS_2026_07/GCF_037954235.1_RoL_Achi_v1.0_assembly_report.txt
+    md5: 2d6c97b26d6ee10a4bad23a99fbd34c4
+    sha256: cf7e178abef98136824e4ea18627070611cb01b3a49e3eee7cb797d49da72b8c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150448/GCF_037954235.1-RS_2026_07/GCF_037954235.1_RoL_Achi_v1.0_protein.faa.gz
+    md5: 911a2d2e199605e18f9514ccf9ec1101
+    sha256: 625d8d422e8d5b4b38bf17a13fdf17714d99c52ec659dd439dff03ba55eb84e0
+    retrieved: "2026-12-07"

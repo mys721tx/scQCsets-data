@@ -1,0 +1,30 @@
+organism: Leptopilina heterotoma
+taxid: 63436
+assembly:
+  accession: GCF_015476425.1
+  name: ASM1547642v1
+  aliases: [GCA_015476425.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63436/100/GCF_015476425.1_ASM1547642v1/GCF_015476425.1_ASM1547642v1_genomic.gff.gz
+    md5: 84954cf76b182e5bebb377fd968140ab
+    sha256: 325cec42f27ce30a00dadc6b79928166d3761f86130150f196c778537673fec7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63436/100/GCF_015476425.1_ASM1547642v1/GCF_015476425.1_ASM1547642v1_assembly_report.txt
+    md5: 14641dc63d8386def9280c7b806a1cbe
+    sha256: 9aed2522ff6f0850fae32b3e56e69b18150a91b55b88c4565c1dd10d00d31d45
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63436/100/GCF_015476425.1_ASM1547642v1/GCF_015476425.1_ASM1547642v1_protein.faa.gz
+    md5: 1934d0c215453c96df9cc5a3ab20bc7b
+    sha256: 8ad418e2558360950f81ee7bbcc1e8114787057be2d1282ca19657c1486bb8eb
+    retrieved: "2026-12-07"

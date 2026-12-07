@@ -1,0 +1,30 @@
+organism: Chenopodium album
+taxid: 3559
+assembly:
+  accession: GCF_948465745.1
+  name: dcCheAlbu1.1
+  aliases: [GCA_948465745.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX419235.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3559/GCF_948465745.1-RS_2026_03/GCF_948465745.1_dcCheAlbu1.1_genomic.gff.gz
+    md5: 2ed159510ecf2119f519a20ec91cc083
+    sha256: c3161d82ce5ebcd74b847323ce340aa55108485d9b076064b3fc25ecba556eb3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3559/GCF_948465745.1-RS_2026_03/GCF_948465745.1_dcCheAlbu1.1_assembly_report.txt
+    md5: d7d28250f2c3c5d7ea7eb355245fe97a
+    sha256: 2022c92e80b3abd979327259b3c7ae1170db24ea1f090a465436436f2f6ceec9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3559/GCF_948465745.1-RS_2026_03/GCF_948465745.1_dcCheAlbu1.1_protein.faa.gz
+    md5: 6b9b432644960ff55b4295763c18fe18
+    sha256: 9e4d70d605638c4e913745db0cd1debcddcd13b86f72b21431431967597f97fc
+    retrieved: "2026-12-06"

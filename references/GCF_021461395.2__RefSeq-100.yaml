@@ -1,0 +1,28 @@
+organism: Schistocerca americana
+taxid: 7009
+assembly:
+  accession: GCF_021461395.2
+  name: iqSchAmer2.1
+  aliases: [GCA_021461395.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_061052.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7009/100/GCF_021461395.2_iqSchAmer2.1/GCF_021461395.2_iqSchAmer2.1_genomic.gff.gz
+    md5: 1f438600b971eb9e8f87293947b562e4
+    sha256: 6918bd9accc829fa42bfc62d99836c7364fea630e16724d82634420214415e5a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7009/100/GCF_021461395.2_iqSchAmer2.1/GCF_021461395.2_iqSchAmer2.1_assembly_report.txt
+    md5: 7e71fb9cbba7589064020628a83104e5
+    sha256: bf5f90ec0b089264b1974a4da2677c91830231ba2acec36943814aa33c9330d8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7009/100/GCF_021461395.2_iqSchAmer2.1/GCF_021461395.2_iqSchAmer2.1_protein.faa.gz
+    md5: e9eedde1bcdcaaaee59de3b8c29ce253
+    sha256: e2f0006c4f8daee281f85fb089eb16f2832ece000882c7865f58a2556eb91a28
+    retrieved: "2026-12-06"

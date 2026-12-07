@@ -1,0 +1,21 @@
+organism: Crocodylus siamensis
+taxid: 68455
+assembly:
+  accession: NC_008795.1
+  name: NC_008795.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008795.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Crocodylus siamensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008795.1&rettype=gff3&retmode=text
+    file: NC_008795.1.gff3
+    sha256: 078b908ae958f8c91e677eff9e44c344e9147d8ef33114b61080d875b6002fa7
+    md5: 7181a735532ccbd8c7b6f0ccf86ba311
+    retrieved: "2026-12-07"

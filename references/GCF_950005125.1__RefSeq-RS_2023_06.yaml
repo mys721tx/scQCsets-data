@@ -1,0 +1,30 @@
+organism: Chionomys nivalis
+taxid: 269649
+assembly:
+  accession: GCF_950005125.1
+  name: mChiNiv1.1
+  aliases: [GCA_950005125.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX465476.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/269649/GCF_950005125.1-RS_2023_06/GCF_950005125.1_mChiNiv1.1_genomic.gff.gz
+    md5: 22bb352d0f855f6c172c1312e6193f12
+    sha256: f4df1fe060933004750fd21ef050939ede7da8777658ecabeed416b486b4c2d7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/269649/GCF_950005125.1-RS_2023_06/GCF_950005125.1_mChiNiv1.1_assembly_report.txt
+    md5: 5d0cd424a78f3dcd01ee9b97ad2f2694
+    sha256: e60afaf5105dfa5412e0898e0bdd85f3e8dfcd2f79e931a5ebf0a5f491c07919
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/269649/GCF_950005125.1-RS_2023_06/GCF_950005125.1_mChiNiv1.1_protein.faa.gz
+    md5: 8674077a4f44e3e788293ecb143b28b5
+    sha256: 3e2f51fddb956ec37c8390f2b9ee418d4f0f4bdbc5e7393a6b04cb000507ecb1
+    retrieved: "2026-12-07"

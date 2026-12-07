@@ -1,0 +1,21 @@
+organism: Oncorhynchus clarkii
+taxid: 30962
+assembly:
+  accession: NC_066908.1
+  name: NC_066908.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066908.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus clarkii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066908.1&rettype=gff3&retmode=text
+    file: NC_066908.1.gff3
+    sha256: dabfe2954bab5264092ecb1b61ab4dab18c407b7a015072e7620ee43c9e41c26
+    md5: 6b73545a5c085416d0d1bead6a6f62e5
+    retrieved: "2026-12-06"

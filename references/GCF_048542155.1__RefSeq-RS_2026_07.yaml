@@ -1,0 +1,30 @@
+organism: Nylanderia fulva
+taxid: 613905
+assembly:
+  accession: GCF_048542155.1
+  name: ASM4854215v1
+  aliases: [GCA_048542155.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/613905/GCF_048542155.1-RS_2026_07/GCF_048542155.1_ASM4854215v1_genomic.gff.gz
+    md5: bfba542b5d433ad0bf8919c9ddd27eca
+    sha256: 7e64eab6b495c64288faa48fa0555d932259d44ddf75726ae68079f2f98c0826
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/613905/GCF_048542155.1-RS_2026_07/GCF_048542155.1_ASM4854215v1_assembly_report.txt
+    md5: c41321e82772872db919cd8e6387ff52
+    sha256: 222b610d9da1d8f386e0dfaca747ab01d4da969025762d66e1ab2dd4378af1f2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/613905/GCF_048542155.1-RS_2026_07/GCF_048542155.1_ASM4854215v1_protein.faa.gz
+    md5: 8e3545e8c3d0240ac675e2fd79ea3440
+    sha256: d57768a71313c4ac54ae6f102160d5720e64e64f8a2d6d2ccba16cb602eb019a
+    retrieved: "2026-12-07"

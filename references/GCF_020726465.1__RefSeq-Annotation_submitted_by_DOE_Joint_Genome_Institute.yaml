@@ -1,0 +1,31 @@
+organism: Chaetomium tenue
+taxid: 1854479
+assembly:
+  accession: GCF_020726465.1
+  name: Chagl1
+  aliases: [GCA_020726465.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/726/465/GCF_020726465.1_Chagl1/GCF_020726465.1_Chagl1_genomic.gff.gz
+    md5: c3490e22cfb174b3fff3d3125ef0b662
+    sha256: 22eab6cb0c014eb6c82aff761383708bb4b2464cbd0b030f1116998790b4ca19
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/726/465/GCF_020726465.1_Chagl1/GCF_020726465.1_Chagl1_assembly_report.txt
+    md5: 235c98181f0bdd42a43ce152d83e55b3
+    sha256: 3c668b8cf9020cfed474285fbec4e76a8e83272850b4f6ca4d5a47c255dcf700
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/726/465/GCF_020726465.1_Chagl1/GCF_020726465.1_Chagl1_protein.faa.gz
+    md5: 97d05572f07ec43961b73b1f3e15bfa8
+    sha256: 0689e903aa3f8b0f2b060a2953d578a26aeb8a000255e3b442b8abc3a0f4b721
+    retrieved: "2026-12-07"

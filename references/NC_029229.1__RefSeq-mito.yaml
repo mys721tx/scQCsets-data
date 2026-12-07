@@ -1,0 +1,21 @@
+organism: Motacilla alba
+taxid: 45807
+assembly:
+  accession: NC_029229.1
+  name: NC_029229.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029229.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Motacilla alba mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029229.1&rettype=gff3&retmode=text
+    file: NC_029229.1.gff3
+    sha256: 7105aa95c55e832257f2aba8d9c1be7827727b80d01f26686b6bb52f2581400c
+    md5: b4a5d49da2f5ee31ee04f324b8a12487
+    retrieved: "2026-12-06"

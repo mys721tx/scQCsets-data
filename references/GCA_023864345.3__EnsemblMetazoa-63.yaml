@@ -1,0 +1,32 @@
+organism: Schistocerca serialis cubense
+taxid: 2023355
+assembly:
+  accession: GCA_023864345.3
+  name: iqSchSeri2.2
+  aliases: [GCF_023864345.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/schistocerca_serialis_gca023864345v3rs/Schistocerca_serialis_gca023864345v3rs.iqSchSeri2.2.63.gff3.gz
+    sum: 21526 10054
+    sha256: deab776ad905c1fd19a9dd129203e5dd51b3c0e77d5f3a810436b641d3aadc54
+    md5: c84178adb1262aa47236aae6464eb6df
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/864/345/GCA_023864345.3_iqSchSeri2.2/GCA_023864345.3_iqSchSeri2.2_assembly_report.txt
+    md5: 1c2170032eb436a2697e180a90b83054
+    sha256: ea6fd24406190a32476e21356bfa08344a36ccaadea277845c17d12699522b8a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/schistocerca_serialis_gca023864345v3rs/pep/Schistocerca_serialis_gca023864345v3rs.iqSchSeri2.2.pep.all.fa.gz
+    sum: 5941 6889
+    sha256: 40a940afa99154012b2146aef1bb7a3de89a59f9f8a0a3e9a1df122490e109d0
+    md5: 9dbc1b32ddfba4699f1b904975b62189
+    retrieved: "2026-12-07"

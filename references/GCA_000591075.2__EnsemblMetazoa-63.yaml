@@ -1,0 +1,30 @@
+organism: Eurytemora carolleeae
+taxid: 1294199
+assembly:
+  accession: GCA_000591075.2
+  name: Eaff_2.0
+  aliases: [GCF_000591075.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/eurytemora_carolleeae_gca000591075v1rs/Eurytemora_carolleeae_gca000591075v1rs.Eaff_2.0.63.gff3.gz
+    sum: 97 9593
+    sha256: 8569a5da08c35743405c929562b523e25edab8c8497b4b6a02e8abaf705471df
+    md5: 974ff1f912eb169fdada27570b860869
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/591/075/GCA_000591075.2_Eaff_2.0/GCA_000591075.2_Eaff_2.0_assembly_report.txt
+    md5: ba93aa9aa304930c81533b576f6c6fae
+    sha256: a37290e13784085de645f14f88da0e9e2a99b9ac1a552afd0373bc91c1c7167f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/eurytemora_carolleeae_gca000591075v1rs/pep/Eurytemora_carolleeae_gca000591075v1rs.Eaff_2.0.pep.all.fa.gz
+    sum: 31349 7467
+    sha256: e597ced595e812ebb37d9f391540b73f232a30f1318889e3cbe197f6cd358812
+    md5: 575309a6ac7c561980990a7bb27d0163
+    retrieved: "2026-12-07"

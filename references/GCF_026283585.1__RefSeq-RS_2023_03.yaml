@@ -1,0 +1,30 @@
+organism: Hylaeus volcanicus
+taxid: 313075
+assembly:
+  accession: GCF_026283585.1
+  name: UHH_iyHylVolc1.0_haploid
+  aliases: [GCA_026283585.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/313075/GCF_026283585.1-RS_2023_03/GCF_026283585.1_UHH_iyHylVolc1.0_haploid_genomic.gff.gz
+    md5: 6688e9b503102eb9ea4e9a8634a5ad04
+    sha256: 61c3ddeddcf3d90f2fba0033d7c30147ebafe9feca67a69784e4f1764c3621b0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/313075/GCF_026283585.1-RS_2023_03/GCF_026283585.1_UHH_iyHylVolc1.0_haploid_assembly_report.txt
+    md5: edaa48ae55f0285df7ddc1032a50a28d
+    sha256: a727f7b9b4c231cbf8bffaa0d6d2a2677a1944afbca62b1ee9761ef5e6e8e807
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/313075/GCF_026283585.1-RS_2023_03/GCF_026283585.1_UHH_iyHylVolc1.0_haploid_protein.faa.gz
+    md5: 08378247ca5c122a8d4c55af36e2134e
+    sha256: b2a676c1d67f28043219d5186a1515bfa95d7026d18e2138a7c10728f294cc2d
+    retrieved: "2026-12-07"

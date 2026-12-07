@@ -1,0 +1,28 @@
+organism: Eubalaena glacialis
+taxid: 27606
+assembly:
+  accession: GCF_028564815.1
+  name: mEubGla1.1.hap2.+ XY
+  aliases: [GCA_028564815.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: NC_037444.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27606/GCF_028564815.1-RS_2023_12/GCF_028564815.1_mEubGla1.1.hap2._XY_genomic.gff.gz
+    md5: c0eb44c489889cce037ce18e5d0887da
+    sha256: 992e629db95f5d5c1edb608df62b38416686051c331f5deace6d101931fc529e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27606/GCF_028564815.1-RS_2023_12/GCF_028564815.1_mEubGla1.1.hap2._XY_assembly_report.txt
+    md5: f745ea413689c60b7ed95f84995ff3c3
+    sha256: 3f19dbcdf1c30e66216478bcf3a1fd6ad73deff5fabe6cfd74c1fc0e1bdd8645
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27606/GCF_028564815.1-RS_2023_12/GCF_028564815.1_mEubGla1.1.hap2._XY_protein.faa.gz
+    md5: 863af71636fc5a70586d950ce4819da4
+    sha256: 6a1fd799cfdfb6cb8a0e197fa8020716ff1899c26c8ceb4052e00b2173a76711
+    retrieved: "2026-12-06"

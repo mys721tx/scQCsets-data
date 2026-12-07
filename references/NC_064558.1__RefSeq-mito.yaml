@@ -1,0 +1,21 @@
+organism: Orcinus orca
+taxid: 9733
+assembly:
+  accession: NC_064558.1
+  name: NC_064558.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064558.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Orcinus orca mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064558.1&rettype=gff3&retmode=text
+    file: NC_064558.1.gff3
+    sha256: 5ea281dac70bbc5c3e6d3f8d5d40ee6be6b6b667004ac20a44cf6d3546535f5d
+    md5: 86fa8300e43811527e56e8789dc46b5b
+    retrieved: "2026-12-06"

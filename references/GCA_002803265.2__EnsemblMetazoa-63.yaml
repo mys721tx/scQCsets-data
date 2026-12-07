@@ -1,0 +1,30 @@
+organism: Melanaphis sacchari
+taxid: 742174
+assembly:
+  accession: GCA_002803265.2
+  name: SCAv2.0
+  aliases: [GCF_002803265.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/melanaphis_sacchari_gca002803265v2rs/Melanaphis_sacchari_gca002803265v2rs.SCAv2.0.63.gff3.gz
+    sum: 28678 4831
+    sha256: 319d35ff7a6ffc3994466d9b0cb56bf3434ce1402a11f38ee7c93891fcc00e0d
+    md5: 93a55372dcc3703ded2e6d4729f7e01e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/803/265/GCA_002803265.2_SCAv2.0/GCA_002803265.2_SCAv2.0_assembly_report.txt
+    md5: 9663f026cfd2e85f09c4b71d451a4450
+    sha256: 0b2ee12b55386c5c438e8bf1be58e95f6948d7d002a5203cf9c843513ac35d05
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/melanaphis_sacchari_gca002803265v2rs/pep/Melanaphis_sacchari_gca002803265v2rs.SCAv2.0.pep.all.fa.gz
+    sum: 41395 4974
+    sha256: 0404ba740e9020ee68fb9f400aecffbd7804ae3fdd3661e57f166c548e42b8bf
+    md5: da9c2bd7c851c9dca670fa6516c62f1e
+    retrieved: "2026-12-07"

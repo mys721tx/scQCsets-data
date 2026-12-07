@@ -1,0 +1,32 @@
+organism: Kwoniella pini CBS 10737
+taxid: 1296096
+assembly:
+  accession: GCA_000512605.2
+  name: Cryp_pinu_CBS10737_V1
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_000512605.2. The RefSeq assembly pairs with GCA_000512605.3. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/kwoniella_pini_cbs_10737_gca_000512605/Kwoniella_pini_cbs_10737_gca_000512605.Cryp_pinu_CBS10737_V1.63.gff3.gz
+    sum: 3545 1426
+    sha256: 0e74a4e258e8e99a40763c04220ea29c102582a704c57c4911f65c684dfcebf2
+    md5: 29e4445a80a6943b23a943aa4283f38c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/512/605/GCA_000512605.2_Cryp_pinu_CBS10737_V1/GCA_000512605.2_Cryp_pinu_CBS10737_V1_assembly_report.txt
+    md5: 42bbf93b5675c9f4c1c4b0386a97b3d1
+    sha256: 0f04632fc81d856dbb3f8e034b831333f7d8b19ffccf34d91b97fabba1355129
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/kwoniella_pini_cbs_10737_gca_000512605/pep/Kwoniella_pini_cbs_10737_gca_000512605.Cryp_pinu_CBS10737_V1.pep.all.fa.gz
+    sum: 64985 2704
+    sha256: a77cb6d38005c93e05b840db322a1805d24578132f67e005b7dcdfaa0d0e52dc
+    md5: 1e8c1d6fe4fcb2cf5faccf3f96f91ebe
+    retrieved: "2026-12-07"

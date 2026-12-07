@@ -1,0 +1,21 @@
+organism: Streptopelia decaocto
+taxid: 177147
+assembly:
+  accession: NC_037513.1
+  name: NC_037513.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037513.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Streptopelia decaocto mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037513.1&rettype=gff3&retmode=text
+    file: NC_037513.1.gff3
+    sha256: 6161c1bd75bc1c770f6eb4f0f97f58559dc37d4a581476cc3d3c53891bb8afbb
+    md5: 2f76b2c9eb3a599cec6385363380a41f
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Entamoeba nuttalli P19
+taxid: 1076696
+assembly:
+  accession: GCA_000257125.1
+  name: ENU1 v1
+  aliases: [GCF_000257125.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_amoebozoa1_collection/entamoeba_nuttalli_p19_gca_000257125/Entamoeba_nuttalli_p19_gca_000257125.ENU1_v1.63.gff3.gz
+    sum: 62592 589
+    sha256: 065128e4bcdf91442374680844a8f61827133e84c92bdcdbc9eb1d625296f311
+    md5: b88bc95b8cbb88557e4028de6197dced
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/257/125/GCA_000257125.1_ENU1_v1/GCA_000257125.1_ENU1_v1_assembly_report.txt
+    md5: 4ca728a0a20f9accbe695ced3b8252c9
+    sha256: 7eb64bd71e8d37231c027212b7d1ce2dd017879d240bcab45b297724eab008f1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_amoebozoa1_collection/entamoeba_nuttalli_p19_gca_000257125/pep/Entamoeba_nuttalli_p19_gca_000257125.ENU1_v1.pep.all.fa.gz
+    sum: 57552 1822
+    sha256: bfffde54c7483a8d043e3a95e2a4678ebe4df10ef7c59c06a081ed2482eec3db
+    md5: 986852fadb1e3d4f4bd2222cb5fdf26a
+    retrieved: "2026-12-07"

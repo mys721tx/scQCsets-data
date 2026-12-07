@@ -1,0 +1,28 @@
+organism: Homarus americanus
+taxid: 6706
+assembly:
+  accession: GCF_018991925.1
+  name: GMGI_Hamer_2.0
+  aliases: [GCA_018991925.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_015607.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6706/100/GCF_018991925.1_GMGI_Hamer_2.0/GCF_018991925.1_GMGI_Hamer_2.0_genomic.gff.gz
+    md5: ba6bd8d06175eac9864a5274c532a272
+    sha256: 7cc71f8a5b23cf12317e0fb216fba8560a858d4d015c6a2ad0bb8a2aca7260ea
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6706/100/GCF_018991925.1_GMGI_Hamer_2.0/GCF_018991925.1_GMGI_Hamer_2.0_assembly_report.txt
+    md5: d8055613a03393e3e2022c35e1192333
+    sha256: 610365462449a37a61130fac30639d547f125886412035a5bf6dd4cd11e56c5d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6706/100/GCF_018991925.1_GMGI_Hamer_2.0/GCF_018991925.1_GMGI_Hamer_2.0_protein.faa.gz
+    md5: 47fac2de597b4c59f19a6f6a7cffc60f
+    sha256: 51f33c4d2e613b08ba72c8d20741027ebe72dde374c45f2deac1c2ef156aa4da
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Gadus chalcogrammus
+taxid: 1042646
+assembly:
+  accession: NC_004449.1
+  name: NC_004449.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004449.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gadus chalcogrammus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004449.1&rettype=gff3&retmode=text
+    file: NC_004449.1.gff3
+    sha256: 01968bd782b28b66df716f5bddb94783bc3b69365a0d650bfad141825406fc83
+    md5: 38b0b46af5c823e9448996241d370891
+    retrieved: "2026-12-07"

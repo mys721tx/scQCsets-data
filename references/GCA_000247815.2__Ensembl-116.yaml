@@ -1,0 +1,32 @@
+organism: Ficedula albicollis
+taxid: 59894
+assembly:
+  accession: GCA_000247815.2
+  name: FicAlb1.5
+  aliases: [GCF_000247815.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/ficedula_albicollis/Ficedula_albicollis.FicAlb1.5.116.gff3.gz
+    sum: 58270 10799
+    sha256: c6bbdaca71ac77d0169ae60b77056fa7102312cb83a69b54d827e6343f562290
+    md5: 0054c669700eae3773612e5d1d46475d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/247/815/GCA_000247815.2_FicAlb1.5/GCA_000247815.2_FicAlb1.5_assembly_report.txt
+    md5: 873f2884a36eebad04a7715289f0a776
+    sha256: 1b37fe89088b62a423c2a1ca041690b14621190efb862e3867c3f862c189d5ac
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/ficedula_albicollis/pep/Ficedula_albicollis.FicAlb1.5.pep.all.fa.gz
+    sum: 53745 7464
+    sha256: 7fcfb246f8caa09974bf48a5feaee0d9cc999f6696bb41ece4a18125d77f7d4a
+    md5: e5404dd4657b5d6f0b3f1e834a6f6087
+    retrieved: "2026-12-07"

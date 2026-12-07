@@ -1,0 +1,31 @@
+organism: Candidozyma pseudohaemuli
+taxid: 418784
+assembly:
+  accession: GCF_003013735.1
+  name: Cand_pseudohaemulonii_B12108
+  aliases: [GCA_003013735.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute_of_MIT_and_Harvard
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute of MIT and Harvard. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/013/735/GCF_003013735.1_Cand_pseudohaemulonii_B12108/GCF_003013735.1_Cand_pseudohaemulonii_B12108_genomic.gff.gz
+    md5: 1c267c72d395d5b0780df6d34e543cc4
+    sha256: 308838ce6b28d8134e5291fb3863e52f04b452608658e9c7d8b453eef9221183
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/013/735/GCF_003013735.1_Cand_pseudohaemulonii_B12108/GCF_003013735.1_Cand_pseudohaemulonii_B12108_assembly_report.txt
+    md5: 190dbda1ae6317749f1cb3fcac5774e7
+    sha256: 6d4644096e083227cb6e407da2a7f0629d770a118559f48ac2b8dff7e45c7d31
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/013/735/GCF_003013735.1_Cand_pseudohaemulonii_B12108/GCF_003013735.1_Cand_pseudohaemulonii_B12108_protein.faa.gz
+    md5: 932dad046959f478e97ff272bdd31f1f
+    sha256: e478037550bbf66954db945d7d1b7fa603a1b881cee370a9126874a34d62d4a3
+    retrieved: "2026-12-07"

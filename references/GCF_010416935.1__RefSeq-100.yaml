@@ -1,0 +1,30 @@
+organism: Polistes fuscatus
+taxid: 30207
+assembly:
+  accession: GCF_010416935.1
+  name: CU_Pfus_HIC
+  aliases: [GCA_010416935.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30207/100/GCF_010416935.1_CU_Pfus_HIC/GCF_010416935.1_CU_Pfus_HIC_genomic.gff.gz
+    md5: c2bd0636844afcf8bf59be803aba7b18
+    sha256: 40a9c4a02d5036a99d70ad6c52c2011c8380c4519c4ebd0805d484a4ea17f0c0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30207/100/GCF_010416935.1_CU_Pfus_HIC/GCF_010416935.1_CU_Pfus_HIC_assembly_report.txt
+    md5: c06e0c3323940cfaebbc3bcf39f45f1b
+    sha256: 717982898796a7c1cd09b577ac3aae3bb26c439614054ec31ee3121f3b7e1991
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30207/100/GCF_010416935.1_CU_Pfus_HIC/GCF_010416935.1_CU_Pfus_HIC_protein.faa.gz
+    md5: 8a037fafcb58808859c5771fb99890ce
+    sha256: a6d209af7c67ddc184f3b7cf92c89d688518fc66cc1e036ff2fe441c58a83aed
+    retrieved: "2026-12-06"

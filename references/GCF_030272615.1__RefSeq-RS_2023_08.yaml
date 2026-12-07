@@ -1,0 +1,31 @@
+organism: Cryptomeria japonica
+taxid: 3369
+assembly:
+  accession: GCF_030272615.1
+  name: Sugi_1.0
+  aliases: [GCA_030272615.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: null
+plastid: NC_010548.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3369/GCF_030272615.1-RS_2023_08/GCF_030272615.1_Sugi_1.0_genomic.gff.gz
+    md5: 881709f990f38836a50b6c00738eac90
+    sha256: 98cebd4e930e8ec0ebc8d723210c12349fb440a52318a4bc3cc9024edd49e5a2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3369/GCF_030272615.1-RS_2023_08/GCF_030272615.1_Sugi_1.0_assembly_report.txt
+    md5: b4483966ffd340c86f081b24a4074844
+    sha256: e501503b120b8e27a45f63ef35e98823f9ae70aa6f5d882aa9cfa2dc67d6c0e3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3369/GCF_030272615.1-RS_2023_08/GCF_030272615.1_Sugi_1.0_protein.faa.gz
+    md5: a537580f243e02ea5b0a8b02d41d98ed
+    sha256: eff916653aa4af651109e96fe363326b9952dafb82d885ed3467e553f8a49378
+    retrieved: "2026-12-06"

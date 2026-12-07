@@ -1,0 +1,30 @@
+organism: Entelurus aequoreus
+taxid: 161455
+assembly:
+  accession: GCF_033978785.1
+  name: RoL_Eaeq_v1.1
+  aliases: [GCA_033978785.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161455/GCF_033978785.1-RS_2023_12/GCF_033978785.1_RoL_Eaeq_v1.1_genomic.gff.gz
+    md5: 1fff234fc653a320a699e8973358855c
+    sha256: 929d6cfe3f353ca9a5b37c6bb774b818947316e9aa75ad0abc93552d433544b7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161455/GCF_033978785.1-RS_2023_12/GCF_033978785.1_RoL_Eaeq_v1.1_assembly_report.txt
+    md5: df2e7613baea3c9f9eebbfb8d1b91ca6
+    sha256: 2d732f62b75b5f85964be61a41296c13b2700d16bc1618817dfc76991c8a2b0e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161455/GCF_033978785.1-RS_2023_12/GCF_033978785.1_RoL_Eaeq_v1.1_protein.faa.gz
+    md5: aba80c042438b20248105289b242e548
+    sha256: 0c580de3241bc346284bc66b3f5bc0d9cc32cc66d61b892c1b378a697f047b0e
+    retrieved: "2026-12-07"

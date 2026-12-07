@@ -1,0 +1,21 @@
+organism: Rhopalosiphum maidis
+taxid: 43146
+assembly:
+  accession: NC_081990.1
+  name: NC_081990.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_081990.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhopalosiphum maidis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_081990.1&rettype=gff3&retmode=text
+    file: NC_081990.1.gff3
+    sha256: 96372b6b81ef04ce9ab988584a5e4daba9fcc19c476a0434fc0b79d6fe641a8a
+    md5: 73bdf7c233eeabea38bc15cdd5b0e3bb
+    retrieved: "2026-12-06"

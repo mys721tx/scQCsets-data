@@ -1,0 +1,28 @@
+organism: Haliaeetus albicilla
+taxid: 8969
+assembly:
+  accession: GCF_947461875.1
+  name: bHalAlb1.1
+  aliases: [GCA_947461875.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: NC_040858.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8969/GCF_947461875.1-RS_2024_11/GCF_947461875.1_bHalAlb1.1_genomic.gff.gz
+    md5: b3461b374082d9ce9cc7c111eb0f5c19
+    sha256: ee8a9afec84d4b1068ebf1841ad46277f08b678861425417125e9274166cc7ef
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8969/GCF_947461875.1-RS_2024_11/GCF_947461875.1_bHalAlb1.1_assembly_report.txt
+    md5: 3c93b2bac8f704524183224b807695f3
+    sha256: 9f60ca820293783334218e7e0f5bcc7e0051a34e2fe4b6a914ed3d07d4cd6408
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8969/GCF_947461875.1-RS_2024_11/GCF_947461875.1_bHalAlb1.1_protein.faa.gz
+    md5: 77fc39789e6e332804bea56dd86dd25c
+    sha256: aa50e776205e6c963c2006a26f02ceac81f406d90c1e04b2e6d14b7e9cba031a
+    retrieved: "2026-12-06"

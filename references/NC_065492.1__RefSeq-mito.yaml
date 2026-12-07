@@ -1,0 +1,21 @@
+organism: Hippocampus bargibanti
+taxid: 240838
+assembly:
+  accession: NC_065492.1
+  name: NC_065492.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065492.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hippocampus bargibanti mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065492.1&rettype=gff3&retmode=text
+    file: NC_065492.1.gff3
+    sha256: 41cbca4f155b0c78f55d7ec32128c8646324de9cccc8b6fa08a9799887b3c0ac
+    md5: 2632739f2f416ca8403f218244f3aea6
+    retrieved: "2026-12-07"

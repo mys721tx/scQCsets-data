@@ -1,0 +1,28 @@
+organism: Haemorhous mexicanus
+taxid: 30427
+assembly:
+  accession: GCF_027477595.1
+  name: bHaeMex1.pri
+  aliases: [GCA_027477595.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: NC_025610.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30427/GCF_027477595.1-RS_2023_09/GCF_027477595.1_bHaeMex1.pri_genomic.gff.gz
+    md5: b0baf022a5f5f46d5b73ad98c4ccdd34
+    sha256: 74c68b098738b9c49e9e6d3caf907391c3375d6fbb1162052f98797e01c6772b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30427/GCF_027477595.1-RS_2023_09/GCF_027477595.1_bHaeMex1.pri_assembly_report.txt
+    md5: d32a19430a89b4232a091974591cae67
+    sha256: b7fedc0e3e74d920161363ec99f0e70d187ffae9f0bc3764b5d971fa4f14a10f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30427/GCF_027477595.1-RS_2023_09/GCF_027477595.1_bHaeMex1.pri_protein.faa.gz
+    md5: 6ca605291d1dc89860e6d9c4e61bf70c
+    sha256: 2d771519ae1ac0b82000181d29e3f6bbe47818e102d99775f134cc24149fb8e4
+    retrieved: "2026-12-06"

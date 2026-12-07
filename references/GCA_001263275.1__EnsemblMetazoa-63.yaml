@@ -1,0 +1,30 @@
+organism: Habropoda laboriosa
+taxid: 597456
+assembly:
+  accession: GCA_001263275.1
+  name: ASM126327v1
+  aliases: [GCF_001263275.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/habropoda_laboriosa_gca001263275v1rs/Habropoda_laboriosa_gca001263275v1rs.ASM126327v1.63.gff3.gz
+    sum: 28807 3531
+    sha256: 29e16fb5eae18157107e3cb590c447f817c99ffed5a24586ccb1573ca221dd0d
+    md5: c88a1725bb33213a15bab0d78d8ba170
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/263/275/GCA_001263275.1_ASM126327v1/GCA_001263275.1_ASM126327v1_assembly_report.txt
+    md5: 04f6fbdf25b77ca673a8fd185bf26cfe
+    sha256: b2ca87ccdbff22c0db06d2482d09b71eb04f6883aef585d19d626b935798343a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/habropoda_laboriosa_gca001263275v1rs/pep/Habropoda_laboriosa_gca001263275v1rs.ASM126327v1.pep.all.fa.gz
+    sum: 21777 4287
+    sha256: 29a2da4757093d7fbe2032677710e6735d24311866a35fcfea4c245ff2954ea8
+    md5: 8cacc2e7c41dc540d919125dab993427
+    retrieved: "2026-12-07"

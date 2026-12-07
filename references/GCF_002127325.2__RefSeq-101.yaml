@@ -1,0 +1,30 @@
+organism: Helianthus annuus
+taxid: 4232
+assembly:
+  accession: GCF_002127325.2
+  name: HanXRQr2.0-SUNRISE
+  aliases: [GCA_002127325.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM007908.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4232/101/GCF_002127325.2_HanXRQr2.0-SUNRISE/GCF_002127325.2_HanXRQr2.0-SUNRISE_genomic.gff.gz
+    md5: 3b8e07748547981099613f5ee827d6af
+    sha256: ea40c710751e1196a6d37a7927ccd7b412e01232606ebbab782482349db89829
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4232/101/GCF_002127325.2_HanXRQr2.0-SUNRISE/GCF_002127325.2_HanXRQr2.0-SUNRISE_assembly_report.txt
+    md5: 5927bcc4dda54260bb9b0e641796530e
+    sha256: 79f87869b869590648ebe20f63a2ebb87a4ef8c2b8b373ab175b2a37a8747cb4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4232/101/GCF_002127325.2_HanXRQr2.0-SUNRISE/GCF_002127325.2_HanXRQr2.0-SUNRISE_protein.faa.gz
+    md5: 5d80a0615e502a31d0bccdfe5cc97806
+    sha256: 2eb5946703089edf1c771a10d5abed28dd81963f6815e09c3988edd790dd866f
+    retrieved: "2026-12-06"

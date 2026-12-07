@@ -1,0 +1,31 @@
+organism: Lethenteron reissneri
+taxid: 7753
+assembly:
+  accession: GCF_015708825.2
+  name: ASM1570882v1
+  aliases: [GCA_015708825.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_015708825.1-RS_2023_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/708/825/GCF_015708825.2_ASM1570882v1/GCF_015708825.2_ASM1570882v1_genomic.gff.gz
+    md5: 1d7cd8d46fb66b15e2deed4edd60fcd6
+    sha256: 03ff14cab92f473a36f049e187deac45996ca89491a4c504314f947ca237c8b1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/708/825/GCF_015708825.2_ASM1570882v1/GCF_015708825.2_ASM1570882v1_assembly_report.txt
+    md5: de52ebf427d8ce3021cbfe09cc172891
+    sha256: 078f1f64f9c43bbfe7d36a3d82912a11b9e81f6fc9f0412e3e641a3dc3bc8c3a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/708/825/GCF_015708825.2_ASM1570882v1/GCF_015708825.2_ASM1570882v1_protein.faa.gz
+    md5: 610c8104384b0e69c34da3849ac09d70
+    sha256: c99f79b44464531ae3c5590ba2194ac96de38db39b338072968e5b68e7d5e48b
+    retrieved: "2026-12-06"

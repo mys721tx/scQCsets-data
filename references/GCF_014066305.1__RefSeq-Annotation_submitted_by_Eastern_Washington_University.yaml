@@ -1,0 +1,31 @@
+organism: Letharia columbiana
+taxid: 112416
+assembly:
+  accession: GCF_014066305.1
+  name: Lecol_v1.0
+  aliases: [GCA_014066305.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Eastern_Washington_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Eastern Washington University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/066/305/GCF_014066305.1_Lecol_v1.0/GCF_014066305.1_Lecol_v1.0_genomic.gff.gz
+    md5: 51124f2bc4194fd548b387fb9255ef34
+    sha256: f5ea1cd38cf848bdf2e52be95f2ee99f64ec988fd7179e08a9fba5e891eec636
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/066/305/GCF_014066305.1_Lecol_v1.0/GCF_014066305.1_Lecol_v1.0_assembly_report.txt
+    md5: f0cc4fcd8740d7de0a2f022b6887cef6
+    sha256: 734e9127f6dc66d875319d4c70db7627e10e6ca87648f65e6ec5c34a66294e9e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/066/305/GCF_014066305.1_Lecol_v1.0/GCF_014066305.1_Lecol_v1.0_protein.faa.gz
+    md5: 10c422801799ae35b6144cd00d3e3149
+    sha256: 9ffc8e4c6c7c1d52838a2e9bf629697e7a54728d8fe30decbce1474cb7126273
+    retrieved: "2026-12-07"

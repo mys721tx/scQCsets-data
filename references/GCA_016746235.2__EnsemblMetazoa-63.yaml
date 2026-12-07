@@ -1,0 +1,30 @@
+organism: Drosophila teissieri
+taxid: 7243
+assembly:
+  accession: GCA_016746235.2
+  name: Prin_Dtei_1.1
+  aliases: [GCF_016746235.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_teissieri_gca016746235v2rs/Drosophila_teissieri_gca016746235v2rs.Prin_Dtei_1.1.63.gff3.gz
+    sum: 45036 4174
+    sha256: 72ab76332d02df440215cbfd343732441a4ddfe4f86df3d3bd671beb1ca31a9a
+    md5: d01154134d1846309f0de09b7a0b4a12
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/746/235/GCA_016746235.2_Prin_Dtei_1.1/GCA_016746235.2_Prin_Dtei_1.1_assembly_report.txt
+    md5: eb598734331ac6c111ee627e8603051a
+    sha256: 7ee7a4b0137edee219d5be6a247bb171ea94cf58e9f7e2f851ae77bbea732a54
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_teissieri_gca016746235v2rs/pep/Drosophila_teissieri_gca016746235v2rs.Prin_Dtei_1.1.pep.all.fa.gz
+    sum: 15659 6027
+    sha256: 2d95767ff3d8a0a226f82c5d6908e9080aad3e10885711a1364b4950721ba6d7
+    md5: 7abf4f16f57cc56141a3745019b946cc
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Penaeus monodon
+taxid: 6687
+assembly:
+  accession: GCF_015228065.2
+  name: NSTDA_Pmon_1
+  aliases: [GCA_015228065.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_002184.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Penaeus monodon Annotation Release 100. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/228/065/GCF_015228065.2_NSTDA_Pmon_1/GCF_015228065.2_NSTDA_Pmon_1_genomic.gff.gz
+    md5: f191f95bda0425a110a5f5f8f271920d
+    sha256: 9a0206bf2f03d52f8084cebfd5da82c7262ed4c593f791b9fb1c90dd9a8352f1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/228/065/GCF_015228065.2_NSTDA_Pmon_1/GCF_015228065.2_NSTDA_Pmon_1_assembly_report.txt
+    md5: 04d4c75824a1bd6f6404967475d1550e
+    sha256: 0b1b00f6c9958bb9fea21313fab81a509836c7033b38876230278e1a8c6b2be8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/228/065/GCF_015228065.2_NSTDA_Pmon_1/GCF_015228065.2_NSTDA_Pmon_1_protein.faa.gz
+    md5: b27e4ba2aeb7e68b307840a27c96d352
+    sha256: e9424a4b4bd00274317a60940f6441cb39567ddbe9e8280646b557924344d911
+    retrieved: "2026-12-06"

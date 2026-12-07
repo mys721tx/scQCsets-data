@@ -1,0 +1,28 @@
+organism: Phyllobates terribilis
+taxid: 111132
+assembly:
+  accession: GCF_046119375.1
+  name: ASM4611937v1
+  aliases: [GCA_046119375.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_037380.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111132/GCF_046119375.1-RS_2025_04/GCF_046119375.1_ASM4611937v1_genomic.gff.gz
+    md5: 5b1f482ebde6a44f51f3a1780adfe96c
+    sha256: d4db59c99380225812e9d3999dad35b08dd814ea9a514f6efbf3d7a89e2d38df
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111132/GCF_046119375.1-RS_2025_04/GCF_046119375.1_ASM4611937v1_assembly_report.txt
+    md5: 9bbec339a7bbed050d5a85ce0c1e2648
+    sha256: 1bd1157af9bef7a8fc9cd8ecb992c96d8ecf00add1ec1329289d4c60e931bae6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111132/GCF_046119375.1-RS_2025_04/GCF_046119375.1_ASM4611937v1_protein.faa.gz
+    md5: 7efac5c49b6453e64181090a4b7c2582
+    sha256: 212009d440fe5d77c7c9f352625dbaec078a04711b52615f379d6066ff92297d
+    retrieved: "2026-12-07"

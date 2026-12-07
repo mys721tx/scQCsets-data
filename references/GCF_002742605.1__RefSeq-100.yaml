@@ -1,0 +1,31 @@
+organism: Olea europaea var. sylvestris
+taxid: 158386
+assembly:
+  accession: GCF_002742605.1
+  name: O_europaea_v1
+  aliases: [GCA_002742605.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_015401.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158386/100/GCF_002742605.1_O_europaea_v1/GCF_002742605.1_O_europaea_v1_genomic.gff.gz
+    md5: f815f3edd563fca79b2ca83419184f25
+    sha256: ded36b0873e352285af39c4afdbcce0682e960378e1484f35ae7026f77d44591
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158386/100/GCF_002742605.1_O_europaea_v1/GCF_002742605.1_O_europaea_v1_assembly_report.txt
+    md5: 2209700de402b2843142e133fe0dd22d
+    sha256: 2acaefacce83eaf8e5a6e0c111f5f8c377c948477d82cade52b97c4ef7b1ad42
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158386/100/GCF_002742605.1_O_europaea_v1/GCF_002742605.1_O_europaea_v1_protein.faa.gz
+    md5: ee62103c27f4f9c21d391db992eeef5c
+    sha256: a8f16fe7a6b5876f0a6bf67e4952c9f5c1c501317ddec20300a0bf317e317ba4
+    retrieved: "2026-12-06"

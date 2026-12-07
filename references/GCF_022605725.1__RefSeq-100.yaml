@@ -1,0 +1,30 @@
+organism: Anthonomus grandis grandis
+taxid: 2921223
+assembly:
+  accession: GCF_022605725.1
+  name: icAntGran1.3
+  aliases: [GCA_022605725.3]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2921223/100/GCF_022605725.1_icAntGran1.3/GCF_022605725.1_icAntGran1.3_genomic.gff.gz
+    md5: 8e17c31168b01d75d56d8b7c01a8ca60
+    sha256: 214c2e72fc7ae8bffe073f6198f685f38c1508a9d5da762b52043db326b2514f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2921223/100/GCF_022605725.1_icAntGran1.3/GCF_022605725.1_icAntGran1.3_assembly_report.txt
+    md5: 1a3f90ed6f6da742d785f19e78feb0e6
+    sha256: 23a7058af53fe1e569361672005149e1476cf93acc513adc2e1aad17f45d770e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2921223/100/GCF_022605725.1_icAntGran1.3/GCF_022605725.1_icAntGran1.3_protein.faa.gz
+    md5: 1b46b8dc56f97cb117c0a54940d0296a
+    sha256: 164145447ef177f06337dae2fcd420108869197c96a8e8c216cec2effdbc1ab4
+    retrieved: "2026-12-06"

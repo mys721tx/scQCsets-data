@@ -1,0 +1,30 @@
+organism: Xenia sp. Carnegie-2017
+taxid: 2897299
+assembly:
+  accession: GCF_021976095.1
+  name: XeniaSp_v1
+  aliases: [GCA_021976095.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2897299/100/GCF_021976095.1_XeniaSp_v1/GCF_021976095.1_XeniaSp_v1_genomic.gff.gz
+    md5: 98b8358040b43999905ee2413d623240
+    sha256: c1112e6b0ab21852e55470d33a2ffab4c0b99f5bc7471a02dfb35431cfab2171
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2897299/100/GCF_021976095.1_XeniaSp_v1/GCF_021976095.1_XeniaSp_v1_assembly_report.txt
+    md5: 4931025d39768ab31b8b88c10ebaa649
+    sha256: 260d170ae60e519d0be03671cf1de7e8347c34cb48744963814131ca61cbc202
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2897299/100/GCF_021976095.1_XeniaSp_v1/GCF_021976095.1_XeniaSp_v1_protein.faa.gz
+    md5: 65ea801fc4f4d6798f4e7b68106b53c6
+    sha256: 706b80d126f9f25c36fe18b969bd74a58e263353e0cb29c25ba669c75131e581
+    retrieved: "2026-12-07"

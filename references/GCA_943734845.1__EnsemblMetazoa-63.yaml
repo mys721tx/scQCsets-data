@@ -1,0 +1,32 @@
+organism: Anopheles funestus
+taxid: 62324
+assembly:
+  accession: GCA_943734845.1
+  name: idAnoFuneDA-416_04
+  aliases: [GCF_943734845.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/anopheles_funestus_gca943734845v1rs/Anopheles_funestus_gca943734845v1rs.idAnoFuneDA-416_04.63.gff3.gz
+    sum: 25271 4860
+    sha256: 9d331c31bd1354435f9fd8c3657a6ec0e546578d37128e41e1b9119b733aa2d1
+    md5: 16306f515664458452ff582ce835310b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/943/734/845/GCA_943734845.1_idAnoFuneDA-416_04/GCA_943734845.1_idAnoFuneDA-416_04_assembly_report.txt
+    md5: 4828df7115fc93342c0330fecf716f26
+    sha256: eb42999f3eab27156b496cca93949ed03453234db678255d1bf2a0d14ab82f20
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/anopheles_funestus_gca943734845v1rs/pep/Anopheles_funestus_gca943734845v1rs.idAnoFuneDA-416_04.pep.all.fa.gz
+    sum: 15284 5778
+    sha256: 545856e9b560f18e125f5ff19a55ca86d0b930def4061275ac4d4eea4dcc5b4e
+    md5: 2e693b554e338d336f4c56b268498129
+    retrieved: "2026-12-07"

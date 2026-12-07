@@ -1,0 +1,21 @@
+organism: Phascolarctos cinereus
+taxid: 38626
+assembly:
+  accession: NC_008133.1
+  name: NC_008133.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008133.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phascolarctos cinereus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008133.1&rettype=gff3&retmode=text
+    file: NC_008133.1.gff3
+    sha256: 849ecef89c4eeae43e8a1329b2bfe9f7fde0b0c4497ffb91751f5959bc1cfb3a
+    md5: 05ddbc33f986e66794da3b9206ada779
+    retrieved: "2026-12-06"

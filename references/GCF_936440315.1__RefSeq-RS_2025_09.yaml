@@ -1,0 +1,31 @@
+organism: Barbus barbus
+taxid: 40830
+assembly:
+  accession: GCF_936440315.1
+  name: fBarBab1.1
+  aliases: [GCA_936440315.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_936440315.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OW387167.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/936/440/315/GCF_936440315.1_fBarBab1.1/GCF_936440315.1_fBarBab1.1_genomic.gff.gz
+    md5: 83b21e7dbb672723ffd0bc64b15ff679
+    sha256: b4faea9c68f6406244a2f27c4d120c68ef1c41ca4a38aafd28908ecad98b4a9b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/936/440/315/GCF_936440315.1_fBarBab1.1/GCF_936440315.1_fBarBab1.1_assembly_report.txt
+    md5: 8181103aa8e552f039df6ab733906ac2
+    sha256: 6ac699aede1e8fae14b688ac1d9b58381aa4e2053d297da5effe8f5c0ecd0217
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/936/440/315/GCF_936440315.1_fBarBab1.1/GCF_936440315.1_fBarBab1.1_protein.faa.gz
+    md5: 0cf73a37748be9cdff3351adefa99c94
+    sha256: a5ae91ebe362cbda18c98e8ce8f3673053dbeb44c7c1045ac4cd5b91715cc466
+    retrieved: "2026-12-06"

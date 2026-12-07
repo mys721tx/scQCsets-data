@@ -1,0 +1,21 @@
+organism: Rhineura floridana
+taxid: 261503
+assembly:
+  accession: NC_006282.1
+  name: NC_006282.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006282.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhineura floridana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006282.1&rettype=gff3&retmode=text
+    file: NC_006282.1.gff3
+    sha256: 944eed734ff113ccdff0e75d18a1a74623c9596a8103d3f4945da8c1809b64bb
+    md5: b8ed016b824b6b2a5aff3eb8b4bd1e06
+    retrieved: "2026-12-07"

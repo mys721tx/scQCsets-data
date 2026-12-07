@@ -1,0 +1,30 @@
+organism: Pseudophryne corroboree
+taxid: 495146
+assembly:
+  accession: GCF_028390025.1
+  name: aPseCor3.hap2
+  aliases: [GCA_028390025.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/495146/GCF_028390025.1-RS_2024_02/GCF_028390025.1_aPseCor3.hap2_genomic.gff.gz
+    md5: 4a2a83999e7ff5ac221b74d251e5202f
+    sha256: 068070eb2581c36faa4e2c26c2e62d8b9ff11ae6be83e0c973d597c5ae036d64
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/495146/GCF_028390025.1-RS_2024_02/GCF_028390025.1_aPseCor3.hap2_assembly_report.txt
+    md5: 6e792e73ae86efd7e9dcf97d28afa16d
+    sha256: afe9702eb3d36aa723c1936cb199cac3ff66374876f54ddf79689dde38c481f9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/495146/GCF_028390025.1-RS_2024_02/GCF_028390025.1_aPseCor3.hap2_protein.faa.gz
+    md5: 458a8d51074051f4e30e326f920e8386
+    sha256: b19cc371b3d3eea85a53846f0967ceb09901b6e676307e29213030aa68435102
+    retrieved: "2026-12-07"

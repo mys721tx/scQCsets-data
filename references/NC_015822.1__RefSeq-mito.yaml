@@ -1,0 +1,21 @@
+organism: Siniperca chuatsi
+taxid: 119488
+assembly:
+  accession: NC_015822.1
+  name: NC_015822.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015822.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Siniperca chuatsi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015822.1&rettype=gff3&retmode=text
+    file: NC_015822.1.gff3
+    sha256: ebddb65a2c7f97248d85f2bcb8c7bac03beb3a79ca13200f01f57a83d52c9124
+    md5: 5188807c1985ac497d60eb5d66fc9e82
+    retrieved: "2026-12-07"

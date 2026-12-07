@@ -1,0 +1,30 @@
+organism: Drosophila santomea
+taxid: 129105
+assembly:
+  accession: GCA_016746245.2
+  name: Prin_Dsan_1.1
+  aliases: [GCF_016746245.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_santomea_gca016746245v2rs/Drosophila_santomea_gca016746245v2rs.Prin_Dsan_1.1.63.gff3.gz
+    sum: 50573 4550
+    sha256: c9df1f2113db3a121ec7cd854bc4ac8d3633c71151fe36143802d3a773f0f56f
+    md5: ae38b5c2bce7d782158e15445f2cd2c5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/746/245/GCA_016746245.2_Prin_Dsan_1.1/GCA_016746245.2_Prin_Dsan_1.1_assembly_report.txt
+    md5: 6fec9673a0ca5d238291bb67a647ce8a
+    sha256: f49bc00a1c1a99a0c759b300b90e59ed7bf95bee7d6e9400c3ee65b9b6f80f22
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_santomea_gca016746245v2rs/pep/Drosophila_santomea_gca016746245v2rs.Prin_Dsan_1.1.pep.all.fa.gz
+    sum: 37489 6188
+    sha256: adb1ff3128dd1f1e91de154ae80b091ec8816216d34dbacb889612cdc7f37b80
+    md5: 45603292f570f7a50ffdd4b8c323ff77
+    retrieved: "2026-12-07"

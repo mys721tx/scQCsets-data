@@ -1,0 +1,29 @@
+organism: Medicago truncatula
+taxid: 3880
+assembly:
+  accession: GCF_003473485.1
+  name: MtrunA17r5.0-ANR
+  aliases: [GCA_003473485.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_029641.1
+plastid: NC_003119.8
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3880/GCF_003473485.1-RS_2025_04/GCF_003473485.1_MtrunA17r5.0-ANR_genomic.gff.gz
+    md5: ddd3e82153c187a9d506183146bd3a82
+    sha256: 871d7e538dd038021619d17bdd130da161038af9267dd3c3b682b20f48a98cac
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3880/GCF_003473485.1-RS_2025_04/GCF_003473485.1_MtrunA17r5.0-ANR_assembly_report.txt
+    md5: 8912988e42091b91630c664244cc144c
+    sha256: 82b92065464e2f5e0f08b58135925eef1b48395d945dfda56a82bfb62a0e8669
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3880/GCF_003473485.1-RS_2025_04/GCF_003473485.1_MtrunA17r5.0-ANR_protein.faa.gz
+    md5: 6cc3bd4927129bb420784eb9d97bdaa5
+    sha256: 4662aaa304e3d33a089e19842f02066e733b4ac3c08e1b9f627c6d082a066cd3
+    retrieved: "2026-12-06"

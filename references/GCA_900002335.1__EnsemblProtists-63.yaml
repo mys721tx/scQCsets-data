@@ -1,0 +1,33 @@
+organism: Plasmodium chabaudi chabaudi
+taxid: 31271
+assembly:
+  accession: GCA_900002335.1
+  name: PCHAS01
+  aliases: []
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: Mt
+plastid: Pt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/plasmodium_chabaudi/Plasmodium_chabaudi.PCHAS01.63.gff3.gz
+    sum: 18099 554
+    sha256: 3ca6d2db7cc9790c2025b9c498d9524c243316f669623dc0f414229a2abbd5d4
+    md5: a37912356572df81994ee069eac566da
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/002/335/GCA_900002335.1_PCHAS01/GCA_900002335.1_PCHAS01_assembly_report.txt
+    md5: d84ea2fdbd37a7200e2e689fd224c34a
+    sha256: d32326f88c031893d310d136ac3d64e029139844a56bfc6c955cacec37d60069
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/plasmodium_chabaudi/pep/Plasmodium_chabaudi.PCHAS01.pep.all.fa.gz
+    sum: 7585 2211
+    sha256: 12bc951a07974f9806bc4edf71eb182d6c9851d915b11f049bc26cc965b6d23b
+    md5: d01961f08e45690d4332a5fe9c5b6385
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_900002335.1. The RefSeq assembly pairs with GCA_900002335.2. The two hold different sequences. The entries share no aliases.

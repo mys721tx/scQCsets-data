@@ -1,0 +1,30 @@
+organism: Pseudorca crassidens
+taxid: 82174
+assembly:
+  accession: GCF_039906515.1
+  name: mPseCra1.hap1
+  aliases: [GCA_039906515.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM078552.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82174/GCF_039906515.1-RS_2024_08/GCF_039906515.1_mPseCra1.hap1_genomic.gff.gz
+    md5: 8df6d99b63c8fefd4be16e3055b69064
+    sha256: 6d7cd5c2278b7454b05050b4253c021fed7368e1d85abc27bc0baf60da8ec936
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82174/GCF_039906515.1-RS_2024_08/GCF_039906515.1_mPseCra1.hap1_assembly_report.txt
+    md5: 6d883c14e5173613602c02acb8dad40b
+    sha256: ddf5d77d927555cfbfb2119aa6102c63687f0decc78b4ccad47eb0ed05bf27e4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82174/GCF_039906515.1-RS_2024_08/GCF_039906515.1_mPseCra1.hap1_protein.faa.gz
+    md5: 2c55b387e3bc4e06981094c095da0bd5
+    sha256: 29facae0412e1ae7ff6ab62be691940c9aa7d56d88a87fe1a7d35c50f45101fc
+    retrieved: "2026-12-07"

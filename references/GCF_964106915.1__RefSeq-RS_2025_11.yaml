@@ -1,0 +1,30 @@
+organism: Podarcis gaigeae
+taxid: 90521
+assembly:
+  accession: GCF_964106915.1
+  name: rPodGai1.hap1.2
+  aliases: [GCA_964106915.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: NW_028153263.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964106915.1-RS_2025_11. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/106/915/GCF_964106915.1_rPodGai1.hap1.2/GCF_964106915.1_rPodGai1.hap1.2_genomic.gff.gz
+    md5: 6e628de621a46539d3931921ad75b87c
+    sha256: 34eacff86a5bcb27ab51e4b4f871cb204bdc959666cc1b99798ad68e94205abe
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/106/915/GCF_964106915.1_rPodGai1.hap1.2/GCF_964106915.1_rPodGai1.hap1.2_assembly_report.txt
+    md5: a5759d5d3a09fbac78e43744d8837206
+    sha256: 0d835dc37ad41710d08b6146a102a5c5c295706c1f32063a75399d41c5072358
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/106/915/GCF_964106915.1_rPodGai1.hap1.2/GCF_964106915.1_rPodGai1.hap1.2_protein.faa.gz
+    md5: 8d3159a49d1cca24455324e510a07a79
+    sha256: 7f69b84be294401c4c0bf023198d68a18f2a6576da90f338a09e319a19d44f3e
+    retrieved: "2026-12-07"

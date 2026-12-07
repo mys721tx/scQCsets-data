@@ -1,0 +1,29 @@
+organism: Nicotiana sylvestris
+taxid: 4096
+assembly:
+  accession: GCF_000393655.2
+  name: ASM39365v2
+  aliases: [GCA_000393655.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: NC_029805.1
+plastid: NC_007500.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4096/GCF_000393655.2-RS_2024_11/GCF_000393655.2_ASM39365v2_genomic.gff.gz
+    md5: 2f2cda8b0c262159d1293a71197d1608
+    sha256: a0acba2ad61b183fed044e87b9da8ba52e93c167dd129783bba10a21a5626ef0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4096/GCF_000393655.2-RS_2024_11/GCF_000393655.2_ASM39365v2_assembly_report.txt
+    md5: 6b5d14373dbf8957ca75d6c7e88706fb
+    sha256: 69dcf2e6af8b02df407cdfcd9248f7dcc40b207b4208789c543968adb3549c45
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4096/GCF_000393655.2-RS_2024_11/GCF_000393655.2_ASM39365v2_protein.faa.gz
+    md5: 57a17e3b92133367e7b58e8253188831
+    sha256: a024735bd5d07b021fa5246e68babf6212855ed23860c30bde4ef0e486db35e2
+    retrieved: "2026-12-06"

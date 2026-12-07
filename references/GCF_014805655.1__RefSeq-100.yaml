@@ -1,0 +1,28 @@
+organism: Passer montanus
+taxid: 9160
+assembly:
+  accession: GCF_014805655.1
+  name: ASM1480565v1
+  aliases: [GCA_014805655.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_024821.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9160/100/GCF_014805655.1_ASM1480565v1/GCF_014805655.1_ASM1480565v1_genomic.gff.gz
+    md5: 2c84165f74c49dbaa9ef8e3496abc65b
+    sha256: 56e98b152e829c5e4bd9256bc3d9af8af4b8afeec55e367441654c0d9dcfd2d1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9160/100/GCF_014805655.1_ASM1480565v1/GCF_014805655.1_ASM1480565v1_assembly_report.txt
+    md5: fc737be4241bde7382a5913ad3c06485
+    sha256: bea24c3984e82ca3a4ce20824a4c9002af2b405b72f64eda73b70b343be59801
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9160/100/GCF_014805655.1_ASM1480565v1/GCF_014805655.1_ASM1480565v1_protein.faa.gz
+    md5: 30ab4b19dc303695ff2e95f9b4bee743
+    sha256: 7f16e19a3d732fcd9820d68aaaf53cf6d122c394c81276e2db2515fe1066d5c4
+    retrieved: "2026-12-06"

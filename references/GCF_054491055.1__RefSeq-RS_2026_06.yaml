@@ -1,0 +1,28 @@
+organism: Hypomesus nipponensis
+taxid: 182223
+assembly:
+  accession: GCF_054491055.1
+  name: ASM5449105v1
+  aliases: [GCA_054491055.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_015242.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/182223/GCF_054491055.1-RS_2026_06/GCF_054491055.1_ASM5449105v1_genomic.gff.gz
+    md5: c28768a8c3bbba957af58a4e884c5672
+    sha256: 2151cd990f7acf8380c12ca62b902cef1e857232946622fd8309dff9f62bf5f2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/182223/GCF_054491055.1-RS_2026_06/GCF_054491055.1_ASM5449105v1_assembly_report.txt
+    md5: 6254fc80589ef4f301eea80c700f0dcf
+    sha256: 425a7f45d06a429be82ff61ca559d3ec2f0673b694da1c058bd580a5c230c420
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/182223/GCF_054491055.1-RS_2026_06/GCF_054491055.1_ASM5449105v1_protein.faa.gz
+    md5: 55346502bdb7b45ddbcef913172becdd
+    sha256: 44701165135e78efb704dd463b1bccd20f2b4601852aebd0079da454b298bce7
+    retrieved: "2026-12-07"

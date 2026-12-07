@@ -1,0 +1,30 @@
+organism: Aspergillus glaucus CBS 516.65
+taxid: 1160497
+assembly:
+  accession: GCA_001890805.1
+  name: Aspgl1
+  aliases: [GCF_001890805.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/aspergillus_glaucus_cbs_516_65_gca_001890805/Aspergillus_glaucus_cbs_516_65_gca_001890805.Aspgl1.63.gff3.gz
+    sum: 25693 1352
+    sha256: eac59965cd654de692e2bf71b5296b19b23d8d9b5c0cc7c905c4bfed532d9f57
+    md5: 1285335cfc269dcff241f28ec39f89a0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/890/805/GCA_001890805.1_Aspgl1/GCA_001890805.1_Aspgl1_assembly_report.txt
+    md5: df344563ca55f19b331725ee3ba1d61c
+    sha256: 561f24774e3992cba7a08e533fad9df82e6a22599c7366414ff2b39acc8698d5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/aspergillus_glaucus_cbs_516_65_gca_001890805/pep/Aspergillus_glaucus_cbs_516_65_gca_001890805.Aspgl1.pep.all.fa.gz
+    sum: 5766 3289
+    sha256: 5d2f17e3cb6306e77731393b37f011d7529e22607e8d6ff1ad4a2f0238b4a7eb
+    md5: 89a7c43f308da77cf2e6029dbe87c4b4
+    retrieved: "2026-12-06"

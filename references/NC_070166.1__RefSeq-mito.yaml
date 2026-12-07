@@ -1,0 +1,21 @@
+organism: Pieris brassicae
+taxid: 7116
+assembly:
+  accession: NC_070166.1
+  name: NC_070166.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_070166.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pieris brassicae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_070166.1&rettype=gff3&retmode=text
+    file: NC_070166.1.gff3
+    sha256: e9c1b54ba192f76f946dc3d389df31e4228341c680b40b5fb9438fd32121848f
+    md5: 4c1235a76d671a6efb186e372f56e4b6
+    retrieved: "2026-12-06"

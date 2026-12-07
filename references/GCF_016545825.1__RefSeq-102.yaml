@@ -1,0 +1,28 @@
+organism: Eucalyptus grandis
+taxid: 71139
+assembly:
+  accession: GCF_016545825.1
+  name: ASM1654582v1
+  aliases: [GCA_016545825.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_040010.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/71139/102/GCF_016545825.1_ASM1654582v1/GCF_016545825.1_ASM1654582v1_genomic.gff.gz
+    md5: e112b74075eb991aa044922be5763a34
+    sha256: 57364bcd1c0d5d6ebf6ed221281207da2129f287a8f1a01d45836e06d5449208
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/71139/102/GCF_016545825.1_ASM1654582v1/GCF_016545825.1_ASM1654582v1_assembly_report.txt
+    md5: 60faed80707465b6204455993c8e123a
+    sha256: a2a038db7cdbadb641e51feef759babe9e5c8bf4a0a5dae049e1097ccb4dc143
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/71139/102/GCF_016545825.1_ASM1654582v1/GCF_016545825.1_ASM1654582v1_protein.faa.gz
+    md5: ae25f5a5ae7b242f5592ab50927742d2
+    sha256: 0b5f454f2815c234330b3c6bcefa27f01397c9f1b00eac0abb8113e770c91855
+    retrieved: "2026-12-07"

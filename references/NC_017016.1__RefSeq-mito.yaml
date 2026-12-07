@@ -1,0 +1,21 @@
+organism: Aspergillus fumigatus
+taxid: 746128
+assembly:
+  accession: NC_017016.1
+  name: NC_017016.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_017016.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus fumigatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_017016.1&rettype=gff3&retmode=text
+    file: NC_017016.1.gff3
+    sha256: 35583a5b19e4b2e1c0c3bb5f8caba32a697c1008aeddfd8030211afb63e0c000
+    md5: 5b0c70053cf8c01e8d05b2ab18c358fa
+    retrieved: "2026-12-07"

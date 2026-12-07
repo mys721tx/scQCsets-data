@@ -1,0 +1,31 @@
+organism: Arachis hypogaea
+taxid: 3818
+assembly:
+  accession: GCF_003086295.3
+  name: arahy.Tifrunner.gnm2.J5K5
+  aliases: [GCA_003086295.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+plastid: NC_037358.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3818/GCF_003086295.3-RS_2025_02/GCF_003086295.3_arahy.Tifrunner.gnm2.J5K5_genomic.gff.gz
+    md5: 31763bda2a9d4bcea95aafadcfc13616
+    sha256: 97a140e75acac4cb8c9724283999a977fb4e1eb1bb0e5f52c839b647642ae96c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3818/GCF_003086295.3-RS_2025_02/GCF_003086295.3_arahy.Tifrunner.gnm2.J5K5_assembly_report.txt
+    md5: 0ec2933f039535e4d4476d2ff66d4342
+    sha256: 94da9f3bd92ea910d0dd4cbc0492b982c343aa36d851b9dd74ff3d8fcfd0ea8d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3818/GCF_003086295.3-RS_2025_02/GCF_003086295.3_arahy.Tifrunner.gnm2.J5K5_protein.faa.gz
+    md5: 85cbfc896b93fe048dfbc315eecf1913
+    sha256: 0076ae4a564984dfbd793c7db34d62120757e9150a6beeff1dd8582e56aef64a
+    retrieved: "2026-12-06"

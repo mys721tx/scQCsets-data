@@ -1,0 +1,21 @@
+organism: Herpailurus yagouaroundi
+taxid: 1608482
+assembly:
+  accession: NC_028311.1
+  name: NC_028311.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028311.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Puma yagouaroundi isolate HJA mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028311.1&rettype=gff3&retmode=text
+    file: NC_028311.1.gff3
+    sha256: cc3c094a873e25c8b6f1712e4132480bf3d0cd76db56527bb821fedd9a5a02f1
+    md5: 35e64cec99b313ab7b75b37d742a51ae
+    retrieved: "2026-12-07"

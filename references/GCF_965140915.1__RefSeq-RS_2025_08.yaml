@@ -1,0 +1,31 @@
+organism: Aythya marila
+taxid: 189534
+assembly:
+  accession: GCF_965140915.1
+  name: bAytMar2.hap1.1
+  aliases: [GCA_965140915.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965140915.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ223660.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/140/915/GCF_965140915.1_bAytMar2.hap1.1/GCF_965140915.1_bAytMar2.hap1.1_genomic.gff.gz
+    md5: bc18142c6d1766bd6b2d2e05df8cb5ec
+    sha256: 03e8c098ae249bb3f9648f9b7a778e6772d844792c19357c2bd98ebdd0b7d583
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/140/915/GCF_965140915.1_bAytMar2.hap1.1/GCF_965140915.1_bAytMar2.hap1.1_assembly_report.txt
+    md5: 8c4636c616a4ee7b0a2600a4e037182b
+    sha256: 6f761528d83370cf916052d3b7ea7b6f526348b78f5eeeaf0813e013b7b68b66
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/140/915/GCF_965140915.1_bAytMar2.hap1.1/GCF_965140915.1_bAytMar2.hap1.1_protein.faa.gz
+    md5: 9add1ececfba1a91b00694139cc56813
+    sha256: 3d1b77a247c3931024d958f41db2caa413ed4fe2b42012751bba48192e834b5f
+    retrieved: "2026-12-07"

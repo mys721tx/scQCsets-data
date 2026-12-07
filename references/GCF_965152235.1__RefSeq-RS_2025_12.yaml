@@ -1,0 +1,28 @@
+organism: Eretmochelys imbricata
+taxid: 27787
+assembly:
+  accession: GCF_965152235.1
+  name: rEreImb1.hap1
+  aliases: [GCA_965152235.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NC_012398.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27787/GCF_965152235.1-RS_2025_12/GCF_965152235.1_rEreImb1.hap1_genomic.gff.gz
+    md5: 83b98add33fda2f69894ab321a8eeb03
+    sha256: 52f8d689b40e42c5d7dc5e710a7ae780a123f6bab309e9c5bcfed13cf71497c7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27787/GCF_965152235.1-RS_2025_12/GCF_965152235.1_rEreImb1.hap1_assembly_report.txt
+    md5: 8fb6c36fa15e30d4a1938cb7620308fc
+    sha256: b16b56b7db0867fb33a5172372580e6b5767d2e6ffc85a17768cfe4d9d39d321
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27787/GCF_965152235.1-RS_2025_12/GCF_965152235.1_rEreImb1.hap1_protein.faa.gz
+    md5: a6749356f1e3c853a45e26a330f4ccd9
+    sha256: 52ea8d793e3102eada0926be7095f96a4e88d3a2386e22b9fd47096915cb6f52
+    retrieved: "2026-12-06"

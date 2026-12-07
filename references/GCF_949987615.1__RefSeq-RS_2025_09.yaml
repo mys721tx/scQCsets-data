@@ -1,0 +1,31 @@
+organism: Pollachius pollachius
+taxid: 185739
+assembly:
+  accession: GCF_949987615.1
+  name: fPolPol2.1
+  aliases: [GCA_949987615.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_949987615.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX465144.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/615/GCF_949987615.1_fPolPol2.1/GCF_949987615.1_fPolPol2.1_genomic.gff.gz
+    md5: 6551061142ca1e61b5ce299ccff11529
+    sha256: 3a5fa998855725938fceb904a4113dad4aae652b3e3a2660b810a8aab8cccf11
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/615/GCF_949987615.1_fPolPol2.1/GCF_949987615.1_fPolPol2.1_assembly_report.txt
+    md5: 52242b8d837da10d145d5dd0b1c45e8e
+    sha256: 0ea6f960823ffc815159b96f340daa42a609aa5f913edb1ff1e5a9e3defde536
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/615/GCF_949987615.1_fPolPol2.1/GCF_949987615.1_fPolPol2.1_protein.faa.gz
+    md5: c26577ce653cd0404f744284082551a7
+    sha256: 277f7d206bdd14be867a7b158b0dcb09cecfe64e9c4fe2927cb6e4da688fe2fd
+    retrieved: "2026-12-07"

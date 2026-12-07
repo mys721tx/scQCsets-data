@@ -1,0 +1,30 @@
+organism: Sipha flava
+taxid: 143950
+assembly:
+  accession: GCF_003268045.1
+  name: YSA_version1
+  aliases: [GCA_003268045.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome QGMW01000143.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143950/100/GCF_003268045.1_YSA_version1/GCF_003268045.1_YSA_version1_genomic.gff.gz
+    md5: 5db29af22a58d679f8816df460b0ac09
+    sha256: 4eba61024068010308d18fd21ff9fa57e26786e6fded529acf089b7bdba4cceb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143950/100/GCF_003268045.1_YSA_version1/GCF_003268045.1_YSA_version1_assembly_report.txt
+    md5: 5f48fb7374cc89493ff81cce8b6077f2
+    sha256: 8efe92bd5e1a8fa7bb03911d13b4cb85092f9c432efb321ec9c63497eddec0c4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143950/100/GCF_003268045.1_YSA_version1/GCF_003268045.1_YSA_version1_protein.faa.gz
+    md5: fff8de470efdbef7d413b939fcaafa67
+    sha256: 4850f0d1c4d66812b5816bbe9ca6cb53521a8b7e0c8b855c05b35867a7fc65a1
+    retrieved: "2026-12-07"

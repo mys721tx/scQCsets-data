@@ -1,0 +1,30 @@
+organism: Cotesia glomerata
+taxid: 32391
+assembly:
+  accession: GCA_020080835.1
+  name: MPM_Cglom_v2.3
+  aliases: [GCF_020080835.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/cotesia_glomerata_gca020080835v1/Cotesia_glomerata_gca020080835v1.MPM_Cglom_v2.3.63.gff3.gz
+    sum: 26610 5324
+    sha256: 5f84fbea66acd2de5a825a2375cf702a501396705562cbfacfaa89cd0ec265b6
+    md5: 3230f9d0539637be855afabb9454fed2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/080/835/GCA_020080835.1_MPM_Cglom_v2.3/GCA_020080835.1_MPM_Cglom_v2.3_assembly_report.txt
+    md5: b1c9f1595bb59cffb37a21ffb2124aec
+    sha256: ce06281ba3c97ca5aa410c4f839e830e776d18905e6dfa0427c063912aa7e447
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/cotesia_glomerata_gca020080835v1/pep/Cotesia_glomerata_gca020080835v1.MPM_Cglom_v2.3.pep.all.fa.gz
+    sum: 56473 6142
+    sha256: f37e2e8cb2ce650b62cfcbe9c76fbf7bd854fa2a65ad7403c38d7b9bcc2bb036
+    md5: 240bd73d2db90803b8682a4f11b5baa8
+    retrieved: "2026-12-06"

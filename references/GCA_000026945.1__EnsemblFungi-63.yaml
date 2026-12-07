@@ -1,0 +1,30 @@
+organism: Candida dubliniensis CD36
+taxid: 573826
+assembly:
+  accession: GCA_000026945.1
+  name: ASM2694v1
+  aliases: [GCF_000026945.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/candida_dubliniensis_cd36_gca_000026945/Candida_dubliniensis_cd36_gca_000026945.ASM2694v1.63.gff3.gz
+    sum: 25378 437
+    sha256: 82acdf7b8c75f7f4b55790deea727fdc260557a3e433b2de33161374463c48bd
+    md5: a1266f08f5fb3183467c9aed09a20235
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/026/945/GCA_000026945.1_ASM2694v1/GCA_000026945.1_ASM2694v1_assembly_report.txt
+    md5: cf21f39ed8c7d4d632729ebbf8bfe8f3
+    sha256: 80cc2ef4de500866145929a19ace58cb7d967f7b3759c6980381bbea361b4d95
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/candida_dubliniensis_cd36_gca_000026945/pep/Candida_dubliniensis_cd36_gca_000026945.ASM2694v1.pep.all.fa.gz
+    sum: 14222 2029
+    sha256: 9c32c20fea983c97c769e2e4efadec41e5511b9a42b9f45c797a7f170a786b71
+    md5: fa52f4eca883aa14971f08e106f9c844
+    retrieved: "2026-12-06"

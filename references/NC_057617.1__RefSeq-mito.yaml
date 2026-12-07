@@ -1,0 +1,21 @@
+organism: Metschnikowia bicuspidata
+taxid: 27322
+assembly:
+  accession: NC_057617.1
+  name: NC_057617.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_057617.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Metschnikowia bicuspidata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_057617.1&rettype=gff3&retmode=text
+    file: NC_057617.1.gff3
+    sha256: 970d10e4f79d8187c7bac8985db71aa0a51a2a42fe071771e3add76a8c485557
+    md5: 5df0255deda1072495265e2926651502
+    retrieved: "2026-12-06"

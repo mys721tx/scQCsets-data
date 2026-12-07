@@ -1,0 +1,30 @@
+organism: Colossoma macropomum
+taxid: 42526
+assembly:
+  accession: GCF_904425465.1
+  name: Colossoma_macropomum
+  aliases: [GCA_904425465.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42526/100/GCF_904425465.1_Colossoma_macropomum/GCF_904425465.1_Colossoma_macropomum_genomic.gff.gz
+    md5: eab16d3160bc06b2d3ce6980453ce9e7
+    sha256: 599a12fa687716b1f41e3226d39ab5fe85dec3ef0e83b268b354731ee9a48e4c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42526/100/GCF_904425465.1_Colossoma_macropomum/GCF_904425465.1_Colossoma_macropomum_assembly_report.txt
+    md5: 291c71e64ab74994640a64a06fefe642
+    sha256: 51bf7c010ff04b9554fbdf6e630dc4bf7d5e167162017db5682929c5261d773b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42526/100/GCF_904425465.1_Colossoma_macropomum/GCF_904425465.1_Colossoma_macropomum_protein.faa.gz
+    md5: 8c635bf516371ef5a1432f7cd5af3835
+    sha256: 7abc61267a37c08dbff156567a97897094d804d1e5b5c57f04189e4d827f6d27
+    retrieved: "2026-12-06"

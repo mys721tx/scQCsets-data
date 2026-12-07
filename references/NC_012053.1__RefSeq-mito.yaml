@@ -1,0 +1,21 @@
+organism: Stenella coeruleoalba
+taxid: 9737
+assembly:
+  accession: NC_012053.1
+  name: NC_012053.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012053.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Stenella coeruleoalba mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012053.1&rettype=gff3&retmode=text
+    file: NC_012053.1.gff3
+    sha256: 6ccdf2037115d87623c92ec612be00d2b8694569cf3c39f79cb13c44645e4c05
+    md5: c4f76ff758732db3750b6cb807ebd7f0
+    retrieved: "2026-12-06"

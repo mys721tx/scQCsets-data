@@ -1,0 +1,31 @@
+organism: Lodderomyces beijingensis
+taxid: 1775926
+assembly:
+  accession: GCF_963989305.1
+  name: lodBeiA1
+  aliases: [GCA_963989305.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963989305.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ022413.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/989/305/GCF_963989305.1_lodBeiA1/GCF_963989305.1_lodBeiA1_genomic.gff.gz
+    md5: d702c913cf7ac1b996af526829ff2f9d
+    sha256: 192e0b6cfefa30eb5ba302558438dc3fd0a45b0fc849ec0ce79f53ac8438e17a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/989/305/GCF_963989305.1_lodBeiA1/GCF_963989305.1_lodBeiA1_assembly_report.txt
+    md5: f937af41a5de448b96946cb619e5b0c8
+    sha256: 7d103d828a5c6259a016d4fd591f097d2d3a8c510c57a81ba2d011ab15283d50
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/989/305/GCF_963989305.1_lodBeiA1/GCF_963989305.1_lodBeiA1_protein.faa.gz
+    md5: de02b189b9b7e449358eb73b4af1c8fd
+    sha256: ab604a234b35b2ab37afc1d732689f91bacbdc3513a0d42f1e3db71d64558ab9
+    retrieved: "2026-12-07"

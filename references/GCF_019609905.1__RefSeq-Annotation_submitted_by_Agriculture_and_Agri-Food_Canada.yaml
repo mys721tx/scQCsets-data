@@ -1,0 +1,30 @@
+organism: Fusarium poae
+taxid: 36050
+assembly:
+  accession: GCF_019609905.1
+  name: ASM1960990v1
+  aliases: [GCA_019609905.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Agriculture_and_Agri-Food_Canada
+mito: NW_025408658.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Agriculture and Agri-Food Canada. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/609/905/GCF_019609905.1_ASM1960990v1/GCF_019609905.1_ASM1960990v1_genomic.gff.gz
+    md5: aa7b8132ccf1c9abb3a207f94ef7f526
+    sha256: bd47f4717cfd648b29e1454434180f9540d874300e6c492ae11e3a74c375d657
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/609/905/GCF_019609905.1_ASM1960990v1/GCF_019609905.1_ASM1960990v1_assembly_report.txt
+    md5: 9494128c4297d955360d96adb8930fa8
+    sha256: 30fc1c498d7fcdd7db1b51fef27046f3c7a1e427d885db1efd28c9ee74925d21
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/609/905/GCF_019609905.1_ASM1960990v1/GCF_019609905.1_ASM1960990v1_protein.faa.gz
+    md5: 54204bb444c20860d829ebf0a1a4a993
+    sha256: 7c099dbc35917a4abe84a0df2d86627573d0d4c89b358fb16eb6fbba0ee13904
+    retrieved: "2026-12-06"

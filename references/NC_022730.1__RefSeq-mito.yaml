@@ -1,0 +1,21 @@
+organism: Heptranchias perlo
+taxid: 212740
+assembly:
+  accession: NC_022730.1
+  name: NC_022730.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022730.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Heptranchias perlo mitochondrial DNA, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022730.1&rettype=gff3&retmode=text
+    file: NC_022730.1.gff3
+    sha256: b7dfee82522f85a0c842be5e206185680232cdc172c27c44d13f0505916fb758
+    md5: 1cec0e9cc861241b63f2d884e0280dcc
+    retrieved: "2026-12-07"

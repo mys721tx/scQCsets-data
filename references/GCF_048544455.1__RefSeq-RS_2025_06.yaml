@@ -1,0 +1,29 @@
+organism: Silene latifolia
+taxid: 37657
+assembly:
+  accession: GCF_048544455.1
+  name: ASM4854445v1
+  aliases: [GCA_048544455.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_014487.1
+plastid: NC_016730.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37657/GCF_048544455.1-RS_2025_06/GCF_048544455.1_ASM4854445v1_genomic.gff.gz
+    md5: 29ea8906219d8cad99fbd06131c70fec
+    sha256: 434f7b90892e1ffb3f8329da6e537b6d34a1c197a03211d33f218e58971d9788
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37657/GCF_048544455.1-RS_2025_06/GCF_048544455.1_ASM4854445v1_assembly_report.txt
+    md5: 3ea92284807a9aa638a82dbf1d23347b
+    sha256: 06411cf2c1632a1e61e014f8d424c6d32acc0980bb781d51944f437dac178af2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37657/GCF_048544455.1-RS_2025_06/GCF_048544455.1_ASM4854445v1_protein.faa.gz
+    md5: de3096f3e46ffcaee860e45f5ea7969e
+    sha256: e9dfa36f9cca97803b5bfa586c5f93dad130349033a182bb9a8ab924926401c3
+    retrieved: "2026-12-06"

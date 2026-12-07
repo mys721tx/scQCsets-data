@@ -1,0 +1,21 @@
+organism: Vespa velutina
+taxid: 202808
+assembly:
+  accession: NC_035146.2
+  name: NC_035146.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035146.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vespa velutina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035146.2&rettype=gff3&retmode=text
+    file: NC_035146.2.gff3
+    sha256: 7785740255f25297ecaf4bb9a3ab64d9022be8f918c8ded923458af3f40332a6
+    md5: 8885b82a181559f0a14b87890b3ba3ce
+    retrieved: "2026-12-07"

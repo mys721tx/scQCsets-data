@@ -1,0 +1,31 @@
+organism: Tricharina praecox
+taxid: 43433
+assembly:
+  accession: GCF_024521635.1
+  name: Tripra1
+  aliases: [GCA_024521635.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/521/635/GCF_024521635.1_Tripra1/GCF_024521635.1_Tripra1_genomic.gff.gz
+    md5: 6255b52fe2681aebb141168b11e603f6
+    sha256: e277b96969ed72d5aa6b07fecfcdbeaf3a67b9c34632f1dc8937d71a86776999
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/521/635/GCF_024521635.1_Tripra1/GCF_024521635.1_Tripra1_assembly_report.txt
+    md5: efb62e5bb7f641317a0f9c1e1b30abbf
+    sha256: 64366c7d77e99770e13d04d08653ceec51c4a514047ce379e7e7c33a3dcae400
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/521/635/GCF_024521635.1_Tripra1/GCF_024521635.1_Tripra1_protein.faa.gz
+    md5: 1824978fab3474fa4eca21f945695148
+    sha256: e9d496c5715db203b792f2ef3fac6507c15edd858a46badab75c104906d8ccd1
+    retrieved: "2026-12-06"

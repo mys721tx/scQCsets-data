@@ -1,0 +1,31 @@
+organism: Grampus griseus
+taxid: 83653
+assembly:
+  accession: GCF_964374135.1
+  name: mGraGri1.hap1.1
+  aliases: [GCA_964374135.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964374135.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ206336.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/374/135/GCF_964374135.1_mGraGri1.hap1.1/GCF_964374135.1_mGraGri1.hap1.1_genomic.gff.gz
+    md5: d2b3010a200d3b926cd7cfbf6bd9ac07
+    sha256: bf3476850894e397a8340fd94b932936fe3101d083e41ec2cbdbd0a750b9819d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/374/135/GCF_964374135.1_mGraGri1.hap1.1/GCF_964374135.1_mGraGri1.hap1.1_assembly_report.txt
+    md5: d5ca8a8952ea421a7a1cc63177f66fde
+    sha256: c0b0f2d6f67fb31d0fc1f7878b2f6f929d7f13bde2dfded0090f53bf874397b6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/374/135/GCF_964374135.1_mGraGri1.hap1.1/GCF_964374135.1_mGraGri1.hap1.1_protein.faa.gz
+    md5: a68903eb9c824cf85a2cd45965d9d220
+    sha256: 1d68e3110b227ec21f73aa2bead43bc084edd27de2dcc0e6171a0be64ad35b71
+    retrieved: "2026-12-07"

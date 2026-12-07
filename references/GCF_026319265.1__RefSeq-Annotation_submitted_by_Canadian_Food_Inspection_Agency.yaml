@@ -1,0 +1,31 @@
+organism: Colletotrichum chrysophilum
+taxid: 1836956
+assembly:
+  accession: GCF_026319265.1
+  name: ASM2631926v1
+  aliases: [GCA_026319265.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Canadian_Food_Inspection_Agency
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Canadian Food Inspection Agency. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/319/265/GCF_026319265.1_ASM2631926v1/GCF_026319265.1_ASM2631926v1_genomic.gff.gz
+    md5: 3648b55e3cce3759c37c78b25e5096c9
+    sha256: ff610071dd87f958e9b6d030aabd9a8334d5de45f9c7a019e0bae16494c1f03b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/319/265/GCF_026319265.1_ASM2631926v1/GCF_026319265.1_ASM2631926v1_assembly_report.txt
+    md5: 93365cb21f91ab3ef3f409fcc8803e73
+    sha256: 66ceffa20997470230ad314912846c301cae996402eaaab066a5ff052c638113
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/319/265/GCF_026319265.1_ASM2631926v1/GCF_026319265.1_ASM2631926v1_protein.faa.gz
+    md5: 60bb39943900ff636f0e5b0a5ffd1088
+    sha256: 614bccbc7b8f8b4fe267c1b26a78dee67b9b2cc38dd0a4e071e321986c125023
+    retrieved: "2026-12-07"

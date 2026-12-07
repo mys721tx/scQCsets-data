@@ -1,0 +1,32 @@
+organism: Dictyostelium discoideum AX4
+taxid: 352472
+assembly:
+  accession: GCA_000004695.1
+  name: dicty_2.7
+  aliases: [GCF_000004695.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/dictyostelium_discoideum/Dictyostelium_discoideum.dicty_2.7.63.gff3.gz
+    sum: 55591 1291
+    sha256: 30c5a0146241a23eb6b7fd8708d956524476e258fda0617502cfc3dcb8683661
+    md5: e486594fe0618181bff35641753fbdaf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/004/695/GCA_000004695.1_dicty_2.7/GCA_000004695.1_dicty_2.7_assembly_report.txt
+    md5: a81a98a4080f58b69d4c606c2610ad89
+    sha256: 4dab6fc2020b4cfb804f9e0855a4d33edb80fc68bdfa75bdb6aafcf87c07b95d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/dictyostelium_discoideum/pep/Dictyostelium_discoideum.dicty_2.7.pep.all.fa.gz
+    sum: 47908 4339
+    sha256: 3b9984f6835f35136831fcd7b3a3621770f3dfd09d9385e2a2c253df3a45abe0
+    md5: 634f9dbdd9f5ff95647dadc610025436
+    retrieved: "2026-12-06"

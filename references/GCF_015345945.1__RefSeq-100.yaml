@@ -1,0 +1,30 @@
+organism: Tribolium madens
+taxid: 41895
+assembly:
+  accession: GCF_015345945.1
+  name: Tmad_KSU_1.1
+  aliases: [GCA_015345945.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41895/100/GCF_015345945.1_Tmad_KSU_1.1/GCF_015345945.1_Tmad_KSU_1.1_genomic.gff.gz
+    md5: 13b3af53b1aa5b3d36c1a14e18451106
+    sha256: f9d1344edb16cab7e840cf05fa8013f821311d03fa1d0431d5db96ff107deb6f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41895/100/GCF_015345945.1_Tmad_KSU_1.1/GCF_015345945.1_Tmad_KSU_1.1_assembly_report.txt
+    md5: 2cd42019ab627202aa52e2bdb1faba13
+    sha256: ecd572706e07fbd025c5eabd64c6e5a1e0af5875d48ebee5930f1ec7d8c478d9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41895/100/GCF_015345945.1_Tmad_KSU_1.1/GCF_015345945.1_Tmad_KSU_1.1_protein.faa.gz
+    md5: 16b95888a8bebed624232869731bf33a
+    sha256: 641d9ec566f0ace9e017e000b4072fae1f3a5af0929b1167edec4a74417801d0
+    retrieved: "2026-12-06"

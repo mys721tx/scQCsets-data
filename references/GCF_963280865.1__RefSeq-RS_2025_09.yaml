@@ -1,0 +1,30 @@
+organism: Gymnoscopelus braueri
+taxid: 948025
+assembly:
+  accession: GCF_963280865.1
+  name: fGymBra2.1
+  aliases: [GCA_963280865.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_027660340.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963280865.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/280/865/GCF_963280865.1_fGymBra2.1/GCF_963280865.1_fGymBra2.1_genomic.gff.gz
+    md5: 868312b22a7c2e23a2c0bb3d2e4c5633
+    sha256: 94fe726822eb4af6d22bd1e2de76668b36e554f96c3271d1844f80554a17a301
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/280/865/GCF_963280865.1_fGymBra2.1/GCF_963280865.1_fGymBra2.1_assembly_report.txt
+    md5: b15aff0f8ed2604457ee59d8956c2ac3
+    sha256: 4582fbe0d6a8f297ff09f58834da980c851a03609cab33441c18dbd682a8250f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/280/865/GCF_963280865.1_fGymBra2.1/GCF_963280865.1_fGymBra2.1_protein.faa.gz
+    md5: 7f49108b82cba7fa042357eb4038dabd
+    sha256: c61bf222c6e2b4cdb59fbd216c2bb2cb2789a94f1f2acfeb7c84b747a3002b73
+    retrieved: "2026-12-07"

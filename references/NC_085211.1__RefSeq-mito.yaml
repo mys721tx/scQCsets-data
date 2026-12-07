@@ -1,0 +1,21 @@
+organism: Culicoides brevitarsis
+taxid: 469753
+assembly:
+  accession: NC_085211.1
+  name: NC_085211.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_085211.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Culicoides brevitarsis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_085211.1&rettype=gff3&retmode=text
+    file: NC_085211.1.gff3
+    sha256: fb789d35995e8c1114071f93a3fa0b8a6b9811994079217d39ac44a8c11ff371
+    md5: 558e0e774efc0adcc3dc81f6b1a25a88
+    retrieved: "2026-12-07"

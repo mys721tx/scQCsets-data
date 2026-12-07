@@ -1,0 +1,30 @@
+organism: Antedon mediterranea
+taxid: 105859
+assembly:
+  accession: GCF_964355755.1
+  name: ecAntMedi1.1
+  aliases: [GCA_964355755.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ206131.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105859/GCF_964355755.1-RS_2025_03/GCF_964355755.1_ecAntMedi1.1_genomic.gff.gz
+    md5: ec1605aa2854f8489e06bcd1c1a84915
+    sha256: 14577172c241e481684edd8a80ccd04feeb351ec68470624d102b5ecf6c39b00
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105859/GCF_964355755.1-RS_2025_03/GCF_964355755.1_ecAntMedi1.1_assembly_report.txt
+    md5: 18324dab53d744952660df7d34c3d1d0
+    sha256: a944215e537123acc4ff7399c39ce3165a785ded9f34c563bdff3879b036044f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105859/GCF_964355755.1-RS_2025_03/GCF_964355755.1_ecAntMedi1.1_protein.faa.gz
+    md5: bdb2cf9c676b1e31156f60939d3c8f74
+    sha256: 143dec7772d0334dc137febc5f8a5f58a926ae5ab94a9a8e70d13850a061357a
+    retrieved: "2026-12-07"

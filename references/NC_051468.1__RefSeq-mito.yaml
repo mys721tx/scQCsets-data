@@ -1,0 +1,21 @@
+organism: Molothrus ater
+taxid: 84834
+assembly:
+  accession: NC_051468.1
+  name: NC_051468.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_051468.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Molothrus ater mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_051468.1&rettype=gff3&retmode=text
+    file: NC_051468.1.gff3
+    sha256: d8b7d2eac6d80ec351f349d56e096201134319ce45619c296f4788f352e791ef
+    md5: 56cd661ee50b1e97a8bfb97ad3b6c462
+    retrieved: "2026-12-07"

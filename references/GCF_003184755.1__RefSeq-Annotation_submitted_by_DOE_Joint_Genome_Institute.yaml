@@ -1,0 +1,31 @@
+organism: Aspergillus piperis CBS 112811
+taxid: 1448313
+assembly:
+  accession: GCF_003184755.1
+  name: Asppip1
+  aliases: [GCA_003184755.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/755/GCF_003184755.1_Asppip1/GCF_003184755.1_Asppip1_genomic.gff.gz
+    md5: 53c89de241eebde47bc71bfec8429813
+    sha256: ef2a4e63d5bf7709c2bdcf64e8389ea1da16b1640fc26cf24b590132e469e7c5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/755/GCF_003184755.1_Asppip1/GCF_003184755.1_Asppip1_assembly_report.txt
+    md5: 1f59b75ce17c96cb7872fa5d58b765cd
+    sha256: d94d06b11e54b4fd9954312a40cbefc8fe2bee8a745a92ec6780df6a969fc956
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/755/GCF_003184755.1_Asppip1/GCF_003184755.1_Asppip1_protein.faa.gz
+    md5: be1737be29c752ed240a502afe8bb2ae
+    sha256: 5c7f426a01c51ad6e1d7a04d73146520a18ae91ac5d4aa5110b5988c76d64990
+    retrieved: "2026-12-07"

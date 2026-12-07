@@ -1,0 +1,31 @@
+organism: Balaenoptera borealis
+taxid: 9768
+assembly:
+  accession: GCF_965194805.1
+  name: mBalBor1.hap1.1
+  aliases: [GCA_965194805.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965194805.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ239556.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/194/805/GCF_965194805.1_mBalBor1.hap1.1/GCF_965194805.1_mBalBor1.hap1.1_genomic.gff.gz
+    md5: b3042ccebae1a11c33cc630812b1e329
+    sha256: 1d6f322f9d9ddd4d016dd8e8915d8a97527f03463925a696c65b4de7ba658fd5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/194/805/GCF_965194805.1_mBalBor1.hap1.1/GCF_965194805.1_mBalBor1.hap1.1_assembly_report.txt
+    md5: 12e7725399a7ee94e952724f9d0ff306
+    sha256: bcb6cb737f983480099bc6003b0740a1dea3141b02d6177cba1c88f3945fd622
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/194/805/GCF_965194805.1_mBalBor1.hap1.1/GCF_965194805.1_mBalBor1.hap1.1_protein.faa.gz
+    md5: e64d9f781e832e428cf001309658fcc0
+    sha256: b753fe7693ba76243c881d9d4bd971f2103021db9f9810a9147132f83d90fe9d
+    retrieved: "2026-12-06"

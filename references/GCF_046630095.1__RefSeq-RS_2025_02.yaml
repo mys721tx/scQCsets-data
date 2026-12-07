@@ -1,0 +1,30 @@
+organism: Trachinotus anak
+taxid: 443729
+assembly:
+  accession: GCF_046630095.1
+  name: CSIRO_AGI_Tana_v1
+  aliases: [GCA_046630095.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/443729/GCF_046630095.1-RS_2025_02/GCF_046630095.1_CSIRO_AGI_Tana_v1_genomic.gff.gz
+    md5: 1712f1316047c33d9d71bde930776272
+    sha256: a4eb474728a165680c760ec6749b10705b729952cb35635789179be870957890
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/443729/GCF_046630095.1-RS_2025_02/GCF_046630095.1_CSIRO_AGI_Tana_v1_assembly_report.txt
+    md5: a8761cf86400a6b88c9b78462e4acbcd
+    sha256: 4210abdb147b9daae0bba9ea3c272f56bda1e413923c506acb0164034e1fa009
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/443729/GCF_046630095.1-RS_2025_02/GCF_046630095.1_CSIRO_AGI_Tana_v1_protein.faa.gz
+    md5: 8b86781345a235db5ae200b0316622cc
+    sha256: 99051c1e4464dc6f0b9003394f6f8f746491a5ba3bbb18cc52a59cdcc92c9f56
+    retrieved: "2026-12-07"

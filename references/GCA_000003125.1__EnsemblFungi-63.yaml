@@ -1,0 +1,30 @@
+organism: Talaromyces stipitatus ATCC 10500
+taxid: 441959
+assembly:
+  accession: GCA_000003125.1
+  name: JCVI-TSTA1-3.0
+  aliases: [GCF_000003125.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/talaromyces_stipitatus_atcc_10500_gca_000003125/Talaromyces_stipitatus_atcc_10500_gca_000003125.JCVI-TSTA1-3.0.63.gff3.gz
+    sum: 4945 1827
+    sha256: b7fb289ea4b21c4d3c5bbe294bd5fffc9f8461fb84b3c3b9a35e29c5df50fbe1
+    md5: 57cd913635e146fb798b58fbaa08db93
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/003/125/GCA_000003125.1_JCVI-TSTA1-3.0/GCA_000003125.1_JCVI-TSTA1-3.0_assembly_report.txt
+    md5: 5b73daa8b4a5fd59fc06597d21b5efb7
+    sha256: f2cb0ed9831e078aafe4facf59ef5a4492d38d3d2b1efebb6aa87cc9305339fa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/talaromyces_stipitatus_atcc_10500_gca_000003125/pep/Talaromyces_stipitatus_atcc_10500_gca_000003125.JCVI-TSTA1-3.0.pep.all.fa.gz
+    sum: 19076 4187
+    sha256: ce4294b8d04d6f9091a60d6d7afe5ada1508727bc70d475a1cd2d402ae47c546
+    md5: 4eeccbda7bbb61599a53b7509220b9b8
+    retrieved: "2026-12-06"

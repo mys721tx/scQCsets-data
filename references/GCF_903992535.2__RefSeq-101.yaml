@@ -1,0 +1,30 @@
+organism: Arvicola amphibius
+taxid: 1047088
+assembly:
+  accession: GCF_903992535.2
+  name: mArvAmp1.2
+  aliases: [GCA_903992535.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1047088/101/GCF_903992535.2_mArvAmp1.2/GCF_903992535.2_mArvAmp1.2_genomic.gff.gz
+    md5: 850387d4e57b560a542e9c63a4653fe9
+    sha256: 2a0529118dbb860f7df502112c95665edee9b6c1d11e0f6b11902f3ef9e648b6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1047088/101/GCF_903992535.2_mArvAmp1.2/GCF_903992535.2_mArvAmp1.2_assembly_report.txt
+    md5: 81334761b38ddf16513dab45acf5303e
+    sha256: 6417d1df7fa35b058e016658f5834632469b3dbbc4e5fcdd04bfc77ad6a81132
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1047088/101/GCF_903992535.2_mArvAmp1.2/GCF_903992535.2_mArvAmp1.2_protein.faa.gz
+    md5: 687f72e39745b9e1bfac4a05c9c2419f
+    sha256: d6bdc799ac4ea0e41f52f634fb937db5d0ebf750e7f3972bd4f347efb50e6a77
+    retrieved: "2026-12-07"

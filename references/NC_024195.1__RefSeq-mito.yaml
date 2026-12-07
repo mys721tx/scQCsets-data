@@ -1,0 +1,21 @@
+organism: Synchiropus splendidus
+taxid: 270530
+assembly:
+  accession: NC_024195.1
+  name: NC_024195.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024195.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Synchiropus splendidus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024195.1&rettype=gff3&retmode=text
+    file: NC_024195.1.gff3
+    sha256: 03fff2158ab0bae59612045cec37964d8440ba6cf8860375106da141c58be37b
+    md5: fcbc0446dba56f58409bd0a3dc61e54d
+    retrieved: "2026-12-07"

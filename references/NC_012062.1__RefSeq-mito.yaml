@@ -1,0 +1,21 @@
+organism: Grampus griseus
+taxid: 83653
+assembly:
+  accession: NC_012062.1
+  name: NC_012062.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012062.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Grampus griseus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012062.1&rettype=gff3&retmode=text
+    file: NC_012062.1.gff3
+    sha256: 1f4b8f3178e7ef962b62d5411e4ddff949d7ade62f030be0099a3296ac8fc935
+    md5: 33fe9d26db4ee308346b481520da1f15
+    retrieved: "2026-12-07"

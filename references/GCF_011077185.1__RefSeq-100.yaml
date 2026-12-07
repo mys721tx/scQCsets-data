@@ -1,0 +1,30 @@
+organism: Oxyura jamaicensis
+taxid: 8884
+assembly:
+  accession: GCF_011077185.1
+  name: BPBGC_Ojam_1.0
+  aliases: [GCA_011077185.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM021834.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8884/100/GCF_011077185.1_BPBGC_Ojam_1.0/GCF_011077185.1_BPBGC_Ojam_1.0_genomic.gff.gz
+    md5: 8fda9215fe3d2aec1ebb2b0abbcec113
+    sha256: 2a52638ad8f6e376b0a783432f9bd415f7a17115b1e4301d7eac06a0a899c6e8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8884/100/GCF_011077185.1_BPBGC_Ojam_1.0/GCF_011077185.1_BPBGC_Ojam_1.0_assembly_report.txt
+    md5: f5461d648e095f7196e7aff80934b322
+    sha256: 645ee042df49cd71fba02915b0d4698c633fcce007c797a002d099df1bc93302
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8884/100/GCF_011077185.1_BPBGC_Ojam_1.0/GCF_011077185.1_BPBGC_Ojam_1.0_protein.faa.gz
+    md5: d870693fdf2b138fa6647e393ae4f7d7
+    sha256: ed87982faa457db15d6db878962580df872714616e8cbb0c3cb227c3cf8b94f4
+    retrieved: "2026-12-06"

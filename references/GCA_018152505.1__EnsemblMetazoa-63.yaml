@@ -1,0 +1,30 @@
+organism: Drosophila elegans
+taxid: 30023
+assembly:
+  accession: GCA_018152505.1
+  name: ASM1815250v1
+  aliases: [GCF_018152505.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_elegans_gca018152505v1rs/Drosophila_elegans_gca018152505v1rs.ASM1815250v1.63.gff3.gz
+    sum: 52217 4441
+    sha256: 3ded61a71473b49c7f09a681a4461c307032f630de08948db0329ff1d3b92743
+    md5: 44f6c61d6daa67497e9099cf438ed8de
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/152/505/GCA_018152505.1_ASM1815250v1/GCA_018152505.1_ASM1815250v1_assembly_report.txt
+    md5: b3ac9bad284e2488c473aee6d498d0af
+    sha256: 9fef6b23e1dc83596de99366db9973d32aea0454ac82da191fe668a8c8061788
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_elegans_gca018152505v1rs/pep/Drosophila_elegans_gca018152505v1rs.ASM1815250v1.pep.all.fa.gz
+    sum: 21174 6176
+    sha256: b552bee5eed01e4f213e42544882cfb96f89251b1a2f107b3f18878b482af796
+    md5: cc1e5042569b496db1215e9deb2c1f39
+    retrieved: "2026-12-06"

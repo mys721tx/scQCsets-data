@@ -1,0 +1,30 @@
+organism: Colletotrichum orchidophilum
+taxid: 1209926
+assembly:
+  accession: GCA_001831195.1
+  name: CORC01
+  aliases: [GCF_001831195.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/colletotrichum_orchidophilum_gca_001831195/Colletotrichum_orchidophilum_gca_001831195.CORC01.63.gff3.gz
+    sum: 1180 1566
+    sha256: 51e02c26ee9c0606aba23891bb1c0ac8eee3607544a29645d939772ec94dac39
+    md5: 75f3d22d5923c87334ce37df865b8903
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/831/195/GCA_001831195.1_CORC01/GCA_001831195.1_CORC01_assembly_report.txt
+    md5: cea1c9fecf504cae06b0d5cf1d872af0
+    sha256: 0d2062a884d374cfcd1d49f81a385560c8e8d64b86d3345233e3986042e48ac2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/colletotrichum_orchidophilum_gca_001831195/pep/Colletotrichum_orchidophilum_gca_001831195.CORC01.pep.all.fa.gz
+    sum: 31811 4348
+    sha256: 9847f5f341e67746a6204d22cc12f08d6b4fb1e22275fb64c078644e2f715f88
+    md5: c6810ce82537a95758362a579d18fcf6
+    retrieved: "2026-12-07"

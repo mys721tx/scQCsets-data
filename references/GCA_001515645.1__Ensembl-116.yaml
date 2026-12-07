@@ -1,0 +1,32 @@
+organism: Sinocyclocheilus grahami
+taxid: 75366
+assembly:
+  accession: GCA_001515645.1
+  name: SAMN03320097.WGS_v1.1
+  aliases: [GCF_001515645.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/sinocyclocheilus_grahami/Sinocyclocheilus_grahami.SAMN03320097.WGS_v1.1.116.gff3.gz
+    sum: 25895 30398
+    sha256: 71f3f50e6d82f6ade7f00fd6f12b9ca9506d6bba8ba3f748a5e049786b48f174
+    md5: fcde0bbb76807db1f8fe87a24a5c8c97
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/515/645/GCA_001515645.1_SAMN03320097.WGS_v1.1/GCA_001515645.1_SAMN03320097.WGS_v1.1_assembly_report.txt
+    md5: 853b7998552cbbd9c4a35d440e41dcd0
+    sha256: 4c91985805dc1ace94a52758bf2d5c77fa81398baf72ab6db2956e7a7ade7dd9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/sinocyclocheilus_grahami/pep/Sinocyclocheilus_grahami.SAMN03320097.WGS_v1.1.pep.all.fa.gz
+    sum: 32539 19414
+    sha256: 570b86de80a9bccb89cc32b0c36a34b318261e418accef47e5c542b374630a50
+    md5: 27c2470eb000ec35472a925d6841071e
+    retrieved: "2026-12-07"

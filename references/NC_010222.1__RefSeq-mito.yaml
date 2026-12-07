@@ -1,0 +1,21 @@
+organism: Zymoseptoria tritici
+taxid: 1047171
+assembly:
+  accession: NC_010222.1
+  name: NC_010222.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010222.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mycosphaerella graminicola mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010222.1&rettype=gff3&retmode=text
+    file: NC_010222.1.gff3
+    sha256: 868b87dea1e19d2108d2ac9e96da332f7e948adfdf393d2974b29f47cb6cf5e2
+    md5: db330d5bd6cb061391c1a6822ca16016
+    retrieved: "2026-12-07"

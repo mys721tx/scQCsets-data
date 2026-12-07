@@ -1,0 +1,21 @@
+organism: Aptenodytes forsteri
+taxid: 9233
+assembly:
+  accession: NC_027938.1
+  name: NC_027938.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027938.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aptenodytes forsteri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027938.1&rettype=gff3&retmode=text
+    file: NC_027938.1.gff3
+    sha256: f6e6552566bbf61054d73928a4d70a888717858fbb2f73f4eb583c53786d0e17
+    md5: e1c0c0e76e3428a466e38375a8eaab7e
+    retrieved: "2026-12-06"

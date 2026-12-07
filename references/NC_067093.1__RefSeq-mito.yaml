@@ -1,0 +1,21 @@
+organism: Dermacentor albipictus
+taxid: 60249
+assembly:
+  accession: NC_067093.1
+  name: NC_067093.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_067093.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dermacentor albipictus isolate DAL-OR181-1 haplogroup 1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_067093.1&rettype=gff3&retmode=text
+    file: NC_067093.1.gff3
+    sha256: 65f70dd338b74eb89a6850c113eb5c7b5472ea972c2933875df1c192e917f6d1
+    md5: b12e460f38d7e0f8ae4a6a44abe8341b
+    retrieved: "2026-12-07"

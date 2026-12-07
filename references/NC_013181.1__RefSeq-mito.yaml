@@ -1,0 +1,21 @@
+organism: Enoplosus armatus
+taxid: 215367
+assembly:
+  accession: NC_013181.1
+  name: NC_013181.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013181.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Enoplosus armatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013181.1&rettype=gff3&retmode=text
+    file: NC_013181.1.gff3
+    sha256: 34285db9a31c208f60406a838f1e5dd698aae2f39173bd0066da7470cb51c896
+    md5: b34bfbbe892484cdb3318acb44858e8d
+    retrieved: "2026-12-07"

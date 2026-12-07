@@ -1,0 +1,21 @@
+organism: Chaetura pelagica
+taxid: 8897
+assembly:
+  accession: NC_028545.1
+  name: NC_028545.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028545.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chaetura pelagica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028545.1&rettype=gff3&retmode=text
+    file: NC_028545.1.gff3
+    sha256: 2a48f6a83aecf4638011e35a5be52591cc82512e369ad04ffa312da2c1a34c32
+    md5: 0990ab4d0290995b9bffe12bfc573948
+    retrieved: "2026-12-06"

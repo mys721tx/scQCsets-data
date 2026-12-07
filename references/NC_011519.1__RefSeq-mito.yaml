@@ -1,0 +1,21 @@
+organism: Macaca thibetana
+taxid: 54602
+assembly:
+  accession: NC_011519.1
+  name: NC_011519.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011519.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macaca thibetana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011519.1&rettype=gff3&retmode=text
+    file: NC_011519.1.gff3
+    sha256: 81dc9d5da412e0fcaba0a90f6add0958fd8a8f4c08dabf8374df2711df2c6949
+    md5: 0d497730bd165efa14f9b562f831ea1b
+    retrieved: "2026-12-07"

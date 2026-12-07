@@ -1,0 +1,30 @@
+organism: Populus nigra
+taxid: 3691
+assembly:
+  accession: GCF_951802175.1
+  name: ddPopNigr1.1
+  aliases: [GCA_951802175.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX637691.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3691/GCF_951802175.1-RS_2024_01/GCF_951802175.1_ddPopNigr1.1_genomic.gff.gz
+    md5: ce3a53e4b117a8c9646bf68e1b8f1d3a
+    sha256: cd52acfa98f9dc29b72a2c74c17576679db357f971b45ffed325cb7a711d1650
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3691/GCF_951802175.1-RS_2024_01/GCF_951802175.1_ddPopNigr1.1_assembly_report.txt
+    md5: 74558622e96cc4510d053deac3696003
+    sha256: 08889448e2b8b4b2075e96ed11ee7fbe3a4718535694d64c36fe1e50a808d9a6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3691/GCF_951802175.1-RS_2024_01/GCF_951802175.1_ddPopNigr1.1_protein.faa.gz
+    md5: 082f02bebb9c07fa819a163cc7a1ad21
+    sha256: ac4c17dd7ab1d3f398244e7d0f4c23b14088a2f5bda8f59f820ea5a92a83c307
+    retrieved: "2026-12-06"

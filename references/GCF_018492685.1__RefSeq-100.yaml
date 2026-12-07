@@ -1,0 +1,28 @@
+organism: Alosa sapidissima
+taxid: 34773
+assembly:
+  accession: GCF_018492685.1
+  name: fAloSap1.pri
+  aliases: [GCA_018492685.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_014690.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34773/100/GCF_018492685.1_fAloSap1.pri/GCF_018492685.1_fAloSap1.pri_genomic.gff.gz
+    md5: 73e312e0885d2ce8c99d58802bdce59f
+    sha256: ec27d4375caa0fa5949df1828c046fcdf5b3cfeb34db95650df4a952ab0e5c7f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34773/100/GCF_018492685.1_fAloSap1.pri/GCF_018492685.1_fAloSap1.pri_assembly_report.txt
+    md5: 517765fb44d6f3a285c11fb9c7ba3638
+    sha256: fef0b151c38c659791778939eaddf684fb3c978b820858a34b5127787d03b949
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34773/100/GCF_018492685.1_fAloSap1.pri/GCF_018492685.1_fAloSap1.pri_protein.faa.gz
+    md5: 23c8a38e29027449253ba64bc6391b8f
+    sha256: 147d5ae7064a61405d491fcde7faa6227d002d4326b4618523eb0f83c7b8b339
+    retrieved: "2026-12-06"

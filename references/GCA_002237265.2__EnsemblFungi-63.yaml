@@ -1,0 +1,30 @@
+organism: Aspergillus thermomutatus
+taxid: 41047
+assembly:
+  accession: GCA_002237265.2
+  name: ASM223726v2
+  aliases: [GCF_002237265.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/aspergillus_thermomutatus_gca_002237265/Aspergillus_thermomutatus_gca_002237265.ASM223726v2.63.gff3.gz
+    sum: 26866 1129
+    sha256: d804458c8f0211239661deac963e951d398ce592c66ffa7961a99068c5f236af
+    md5: 41548f1073d1ea3aacdd2f94af07437f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/237/265/GCA_002237265.2_ASM223726v2/GCA_002237265.2_ASM223726v2_assembly_report.txt
+    md5: 43bcc41fbc0938fef4058addc663972d
+    sha256: 02720bf7d6a61e8b3d91fc3a4756cdc659e3fd30df96cd0f2628c418d4a80283
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/aspergillus_thermomutatus_gca_002237265/pep/Aspergillus_thermomutatus_gca_002237265.ASM223726v2.pep.all.fa.gz
+    sum: 51653 3337
+    sha256: db32d28bc1d10860c6cf469ed47b7e6fe04ad3a097427459c00d5686d3fbc8b7
+    md5: a8d8653c2baaa7d992f12eecb90ee479
+    retrieved: "2026-12-06"

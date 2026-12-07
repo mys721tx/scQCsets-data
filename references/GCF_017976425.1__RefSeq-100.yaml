@@ -1,0 +1,30 @@
+organism: Toxotes jaculatrix
+taxid: 941984
+assembly:
+  accession: GCF_017976425.1
+  name: fToxJac2.pri
+  aliases: [GCA_017976425.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/941984/100/GCF_017976425.1_fToxJac2.pri/GCF_017976425.1_fToxJac2.pri_genomic.gff.gz
+    md5: 3f162409742ed6b771aade6cf5f70315
+    sha256: c3524be08849e012e3f42087028a253ae72252717aac2ab9b76a1534b5c3a869
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/941984/100/GCF_017976425.1_fToxJac2.pri/GCF_017976425.1_fToxJac2.pri_assembly_report.txt
+    md5: 3156aff12f4b3d2fb12fb597c7eaa2db
+    sha256: 86ca962dc96fa1cbd603d527051a40ba766c5954a3a74017d3e2e20c3833fdc9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/941984/100/GCF_017976425.1_fToxJac2.pri/GCF_017976425.1_fToxJac2.pri_protein.faa.gz
+    md5: a400d074166366ba140a57fcd699aa21
+    sha256: 64fdbb2bddbe5cb4d343a3394aa6db39768c9c702bf69eca51aba8590cec7ee7
+    retrieved: "2026-12-07"

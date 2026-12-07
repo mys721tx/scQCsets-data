@@ -1,0 +1,30 @@
+organism: Mustelus asterias
+taxid: 112232
+assembly:
+  accession: GCF_964213995.1
+  name: sMusAst1.hap1.1
+  aliases: [GCA_964213995.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ172924.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112232/GCF_964213995.1-RS_2025_12/GCF_964213995.1_sMusAst1.hap1.1_genomic.gff.gz
+    md5: ffc5216dba8f2925da852013ba344054
+    sha256: 7f0f163d4984276fc7f9cb528f93522b5798816a36cec7039bb4c70afa429ba3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112232/GCF_964213995.1-RS_2025_12/GCF_964213995.1_sMusAst1.hap1.1_assembly_report.txt
+    md5: 215f0205c51fee69bfe68cf951aa4c1e
+    sha256: b2e8d341af018a143d11cd10e319a4ef15a24edeeec2eeffa0ff074febc4631f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112232/GCF_964213995.1-RS_2025_12/GCF_964213995.1_sMusAst1.hap1.1_protein.faa.gz
+    md5: b43c0ee62137f76310b5400ea8929f97
+    sha256: 401e532d21e48c3e1feeb435a97510629fd64a7f564a4c8adf093e3ccb0b525d
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Haliotis rubra
+taxid: 36100
+assembly:
+  accession: GCF_003918875.1
+  name: ASM391887v1
+  aliases: [GCA_003918875.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_005940.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36100/100/GCF_003918875.1_ASM391887v1/GCF_003918875.1_ASM391887v1_genomic.gff.gz
+    md5: bab5ef5ba11e35e05e8bba6243b54e83
+    sha256: 73914084aafca1a40f845b26ddfcef19026cb00d5c538fcafbc3988ec0a10daa
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36100/100/GCF_003918875.1_ASM391887v1/GCF_003918875.1_ASM391887v1_assembly_report.txt
+    md5: a868131629bfd5d84fc46608fb8b7fc5
+    sha256: c6d36bf59ee240af07c0777230a4c57927c412cfb73ec1b979ade879817e99ad
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36100/100/GCF_003918875.1_ASM391887v1/GCF_003918875.1_ASM391887v1_protein.faa.gz
+    md5: 2b2b81273e1c0f495ab5f9c6dc3b0662
+    sha256: fd1e35642ee149f90a8e45190436e6fa367b9278a5c556a00b16fe4d94cf19c1
+    retrieved: "2026-12-06"

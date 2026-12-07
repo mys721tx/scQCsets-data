@@ -1,0 +1,30 @@
+organism: Pezoporus wallicus
+taxid: 35540
+assembly:
+  accession: GCF_028554395.1
+  name: APGP_CSIRO_Pwel_v1
+  aliases: [GCA_028554395.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35540/GCF_028554395.1-RS_2023_06/GCF_028554395.1_APGP_CSIRO_Pwel_v1_genomic.gff.gz
+    md5: daa8612e6d1f948654ac08773fd9bba5
+    sha256: 36f9ebb44a0a4a733398ada264810539587ccef84c352e2fcc9afe044395f2c1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35540/GCF_028554395.1-RS_2023_06/GCF_028554395.1_APGP_CSIRO_Pwel_v1_assembly_report.txt
+    md5: ae37d44c018a8efa3dbb00e3b7ec803e
+    sha256: ce5d0a6cf44efd47740cc174e19971611d3db313806b49da70d19395c3d0094d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35540/GCF_028554395.1-RS_2023_06/GCF_028554395.1_APGP_CSIRO_Pwel_v1_protein.faa.gz
+    md5: 2ee51cdd25c4d147d5006ff714452b00
+    sha256: edb68205b00b5f65cd9331623c1b5789bc9c4e560da490be817e3d40bbec192f
+    retrieved: "2026-12-06"

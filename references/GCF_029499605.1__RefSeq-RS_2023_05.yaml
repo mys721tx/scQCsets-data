@@ -1,0 +1,30 @@
+organism: Hyla sarda
+taxid: 327740
+assembly:
+  accession: GCF_029499605.1
+  name: aHylSar1.hap1
+  aliases: [GCA_029499605.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM056048.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/327740/GCF_029499605.1-RS_2023_05/GCF_029499605.1_aHylSar1.hap1_genomic.gff.gz
+    md5: 2fa12f05414745ae57672edf30907603
+    sha256: 3845f5360e0aec04f3690efd2ad6ca192cf71fde0ba40deea7738544db3f765c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/327740/GCF_029499605.1-RS_2023_05/GCF_029499605.1_aHylSar1.hap1_assembly_report.txt
+    md5: 5d62e3c32ecd207f496ac7fec3b88616
+    sha256: cbb6e8d01cb13df10bd737df3e89cc30e92cb00ab73344a7b1120f5cff684ef7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/327740/GCF_029499605.1-RS_2023_05/GCF_029499605.1_aHylSar1.hap1_protein.faa.gz
+    md5: 38ae3eaed8384498043dc7d12eeb706a
+    sha256: 727668b4dfc6e0bd15d7f7e4fa2e688bd83ed7f7b89b5c4c07dd90600abcf619
+    retrieved: "2026-12-07"

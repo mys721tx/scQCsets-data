@@ -1,0 +1,21 @@
+organism: Aythya ferina
+taxid: 219593
+assembly:
+  accession: NC_024602.1
+  name: NC_024602.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024602.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aythya ferina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024602.1&rettype=gff3&retmode=text
+    file: NC_024602.1.gff3
+    sha256: fb4da89d6ce5d710d335ac1c3a8271b0ffad785d474c8c39feeaee3b8f0aff1e
+    md5: e5bab64b2eec273a2ecea8358bfd1d1f
+    retrieved: "2026-12-07"

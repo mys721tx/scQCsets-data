@@ -1,0 +1,30 @@
+organism: Acropora palmata
+taxid: 6131
+assembly:
+  accession: GCF_964030605.1
+  name: jaAcrPala1.3
+  aliases: [GCA_964030605.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ034935.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6131/GCF_964030605.1-RS_2025_06/GCF_964030605.1_jaAcrPala1.3_genomic.gff.gz
+    md5: e68709d5d7f248477b634ea7b7d7eb03
+    sha256: fcc0ab7899484ed4a9eeb881a63e593cf61c844a113bd2ed69f06454296f0634
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6131/GCF_964030605.1-RS_2025_06/GCF_964030605.1_jaAcrPala1.3_assembly_report.txt
+    md5: 7f1a9b2dc6541f26d1d68960105bbf48
+    sha256: b9cd74ede7f247c801328b9953b7bac8bde1cdc1ce0e9366fb5304e4559b4da8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6131/GCF_964030605.1-RS_2025_06/GCF_964030605.1_jaAcrPala1.3_protein.faa.gz
+    md5: a6af9515c8dbe17f274519c3152ef25e
+    sha256: 51fb970257f47982637a94fc5633f12156d98ebc7abe3434dd3fd1639ca078f2
+    retrieved: "2026-12-06"

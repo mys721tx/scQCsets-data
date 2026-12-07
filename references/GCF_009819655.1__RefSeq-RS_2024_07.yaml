@@ -1,0 +1,28 @@
+organism: Sylvia atricapilla
+taxid: 48155
+assembly:
+  accession: GCF_009819655.1
+  name: bSylAtr1.pri
+  aliases: [GCA_009819655.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: NC_010228.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48155/GCF_009819655.1-RS_2024_07/GCF_009819655.1_bSylAtr1.pri_genomic.gff.gz
+    md5: 91a3a1f1accddb0c7383f89f8b07ac16
+    sha256: 165f8d429759625db8dce6fa583d701126b802ff7e8acf7876996df0835243b5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48155/GCF_009819655.1-RS_2024_07/GCF_009819655.1_bSylAtr1.pri_assembly_report.txt
+    md5: 6e049c9818c8a1e9fb076f524fe31b71
+    sha256: 722aeca15296d644ed263240225d1f71d555cf876fa0b5e992dd8c9c9e8b8da2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48155/GCF_009819655.1-RS_2024_07/GCF_009819655.1_bSylAtr1.pri_protein.faa.gz
+    md5: 38bf806ff1e9a82271b74d9001277552
+    sha256: b7d5f5755980e11cc10c801f0cbe6646f0577a03263ca933354d562b406dc336
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Solea solea
+taxid: 90069
+assembly:
+  accession: GCF_958295425.1
+  name: fSolSol10.1
+  aliases: [GCA_958295425.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY282555.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90069/GCF_958295425.1-RS_2023_08/GCF_958295425.1_fSolSol10.1_genomic.gff.gz
+    md5: 876df9a80ee8b1b80f9d19b1d7db130c
+    sha256: 8e567f5f660fbcee37f69e4518948732f781f10dcc239ad2a3ac6ecb4224fb19
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90069/GCF_958295425.1-RS_2023_08/GCF_958295425.1_fSolSol10.1_assembly_report.txt
+    md5: cf068dd78cb8f4bb3da6db58500c76e5
+    sha256: d9e4360861c599786656b5210a5db6feb881454fda003cf604851ae6a339283d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90069/GCF_958295425.1-RS_2023_08/GCF_958295425.1_fSolSol10.1_protein.faa.gz
+    md5: 53d5e847f9383461290c1690bdbf1a78
+    sha256: 751ba63e8b496d30539dbf9222686566af282976b395e8235010619ec454da93
+    retrieved: "2026-12-07"

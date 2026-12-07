@@ -1,0 +1,21 @@
+organism: Suricata suricatta
+taxid: 37032
+assembly:
+  accession: NC_045900.1
+  name: NC_045900.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_045900.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Suricata suricatta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045900.1&rettype=gff3&retmode=text
+    file: NC_045900.1.gff3
+    sha256: b574a433632e5d818c475b67e792224353387e5ebbd121ff89614e21d5ce5e70
+    md5: 206cdcbeda5993d7279870b7986b083c
+    retrieved: "2026-12-06"

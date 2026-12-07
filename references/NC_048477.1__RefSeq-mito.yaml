@@ -1,0 +1,21 @@
+organism: Trichoderma atroviride
+taxid: 63577
+assembly:
+  accession: NC_048477.1
+  name: NC_048477.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_048477.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trichoderma atroviride strain ATCC 26799 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_048477.1&rettype=gff3&retmode=text
+    file: NC_048477.1.gff3
+    sha256: 009adf2985447c511c3b484f5a8a058289e37f92b622597e0d4240d542f3a5c2
+    md5: 0d6d90598fe61d6d0990193bd2a71c2e
+    retrieved: "2026-12-07"

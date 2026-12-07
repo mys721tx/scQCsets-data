@@ -1,0 +1,28 @@
+organism: Aphis gossypii
+taxid: 80765
+assembly:
+  accession: GCF_020184175.1
+  name: ASM2018417v2
+  aliases: [GCA_020184175.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_024581.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80765/101/GCF_020184175.1_ASM2018417v2/GCF_020184175.1_ASM2018417v2_genomic.gff.gz
+    md5: 4057f3e9b75e1ee0249bed27413b3ef8
+    sha256: 2f2b4c7b537d79245f047aa3187031da7c9f3ae31c2b0333a49d81840bd63edd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80765/101/GCF_020184175.1_ASM2018417v2/GCF_020184175.1_ASM2018417v2_assembly_report.txt
+    md5: be5bcf5b4fd0a3d3cd19342072cc40f8
+    sha256: c83140c1c3483494ce9570fd3e09ac85904b1115af1edfe9eaeb284912912601
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80765/101/GCF_020184175.1_ASM2018417v2/GCF_020184175.1_ASM2018417v2_protein.faa.gz
+    md5: ad98cb2e26d94af69e28f99e5cf0d72c
+    sha256: 9aa755443ca5638f6d66d2978b98f32470bdfeace617a9f785cc98b2cc60d7e9
+    retrieved: "2026-12-07"

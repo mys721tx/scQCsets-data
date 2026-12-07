@@ -1,0 +1,30 @@
+organism: Hippocampus guttulatus
+taxid: 109282
+assembly:
+  accession: GCF_054856545.1
+  name: RoL_Hgut_1.0
+  aliases: [GCA_054856545.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109282/GCF_054856545.1-RS_2026_07/GCF_054856545.1_RoL_Hgut_1.0_genomic.gff.gz
+    md5: 2e21ab318092aedabaa15ae8c402a3ea
+    sha256: eb1e8c683e4c3e02821e06d8b2ba21a0c0315c038d24600248358ef36cd5656a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109282/GCF_054856545.1-RS_2026_07/GCF_054856545.1_RoL_Hgut_1.0_assembly_report.txt
+    md5: 346cb3b98e11244d9a398b49555a6f01
+    sha256: dd1c580f94a33b634289e99759813eca347dcaf221ff3748ad518e61a8cff1e4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109282/GCF_054856545.1-RS_2026_07/GCF_054856545.1_RoL_Hgut_1.0_protein.faa.gz
+    md5: 800a08c403228746316fec5b35dfe6c2
+    sha256: 0bc42f786d5094195b731bec040ebdc4e6fc3d12d86d814d594462429839aad4
+    retrieved: "2026-12-07"

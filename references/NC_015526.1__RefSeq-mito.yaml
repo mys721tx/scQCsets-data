@@ -1,0 +1,21 @@
+organism: Phasianus colchicus
+taxid: 9054
+assembly:
+  accession: NC_015526.1
+  name: NC_015526.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015526.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phasianus colchicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015526.1&rettype=gff3&retmode=text
+    file: NC_015526.1.gff3
+    sha256: 1251b12d14bc2f791fba938d6b0e87c845a7543798064dcb590ad11e0f2cc685
+    md5: 1ac11c68a5c0caff9e98e9ba15c16d4b
+    retrieved: "2026-12-06"

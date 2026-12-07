@@ -1,0 +1,21 @@
+organism: Engraulis encrasicolus
+taxid: 184585
+assembly:
+  accession: NC_009581.1
+  name: NC_009581.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009581.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Engraulis encrasicolus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009581.1&rettype=gff3&retmode=text
+    file: NC_009581.1.gff3
+    sha256: 111f0e19a396572249cc98e6d74ada11dfe91c26b1e58facedf58227546c7e31
+    md5: 7b34161ca357cd4bff09a0f48fde384d
+    retrieved: "2026-12-07"

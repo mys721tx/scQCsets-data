@@ -1,0 +1,31 @@
+organism: Nelumbo lutea
+taxid: 4431
+assembly:
+  accession: GCF_056320005.1
+  name: American lotus-T2T
+  aliases: [GCA_056320005.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+plastid: NC_015605.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4431/GCF_056320005.1-RS_2026_09/GCF_056320005.1_American_lotus-T2T_genomic.gff.gz
+    md5: 4aa44e66b44c917cfd5a51f0b4da10f3
+    sha256: b43db93e25590617f03e7b1274489176e1c202a934408495ee3efcc3f6957c7e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4431/GCF_056320005.1-RS_2026_09/GCF_056320005.1_American_lotus-T2T_assembly_report.txt
+    md5: 13cdb9c5d07d15bd9d0cfc397be1825f
+    sha256: 79d86039b439fcc9de7e1a4a8b6b8615ed6236a540baa503199638187656268a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4431/GCF_056320005.1-RS_2026_09/GCF_056320005.1_American_lotus-T2T_protein.faa.gz
+    md5: 9cee203dd5fd948b091e4608a22bd484
+    sha256: 570e97a8253a1cc437f7d93c4046a0be0e7ef7cff5b68d6cb621bc45b9773f18
+    retrieved: "2026-12-06"

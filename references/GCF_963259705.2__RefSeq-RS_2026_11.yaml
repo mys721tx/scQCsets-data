@@ -1,0 +1,30 @@
+organism: Myotis daubentonii
+taxid: 98922
+assembly:
+  accession: GCF_963259705.2
+  name: mMyoDau2.hap1.2
+  aliases: [GCA_963259705.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY725382.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/98922/GCF_963259705.2-RS_2026_11/GCF_963259705.2_mMyoDau2.hap1.2_genomic.gff.gz
+    md5: d8d46829ce04edd26948e3d529660e34
+    sha256: f3c098978c198837d1100ba03684a077230472a516e92c06a1d76f1e230353ac
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/98922/GCF_963259705.2-RS_2026_11/GCF_963259705.2_mMyoDau2.hap1.2_assembly_report.txt
+    md5: 9f790c661b9041ca3e6b4bc474f04f27
+    sha256: 124fd5c9510e45b330206560c07b6223554c02ebbd517a1c9704b20c2aea4b00
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/98922/GCF_963259705.2-RS_2026_11/GCF_963259705.2_mMyoDau2.hap1.2_protein.faa.gz
+    md5: df91416f3d8ed0c950db021c3c16a0e9
+    sha256: 287912ba5d33529510947f72cf0b926d7856b1fa2b5c933a651c691dbafcbe34
+    retrieved: "2026-12-07"

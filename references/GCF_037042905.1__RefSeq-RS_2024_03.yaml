@@ -1,0 +1,30 @@
+organism: Lytechinus pictus
+taxid: 7653
+assembly:
+  accession: GCF_037042905.1
+  name: Lp3.0
+  aliases: [GCA_037042905.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM073245.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7653/GCF_037042905.1-RS_2024_03/GCF_037042905.1_Lp3.0_genomic.gff.gz
+    md5: b43d365b13460f6f59fecd3f41010f2b
+    sha256: e7a384aee0edea3e05356c9511c3549389ee208f2baecc70d38dec7e3a5ce2bb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7653/GCF_037042905.1-RS_2024_03/GCF_037042905.1_Lp3.0_assembly_report.txt
+    md5: e3de75825fc5f561412907ab134c26bb
+    sha256: db801531209cbe453195de29d95bd5f8f8f9ff27d06f34112b87aeed8cd84edc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7653/GCF_037042905.1-RS_2024_03/GCF_037042905.1_Lp3.0_protein.faa.gz
+    md5: 0df3330471f186fb1866766ed8e0cfd0
+    sha256: 15efa024715fe468f13c3f5da9229a05290917a8229d879ea190796e07228222
+    retrieved: "2026-12-06"

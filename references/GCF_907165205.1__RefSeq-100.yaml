@@ -1,0 +1,30 @@
+organism: Coccinella septempunctata
+taxid: 41139
+assembly:
+  accession: GCF_907165205.1
+  name: icCocSept1.1
+  aliases: [GCA_907165205.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OU015583.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41139/100/GCF_907165205.1_icCocSept1.1/GCF_907165205.1_icCocSept1.1_genomic.gff.gz
+    md5: 4798202596720d033341271efe14772e
+    sha256: c9094fe1016758d8932d92a600d2a9b4c66d54b8bd9ea379f23f3e5e7647933a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41139/100/GCF_907165205.1_icCocSept1.1/GCF_907165205.1_icCocSept1.1_assembly_report.txt
+    md5: 778c960be454da696bfd8d33a9a4a3d4
+    sha256: e3096b059738e8c448d598c77a0371af17e015ef1e94f642ba2120ae2b7afd32
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41139/100/GCF_907165205.1_icCocSept1.1/GCF_907165205.1_icCocSept1.1_protein.faa.gz
+    md5: cd6ab94f33d81faa5600e69321564897
+    sha256: 4a25b90ce2fac7ba95f7e7d72175aff46ef452f3f86f9aa3d69dae353df9f404
+    retrieved: "2026-12-06"

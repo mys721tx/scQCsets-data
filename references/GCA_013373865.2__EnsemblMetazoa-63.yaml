@@ -1,0 +1,30 @@
+organism: Monomorium pharaonis
+taxid: 307658
+assembly:
+  accession: GCA_013373865.2
+  name: ASM1337386v2
+  aliases: [GCF_013373865.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/monomorium_pharaonis_gca013373865v2/Monomorium_pharaonis_gca013373865v2.ASM1337386v2.63.gff3.gz
+    sum: 14742 6638
+    sha256: 4cff9e8ecd9f484fa1e5944ebe05a98be33ed727986042414162cf48a90b6861
+    md5: f113cfd55af0b4fdaf23a080751b7fd1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/373/865/GCA_013373865.2_ASM1337386v2/GCA_013373865.2_ASM1337386v2_assembly_report.txt
+    md5: 59ff39826e0d8b1017f1145f256d9ab5
+    sha256: 809b1f7ca0a096150107130e8d60958e22385709f5c7a7387742467190d3fe2b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/monomorium_pharaonis_gca013373865v2/pep/Monomorium_pharaonis_gca013373865v2.ASM1337386v2.pep.all.fa.gz
+    sum: 18570 6424
+    sha256: 2bf4fc67b1e419dca393107786a2d14a6d874351967ff638e18f29fa648b6a26
+    md5: 18f84be902e35063faedb6b9e978d96d
+    retrieved: "2026-12-07"

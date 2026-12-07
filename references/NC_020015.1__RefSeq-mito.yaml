@@ -1,0 +1,21 @@
+organism: Microchloropsis gaditana
+taxid: 72520
+assembly:
+  accession: NC_020015.1
+  name: NC_020015.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020015.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nannochloropsis gaditana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020015.1&rettype=gff3&retmode=text
+    file: NC_020015.1.gff3
+    sha256: fa12a23ca81d43701bb290af73b931d8bccdfc9f1b1cd155294b5d629d022fac
+    md5: 15c33f4e926ecd61e5c029cbb135a153
+    retrieved: "2026-12-07"

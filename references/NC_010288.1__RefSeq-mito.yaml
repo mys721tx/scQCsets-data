@@ -1,0 +1,21 @@
+organism: Ctenopharyngodon idella
+taxid: 7959
+assembly:
+  accession: NC_010288.1
+  name: NC_010288.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010288.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ctenopharyngodon idella mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010288.1&rettype=gff3&retmode=text
+    file: NC_010288.1.gff3
+    sha256: ee3c013318f7647a9e0d823c378328cb567228431cdddaba461c3d4e71c4f2eb
+    md5: 0caa26688b87ce1b941a81becdbcf8fe
+    retrieved: "2026-12-06"

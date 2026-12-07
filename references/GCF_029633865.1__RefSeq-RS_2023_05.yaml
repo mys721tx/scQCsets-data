@@ -1,0 +1,30 @@
+organism: Lampris incognitus
+taxid: 2546036
+assembly:
+  accession: GCF_029633865.1
+  name: fLamInc1.hap2
+  aliases: [GCA_029633865.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2546036/GCF_029633865.1-RS_2023_05/GCF_029633865.1_fLamInc1.hap2_genomic.gff.gz
+    md5: 994c6d920ab7ca934a00902e97d62808
+    sha256: b9a449547a2c8d6413e6794b88496efd4ad620fdd5901b6838a941703a5664f3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2546036/GCF_029633865.1-RS_2023_05/GCF_029633865.1_fLamInc1.hap2_assembly_report.txt
+    md5: 5cc5847d03ba323d93856bf52d4bfdf8
+    sha256: 7082bfba6cc703ba7c064dac9948b0835688bd5ffe32b1f701f5b893b4c072e7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2546036/GCF_029633865.1-RS_2023_05/GCF_029633865.1_fLamInc1.hap2_protein.faa.gz
+    md5: 309db191f3a9e4b9b9daab8a41b73b5a
+    sha256: eef50ae7d08b0f817bd668b8b34040c715108a8853f411ef34d61ebbb8657370
+    retrieved: "2026-12-07"

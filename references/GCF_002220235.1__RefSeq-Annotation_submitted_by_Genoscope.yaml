@@ -1,0 +1,31 @@
+organism: Bathycoccus prasinos
+taxid: 41875
+assembly:
+  accession: GCF_002220235.1
+  name: ASM222023v1
+  aliases: [GCA_002220235.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Genoscope
+mito: NC_023273.1
+plastid: NC_024811.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Genoscope. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/220/235/GCF_002220235.1_ASM222023v1/GCF_002220235.1_ASM222023v1_genomic.gff.gz
+    md5: 914e0bc45afb353c4d5886c8b1ad2145
+    sha256: ba78082a360b1a6b700d370be10a50563a87d7df31b5bf67d5df3c00a4f9f4fc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/220/235/GCF_002220235.1_ASM222023v1/GCF_002220235.1_ASM222023v1_assembly_report.txt
+    md5: 42ebebcf48e82d3e0561cd45a99bd6ee
+    sha256: 40353360068b0648cd16439e91c492d0b23a0883c9d8555c5b34f93c9a29a17a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/220/235/GCF_002220235.1_ASM222023v1/GCF_002220235.1_ASM222023v1_protein.faa.gz
+    md5: 7929630b22be752172398889c33c5812
+    sha256: 03049fac72d087938e3914a6f4a16641906c8dadcd8b56f1f60ac01634473f43
+    retrieved: "2026-12-06"

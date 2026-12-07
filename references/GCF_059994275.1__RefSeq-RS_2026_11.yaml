@@ -1,0 +1,29 @@
+organism: Punica granatum
+taxid: 22663
+assembly:
+  accession: GCF_059994275.1
+  name: ASM5999427v1
+  aliases: [GCA_059994275.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_071229.1
+plastid: NC_035240.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/22663/GCF_059994275.1-RS_2026_11/GCF_059994275.1_ASM5999427v1_genomic.gff.gz
+    md5: 97c1cd2b664fed48ef3a4ac62de4c0c7
+    sha256: 07cdd0f4071e0224e2de36b33001d856b82d57588758f901b4d0562eec00454c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/22663/GCF_059994275.1-RS_2026_11/GCF_059994275.1_ASM5999427v1_assembly_report.txt
+    md5: 04ec77cdf2a73eb7a641e4245652db2c
+    sha256: fb55dbdc95a831e5bc2b539b5da98864ccee73d1a5dc90c55d11e575846b54ad
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/22663/GCF_059994275.1-RS_2026_11/GCF_059994275.1_ASM5999427v1_protein.faa.gz
+    md5: c316a858e001a58a6e8c8def5fb648b4
+    sha256: 75a1f231277058ae493a68ba0a8ee09f35317c85ff019e9a02727f3caeb5f8a2
+    retrieved: "2026-12-06"

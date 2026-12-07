@@ -1,0 +1,28 @@
+organism: Hipposideros armiger
+taxid: 186990
+assembly:
+  accession: GCF_001890085.2
+  name: ASM189008v1
+  aliases: [GCA_001890085.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: NC_018540.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/186990/GCF_001890085.2-RS_2026_05/GCF_001890085.2_ASM189008v1_genomic.gff.gz
+    md5: f9a61d97adfa14a28ba40cd8adb0df88
+    sha256: 64cbc2fbb302c4e8a72e2c79f4117ba0885205b19b2671a2abfd6245d5d538e9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/186990/GCF_001890085.2-RS_2026_05/GCF_001890085.2_ASM189008v1_assembly_report.txt
+    md5: 0e4bb59ef76018ab55b567349de50e59
+    sha256: 336f1924da5153fd77320346054a39addf8dcd1fedbaf0e81f39c9a395c27a8a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/186990/GCF_001890085.2-RS_2026_05/GCF_001890085.2_ASM189008v1_protein.faa.gz
+    md5: a749e6ae6e10f5e113e64ef8b6ca7d9f
+    sha256: e06de5e57c1e7e294923579a8e6fa8a004a2c0993a5856970349610fc4cd80d4
+    retrieved: "2026-12-07"

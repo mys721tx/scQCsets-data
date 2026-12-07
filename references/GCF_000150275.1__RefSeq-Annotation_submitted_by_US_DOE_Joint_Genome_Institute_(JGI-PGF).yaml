@@ -1,0 +1,31 @@
+organism: Trichoplax adhaerens
+taxid: 10228
+assembly:
+  accession: GCF_000150275.1
+  name: v1.0
+  aliases: [GCA_000150275.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_US_DOE_Joint_Genome_Institute_(JGI-PGF)
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by US DOE Joint Genome Institute (JGI-PGF). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/275/GCF_000150275.1_v1.0/GCF_000150275.1_v1.0_genomic.gff.gz
+    md5: d7e4648d907122b6ad63060965ac0433
+    sha256: 7ded58fd92d8f613a74470240e4b2720458d481737257d6324697d1ec4b989c4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/275/GCF_000150275.1_v1.0/GCF_000150275.1_v1.0_assembly_report.txt
+    md5: 4e87046b16ebdf38324fc7827e324464
+    sha256: 90b01cc311219011299b577e735db897cba6e10796cf4317c4f9ff9c5140db9a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/275/GCF_000150275.1_v1.0/GCF_000150275.1_v1.0_protein.faa.gz
+    md5: 279941ed9fdb0074195f828fd29e1d4d
+    sha256: 32106193ad596e06dc730a1fbf6b939e9c579f9413dbad884ee75778cb86fedb
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Aspergillus pseudonomiae
+taxid: 1506151
+assembly:
+  accession: NC_066212.1
+  name: NC_066212.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066212.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus pseudonomiae culture CBS:119388 strain CBS 119388 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066212.1&rettype=gff3&retmode=text
+    file: NC_066212.1.gff3
+    sha256: 70e8f45c99dad447f18efa7a38e4befa8b6612771d76554179304225682eab89
+    md5: 1a8a8b7367b5bce009c0aa6c79c84206
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Silene latifolia
+taxid: 37657
+assembly:
+  accession: NC_014487.1
+  name: NC_014487.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014487.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Silene latifolia mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014487.1&rettype=gff3&retmode=text
+    file: NC_014487.1.gff3
+    sha256: 35b21387b6e0897ef685ff8ec2d345b4e00e15e091d1688ecd05d3e07e01cf10
+    md5: db3fc5fb0f4136949249edc970e3b991
+    retrieved: "2026-12-06"

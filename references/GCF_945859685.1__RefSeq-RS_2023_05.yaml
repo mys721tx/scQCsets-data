@@ -1,0 +1,30 @@
+organism: Eupeodes corollae
+taxid: 290404
+assembly:
+  accession: GCF_945859685.1
+  name: idEupCoro1.1
+  aliases: [GCA_945859685.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX244027.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/290404/GCF_945859685.1-RS_2023_05/GCF_945859685.1_idEupCoro1.1_genomic.gff.gz
+    md5: 1b7a0c9ddc3c1875ceff650c6efa73fe
+    sha256: 21d51edd4bcecf1ed11b0b4405cf2cdf44cf04f1ab2a0d1e88e702c96fbf4c38
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/290404/GCF_945859685.1-RS_2023_05/GCF_945859685.1_idEupCoro1.1_assembly_report.txt
+    md5: c6f8536231d1df81adf479ef273d1833
+    sha256: 70092d1f505a45458e991795f2b07048c560399f1c23768334c10e9cce2e316a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/290404/GCF_945859685.1-RS_2023_05/GCF_945859685.1_idEupCoro1.1_protein.faa.gz
+    md5: b5a459f11467ccb53efde4cab74b28bf
+    sha256: 2e785d4f8da416fc729828d622dfbdb31fbf026294d51f8e5cf006a2beb5c66c
+    retrieved: "2026-12-07"

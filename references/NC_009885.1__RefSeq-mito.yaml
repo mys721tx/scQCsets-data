@@ -1,0 +1,21 @@
+organism: Caenorhabditis briggsae
+taxid: 6238
+assembly:
+  accession: NC_009885.1
+  name: NC_009885.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009885.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Caenorhabditis briggsae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009885.1&rettype=gff3&retmode=text
+    file: NC_009885.1.gff3
+    sha256: 6015c8d40c9b64246a6f9b2d2f8b3a677c290b233508d522ddd7a2d71057a804
+    md5: 47e80fee382ea988289333117792c8b6
+    retrieved: "2026-12-06"

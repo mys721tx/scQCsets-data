@@ -1,0 +1,28 @@
+organism: Ficedula albicollis
+taxid: 59894
+assembly:
+  accession: GCF_000247815.1
+  name: FicAlb1.5
+  aliases: [GCA_000247815.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_021621.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59894/101/GCF_000247815.1_FicAlb1.5/GCF_000247815.1_FicAlb1.5_genomic.gff.gz
+    md5: 7ecf5fc0849f6a20ca397edf46ada88b
+    sha256: e7179d83a2087c33c0c7152880eb110830e4613c60334ce30bf99beef2a95e5c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59894/101/GCF_000247815.1_FicAlb1.5/GCF_000247815.1_FicAlb1.5_assembly_report.txt
+    md5: 873f2884a36eebad04a7715289f0a776
+    sha256: 1b37fe89088b62a423c2a1ca041690b14621190efb862e3867c3f862c189d5ac
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59894/101/GCF_000247815.1_FicAlb1.5/GCF_000247815.1_FicAlb1.5_protein.faa.gz
+    md5: 03bff9deb81a7b3ed716bf4258bda7dc
+    sha256: d93972f801be9d772931e7b867575eddea571e27e420abcc574a9b777e6d9a55
+    retrieved: "2026-12-07"

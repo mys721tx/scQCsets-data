@@ -1,0 +1,21 @@
+organism: Capra hircus
+taxid: 9925
+assembly:
+  accession: NC_005044.2
+  name: NC_005044.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005044.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Capra hircus isolate V07-146 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005044.2&rettype=gff3&retmode=text
+    file: NC_005044.2.gff3
+    sha256: 73b223001f06553b31c6164da7313ea392a37384c7f30ad74474cde4beb10c4e
+    md5: fbc7a8589db4e23a06ccc06c8edabce3
+    retrieved: "2026-12-06"

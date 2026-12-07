@@ -1,0 +1,30 @@
+organism: Drosophila sulfurigaster albostrigata
+taxid: 89887
+assembly:
+  accession: GCA_023558435.2
+  name: ASM2355843v2
+  aliases: [GCF_023558435.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_sulfurigaster_gca023558435v2rs/Drosophila_sulfurigaster_gca023558435v2rs.ASM2355843v2.63.gff3.gz
+    sum: 36896 4239
+    sha256: 30390ef740f5b4049e84477205d329a6f6f3ad782b7f7f0fc3f45496b54483a1
+    md5: 1cb9a57c517604d535bbd65ec40654c4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/558/435/GCA_023558435.2_ASM2355843v2/GCA_023558435.2_ASM2355843v2_assembly_report.txt
+    md5: 870ee86c68cb084f07e02d07650ba125
+    sha256: f741b8ef6da372be0004c4121d4f086e9cfe8ca46ba9e796cb8cccd1b8f0de92
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_sulfurigaster_gca023558435v2rs/pep/Drosophila_sulfurigaster_gca023558435v2rs.ASM2355843v2.pep.all.fa.gz
+    sum: 56872 6009
+    sha256: 7a020663cb5cd54b1ee755baaa844fd3b82911a2d07cde0a28fd8bb0103cff13
+    md5: 2d857b3acbeb22630e15ec8cc9dce783
+    retrieved: "2026-12-07"

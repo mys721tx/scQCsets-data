@@ -1,0 +1,21 @@
+organism: Sparus aurata
+taxid: 8175
+assembly:
+  accession: NC_024236.1
+  name: NC_024236.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024236.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sparus aurata mitochondrial complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024236.1&rettype=gff3&retmode=text
+    file: NC_024236.1.gff3
+    sha256: 4b89c0d9701fa1acceefd81683b42c40bb78b990869f7c31612d5461597f28aa
+    md5: bdbfcb9b290012ec45faf53d5c220083
+    retrieved: "2026-12-06"

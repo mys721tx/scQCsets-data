@@ -1,0 +1,21 @@
+organism: Pelobates fuscus
+taxid: 191477
+assembly:
+  accession: NC_051953.1
+  name: NC_051953.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_051953.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pelobates fuscus isolate DM1190 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_051953.1&rettype=gff3&retmode=text
+    file: NC_051953.1.gff3
+    sha256: 90c01859c081ab778d1f1b8fa6e28dee0415061397fddbc2c68f21a84cdb5bde
+    md5: 559eb878229fcb20acfd99ce93c1efad
+    retrieved: "2026-12-07"

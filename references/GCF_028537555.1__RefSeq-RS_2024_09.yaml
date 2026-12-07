@@ -1,0 +1,30 @@
+organism: Battus philenor
+taxid: 42288
+assembly:
+  accession: GCF_028537555.1
+  name: ilBatPhil1.0.hap1
+  aliases: [GCA_028537555.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42288/GCF_028537555.1-RS_2024_09/GCF_028537555.1_ilBatPhil1.0.hap1_genomic.gff.gz
+    md5: cdd2d3db7b8cc523144d02ef2338d487
+    sha256: 268a085b6e8155b1efe74b1c37a5a8e5d46bc9ea5a2adeced1a035860be5e84a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42288/GCF_028537555.1-RS_2024_09/GCF_028537555.1_ilBatPhil1.0.hap1_assembly_report.txt
+    md5: f4e07ecfb057f02eb897ea08c6da59e4
+    sha256: f8eb71c5d1caed3b0f10f7bfbace4cb99703a2d625e630300f802ffa2c15f4b1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42288/GCF_028537555.1-RS_2024_09/GCF_028537555.1_ilBatPhil1.0.hap1_protein.faa.gz
+    md5: 0e09bb6d6564675c95b9ea11926d74ad
+    sha256: 7c2333534db13268f9da93573c29da89882a0414ececc14b54cab8c19e18db60
+    retrieved: "2026-12-06"

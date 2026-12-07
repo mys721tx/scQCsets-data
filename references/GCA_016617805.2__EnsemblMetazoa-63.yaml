@@ -1,0 +1,32 @@
+organism: Bactrocera tryoni
+taxid: 59916
+assembly:
+  accession: GCA_016617805.2
+  name: CSIRO_BtryS06_freeze1
+  aliases: [GCF_016617805.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/bactrocera_tryoni_gca016617805v2/Bactrocera_tryoni_gca016617805v2.CSIRO_BtryS06_freeze1.63.gff3.gz
+    sum: 50760 4899
+    sha256: 359b6228b43532238344c2b40d9d1623f0b311c1590498353046589e9a803e34
+    md5: e12e816367f7a82ee3602f8b0ca831fb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/617/805/GCA_016617805.2_CSIRO_BtryS06_freeze2/GCA_016617805.2_CSIRO_BtryS06_freeze2_assembly_report.txt
+    md5: d1e497538a62d2a6df80c112f3e5fc82
+    sha256: 6a24c9c68cd37f2de872ea5fe86fb7d731a11cc014523745d00c7f2be068da0d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/bactrocera_tryoni_gca016617805v2/pep/Bactrocera_tryoni_gca016617805v2.CSIRO_BtryS06_freeze1.pep.all.fa.gz
+    sum: 6877 6121
+    sha256: 99d2399a2b27bb356562c293adaafd5bcf7d8ce257dba966733b04766fdf147a
+    md5: 27e52d1cf8a27e3a566a57230b81e43e
+    retrieved: "2026-12-07"

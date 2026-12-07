@@ -1,0 +1,30 @@
+organism: Solanum dulcamara
+taxid: 45834
+assembly:
+  accession: GCF_947179165.1
+  name: daSolDulc1.2
+  aliases: [GCA_947179165.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX381602.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45834/GCF_947179165.1-RS_2023_05/GCF_947179165.1_daSolDulc1.2_genomic.gff.gz
+    md5: 7c31a14f245f2ca105908a66940861a6
+    sha256: 2b7cbb5c93057e57c8180c7035b009b39799cc81210da4e608322808d5a4a2f6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45834/GCF_947179165.1-RS_2023_05/GCF_947179165.1_daSolDulc1.2_assembly_report.txt
+    md5: 0b0378928fe99ed42564b3db4446b01c
+    sha256: 97c0ff0b101c447897c42bdfc611d095da24b625de1d52555615d1ff5893fc89
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45834/GCF_947179165.1-RS_2023_05/GCF_947179165.1_daSolDulc1.2_protein.faa.gz
+    md5: 22c5a95cbc5ceb061e8ed3e5502e03f1
+    sha256: fb721edf38942f55fda3ce4578a66cbe45580d252f63a3366db1634f8af6444e
+    retrieved: "2026-12-06"

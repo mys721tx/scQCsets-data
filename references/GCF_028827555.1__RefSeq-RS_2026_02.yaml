@@ -1,0 +1,30 @@
+organism: Penicillium brevicompactum
+taxid: 5074
+assembly:
+  accession: GCF_028827555.1
+  name: ASM2882755v1
+  aliases: [GCA_028827555.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026623211.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827555.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/555/GCF_028827555.1_ASM2882755v1/GCF_028827555.1_ASM2882755v1_genomic.gff.gz
+    md5: 155502e3dafb9f6669c61bf62fdbe462
+    sha256: 370d6df5befd5191f291dbb580b3f54a01d4192634052023669b2b47e69392f7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/555/GCF_028827555.1_ASM2882755v1/GCF_028827555.1_ASM2882755v1_assembly_report.txt
+    md5: 07a77c8e2b3d557e4a6f008be329a6bf
+    sha256: 1e38a5f8f5b9d1354c76788f6ebe3079e4ca768df61b0300f2968064478ca6f7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/555/GCF_028827555.1_ASM2882755v1/GCF_028827555.1_ASM2882755v1_protein.faa.gz
+    md5: 39644e80e0839b76d7ec4e08a58f5d01
+    sha256: 8609de966e2b9a10ef5f85cefa2b646d74e74c849afae99b170dc66e32b2a8da
+    retrieved: "2026-12-06"

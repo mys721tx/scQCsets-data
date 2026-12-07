@@ -1,0 +1,31 @@
+organism: Henckelia pumila
+taxid: 405737
+assembly:
+  accession: GCF_033568475.1
+  name: ASM3356847v2
+  aliases: [GCA_033568475.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+plastid: NC_065361.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/405737/GCF_033568475.1-RS_2025_04/GCF_033568475.1_ASM3356847v2_genomic.gff.gz
+    md5: e95a2806400f37e888ed1a81d8eac568
+    sha256: 75ecb29eab18f43e971c7ca95e9e4e6080e85826342bdea35839dae5d436b70d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/405737/GCF_033568475.1-RS_2025_04/GCF_033568475.1_ASM3356847v2_assembly_report.txt
+    md5: 26a466dea8754d011d59333d1803a805
+    sha256: 90a49ea21771f5730edf4acd78d3f49e33a782b764edb86c82c505df04858c2c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/405737/GCF_033568475.1-RS_2025_04/GCF_033568475.1_ASM3356847v2_protein.faa.gz
+    md5: 2ba64a8dc167ff3a59a40b494ff9e3e9
+    sha256: 29acd3234413b4448c62e7ac2f6512f5e752ce2674bc4eed59f4e2da991b5995
+    retrieved: "2026-12-07"

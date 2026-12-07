@@ -1,0 +1,30 @@
+organism: Platichthys flesus
+taxid: 8260
+assembly:
+  accession: GCF_949316205.1
+  name: fPlaFle2.1
+  aliases: [GCA_949316205.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX438740.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8260/GCF_949316205.1-RS_2024_01/GCF_949316205.1_fPlaFle2.1_genomic.gff.gz
+    md5: 818df0e72c00394def5fee2ff173bb62
+    sha256: 5d313b5eaaac124b214d0b9c259742c6591d43ca0535c59d3fe26b697be6423a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8260/GCF_949316205.1-RS_2024_01/GCF_949316205.1_fPlaFle2.1_assembly_report.txt
+    md5: b37ba35edb768ddeab144851768131c1
+    sha256: 175f12d25e2e3c9d57f5545f978013c170939b2f4bf5660ad26aa56748dd2106
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8260/GCF_949316205.1-RS_2024_01/GCF_949316205.1_fPlaFle2.1_protein.faa.gz
+    md5: 9555b83092cff126115f03866b0c9390
+    sha256: b5bca7cc9e75290fa4aad1b897e55c0333907feb3e20022c55fa8626a70a7287
+    retrieved: "2026-12-06"

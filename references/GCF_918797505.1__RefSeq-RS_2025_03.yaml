@@ -1,0 +1,28 @@
+organism: Bemisia tabaci
+taxid: 7038
+assembly:
+  accession: GCF_918797505.1
+  name: PGI_BMITA_v3
+  aliases: [GCA_918797505.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_006279.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7038/GCF_918797505.1-RS_2025_03/GCF_918797505.1_PGI_BMITA_v3_genomic.gff.gz
+    md5: bb3cf0d1f2005d87ae0b936ff467b3ba
+    sha256: 427359c4ec4af8eb2076637b408e6fa5f1debfcfc7869037738af8629dfa29e0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7038/GCF_918797505.1-RS_2025_03/GCF_918797505.1_PGI_BMITA_v3_assembly_report.txt
+    md5: 99915a501008fa70401463c5f07997b3
+    sha256: 1dc7c53a736dbbbff173776205333d633afb029cf144b8e9475239cc2bccc63c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7038/GCF_918797505.1-RS_2025_03/GCF_918797505.1_PGI_BMITA_v3_protein.faa.gz
+    md5: 1ea15910abd946d441507508b36e2d56
+    sha256: c1fbfcd89b6770870d79034be02cdae2f143e178d379d3af416ffcb665d42bf2
+    retrieved: "2026-12-06"

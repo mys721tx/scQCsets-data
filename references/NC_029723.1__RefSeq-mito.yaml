@@ -1,0 +1,21 @@
+organism: Octopus bimaculoides
+taxid: 37653
+assembly:
+  accession: NC_029723.1
+  name: NC_029723.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029723.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Octopus bimaculoides mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029723.1&rettype=gff3&retmode=text
+    file: NC_029723.1.gff3
+    sha256: 514a3fa6e4f17fadfa422fea1a4b101c456a4049023d035ba3ade6829711edd5
+    md5: b9ad9ea824d927948333b191acb8c409
+    retrieved: "2026-12-06"

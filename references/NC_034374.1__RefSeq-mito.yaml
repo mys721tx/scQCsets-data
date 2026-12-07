@@ -1,0 +1,21 @@
+organism: Numida meleagris
+taxid: 8996
+assembly:
+  accession: NC_034374.1
+  name: NC_034374.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_034374.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Numida meleagris isolate 19003 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_034374.1&rettype=gff3&retmode=text
+    file: NC_034374.1.gff3
+    sha256: 8ec82733efc01dc9827558346ed0c435f083a17caa9d45bcdbf982ae51b34f3e
+    md5: 0164a4128827e511b8ab440327f9b274
+    retrieved: "2026-12-06"

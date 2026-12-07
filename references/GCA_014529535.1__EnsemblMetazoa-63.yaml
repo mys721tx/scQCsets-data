@@ -1,0 +1,32 @@
+organism: Bradysia coprophila
+taxid: 38358
+assembly:
+  accession: GCA_014529535.1
+  name: BU_Bcop_v1
+  aliases: []
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/bradysia_coprophila_gca014529535v1rs/Bradysia_coprophila_gca014529535v1rs.BU_Bcop_v1.63.gff3.gz
+    sum: 40605 6253
+    sha256: 8ae1bb3966315c03e7dc1759c1f2049cfd8867d78dd952409486d0b358a01d22
+    md5: 27bbb7d5d61403fc25db97c8415efc88
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/529/535/GCA_014529535.1_BU_Bcop_v1/GCA_014529535.1_BU_Bcop_v1_assembly_report.txt
+    md5: b2ac454ee0da3db8098ab1212ea69f3d
+    sha256: 0e7ffb65b6c870a2dc9500d686d672388d291e682a4d2d966754233e01d5d09c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/bradysia_coprophila_gca014529535v1rs/pep/Bradysia_coprophila_gca014529535v1rs.BU_Bcop_v1.pep.all.fa.gz
+    sum: 36733 7031
+    sha256: 3b864f8de2e09e2a9442fc4d574d19da4b529a9e8689584ca5d7b5676897c2ac
+    md5: 03934d7e52760c3e86c1d732ed8c09f0
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_014529535.1. The RefSeq assembly pairs with GCA_014529535.3. The two hold different sequences. The entries share no aliases.

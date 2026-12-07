@@ -1,0 +1,30 @@
+organism: Harpegnathos saltator
+taxid: 610380
+assembly:
+  accession: GCA_003227715.2
+  name: Hsal_v8.5
+  aliases: [GCF_003227715.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/harpegnathos_saltator_gca003227715v2rs/Harpegnathos_saltator_gca003227715v2rs.Hsal_v8.5.63.gff3.gz
+    sum: 6512 5971
+    sha256: 3f5371df2c68a8353739f347b976c0f9d68577149799c1209ca89a4b92088643
+    md5: 31e8bc65ba40a41f8caf9057783f6f4e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/227/715/GCA_003227715.2_Hsal_v8.6/GCA_003227715.2_Hsal_v8.6_assembly_report.txt
+    md5: 81753448ea05e11a78d8b25f89a31fb0
+    sha256: 2ca3be918e762f6fd9c10627b4fb72df0023684627df24b3d5f09021a2b5a649
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/harpegnathos_saltator_gca003227715v2rs/pep/Harpegnathos_saltator_gca003227715v2rs.Hsal_v8.5.pep.all.fa.gz
+    sum: 60519 5835
+    sha256: d7ed8a66e884cb6365a1e863420678848206b037f6e802f9f9cb60e37a2b2265
+    md5: ee64c028289ace13e3572a220e11b806
+    retrieved: "2026-12-07"

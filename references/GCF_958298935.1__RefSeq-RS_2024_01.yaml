@@ -1,0 +1,30 @@
+organism: Phragmites australis
+taxid: 29695
+assembly:
+  accession: GCF_958298935.1
+  name: lpPhrAust1.1
+  aliases: [GCA_958298935.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY282636.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29695/GCF_958298935.1-RS_2024_01/GCF_958298935.1_lpPhrAust1.1_genomic.gff.gz
+    md5: 773bfdf595c5547a4431cc74cb9f70e6
+    sha256: 50483dae557a0459b3a730163ed0680198f6f292e647df9bf3bf797971cdd261
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29695/GCF_958298935.1-RS_2024_01/GCF_958298935.1_lpPhrAust1.1_assembly_report.txt
+    md5: f4825f1769dea0eb70c2881edcd1d18d
+    sha256: 67234fc12f3357ee1dc055d4d2485410ffbdfd23a74ce4f55fe28e6ba146ac6b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29695/GCF_958298935.1-RS_2024_01/GCF_958298935.1_lpPhrAust1.1_protein.faa.gz
+    md5: ca6623d5629e4359200cb4d6e3dc62b7
+    sha256: 25f052ab292c27bab456cd1f40c94cb5352fc6791c4a3d2c5035e30a3916b3ac
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Aspergillus pseudoviridinutans
+taxid: 1517512
+assembly:
+  accession: GCF_018340605.1
+  name: Asppvi_assembly01
+  aliases: [GCA_018340605.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Medical_Mycology_Research_Center
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Medical Mycology Research Center. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome AP024468.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/340/605/GCF_018340605.1_Asppvi_assembly01/GCF_018340605.1_Asppvi_assembly01_genomic.gff.gz
+    md5: 169a7e8f0ee1e43bed0bc70486c83c89
+    sha256: 74d65f026344231b63f69448d0a347059c7b6a9ec32657793ef7953c8d10c6a3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/340/605/GCF_018340605.1_Asppvi_assembly01/GCF_018340605.1_Asppvi_assembly01_assembly_report.txt
+    md5: b2bae8e3af423557fd7a931908bdb7fe
+    sha256: 92dd0c3172c44e841eb0897edbf00f88a4c2b599b009c02fd100a24dc5ff1d46
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/340/605/GCF_018340605.1_Asppvi_assembly01/GCF_018340605.1_Asppvi_assembly01_protein.faa.gz
+    md5: e209835520268ff7b4f68250e8bdc9b8
+    sha256: ff923553873395e34b57c802c0b1fa53df48f59079f04d98638fc60c439793c5
+    retrieved: "2026-12-07"

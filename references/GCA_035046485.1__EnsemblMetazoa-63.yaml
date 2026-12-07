@@ -1,0 +1,32 @@
+organism: Aedes albopictus
+taxid: 7160
+assembly:
+  accession: GCA_035046485.1
+  name: GCA035046485v1
+  aliases: [GCF_035046485.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/aedes_albopictus_gca035046485v1rs/Aedes_albopictus_gca035046485v1rs.GCA035046485v1.63.gff3.gz
+    sum: 34509 6383
+    sha256: b4c5229e24a362a0af1ed51f8f47b0919a71a59df34fef3472743d4ced18ce56
+    md5: 6c0ac42167a5946a437f65b258d8a82a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/035/046/485/GCA_035046485.1_AalbF5/GCA_035046485.1_AalbF5_assembly_report.txt
+    md5: 45d03512c7fcdbcb48f984fb4920ddbd
+    sha256: d7704a238bad21e408ddb6e5d46fc22e8a9a40f8d93167b6d2dcf91f5577eb62
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/aedes_albopictus_gca035046485v1rs/pep/Aedes_albopictus_gca035046485v1rs.GCA035046485v1.pep.all.fa.gz
+    sum: 26313 9554
+    sha256: 8cc0d4a6c1a7365ea381f427f10f9ecd41b36a778a60bb0f7de75b0a1865a9fc
+    md5: 64b48444fe36eabff1a5bce426241ac7
+    retrieved: "2026-12-06"

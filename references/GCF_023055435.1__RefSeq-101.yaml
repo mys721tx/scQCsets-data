@@ -1,0 +1,30 @@
+organism: Haliotis rufescens
+taxid: 6454
+assembly:
+  accession: GCF_023055435.1
+  name: xgHalRufe1.0.p
+  aliases: [GCA_023055435.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JALGQA010000616.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6454/101/GCF_023055435.1_xgHalRufe1.0.p/GCF_023055435.1_xgHalRufe1.0.p_genomic.gff.gz
+    md5: 0e4c6a1879761f2f7fbc88ffc18651f5
+    sha256: eb3c58997507717244b8aedb6fea9912854b1c890e1f3e3f351eeac6c438d99c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6454/101/GCF_023055435.1_xgHalRufe1.0.p/GCF_023055435.1_xgHalRufe1.0.p_assembly_report.txt
+    md5: fdb66578e171fec04d3601131311421d
+    sha256: 707f7ede5229897cf1b2db6ff15409316b96cdfab089a4d35b960e79a5710208
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6454/101/GCF_023055435.1_xgHalRufe1.0.p/GCF_023055435.1_xgHalRufe1.0.p_protein.faa.gz
+    md5: f4d5c9e033f6dacfc6b8fcce8a8ecb05
+    sha256: 3732e848ef268f27975d921e50981d57c7701f0f422456c226a75017d49d88d1
+    retrieved: "2026-12-06"

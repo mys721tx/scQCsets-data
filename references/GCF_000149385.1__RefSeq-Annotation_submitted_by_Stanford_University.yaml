@@ -1,0 +1,31 @@
+organism: Cryptococcus deneoformans B-3501A
+taxid: 283643
+assembly:
+  accession: GCF_000149385.1
+  name: ASM14938v1
+  aliases: [GCA_000149385.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Stanford_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Stanford University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/385/GCF_000149385.1_ASM14938v1/GCF_000149385.1_ASM14938v1_genomic.gff.gz
+    md5: 4bf522e6545513cadf40f9feea90fbc1
+    sha256: 18ab4debd92298330078ed8c248fffcb88c755be3c40b58494c41dec1abab4da
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/385/GCF_000149385.1_ASM14938v1/GCF_000149385.1_ASM14938v1_assembly_report.txt
+    md5: ae08631977ddec0d096e828d7e701c96
+    sha256: f2d41c074cf448bb2336bdbecb28f00435b6853550d45e005165a193b7f851b4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/385/GCF_000149385.1_ASM14938v1/GCF_000149385.1_ASM14938v1_protein.faa.gz
+    md5: 9759e34f6e9caca145c2a85bb7df58b2
+    sha256: 17e438fdf5aab1efd99539429a15bac8a5e5bb2a4614434a0ce4173353cb6cfe
+    retrieved: "2026-12-06"

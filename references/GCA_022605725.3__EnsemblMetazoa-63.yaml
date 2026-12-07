@@ -1,0 +1,30 @@
+organism: Anthonomus grandis grandis
+taxid: 2921223
+assembly:
+  accession: GCA_022605725.3
+  name: icAntGran1.3
+  aliases: [GCF_022605725.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/anthonomus_grandis_gca022605725v3rs/Anthonomus_grandis_gca022605725v3rs.icAntGran1.3.63.gff3.gz
+    sum: 42097 6241
+    sha256: 66e06d6a4584613eee25076fd25ec2e512eb2a5ee0155b32d1ac4abdaa9401b3
+    md5: 208df28bf09da2b51f3bd5620f69b1bc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/605/725/GCA_022605725.3_icAntGran1.3/GCA_022605725.3_icAntGran1.3_assembly_report.txt
+    md5: 568f4d0cd24acd29a1ead72829856cad
+    sha256: 54ae90a9f2dd7b8b73a551a6622c9804a7ac188bc2fdd1a6e4f9968157525f4b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/anthonomus_grandis_gca022605725v3rs/pep/Anthonomus_grandis_gca022605725v3rs.icAntGran1.3.pep.all.fa.gz
+    sum: 50163 5798
+    sha256: 5bd385ebb98dcd9898833b0ce241364b77d1df3513cc22c046f00748e142b9a2
+    md5: 421b62646b4060df23097f136454f009
+    retrieved: "2026-12-06"

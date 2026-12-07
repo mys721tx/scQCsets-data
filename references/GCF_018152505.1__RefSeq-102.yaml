@@ -1,0 +1,30 @@
+organism: Drosophila elegans
+taxid: 30023
+assembly:
+  accession: GCF_018152505.1
+  name: ASM1815250v1
+  aliases: [GCA_018152505.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30023/102/GCF_018152505.1_ASM1815250v1/GCF_018152505.1_ASM1815250v1_genomic.gff.gz
+    md5: ca35b243095fd50438d43095cc68d3fc
+    sha256: 19b5b98a1cfdfdc0d08994c5a841838cb72954f7597018f001e4f5f7ffc5c9ab
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30023/102/GCF_018152505.1_ASM1815250v1/GCF_018152505.1_ASM1815250v1_assembly_report.txt
+    md5: b3ac9bad284e2488c473aee6d498d0af
+    sha256: 9fef6b23e1dc83596de99366db9973d32aea0454ac82da191fe668a8c8061788
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30023/102/GCF_018152505.1_ASM1815250v1/GCF_018152505.1_ASM1815250v1_protein.faa.gz
+    md5: 78c490c43f5b74a09b38fefafa16eb04
+    sha256: 80408841a4b60af4118de28a3f95d8d9d3171db86ece58564c8533bbae03b6c8
+    retrieved: "2026-12-06"

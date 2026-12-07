@@ -1,0 +1,30 @@
+organism: Anastrepha ludens
+taxid: 28586
+assembly:
+  accession: GCF_028408465.1
+  name: idAnaLude1.1
+  aliases: [GCA_028408465.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM051870.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28586/GCF_028408465.1-RS_2023_03/GCF_028408465.1_idAnaLude1.1_genomic.gff.gz
+    md5: 192096d5b7b2a36abbe2386d76350800
+    sha256: e03c9a9bcca86cdf1835825b4b84cb43abb84d42ee35da914c873f13ba660d06
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28586/GCF_028408465.1-RS_2023_03/GCF_028408465.1_idAnaLude1.1_assembly_report.txt
+    md5: fd91109523c2bfe6f1ed168c9199f047
+    sha256: 57bcd64282fe464bc14670749f3175a1514f78d5630af34bbe7badbe2e0e1c49
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28586/GCF_028408465.1-RS_2023_03/GCF_028408465.1_idAnaLude1.1_protein.faa.gz
+    md5: b7cb78db3f90376ad6aa82e8bb2b39fb
+    sha256: 427cedd79c41c4855cec8a83394ceaf76e8e155fe140a1817f38077a6348d1a9
+    retrieved: "2026-12-06"

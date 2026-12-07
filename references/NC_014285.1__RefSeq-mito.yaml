@@ -1,0 +1,21 @@
+organism: Callorhinchus milii
+taxid: 7868
+assembly:
+  accession: NC_014285.1
+  name: NC_014285.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014285.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Callorhinchus milii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014285.1&rettype=gff3&retmode=text
+    file: NC_014285.1.gff3
+    sha256: 9b5d7fc154828a5b4ec027dde639cf1e0650f5a700265a52f92aed612b795adb
+    md5: a8b589122783c7c75033b077129d0e51
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Ursus maritimus
+taxid: 29073
+assembly:
+  accession: GCF_017311325.1
+  name: ASM1731132v1
+  aliases: [GCA_017311325.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM029679.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29073/101/GCF_017311325.1_ASM1731132v1/GCF_017311325.1_ASM1731132v1_genomic.gff.gz
+    md5: 94f88d6429197ea5e34b6e7de1bb6f2b
+    sha256: 19eed053abf0701854a99fbe462c9672cdfe7983fc0f8c28ac2b4014f737ba83
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29073/101/GCF_017311325.1_ASM1731132v1/GCF_017311325.1_ASM1731132v1_assembly_report.txt
+    md5: 742a8e57b28b7eecdd8577a91dff71ed
+    sha256: b10634b22fea5922d8db43fe1c44dff27be13130d8bcf6205cc224744df13aa1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29073/101/GCF_017311325.1_ASM1731132v1/GCF_017311325.1_ASM1731132v1_protein.faa.gz
+    md5: 6d6d19357c5229f28ffd7dd5ddffba1a
+    sha256: f55ea2d3bbb7cfa0be56ee49b70eb2b71c377e4586e23635b105a98c3f00e80e
+    retrieved: "2026-12-06"

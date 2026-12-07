@@ -1,0 +1,30 @@
+organism: Heliconius melpomene rosina
+taxid: 171916
+assembly:
+  accession: GCF_056956725.1
+  name: ASM5695672v1
+  aliases: [GCA_056956725.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM167858.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171916/GCF_056956725.1-RS_2026_06/GCF_056956725.1_ASM5695672v1_genomic.gff.gz
+    md5: cda01a3316c9503b21679febe23fdf51
+    sha256: 1060a4acd70e5e8b5f52828ee924f3ec9475ec6a4d2a119f1e1283c3265f8b04
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171916/GCF_056956725.1-RS_2026_06/GCF_056956725.1_ASM5695672v1_assembly_report.txt
+    md5: d306ab2a875d06e67f255209d3b66d1d
+    sha256: b48e43d75725e7e611acd7f4fe7a60d4adef2170ef37c661c6888df85dc3bdd7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171916/GCF_056956725.1-RS_2026_06/GCF_056956725.1_ASM5695672v1_protein.faa.gz
+    md5: b6143d16a6435413fefa3764247136ac
+    sha256: 7425d448870e182a63d10d756fbb3e2fa6662b6e1fa75964d98b55925e737fbb
+    retrieved: "2026-12-06"

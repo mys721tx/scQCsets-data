@@ -1,0 +1,31 @@
+organism: Lasiodiplodia theobromae
+taxid: 45133
+assembly:
+  accession: GCF_012971845.1
+  name: ASM1297184v1
+  aliases: [GCA_012971845.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Beltsville_Agricultural_Research_Center
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Beltsville Agricultural Research Center. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/971/845/GCF_012971845.1_ASM1297184v1/GCF_012971845.1_ASM1297184v1_genomic.gff.gz
+    md5: 792e9bc220fb82eea4390043efca1ad3
+    sha256: dfd38b74f05a271e25ea13f492a24983d1b7425ed603b9537fd1a791ffb1cfd4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/971/845/GCF_012971845.1_ASM1297184v1/GCF_012971845.1_ASM1297184v1_assembly_report.txt
+    md5: 001ff6316d51adbc5e26094b45470d29
+    sha256: 590250847cfc772a1c72f5d9a0862408261a36555838ddc29b7cab70c9dafd5e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/971/845/GCF_012971845.1_ASM1297184v1/GCF_012971845.1_ASM1297184v1_protein.faa.gz
+    md5: ff18cc5c2b592f6b2e2d248104519691
+    sha256: 1f7584c89abf963c9117e48d8c19b56a36ea43c7e22e88a14cc6dce9eb1965a6
+    retrieved: "2026-12-06"

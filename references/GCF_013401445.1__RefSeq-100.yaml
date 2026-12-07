@@ -1,0 +1,30 @@
+organism: Tripterygium wilfordii
+taxid: 458696
+assembly:
+  accession: GCF_013401445.1
+  name: ASM1340144v1
+  aliases: [GCA_013401445.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/458696/100/GCF_013401445.1_ASM1340144v1/GCF_013401445.1_ASM1340144v1_genomic.gff.gz
+    md5: 18020f39cc01d4dff97ca8ef6615ddf7
+    sha256: 630f3d00cacb3ae02b56a443bc1c34fda7a81de06c9ac4742a3f8cbd5fce3464
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/458696/100/GCF_013401445.1_ASM1340144v1/GCF_013401445.1_ASM1340144v1_assembly_report.txt
+    md5: 0c984556eac6827dac6ad4a79e80976b
+    sha256: 536ede913842b9f260008fc97697439887518a23be28aabc9b4a2a9c6533c53c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/458696/100/GCF_013401445.1_ASM1340144v1/GCF_013401445.1_ASM1340144v1_protein.faa.gz
+    md5: dc0aec982f3fe6e3c446b0b57df96412
+    sha256: 921ddd9a2f508314927178af3dbe29a095c566819748d36077da72cd23a3105a
+    retrieved: "2026-12-07"

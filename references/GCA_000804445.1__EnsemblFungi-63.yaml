@@ -1,0 +1,30 @@
+organism: Metarhizium album ARSEF 1941
+taxid: 1081103
+assembly:
+  accession: GCA_000804445.1
+  name: MAM 1.0 for version 1 of the Metarhizium album genome
+  aliases: [GCF_000804445.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota2_collection/metarhizium_album_arsef_1941_gca_000804445/Metarhizium_album_arsef_1941_gca_000804445.MAM_1.0_for_version_1_of_the_Metarhizium_album_genome.63.gff3.gz
+    sum: 35007 961
+    sha256: 96369f5276d6d51e04feb7f2f2825ccdf7a2513b18aa9775ea60b3a435bf6e53
+    md5: d420aa1c52e965b635e27b17a84f8278
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/804/445/GCA_000804445.1_MAM_1.0_for_version_1_of_the_Metarhizium_album_genome/GCA_000804445.1_MAM_1.0_for_version_1_of_the_Metarhizium_album_genome_assembly_report.txt
+    md5: 955e3f3ea66590ef2bea3d04ef7966fb
+    sha256: 8db6bfd325c0c8a5b1f076463ae4879e168f789d6e94a5ce93671a9fde7fa967
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota2_collection/metarhizium_album_arsef_1941_gca_000804445/pep/Metarhizium_album_arsef_1941_gca_000804445.MAM_1.0_for_version_1_of_the_Metarhizium_album_genome.pep.all.fa.gz
+    sum: 55562 2917
+    sha256: 5cb6c06e416b63acbda3a967276ac11bc1708f045c1466f31865f8302c254e54
+    md5: 72ebfe79d6ed118b43b1aab0b3766079
+    retrieved: "2026-12-07"

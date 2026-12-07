@@ -1,0 +1,21 @@
+organism: Monosiga brevicollis
+taxid: 81824
+assembly:
+  accession: NC_004309.1
+  name: NC_004309.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004309.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Monosiga brevicollis strain ATCC 50154 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004309.1&rettype=gff3&retmode=text
+    file: NC_004309.1.gff3
+    sha256: 1f7293a0c7a9a2a688a714e8b3bbf394e61be689234a2298925c0c7ced0bb468
+    md5: c2181d285bcab9171118e7bcd71b3c3a
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Lotus japonicus
+taxid: 34305
+assembly:
+  accession: GCF_012489685.1
+  name: LjGifu_v1.2
+  aliases: [GCA_012489685.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome AP022637.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34305/GCF_012489685.1-RS_2023_06/GCF_012489685.1_LjGifu_v1.2_genomic.gff.gz
+    md5: a2e497743658f8c26c9bcdfaadc1b10e
+    sha256: fd3a16a20521d77d32315877dffd063b8d92e878a5e0c18372b08cd02d40f89f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34305/GCF_012489685.1-RS_2023_06/GCF_012489685.1_LjGifu_v1.2_assembly_report.txt
+    md5: 15e96017458758438dd22dea4724fbd5
+    sha256: 311f56c997d6762be8b6a9fc622e4dffb3f3f1f8447e7d9159e99007f12bf4da
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34305/GCF_012489685.1-RS_2023_06/GCF_012489685.1_LjGifu_v1.2_protein.faa.gz
+    md5: 25f0cba7943ddcb08a51d64d8f9cda8d
+    sha256: 1ee902f6974e644d830e7e8eae020e45888c2011e9d8bf973c7b3a319748c835
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Oncorhynchus masou formosanus
+taxid: 173242
+assembly:
+  accession: NC_008745.1
+  name: NC_008745.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008745.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus masou formosanus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008745.1&rettype=gff3&retmode=text
+    file: NC_008745.1.gff3
+    sha256: dd81a60892d0c994656eac0d293fd428a4f892fe5b1aade2b5be2017e1c3f3f3
+    md5: 543d5deb26ab93be7d7d452a3ab115b0
+    retrieved: "2026-12-06"

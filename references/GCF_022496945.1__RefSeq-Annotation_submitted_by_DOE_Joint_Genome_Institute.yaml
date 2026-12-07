@@ -1,0 +1,31 @@
+organism: Annulohypoxylon maeteangense
+taxid: 1927788
+assembly:
+  accession: GCF_022496945.1
+  name: Annmae1
+  aliases: [GCA_022496945.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/496/945/GCF_022496945.1_Annmae1/GCF_022496945.1_Annmae1_genomic.gff.gz
+    md5: 9f67874bc833106c6f4367dc53e471dc
+    sha256: c82729745b10a1a5ef538e94fde6704fb4db009a98d3912338923b875e0b24f3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/496/945/GCF_022496945.1_Annmae1/GCF_022496945.1_Annmae1_assembly_report.txt
+    md5: 9809d5a67578fe6762fead5c9d000770
+    sha256: f62eaeb01a18de04f12eecd95157515f4bb36c72f76d4e071d2f3f9f8b150033
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/496/945/GCF_022496945.1_Annmae1/GCF_022496945.1_Annmae1_protein.faa.gz
+    md5: 41986b62128d4c2d5bb00ec4144036fa
+    sha256: 13fa1277ab2690953f53a776eb2f831219a1c325c0cea04d9c9b730ba62a55cc
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Rana temporaria
+taxid: 8407
+assembly:
+  accession: NC_042226.1
+  name: NC_042226.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042226.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rana temporaria mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042226.1&rettype=gff3&retmode=text
+    file: NC_042226.1.gff3
+    sha256: 68826c7b9471b5e531ddb389202637040c2c5db841d84bece191de3b3f134300
+    md5: 8c6023bba16af6905dd01f3a3b92cfa2
+    retrieved: "2026-12-06"

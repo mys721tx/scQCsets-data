@@ -1,0 +1,28 @@
+organism: Gadus morhua
+taxid: 8049
+assembly:
+  accession: GCF_902167405.1
+  name: gadMor3.0
+  aliases: [GCA_902167405.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_002081.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8049/GCF_902167405.1-RS_2025_07/GCF_902167405.1_gadMor3.0_genomic.gff.gz
+    md5: 3678e20f797954fe8834c3a0c864ffc6
+    sha256: fc1b64e8d374bc3e5d52d46c82f1e4f096f122f59c6c302dbeb1e1bc0d06d345
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8049/GCF_902167405.1-RS_2025_07/GCF_902167405.1_gadMor3.0_assembly_report.txt
+    md5: 85348047f3b6b4249daf6ceea86f3f4f
+    sha256: 36040820c2854730650d787162b185e1edd564a956e34b4d04e9b47a585394c3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8049/GCF_902167405.1-RS_2025_07/GCF_902167405.1_gadMor3.0_protein.faa.gz
+    md5: 718f0dab7779e6890ef6305a67450b6b
+    sha256: 79542c82b57ed5b9f7daab5ce2df2e9bf5e3e34d66395fd1323dff2a2faaf705
+    retrieved: "2026-12-06"

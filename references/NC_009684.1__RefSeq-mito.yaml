@@ -1,0 +1,21 @@
+organism: Anas platyrhynchos
+taxid: 8839
+assembly:
+  accession: NC_009684.1
+  name: NC_009684.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009684.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anas platyrhynchos mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009684.1&rettype=gff3&retmode=text
+    file: NC_009684.1.gff3
+    sha256: 3d3bfcd4f1663adeaa2e887bd90b485c775dd629ecbf61870f71fb7629a24202
+    md5: 613fdc1e306b78473289c731730841d5
+    retrieved: "2026-12-06"

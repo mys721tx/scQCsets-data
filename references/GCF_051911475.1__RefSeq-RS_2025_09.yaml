@@ -1,0 +1,28 @@
+organism: Siphateles boraxobius
+taxid: 180520
+assembly:
+  accession: GCF_051911475.1
+  name: OSU_SipBor_1
+  aliases: [GCA_051911475.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NC_066714.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180520/GCF_051911475.1-RS_2025_09/GCF_051911475.1_OSU_SipBor_1_genomic.gff.gz
+    md5: 27fcc5ed64b462cb738ea0c539b0d740
+    sha256: e7e82dc028b737b4665a97a34d5b7073bdffd6fe32de552db426f32bfe3285b8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180520/GCF_051911475.1-RS_2025_09/GCF_051911475.1_OSU_SipBor_1_assembly_report.txt
+    md5: b43c987d66864536158e70acf4e8f20e
+    sha256: 4863306ad9686a3fce3232eeba81fd1154f4a4d838219eba302b3d0b5eddf3f7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180520/GCF_051911475.1-RS_2025_09/GCF_051911475.1_OSU_SipBor_1_protein.faa.gz
+    md5: 8a7cd0c0f164611f0cbab38dca918128
+    sha256: f412e043e8ad4c643593a5307ee4f669f64c4b464830e0e6f1a8819c6dcdff6f
+    retrieved: "2026-12-07"

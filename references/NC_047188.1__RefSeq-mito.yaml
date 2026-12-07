@@ -1,0 +1,21 @@
+organism: Peromyscus eremicus
+taxid: 42410
+assembly:
+  accession: NC_047188.1
+  name: NC_047188.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_047188.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Peromyscus eremicus isolate FCR176_MZFC mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_047188.1&rettype=gff3&retmode=text
+    file: NC_047188.1.gff3
+    sha256: 87fdba566953f7b034d44828c39eced42995d7e3aa01032e882f9f5d7852bad6
+    md5: fdf7ff7203b28d05364d29913df1ae67
+    retrieved: "2026-12-06"

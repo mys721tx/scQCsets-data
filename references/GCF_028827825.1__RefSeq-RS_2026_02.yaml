@@ -1,0 +1,30 @@
+organism: Penicillium malachiteum
+taxid: 1324776
+assembly:
+  accession: GCF_028827825.1
+  name: ASM2882782v1
+  aliases: [GCA_028827825.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643100.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827825.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/825/GCF_028827825.1_ASM2882782v1/GCF_028827825.1_ASM2882782v1_genomic.gff.gz
+    md5: 99b9707958e2a148510a9fd272e5a4be
+    sha256: ca166b88a5ad7c4d5ec46cdfb0777739ec2633691b40fd25fa98217c95d85831
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/825/GCF_028827825.1_ASM2882782v1/GCF_028827825.1_ASM2882782v1_assembly_report.txt
+    md5: e51b0f181f73041081e1cfd519b17d9d
+    sha256: f780d4f39f33ae8787aae7bd6f510ff29cc1941282bcdfabae768853f8162213
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/825/GCF_028827825.1_ASM2882782v1/GCF_028827825.1_ASM2882782v1_protein.faa.gz
+    md5: 53cc5c0fa8b3ab20c19c81ab3fc34227
+    sha256: 30408cdc4a882220bbd94f509a6803c941056955df4d10803ef0f8b67d0ed7cb
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Acipenser ruthenus
+taxid: 7906
+assembly:
+  accession: GCF_902713425.1
+  name: fAciRut3.2 maternal haplotype
+  aliases: [GCA_902713425.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: NC_081187.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7906/GCF_902713425.1-RS_2023_08/GCF_902713425.1_fAciRut3.2_maternal_haplotype_genomic.gff.gz
+    md5: a903e397a362212fd38ddfccb556c31a
+    sha256: 5630562af08f6ef8f4de79dd5b5e28cec68b4a7a1bdfeb3659d7dedc1e47e781
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7906/GCF_902713425.1-RS_2023_08/GCF_902713425.1_fAciRut3.2_maternal_haplotype_assembly_report.txt
+    md5: 82c1dbe57d808e7d09975f15e489a771
+    sha256: 6136a6bad3ccb911939331a8f7c8d0267e61490db016521155aeb5d6d45d432f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7906/GCF_902713425.1-RS_2023_08/GCF_902713425.1_fAciRut3.2_maternal_haplotype_protein.faa.gz
+    md5: 8e71c6af2e6b6c52d083b79a22c92c76
+    sha256: 1731158a0aab5fa16b211e6635c545489d371e47cc121afb01e986cf0afc59fb
+    retrieved: "2026-12-06"

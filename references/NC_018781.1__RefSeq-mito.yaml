@@ -1,0 +1,21 @@
+organism: Equus quagga chapmani
+taxid: 192603
+assembly:
+  accession: NC_018781.1
+  name: NC_018781.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018781.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Equus burchellii chapmani isolate 6381 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018781.1&rettype=gff3&retmode=text
+    file: NC_018781.1.gff3
+    sha256: d02afb00c51912860a624e314934816da9dd71b7e29889580948470b47441705
+    md5: d9d6baa864d5d52793094cea9df9cacb
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Monopterus albus
+taxid: 43700
+assembly:
+  accession: GCA_001952655.1
+  name: M_albus_1.0
+  aliases: [GCF_001952655.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/monopterus_albus/Monopterus_albus.M_albus_1.0.116.gff3.gz
+    sum: 29233 9414
+    sha256: ca1112c8e036d71e474309ff3b4cc07781e2f439f214abc60e9829b2300fb41c
+    md5: 51ae9ba05e7de8635e8d7d5e6e6d7805
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/952/655/GCA_001952655.1_M_albus_1.0/GCA_001952655.1_M_albus_1.0_assembly_report.txt
+    md5: 69cfb3abc50ba9cb5e3414d6a351150c
+    sha256: f99f133ab3c331a3eedc044304fb02d9aac0a38ab04b216986723551ae93c1f6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/monopterus_albus/pep/Monopterus_albus.M_albus_1.0.pep.all.fa.gz
+    sum: 13250 8461
+    sha256: 7392cb6f90e04b7fdb729d126951c5c74748b9aaca6f4a2eca58fafdbccbcca7
+    md5: 3d2d97b9a8b99d02b4fb41a09b44b697
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Cryptosporidium ubiquitum
+taxid: 857276
+assembly:
+  accession: GCA_001865345.1
+  name: ASM186534v1
+  aliases: [GCF_001865345.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/cryptosporidium_ubiquitum_gca_001865345/Cryptosporidium_ubiquitum_gca_001865345.ASM186534v1.63.gff3.gz
+    sum: 64384 268
+    sha256: 129735921efaeb147f33c50e46bbeb48656f1d9bbde2dbeb4e9f45345f34410d
+    md5: fa107049e5fbc9d9dd228d641e5cc479
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/865/345/GCA_001865345.1_ASM186534v1/GCA_001865345.1_ASM186534v1_assembly_report.txt
+    md5: 822f164ccb1c69eae786d2d258b15bc9
+    sha256: 28c725670de9c73a4db4734cae426d6e8a5ae20c598f35b30cc977b86672d2f0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/cryptosporidium_ubiquitum_gca_001865345/pep/Cryptosporidium_ubiquitum_gca_001865345.ASM186534v1.pep.all.fa.gz
+    sum: 1458 1506
+    sha256: 79484f0afc7e18c52b064b7a4f3d8623e6b5fe5a67332640b06daefa0afed4b5
+    md5: 88d100241b1faf0d60f4ad7405bf0815
+    retrieved: "2026-12-07"

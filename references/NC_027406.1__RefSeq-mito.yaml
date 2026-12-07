@@ -1,0 +1,21 @@
+organism: Gossypium hirsutum
+taxid: 3635
+assembly:
+  accession: NC_027406.1
+  name: NC_027406.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027406.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gossypium hirsutum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027406.1&rettype=gff3&retmode=text
+    file: NC_027406.1.gff3
+    sha256: 81c7b5ada5895e2a1d76468911bb445a9d59fb19b0197f8f66eccdf5ece953e7
+    md5: 3f9346101403cf943a1802eb84b70f15
+    retrieved: "2026-12-06"

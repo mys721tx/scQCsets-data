@@ -1,0 +1,28 @@
+organism: Oreochromis aureus
+taxid: 47969
+assembly:
+  accession: GCF_013358895.1
+  name: ZZ_aureus
+  aliases: [GCA_013358895.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_013750.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/47969/101/GCF_013358895.1_ZZ_aureus/GCF_013358895.1_ZZ_aureus_genomic.gff.gz
+    md5: 9fd0aebbe9977c6ad21490afdf06036a
+    sha256: 1bc0544d8438ea7ee7ff5bdc65e995fc6afcefd9fcae876d7b8e42fdee995376
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/47969/101/GCF_013358895.1_ZZ_aureus/GCF_013358895.1_ZZ_aureus_assembly_report.txt
+    md5: 69d0e6f30bdb08446b66c06b8ad44523
+    sha256: 5561fa9a61ca20c7ddc0b7c4ca5c2bccb061399f7a8239c2644ab16ae90daa70
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/47969/101/GCF_013358895.1_ZZ_aureus/GCF_013358895.1_ZZ_aureus_protein.faa.gz
+    md5: ff8bdc11f2d44867559d9585f6313ea5
+    sha256: 1d98bbcd1a0ff9e9e96e38ba35e044aa3c11af5b1fc8bc963bc9318b77e43e13
+    retrieved: "2026-12-06"

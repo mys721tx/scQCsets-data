@@ -1,0 +1,21 @@
+organism: Anser cygnoides
+taxid: 8845
+assembly:
+  accession: NC_023832.1
+  name: NC_023832.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023832.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anser cygnoides mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023832.1&rettype=gff3&retmode=text
+    file: NC_023832.1.gff3
+    sha256: 8967d2f5c5ed2927f741e733e87b690f3a41f8323276fa199d09141e6dc2dc98
+    md5: d0863a6833fd6363cd383c1121e251bd
+    retrieved: "2026-12-06"

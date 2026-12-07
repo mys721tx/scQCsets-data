@@ -1,0 +1,28 @@
+organism: Chinchilla lanigera
+taxid: 34839
+assembly:
+  accession: GCF_000276665.1
+  name: ChiLan1.0
+  aliases: [GCA_000276665.1, chiLan1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_021386.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34839/101/GCF_000276665.1_ChiLan1.0/GCF_000276665.1_ChiLan1.0_genomic.gff.gz
+    md5: 38734f77cc77dc9f09d596ab5cff9086
+    sha256: 697cdd29dd04bcc10a1c2e74b433583b301869c91ba8ee0db90e9086d56231de
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34839/101/GCF_000276665.1_ChiLan1.0/GCF_000276665.1_ChiLan1.0_assembly_report.txt
+    md5: 7cd629a87b677fb865b3ab340191fd45
+    sha256: c5cdc2cde3edfadb320735e8d53785280a481a31a1b8dab17f1c55a6cbbb5ffb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34839/101/GCF_000276665.1_ChiLan1.0/GCF_000276665.1_ChiLan1.0_protein.faa.gz
+    md5: f22535a8bc58e1acc9658302c67507e3
+    sha256: 5707142991fc7ac0ee006da9c6de666b511bfa0df02dadad4962bd7dcbb4cb1d
+    retrieved: "2026-12-06"

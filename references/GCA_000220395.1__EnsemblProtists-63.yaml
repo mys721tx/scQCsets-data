@@ -1,0 +1,30 @@
+organism: Ichthyophthirius multifiliis
+taxid: 5932
+assembly:
+  accession: GCA_000220395.1
+  name: JCVI-IMG1-V.1
+  aliases: [GCF_000220395.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/ichthyophthirius_multifiliis_gca_000220395/Ichthyophthirius_multifiliis_gca_000220395.JCVI-IMG1-V.1.63.gff3.gz
+    sum: 20300 1162
+    sha256: 365f4c2f7cc86711049a860e178bca532c65f1143534a2c8b1d2081f574294e4
+    md5: 040cd6703bbd01a9248a122592dcbe30
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/220/395/GCA_000220395.1_JCVI-IMG1-V.1/GCA_000220395.1_JCVI-IMG1-V.1_assembly_report.txt
+    md5: 1f22e718179521fce56232405461ed7f
+    sha256: bc3a15a45c41df646eb960f0b6c399d0e2fd4ff263fb0628a0b65ee9c8ef750a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/ichthyophthirius_multifiliis_gca_000220395/pep/Ichthyophthirius_multifiliis_gca_000220395.JCVI-IMG1-V.1.pep.all.fa.gz
+    sum: 44794 2237
+    sha256: 8ffcd9bbb4feda1e88b9ac3d732b7e552e816be54645303d6e2bdb88dd43fc19
+    md5: 99a97f4b7c8301c3c8d883ca21e026b0
+    retrieved: "2026-12-06"

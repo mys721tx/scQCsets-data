@@ -1,0 +1,21 @@
+organism: Xenopus laevis
+taxid: 8355
+assembly:
+  accession: NC_001573.1
+  name: NC_001573.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001573.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Xenopus laevis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001573.1&rettype=gff3&retmode=text
+    file: NC_001573.1.gff3
+    sha256: ef841c70f7b5d356c4fe43260868c17edb0892989a86a209c1c5145a3256b8a6
+    md5: 225b023d1ae358d2b874c4c6f5303f33
+    retrieved: "2026-12-06"

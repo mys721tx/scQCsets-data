@@ -1,0 +1,21 @@
+organism: Homalodisca vitripennis
+taxid: 197043
+assembly:
+  accession: NC_006899.1
+  name: NC_006899.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006899.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Homalodisca vitripennis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006899.1&rettype=gff3&retmode=text
+    file: NC_006899.1.gff3
+    sha256: b5bd4ffbde1b8183206e0a9a99fe801730dcaee69e95a89174d75bea17c4a7c0
+    md5: 7d02c35c4dcf05d9cc96577e9b24b345
+    retrieved: "2026-12-07"

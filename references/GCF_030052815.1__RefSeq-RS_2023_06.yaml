@@ -1,0 +1,31 @@
+organism: Hevea brasiliensis
+taxid: 3981
+assembly:
+  accession: GCF_030052815.1
+  name: ASM3005281v1
+  aliases: [GCA_030052815.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+plastid: NC_015308.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3981/GCF_030052815.1-RS_2023_06/GCF_030052815.1_ASM3005281v1_genomic.gff.gz
+    md5: ef841551c10d517afb379cadb94f5d89
+    sha256: 82a2a1f1cc72b264a53ecfc233d92af89397805762ea7f8eccfc2585013d5020
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3981/GCF_030052815.1-RS_2023_06/GCF_030052815.1_ASM3005281v1_assembly_report.txt
+    md5: e3ed6b2d13a04a6892bfc5794eea6697
+    sha256: 0e20cde8d26214b26f7bdf0f48546ac66b487040c79d5c5ca5597794b57b24b4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3981/GCF_030052815.1-RS_2023_06/GCF_030052815.1_ASM3005281v1_protein.faa.gz
+    md5: ae909e21f8ea29fae6c3a41479eb4acb
+    sha256: e0b531e84f7ceb066766f66dadf83562fde6458194e7b53b9bfe681a71ac5057
+    retrieved: "2026-12-06"

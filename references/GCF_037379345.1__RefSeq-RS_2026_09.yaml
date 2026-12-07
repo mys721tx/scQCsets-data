@@ -1,0 +1,28 @@
+organism: Perna viridis
+taxid: 73031
+assembly:
+  accession: GCF_037379345.1
+  name: ASM3737934v1
+  aliases: [GCA_037379345.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_018362.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/73031/GCF_037379345.1-RS_2026_09/GCF_037379345.1_ASM3737934v1_genomic.gff.gz
+    md5: 2664261c074883ad0c0feb568bbb9bd6
+    sha256: d3dcba44ecd7ca3de34d2d8ae53d88290f331a0b2185e3c4203f0d09688ac40b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/73031/GCF_037379345.1-RS_2026_09/GCF_037379345.1_ASM3737934v1_assembly_report.txt
+    md5: ca7c98aa03721d99471262864e90517d
+    sha256: e0ff380d63f94dd7ac21fdee6ff006809b0abc17fc6fc69b98ab7cb7f6708f9d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/73031/GCF_037379345.1-RS_2026_09/GCF_037379345.1_ASM3737934v1_protein.faa.gz
+    md5: 2fc4e3668908eeb2966896c7945ecf37
+    sha256: da870b2bad8f7cc08b44710db218954a82912e72e0965f5b21a53bcf1e1ee603
+    retrieved: "2026-12-07"

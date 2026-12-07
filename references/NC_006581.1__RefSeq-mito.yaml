@@ -1,0 +1,21 @@
+organism: Nicotiana tabacum
+taxid: 4097
+assembly:
+  accession: NC_006581.1
+  name: NC_006581.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006581.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nicotiana tabacum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006581.1&rettype=gff3&retmode=text
+    file: NC_006581.1.gff3
+    sha256: 323a2d7faa3eebb74fc05253095b5ff072d32f179d24a4c51030d4806af957f1
+    md5: 6652d1b5d9415347061b93e5acc3c15b
+    retrieved: "2026-12-06"

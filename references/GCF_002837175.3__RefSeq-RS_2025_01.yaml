@@ -1,0 +1,28 @@
+organism: Physeter macrocephalus
+taxid: 9755
+assembly:
+  accession: GCF_002837175.3
+  name: ASM283717v5
+  aliases: [GCA_002837175.5]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: NC_002503.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9755/GCF_002837175.3-RS_2025_01/GCF_002837175.3_ASM283717v5_genomic.gff.gz
+    md5: 34aefa541f16b806f76320642a76c9bd
+    sha256: 8ee33b0c9607e61184ab1bace1999a4777aabc7892b3384e03fe193017ec96ca
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9755/GCF_002837175.3-RS_2025_01/GCF_002837175.3_ASM283717v5_assembly_report.txt
+    md5: 1fc7b3ccb23aaab07a73ef5798d9146b
+    sha256: 5d20949b06dab2be191cd58447a5bc090536ab3860f76e0efb6c063b5cff8bf0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9755/GCF_002837175.3-RS_2025_01/GCF_002837175.3_ASM283717v5_protein.faa.gz
+    md5: c63f55769b2225f902d3957b57bfeaba
+    sha256: 123a115edfba597183e26f01280a7b46a18fb6a556fcc844cad187f9e6104b3d
+    retrieved: "2026-12-06"

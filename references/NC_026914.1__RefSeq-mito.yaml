@@ -1,0 +1,21 @@
+organism: Daphnia magna
+taxid: 35525
+assembly:
+  accession: NC_026914.1
+  name: NC_026914.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026914.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Daphnia magna mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026914.1&rettype=gff3&retmode=text
+    file: NC_026914.1.gff3
+    sha256: 086a094e18355e4ea7479ddf142ac413ed1d64a49a8e3ef3fff208971b278a91
+    md5: e669e2a3970f8683f8bcf8f139b736d9
+    retrieved: "2026-12-06"

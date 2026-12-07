@@ -1,0 +1,30 @@
+organism: Pundamilia nyererei
+taxid: 303518
+assembly:
+  accession: GCF_000239375.1
+  name: PunNye1.0
+  aliases: [GCA_000239375.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/303518/GCF_000239375.1-RS_2025_06/GCF_000239375.1_PunNye1.0_genomic.gff.gz
+    md5: 878f7bc92f76eb21120f803d16fef9df
+    sha256: ec19a589d54df7f029b3a15d9568a08095b6b4147b1c1c9137945020112d6cd5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/303518/GCF_000239375.1-RS_2025_06/GCF_000239375.1_PunNye1.0_assembly_report.txt
+    md5: 0684bdf0d63c432b38faa6844af1fa4f
+    sha256: 484736481d95bf79db1e39583dab9d65d5d6c97c8984a0a19961dd5e014788d6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/303518/GCF_000239375.1-RS_2025_06/GCF_000239375.1_PunNye1.0_protein.faa.gz
+    md5: 4c075932829080fcb175add8755e44f9
+    sha256: 1aece0f33841c9be3e25ef22a7519c0e6fa00025e0d0c09965e05ffa8600f643
+    retrieved: "2026-12-07"

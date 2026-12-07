@@ -1,0 +1,21 @@
+organism: Rhinolophus ferrumequinum korai
+taxid: 1077283
+assembly:
+  accession: NC_016191.1
+  name: NC_016191.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016191.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhinolophus ferrumequinum korai mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016191.1&rettype=gff3&retmode=text
+    file: NC_016191.1.gff3
+    sha256: c144a986cfe2a2d49f0e0017d1048f98ea0740d26864126b787a9e99b595dec3
+    md5: d9a2455019f709e9072a732984dfe0bd
+    retrieved: "2026-12-07"

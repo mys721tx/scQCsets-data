@@ -1,0 +1,21 @@
+organism: Colletotrichum fioriniae
+taxid: 710243
+assembly:
+  accession: NC_030052.1
+  name: NC_030052.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030052.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Colletotrichum fioriniae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030052.1&rettype=gff3&retmode=text
+    file: NC_030052.1.gff3
+    sha256: 26d3d21083899bce2a5a4b1ad75f824982fba35d8acf3476e9b6be9c86bf2988
+    md5: b82d8f6b21fc48658172d0812a65f439
+    retrieved: "2026-12-07"

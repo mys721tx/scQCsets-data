@@ -1,0 +1,21 @@
+organism: Panthera tigris amoyensis
+taxid: 253258
+assembly:
+  accession: NC_014770.1
+  name: NC_014770.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014770.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Panthera tigris amoyensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014770.1&rettype=gff3&retmode=text
+    file: NC_014770.1.gff3
+    sha256: f81b0ee954a1e022c89e1c98d981154217d78560e431115b18aa794c8c3795fd
+    md5: ba2d51421cab154914bb61cb1423eedd
+    retrieved: "2026-12-06"

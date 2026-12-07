@@ -1,0 +1,30 @@
+organism: Rhinocladiella mackenziei CBS 650.93
+taxid: 1442369
+assembly:
+  accession: GCA_000835555.1
+  name: Rhin_mack_CBS_650_93_V1
+  aliases: [GCF_000835555.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota2_collection/rhinocladiella_mackenziei_cbs_650_93_gca_000835555/Rhinocladiella_mackenziei_cbs_650_93_gca_000835555.Rhin_mack_CBS_650_93_V1.63.gff3.gz
+    sum: 19308 1041
+    sha256: 863c0f7445ceec435961584fc42b07d7b973e7020dd1a70e8f76176d1e6e253e
+    md5: 03d070096a4af74c11e970c00eb407b4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/835/555/GCA_000835555.1_Rhin_mack_CBS_650_93_V1/GCA_000835555.1_Rhin_mack_CBS_650_93_V1_assembly_report.txt
+    md5: 438a5b3c7c95505bf7c784b783cf140f
+    sha256: a1ed147ec15296827eb2d8d539a83b241fe1ccc662e139c27e175c193edee171
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota2_collection/rhinocladiella_mackenziei_cbs_650_93_gca_000835555/pep/Rhinocladiella_mackenziei_cbs_650_93_gca_000835555.Rhin_mack_CBS_650_93_V1.pep.all.fa.gz
+    sum: 15591 3699
+    sha256: bb3f055ee934ea1d891cf4fd9957f5c0ce6be4bcecfadb6ec1ed70b75c525ec6
+    md5: bd000f2583c45ffbd8d25a3d6a1d2161
+    retrieved: "2026-12-07"

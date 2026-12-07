@@ -1,0 +1,21 @@
+organism: Delphinus delphis
+taxid: 9728
+assembly:
+  accession: NC_036415.1
+  name: NC_036415.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036415.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Delphinus delphis isolate BS_08 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036415.1&rettype=gff3&retmode=text
+    file: NC_036415.1.gff3
+    sha256: 747f5a3574c014ad7751142952ce29a4497ec0983d9c7baa117f7d2f0ec3e157
+    md5: c76933050a9144939ae3afae9d1af36b
+    retrieved: "2026-12-06"

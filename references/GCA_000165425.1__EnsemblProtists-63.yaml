@@ -1,0 +1,30 @@
+organism: Paramecium tetraurelia
+taxid: 5888
+assembly:
+  accession: GCA_000165425.1
+  name: ASM16542v1
+  aliases: [GCF_000165425.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/paramecium_tetraurelia/Paramecium_tetraurelia.ASM16542v1.63.gff3.gz
+    sum: 26792 4546
+    sha256: 555840569a1b398ce7e7ee2453b8e7058b029f24ac010b858680e87710315188
+    md5: 38b5fd6a8d15aad9018f2b92d3760d06
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/165/425/GCA_000165425.1_ASM16542v1/GCA_000165425.1_ASM16542v1_assembly_report.txt
+    md5: 1f5a3f4d8af934c74e10a662199739a1
+    sha256: 1ba0d58f5269efb1097158700861539aa892817f85ec022b94fd8be1bf093450
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/paramecium_tetraurelia/pep/Paramecium_tetraurelia.ASM16542v1.pep.all.fa.gz
+    sum: 32363 11635
+    sha256: ed17aa119fa64dfe916f7f934c30c6b1851a8e3fd86737714cbd2a902026c91a
+    md5: a0b028748f9f13c0290f8050ebbcc9bb
+    retrieved: "2026-12-06"

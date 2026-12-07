@@ -1,0 +1,21 @@
+organism: Mustela nigripes
+taxid: 77151
+assembly:
+  accession: NC_024942.1
+  name: NC_024942.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024942.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mustela nigripes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024942.1&rettype=gff3&retmode=text
+    file: NC_024942.1.gff3
+    sha256: b8753a5f31673928c1206ad5bf72cd159e7f551f15852aa17c8226beab0e30c0
+    md5: 08d63dee50131f4863a790ad75f0b18e
+    retrieved: "2026-12-07"

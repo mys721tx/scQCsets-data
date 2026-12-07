@@ -1,0 +1,30 @@
+organism: Osmerus eperlanus
+taxid: 29151
+assembly:
+  accession: GCF_963692335.1
+  name: fOsmEpe2.1
+  aliases: [GCA_963692335.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY830042.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29151/GCF_963692335.1-RS_2024_01/GCF_963692335.1_fOsmEpe2.1_genomic.gff.gz
+    md5: 90255e0540f845acb987e4716468b114
+    sha256: e0e0890800ef0cb8bc7ac9ebad746a9944e521d3171e972bcf3cf747ee9a5ac7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29151/GCF_963692335.1-RS_2024_01/GCF_963692335.1_fOsmEpe2.1_assembly_report.txt
+    md5: d65507b20ee4ae70137bc00ec80a0769
+    sha256: 0a28f122c3defaf441ab1603bfed0dfac18b8beb254f09acc3ee09d3653c3f6f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29151/GCF_963692335.1-RS_2024_01/GCF_963692335.1_fOsmEpe2.1_protein.faa.gz
+    md5: e999e6676f42109496bd60c56a24e2a7
+    sha256: b9eaf101e2608ff4c2c8da86887a39161549827abaa03010d4279ecdc8f65615
+    retrieved: "2026-12-06"

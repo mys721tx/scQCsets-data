@@ -1,0 +1,28 @@
+organism: Sinocyclocheilus rhinocerous
+taxid: 307959
+assembly:
+  accession: GCF_001515625.1
+  name: SAMN03320098_v1.1
+  aliases: [GCA_001515625.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_027168.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307959/GCF_001515625.1-RS_2025_06/GCF_001515625.1_SAMN03320098_v1.1_genomic.gff.gz
+    md5: 1b843061f48d322e66de05d2056d71b5
+    sha256: e3ad8d4403e97ffaedbba55c13fb9abdf579ccf617fec0a82af196db430c11fb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307959/GCF_001515625.1-RS_2025_06/GCF_001515625.1_SAMN03320098_v1.1_assembly_report.txt
+    md5: edc7e97923373d53613b8cda2e9e9a53
+    sha256: 90147ad8b32292f5cc38be7d0a1a4bca5d7c2d54572a87fe1f4fc0af2e8b1c79
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307959/GCF_001515625.1-RS_2025_06/GCF_001515625.1_SAMN03320098_v1.1_protein.faa.gz
+    md5: f04204abbe08c359fe132d83c4b4aa2e
+    sha256: 01f0ecd68ad5983029b6a0b8e2bc3e91f548aafe1bfe8b5e7e2a80528a3f4d1f
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Leishmania mexicana MHOM/GT/2001/U1103
+taxid: 929439
+assembly:
+  accession: GCF_000234665.1
+  name: ASM23466v4
+  aliases: [GCA_000234665.4]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/234/665/GCF_000234665.1_ASM23466v4/GCF_000234665.1_ASM23466v4_genomic.gff.gz
+    md5: b5106282fad8031de1b968bd7a6d5670
+    sha256: ead1e755c457a0755fc719a678d1af457441230eb23931f048a1ae5506b756c4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/234/665/GCF_000234665.1_ASM23466v4/GCF_000234665.1_ASM23466v4_assembly_report.txt
+    md5: 8acdca481d7529f5136a0c6e77f1a43c
+    sha256: b249d52bad96941424af8dd5f3e7205477e7d2b6b7d4d705e13c2e8168cca572
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/234/665/GCF_000234665.1_ASM23466v4/GCF_000234665.1_ASM23466v4_protein.faa.gz
+    md5: ee6ec1ade0e4097cd6cb86743bde5bb0
+    sha256: 6231a576e8c7f4cd9c6711db5db743b89afa8a5d05ff498ef2e0ae78cd5d327b
+    retrieved: "2026-12-06"

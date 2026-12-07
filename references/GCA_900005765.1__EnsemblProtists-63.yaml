@@ -1,0 +1,32 @@
+organism: Plasmodium relictum
+taxid: 85471
+assembly:
+  accession: GCA_900005765.1
+  name: PRELSG
+  aliases: [GCF_900005765.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_relictum_gca_900005765/Plasmodium_relictum_gca_900005765.PRELSG.63.gff3.gz
+    sum: 49095 53
+    sha256: 81f35db8940c66360623d5def0f2061cbd2aec5b37026d11bf6d016b006aef71
+    md5: b95f54e0dd6123d1787dc8ca5710beb1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/005/765/GCA_900005765.1_PRELSG/GCA_900005765.1_PRELSG_assembly_report.txt
+    md5: 2ab694e6a8a1d2aee0a470b366e042b1
+    sha256: ee8c0ea779c3e44888dc5eae2268e6061ef85c13d6ab3aa1246921ea535a0eee
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_relictum_gca_900005765/pep/Plasmodium_relictum_gca_900005765.PRELSG.pep.all.fa.gz
+    sum: 47903 110
+    sha256: ca7c857ff330a1c35655a4a37ea33a510add86f9441a3db46962b704cb291760
+    md5: 38e0606b4fb49e6452189396bdf3da50
+    retrieved: "2026-12-07"

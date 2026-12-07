@@ -1,0 +1,31 @@
+organism: Erithacus rubecula
+taxid: 37610
+assembly:
+  accession: GCF_903797595.1
+  name: bEriRub2.2
+  aliases: [GCA_903797595.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_903797595.1-RS_2025_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/797/595/GCF_903797595.1_bEriRub2.2/GCF_903797595.1_bEriRub2.2_genomic.gff.gz
+    md5: af8f110bb9d8e411e47e21ed157b2d3e
+    sha256: f9f4d9b49758dbfbea65433b83d2fd0d83ebe6b88e19a818d56ab1a27f283544
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/797/595/GCF_903797595.1_bEriRub2.2/GCF_903797595.1_bEriRub2.2_assembly_report.txt
+    md5: 2b58231bd316fa758455dcac91f3ad52
+    sha256: cd5c4e630c29f49636e9ff353f1249585fb0556e6ed092c2d86ae3e3606765f3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/797/595/GCF_903797595.1_bEriRub2.2/GCF_903797595.1_bEriRub2.2_protein.faa.gz
+    md5: d0f3f8b8185d5f3b33641c022a6e5b7e
+    sha256: f75e1b92151323215c1795294cbf9751bf9b2a9a2cd730ad3a6a9a26afe09359
+    retrieved: "2026-12-06"

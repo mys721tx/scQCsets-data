@@ -1,0 +1,31 @@
+organism: Lactuca virosa
+taxid: 75947
+assembly:
+  accession: GCF_052849685.1
+  name: Lactuca_virosa_CGN04683_v6
+  aliases: [GCA_052849685.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+plastid: NC_066765.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75947/GCF_052849685.1-RS_2026_02/GCF_052849685.1_Lactuca_virosa_CGN04683_v6_genomic.gff.gz
+    md5: 4fb1c32b4245fffd75b423deb321e8e9
+    sha256: 35c391bf78756d2b1e8fe0c0df6dd27aebbebbe73e636dc721ff476403a6b001
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75947/GCF_052849685.1-RS_2026_02/GCF_052849685.1_Lactuca_virosa_CGN04683_v6_assembly_report.txt
+    md5: 993c7b8433aba59e60209fada26ac202
+    sha256: ada35652d4580ef910a7c49b91992f7bb9e414cf16b947a707e04d02da7ae170
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75947/GCF_052849685.1-RS_2026_02/GCF_052849685.1_Lactuca_virosa_CGN04683_v6_protein.faa.gz
+    md5: 51029d1d7cb58235be7891d6b4769181
+    sha256: 8faa571595cee8470e30fba8541fd03c4927ff3a0223db079739bb9fe71fb212
+    retrieved: "2026-12-07"

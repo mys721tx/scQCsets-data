@@ -1,0 +1,21 @@
+organism: Ambystoma mexicanum
+taxid: 8296
+assembly:
+  accession: NC_005797.1
+  name: NC_005797.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005797.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ambystoma mexicanum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005797.1&rettype=gff3&retmode=text
+    file: NC_005797.1.gff3
+    sha256: fece0640635bd18a331b1c6988e543eda4a95695de5407ffd480e763434c7cfe
+    md5: 7da74bf5b768c84f986dbba45a89dbb7
+    retrieved: "2026-12-06"

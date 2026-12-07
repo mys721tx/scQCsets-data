@@ -1,0 +1,21 @@
+organism: Cyprinodon tularosa
+taxid: 77115
+assembly:
+  accession: NC_028292.1
+  name: NC_028292.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028292.1
+members: null
+categories: [mito]
+notes:
+  - 'NCBI titles the record "Cyprinodon tularosa voucher LodgeLab Ctularosa_9, MSB #1231 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.'
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028292.1&rettype=gff3&retmode=text
+    file: NC_028292.1.gff3
+    sha256: d8a8d2d38ab0d7c93b20693fe3ba402e04a2e4d830c809f9b5815ee94bfcadc6
+    md5: 6d99a970d08b109afa81b7108afb1c5f
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Chinchilla lanigera
+taxid: 34839
+assembly:
+  accession: NC_021386.1
+  name: NC_021386.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021386.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chinchilla lanigera mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021386.1&rettype=gff3&retmode=text
+    file: NC_021386.1.gff3
+    sha256: 817f093c6f83e739e1790e8de41df69aa8b251895671eaba91e0ed7186901df4
+    md5: 33e71c00fcad62f61f0a3559774ee0f1
+    retrieved: "2026-12-06"

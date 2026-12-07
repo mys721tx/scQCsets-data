@@ -1,0 +1,30 @@
+organism: Perca fluviatilis
+taxid: 8168
+assembly:
+  accession: GCF_010015445.1
+  name: GENO_Pfluv_1.0
+  aliases: [GCA_010015445.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM020933.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8168/100/GCF_010015445.1_GENO_Pfluv_1.0/GCF_010015445.1_GENO_Pfluv_1.0_genomic.gff.gz
+    md5: fd5bdf929035a3e1593b74e2ce00ee44
+    sha256: 65dd84a74698ee79010d9717c011b9d0362e1fc4b5c0c242a49d48f8b88d207a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8168/100/GCF_010015445.1_GENO_Pfluv_1.0/GCF_010015445.1_GENO_Pfluv_1.0_assembly_report.txt
+    md5: a3578c3372392745e7e1a77ab113b7af
+    sha256: b7202258dfd563411c257872cb5d6e8ea38eeae978ca8d3b963f1f1eb35fb89f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8168/100/GCF_010015445.1_GENO_Pfluv_1.0/GCF_010015445.1_GENO_Pfluv_1.0_protein.faa.gz
+    md5: e33d2ceaf2398fd10f3a487ed9f08150
+    sha256: cb6d441a6db658ea9ddf327d9841ddc1d464465f9e6402f8b43e845d818dd2cc
+    retrieved: "2026-12-06"

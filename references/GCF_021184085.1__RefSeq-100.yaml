@@ -1,0 +1,28 @@
+organism: Oncorhynchus gorbuscha
+taxid: 8017
+assembly:
+  accession: GCF_021184085.1
+  name: OgorEven_v1.0
+  aliases: [GCA_021184085.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_010959.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8017/100/GCF_021184085.1_OgorEven_v1.0/GCF_021184085.1_OgorEven_v1.0_genomic.gff.gz
+    md5: 97bc390e437f770452b736f6dd8224c9
+    sha256: 511d9b0c01627271e71692439fcca8cca1441d2d9a0772387771a65632defe9d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8017/100/GCF_021184085.1_OgorEven_v1.0/GCF_021184085.1_OgorEven_v1.0_assembly_report.txt
+    md5: f2bbf37d51771afdd2e80874eaa93d21
+    sha256: a0bc983d76110d5e54c1c8f1d7123623df9b1c794b22fb8732814e4548772652
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8017/100/GCF_021184085.1_OgorEven_v1.0/GCF_021184085.1_OgorEven_v1.0_protein.faa.gz
+    md5: 74e00fcf8db9fd1d3d0a7f25eea491ed
+    sha256: e0a10140685f6075d9a57e09b738eda41b3733a4be44d6006c8069425a667361
+    retrieved: "2026-12-06"

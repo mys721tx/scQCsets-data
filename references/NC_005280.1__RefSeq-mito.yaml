@@ -1,0 +1,21 @@
+organism: Phocoena phocoena
+taxid: 9742
+assembly:
+  accession: NC_005280.1
+  name: NC_005280.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005280.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phocoena phocoena mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005280.1&rettype=gff3&retmode=text
+    file: NC_005280.1.gff3
+    sha256: 05bd77072f79513662ea1154647038dc447486737e499b1a4b2f71ed6c12dcb7
+    md5: 9a77fc7c09ea2f999a91af4d17c58b60
+    retrieved: "2026-12-06"

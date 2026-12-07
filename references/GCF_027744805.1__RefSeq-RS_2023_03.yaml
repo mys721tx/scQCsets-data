@@ -1,0 +1,30 @@
+organism: Dunckerocampus dactyliophorus
+taxid: 161453
+assembly:
+  accession: GCF_027744805.1
+  name: RoL_Ddac_1.1
+  aliases: [GCA_027744805.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161453/GCF_027744805.1-RS_2023_03/GCF_027744805.1_RoL_Ddac_1.1_genomic.gff.gz
+    md5: f0e6b54c7d60ab5695265ad1e4f1de34
+    sha256: 6417a5b5765c0fac2f72aee2c942e9ccf396e5d3f21205942887b736febf0600
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161453/GCF_027744805.1-RS_2023_03/GCF_027744805.1_RoL_Ddac_1.1_assembly_report.txt
+    md5: 7b5a99a3217d8a76d0a6f3c775973c0f
+    sha256: 18aec41a5bdb43de86db6ce325857b29615159088d4c465f02dcc904df1d10fc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161453/GCF_027744805.1-RS_2023_03/GCF_027744805.1_RoL_Ddac_1.1_protein.faa.gz
+    md5: ab1accb6cff651170fdb2ed97f6dcda3
+    sha256: 983860a9292d39b49c562d26458318ccdd5ebe537e291cba6d61fec9df91da7b
+    retrieved: "2026-12-07"

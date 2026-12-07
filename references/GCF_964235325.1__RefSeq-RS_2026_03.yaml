@@ -1,0 +1,30 @@
+organism: Thermobia domestica
+taxid: 89055
+assembly:
+  accession: GCF_964235325.1
+  name: izTheDome1.hap1.1
+  aliases: [GCA_964235325.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ174341.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89055/GCF_964235325.1-RS_2026_03/GCF_964235325.1_izTheDome1.hap1.1_genomic.gff.gz
+    md5: 17d2f819020494c11f54c6497ae52d4e
+    sha256: c6fa055579bf9c2134809f8410d51b24e9d1f98d38ddbea3501809af076c80c5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89055/GCF_964235325.1-RS_2026_03/GCF_964235325.1_izTheDome1.hap1.1_assembly_report.txt
+    md5: c272e0be55221875a87541ec4082c828
+    sha256: b9334725d2e792ada15a0400da396392e245ac6d426884c49abda7301ee011e1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89055/GCF_964235325.1-RS_2026_03/GCF_964235325.1_izTheDome1.hap1.1_protein.faa.gz
+    md5: 6fe1900f475c88cc28410178d331e8dc
+    sha256: 31d75f668c6095141abf2cb199704abaca4fa62b5cfdbff945c687e5b8286eed
+    retrieved: "2026-12-07"

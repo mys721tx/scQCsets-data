@@ -1,0 +1,21 @@
+organism: Phytophthora infestans
+taxid: 4787
+assembly:
+  accession: NC_002387.1
+  name: NC_002387.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002387.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phytophthora infestans mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002387.1&rettype=gff3&retmode=text
+    file: NC_002387.1.gff3
+    sha256: 3fdc99d39da0b67cb67263c93aa36b7a03e56b6ad3b721ee5f8b1fd609536997
+    md5: f2901a2a4164807c5946b2ca53b6c476
+    retrieved: "2026-12-06"

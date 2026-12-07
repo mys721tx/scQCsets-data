@@ -1,0 +1,30 @@
+organism: Heloderma suspectum
+taxid: 8554
+assembly:
+  accession: GCF_057233095.1
+  name: 16-S_ref
+  aliases: [GCA_057233095.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JBTBFU010000020.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8554/GCF_057233095.1-RS_2026_06/GCF_057233095.1_16-S_ref_genomic.gff.gz
+    md5: 82d03fd01d4819925290bd13e6f5653c
+    sha256: 3b18973a8bf84f47aa936a00574c872a7dd5f01fbacd59b8e2f7469fe8df692c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8554/GCF_057233095.1-RS_2026_06/GCF_057233095.1_16-S_ref_assembly_report.txt
+    md5: 46b9dee0bcf80cbf03fee45bbaae1653
+    sha256: 0bac539567abf741f4bf16f57f29367b1c9e20b1286c1c4215127912e7b6363a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8554/GCF_057233095.1-RS_2026_06/GCF_057233095.1_16-S_ref_protein.faa.gz
+    md5: fb2780f417bfc4a26b5ceae62afe7ea3
+    sha256: 7f0b23d710d8df530e896ebf23c18b636b6687d6c6d48f90b2485b6f9ac396a8
+    retrieved: "2026-12-06"

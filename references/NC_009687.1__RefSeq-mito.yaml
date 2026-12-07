@@ -1,0 +1,21 @@
+organism: Argopecten irradians
+taxid: 31199
+assembly:
+  accession: NC_009687.1
+  name: NC_009687.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009687.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Argopecten irradians mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009687.1&rettype=gff3&retmode=text
+    file: NC_009687.1.gff3
+    sha256: 1aad7681f1b828b4b8b7ab9c072e518046253d9a9eba0cde1d2e6e99aeb9793d
+    md5: 1ed359cf0254a2cbbc8e30d96f2e5e1d
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Crassostrea virginica
+taxid: 6565
+assembly:
+  accession: GCF_053477285.1
+  name: ASM5347728v1
+  aliases: [GCA_053477285.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6565/GCF_053477285.1-RS_2025_12/GCF_053477285.1_ASM5347728v1_genomic.gff.gz
+    md5: 68fd0f947fd92d7ac57dce2c26c2883d
+    sha256: c89a346c143ba182468832c3c39b28833a5b12cc33a1ca3caff11fede8ec9b9c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6565/GCF_053477285.1-RS_2025_12/GCF_053477285.1_ASM5347728v1_assembly_report.txt
+    md5: 2bf68446a18cd31025678821e307f0b5
+    sha256: 28d166b0dc978f8f6f94052de718343fa155da0d92d7c01b319139759e100bee
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6565/GCF_053477285.1-RS_2025_12/GCF_053477285.1_ASM5347728v1_protein.faa.gz
+    md5: c0aa3159921c65a22b414db8d9f115e4
+    sha256: 0b551bcbbaa1580535701b1b7c27b383fb8eb7e5464e07d227c766b401c961d3
+    retrieved: "2026-12-06"

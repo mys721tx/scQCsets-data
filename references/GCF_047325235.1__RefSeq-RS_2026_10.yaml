@@ -1,0 +1,31 @@
+organism: Durio zibethinus
+taxid: 66656
+assembly:
+  accession: GCF_047325235.1
+  name: ASM4732523v1
+  aliases: [GCA_047325235.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+plastid: NC_036829.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66656/GCF_047325235.1-RS_2026_10/GCF_047325235.1_ASM4732523v1_genomic.gff.gz
+    md5: f096e4a70af47f61b6b72b16ba8deb43
+    sha256: 98eacb036f3480066fec946768ab6e5ce36c45d66bc5f894308582f333ecb35a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66656/GCF_047325235.1-RS_2026_10/GCF_047325235.1_ASM4732523v1_assembly_report.txt
+    md5: 2a973a89e53fd02f30e2127ad3f54740
+    sha256: 608da8a38443f29502f6df246b156dd4d298404ca3b16d1f7a6549558d5f09dc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66656/GCF_047325235.1-RS_2026_10/GCF_047325235.1_ASM4732523v1_protein.faa.gz
+    md5: 5d39e9d110c728b3a7e113df87f9a85a
+    sha256: cb9cc6c57f48cb08cfeb14187ebeb3135f9a80950e6dc4cc5eee99fe37f46494
+    retrieved: "2026-12-07"

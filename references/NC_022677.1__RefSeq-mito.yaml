@@ -1,0 +1,21 @@
+organism: Nesidiocoris tenuis
+taxid: 355587
+assembly:
+  accession: NC_022677.1
+  name: NC_022677.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022677.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nesidiocoris tenuis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022677.1&rettype=gff3&retmode=text
+    file: NC_022677.1.gff3
+    sha256: 95f27e87b02f7db1c52fd6e9460ee83097f624afe87c84eda52ac674ffde62ff
+    md5: 2aac968e9b0b5b58ce4fca30396be5d9
+    retrieved: "2026-12-07"

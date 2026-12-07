@@ -1,0 +1,21 @@
+organism: Danaus plexippus
+taxid: 13037
+assembly:
+  accession: NC_021452.1
+  name: NC_021452.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021452.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Danaus plexippus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021452.1&rettype=gff3&retmode=text
+    file: NC_021452.1.gff3
+    sha256: f4a21d0d96591e8b4cc80f7bb66a9a34a8bcea177c375a5dc66240aedcb62818
+    md5: 49d3f9562da3598e4a7fa3e1137fcbc6
+    retrieved: "2026-12-06"

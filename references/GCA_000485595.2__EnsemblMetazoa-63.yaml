@@ -1,0 +1,32 @@
+organism: Priapulus caudatus
+taxid: 37621
+assembly:
+  accession: GCA_000485595.2
+  name: Priapulus_caudatus-5.0.1
+  aliases: [GCF_000485595.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/priapulus_caudatus_gca000485595v2/Priapulus_caudatus_gca000485595v2.Priapulus_caudatus-5.0.1.63.gff3.gz
+    sum: 31369 6831
+    sha256: 1242a24b0880327a7c5813704c612cc5c88aef6171d4d04c265a75bf92e1b0d6
+    md5: 8c09633242b4a586710ea18bcd4fec32
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/485/595/GCA_000485595.2_Priapulus_caudatus-5.0.1/GCA_000485595.2_Priapulus_caudatus-5.0.1_assembly_report.txt
+    md5: 303fff6d2af4444f7da71a3959934167
+    sha256: 3bdebe462c551894501d190a76c3edf7ef4502409d1f549c23e2d8508638f467
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/priapulus_caudatus_gca000485595v2/pep/Priapulus_caudatus_gca000485595v2.Priapulus_caudatus-5.0.1.pep.all.fa.gz
+    sum: 8665 5199
+    sha256: 031f3a3c74fcacb3171f76839f4da743bf0562b3e33f1c133bef8407362d0615
+    md5: b47e116deac2166f6a4179f7210cc344
+    retrieved: "2026-12-06"

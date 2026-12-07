@@ -1,0 +1,28 @@
+organism: Trichechus manatus latirostris
+taxid: 127582
+assembly:
+  accession: GCF_000243295.1
+  name: TriManLat1.0
+  aliases: [GCA_000243295.1, triMan1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: NC_010302.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/127582/GCF_000243295.1-RS_2024_01/GCF_000243295.1_TriManLat1.0_genomic.gff.gz
+    md5: d0e63268db998c2f0d032cf6d40ad1db
+    sha256: 841c6af252dbb5fa7f119156d1b5f32070b84259596b8dcb5320d40a4dc831ac
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/127582/GCF_000243295.1-RS_2024_01/GCF_000243295.1_TriManLat1.0_assembly_report.txt
+    md5: 1625e729e853cc79e10498d79033948d
+    sha256: 2dc28a15582f6a7a3aff1c22aebefb5e2b0b9ed442c29fa0fe5ac47e775fb89d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/127582/GCF_000243295.1-RS_2024_01/GCF_000243295.1_TriManLat1.0_protein.faa.gz
+    md5: 65dd5cbaaa185b47241ecd17012976dd
+    sha256: 50c0a457972088ab22ee119ab2362aa72f585362e44c784b00178c13f9b98e27
+    retrieved: "2026-12-06"

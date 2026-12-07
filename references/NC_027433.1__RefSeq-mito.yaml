@@ -1,0 +1,21 @@
+organism: Torulaspora delbrueckii
+taxid: 4950
+assembly:
+  accession: NC_027433.1
+  name: NC_027433.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027433.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Torulaspora delbrueckii strain CBS 5448 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027433.1&rettype=gff3&retmode=text
+    file: NC_027433.1.gff3
+    sha256: e5a1f19c040d0a4f08b392e78ed3211e5d79775e96621f3169d8befa031f5c84
+    md5: 920476a257f547e361408eafaae3ea27
+    retrieved: "2026-12-06"

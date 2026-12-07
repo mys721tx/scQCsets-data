@@ -1,0 +1,30 @@
+organism: Leptopilina boulardi
+taxid: 63433
+assembly:
+  accession: GCF_019393585.1
+  name: ZJU_Lbou_2.1
+  aliases: [GCA_019393585.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63433/100/GCF_019393585.1_ZJU_Lbou_2.1/GCF_019393585.1_ZJU_Lbou_2.1_genomic.gff.gz
+    md5: f4a8b18087e4cb9960f67e6ae9bf891d
+    sha256: faeee3cb0e94fcb1e9425dd157ea6f865f483a7dbedc3c11e795057dc6c0f51a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63433/100/GCF_019393585.1_ZJU_Lbou_2.1/GCF_019393585.1_ZJU_Lbou_2.1_assembly_report.txt
+    md5: 324f366184265363fbe7b6f49af2f441
+    sha256: 06a19bde43819c53485483b90a91c7bc356d0c83d7baf59f2d25d0536de62414
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63433/100/GCF_019393585.1_ZJU_Lbou_2.1/GCF_019393585.1_ZJU_Lbou_2.1_protein.faa.gz
+    md5: 3b10cadb63dcb251f2d2590e61283f2f
+    sha256: 402ce8ab0bea07d0791461c3c9be93c20baf59243413fadf6c6a695880defc43
+    retrieved: "2026-12-07"

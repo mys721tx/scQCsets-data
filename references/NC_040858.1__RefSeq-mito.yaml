@@ -1,0 +1,21 @@
+organism: Haliaeetus albicilla
+taxid: 8969
+assembly:
+  accession: NC_040858.1
+  name: NC_040858.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_040858.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Haliaeetus albicilla voucher IN1796 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_040858.1&rettype=gff3&retmode=text
+    file: NC_040858.1.gff3
+    sha256: d99ffff147a0bed452ac8b8b8a8e1a312bf231646a64e1d1c65b8916683bf7e2
+    md5: edd4c4b6ccc8102b0b1c6da223644335
+    retrieved: "2026-12-06"

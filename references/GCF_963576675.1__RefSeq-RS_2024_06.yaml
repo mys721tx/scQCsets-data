@@ -1,0 +1,30 @@
+organism: Euphorbia lathyris
+taxid: 212925
+assembly:
+  accession: GCF_963576675.1
+  name: ddEupLath1.1
+  aliases: [GCA_963576675.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY755230.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/212925/GCF_963576675.1-RS_2024_06/GCF_963576675.1_ddEupLath1.1_genomic.gff.gz
+    md5: 38902456fb082917564914ac0b2c3101
+    sha256: c3dc0bb5ba812f0524aecf0e53eb990a25d0ffeae90fb7bd97ac1162f5f9dbaf
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/212925/GCF_963576675.1-RS_2024_06/GCF_963576675.1_ddEupLath1.1_assembly_report.txt
+    md5: 324c3a37564ec23921db9994b8ddfa6a
+    sha256: 939f4931d4c315fac75c651ee587e2dae58346ac08c83adc2428acf53fb91361
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/212925/GCF_963576675.1-RS_2024_06/GCF_963576675.1_ddEupLath1.1_protein.faa.gz
+    md5: 51b042b1ccbc098d689648cd7e128547
+    sha256: e4ed0366590acbeb4a2fc15b95262233ffb6ee6034311371efb9c3f374221d0f
+    retrieved: "2026-12-07"

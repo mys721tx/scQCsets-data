@@ -1,0 +1,29 @@
+organism: Glycine max
+taxid: 3847
+assembly:
+  accession: GCF_000004515.6
+  name: Glycine_max_v4.0
+  aliases: [GCA_000004515.5]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: NC_020455.1
+plastid: NC_007942.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3847/GCF_000004515.6-RS_2025_01/GCF_000004515.6_Glycine_max_v4.0_genomic.gff.gz
+    md5: c6ac2ae207387611c372a4922e415de7
+    sha256: d38be0a76e1e8cc3e8a895db3d93c0b4c786a2df962109f54b178368c223dfdb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3847/GCF_000004515.6-RS_2025_01/GCF_000004515.6_Glycine_max_v4.0_assembly_report.txt
+    md5: bd4cb6526d4261d8bc3817618605b26c
+    sha256: 4f7928e6ea101bd23da4a23e58908cacd11e70e8be32ade15ffd6ab0db5613cb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3847/GCF_000004515.6-RS_2025_01/GCF_000004515.6_Glycine_max_v4.0_protein.faa.gz
+    md5: 912bd52f7b03a87ea6aa84a9dfba1c57
+    sha256: 27a279184d1c9501127600025275096716078d63c4cbf95518aee0e321474664
+    retrieved: "2026-12-06"

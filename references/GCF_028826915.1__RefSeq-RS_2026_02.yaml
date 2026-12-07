@@ -1,0 +1,30 @@
+organism: Penicillium bovifimosum
+taxid: 126998
+assembly:
+  accession: GCF_028826915.1
+  name: ASM2882691v1
+  aliases: [GCA_028826915.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026622719.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028826915.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/915/GCF_028826915.1_ASM2882691v1/GCF_028826915.1_ASM2882691v1_genomic.gff.gz
+    md5: fbef69556d71c60bafe80f3057267f70
+    sha256: 3df0d6c8f1be46fd62090552b31c67c914240e4822d3a898e6334afffee452c4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/915/GCF_028826915.1_ASM2882691v1/GCF_028826915.1_ASM2882691v1_assembly_report.txt
+    md5: 25d8bee34f5ec539fdcf444358e1c04c
+    sha256: 9435b194dfa3a10f3e166df0caf3d140699a17f5c02a1915d00458e6c109fb0a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/915/GCF_028826915.1_ASM2882691v1/GCF_028826915.1_ASM2882691v1_protein.faa.gz
+    md5: 24cb525fd00c2dcae433b2fbaf0f0216
+    sha256: 0e937f5835d4bb1e8b13d92b079660c2b46ad3adf11323b966ee82bdb133cd44
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Ictidomys tridecemlineatus
+taxid: 43179
+assembly:
+  accession: GCF_052094955.1
+  name: mIctTri1.hap1
+  aliases: [GCA_052094955.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM125502.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43179/GCF_052094955.1-RS_2025_11/GCF_052094955.1_mIctTri1.hap1_genomic.gff.gz
+    md5: ed9d827060fba5ca70833626423b9624
+    sha256: d8c77e05b0008f318f1cb3df868f092dd6dadb9ebc7354930c9e2de81c03dd67
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43179/GCF_052094955.1-RS_2025_11/GCF_052094955.1_mIctTri1.hap1_assembly_report.txt
+    md5: cfaa48cf6f5c60e0a7d61fedb351228a
+    sha256: cc55da888c073d3d7de30365f1efb86bb07d835eedb6c45a92f60e66f7699c5e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43179/GCF_052094955.1-RS_2025_11/GCF_052094955.1_mIctTri1.hap1_protein.faa.gz
+    md5: fddd95caafb808267d9e3421a80d8224
+    sha256: 258cda84c2ffa865819b31bf78d0dad93fe7242194245b3b643730a536d8ff11
+    retrieved: "2026-12-06"

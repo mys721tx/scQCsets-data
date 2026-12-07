@@ -1,0 +1,31 @@
+organism: Aspergillus candidus
+taxid: 41067
+assembly:
+  accession: GCF_002847045.1
+  name: Aspcand1
+  aliases: [GCA_002847045.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/847/045/GCF_002847045.1_Aspcand1/GCF_002847045.1_Aspcand1_genomic.gff.gz
+    md5: a823ad54d48b1c47bad6d14591f652b4
+    sha256: 2f3fe6306a42f056d360605428cb063ef4faf937e3a41620312c811d0912580d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/847/045/GCF_002847045.1_Aspcand1/GCF_002847045.1_Aspcand1_assembly_report.txt
+    md5: 3e79dc10d51f05013ef41538bc171ac2
+    sha256: 9301780a11970c9f16bf7198979b554a2781ba77e4d9668699649e63476fbe6f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/847/045/GCF_002847045.1_Aspcand1/GCF_002847045.1_Aspcand1_protein.faa.gz
+    md5: 3c55795d7b4dbde6c3b18a004381341b
+    sha256: ba98edaba0da8c667a372300163bfb497e7b53d3484bff9a333d26d9fd7511d5
+    retrieved: "2026-12-06"

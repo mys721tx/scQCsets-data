@@ -1,0 +1,30 @@
+organism: Adelges cooleyi
+taxid: 133065
+assembly:
+  accession: GCA_023614345.1
+  name: UGA_ACOO_1.1
+  aliases: [GCF_023614345.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/adelges_cooleyi_gca023614345v1rs/Adelges_cooleyi_gca023614345v1rs.UGA_ACOO_1.1.63.gff3.gz
+    sum: 30570 6303
+    sha256: 98106804b15291b5c258a8feb4f4868e0895b0fbcca7d8747aef6c7c98d89983
+    md5: 2ba1b7df4bbd0e70ae7215914e1d4c25
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/614/345/GCA_023614345.1_UGA_ACOO_1.1/GCA_023614345.1_UGA_ACOO_1.1_assembly_report.txt
+    md5: 1488e61dbf96c0a36c8c5a90c77a10e3
+    sha256: 630f46c74ff4253baa554e7aec9963097e73ba12f36193278f400ac596d36cb3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/adelges_cooleyi_gca023614345v1rs/pep/Adelges_cooleyi_gca023614345v1rs.UGA_ACOO_1.1.pep.all.fa.gz
+    sum: 30643 5420
+    sha256: 39b445d7be525b391051d02bca03dab2ac2f9b7c82aee8b8200deb44bdfd2f4b
+    md5: fb14dd83bfd00d146c2166a85ddd03e0
+    retrieved: "2026-12-07"

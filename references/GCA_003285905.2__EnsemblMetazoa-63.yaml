@@ -1,0 +1,30 @@
+organism: Drosophila hydei
+taxid: 7224
+assembly:
+  accession: GCA_003285905.2
+  name: DhydRS2
+  aliases: [GCF_003285905.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_hydei_gca003285905v2rs/Drosophila_hydei_gca003285905v2rs.DhydRS2.63.gff3.gz
+    sum: 42169 3993
+    sha256: 7c96bab35dda5de22585b3c4e2023d8ca695945421b14e9dc7108cc983ae2a6f
+    md5: 78cce29fa50c7040d64e0542fda91792
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/285/905/GCA_003285905.2_DhydRS2/GCA_003285905.2_DhydRS2_assembly_report.txt
+    md5: 5c1aa1749fa329d7bc63c2ab9c2f0a98
+    sha256: 8ce2c434d5441dfadc32f74d72f502e0caf898db782b7aa0dcf236f209d46f43
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_hydei_gca003285905v2rs/pep/Drosophila_hydei_gca003285905v2rs.DhydRS2.pep.all.fa.gz
+    sum: 47140 5779
+    sha256: 72ec753c7d40687c0d191613169e559da217e4fba5bc467d22a2fc9750d61269
+    md5: db229136b2de4d4a193faf4854e5feaf
+    retrieved: "2026-12-06"

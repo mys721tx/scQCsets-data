@@ -1,0 +1,32 @@
+organism: Gouania willdenowi
+taxid: 441366
+assembly:
+  accession: GCA_900634775.1
+  name: fGouWil2.1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_900634775.1. The RefSeq assembly pairs with GCA_900634775.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/gouania_willdenowi/Gouania_willdenowi.fGouWil2.1.116.gff3.gz
+    sum: 31296 16232
+    sha256: 294d8cb57dfb78291836b735036e23b2f08f12ee0c4572d937b95164d45af1ef
+    md5: 3b937662623a2cbfb1d9f3c9037cdcd5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/634/775/GCA_900634775.1_fGouWil2.1/GCA_900634775.1_fGouWil2.1_assembly_report.txt
+    md5: de43bb3b93a492248ed5c2e9d681da82
+    sha256: 8aed8db778cd40956c441449602c41eb3e452d5a27d059ef7f5ad0abe24349c6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/gouania_willdenowi/pep/Gouania_willdenowi.fGouWil2.1.pep.all.fa.gz
+    sum: 10127 10697
+    sha256: 5da5e3a84a7754afddbb03f30e2221fd9786ab9a1db665b882ca75d0ea7029bf
+    md5: c6ae5e05d8e81e04968561a8ea748c9c
+    retrieved: "2026-12-07"

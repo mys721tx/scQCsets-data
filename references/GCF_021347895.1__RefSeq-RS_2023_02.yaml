@@ -1,0 +1,30 @@
+organism: Acanthochromis polyacanthus
+taxid: 80966
+assembly:
+  accession: GCF_021347895.1
+  name: KAUST_Apoly_ChrSc
+  aliases: [GCA_021347895.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM038078.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80966/GCF_021347895.1-RS_2023_02/GCF_021347895.1_KAUST_Apoly_ChrSc_genomic.gff.gz
+    md5: bce3d679d802218eb9389d40b888ef65
+    sha256: 42f279a0fe8e32d2e2f90acb2d79294512b0f56575cdab325b71010da5688ade
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80966/GCF_021347895.1-RS_2023_02/GCF_021347895.1_KAUST_Apoly_ChrSc_assembly_report.txt
+    md5: 3ed59f03ea42c44f262569d5279d0e73
+    sha256: ffc423b3ac1158c5d96a3f0ea5d7d6f84430f4728affd70265d9635010418104
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80966/GCF_021347895.1-RS_2023_02/GCF_021347895.1_KAUST_Apoly_ChrSc_protein.faa.gz
+    md5: cf497ebde3e5852661f300816380ed1d
+    sha256: 2964ba5cce9fcd204ac64e30df7329f53717f485c6828390f83b5d2cedf74a9c
+    retrieved: "2026-12-07"

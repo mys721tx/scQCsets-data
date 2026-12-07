@@ -1,0 +1,33 @@
+organism: Physeter macrocephalus
+taxid: 9755
+assembly:
+  accession: GCA_002837175.2
+  name: ASM283717v2
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_002837175.2. The RefSeq assembly pairs with GCA_002837175.5. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/physeter_catodon/Physeter_catodon.ASM283717v2.116.gff3.gz
+    sum: 56212 14002
+    sha256: b7a433d068d3e13c95108af8d290af9397309574de144598b3cbd8accc9bfe7c
+    md5: 90aed7d1d57aaa912c350fceaee8558d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/837/175/GCA_002837175.2_ASM283717v2/GCA_002837175.2_ASM283717v2_assembly_report.txt
+    md5: 623b835c9c8971a0dba287951ec5037a
+    sha256: a88eced7cd5201841cda063386459ac56d9d058c7e6acc97b692e5fd705c441a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/physeter_catodon/pep/Physeter_catodon.ASM283717v2.pep.all.fa.gz
+    sum: 168 8093
+    sha256: 87b080b8b6fde321660ded953b173316c233efa17ece53aeca22324a5215501f
+    md5: ba962393dfc2f577c9e287a7d70cd962
+    retrieved: "2026-12-06"

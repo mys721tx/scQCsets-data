@@ -1,0 +1,30 @@
+organism: Delphinus delphis
+taxid: 9728
+assembly:
+  accession: GCF_949987515.2
+  name: mDelDel1.2
+  aliases: [GCA_949987515.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX465349.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9728/GCF_949987515.2-RS_2024_10/GCF_949987515.2_mDelDel1.2_genomic.gff.gz
+    md5: 82c753232c72da439724f806136876eb
+    sha256: 5792043e6a459b5b4c516586df1f873247af1f144a51b40f31a798519a8a2e14
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9728/GCF_949987515.2-RS_2024_10/GCF_949987515.2_mDelDel1.2_assembly_report.txt
+    md5: a3e7b21e7b4b67c4f6d04c5fe54e6a17
+    sha256: ae5c191d31d1e9c76426f7529f19944fedc65043ebb7f6e1a48a3c6d44b5d3ae
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9728/GCF_949987515.2-RS_2024_10/GCF_949987515.2_mDelDel1.2_protein.faa.gz
+    md5: 698f147d6b02b555fdeb010a05c63144
+    sha256: 6426e5a1714275435414e43d800dddf6e1cf0344fc62a57db81361fbe286bcb3
+    retrieved: "2026-12-06"

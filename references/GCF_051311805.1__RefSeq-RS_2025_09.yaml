@@ -1,0 +1,30 @@
+organism: Agelaius phoeniceus
+taxid: 39638
+assembly:
+  accession: GCF_051311805.1
+  name: bAgePho1.hap1
+  aliases: [GCA_051311805.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM119748.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39638/GCF_051311805.1-RS_2025_09/GCF_051311805.1_bAgePho1.hap1_genomic.gff.gz
+    md5: 9dd07ed0cc7eff19742f11f1c70efb2e
+    sha256: 962c5a15343fb9da44fb1d48028a9b423175c87ebcd130ecfe97de49e8f55a76
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39638/GCF_051311805.1-RS_2025_09/GCF_051311805.1_bAgePho1.hap1_assembly_report.txt
+    md5: 67940d407d9501f4e4b4247a9e3f07a9
+    sha256: c5c037c3322e52126b0e8649d9db75559a42c8c62171090054b75342185efcb9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39638/GCF_051311805.1-RS_2025_09/GCF_051311805.1_bAgePho1.hap1_protein.faa.gz
+    md5: 684a14c41a6877097618edaff74b3e43
+    sha256: 46b6097cef8ff6dd44e662746249626f7b85cf344aeb8b42eec156b341640e67
+    retrieved: "2026-12-06"

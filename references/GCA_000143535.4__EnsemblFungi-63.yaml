@@ -1,0 +1,30 @@
+organism: Botrytis cinerea B05.10
+taxid: 332648
+assembly:
+  accession: GCA_000143535.4
+  name: ASM83294v1
+  aliases: [GCF_000143535.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/botrytis_cinerea/Botrytis_cinerea.ASM83294v1.63.gff3.gz
+    sum: 33599 1830
+    sha256: 915b52f81434cf248454a79e9d69b71d75278abc5323091c0f17a52cbc2439ee
+    md5: c28f651556f2b29f182b03d00be2e7da
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/143/535/GCA_000143535.4_ASM14353v4/GCA_000143535.4_ASM14353v4_assembly_report.txt
+    md5: c880637d9d1a1d8f1a5cbfdc0e1e78cc
+    sha256: 7190f879f13a10d386b73f6d5d0013017b050cfba065ec1c9c2a52b684b6a33a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/botrytis_cinerea/pep/Botrytis_cinerea.ASM83294v1.pep.all.fa.gz
+    sum: 8184 3983
+    sha256: af0330476657789e09bc5bb1971c0b615793e1e68c99d22934a59a8b17516adf
+    md5: 45036903ac1b65c66c8bf587ae7c6e28
+    retrieved: "2026-12-06"

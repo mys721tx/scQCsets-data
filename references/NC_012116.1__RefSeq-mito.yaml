@@ -1,0 +1,21 @@
+organism: Carica papaya
+taxid: 3649
+assembly:
+  accession: NC_012116.1
+  name: NC_012116.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012116.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Carica papaya mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012116.1&rettype=gff3&retmode=text
+    file: NC_012116.1.gff3
+    sha256: 00b1e960ff339873e947752402e7df964c344b1b88025b3047d0080abdbcd5dd
+    md5: 5fd90716bc2273f368665e9068856a1c
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Syngnathus typhle
+taxid: 161592
+assembly:
+  accession: GCF_033458585.1
+  name: RoL_Styp_1.0
+  aliases: [GCA_033458585.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM065978.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161592/GCF_033458585.1-RS_2023_12/GCF_033458585.1_RoL_Styp_1.0_genomic.gff.gz
+    md5: e2198c2ac70ba653b9dd371759feb02a
+    sha256: c8aeb5b83b67d7c37b9a70f1feb1bcb6483f3a8339a20663a1d25733f064c69f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161592/GCF_033458585.1-RS_2023_12/GCF_033458585.1_RoL_Styp_1.0_assembly_report.txt
+    md5: 4cc38ef624e09eb19dafc63386065c32
+    sha256: 5aa0ca7e1ccc9c2d5e1820d6c895114ecc9c3829aa50a978ed3f2535d5a987ff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161592/GCF_033458585.1-RS_2023_12/GCF_033458585.1_RoL_Styp_1.0_protein.faa.gz
+    md5: 820ba367aadda069466d1908e00ab3b1
+    sha256: 76a455fe59c543234674e8fd426686d08a707dd04dce9ad72ceeef823c2c42f7
+    retrieved: "2026-12-07"

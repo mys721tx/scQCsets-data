@@ -1,0 +1,31 @@
+organism: Protomyces lactucae-debilis
+taxid: 2754530
+assembly:
+  accession: GCF_002105105.1
+  name: Prola1
+  aliases: [GCA_002105105.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/105/105/GCF_002105105.1_Prola1/GCF_002105105.1_Prola1_genomic.gff.gz
+    md5: feec97911ba884d5afebd52ddc5925cd
+    sha256: 9b1b0f7da581eae22565bedac33b84894147e01fe426a6de65ded3151152ec79
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/105/105/GCF_002105105.1_Prola1/GCF_002105105.1_Prola1_assembly_report.txt
+    md5: 96e58ff9eed8c2f393e6d2500b8a5972
+    sha256: 5455ec794170f1e345e0ce099e9d14d05e895fbd9a74575141eca4d78885c1a3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/105/105/GCF_002105105.1_Prola1/GCF_002105105.1_Prola1_protein.faa.gz
+    md5: d8ce46a6b9b8c65e093ea2d4e3298145
+    sha256: 92485d2860e1b3a22eea49f2c43617818cb945dc62e0e0056cdef36a8cc54b00
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Cryptosporidium bovis
+taxid: 310047
+assembly:
+  accession: GCF_009768925.1
+  name: ASM976892v2
+  aliases: [GCA_009768925.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_South_China_Agricultural_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by South China Agricultural University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/768/925/GCF_009768925.1_ASM976892v2/GCF_009768925.1_ASM976892v2_genomic.gff.gz
+    md5: e070fcc1e28464a85b2126972b964452
+    sha256: bc408c6b02675ea9a613e5620b5ae8267dc1b3813ab7d326214a0fc8b88a70cd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/768/925/GCF_009768925.1_ASM976892v2/GCF_009768925.1_ASM976892v2_assembly_report.txt
+    md5: b9c2fe14333734640ad255faef0f9828
+    sha256: 615fdfb4e15a7c6c4464b0c21ebfd38ec7739a4319d77f4d3d398cf6fdea4c80
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/768/925/GCF_009768925.1_ASM976892v2/GCF_009768925.1_ASM976892v2_protein.faa.gz
+    md5: 382a461015c9e8436923d25100972d4a
+    sha256: beb9b774d38e69cd6ee7eab07eac2448f5acdb831e8b1f82d90f2d70b3810267
+    retrieved: "2026-12-07"

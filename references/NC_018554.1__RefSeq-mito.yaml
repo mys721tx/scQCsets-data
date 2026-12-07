@@ -1,0 +1,21 @@
+organism: Malus domestica
+taxid: 3750
+assembly:
+  accession: NC_018554.1
+  name: NC_018554.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018554.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Malus x domestica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018554.1&rettype=gff3&retmode=text
+    file: NC_018554.1.gff3
+    sha256: 2fac63a675c190d45e1a3432dc3a55440a731e79efff8d5b587e0f7bbd8873c4
+    md5: b762d12d5ab58a7e0a81a017a08ae77a
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Erythranthe guttata
+taxid: 4155
+assembly:
+  accession: NC_018041.1
+  name: NC_018041.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018041.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mimulus guttatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018041.1&rettype=gff3&retmode=text
+    file: NC_018041.1.gff3
+    sha256: f8dbf4c68bb14e3cf4fa2f98c23c50820b115d78e2d5c72543739a5a9f8e4b3f
+    md5: 965366f31b638a994e8374d196da8868
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Columba livia
+taxid: 8932
+assembly:
+  accession: NC_013978.1
+  name: NC_013978.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013978.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Columba livia mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013978.1&rettype=gff3&retmode=text
+    file: NC_013978.1.gff3
+    sha256: af46652ab0eb8a75e2b240a610778165fc78598223d8ee74a6753ebc8fd21e8f
+    md5: 87bc28b4130629f27eb8ccd609cb585a
+    retrieved: "2026-12-06"

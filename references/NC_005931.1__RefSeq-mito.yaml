@@ -1,0 +1,21 @@
+organism: Strigops habroptila
+taxid: 2489341
+assembly:
+  accession: NC_005931.1
+  name: NC_005931.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005931.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Strigops habroptilus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005931.1&rettype=gff3&retmode=text
+    file: NC_005931.1.gff3
+    sha256: 5d215e276348a71d67761cd60f6e30ff65fe7aaad53d8ae113f0578d4337b70e
+    md5: 2bc2c9427c25346823008314903697fa
+    retrieved: "2026-12-07"

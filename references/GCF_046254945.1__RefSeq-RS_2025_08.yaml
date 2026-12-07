@@ -1,0 +1,28 @@
+organism: Alosa pseudoharengus
+taxid: 34774
+assembly:
+  accession: GCF_046254945.1
+  name: YU_APseudo_1.1
+  aliases: [GCA_046254945.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NC_009576.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34774/GCF_046254945.1-RS_2025_08/GCF_046254945.1_YU_APseudo_1.1_genomic.gff.gz
+    md5: 4ea6bc6202eae5d92323e1971cdffc57
+    sha256: 4c5243c6a85d529b2a40f73d4d9b97540cc67628c1dae6f717acad5f9f877cbd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34774/GCF_046254945.1-RS_2025_08/GCF_046254945.1_YU_APseudo_1.1_assembly_report.txt
+    md5: 6849ebe5c34e94265e420598c6f88f04
+    sha256: f40be35872c226f3304fb6605d77675b28f0e2248af1572ada8f9578c342232a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34774/GCF_046254945.1-RS_2025_08/GCF_046254945.1_YU_APseudo_1.1_protein.faa.gz
+    md5: 0d4d1a24c545aac6db061274d98f85a9
+    sha256: 8523c0f680612442a098f28354281f485ea376060a7f7898ee768e0e69e4fe92
+    retrieved: "2026-12-06"

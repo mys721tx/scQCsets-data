@@ -1,0 +1,30 @@
+organism: Amphiprion ocellaris
+taxid: 80972
+assembly:
+  accession: GCA_022539595.1
+  name: ASM2253959v1
+  aliases: [GCF_022539595.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MT
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/amphiprion_ocellaris/Amphiprion_ocellaris.ASM2253959v1.116.gff3.gz
+    sum: 1301 23804
+    sha256: 768e77cd574286b06faba60c5e58f02b129cc3ff1d11b745fc7711fcc87c61b5
+    md5: 8f3e5725ca6304b727fce267bc5eaace
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/539/595/GCA_022539595.1_ASM2253959v1/GCA_022539595.1_ASM2253959v1_assembly_report.txt
+    md5: 4e4f6a9ad6b3629cfb7d69f1dc984d5d
+    sha256: 63db20b079d28ed93a7f63d57b40f1f109745bd9a17a7f401f43f062e3826fd3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/amphiprion_ocellaris/pep/Amphiprion_ocellaris.ASM2253959v1.pep.all.fa.gz
+    sum: 48209 13861
+    sha256: aea70230261aad0e323e83c98361db18f5e3bf2d1c7dfc07a727c0a77e540546
+    md5: bd6af9da68327d51bd8faf9fea84389c
+    retrieved: "2026-12-07"

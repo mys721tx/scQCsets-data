@@ -1,0 +1,21 @@
+organism: Saimiri boliviensis boliviensis
+taxid: 39432
+assembly:
+  accession: NC_018096.1
+  name: NC_018096.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018096.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saimiri boliviensis boliviensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018096.1&rettype=gff3&retmode=text
+    file: NC_018096.1.gff3
+    sha256: 819f98d850820946c4e76a7ccdeb7d6193714481766f7596290b6c08ddd05d40
+    md5: a0c3d6d96f4f99d8ac5d265694b78169
+    retrieved: "2026-12-06"

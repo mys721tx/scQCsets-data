@@ -1,0 +1,30 @@
+organism: Taudactylus pleione
+taxid: 3041213
+assembly:
+  accession: GCF_031769625.1
+  name: aTauple2
+  aliases: [GCA_031769625.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM062684.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3041213/GCF_031769625.1-RS_2026_09/GCF_031769625.1_aTauple2_genomic.gff.gz
+    md5: 39623bf3042d0b6b9f9dc8573f70ceaa
+    sha256: f4fa8779d7dbcb2f27ad697b120a8ed21eaa68a9f9222b24bbce58262f1bde42
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3041213/GCF_031769625.1-RS_2026_09/GCF_031769625.1_aTauple2_assembly_report.txt
+    md5: d6f65b20c760557bed24b26432d66c40
+    sha256: 4504505193bad1c8fc5509644cd5ce839603f60ec14c76dc38003f7ca9df4fe5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3041213/GCF_031769625.1-RS_2026_09/GCF_031769625.1_aTauple2_protein.faa.gz
+    md5: 8271f07326b17f35c4bf97e3db1236d8
+    sha256: e7f179020440c5ae1a98440a190542c333051d52ab80a71929827023b7819dde
+    retrieved: "2026-12-07"

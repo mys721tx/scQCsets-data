@@ -1,0 +1,30 @@
+organism: Ochotona curzoniae
+taxid: 130825
+assembly:
+  accession: GCF_017591425.1
+  name: NIBS_Ocur_1.0
+  aliases: [GCA_017591425.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM030144.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/130825/100/GCF_017591425.1_NIBS_Ocur_1.0/GCF_017591425.1_NIBS_Ocur_1.0_genomic.gff.gz
+    md5: 2c963a9c33cae3a7baec81eb32831d32
+    sha256: ca16f831b11822b149c7a5a1b86b855c4be7a8d02ec0e513b3c1775bdef4a4b3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/130825/100/GCF_017591425.1_NIBS_Ocur_1.0/GCF_017591425.1_NIBS_Ocur_1.0_assembly_report.txt
+    md5: c967ba10d3ff43b65f6eacb12e8d6d7b
+    sha256: 61b15f8b25e70df6e316a128d0684f115cd236d1a4b70adbb175ba8319204f95
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/130825/100/GCF_017591425.1_NIBS_Ocur_1.0/GCF_017591425.1_NIBS_Ocur_1.0_protein.faa.gz
+    md5: 1942ad1c6cbcc9db58466ccf6c5bf657
+    sha256: f8071558a9aec1c49ad4469059a7c71a2cc75572979174c3e19e4102adae510c
+    retrieved: "2026-12-07"

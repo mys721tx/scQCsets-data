@@ -1,0 +1,30 @@
+organism: Rhagoletis pomonella
+taxid: 28610
+assembly:
+  accession: GCF_013731165.1
+  name: Rhpom_1.0
+  aliases: [GCA_013731165.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28610/100/GCF_013731165.1_Rhpom_1.0/GCF_013731165.1_Rhpom_1.0_genomic.gff.gz
+    md5: aced538cd8213f9c0d8dcdd5b927d4e2
+    sha256: 85226315eda029638e8b838e4c8a4368f96f945489f5977c498471a1a7101a54
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28610/100/GCF_013731165.1_Rhpom_1.0/GCF_013731165.1_Rhpom_1.0_assembly_report.txt
+    md5: 9bbda3adbddcd3418902b44cb1af902a
+    sha256: 32aedb15b2499865232cd9ea77a1b80b233017e7f561569e489f5d4ae05bbfcb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28610/100/GCF_013731165.1_Rhpom_1.0/GCF_013731165.1_Rhpom_1.0_protein.faa.gz
+    md5: 4b6ca7762e2a0451b03e6abf6b2bd1f1
+    sha256: 007d3ea310c3e2d318ce519779bfbc3dab24df77e14e1997296769461fc04fd3
+    retrieved: "2026-12-06"

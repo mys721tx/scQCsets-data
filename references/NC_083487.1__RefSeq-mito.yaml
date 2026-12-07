@@ -1,0 +1,21 @@
+organism: Anopheles gambiae
+taxid: 7165
+assembly:
+  accession: NC_083487.1
+  name: NC_083487.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_083487.1
+members: null
+categories: [mito]
+notes:
+  - 'NCBI titles the record "Anopheles gambiae genome assembly, organelle: mitochondrion". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.'
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_083487.1&rettype=gff3&retmode=text
+    file: NC_083487.1.gff3
+    sha256: 9ec0f85cefb9000da449ee5aec4ac5abcae40512bebe7514fd6de60e49b141b1
+    md5: 3f615b0f5391a6a9504d2a6bc506576c
+    retrieved: "2026-12-06"

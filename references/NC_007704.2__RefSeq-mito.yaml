@@ -1,0 +1,21 @@
+organism: Cervus elaphus
+taxid: 9860
+assembly:
+  accession: NC_007704.2
+  name: NC_007704.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007704.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cervus elaphus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007704.2&rettype=gff3&retmode=text
+    file: NC_007704.2.gff3
+    sha256: 9a2b34c40a7584c5b6746f4d6f7a655c125e99d0f075e0b3c0f8306e2386cf51
+    md5: 1c21783ab7fe35f22737d01233028e13
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Rhodamnia argentea
+taxid: 178133
+assembly:
+  accession: GCF_020921035.1
+  name: ASM2092103v1
+  aliases: [GCA_020921035.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/178133/101/GCF_020921035.1_ASM2092103v1/GCF_020921035.1_ASM2092103v1_genomic.gff.gz
+    md5: fe248146cda46de979c0cb4c735676ac
+    sha256: 380093e56ac9acd1c25e600f4abc22ae17f0f1a2a9a649dddadc25ef83de3240
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/178133/101/GCF_020921035.1_ASM2092103v1/GCF_020921035.1_ASM2092103v1_assembly_report.txt
+    md5: 5336ba2cff1bf66c8a597d51c4d9bcea
+    sha256: 3c3d958c849b4e70b22caa1ea7ad32d34d482d37b78a9db792c343bd196fed08
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/178133/101/GCF_020921035.1_ASM2092103v1/GCF_020921035.1_ASM2092103v1_protein.faa.gz
+    md5: 19363db5c2fe204f7b3e7881537bb61d
+    sha256: 3a56706f92275ebb6b0d65fb537c1fe96633ff76c814373252fb011e0b4fd1a9
+    retrieved: "2026-12-07"

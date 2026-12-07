@@ -1,0 +1,28 @@
+organism: Palaemon carinicauda
+taxid: 392227
+assembly:
+  accession: GCF_036898095.1
+  name: ASM3689809v2
+  aliases: [GCA_036898095.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: NC_012566.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/392227/GCF_036898095.1-RS_2024_09/GCF_036898095.1_ASM3689809v2_genomic.gff.gz
+    md5: d2e904cf0e5bdd0254f904def8c0a995
+    sha256: e7f5c23f972b4c5c6bf49d943ffe07ce7f142d7b1ecd03514b2bb5f75d5f693b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/392227/GCF_036898095.1-RS_2024_09/GCF_036898095.1_ASM3689809v2_assembly_report.txt
+    md5: 189eda92f8143454039ee2c224fc34ad
+    sha256: ff264b3bc9a18d78e9a1b2e67a5c775476b24f670d3dc7b3e8ade17a4dfe5f9b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/392227/GCF_036898095.1-RS_2024_09/GCF_036898095.1_ASM3689809v2_protein.faa.gz
+    md5: 8d4ddbfd0fff5a4c8155f76b6de1f59a
+    sha256: 8490c77ceed3773743c59307c78944717521305871eb6911129425d2c1c91027
+    retrieved: "2026-12-07"

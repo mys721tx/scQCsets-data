@@ -1,0 +1,30 @@
+organism: Trichogramma pretiosum
+taxid: 7493
+assembly:
+  accession: GCF_000599845.2
+  name: Tpre_2.0
+  aliases: [GCA_000599845.3]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7493/101/GCF_000599845.2_Tpre_2.0/GCF_000599845.2_Tpre_2.0_genomic.gff.gz
+    md5: 17d1be24306456d8c3b815c3a452267e
+    sha256: 5ffe81ba9e09c650248183105287d528fb5068fbaa460c6cc6bfba808fdfaceb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7493/101/GCF_000599845.2_Tpre_2.0/GCF_000599845.2_Tpre_2.0_assembly_report.txt
+    md5: d5a9a57a5d26bd081fdd875e68b86c49
+    sha256: b5415148130bccb0f99f3507e5c2dd9523f63bf343694b8134630be890e53220
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7493/101/GCF_000599845.2_Tpre_2.0/GCF_000599845.2_Tpre_2.0_protein.faa.gz
+    md5: 38d8ea8f9f41bdbd4485428a3d4c5687
+    sha256: 83fbcf2d879b2f8522cafe20506543a8b74a1fb6acf755adf8db714d99c5fde1
+    retrieved: "2026-12-06"

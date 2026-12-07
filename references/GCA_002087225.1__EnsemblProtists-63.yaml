@@ -1,0 +1,30 @@
+organism: Trypanosoma theileri
+taxid: 67003
+assembly:
+  accession: GCA_002087225.1
+  name: Tth v3
+  aliases: [GCF_002087225.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_euglenozoa1_collection/trypanosoma_theileri_gca_002087225/Trypanosoma_theileri_gca_002087225.Tth_v3.63.gff3.gz
+    sum: 50917 799
+    sha256: 9b5cb9ee74788455cfbfb003fee649b92274e378008545ec1753951e8b6879c8
+    md5: 4b649bb5b81108a95d1526fa9a5b21c1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/087/225/GCA_002087225.1_Tth_v3/GCA_002087225.1_Tth_v3_assembly_report.txt
+    md5: b7c7a56e542869c8b18d441efa18a2a1
+    sha256: ad835ab8421613d0ea55f2b927cf2dd37d84c64044cf485871bd04b3e3518443
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_euglenozoa1_collection/trypanosoma_theileri_gca_002087225/pep/Trypanosoma_theileri_gca_002087225.Tth_v3.pep.all.fa.gz
+    sum: 50104 3588
+    sha256: 7a38cc36aaefc2b65a257976c8338099db920116e7503347ce9493683ade6c8d
+    md5: 056805a45393842378d1b35bac6ec03d
+    retrieved: "2026-12-07"

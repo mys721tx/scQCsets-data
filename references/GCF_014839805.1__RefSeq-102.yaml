@@ -1,0 +1,28 @@
+organism: Manduca sexta
+taxid: 7130
+assembly:
+  accession: GCF_014839805.1
+  name: JHU_Msex_v1.0
+  aliases: [GCA_014839805.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_010266.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7130/102/GCF_014839805.1_JHU_Msex_v1.0/GCF_014839805.1_JHU_Msex_v1.0_genomic.gff.gz
+    md5: 5889abca2af76832f2d62bc7e6fa4787
+    sha256: 375541c4bfdb7f5ccda9272ae604d494347b548c2128a039aaa4da04ed2399e5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7130/102/GCF_014839805.1_JHU_Msex_v1.0/GCF_014839805.1_JHU_Msex_v1.0_assembly_report.txt
+    md5: bc126c612f9d9c2d7dbce9794923d741
+    sha256: b23d469ccbc63cf1c83ae3973f11933e6215b38d333b262ae99d6cb3a0f47ffa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7130/102/GCF_014839805.1_JHU_Msex_v1.0/GCF_014839805.1_JHU_Msex_v1.0_protein.faa.gz
+    md5: 592b71e7e9bee03db2abe435cd6fcaab
+    sha256: 5db3cc8518f14e2d33c5a461346914c8579f7d3005e5a719b34843a8af0985bf
+    retrieved: "2026-12-06"

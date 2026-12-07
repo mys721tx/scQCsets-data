@@ -1,0 +1,31 @@
+organism: Aegilops tauschii subsp. strangulata
+taxid: 200361
+assembly:
+  accession: GCF_002575655.3
+  name: Aet v6.0
+  aliases: [GCA_002575655.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+plastid: NC_022133.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/200361/GCF_002575655.3-RS_2025_04/GCF_002575655.3_Aet_v6.0_genomic.gff.gz
+    md5: 2f3caadd482cb23d4163cb076174b894
+    sha256: 3f57d5dda495bfc6965082b97f057d3216ec0e6ff4f2b396dda934fd76b68840
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/200361/GCF_002575655.3-RS_2025_04/GCF_002575655.3_Aet_v6.0_assembly_report.txt
+    md5: 0e0b6ad0a10a6e013c2bf6af9b472631
+    sha256: efd275f62c6aaaef68eb89aa6596a1c8109146c9d1dbff42dd62ba6665d77447
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/200361/GCF_002575655.3-RS_2025_04/GCF_002575655.3_Aet_v6.0_protein.faa.gz
+    md5: b6c5bcbedecb9d9cffb82c0d70eaf1ce
+    sha256: c135ee8be2c1c01768e892fad9521789eb0df7b655e515776ff75e03c6820e97
+    retrieved: "2026-12-06"

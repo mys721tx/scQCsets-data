@@ -1,0 +1,30 @@
+organism: Diabrotica virgifera virgifera
+taxid: 50390
+assembly:
+  accession: GCA_917563875.2
+  name: PGI_DIABVI_V3a
+  aliases: [GCF_917563875.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/diabrotica_virgifera_gca917563875v2rs/Diabrotica_virgifera_gca917563875v2rs.PGI_DIABVI_V3a.63.gff3.gz
+    sum: 42521 6913
+    sha256: bb5ae98a7046d60edbf0aa69072828fe3dc9158fee390f3f84ae48188d6c7a11
+    md5: 3080ae589a464b90044711fbab1ea5d5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/917/563/875/GCA_917563875.2_PGI_DIABVI_V3a/GCA_917563875.2_PGI_DIABVI_V3a_assembly_report.txt
+    md5: 5a023db6ad1f12044682317a73833712
+    sha256: 8b76d7f0f0c65d5dd33793b8f50a459db6b1115422031371fb4346b92a169ad4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/diabrotica_virgifera_gca917563875v2rs/pep/Diabrotica_virgifera_gca917563875v2rs.PGI_DIABVI_V3a.pep.all.fa.gz
+    sum: 30263 7983
+    sha256: a052654c6d46086b2e811e67f3a87b6d36a775286c2419b262c659c45db5a406
+    md5: 8c64638b625df7bd8b921a835bb175b0
+    retrieved: "2026-12-07"

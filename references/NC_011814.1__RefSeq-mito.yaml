@@ -1,0 +1,21 @@
+organism: Nothobranchius furzeri
+taxid: 105023
+assembly:
+  accession: NC_011814.1
+  name: NC_011814.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011814.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nothobranchius furzeri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011814.1&rettype=gff3&retmode=text
+    file: NC_011814.1.gff3
+    sha256: 99a2e733511592c1f0f331bc19dcacc3713b06e43315b1ab75870a3e0f2fb811
+    md5: 26915d917c5b471491238299ab939341
+    retrieved: "2026-12-07"

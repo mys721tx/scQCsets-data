@@ -1,0 +1,21 @@
+organism: Onychostruthus taczanowskii
+taxid: 356909
+assembly:
+  accession: NC_025914.1
+  name: NC_025914.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025914.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Montifringilla taczanowskii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025914.1&rettype=gff3&retmode=text
+    file: NC_025914.1.gff3
+    sha256: 16fc012a44f7700d03036341787b1068bcd86b9df482ea7d6a32eb975270494a
+    md5: 2053aa09504388e5116e2a2a54a3570d
+    retrieved: "2026-12-07"

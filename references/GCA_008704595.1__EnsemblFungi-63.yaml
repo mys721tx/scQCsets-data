@@ -1,0 +1,30 @@
+organism: Diutina rugosa
+taxid: 5481
+assembly:
+  accession: GCA_008704595.1
+  name: ASM870459v1
+  aliases: [GCF_008704595.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/diutina_rugosa_gca_008704595/Diutina_rugosa_gca_008704595.ASM870459v1.63.gff3.gz
+    sum: 27284 338
+    sha256: a7b276bb131c949acba515c645312bcb27c590db66f98a8b13078bfcf150c74c
+    md5: dea19777f84e253c5311b42d9ec87249
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/704/595/GCA_008704595.1_ASM870459v1/GCA_008704595.1_ASM870459v1_assembly_report.txt
+    md5: bd32fdb471391a5855df1c101a214951
+    sha256: 053ad96d180c101c11d0a07818d7fd4182441a23af1443d9a66f2ff10a8c2b75
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/diutina_rugosa_gca_008704595/pep/Diutina_rugosa_gca_008704595.ASM870459v1.pep.all.fa.gz
+    sum: 32745 1812
+    sha256: c26f7cf98d412378cdf0453a1f23c984316da6c0537d14266332fb9f6c12da29
+    md5: 21e4818a7c61749f28118b9e10a03b49
+    retrieved: "2026-12-06"

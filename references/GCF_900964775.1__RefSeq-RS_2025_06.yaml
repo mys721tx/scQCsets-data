@@ -1,0 +1,28 @@
+organism: Scleropages formosus
+taxid: 113540
+assembly:
+  accession: GCF_900964775.1
+  name: fSclFor1.1
+  aliases: [GCA_900964775.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_007012.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/113540/GCF_900964775.1-RS_2025_06/GCF_900964775.1_fSclFor1.1_genomic.gff.gz
+    md5: 336ec23117830ff394980c4bcb2860df
+    sha256: eccf1de299d9909de85c196ed906702abbd2dacf36116c10a5b38f8bb4d23b2a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/113540/GCF_900964775.1-RS_2025_06/GCF_900964775.1_fSclFor1.1_assembly_report.txt
+    md5: 5f77b8d919d56a2e51873547c91beff1
+    sha256: 7475fe4b170a802f1b0becaa4ac768c60737032b611b0c222ba5ad58736549ce
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/113540/GCF_900964775.1-RS_2025_06/GCF_900964775.1_fSclFor1.1_protein.faa.gz
+    md5: fead42b381cae07da6a21c38ee4b1523
+    sha256: b38ea6a0febdda8ac17571d5567e40b57fb4d3cdc13fad4562d5e03f5800936f
+    retrieved: "2026-12-07"

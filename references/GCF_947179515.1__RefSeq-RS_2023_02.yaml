@@ -1,0 +1,30 @@
+organism: Apodemus sylvaticus
+taxid: 10129
+assembly:
+  accession: GCF_947179515.1
+  name: mApoSyl1.1
+  aliases: [GCA_947179515.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX359322.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10129/GCF_947179515.1-RS_2023_02/GCF_947179515.1_mApoSyl1.1_genomic.gff.gz
+    md5: 16c11f2dc09dba90e4bbc70de691147d
+    sha256: 813a0c3a25dec5017c42da3e95c637cf7f7f9b671629cb76a88b2443b322c5eb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10129/GCF_947179515.1-RS_2023_02/GCF_947179515.1_mApoSyl1.1_assembly_report.txt
+    md5: 6be3bb02e4158fdd7b26b08016ad8574
+    sha256: 2e76739e05411cd401d18b5b422a4909a541c701ff11a41460c6c0571fcaef2e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10129/GCF_947179515.1-RS_2023_02/GCF_947179515.1_mApoSyl1.1_protein.faa.gz
+    md5: 959be86f757ec3503746599708dd2ffb
+    sha256: 734af83a953aa74393d4110393d76a42ab54bed5b2d2b8fa5b0747d029422fcd
+    retrieved: "2026-12-06"

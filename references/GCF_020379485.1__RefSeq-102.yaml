@@ -1,0 +1,29 @@
+organism: Brassica napus
+taxid: 3708
+assembly:
+  accession: GCF_020379485.1
+  name: Da-Ae
+  aliases: [GCA_020379485.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_008285.1
+plastid: NC_016734.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3708/102/GCF_020379485.1_Da-Ae/GCF_020379485.1_Da-Ae_genomic.gff.gz
+    md5: 53b1ce4387c0e98f00cc71b471174112
+    sha256: fe4e1071bc97511fe2ffbb23e6ca6a10c0278005962577328c74091c5e92e343
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3708/102/GCF_020379485.1_Da-Ae/GCF_020379485.1_Da-Ae_assembly_report.txt
+    md5: cab2926fbe98e39966bf5277cd856d7e
+    sha256: 4284294c2bd0e4604f30f3548aad8abb3967e31637bd91c6571c0a3cdcf32413
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3708/102/GCF_020379485.1_Da-Ae/GCF_020379485.1_Da-Ae_protein.faa.gz
+    md5: 834aa2c39a1da396e0062e3b2bff26a3
+    sha256: c887a854addb6c60086e878524c66002349bce4b79ea397b08a0d26cb0017b26
+    retrieved: "2026-12-06"

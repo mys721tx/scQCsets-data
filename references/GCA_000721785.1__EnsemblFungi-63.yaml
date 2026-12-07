@@ -1,0 +1,30 @@
+organism: Aureobasidium pullulans EXF-150
+taxid: 1043002
+assembly:
+  accession: GCA_000721785.1
+  name: Aureobasidium pullulans var. pullulans EXF-150, assembly version 1.0
+  aliases: [GCF_000721785.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/aureobasidium_pullulans_exf_150_gca_000721785/Aureobasidium_pullulans_exf_150_gca_000721785.Aureobasidium_pullulans_var._pullulans_EXF-150_assembly_version_1.0.63.gff3.gz
+    sum: 44747 1383
+    sha256: 18fc5327e92e94b39ad5b02062a250d26125cb37acafe8ec391b78b092911a0e
+    md5: 169ec49181a53de0195987d9de263e1e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/721/785/GCA_000721785.1_Aureobasidium_pullulans_var._pullulans_EXF-150_assembly_version_1.0/GCA_000721785.1_Aureobasidium_pullulans_var._pullulans_EXF-150_assembly_version_1.0_assembly_report.txt
+    md5: 949cc85459adbc4c965c7b97bc1b7daa
+    sha256: cb0053421aa46105ceb7a1c20badb955e95011a019631708263df115842252cd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/aureobasidium_pullulans_exf_150_gca_000721785/pep/Aureobasidium_pullulans_exf_150_gca_000721785.Aureobasidium_pullulans_var._pullulans_EXF-150_assembly_version_1.0.pep.all.fa.gz
+    sum: 27213 3618
+    sha256: 07d61c0ad44ccbe4f1d1f02a0e4973a8094108eb1c102c05f68da9f182bedbd1
+    md5: 2cdecc1cadf773c35cdde980a57ee3fd
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Frieseomelitta varia
+taxid: 561572
+assembly:
+  accession: GCF_011392965.1
+  name: Fvar_1.2
+  aliases: [GCA_011392965.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM022150.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/561572/100/GCF_011392965.1_Fvar_1.2/GCF_011392965.1_Fvar_1.2_genomic.gff.gz
+    md5: 27d3378c4659e8be22926c1e88a2adb3
+    sha256: 578d6b5a17f7ae9c4d2aef3a3bf2348ea23efa7683bce7ebd441a1791e13657f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/561572/100/GCF_011392965.1_Fvar_1.2/GCF_011392965.1_Fvar_1.2_assembly_report.txt
+    md5: b51e175fc64eeb6f635a7c25fd4d42f5
+    sha256: d44c30994c7b818ff5a0b980ad597da926a57481b4187a643b1df343deeb5f75
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/561572/100/GCF_011392965.1_Fvar_1.2/GCF_011392965.1_Fvar_1.2_protein.faa.gz
+    md5: eb09f4e7007ee18823146d2495b3e36d
+    sha256: 9a7e35086579272ea08c97b14f5658e627c34827db1618d8cb50ad298011fc2b
+    retrieved: "2026-12-07"

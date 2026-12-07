@@ -1,0 +1,21 @@
+organism: Pagrus pagrus
+taxid: 8173
+assembly:
+  accession: NC_072936.1
+  name: NC_072936.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_072936.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pagrus pagrus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_072936.1&rettype=gff3&retmode=text
+    file: NC_072936.1.gff3
+    sha256: 37c78bdf837987bb5bbd0b4d6b0cdce70effde9bc9567063bb43565a9ca0351d
+    md5: 47f0c643cb080f7b4c31bf7ae974d23c
+    retrieved: "2026-12-06"

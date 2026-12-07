@@ -1,0 +1,30 @@
+organism: Euwallacea similis
+taxid: 1736056
+assembly:
+  accession: GCF_039881205.1
+  name: ESF131.1
+  aliases: [GCA_039881205.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JBBMRO010000129.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1736056/GCF_039881205.1-RS_2024_07/GCF_039881205.1_ESF131.1_genomic.gff.gz
+    md5: f536cefd4f266eb48b12397e6a9c0038
+    sha256: 4a49048a126d605b1246485c19b8280b5b209a55a93a508cb860e11ab3a8165e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1736056/GCF_039881205.1-RS_2024_07/GCF_039881205.1_ESF131.1_assembly_report.txt
+    md5: e016b1bdbf2a6836caa5b7785ca42e74
+    sha256: 2f06ff02b92afbae79d62cac917d1994e826818ede29c1e77765dee144156067
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1736056/GCF_039881205.1-RS_2024_07/GCF_039881205.1_ESF131.1_protein.faa.gz
+    md5: 5d76c50db47323e7ae944b6fb868dccf
+    sha256: d6edf877212cc9583be0bd5da463e06547465f4bcca82162677047f921378cc7
+    retrieved: "2026-12-07"

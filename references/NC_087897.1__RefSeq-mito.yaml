@@ -1,0 +1,21 @@
+organism: Cebus imitator
+taxid: 2715852
+assembly:
+  accession: NC_087897.1
+  name: NC_087897.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_087897.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cebus imitator voucher UCLA:HEDWIG9 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_087897.1&rettype=gff3&retmode=text
+    file: NC_087897.1.gff3
+    sha256: fd25b2aaf762101eac152d26f2317cd3c4a887f7bb33d6e27ec389f03326f1fd
+    md5: 92f0fe46025b9ba9fc51442fbfcd1f35
+    retrieved: "2026-12-07"

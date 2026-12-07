@@ -1,0 +1,28 @@
+organism: Bos mutus
+taxid: 72004
+assembly:
+  accession: GCF_027580195.1
+  name: NWIPB_WYAK_1.1
+  aliases: [GCA_027580195.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_025563.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72004/GCF_027580195.1-RS_2024_12/GCF_027580195.1_NWIPB_WYAK_1.1_genomic.gff.gz
+    md5: e61b7efb713740e7f8e5bc05e967c4b0
+    sha256: f60bb92c527fc3d411d7f274533addc4a09ca599ce115dbb3bab1b4b845f5231
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72004/GCF_027580195.1-RS_2024_12/GCF_027580195.1_NWIPB_WYAK_1.1_assembly_report.txt
+    md5: 06cc2282d0242c123c2b31ca3bf5b983
+    sha256: e98c2de26d53dbea328fd7760aa737c241f3643a8d2dd2ff1b5a346a15de873d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72004/GCF_027580195.1-RS_2024_12/GCF_027580195.1_NWIPB_WYAK_1.1_protein.faa.gz
+    md5: 11d19add04cec34dfed8268819e811f8
+    sha256: b52461b86c614606dd8a859130e4182054526451c2a8897c6edf074fd49dff61
+    retrieved: "2026-12-07"

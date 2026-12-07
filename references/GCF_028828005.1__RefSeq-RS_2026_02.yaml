@@ -1,0 +1,30 @@
+organism: Penicillium manginii
+taxid: 203109
+assembly:
+  accession: GCF_028828005.1
+  name: ASM2882800v1
+  aliases: [GCA_028828005.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643113.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028828005.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/005/GCF_028828005.1_ASM2882800v1/GCF_028828005.1_ASM2882800v1_genomic.gff.gz
+    md5: 8efa95fa18dae016f4b86ccc02e6fc3c
+    sha256: c1dbd2e52ef783ebe2bf2513b283680a1ca24102e658840fcfe9749571e472f9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/005/GCF_028828005.1_ASM2882800v1/GCF_028828005.1_ASM2882800v1_assembly_report.txt
+    md5: 5b1960050c5bacc905953a2a19ecb0ab
+    sha256: 4c7a6e970cd1a9915e6e4dcd0ed964d1d71311c32304341e98b74d44d87a7668
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/005/GCF_028828005.1_ASM2882800v1/GCF_028828005.1_ASM2882800v1_protein.faa.gz
+    md5: 5ec21f9d87c94fba687b297d0cdaf8d8
+    sha256: b0c51d05069ec1012424898869c7995ccc84656f65abb106ceed9887f14aa539
+    retrieved: "2026-12-07"

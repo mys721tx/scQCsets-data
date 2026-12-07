@@ -1,0 +1,21 @@
+organism: Betta splendens
+taxid: 158456
+assembly:
+  accession: NC_026581.1
+  name: NC_026581.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026581.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Betta splendens mitochondrial DNA, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026581.1&rettype=gff3&retmode=text
+    file: NC_026581.1.gff3
+    sha256: 7cddda710dc74f7f4fe14950af503e69b9ccc94e1025db78dbc259657c70f432
+    md5: 2578178a0c063298e70e75282a6012ef
+    retrieved: "2026-12-07"

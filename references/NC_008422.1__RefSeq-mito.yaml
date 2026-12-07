@@ -1,0 +1,21 @@
+organism: Mirounga leonina
+taxid: 9715
+assembly:
+  accession: NC_008422.1
+  name: NC_008422.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008422.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mirounga leonina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008422.1&rettype=gff3&retmode=text
+    file: NC_008422.1.gff3
+    sha256: 18f2197c999a3959ea1e2d0652bf240aff0f6e2e60f9d9e073633f88a01783c1
+    md5: 2139e1b0f4e4c85b2f39dd473f92e306
+    retrieved: "2026-12-06"

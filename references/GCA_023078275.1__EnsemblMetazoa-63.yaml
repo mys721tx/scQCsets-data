@@ -1,0 +1,30 @@
+organism: Leguminivora glycinivorella
+taxid: 1035111
+assembly:
+  accession: GCA_023078275.1
+  name: LegGlyc_1.1
+  aliases: [GCF_023078275.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/leguminivora_glycinivorella_gca023078275v1rs/Leguminivora_glycinivorella_gca023078275v1rs.LegGlyc_1.1.63.gff3.gz
+    sum: 55284 5831
+    sha256: 3b42490642ee3ac785ad706c7e92b059eee034f6badc9f3df76df36eea252266
+    md5: 2a3c2dca9dba075bb37902b9f69c3901
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/078/275/GCA_023078275.1_LegGlyc_1.1/GCA_023078275.1_LegGlyc_1.1_assembly_report.txt
+    md5: 191b01422fe6ffc6ae16a41b8c075c24
+    sha256: 959967269b6da25f6c6acd51f0b8590b82ccd00bd247c3df333cb2275be3a4bf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/leguminivora_glycinivorella_gca023078275v1rs/pep/Leguminivora_glycinivorella_gca023078275v1rs.LegGlyc_1.1.pep.all.fa.gz
+    sum: 21918 6135
+    sha256: 21c2420a031fa9b3b61c8b5b57a0661c6a7b4f25c00aec943e47a1d4bc4d2b93
+    md5: e0d1721efab76090caa37759f30762eb
+    retrieved: "2026-12-07"

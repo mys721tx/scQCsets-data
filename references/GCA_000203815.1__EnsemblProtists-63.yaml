@@ -1,0 +1,30 @@
+organism: Cavenderia fasciculata
+taxid: 261658
+assembly:
+  accession: GCA_000203815.1
+  name: DFas_2.0
+  aliases: [GCF_000203815.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_amoebozoa1_collection/cavenderia_fasciculata_gca_000203815/Cavenderia_fasciculata_gca_000203815.DFas_2.0.63.gff3.gz
+    sum: 25563 1543
+    sha256: 1ad42eef4e8731c37a8f0448a846f651b9f8d020ffe8f0af7f059755ee335ed3
+    md5: 27db211c4755fe66f4013df9c256212c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/203/815/GCA_000203815.1_DFas_2.0/GCA_000203815.1_DFas_2.0_assembly_report.txt
+    md5: 6877a580bfee687845944704d6de2d54
+    sha256: 10719330870cbae572d6fa2c54bb0a94111d9e92f864a4d4ba96483e3755c056
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_amoebozoa1_collection/cavenderia_fasciculata_gca_000203815/pep/Cavenderia_fasciculata_gca_000203815.DFas_2.0.pep.all.fa.gz
+    sum: 43064 4433
+    sha256: 4c55f2136767a8875e9a2befedef75528303fb8fd331d707bbc31ce6d3c22f07
+    md5: 6ecf7602dce75ab55a0d0452b7b30921
+    retrieved: "2026-12-07"

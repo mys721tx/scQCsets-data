@@ -1,0 +1,21 @@
+organism: Siphateles boraxobius
+taxid: 180520
+assembly:
+  accession: NC_066714.1
+  name: NC_066714.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066714.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Siphateles boraxobius voucher OS 2009-IC-003 18057 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066714.1&rettype=gff3&retmode=text
+    file: NC_066714.1.gff3
+    sha256: bb394628989098259ff2227831016ee2cadfbbab884607656926ec15358bee8e
+    md5: 7f0b518992565d160d7448e81b1e5afb
+    retrieved: "2026-12-07"

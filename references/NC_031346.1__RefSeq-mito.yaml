@@ -1,0 +1,21 @@
+organism: Sugiyamaella lignohabitans
+taxid: 796027
+assembly:
+  accession: NC_031346.1
+  name: NC_031346.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031346.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sugiyamaella lignohabitans strain CBS 10342 mitochondrion genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031346.1&rettype=gff3&retmode=text
+    file: NC_031346.1.gff3
+    sha256: 4d0ac5b4ea6caaaa5fdd16de0081565973c47c480ec47bf0784e40ca3b1a2fb8
+    md5: a71eceab2c656660cd30d9368c1f4b39
+    retrieved: "2026-12-07"

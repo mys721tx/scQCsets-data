@@ -1,0 +1,31 @@
+organism: Amaranthus tricolor
+taxid: 29722
+assembly:
+  accession: GCF_026212465.1
+  name: ASM2621246v1
+  aliases: [GCA_026212465.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+plastid: NC_065013.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29722/GCF_026212465.1-RS_2023_06/GCF_026212465.1_ASM2621246v1_genomic.gff.gz
+    md5: 7153628d8f7c0890944bcbbcfaa23a5a
+    sha256: da49946bee5ab8bb5ae584ebfb487624f6f6bbb4f3f149f19c78f26cb4057dab
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29722/GCF_026212465.1-RS_2023_06/GCF_026212465.1_ASM2621246v1_assembly_report.txt
+    md5: 53a1babebed1fafc94e2d51fbbaf2245
+    sha256: 51500162c77b9cb89891375d02a05c20ff26417bce399108c8257837e67b00af
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29722/GCF_026212465.1-RS_2023_06/GCF_026212465.1_ASM2621246v1_protein.faa.gz
+    md5: 444ca1f5803a653ec330c012bd1461d7
+    sha256: 5264fdaf7ce05bea4d3303511fb78905f33f89602fad2fd2c4a6810e2208d609
+    retrieved: "2026-12-06"

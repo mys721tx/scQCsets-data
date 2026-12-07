@@ -1,0 +1,30 @@
+organism: Malania oleifera
+taxid: 397392
+assembly:
+  accession: GCF_029873635.1
+  name: ASM2987363v1
+  aliases: [GCA_029873635.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JARUNQ010000015.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/397392/GCF_029873635.1-RS_2023_07/GCF_029873635.1_ASM2987363v1_genomic.gff.gz
+    md5: 2d038a15a5fa96064c288f770c5b7b4d
+    sha256: 99034fa602993cb7179959b8cd09b3e94594ec2444dca5b20e13df6899970238
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/397392/GCF_029873635.1-RS_2023_07/GCF_029873635.1_ASM2987363v1_assembly_report.txt
+    md5: 1e6a71b6230c009e18bee5db5f9a821d
+    sha256: e8b37fbae2ea85983b23b489590b6b7a1e83d5d76397ac528f28534352492969
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/397392/GCF_029873635.1-RS_2023_07/GCF_029873635.1_ASM2987363v1_protein.faa.gz
+    md5: 3c46b951db2cf2e15fcab21ad473fd16
+    sha256: 9dfaba6bc642b3c8f737f98c5e9219dfd37b194301e047f272ba9430db4d6a90
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Lepidothrix coronata
+taxid: 321398
+assembly:
+  accession: GCA_001604755.1
+  name: Lepidothrix_coronata-1.0
+  aliases: [GCF_001604755.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/lepidothrix_coronata/Lepidothrix_coronata.Lepidothrix_coronata-1.0.116.gff3.gz
+    sum: 2622 8088
+    sha256: e1ad5c59912da66e5e80e12f584f8e2412b101ac51c94bdc5de8d97089084715
+    md5: fc2b497c7b28d35f3335c281ad018d25
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/604/755/GCA_001604755.1_Lepidothrix_coronata-1.0/GCA_001604755.1_Lepidothrix_coronata-1.0_assembly_report.txt
+    md5: aa5a41bb36e7831236cdfa2965569e7b
+    sha256: 0a3a727ae261075f289347db4500be646f6f1ca95e0f88f6380c919c4562c005
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/lepidothrix_coronata/pep/Lepidothrix_coronata.Lepidothrix_coronata-1.0.pep.all.fa.gz
+    sum: 31503 6216
+    sha256: bd0b2fb1ffc22e20a873f517a6b5b692f0e46541ac6100cf0d6bfb6e05e191dc
+    md5: 67f58d5e1c41808015c1f01f0d8188ca
+    retrieved: "2026-12-07"

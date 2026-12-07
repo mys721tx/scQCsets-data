@@ -1,0 +1,31 @@
+organism: Mustela nivalis
+taxid: 36239
+assembly:
+  accession: GCF_964662115.1
+  name: mMusNiv2.hap1.1
+  aliases: [GCA_964662115.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964662115.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ211690.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/662/115/GCF_964662115.1_mMusNiv2.hap1.1/GCF_964662115.1_mMusNiv2.hap1.1_genomic.gff.gz
+    md5: 5f22d58ffc6c8691d7376ba18d645abc
+    sha256: c7742322259127b1ffff99ad28cf9742b9b955794e183d4d63630413c4fe2d68
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/662/115/GCF_964662115.1_mMusNiv2.hap1.1/GCF_964662115.1_mMusNiv2.hap1.1_assembly_report.txt
+    md5: da7345435736211855d0c7cde49b8ec9
+    sha256: a5a5a9e7ed1e11fe46359bfaaf8f5745f7ec5f6d96ccf3dbd0224a4463e7260e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/662/115/GCF_964662115.1_mMusNiv2.hap1.1/GCF_964662115.1_mMusNiv2.hap1.1_protein.faa.gz
+    md5: 8982af4536929305495730f8f8fce73b
+    sha256: 8ec4166a2b71425811705dd89795b5403c14a32abea8d94688042a74c2629ee2
+    retrieved: "2026-12-06"

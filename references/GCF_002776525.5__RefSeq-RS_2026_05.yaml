@@ -1,0 +1,30 @@
+organism: Piliocolobus tephrosceles
+taxid: 591936
+assembly:
+  accession: GCF_002776525.5
+  name: ASM277652v5
+  aliases: [GCA_002776525.5]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/591936/GCF_002776525.5-RS_2026_05/GCF_002776525.5_ASM277652v5_genomic.gff.gz
+    md5: 890965b70d00c0bf14d38e2e477e79a1
+    sha256: e74f30fd2dd78b2f08136b3d86f6d8b8ea66c29431f7c6101c20d6abe30194c1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/591936/GCF_002776525.5-RS_2026_05/GCF_002776525.5_ASM277652v5_assembly_report.txt
+    md5: 9f63414313447397f8ca3a8e1a7aa96e
+    sha256: 80a35b95add491d49df0248b695c95edcc756be1e63969f847df90f1938f57fe
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/591936/GCF_002776525.5-RS_2026_05/GCF_002776525.5_ASM277652v5_protein.faa.gz
+    md5: f68ea6bbf80692a0dfb42d7ad3ba4526
+    sha256: b99acc4315f1ef1e02ff7366b888d861acef76f8727a883492463436c8d4fe76
+    retrieved: "2026-12-07"

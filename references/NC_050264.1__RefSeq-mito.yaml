@@ -1,0 +1,21 @@
+organism: Muscardinus avellanarius
+taxid: 39082
+assembly:
+  accession: NC_050264.1
+  name: NC_050264.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_050264.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Muscardinus avellanarius isolate DM333 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_050264.1&rettype=gff3&retmode=text
+    file: NC_050264.1.gff3
+    sha256: cdbda825eadf0fc18841001b4d0fe66cfdb6801d5361fc47f5d218b788ba0ee8
+    md5: 9ea40bfc0106112c8ff3806898eb7d6f
+    retrieved: "2026-12-06"

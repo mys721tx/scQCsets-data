@@ -1,0 +1,30 @@
+organism: Lipophrys pholis
+taxid: 56720
+assembly:
+  accession: GCF_963383615.2
+  name: fLipPho2.2
+  aliases: [GCA_963383615.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_027660992.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963383615.2-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/383/615/GCF_963383615.2_fLipPho2.2/GCF_963383615.2_fLipPho2.2_genomic.gff.gz
+    md5: 4629948eb8957c5e64a0f8a8aeb56f16
+    sha256: eb846ac291491c0f113503a3c40f472fa9c5502e1705f2b5c06998b13ce8ee46
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/383/615/GCF_963383615.2_fLipPho2.2/GCF_963383615.2_fLipPho2.2_assembly_report.txt
+    md5: 638cd5bb942fe0ecd71c393931ac93b7
+    sha256: e9a51dc70b96cf13784ec979539b12de6e4fa13d8da29549432b4f90704cda29
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/383/615/GCF_963383615.2_fLipPho2.2/GCF_963383615.2_fLipPho2.2_protein.faa.gz
+    md5: 618d036f96ff37ac9eb16878c05b3683
+    sha256: 330c9409ef9aa84f06ae3f836bf19bc5a781a9493e2de3a2fa3a47ed458e6f74
+    retrieved: "2026-12-07"

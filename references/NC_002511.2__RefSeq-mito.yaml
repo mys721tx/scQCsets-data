@@ -1,0 +1,21 @@
+organism: Beta vulgaris subsp. vulgaris
+taxid: 3555
+assembly:
+  accession: NC_002511.2
+  name: NC_002511.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002511.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Beta vulgaris subsp. vulgaris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002511.2&rettype=gff3&retmode=text
+    file: NC_002511.2.gff3
+    sha256: 37fd5c2d4061b1d553d6c8bd122a81762f4685e2474d2b9db3097700a58e2a87
+    md5: 0aa0416fa6b1c1c6d7eff3ac1beae60e
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Hippocampus zosterae
+taxid: 109293
+assembly:
+  accession: NC_065494.1
+  name: NC_065494.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065494.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hippocampus zosterae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065494.1&rettype=gff3&retmode=text
+    file: NC_065494.1.gff3
+    sha256: f8101ab9f773ef0f6d3c5ecadf70ec8bb4c1a0c995293cb0e76f1a8bdd067ebe
+    md5: 6afa2a95fadb214dc0ecd5d66c01ead5
+    retrieved: "2026-12-07"

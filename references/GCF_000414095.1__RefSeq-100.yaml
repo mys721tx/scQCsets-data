@@ -1,0 +1,30 @@
+organism: Morus notabilis
+taxid: 981085
+assembly:
+  accession: GCF_000414095.1
+  name: ASM41409v2
+  aliases: [GCA_000414095.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/981085/100/GCF_000414095.1_ASM41409v2/GCF_000414095.1_ASM41409v2_genomic.gff.gz
+    md5: f4bd2fa58aef563fa1a94b903ee04aa0
+    sha256: c172430dc0af29cd849f5f05be49ba87ed767e44ac1408ad117df6315a8d229e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/981085/100/GCF_000414095.1_ASM41409v2/GCF_000414095.1_ASM41409v2_assembly_report.txt
+    md5: 409f86875bf77367b9acee78135f9c4b
+    sha256: bb4da47aedbab52b9db554435166653004ef46415b87ff728846cafb232e6a39
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/981085/100/GCF_000414095.1_ASM41409v2/GCF_000414095.1_ASM41409v2_protein.faa.gz
+    md5: 404860d37695a5e16d8a68095f57f942
+    sha256: 2c117cba1fe4a5ec49a53fdee0224c6335773301e6ae14ce7e3713c711cba9ed
+    retrieved: "2026-12-07"

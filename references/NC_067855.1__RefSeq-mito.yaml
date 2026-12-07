@@ -1,0 +1,21 @@
+organism: Diadema antillarum
+taxid: 105358
+assembly:
+  accession: NC_067855.1
+  name: NC_067855.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_067855.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Diadema antillarum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_067855.1&rettype=gff3&retmode=text
+    file: NC_067855.1.gff3
+    sha256: 2d3457854eccc5f3012f9de22069f76acfc84d000bfd4e7e6afe9585dbdf6d31
+    md5: df1dfc3f66386b3c3fcf8f3bce6a98cd
+    retrieved: "2026-12-07"

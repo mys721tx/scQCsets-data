@@ -1,0 +1,30 @@
+organism: Drosophila grimshawi
+taxid: 7222
+assembly:
+  accession: GCA_018153295.1
+  name: ASM1815329v1
+  aliases: [GCF_018153295.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_grimshawi_gca018153295v1rs/Drosophila_grimshawi_gca018153295v1rs.ASM1815329v1.63.gff3.gz
+    sum: 60281 3712
+    sha256: 35758f95d91fb3507b6d22aee95bbf973eabde85969a45c0e8c2aafe8b5b161f
+    md5: 6ffd33278a036ae50c5bd840c5cfc397
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/153/295/GCA_018153295.1_ASM1815329v1/GCA_018153295.1_ASM1815329v1_assembly_report.txt
+    md5: 694cc61a2d9256f4b24b6aa9c354c0d9
+    sha256: 25b566750542c558a78d730fb3817bcaae04158a56b7d4f749a4c2de1799bdc2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_grimshawi_gca018153295v1rs/pep/Drosophila_grimshawi_gca018153295v1rs.ASM1815329v1.pep.all.fa.gz
+    sum: 19261 5558
+    sha256: 228edb570626881dc49d8fa55ed0863bf4c88dc4665fa0e00de9e11f1b59778c
+    md5: 4260f4375e042ef157c241507e48ceb4
+    retrieved: "2026-12-06"

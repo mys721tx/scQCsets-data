@@ -1,0 +1,30 @@
+organism: Balaenoptera acutorostrata
+taxid: 9767
+assembly:
+  accession: GCF_949987535.1
+  name: mBalAcu1.1
+  aliases: [GCA_949987535.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX465372.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9767/GCF_949987535.1-RS_2023_06/GCF_949987535.1_mBalAcu1.1_genomic.gff.gz
+    md5: 06676e93e941bb706070109d544aa867
+    sha256: 93424aaf28a8278691a25ab915242c1aed7f8f286def1d04f3c4ff422dcbbb8f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9767/GCF_949987535.1-RS_2023_06/GCF_949987535.1_mBalAcu1.1_assembly_report.txt
+    md5: e563712889d9b1f7c062dea54083901e
+    sha256: e1fe554fcef3c7a5a025bcce525c5ea65db6918417d7a6a584d8f7d4e3f3897e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9767/GCF_949987535.1-RS_2023_06/GCF_949987535.1_mBalAcu1.1_protein.faa.gz
+    md5: 197260e5160fd2896ce4aa7ebc06ba84
+    sha256: ce44e415ef4eea781c0a23cfd091f6ea9df2fa3edfedcb0fc76c74f61fee2e02
+    retrieved: "2026-12-06"

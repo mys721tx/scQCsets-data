@@ -1,0 +1,28 @@
+organism: Xiphophorus couchianus
+taxid: 32473
+assembly:
+  accession: GCF_001444195.1
+  name: X_couchianus-1.0
+  aliases: [GCA_001444195.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_028083.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32473/GCF_001444195.1-RS_2025_07/GCF_001444195.1_X_couchianus-1.0_genomic.gff.gz
+    md5: 9888fc563dbaa3b5e240d3cb4850d83c
+    sha256: 712aeceb493b1775bbd8dffca19aa242dc5459834c4e33dfbe3cc625e0502fb0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32473/GCF_001444195.1-RS_2025_07/GCF_001444195.1_X_couchianus-1.0_assembly_report.txt
+    md5: fc140d10c52e9d43caa3cc99b4d18579
+    sha256: 95122d946a9832b2c447940ee921e890ac1d9601fed9774b3e1611c8bfde71e7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32473/GCF_001444195.1-RS_2025_07/GCF_001444195.1_X_couchianus-1.0_protein.faa.gz
+    md5: 553b53c641a0387db0829148427c37bb
+    sha256: cb7714655d19f12b1e5c69c5e8bde98380f5026315c2b40253b983f6126fb106
+    retrieved: "2026-12-06"

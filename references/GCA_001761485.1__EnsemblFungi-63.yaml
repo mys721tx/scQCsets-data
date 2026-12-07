@@ -1,0 +1,30 @@
+organism: Yarrowia lipolytica
+taxid: 4952
+assembly:
+  accession: GCA_001761485.1
+  name: ASM176148v1
+  aliases: [GCF_001761485.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/yarrowia_lipolytica_gca_001761485/Yarrowia_lipolytica_gca_001761485.ASM176148v1.63.gff3.gz
+    sum: 15345 537
+    sha256: 155594e7962265fb59ac4c208ec10887ab206f28c2331ac66f50ef60747afc87
+    md5: 5545b233fdc3af4ebe9b8ab21c3d9737
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/761/485/GCA_001761485.1_ASM176148v1/GCA_001761485.1_ASM176148v1_assembly_report.txt
+    md5: 2b308c765ff3cb5752f41eb8851bd19d
+    sha256: 79ec6572f1eeb5800b22cd8c4815bbbf35b85420f74502ecc6f4abdcd65d3f3b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/yarrowia_lipolytica_gca_001761485/pep/Yarrowia_lipolytica_gca_001761485.ASM176148v1.pep.all.fa.gz
+    sum: 17911 2228
+    sha256: 2e63b473df3a8e39f89f8d14318022584cbed6d61b471ff8ce1068860000c116
+    md5: 34f2de0cac2c6cccced56562a66686c2
+    retrieved: "2026-12-06"

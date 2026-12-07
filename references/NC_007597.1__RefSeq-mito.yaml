@@ -1,0 +1,21 @@
+organism: Aspergillus tubingensis
+taxid: 5068
+assembly:
+  accession: NC_007597.1
+  name: NC_007597.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007597.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus tubingensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007597.1&rettype=gff3&retmode=text
+    file: NC_007597.1.gff3
+    sha256: 7bb57f6204a9533f90b528a33403b2f6505fa8193f655202aac5036675a09c57
+    md5: fe0f0e5a9887b7f591e48dbc3c9291c2
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Embiotoca jacksoni
+taxid: 100190
+assembly:
+  accession: NC_029362.1
+  name: NC_029362.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029362.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Embiotoca jacksoni mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029362.1&rettype=gff3&retmode=text
+    file: NC_029362.1.gff3
+    sha256: 4bd47b09f5cc383398a2fda889717591dc090abffc10d00565080ed200a0d7a5
+    md5: 3641156952d112241983e9a26255ce93
+    retrieved: "2026-12-07"

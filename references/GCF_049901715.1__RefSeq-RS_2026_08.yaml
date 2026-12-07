@@ -1,0 +1,30 @@
+organism: Pseudonaja textilis
+taxid: 8673
+assembly:
+  accession: GCF_049901715.1
+  name: rPseTex1.2
+  aliases: [GCA_049901715.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8673/GCF_049901715.1-RS_2026_08/GCF_049901715.1_rPseTex1.2_genomic.gff.gz
+    md5: 96658a634e6f79fdc173c2123c6ded3a
+    sha256: e909fbef31468573dc469059e673569c977ce1608045c79332dcf8e4d7071767
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8673/GCF_049901715.1-RS_2026_08/GCF_049901715.1_rPseTex1.2_assembly_report.txt
+    md5: 37ed04d57fec619fd41a44bd43e32cc3
+    sha256: b0af3c393c61f8fa14b31b272ce47f29a755c948c3195c4015da8d302166dcf0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8673/GCF_049901715.1-RS_2026_08/GCF_049901715.1_rPseTex1.2_protein.faa.gz
+    md5: 64199e31014a721df15d6fb358de5eb2
+    sha256: 4be9ef3b6519f6b061f3e395c47e90d3f1a8bbeb6b31ceb4253d0a5c80eaea4a
+    retrieved: "2026-12-06"

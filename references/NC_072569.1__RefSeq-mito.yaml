@@ -1,0 +1,21 @@
+organism: Strix aluco
+taxid: 111821
+assembly:
+  accession: NC_072569.1
+  name: NC_072569.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_072569.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Strix aluco mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_072569.1&rettype=gff3&retmode=text
+    file: NC_072569.1.gff3
+    sha256: 8294c18df9d525d9098741a7c158b21d4b00d5c776909afe5de1eaf95d1e7b0b
+    md5: 0968816d38ed34eac175c42536f8be10
+    retrieved: "2026-12-07"

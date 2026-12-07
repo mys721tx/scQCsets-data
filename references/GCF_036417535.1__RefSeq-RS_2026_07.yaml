@@ -1,0 +1,30 @@
+organism: Chlamydotis macqueenii
+taxid: 187382
+assembly:
+  accession: GCF_036417535.1
+  name: bChlMac1.mat
+  aliases: [GCA_036417535.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM071425.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187382/GCF_036417535.1-RS_2026_07/GCF_036417535.1_bChlMac1.mat_genomic.gff.gz
+    md5: 8e27673c248358905eb95b080ab81b93
+    sha256: 9543d16f29df0ecda8f0ee8a9eb8b70b1e14907e060bec5c1490dcd6b9044bd8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187382/GCF_036417535.1-RS_2026_07/GCF_036417535.1_bChlMac1.mat_assembly_report.txt
+    md5: 98b911b47e45b4aef1f2cd0a609f2b7c
+    sha256: ae2251ef96710d3769fd8bc3821e9ca9e9a5fc31ddf7ff44f00c5e20d1ec2824
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187382/GCF_036417535.1-RS_2026_07/GCF_036417535.1_bChlMac1.mat_protein.faa.gz
+    md5: 3e540b6134f5bfd6305c5eec506c9709
+    sha256: d6aecf398455ca922b7e216dbf9534890af6831e9d3c1b83745e6cf128f712d5
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Microcaecilia unicolor
+taxid: 1415580
+assembly:
+  accession: NC_023515.1
+  name: NC_023515.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023515.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Microcaecilia unicolor mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023515.1&rettype=gff3&retmode=text
+    file: NC_023515.1.gff3
+    sha256: 6085c5c0dcabb626afedb02f4bceb283b3120af472a5379c3e63eabac9d9bb10
+    md5: 8dca286d07eaa1c310850b1148910c80
+    retrieved: "2026-12-07"

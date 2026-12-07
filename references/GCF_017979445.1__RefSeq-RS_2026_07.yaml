@@ -1,0 +1,31 @@
+organism: Akebia trifoliata
+taxid: 155132
+assembly:
+  accession: GCF_017979445.1
+  name: ASM1797944v1
+  aliases: [GCA_017979445.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+plastid: NC_029427.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/155132/GCF_017979445.1-RS_2026_07/GCF_017979445.1_ASM1797944v1_genomic.gff.gz
+    md5: 962732789a6956eb639afd7e4423a888
+    sha256: 58860c88212e55233d4d7e9924a2f0ae78abb08ccfcab214d4a4ba3d87180706
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/155132/GCF_017979445.1-RS_2026_07/GCF_017979445.1_ASM1797944v1_assembly_report.txt
+    md5: 6c0d946dbf1ee58383322ac9f178bd26
+    sha256: 901f9a4d68f26fc163a25a6b1127ad4924eb692520b334a3410c2ece5f16fce0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/155132/GCF_017979445.1-RS_2026_07/GCF_017979445.1_ASM1797944v1_protein.faa.gz
+    md5: c5edfd17f38fd98ff4a99dbb76de8cb3
+    sha256: 4d725c692ff9cb620794a2c02de393c0821027ad5969859907700bff06838027
+    retrieved: "2026-12-07"

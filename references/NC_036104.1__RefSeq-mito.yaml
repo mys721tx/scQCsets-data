@@ -1,0 +1,21 @@
+organism: Aethina tumida
+taxid: 116153
+assembly:
+  accession: NC_036104.1
+  name: NC_036104.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036104.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aethina tumida mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036104.1&rettype=gff3&retmode=text
+    file: NC_036104.1.gff3
+    sha256: 01f5f04be978c0163e0ed071007dac51950bfddc0f72a9b9667dd1494c8392a7
+    md5: 45a1c0a243a2925577be8efa225d6a7b
+    retrieved: "2026-12-07"

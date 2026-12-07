@@ -1,0 +1,31 @@
+organism: Leishmania braziliensis MHOM/BR/75/M2904
+taxid: 420245
+assembly:
+  accession: GCF_000002845.2
+  name: ASM284v2
+  aliases: [GCA_000002845.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/845/GCF_000002845.2_ASM284v2/GCF_000002845.2_ASM284v2_genomic.gff.gz
+    md5: e5a71e2f8482b36fa419fc86b0f99c8d
+    sha256: 8425f3fd885da063b0b631d0fbbd761dbc842901a0c17cf49d5b4f8df161ad57
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/845/GCF_000002845.2_ASM284v2/GCF_000002845.2_ASM284v2_assembly_report.txt
+    md5: becdb5a2150523f3490fc868717ce94e
+    sha256: b37e4e5d8402ed54ec2f1938dc58433925c67a6fd9db3e09c29ee67e2baa10ee
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/845/GCF_000002845.2_ASM284v2/GCF_000002845.2_ASM284v2_protein.faa.gz
+    md5: 6b8183f74124b75b2b5bda6ef59be508
+    sha256: c7e80d4552418b75281f27652a3c211eaf4379701f6e94666951cfb5a91ed841
+    retrieved: "2026-12-06"

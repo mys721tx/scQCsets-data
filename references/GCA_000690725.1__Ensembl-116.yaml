@@ -1,0 +1,30 @@
+organism: Stegastes partitus
+taxid: 144197
+assembly:
+  accession: GCA_000690725.1
+  name: Stegastes_partitus-1.0.2
+  aliases: [GCF_000690725.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/stegastes_partitus/Stegastes_partitus.Stegastes_partitus-1.0.2.116.gff3.gz
+    sum: 53689 10171
+    sha256: d5305a9c384d517e256dde3c9759cbe8927687e8848ba6916f80a8215f0ff01e
+    md5: 7741d543bf45d3c3f3866baabdc29d1a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/690/725/GCA_000690725.1_Stegastes_partitus-1.0.2/GCA_000690725.1_Stegastes_partitus-1.0.2_assembly_report.txt
+    md5: 283f06ea347064907fa52d60e0d9d9c7
+    sha256: c7ffce9e6d2b1b33cd5c0bda1da976dc8343c2ddf753e1b5f955e0e0e517d3d4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/stegastes_partitus/pep/Stegastes_partitus.Stegastes_partitus-1.0.2.pep.all.fa.gz
+    sum: 59582 9277
+    sha256: 60d6a18fd97739634afc819d50e1a1033430aa7ad65cdbdd6fc7cddc2a523539
+    md5: 062b8ed6e4fa20e535be2abf417d40d7
+    retrieved: "2026-12-07"

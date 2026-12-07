@@ -1,0 +1,21 @@
+organism: Strongylocentrotus purpuratus
+taxid: 7668
+assembly:
+  accession: NC_001453.1
+  name: NC_001453.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001453.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Strongylocentrotus purpuratus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001453.1&rettype=gff3&retmode=text
+    file: NC_001453.1.gff3
+    sha256: 95a62e10015046129244a83d1f369be315050324f88fb3800a2aa9201f0b8327
+    md5: 6c33099f473a2ac768686d92c0cc1170
+    retrieved: "2026-12-06"

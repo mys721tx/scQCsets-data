@@ -1,0 +1,21 @@
+organism: Lynx canadensis
+taxid: 61383
+assembly:
+  accession: NC_028313.1
+  name: NC_028313.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028313.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lynx canadensis isolate LCA mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028313.1&rettype=gff3&retmode=text
+    file: NC_028313.1.gff3
+    sha256: 35665369dc7a4f8ff13f65b181a53186986a545cfb7c72682b1471ce7e451378
+    md5: 16e0c5f4123f94acf8a26b415c3dc1c8
+    retrieved: "2026-12-07"

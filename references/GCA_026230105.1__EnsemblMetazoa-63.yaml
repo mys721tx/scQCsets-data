@@ -1,0 +1,30 @@
+organism: Diorhabda sublineata
+taxid: 1163346
+assembly:
+  accession: GCA_026230105.1
+  name: icDioSubl1.1
+  aliases: [GCF_026230105.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/diorhabda_sublineata_gca026230105v1rs/Diorhabda_sublineata_gca026230105v1rs.icDioSubl1.1.63.gff3.gz
+    sum: 12463 4551
+    sha256: 809469ffc5b01729903ae9438b81a011c6e77729e0a2f3f5c9817a8de7cdb732
+    md5: b5b2b88488ceace1520ec8381b257154
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/230/105/GCA_026230105.1_icDioSubl1.1/GCA_026230105.1_icDioSubl1.1_assembly_report.txt
+    md5: bd9dc96611e5cd1cbc71be2eb8ab271f
+    sha256: 9c9122f20c347a378956a5fd4947a079765d1e6a82db13b5e15c0793733c5f4e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/diorhabda_sublineata_gca026230105v1rs/pep/Diorhabda_sublineata_gca026230105v1rs.icDioSubl1.1.pep.all.fa.gz
+    sum: 51381 5109
+    sha256: 2d68a20bae93c3f985336b8929c4bece949d117a114e6491229bb3560e5414a1
+    md5: f24d506fe395337129e235c348884127
+    retrieved: "2026-12-07"

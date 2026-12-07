@@ -1,0 +1,32 @@
+organism: Triticum aestivum
+taxid: 4565
+assembly:
+  accession: GCA_018294505.1
+  name: IWGSC_RefSeq_v2.1
+  aliases: [GCF_018294505.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/triticum_aestivum_refseqv2/Triticum_aestivum_refseqv2.IWGSC_RefSeq_v2.1.63.gff3.gz
+    sum: 34004 22932
+    sha256: 6b0f17075641d71a6405d7fc9cfdb49518002e12d85319c4aed59c1bc8f1e1f0
+    md5: 02486a1f7e14af4311ceba4e793bb1e0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/294/505/GCA_018294505.1_IWGSC_CS_RefSeq_v2.1/GCA_018294505.1_IWGSC_CS_RefSeq_v2.1_assembly_report.txt
+    md5: d384ff37656b5066e3fd6db4ac0b8e9d
+    sha256: e14b11d4d61d3cb6b03a9e5eb25d7ba1e6d1782833bbfd37e71c2a7cf5ef989c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/triticum_aestivum_refseqv2/pep/Triticum_aestivum_refseqv2.IWGSC_RefSeq_v2.1.pep.all.fa.gz
+    sum: 44076 31885
+    sha256: edfff3529fe2e84bccaf3090e96322adafcb82edb3070edc478fbe3e083f14f7
+    md5: 86cd960df8e2c0564969962111808003
+    retrieved: "2026-12-06"

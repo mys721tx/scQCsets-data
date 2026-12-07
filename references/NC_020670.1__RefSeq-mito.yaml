@@ -1,0 +1,21 @@
+organism: Crocuta crocuta
+taxid: 9678
+assembly:
+  accession: NC_020670.1
+  name: NC_020670.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020670.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Crocuta crocuta isolate CC8 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020670.1&rettype=gff3&retmode=text
+    file: NC_020670.1.gff3
+    sha256: dffbb799230bf4f2e1092560956fa99ef29668e72b67f6b3c29503296d66653c
+    md5: a70410a93c505fa1a93a418a7541bee6
+    retrieved: "2026-12-06"

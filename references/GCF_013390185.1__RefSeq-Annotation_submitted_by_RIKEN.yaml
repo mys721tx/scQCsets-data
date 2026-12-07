@@ -1,0 +1,31 @@
+organism: Colletotrichum aenigma
+taxid: 1215731
+assembly:
+  accession: GCF_013390185.1
+  name: ASM1339018v1
+  aliases: [GCA_013390185.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_RIKEN
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by RIKEN. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/390/185/GCF_013390185.1_ASM1339018v1/GCF_013390185.1_ASM1339018v1_genomic.gff.gz
+    md5: e6bf05c8181f60daad350e4cf97d9743
+    sha256: 15880ac6ff160f6fe62f4393b72dfa4bb5382413fda5bbbd7a85b2a2fb7e55f6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/390/185/GCF_013390185.1_ASM1339018v1/GCF_013390185.1_ASM1339018v1_assembly_report.txt
+    md5: 309aabdc9e572e8a725644f7562fcf76
+    sha256: 3350ee68616c55e15f1a029adeea08ee36e015c12fd22dc53469442f50c75f33
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/390/185/GCF_013390185.1_ASM1339018v1/GCF_013390185.1_ASM1339018v1_protein.faa.gz
+    md5: 0665119339553bb5469589561bbb8db6
+    sha256: 599493241bf2ee996748b051eda4a11c8fcf8b2024b8dc7198994e63c209e9e6
+    retrieved: "2026-12-07"

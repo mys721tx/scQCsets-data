@@ -1,0 +1,28 @@
+organism: Amyelois transitella
+taxid: 680683
+assembly:
+  accession: GCF_032362555.1
+  name: ilAmyTran1.1
+  aliases: [GCA_032362555.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: NC_028443.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/680683/GCF_032362555.1-RS_2023_11/GCF_032362555.1_ilAmyTran1.1_genomic.gff.gz
+    md5: a25cbfadc4a1c231d98f748453c37428
+    sha256: b81225356ae919f8a5660768435036ae10759798fa1342bd0492d879efb4a36c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/680683/GCF_032362555.1-RS_2023_11/GCF_032362555.1_ilAmyTran1.1_assembly_report.txt
+    md5: dabb7b2c85984cae77194883baad9734
+    sha256: aa0c45f6604edff8d69a091f34e1c26e8272490e66f353b2592a5a95a20a409e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/680683/GCF_032362555.1-RS_2023_11/GCF_032362555.1_ilAmyTran1.1_protein.faa.gz
+    md5: cd48871b66d3cf30ff53ca9ce70ebfdc
+    sha256: 1e0ec451c14a2bcd426bd41a85f87c0eaf8dcbed31e33792d146f444649e59ad
+    retrieved: "2026-12-07"

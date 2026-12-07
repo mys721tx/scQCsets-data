@@ -1,0 +1,31 @@
+organism: Trichoderma reesei QM6a
+taxid: 431241
+assembly:
+  accession: GCF_000167675.1
+  name: v2.0
+  aliases: [GCA_000167675.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/167/675/GCF_000167675.1_v2.0/GCF_000167675.1_v2.0_genomic.gff.gz
+    md5: 1300eff565c1977fb5388814cdf08ec8
+    sha256: e79a7fbe69a386e38da5cabdb3275917c70e0c468dfaff3805254935dc4a1419
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/167/675/GCF_000167675.1_v2.0/GCF_000167675.1_v2.0_assembly_report.txt
+    md5: 6334bedf988ce83d2e9db0ed0e984c5a
+    sha256: dc0f9c5f335a8d47c0a1ebe3a68b622be2b83938bec506c9c7cdc062ecb1d1cc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/167/675/GCF_000167675.1_v2.0/GCF_000167675.1_v2.0_protein.faa.gz
+    md5: 68c2a62cf79c3a83ff5d45ea64e1e7a0
+    sha256: a37977cfa82b7c41cf3a4095e695fee66e4321f2b0fab8b92e342f1b59f4b26c
+    retrieved: "2026-12-07"

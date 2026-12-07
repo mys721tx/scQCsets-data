@@ -1,0 +1,30 @@
+organism: Apis dorsata
+taxid: 7462
+assembly:
+  accession: GCA_000469605.1
+  name: Apis_dorsata_1.3
+  aliases: [GCF_000469605.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/apis_dorsata_gca000469605v1rs/Apis_dorsata_gca000469605v1rs.Apis_dorsata_1.3.63.gff3.gz
+    sum: 56832 4927
+    sha256: 9459974498867bcf55070e0596567c555454963404f084d932440ad73b93af19
+    md5: 2f1e8ea193ceb1eb101ba43977e3b945
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/469/605/GCA_000469605.1_Apis_dorsata_1.3/GCA_000469605.1_Apis_dorsata_1.3_assembly_report.txt
+    md5: ce68c92692e88102eca399225fed05cf
+    sha256: 5b937e9598ccce27ad621349c99007cc3b699fe1758d9d06db5cebbb988b8783
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/apis_dorsata_gca000469605v1rs/pep/Apis_dorsata_gca000469605v1rs.Apis_dorsata_1.3.pep.all.fa.gz
+    sum: 32287 4752
+    sha256: b967b6b265cdca01dc66dd2d374e330ae72782d653d8741828b8e30556b5ba85
+    md5: f2584522ccccddc2398eab10396e33ce
+    retrieved: "2026-12-06"

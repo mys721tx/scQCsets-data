@@ -1,0 +1,21 @@
+organism: Phoxinus phoxinus
+taxid: 58324
+assembly:
+  accession: NC_020358.1
+  name: NC_020358.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020358.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phoxinus phoxinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020358.1&rettype=gff3&retmode=text
+    file: NC_020358.1.gff3
+    sha256: 47d5b2be4f02adf51afcac6743689a4573e22706aacff5fac1a47b9b7b8c7353
+    md5: 170341d266906908dafe8d60118d7edc
+    retrieved: "2026-12-07"

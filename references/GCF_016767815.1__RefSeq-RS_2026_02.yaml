@@ -1,0 +1,31 @@
+organism: Penicillium digitatum
+taxid: 36651
+assembly:
+  accession: GCF_016767815.1
+  name: ASM1676781v1
+  aliases: [GCA_016767815.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_016767815.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/767/815/GCF_016767815.1_ASM1676781v1/GCF_016767815.1_ASM1676781v1_genomic.gff.gz
+    md5: df68cc072896de868c35e71686427180
+    sha256: 8cd9cc2ce6ea3f79eef7cdd4ab3a04f4317b88f68445d38b22931b1f7a820d15
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/767/815/GCF_016767815.1_ASM1676781v1/GCF_016767815.1_ASM1676781v1_assembly_report.txt
+    md5: e85b72ad914349c119b0f589d784baaa
+    sha256: 5f0d7cd198cb3d08ca20f32e06bb02172b548844862751d93dc6f82240545f7f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/767/815/GCF_016767815.1_ASM1676781v1/GCF_016767815.1_ASM1676781v1_protein.faa.gz
+    md5: 39af176cd27dad973d45cbb87f8e0631
+    sha256: c1f12370057ebcc817863f425464ff94a49437c725bf7c597b1c64ea35622893
+    retrieved: "2026-12-06"

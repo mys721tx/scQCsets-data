@@ -1,0 +1,30 @@
+organism: Patiria miniata
+taxid: 46514
+assembly:
+  accession: GCF_015706575.1
+  name: Pmin_3.0
+  aliases: [GCA_015706575.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46514/100/GCF_015706575.1_ASM1570657v1/GCF_015706575.1_ASM1570657v1_genomic.gff.gz
+    md5: d619daebc67492afc37aaff42b03b084
+    sha256: 05d682259934bf63d66af965e7a163f3d7870c2951a6e4e21ab7f58ff7d6b896
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46514/100/GCF_015706575.1_ASM1570657v1/GCF_015706575.1_ASM1570657v1_assembly_report.txt
+    md5: 2307ababb28a55b017547adbc8bdf786
+    sha256: c4ab819484a6494b4fd01b6c7fecab22910d1eceba06e9cac6c65c7dac708207
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46514/100/GCF_015706575.1_ASM1570657v1/GCF_015706575.1_ASM1570657v1_protein.faa.gz
+    md5: 0643cef040f0bc5ed62987067a82afd3
+    sha256: d4d37a43c419d1ae18e99c798230121e50cd502d981bfb8b861538d1f02ba51b
+    retrieved: "2026-12-06"

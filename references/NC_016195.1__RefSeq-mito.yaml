@@ -1,0 +1,21 @@
+organism: Boleophthalmus pectinirostris
+taxid: 150288
+assembly:
+  accession: NC_016195.1
+  name: NC_016195.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016195.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Boleophthalmus pectinirostris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016195.1&rettype=gff3&retmode=text
+    file: NC_016195.1.gff3
+    sha256: 7959786faccbe1e3523cd20af44d746cab2dcd874336bfd1e15928fc0d44f458
+    md5: 17d30f47897ae2db4f5ae13dc48f857a
+    retrieved: "2026-12-07"

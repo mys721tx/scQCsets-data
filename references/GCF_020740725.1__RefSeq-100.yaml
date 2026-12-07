@@ -1,0 +1,28 @@
+organism: Corvus hawaiiensis
+taxid: 134902
+assembly:
+  accession: GCF_020740725.1
+  name: bCorHaw1.pri.cur
+  aliases: [GCA_020740725.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_026783.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/134902/100/GCF_020740725.1_bCorHaw1.pri.cur/GCF_020740725.1_bCorHaw1.pri.cur_genomic.gff.gz
+    md5: e02582d7a0b2e8a84297d4c0e74cb61f
+    sha256: 29ee7540f25e3ee1e4c5c5879066015780f6cb6bcaa3ee751eb745fe830eb422
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/134902/100/GCF_020740725.1_bCorHaw1.pri.cur/GCF_020740725.1_bCorHaw1.pri.cur_assembly_report.txt
+    md5: 5f80542479a952da39016f363faab6af
+    sha256: c45fd979e7eaae37a5fad7da706c1c0871309713240e21b703029ddc4c9005df
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/134902/100/GCF_020740725.1_bCorHaw1.pri.cur/GCF_020740725.1_bCorHaw1.pri.cur_protein.faa.gz
+    md5: e5b0f47afbe6f90a4f4dd671b51c0ff2
+    sha256: c7783992f4389d2799434c7c9c816f77aafaf653d660b6b4aa3267e2f6d8890f
+    retrieved: "2026-12-07"

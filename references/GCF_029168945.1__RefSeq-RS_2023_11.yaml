@@ -1,0 +1,28 @@
+organism: Cannabis sativa
+taxid: 3483
+assembly:
+  accession: GCF_029168945.1
+  name: ASM2916894v1
+  aliases: [GCA_029168945.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: NC_029855.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3483/GCF_029168945.1-RS_2023_11/GCF_029168945.1_ASM2916894v1_genomic.gff.gz
+    md5: 03a4ff7d12221ddb3a069d310aaf4598
+    sha256: 393272df50f6c232700896e0c561e0a9608257994e5efc86247861d72d879fc2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3483/GCF_029168945.1-RS_2023_11/GCF_029168945.1_ASM2916894v1_assembly_report.txt
+    md5: 61eac34e2098086aa6a5baf9ad9e9992
+    sha256: dc8437c29d39507e85e3fe8a5531b835e0168353dc36102eb4142015834d222e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3483/GCF_029168945.1-RS_2023_11/GCF_029168945.1_ASM2916894v1_protein.faa.gz
+    md5: 581998350f42e1a2492d2c1c6c245a08
+    sha256: d2dc8dac04d660f8d5d68fdc4868b16c768c6865056491c6834ace23d6ae6a7b
+    retrieved: "2026-12-06"

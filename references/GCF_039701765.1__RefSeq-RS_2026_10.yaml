@@ -1,0 +1,28 @@
+organism: Tetranychus urticae
+taxid: 32264
+assembly:
+  accession: GCF_039701765.1
+  name: NJAU_TeUrti_SD_1.0
+  aliases: [GCA_039701765.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_010526.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32264/GCF_039701765.1-RS_2026_10/GCF_039701765.1_NJAU_TeUrti_SD_1.0_genomic.gff.gz
+    md5: a5fc815e0591aa841821074bdfd386d8
+    sha256: 16bb16f9e564c950c42728e937cd88419ab7e948077f3f9b43a147dae730e2d0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32264/GCF_039701765.1-RS_2026_10/GCF_039701765.1_NJAU_TeUrti_SD_1.0_assembly_report.txt
+    md5: ebfe5d7cfb4c723442ff9bf6846ec71b
+    sha256: 8389b66e2627547ee43b3709dacebba0ab7eccae4a15346f708ebcafb51d3ae4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32264/GCF_039701765.1-RS_2026_10/GCF_039701765.1_NJAU_TeUrti_SD_1.0_protein.faa.gz
+    md5: 1ae5b41928ae8e747d8619fb949e6b0e
+    sha256: b645da055857e655141f0abf4c2bab524bb58ab3ed2755112eb8496021e11a0b
+    retrieved: "2026-12-06"

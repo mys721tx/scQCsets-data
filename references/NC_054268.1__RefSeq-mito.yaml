@@ -1,0 +1,21 @@
+organism: Gracilinanus agilis
+taxid: 191870
+assembly:
+  accession: NC_054268.1
+  name: NC_054268.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_054268.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gracilinanus agilis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_054268.1&rettype=gff3&retmode=text
+    file: NC_054268.1.gff3
+    sha256: 65850751547d5a2932a983b6924f21f3206b3cf2f2984d43a4f3a27ea37037e0
+    md5: 9efeda8b61d695094aaf05fa9dc8fd22
+    retrieved: "2026-12-07"

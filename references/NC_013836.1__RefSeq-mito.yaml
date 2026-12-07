@@ -1,0 +1,21 @@
+organism: Cervus elaphus xanthopygus
+taxid: 9865
+assembly:
+  accession: NC_013836.1
+  name: NC_013836.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013836.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cervus elaphus xanthopygus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013836.1&rettype=gff3&retmode=text
+    file: NC_013836.1.gff3
+    sha256: 84eb624a1c7c40ff5099914a1cef7272b353345541c6a607b41f81e5fd431d5c
+    md5: 643fe7409fa01274960a35e2b1a96ad5
+    retrieved: "2026-12-06"

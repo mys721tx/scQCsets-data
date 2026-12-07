@@ -1,0 +1,21 @@
+organism: Ogataea philodendri
+taxid: 1378263
+assembly:
+  accession: NC_022165.1
+  name: NC_022165.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022165.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ogataea philodendri strain CBS 6075 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022165.1&rettype=gff3&retmode=text
+    file: NC_022165.1.gff3
+    sha256: 90662d6eb855a7ddec94381c8ca1ebf65be38bf97ee12ae3c05e42e2cc2be8fa
+    md5: 3a7d1a399974a6abb28fe0592452511b
+    retrieved: "2026-12-07"

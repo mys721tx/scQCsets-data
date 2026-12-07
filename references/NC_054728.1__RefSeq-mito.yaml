@@ -1,0 +1,21 @@
+organism: Falco naumanni
+taxid: 148594
+assembly:
+  accession: NC_054728.1
+  name: NC_054728.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_054728.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Falco naumanni isolate bFalNau1 mitochondrion, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_054728.1&rettype=gff3&retmode=text
+    file: NC_054728.1.gff3
+    sha256: 60982e118a45caa8d9756d0594e3391e4e834f4fae187515e113fed7444ca1f5
+    md5: 1af90048d301b506efe47316a496a21e
+    retrieved: "2026-12-07"

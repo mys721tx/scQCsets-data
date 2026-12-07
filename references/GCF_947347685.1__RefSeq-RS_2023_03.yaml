@@ -1,0 +1,30 @@
+organism: Pleuronectes platessa
+taxid: 8262
+assembly:
+  accession: GCF_947347685.1
+  name: fPlePla1.1
+  aliases: [GCA_947347685.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX374672.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8262/GCF_947347685.1-RS_2023_03/GCF_947347685.1_fPlePla1.1_genomic.gff.gz
+    md5: 8e4176e56b650af3c7bd8dc59494b5a4
+    sha256: 3892aeebdcce4c846a16d7fea28d9fd47dc8106d8ef03f79c7fd28d04888e0d7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8262/GCF_947347685.1-RS_2023_03/GCF_947347685.1_fPlePla1.1_assembly_report.txt
+    md5: 54b3de953c2b32fe2a6dccd333ddaafc
+    sha256: 0e405cc3b83420034883efce3efc783b98bc9037337f98b16ad4a2f61cfe71c7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8262/GCF_947347685.1-RS_2023_03/GCF_947347685.1_fPlePla1.1_protein.faa.gz
+    md5: 4f3244b5093bcbff82b2ac3b86ee1cbc
+    sha256: d861799581e14ca9572389122a484b5c59dedf51be3cb9ded0ef04d35fc71aaa
+    retrieved: "2026-12-06"

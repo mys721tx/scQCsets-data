@@ -1,0 +1,30 @@
+organism: Trichoplusia ni
+taxid: 7111
+assembly:
+  accession: GCF_003590095.1
+  name: tn1
+  aliases: [GCA_003590095.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM010779.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7111/100/GCF_003590095.1_tn1/GCF_003590095.1_tn1_genomic.gff.gz
+    md5: a62f2197b2f008f5ea44d6420ab3dbf3
+    sha256: 61f3d23e8bd03f2cbb48114bfbf4411708867bc647047b4512ae839297945d36
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7111/100/GCF_003590095.1_tn1/GCF_003590095.1_tn1_assembly_report.txt
+    md5: 9f0fa7b7040814481d76be83d4813367
+    sha256: 0352ab4bcf82d24fa6bec3342a2452f2cb894479c4f29a94ddd81243313b612e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7111/100/GCF_003590095.1_tn1/GCF_003590095.1_tn1_protein.faa.gz
+    md5: 090b2277a5fa08bcb6b3033c2cf0c7ea
+    sha256: e4337f53ae5ef26562461a15ab7b76d3a2682c0a93a842f4123c92ad0303ad5f
+    retrieved: "2026-12-06"

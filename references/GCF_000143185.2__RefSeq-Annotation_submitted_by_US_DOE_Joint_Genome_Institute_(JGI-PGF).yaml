@@ -1,0 +1,31 @@
+organism: Schizophyllum commune H4-8
+taxid: 578458
+assembly:
+  accession: GCF_000143185.2
+  name: Schco3
+  aliases: [GCA_000143185.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_US_DOE_Joint_Genome_Institute_(JGI-PGF)
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by US DOE Joint Genome Institute (JGI-PGF). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/185/GCF_000143185.2_Schco3/GCF_000143185.2_Schco3_genomic.gff.gz
+    md5: 34a8b317860d26bcd1b143f88b0a6675
+    sha256: 2132b314e3cf5fedaf66ab3930af74997104cce5b4a9063c5535840db3b14bad
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/185/GCF_000143185.2_Schco3/GCF_000143185.2_Schco3_assembly_report.txt
+    md5: 4a9e9e1af17132c7f6e2bb225bd4d914
+    sha256: e31de0dc6e758d83efa7841a58bf4e12f5eae4b9d1c1be88d508f6c828a563c5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/185/GCF_000143185.2_Schco3/GCF_000143185.2_Schco3_protein.faa.gz
+    md5: 4de90a42a248415a06b93dcad212b12c
+    sha256: 624989c5453b163ad1c6c759b5a94854b8d7c7c6dc5971b8b83c57d7b6327b82
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Canis lupus dingo
+taxid: 286419
+assembly:
+  accession: GCA_003254725.1
+  name: ASM325472v1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/canis_lupus_dingo/Canis_lupus_dingo.ASM325472v1.116.gff3.gz
+    sum: 43388 13428
+    sha256: 6b5a50d10a391e20a9910a418d9479e961ebed0f32dcc99133335b649251154f
+    md5: 1e111a20fc52757c5a4c5aeb4d1c4c8c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/254/725/GCA_003254725.1_ASM325472v1/GCA_003254725.1_ASM325472v1_assembly_report.txt
+    md5: 224978e9d7274a9a2f7e5a81a210c9be
+    sha256: 2cc3c64ae8c60ed403cad491f01a29f5bb663e3a6253193311953774d10e40fb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/canis_lupus_dingo/pep/Canis_lupus_dingo.ASM325472v1.pep.all.fa.gz
+    sum: 309 8754
+    sha256: a859d2fe08dd8dd23ec722ee12948b7b73e74a6325aa7c72f6f6744b8c423a76
+    md5: 23c3eca7a4c5846991e80ed076b911f8
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_003254725.1. The RefSeq assembly pairs with GCA_003254725.2. The two hold different sequences. The entries share no aliases.

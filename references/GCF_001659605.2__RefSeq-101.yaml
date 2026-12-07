@@ -1,0 +1,29 @@
+organism: Manihot esculenta
+taxid: 3983
+assembly:
+  accession: GCF_001659605.2
+  name: M.esculenta_v8
+  aliases: [GCA_001659605.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_045136.1
+plastid: NC_010433.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3983/101/GCF_001659605.2_M.esculenta_v8/GCF_001659605.2_M.esculenta_v8_genomic.gff.gz
+    md5: 1264d22910bf2e090b5238b6c9fe574e
+    sha256: 9ffe0d02f750944a69d791ddc3f62cdb6c4a7b08713dd51482274829dfa196f3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3983/101/GCF_001659605.2_M.esculenta_v8/GCF_001659605.2_M.esculenta_v8_assembly_report.txt
+    md5: c5edaae234fb8fdeb09a885e29ec39cf
+    sha256: 103c881d72cbfeb085514b06b50392d12b6d6913f4eea2a7e481e0358234fb1f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3983/101/GCF_001659605.2_M.esculenta_v8/GCF_001659605.2_M.esculenta_v8_protein.faa.gz
+    md5: 4e6ca3be312c863cfc471e05003eaaac
+    sha256: 02ef813a212d9e7020d0da339a9d1312cb7d9b77f2ad3835c5548c5c9fc088eb
+    retrieved: "2026-12-06"

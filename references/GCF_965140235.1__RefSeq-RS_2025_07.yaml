@@ -1,0 +1,30 @@
+organism: Caretta caretta
+taxid: 8467
+assembly:
+  accession: GCF_965140235.1
+  name: rCarCar1.hap1
+  aliases: [GCA_965140235.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8467/GCF_965140235.1-RS_2025_07/GCF_965140235.1_rCarCar1.hap1_genomic.gff.gz
+    md5: fba8f4197f2d5004c3702048d26f3e8f
+    sha256: ef9a953a46911654cb39eb984e58fa13f8727131e3b3bc8511cee80149d812a0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8467/GCF_965140235.1-RS_2025_07/GCF_965140235.1_rCarCar1.hap1_assembly_report.txt
+    md5: c82848184e23ccaf2f8decd537c10305
+    sha256: 7764a64c1c19d9dc7e7a4744debfbc1a3a06450b709c1cb83aee1961e3db5987
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8467/GCF_965140235.1-RS_2025_07/GCF_965140235.1_rCarCar1.hap1_protein.faa.gz
+    md5: b4327fc84eaddbd45df9d5253ee83709
+    sha256: 0151ae0ace02aa63730fcf39b0510da642531be7bb1b6d42851f2e5291e5e8e9
+    retrieved: "2026-12-06"

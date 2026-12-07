@@ -1,0 +1,31 @@
+organism: Amphichorda felina
+taxid: 37994
+assembly:
+  accession: GCF_050947745.1
+  name: ASM5094774v1
+  aliases: [GCA_050947745.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_050947745.1-RS_2026_05. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/947/745/GCF_050947745.1_ASM5094774v1/GCF_050947745.1_ASM5094774v1_genomic.gff.gz
+    md5: 3c92454269c1922a8e10fc5863ac71ef
+    sha256: 90b19e6c29abb9a4797f12c8146d72a4ea17d91b2b7951d1565a3ebda46551be
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/947/745/GCF_050947745.1_ASM5094774v1/GCF_050947745.1_ASM5094774v1_assembly_report.txt
+    md5: 8d02b572678cb458f6b435d123a2a323
+    sha256: de693cf29d8d62b0176f7130d51104ecbab95b220cea9254048fa236d01fd0c9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/947/745/GCF_050947745.1_ASM5094774v1/GCF_050947745.1_ASM5094774v1_protein.faa.gz
+    md5: c3855b0fd5fa295f8a3f8972cd9b5c0a
+    sha256: 09ea2894b6995cceab4eca68cb64f5f0e51513ea657a94822f45db0dd5c46877
+    retrieved: "2026-12-06"

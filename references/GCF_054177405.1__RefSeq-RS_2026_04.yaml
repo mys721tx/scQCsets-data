@@ -1,0 +1,28 @@
+organism: Leptonychotes weddellii
+taxid: 9713
+assembly:
+  accession: GCF_054177405.1
+  name: ASM5417740v2
+  aliases: [GCA_054177405.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_008424.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9713/GCF_054177405.1-RS_2026_04/GCF_054177405.1_ASM5417740v2_genomic.gff.gz
+    md5: 8cada432078963a277b3a0af9fcb147c
+    sha256: 74cf0ecd82bdcdbcb1973a2e51e1d6530cc610ef7f25021a9e1a5539c6405a39
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9713/GCF_054177405.1-RS_2026_04/GCF_054177405.1_ASM5417740v2_assembly_report.txt
+    md5: 819628fa43c0e1fcb5a8ccf65b7950db
+    sha256: afd7314258852e3dbf6c8e862b72392558ce9b58f5433e464b5522b817348cf6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9713/GCF_054177405.1-RS_2026_04/GCF_054177405.1_ASM5417740v2_protein.faa.gz
+    md5: 629eccd872a6b02f4999e015cd324899
+    sha256: e75c065a8264671c2737aa84213b7965d25fc3ed38c018e59c5f866d5a493222
+    retrieved: "2026-12-06"

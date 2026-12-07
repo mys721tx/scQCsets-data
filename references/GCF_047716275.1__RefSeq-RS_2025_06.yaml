@@ -1,0 +1,30 @@
+organism: Strix uralensis
+taxid: 36305
+assembly:
+  accession: GCF_047716275.1
+  name: bStrUra1
+  aliases: [GCA_047716275.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM106083.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36305/GCF_047716275.1-RS_2025_06/GCF_047716275.1_bStrUra1_genomic.gff.gz
+    md5: fcb1fde5699878fed5e61a023d722684
+    sha256: bd9f7ad85ed1aed6f5f1a0c2ef54d0931a855540b1e56b516e0db41d8572de75
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36305/GCF_047716275.1-RS_2025_06/GCF_047716275.1_bStrUra1_assembly_report.txt
+    md5: 380d42ebc8ad384c8b3268a6bfb3d161
+    sha256: c9f9c27a07ba7c4bcf3756e8ba2bf3fe93afdbe1ea7ab9d1e818f868a0b01b2e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36305/GCF_047716275.1-RS_2025_06/GCF_047716275.1_bStrUra1_protein.faa.gz
+    md5: f7ef27d1aca9aa1da953dc85917a58f2
+    sha256: 38dd3c08f55e91e00e973f0425435cb5158bb67aa6a8f0bc3d9e330198d09343
+    retrieved: "2026-12-06"

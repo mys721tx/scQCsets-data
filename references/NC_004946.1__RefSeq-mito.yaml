@@ -1,0 +1,21 @@
+organism: Brassica napus
+taxid: 3708
+assembly:
+  accession: NC_004946.1
+  name: NC_004946.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004946.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brassica napus mitochondrial linear plasmid, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004946.1&rettype=gff3&retmode=text
+    file: NC_004946.1.gff3
+    sha256: 98b6fd1eab4ec3a14f08cb5e07e63a37bca9d4dbfc3a596b3da229c2b0b6fe52
+    md5: 7ea962a21967a9c7db9e01425f250d9b
+    retrieved: "2026-12-06"

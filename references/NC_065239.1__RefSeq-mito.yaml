@@ -1,0 +1,21 @@
+organism: Fragaria vesca
+taxid: 57918
+assembly:
+  accession: NC_065239.1
+  name: NC_065239.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065239.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fragaria vesca mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065239.1&rettype=gff3&retmode=text
+    file: NC_065239.1.gff3
+    sha256: fdac7cec76979a1c29a98dedebfc39c2d005f4f17b350a24aac517a220ecee1a
+    md5: 6a0e60b78c5f2cb45791ad74863dba04
+    retrieved: "2026-12-07"

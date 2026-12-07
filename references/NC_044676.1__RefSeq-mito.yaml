@@ -1,0 +1,21 @@
+organism: Fomitiporia mediterranea
+taxid: 208960
+assembly:
+  accession: NC_044676.1
+  name: NC_044676.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044676.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fomitiporia mediterranea strain MF3/22 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044676.1&rettype=gff3&retmode=text
+    file: NC_044676.1.gff3
+    sha256: a0da452bffccc03a50ecfb783f04c75b41af169e88fb8e24da93f54dc77b224e
+    md5: 5d9b3fa80542e3c05790e186a9371e5a
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Andrena cerasifolii
+taxid: 2819439
+assembly:
+  accession: GCF_050908995.1
+  name: iyAndCera1_principal
+  aliases: [GCA_050908995.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2819439/GCF_050908995.1-RS_2025_09/GCF_050908995.1_iyAndCera1_principal_genomic.gff.gz
+    md5: 86e35877a30c587426c06f65a524225f
+    sha256: e1c9c51068dd24d16373844b5e273fa0cab3657cd37167d91d56a3e26575254f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2819439/GCF_050908995.1-RS_2025_09/GCF_050908995.1_iyAndCera1_principal_assembly_report.txt
+    md5: 29d09e777656b850624c7087d7335af2
+    sha256: 507d841f352cd39f163ac28504ed4a44fe746e19249b2e57c978c13538aa5b6d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2819439/GCF_050908995.1-RS_2025_09/GCF_050908995.1_iyAndCera1_principal_protein.faa.gz
+    md5: e08145cc13d85d1e7ebe7f80d3f95907
+    sha256: 45d13580e374eb573d8bf498583762d5dddaa394c92d86badf790a50c73f4e58
+    retrieved: "2026-12-07"

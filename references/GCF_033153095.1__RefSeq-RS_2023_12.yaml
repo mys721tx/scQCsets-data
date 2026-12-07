@@ -1,0 +1,30 @@
+organism: Gastrolobium bilobum
+taxid: 150636
+assembly:
+  accession: GCF_033153095.1
+  name: APGP_CSIRO_Gbil_v1
+  aliases: [GCA_033153095.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150636/GCF_033153095.1-RS_2023_12/GCF_033153095.1_APGP_CSIRO_Gbil_v1_genomic.gff.gz
+    md5: a39b6f77da9d40f833d5a0c02b180da3
+    sha256: d925d29a26e233d3422706d15a03679abfe4d273bf6bc0bec8e9594e3d3a1ab5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150636/GCF_033153095.1-RS_2023_12/GCF_033153095.1_APGP_CSIRO_Gbil_v1_assembly_report.txt
+    md5: 9a2bee48cc9d1e007cb81617b4dab4c5
+    sha256: 82556a7377d43d46a2dba60a7bbb9c9a8720bb99a72003b96e574182b84bccf8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150636/GCF_033153095.1-RS_2023_12/GCF_033153095.1_APGP_CSIRO_Gbil_v1_protein.faa.gz
+    md5: d9e64ab198a673a6b462263f44fd8b99
+    sha256: 45671da6525db70ce01eb605a3999301fb222de45cd167fdb4537ff092646516
+    retrieved: "2026-12-07"

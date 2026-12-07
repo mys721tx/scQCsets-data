@@ -1,0 +1,30 @@
+organism: Parastagonospora nodorum SN15
+taxid: 321614
+assembly:
+  accession: GCF_000146915.1
+  name: ASM14691v2
+  aliases: [GCA_000146915.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: NC_009746.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/915/GCF_000146915.1_ASM14691v2/GCF_000146915.1_ASM14691v2_genomic.gff.gz
+    md5: 30c2ab8c07cc8f99cfeff9caeea9e6dc
+    sha256: d57d8b3789c5cf72752d245d1291f02b76fd21359a45d26667ea8869a5bb571c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/915/GCF_000146915.1_ASM14691v2/GCF_000146915.1_ASM14691v2_assembly_report.txt
+    md5: 0c0b5b43798647510df95a76854a026d
+    sha256: 27dd8a26c2d8ff6d80e1f6a2bc7f3d60e8ee94b18096be585a73584a0517d55e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/915/GCF_000146915.1_ASM14691v2/GCF_000146915.1_ASM14691v2_protein.faa.gz
+    md5: fbe29c1db569a078556cdfc165e53fe0
+    sha256: 08904475d5e9ecf02a2b4711372cbc8459280cc42d71957dc5acf0f6d93b8e30
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Haliotis rubra
+taxid: 36100
+assembly:
+  accession: NC_005940.1
+  name: NC_005940.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005940.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Haliotis rubra mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005940.1&rettype=gff3&retmode=text
+    file: NC_005940.1.gff3
+    sha256: 46c6eab4f2bb173d52a21273c53fe82424f2837cf7554516b7374be3393e1584
+    md5: 9f8b7669fa9a83a5c6994f1b6c50efb9
+    retrieved: "2026-12-06"

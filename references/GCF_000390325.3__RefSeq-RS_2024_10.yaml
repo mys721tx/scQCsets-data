@@ -1,0 +1,31 @@
+organism: Nicotiana tomentosiformis
+taxid: 4098
+assembly:
+  accession: GCF_000390325.3
+  name: ASM39032v3
+  aliases: [GCA_000390325.3]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+plastid: NC_007602.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4098/GCF_000390325.3-RS_2024_10/GCF_000390325.3_ASM39032v3_genomic.gff.gz
+    md5: 5014a747cbd47e66cd80d974bdf24ae1
+    sha256: 04113fc28f000e66084366e4948004a72648f2bb464b3e9b30071e71402b2f27
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4098/GCF_000390325.3-RS_2024_10/GCF_000390325.3_ASM39032v3_assembly_report.txt
+    md5: e5b0d9942935d98b36bd56ba5e9dcfb1
+    sha256: 8195a66ace685f74522fd834054410f8fa1cd010f303b0d829efbe389b73a235
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4098/GCF_000390325.3-RS_2024_10/GCF_000390325.3_ASM39032v3_protein.faa.gz
+    md5: 67e06643058e95c9d07cd3ae2e3a5861
+    sha256: ce3c5b0d0aede583883bcd2c27db34895a72d0ed6e522c9c32467b3e494a3a4d
+    retrieved: "2026-12-06"

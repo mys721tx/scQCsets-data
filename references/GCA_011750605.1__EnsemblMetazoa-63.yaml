@@ -1,0 +1,30 @@
+organism: Drosophila busckii
+taxid: 30019
+assembly:
+  accession: GCA_011750605.1
+  name: ASM1175060v1
+  aliases: [GCF_011750605.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_busckii_gca011750605v1rs/Drosophila_busckii_gca011750605v1rs.ASM1175060v1.63.gff3.gz
+    sum: 55842 3575
+    sha256: 32f3674b721e48850dea4eefe32d14772d16172efcaf554300ad2a47392520ae
+    md5: 5721fb2b14a5cc2de61e0c9fa9c1c46e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/011/750/605/GCA_011750605.1_ASM1175060v1/GCA_011750605.1_ASM1175060v1_assembly_report.txt
+    md5: 38f5f4a4fe0b38cee466b55b8f72499d
+    sha256: 68a74f6cb6c60884a74e2f6b33a8eddf4e6ade6d11bc3a870e4d4ec47bf1ad12
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_busckii_gca011750605v1rs/pep/Drosophila_busckii_gca011750605v1rs.ASM1175060v1.pep.all.fa.gz
+    sum: 1708 5335
+    sha256: 4985b4295ff6f9a78738c7024aac6666ba11280a26112bb77c608d5871ddc7ed
+    md5: f4b173431ab887eb48d92611cb5352d5
+    retrieved: "2026-12-06"

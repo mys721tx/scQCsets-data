@@ -1,0 +1,28 @@
+organism: Rhinopithecus roxellana
+taxid: 61622
+assembly:
+  accession: GCF_007565055.1
+  name: ASM756505v1
+  aliases: [GCA_007565055.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_008218.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61622/101/GCF_007565055.1_ASM756505v1/GCF_007565055.1_ASM756505v1_genomic.gff.gz
+    md5: 73036b82db8ef6119cb97e057c5eb5c4
+    sha256: 89b954cad824d5b0a87a2a8bb42aee5c1d304ca53195e02dcf594400aa1f2c3c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61622/101/GCF_007565055.1_ASM756505v1/GCF_007565055.1_ASM756505v1_assembly_report.txt
+    md5: 496097297515f6e87c93619f4f9db9b3
+    sha256: e48ee46c7bb7c2c8dccf9c8103c1f561ddd26931d68b4499a78fc5c768442f90
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61622/101/GCF_007565055.1_ASM756505v1/GCF_007565055.1_ASM756505v1_protein.faa.gz
+    md5: b9f710f225804266b6f9dff2483e127a
+    sha256: e1dfcf39d5f07df49b2fef56762064467c00ec315fc77e067bb66a7c93da6315
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Eimeria tenella
+taxid: 5802
+assembly:
+  accession: NC_088458.1
+  name: NC_088458.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_088458.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eimeria tenella mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_088458.1&rettype=gff3&retmode=text
+    file: NC_088458.1.gff3
+    sha256: a46c621139c3d94bc47b56b6ea858ca1e611bf3c62fd71dd457a5386cf6d43bd
+    md5: 5aab89500baf77c5329c34e3c63fd226
+    retrieved: "2026-12-06"

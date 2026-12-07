@@ -1,0 +1,21 @@
+organism: Nyctereutes procyonoides
+taxid: 34880
+assembly:
+  accession: NC_013700.1
+  name: NC_013700.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013700.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nyctereutes procyonoides mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013700.1&rettype=gff3&retmode=text
+    file: NC_013700.1.gff3
+    sha256: 66cc0190a109d50e130a69816ebaf4ec42ef50d9803996202fe1a5275b33c985
+    md5: fe1416f711a86259f7535e76c0f183be
+    retrieved: "2026-12-06"

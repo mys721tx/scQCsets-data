@@ -1,0 +1,30 @@
+organism: Aspergillus pseudonomiae
+taxid: 1506151
+assembly:
+  accession: GCA_009193645.1
+  name: Asppsen1
+  aliases: [GCF_009193645.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/aspergillus_pseudonomius_gca_009193645/Aspergillus_pseudonomius_gca_009193645.Asppsen1.63.gff3.gz
+    sum: 152 1810
+    sha256: 005daf27c8aeed006b03767faf5716040a87ad15133cbeea7a5ac749a53b06f1
+    md5: 50d3399747a4e2983df0bb0130892db3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/193/645/GCA_009193645.1_Asppsen1/GCA_009193645.1_Asppsen1_assembly_report.txt
+    md5: 8e57427f3e51a65d5b14c0bbe00d9b17
+    sha256: c89d1ef67b33191e14d75ec95722481e2353dab13005203387f64e1217202b5d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/aspergillus_pseudonomius_gca_009193645/pep/Aspergillus_pseudonomius_gca_009193645.Asppsen1.pep.all.fa.gz
+    sum: 40095 4204
+    sha256: ed0881cd6b14594c1c470a40334c406869ff8fb1e152d9cd3b7268bb6294053b
+    md5: 2bb2471a43278a4d03bf2a8ef667ebe0
+    retrieved: "2026-12-07"

@@ -1,0 +1,29 @@
+organism: Medicago sativa
+taxid: 3879
+assembly:
+  accession: GCF_051527215.1
+  name: Bolivia_mono
+  aliases: [GCA_051527215.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_068105.1
+plastid: NC_042841.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3879/GCF_051527215.1-RS_2026_07/GCF_051527215.1_Bolivia_mono_genomic.gff.gz
+    md5: c4a4f89b23cabc48a460f56348e70155
+    sha256: fe00e729f123ba705e330146127839faf81f3e76e8b986a1209d8a26c8e47773
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3879/GCF_051527215.1-RS_2026_07/GCF_051527215.1_Bolivia_mono_assembly_report.txt
+    md5: 3cab098e40378b03b0512bb46317392f
+    sha256: 5e51aa23ff21702ae1166efdab58d772fbc6b3877ef2187095b240ea0fd76782
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3879/GCF_051527215.1-RS_2026_07/GCF_051527215.1_Bolivia_mono_protein.faa.gz
+    md5: e3b7b8ab88e824abf7cdd44918f0a1ed
+    sha256: ebe76354ac81b6708c625ab808b15b749f5396040562d642780d6286058ca448
+    retrieved: "2026-12-06"

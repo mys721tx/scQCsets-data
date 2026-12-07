@@ -1,0 +1,28 @@
+organism: Micropterus salmoides
+taxid: 27706
+assembly:
+  accession: GCF_014851395.1
+  name: ASM1485139v1
+  aliases: [GCA_014851395.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_008106.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27706/100/GCF_014851395.1_ASM1485139v1/GCF_014851395.1_ASM1485139v1_genomic.gff.gz
+    md5: d0911fd804eba71151ca6927cceab7f2
+    sha256: 86e95e7f7ed00219ded450fec715df722a012782aec1e6d2a836ccf1da246a25
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27706/100/GCF_014851395.1_ASM1485139v1/GCF_014851395.1_ASM1485139v1_assembly_report.txt
+    md5: 773dbe7fa9aef170c83eb9b8506c31b4
+    sha256: 4989a2b7e4446a5fa8c57ead6025c5beeba8d3c52241d73baf16038a8896ae2e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27706/100/GCF_014851395.1_ASM1485139v1/GCF_014851395.1_ASM1485139v1_protein.faa.gz
+    md5: 147b5b23d4d6dc4fbaf4e903c782e159
+    sha256: d6facb968af3cb7a853a5aca530cb2d17ea23dbcba96994f4d35093e2236e5eb
+    retrieved: "2026-12-06"

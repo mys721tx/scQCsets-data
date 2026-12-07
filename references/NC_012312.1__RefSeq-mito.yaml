@@ -1,0 +1,21 @@
+organism: Fundulus heteroclitus
+taxid: 8078
+assembly:
+  accession: NC_012312.1
+  name: NC_012312.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012312.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fundulus heteroclitus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012312.1&rettype=gff3&retmode=text
+    file: NC_012312.1.gff3
+    sha256: c5e6d49fbbb488a09056ad2bee0e394874cbe8190a50022b0ac0c252da32e817
+    md5: f72aaaf473cf22d6509e99cabce07075
+    retrieved: "2026-12-06"

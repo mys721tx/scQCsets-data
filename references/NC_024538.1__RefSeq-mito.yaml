@@ -1,0 +1,21 @@
+organism: Myodes glareolus
+taxid: 447135
+assembly:
+  accession: NC_024538.1
+  name: NC_024538.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024538.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Myodes glareolus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024538.1&rettype=gff3&retmode=text
+    file: NC_024538.1.gff3
+    sha256: d928cbb829826d37c4c6067ed5e204e7298537be693243b1c1bf372840f4cee3
+    md5: 46ef82dc69b6d75e43a03a8e08be463b
+    retrieved: "2026-12-07"

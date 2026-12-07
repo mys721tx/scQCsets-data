@@ -1,0 +1,30 @@
+organism: Thamnophis sirtalis
+taxid: 35019
+assembly:
+  accession: GCF_051295495.1
+  name: rThaSir2_p1.2
+  aliases: [GCA_051295495.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM139150.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35019/GCF_051295495.1-RS_2026_08/GCF_051295495.1_rThaSir2_p1.2_genomic.gff.gz
+    md5: e1a4ba3c9383274b028e5c5d38521f28
+    sha256: c6d75dd79ae3682eca403bad2175035796312ff44e14af5772560dfbfbc0d7c1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35019/GCF_051295495.1-RS_2026_08/GCF_051295495.1_rThaSir2_p1.2_assembly_report.txt
+    md5: b0bf4d9b7ed834d8b8795e2521c6a4e7
+    sha256: 1b291ca23d5e8865bb75a6caed67cbc6fe39a86ec3afa5fe1c81c602043aab7f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35019/GCF_051295495.1-RS_2026_08/GCF_051295495.1_rThaSir2_p1.2_protein.faa.gz
+    md5: 05b6eb0b8ec5369e002d991ae54c9abe
+    sha256: 32edebdbb0e5e9a008d2032914b8d0a1e565dffdd55596c6b6c2383d7d432bb4
+    retrieved: "2026-12-06"

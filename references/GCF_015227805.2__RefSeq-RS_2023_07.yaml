@@ -1,0 +1,30 @@
+organism: Hirundo rustica
+taxid: 43150
+assembly:
+  accession: GCF_015227805.2
+  name: bHirRus1.pri.v3
+  aliases: [GCA_015227805.3]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43150/GCF_015227805.2-RS_2023_07/GCF_015227805.2_bHirRus1.pri.v3_genomic.gff.gz
+    md5: c077914251f069c32408b2699e46e8df
+    sha256: 1bb70a6bfe88cb44212a13f47ce3063be586d06d252080c1ffa713f26ef3f72c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43150/GCF_015227805.2-RS_2023_07/GCF_015227805.2_bHirRus1.pri.v3_assembly_report.txt
+    md5: 8c7e948c98137e3f78169823ce02ae2f
+    sha256: ebba8016f83ec28aea8f9dc5f6d1b5c1109297d9ab64640575d8b438a05c0c31
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43150/GCF_015227805.2-RS_2023_07/GCF_015227805.2_bHirRus1.pri.v3_protein.faa.gz
+    md5: 33cac2e006d7ca9b7e4ed980c9b377ac
+    sha256: f17d52391074b11075c1ad54e06515a321dfbb41725b16a53ef66bae113ec138
+    retrieved: "2026-12-06"

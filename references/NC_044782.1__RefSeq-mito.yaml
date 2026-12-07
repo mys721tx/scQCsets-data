@@ -1,0 +1,21 @@
+organism: Anarrhichthys ocellatus
+taxid: 433405
+assembly:
+  accession: NC_044782.1
+  name: NC_044782.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044782.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anarrhichthys ocellatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044782.1&rettype=gff3&retmode=text
+    file: NC_044782.1.gff3
+    sha256: e940c4fb736be6c18b246952e7fa74fe298fd190c6bfc20ebc99d426b6d00432
+    md5: fa76e119c4490bf126beaea364267bc1
+    retrieved: "2026-12-07"

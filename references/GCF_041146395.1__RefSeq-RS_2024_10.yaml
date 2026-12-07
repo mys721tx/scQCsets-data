@@ -1,0 +1,30 @@
+organism: Eulemur rufifrons
+taxid: 859984
+assembly:
+  accession: GCF_041146395.1
+  name: OSU_ERuf_1
+  aliases: [GCA_041146395.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM083855.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/859984/GCF_041146395.1-RS_2024_10/GCF_041146395.1_OSU_ERuf_1_genomic.gff.gz
+    md5: 725c0b15b18ccc75112c2fe99956a9da
+    sha256: adf9a08ef295bbdd3ac28d53a111d5ad7df66d1d6759130f9ef9de4c6f3fdc90
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/859984/GCF_041146395.1-RS_2024_10/GCF_041146395.1_OSU_ERuf_1_assembly_report.txt
+    md5: ebe647de80bfd29801681d0fc32e53b7
+    sha256: 09ea28b277706ff71062b9133f365808d18046665c82dedb8490198a42f89384
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/859984/GCF_041146395.1-RS_2024_10/GCF_041146395.1_OSU_ERuf_1_protein.faa.gz
+    md5: 8efbcae96691e883d0662981e4b1a4b4
+    sha256: 7dd17861a25f172515b3452a3f610b573506a050c6637421a9d78f7ca3917813
+    retrieved: "2026-12-07"

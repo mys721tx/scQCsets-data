@@ -1,0 +1,30 @@
+organism: Rhinichthys klamathensis goyatoka
+taxid: 3034132
+assembly:
+  accession: GCF_029890125.1
+  name: OSU_Roscu_1.1
+  aliases: [GCA_029890125.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3034132/GCF_029890125.1-RS_2023_05/GCF_029890125.1_OSU_Roscu_1.1_genomic.gff.gz
+    md5: a6351f5e5802f1bceeb6f428d0fe7cf0
+    sha256: 5cf70d8f2204a591c109ea26b52d540694fe6048f54a40dd8ecb57a93843d25d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3034132/GCF_029890125.1-RS_2023_05/GCF_029890125.1_OSU_Roscu_1.1_assembly_report.txt
+    md5: 8f279ca091449a83df81162d01e754f0
+    sha256: 1c7beb83ef1f760260aa5e745d24c11583b287f9b88381445d0e60002a25404c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3034132/GCF_029890125.1-RS_2023_05/GCF_029890125.1_OSU_Roscu_1.1_protein.faa.gz
+    md5: e1dd43d5ad29db2bfa9f8fb87682e057
+    sha256: 8336fa49a41485ce9d60c39f1fc07dfaaf4d678d8a9e6972b1b6bb6f17b62281
+    retrieved: "2026-12-07"

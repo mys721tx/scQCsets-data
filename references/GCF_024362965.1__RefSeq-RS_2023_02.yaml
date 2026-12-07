@@ -1,0 +1,28 @@
+organism: Panthera pardus
+taxid: 9691
+assembly:
+  accession: GCF_024362965.1
+  name: ASM2436296v1
+  aliases: [GCA_024362965.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_010641.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9691/GCF_024362965.1-RS_2023_02/GCF_024362965.1_ASM2436296v1_genomic.gff.gz
+    md5: cad054ce0a9a2bf7d1269580b949a7a6
+    sha256: 9af90241ac1bf9f006e6a0acea855956dad01b995d2fbb67e06765f3ac87cbdf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9691/GCF_024362965.1-RS_2023_02/GCF_024362965.1_ASM2436296v1_assembly_report.txt
+    md5: a0307f860c43156d5c1e702fef97fbcd
+    sha256: be1b07493d0f250e01834efb5dc2a367cfccf3e37ecc0691a1f9412b4252cae9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9691/GCF_024362965.1-RS_2023_02/GCF_024362965.1_ASM2436296v1_protein.faa.gz
+    md5: d6b9f1b82ea0e3a2362e4d6a6b989909
+    sha256: 78c9ced3111ce0c8f32088efabd6fc80ced1237eea2d381d27e3680bc2ef69fb
+    retrieved: "2026-12-06"

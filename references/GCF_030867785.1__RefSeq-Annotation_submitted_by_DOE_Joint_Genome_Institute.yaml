@@ -1,0 +1,31 @@
+organism: Colletotrichum acutatum
+taxid: 27357
+assembly:
+  accession: GCF_030867785.1
+  name: Colac2
+  aliases: [GCA_030867785.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/867/785/GCF_030867785.1_Colac2/GCF_030867785.1_Colac2_genomic.gff.gz
+    md5: b2290ccb27d50c98571633e47b11748f
+    sha256: eb74d31c7d5712d4c61b25c78cac91f7e45d7335078a360da8760d6b7a46003a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/867/785/GCF_030867785.1_Colac2/GCF_030867785.1_Colac2_assembly_report.txt
+    md5: 02c725e37ece57b1561798c39b30fd2e
+    sha256: 51c11a98d69e05f7bc74d56342eca4237c6515ef76030c6973cb6d7db28d8a12
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/867/785/GCF_030867785.1_Colac2/GCF_030867785.1_Colac2_protein.faa.gz
+    md5: 730b686dd423734f85838b1fe2c67e3a
+    sha256: 6704c76cc73b02487b5c8cd853564ffee33ee300dba3b3473a116d86c10d50ba
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Auxenochlorella protothecoides
+taxid: 3075
+assembly:
+  accession: GCF_000733215.1
+  name: ASM73321v1
+  aliases: [GCA_000733215.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/733/215/GCF_000733215.1_ASM73321v1/GCF_000733215.1_ASM73321v1_genomic.gff.gz
+    md5: 2c24e0f50da6901fee22c75fa676684b
+    sha256: dedcc76595e037ff7ad95cac3b0a7e7072de0d2e63264013707a57112aac1e7e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/733/215/GCF_000733215.1_ASM73321v1/GCF_000733215.1_ASM73321v1_assembly_report.txt
+    md5: d8e2d2791bb888112097e234979aed79
+    sha256: f7cb55b347359298a66e1f7466ef0cbeaf7b599a5fbb2223ddc59e66b87de8bb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/733/215/GCF_000733215.1_ASM73321v1/GCF_000733215.1_ASM73321v1_protein.faa.gz
+    md5: 743d192bf4e7aa8f0f002124370d72a3
+    sha256: 6f49f5a1394107c94e857a83e4862686fc5ca7b70f9c7bec06e0ec7cab6eff8d
+    retrieved: "2026-12-06"

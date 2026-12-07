@@ -1,0 +1,30 @@
+organism: Lissotriton vulgaris
+taxid: 8324
+assembly:
+  accession: GCF_964263255.1
+  name: aLisVul1.2
+  aliases: [GCA_964263255.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ463998.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8324/GCF_964263255.1-RS_2026_07/GCF_964263255.1_aLisVul1.2_genomic.gff.gz
+    md5: a6edd17108b33b951f8c581b28b96f54
+    sha256: 3bb15493cc1960773893093a4776cbfaec21431efc84a93f0c271477873fbcc6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8324/GCF_964263255.1-RS_2026_07/GCF_964263255.1_aLisVul1.2_assembly_report.txt
+    md5: e36f17715e0f18726f72fbae63b7c010
+    sha256: 0408a42227e58e82586455832b148235e6ecb6f4a55a1e88c87cccb964e61eb3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8324/GCF_964263255.1-RS_2026_07/GCF_964263255.1_aLisVul1.2_protein.faa.gz
+    md5: 65242a8c9edc8f03eb8cb12039ca84bc
+    sha256: 75e376c6ea0d376b06ecff9ea44b2d4306d8c38f11202684518bdace5b81f1aa
+    retrieved: "2026-12-06"

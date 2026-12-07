@@ -1,0 +1,31 @@
+organism: Paraphaeosphaeria sporulosa
+taxid: 1460663
+assembly:
+  accession: GCF_001642045.1
+  name: Parsp1
+  aliases: [GCA_001642045.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/045/GCF_001642045.1_Parsp1/GCF_001642045.1_Parsp1_genomic.gff.gz
+    md5: 572f3ed98473552d96bf3a0f05cd98da
+    sha256: 183ed4d4d6645085b4947670dd1b79469a6862a3da3b7486a60c78f88cd56558
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/045/GCF_001642045.1_Parsp1/GCF_001642045.1_Parsp1_assembly_report.txt
+    md5: 9bb73373f060037c3f9ee27662bf5499
+    sha256: 0f98135bdeffc0b776f41902a2feb2e00491506697da6f644b2b83529a836ad7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/045/GCF_001642045.1_Parsp1/GCF_001642045.1_Parsp1_protein.faa.gz
+    md5: 4fa2bfe64735b9502ad40211470bf278
+    sha256: cae6bf0ac49f68aff1bcba4eac4b95441b64a57070ab0f7e8642cb716fbef264
+    retrieved: "2026-12-07"

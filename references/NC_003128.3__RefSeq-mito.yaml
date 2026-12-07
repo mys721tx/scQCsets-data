@@ -1,0 +1,21 @@
+organism: Buteo buteo
+taxid: 30397
+assembly:
+  accession: NC_003128.3
+  name: NC_003128.3
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003128.3
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Buteo buteo mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003128.3&rettype=gff3&retmode=text
+    file: NC_003128.3.gff3
+    sha256: 865b4545a07062fae37548fbb76e561777682c86ab76490daf57ac9fb6b31e25
+    md5: 24dfb16f1daa9ffdf50ddb01ada02b3d
+    retrieved: "2026-12-06"

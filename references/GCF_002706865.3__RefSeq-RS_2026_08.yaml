@@ -1,0 +1,28 @@
+organism: Spodoptera litura
+taxid: 69820
+assembly:
+  accession: GCF_002706865.3
+  name: ASM270686v4
+  aliases: [GCA_002706865.4]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_022676.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/69820/GCF_002706865.3-RS_2026_08/GCF_002706865.3_ASM270686v4_genomic.gff.gz
+    md5: 85102052a181d38723615adac225d073
+    sha256: 6f17993c20af769a07b93ab5010cec1b933084009c8c413f96699966c32afcc3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/69820/GCF_002706865.3-RS_2026_08/GCF_002706865.3_ASM270686v4_assembly_report.txt
+    md5: 5485c8f91a071f97d810097bb4b86224
+    sha256: 333197deb6daf591e285633d3e5f60c6393c3075cee4c615dc0079ac3183e07a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/69820/GCF_002706865.3-RS_2026_08/GCF_002706865.3_ASM270686v4_protein.faa.gz
+    md5: e7a523b6bd95403453633f14636ab324
+    sha256: 1794f3e0fe5ded62baf83dc17bd10c3b4e26f5d22855030c1ea0803cd9aba006
+    retrieved: "2026-12-07"

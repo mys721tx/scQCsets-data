@@ -1,0 +1,30 @@
+organism: Zonotrichia leucophrys gambelii
+taxid: 257770
+assembly:
+  accession: GCF_028769735.1
+  name: RI_Zleu_2.0
+  aliases: [GCA_028769735.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/257770/GCF_028769735.1-RS_2024_04/GCF_028769735.1_RI_Zleu_2.0_genomic.gff.gz
+    md5: 794e827f25b8e511e7d2124a7ac0c955
+    sha256: 26000d295d73d39535871807d2e2504c8ac4cd91f2ab4b168d7beb10b73b837e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/257770/GCF_028769735.1-RS_2024_04/GCF_028769735.1_RI_Zleu_2.0_assembly_report.txt
+    md5: 8b50a8b787b396ace92d0a728b03f67b
+    sha256: 006e4dd175224c6d2a8b7db6a156ce58573f98befc43bd70e8f2ea7d408e78c5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/257770/GCF_028769735.1-RS_2024_04/GCF_028769735.1_RI_Zleu_2.0_protein.faa.gz
+    md5: a331a02742b0f9f51ba96db10694bcf0
+    sha256: ea1fa85a0bc9ee1b90ad94ce1e6f52778fbfcb166ceed89713a37b024af8ace9
+    retrieved: "2026-12-06"

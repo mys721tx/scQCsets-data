@@ -1,0 +1,30 @@
+organism: Monomorium pharaonis
+taxid: 307658
+assembly:
+  accession: GCF_013373865.1
+  name: ASM1337386v2
+  aliases: [GCA_013373865.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM023805.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307658/102/GCF_013373865.1_ASM1337386v2/GCF_013373865.1_ASM1337386v2_genomic.gff.gz
+    md5: 7df28f0ce927d5f65b649f31a2140c89
+    sha256: 5a511a3c7531060b48609b7a6ebcb39833337e8de8470b1d32b009af6744c44f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307658/102/GCF_013373865.1_ASM1337386v2/GCF_013373865.1_ASM1337386v2_assembly_report.txt
+    md5: 59ff39826e0d8b1017f1145f256d9ab5
+    sha256: 809b1f7ca0a096150107130e8d60958e22385709f5c7a7387742467190d3fe2b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/307658/102/GCF_013373865.1_ASM1337386v2/GCF_013373865.1_ASM1337386v2_protein.faa.gz
+    md5: 0d014177f682177e59c7ce226cc000ca
+    sha256: 19ee0adb1dc24d98eb6217fa66090661587de9cdc38ad0309f0ba60da7130397
+    retrieved: "2026-12-07"

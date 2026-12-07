@@ -1,0 +1,28 @@
+organism: Branchiostoma lanceolatum
+taxid: 7740
+assembly:
+  accession: GCF_035083965.1
+  name: klBraLanc5.hap2
+  aliases: [GCA_035083965.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: NC_001912.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7740/GCF_035083965.1-RS_2024_07/GCF_035083965.1_klBraLanc5.hap2_genomic.gff.gz
+    md5: 76d54288060130ed13c4e4c03c1332fc
+    sha256: d68c06ec1d37f300f02092fe9fd017052a9f75b05f824efa5019a6c5078decb9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7740/GCF_035083965.1-RS_2024_07/GCF_035083965.1_klBraLanc5.hap2_assembly_report.txt
+    md5: 3b77ae4db4d313c7a5b4e7b71078a363
+    sha256: 092c86c83aa9e70a16f83d8b8d738ecac66e82b3fbb32be56b36ae7c3272fe5b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7740/GCF_035083965.1-RS_2024_07/GCF_035083965.1_klBraLanc5.hap2_protein.faa.gz
+    md5: 2ad5b08d11e74d4c1ee23dcce827dc96
+    sha256: 370832c178f11a1e768fe7a86fd2b4b04c48c0678ae2c807076bdda57504433f
+    retrieved: "2026-12-06"

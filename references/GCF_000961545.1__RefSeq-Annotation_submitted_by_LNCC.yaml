@@ -1,0 +1,31 @@
+organism: Sporothrix schenckii 1099-18
+taxid: 1397361
+assembly:
+  accession: GCF_000961545.1
+  name: S_schenckii_v1
+  aliases: [GCA_000961545.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_LNCC
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by LNCC. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/961/545/GCF_000961545.1_S_schenckii_v1/GCF_000961545.1_S_schenckii_v1_genomic.gff.gz
+    md5: 8c6149ea0bfef3299aed073268c50a93
+    sha256: 29553f10c597925d43aa71dc36a35e6e0cab7f30a76f791d55479846cf7ea0ef
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/961/545/GCF_000961545.1_S_schenckii_v1/GCF_000961545.1_S_schenckii_v1_assembly_report.txt
+    md5: 5381e2a37a2cdccc495d1e42182c98f1
+    sha256: 4758fe8005e871efaa7346251bc679b388edd259509ed4349a0196f3f5a34f27
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/961/545/GCF_000961545.1_S_schenckii_v1/GCF_000961545.1_S_schenckii_v1_protein.faa.gz
+    md5: e9bd339da65c6c9697ba602253a37c6d
+    sha256: d0bf29a344bf0249da52d73be0a50556d89fd1a228b4c2559e69cf7ab81e9df6
+    retrieved: "2026-12-06"

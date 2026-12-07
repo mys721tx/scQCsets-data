@@ -1,0 +1,21 @@
+organism: Fusarium solani
+taxid: 169388
+assembly:
+  accession: NC_016680.1
+  name: NC_016680.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016680.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fusarium solani mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016680.1&rettype=gff3&retmode=text
+    file: NC_016680.1.gff3
+    sha256: b7c2fbaa90a547cdbf49d63ca3667467cb7912d6139311385f050309fd3f62c5
+    md5: abbb426c308daca94c5e0015e1e8cbcc
+    retrieved: "2026-12-07"

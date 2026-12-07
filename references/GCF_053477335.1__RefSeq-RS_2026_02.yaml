@@ -1,0 +1,30 @@
+organism: Acartia tonsa
+taxid: 136180
+assembly:
+  accession: GCF_053477335.1
+  name: ASM5347733v1
+  aliases: [GCA_053477335.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/136180/GCF_053477335.1-RS_2026_02/GCF_053477335.1_ASM5347733v1_genomic.gff.gz
+    md5: 0ae8055a73806203f23488991cdf09bf
+    sha256: 3b94817dc24f39cf7d29c538f7e721d24c6c60f7e8cf93f793b7dbc031e9298c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/136180/GCF_053477335.1-RS_2026_02/GCF_053477335.1_ASM5347733v1_assembly_report.txt
+    md5: 3955ad60ade37d0e88a6816d169c6865
+    sha256: f41de5fe087f01bbebb0f4b9d914ada6d7d01df9008e3ea9d3cdd98ac2891b25
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/136180/GCF_053477335.1-RS_2026_02/GCF_053477335.1_ASM5347733v1_protein.faa.gz
+    md5: 641681f2a619fd7be111635271d57161
+    sha256: 0cee60243a165cb46e692c2c0dfa7fd99bab6c0ad37a7ef180ebbd1667d7e85c
+    retrieved: "2026-12-07"

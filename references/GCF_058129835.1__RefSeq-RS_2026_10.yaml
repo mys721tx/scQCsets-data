@@ -1,0 +1,30 @@
+organism: Hydra viridissima
+taxid: 6082
+assembly:
+  accession: GCF_058129835.1
+  name: HvirCarnegie_v1
+  aliases: [GCA_058129835.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6082/GCF_058129835.1-RS_2026_10/GCF_058129835.1_HvirCarnegie_v1_genomic.gff.gz
+    md5: ed43111a2bd43fa303a42252432e3593
+    sha256: 27b40102c401e1ad036eb0b9af95c897d992221989d667520c17b33f23e57d63
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6082/GCF_058129835.1-RS_2026_10/GCF_058129835.1_HvirCarnegie_v1_assembly_report.txt
+    md5: 5b73881f22e7ab46c8c9588cd91fdc97
+    sha256: 8106cf1bb915bf8e2880c72cf4df6c60195bced11ebef0da7a85285142cf0483
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6082/GCF_058129835.1-RS_2026_10/GCF_058129835.1_HvirCarnegie_v1_protein.faa.gz
+    md5: 078aa7dc4c4a16111ff28961c7a2c42e
+    sha256: 5975a1da1387d4aace451646abbc8146d9148eb662c6ba32a1d66230bd72e54e
+    retrieved: "2026-12-06"

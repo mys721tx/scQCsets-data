@@ -1,0 +1,31 @@
+organism: Prosopis cineraria
+taxid: 364024
+assembly:
+  accession: GCF_029017545.1
+  name: ASM2901754v1
+  aliases: [GCA_029017545.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+plastid: NC_049133.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/364024/GCF_029017545.1-RS_2023_03/GCF_029017545.1_ASM2901754v1_genomic.gff.gz
+    md5: 82ba6816b38902de050c7e28a9fcc8d3
+    sha256: f6f24f30c0adcbd5b81733f3dc2c96fd1de383d110904c24ce89131125343dc0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/364024/GCF_029017545.1-RS_2023_03/GCF_029017545.1_ASM2901754v1_assembly_report.txt
+    md5: 6e1f57d66b457db9d75458e70bec9709
+    sha256: a8003d80ab4487694d842816dea9476de9892ae4e104b0177958a425c93f7784
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/364024/GCF_029017545.1-RS_2023_03/GCF_029017545.1_ASM2901754v1_protein.faa.gz
+    md5: ac9091e3ab064feb625c161a81225023
+    sha256: 564039501d9c8dd7349e0936c88ddd384b221ae9a2b506ec9f97634bfc8e4e90
+    retrieved: "2026-12-07"

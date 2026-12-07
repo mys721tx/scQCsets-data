@@ -1,0 +1,30 @@
+organism: Wallemia mellicola CBS 633.66
+taxid: 671144
+assembly:
+  accession: GCA_000263375.1
+  name: Wallemia sebi v1.0
+  aliases: [GCF_000263375.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/wallemia_mellicola_cbs_633_66_gca_000263375/Wallemia_mellicola_cbs_633_66_gca_000263375.Wallemia_sebi_v1.0.63.gff3.gz
+    sum: 64671 782
+    sha256: a5326109742458686249f5322b0e7d6a5b424d77ac97c6f87c598bd3f86c685a
+    md5: ec8f94bda389a55b8db3fbd126836e5b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/263/375/GCA_000263375.1_Wallemia_sebi_v1.0/GCA_000263375.1_Wallemia_sebi_v1.0_assembly_report.txt
+    md5: efa5c679efe012da5b92d42f0027e654
+    sha256: 5247631868944c06f522165d42259caa90767adb641ccf75a71ffc213fe4cd6f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/wallemia_mellicola_cbs_633_66_gca_000263375/pep/Wallemia_mellicola_cbs_633_66_gca_000263375.Wallemia_sebi_v1.0.pep.all.fa.gz
+    sum: 59420 1530
+    sha256: 04ac0be44ae40fde0a6793a8272e7e68b4f1d923128dc1ca5008ab9f3c156e1e
+    md5: 6f653233a109abf5ef59130438ac2ce3
+    retrieved: "2026-12-07"

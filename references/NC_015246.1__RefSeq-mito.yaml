@@ -1,0 +1,21 @@
+organism: Osmerus mordax
+taxid: 8014
+assembly:
+  accession: NC_015246.1
+  name: NC_015246.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015246.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Osmerus mordax mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015246.1&rettype=gff3&retmode=text
+    file: NC_015246.1.gff3
+    sha256: ecaca83138a5a59660d6d4079d836adc358a42f54dbd23668e4be68063683688
+    md5: c7fe3377be067fd252a09993a027a801
+    retrieved: "2026-12-06"

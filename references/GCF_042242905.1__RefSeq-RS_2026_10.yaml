@@ -1,0 +1,28 @@
+organism: Orbicella faveolata
+taxid: 48498
+assembly:
+  accession: GCF_042242905.1
+  name: um_ofav_v1
+  aliases: [GCA_042242905.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_007226.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48498/GCF_042242905.1-RS_2026_10/GCF_042242905.1_um_ofav_v1_genomic.gff.gz
+    md5: 5eec61ce814ca44ded8d51a98c15e21f
+    sha256: 638d52578e0ee4d63c17f6f931d9537ea5cb49fc49b88a181f78d3d31dc0ced7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48498/GCF_042242905.1-RS_2026_10/GCF_042242905.1_um_ofav_v1_assembly_report.txt
+    md5: 86f581bd637881d216aaa4fba4796132
+    sha256: 434870c259c8f03f344ea393638f0bda6cdd50eb7e80472431194aecd6f8ef34
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48498/GCF_042242905.1-RS_2026_10/GCF_042242905.1_um_ofav_v1_protein.faa.gz
+    md5: 08530f87254d0724ab037ca5b939975b
+    sha256: cd272a88deab700b53262f5df0d083d24ab028425decbf223351cd16e13e3c32
+    retrieved: "2026-12-06"

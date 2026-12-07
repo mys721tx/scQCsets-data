@@ -1,0 +1,21 @@
+organism: Lotus japonicus
+taxid: 34305
+assembly:
+  accession: NC_016743.2
+  name: NC_016743.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016743.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lotus japonicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016743.2&rettype=gff3&retmode=text
+    file: NC_016743.2.gff3
+    sha256: 7760b15131440fa44a0d9de0029710291462055380bf1067191c6b9247253e0d
+    md5: aa0d2fc0ad9294ae848487755c2e908e
+    retrieved: "2026-12-06"

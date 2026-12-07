@@ -1,0 +1,30 @@
+organism: Pongo abelii
+taxid: 9601
+assembly:
+  accession: GCF_028885655.2
+  name: NHGRI_mPonAbe1-v2.1_pri
+  aliases: [GCA_028885655.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM054704.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9601/GCF_028885655.2-RS_2026_05/GCF_028885655.2_NHGRI_mPonAbe1-v2.1_pri_genomic.gff.gz
+    md5: 4aab4bbc034fcc921489fec6250c791a
+    sha256: 2cc25e5e24d7cf44013f0625120ebe380d19eca5fb5bb77a9fbe26a5c9d24a28
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9601/GCF_028885655.2-RS_2026_05/GCF_028885655.2_NHGRI_mPonAbe1-v2.1_pri_assembly_report.txt
+    md5: f60bca03cf21f8fddb22cbd88957c734
+    sha256: bbb913b71f2e5edf2cf74f3b514a4885bf9daf3d81bb8eb55726435681c67638
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9601/GCF_028885655.2-RS_2026_05/GCF_028885655.2_NHGRI_mPonAbe1-v2.1_pri_protein.faa.gz
+    md5: 46bdb9d5925db60668cec02cb166e6b9
+    sha256: 3c2880a53c4fb4c68b37ba21b16e098239244963c9f38cf861852456d55f8158
+    retrieved: "2026-12-06"

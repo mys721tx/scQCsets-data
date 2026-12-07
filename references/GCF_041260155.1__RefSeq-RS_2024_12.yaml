@@ -1,0 +1,30 @@
+organism: Ptychodera flava
+taxid: 63121
+assembly:
+  accession: GCF_041260155.1
+  name: AS_Pfla_20210202
+  aliases: [GCA_041260155.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63121/GCF_041260155.1-RS_2024_12/GCF_041260155.1_AS_Pfla_20210202_genomic.gff.gz
+    md5: abccd333667b26066811a2b63e72902b
+    sha256: 4a9faee8129973dc3df93a268d21bf3b4b826a26458a26d6c4c116894d314945
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63121/GCF_041260155.1-RS_2024_12/GCF_041260155.1_AS_Pfla_20210202_assembly_report.txt
+    md5: b2195d96f577e07e54efdb5495741eff
+    sha256: 94e13379e39404ccd0bfb21968782145a4c0e1c67b8415ac29014e897d9b6c87
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63121/GCF_041260155.1-RS_2024_12/GCF_041260155.1_AS_Pfla_20210202_protein.faa.gz
+    md5: aa1169ce3921c5df3d7517c7d96780ae
+    sha256: 9b70839d66095577d5cb8629b4ef4561a3368323a7d543aa4b4509eedac4d7f1
+    retrieved: "2026-12-07"

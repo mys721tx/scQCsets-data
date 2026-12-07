@@ -1,0 +1,28 @@
+organism: Perca flavescens
+taxid: 8167
+assembly:
+  accession: GCF_004354835.1
+  name: PFLA_1.0
+  aliases: [GCA_004354835.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_019572.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8167/GCF_004354835.1-RS_2025_07/GCF_004354835.1_PFLA_1.0_genomic.gff.gz
+    md5: c7da3445da1f7f2c05177955a60aeca9
+    sha256: 4922172c89cda8745646c1f8b9111a464af44edfea0219eff6c24de013279298
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8167/GCF_004354835.1-RS_2025_07/GCF_004354835.1_PFLA_1.0_assembly_report.txt
+    md5: ea302782c6b9796fb6a5ceb3afa9792b
+    sha256: ffd9fdc0cfca178899e216a10c525c85c11e4437f9b76c07c5e6acdbd6b21221
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8167/GCF_004354835.1-RS_2025_07/GCF_004354835.1_PFLA_1.0_protein.faa.gz
+    md5: c1210b2012cc447494fd13723c9ddb97
+    sha256: cdf29b9f249083d23f7ed640665f4df0ddc617b6b487a641439d9e308e3acf27
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Saccharomyces cerevisiae S288C
+taxid: 559292
+assembly:
+  accession: NC_001224.1
+  name: NC_001224.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001224.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccharomyces cerevisiae S288c mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001224.1&rettype=gff3&retmode=text
+    file: NC_001224.1.gff3
+    sha256: 426a74d945f38acabb636dc5126a91ef24ff5505697449bc13f20e18655dce43
+    md5: 8de0424960d093c3bce9cdcf0e831e14
+    retrieved: "2026-12-06"

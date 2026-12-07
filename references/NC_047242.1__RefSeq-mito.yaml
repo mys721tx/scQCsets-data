@@ -1,0 +1,21 @@
+organism: Bipolaris sorokiniana
+taxid: 45130
+assembly:
+  accession: NC_047242.1
+  name: NC_047242.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_047242.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bipolaris sorokiniana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_047242.1&rettype=gff3&retmode=text
+    file: NC_047242.1.gff3
+    sha256: ab75e848ddcbc2e55b34e8f50aa00f236637c9e5fa1e259938ac7c8f47a1691b
+    md5: a12d4c8c5354783d221ddff4d8b74c80
+    retrieved: "2026-12-06"

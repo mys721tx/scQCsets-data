@@ -1,0 +1,30 @@
+organism: Exophiala mesophila
+taxid: 212818
+assembly:
+  accession: GCA_000836275.1
+  name: Exop_meso_CBS40295_V1
+  aliases: [GCF_000836275.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota2_collection/exophiala_mesophila_gca_000836275/Exophiala_mesophila_gca_000836275.Exop_meso_CBS40295_V1.63.gff3.gz
+    sum: 62629 1115
+    sha256: 4cb81a1fd65eb2be50ae457b4a311416317b3308922d70f8e3afde52d5fa0856
+    md5: b9228da09d379255728c91a700467ffe
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/836/275/GCA_000836275.1_Exop_meso_CBS40295_V1/GCA_000836275.1_Exop_meso_CBS40295_V1_assembly_report.txt
+    md5: b432dd577f68283e40e63f81d6af09de
+    sha256: 8b5ed512a5be79f29496d7554c2ed13995c0be065c35d86414d63a206d02b9c0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota2_collection/exophiala_mesophila_gca_000836275/pep/Exophiala_mesophila_gca_000836275.Exop_meso_CBS40295_V1.pep.all.fa.gz
+    sum: 64033 3181
+    sha256: a8cc41c33b653a42247faa813b853560e04d2466f1cddb4c3a08609dd68c1abf
+    md5: c5ab9c83f968d6febb3fb19e675be74d
+    retrieved: "2026-12-07"

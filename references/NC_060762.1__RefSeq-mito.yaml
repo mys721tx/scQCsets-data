@@ -1,0 +1,21 @@
+organism: Drosophila suzukii
+taxid: 28584
+assembly:
+  accession: NC_060762.1
+  name: NC_060762.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_060762.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila suzukii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_060762.1&rettype=gff3&retmode=text
+    file: NC_060762.1.gff3
+    sha256: f447b574f355fdf90ffe83caa6690134f5f3fdbf35756b26a8124ed525de2706
+    md5: 56748ad208d0d8bc944e5d4f7bb4cd18
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Urocitellus parryii
+taxid: 9999
+assembly:
+  accession: GCF_045843805.1
+  name: mUroPar1.hap1
+  aliases: [GCA_045843805.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM099878.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9999/GCF_045843805.1-RS_2025_11/GCF_045843805.1_mUroPar1.hap1_genomic.gff.gz
+    md5: af5961cf25e7facb5a6b2f27fe789d56
+    sha256: 8d5d48e4d580e61f0d739d0260f35eace562d838246a5a18a2ef327a1f0908cb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9999/GCF_045843805.1-RS_2025_11/GCF_045843805.1_mUroPar1.hap1_assembly_report.txt
+    md5: d2e64f9ca61086b429641004fa9b6698
+    sha256: b35fd4c3e890da6226e4089a89242b5fd1aaba4c9bb8209916a26f7ced821dbf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9999/GCF_045843805.1-RS_2025_11/GCF_045843805.1_mUroPar1.hap1_protein.faa.gz
+    md5: d0e57190c7801dedf5f5decd30b3173d
+    sha256: e9bb876e7a6e38acc58dccbd42380c45045f557e9730f357b06754560e15bb56
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Drosophila sechellia
+taxid: 7238
+assembly:
+  accession: GCF_004382195.2
+  name: ASM438219v2
+  aliases: [GCA_004382195.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM016413.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7238/GCF_004382195.2-RS_2026_05/GCF_004382195.2_ASM438219v2_genomic.gff.gz
+    md5: a3b089aba886c949c49ee95acc25dff8
+    sha256: d950af16966e0f90b47a9bc9bd8125e94376f98b3a9529b1df9d3373f6b3bbee
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7238/GCF_004382195.2-RS_2026_05/GCF_004382195.2_ASM438219v2_assembly_report.txt
+    md5: 98aece1c85e879076420923e81b982b9
+    sha256: ca19e8a6dfcdcf00815de4c00cf72344ea603da326ff470df740c6a1aa08651e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7238/GCF_004382195.2-RS_2026_05/GCF_004382195.2_ASM438219v2_protein.faa.gz
+    md5: d3b940b346573abff17f97bc6af7d4b8
+    sha256: 53233fdf3b7b6d04a7e3a7e591d51b702353777fc7514abf6a3f029f3b96321b
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Culex quinquefasciatus
+taxid: 7176
+assembly:
+  accession: NC_014574.1
+  name: NC_014574.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014574.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Culex quinquefasciatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014574.1&rettype=gff3&retmode=text
+    file: NC_014574.1.gff3
+    sha256: 004333ceb69c2c7c836a7f3bb4e193634e0360f9247f4e2d87ced786158a1411
+    md5: ec4ebd4a62f31f1635efd6f6be2f2941
+    retrieved: "2026-12-06"

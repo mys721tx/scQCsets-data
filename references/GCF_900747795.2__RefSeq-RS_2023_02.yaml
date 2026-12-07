@@ -1,0 +1,30 @@
+organism: Erpetoichthys calabaricus
+taxid: 27687
+assembly:
+  accession: GCF_900747795.2
+  name: fErpCal1.3
+  aliases: [GCA_900747795.4]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OD909592.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27687/GCF_900747795.2-RS_2023_02/GCF_900747795.2_fErpCal1.3_genomic.gff.gz
+    md5: 425830cba9b13c4c1d3eb32928dc1db8
+    sha256: 5c9cffaa9e77c13ab7636125974abcec429c006b726f0d91d7d5fcb179098ea0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27687/GCF_900747795.2-RS_2023_02/GCF_900747795.2_fErpCal1.3_assembly_report.txt
+    md5: 5be267860a76d511e5e341710b49b4ce
+    sha256: e3e5a5702bed6e3ec50745111dfdd148bdefea84c718f454a0d8c5d2dbf36daa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27687/GCF_900747795.2-RS_2023_02/GCF_900747795.2_fErpCal1.3_protein.faa.gz
+    md5: f28b89ebd4e935fb48869f3c8facebbf
+    sha256: d1ee37125aa8d952b97789206c2faaa8e9818d381f9c481fdea68956a4df002a
+    retrieved: "2026-12-06"

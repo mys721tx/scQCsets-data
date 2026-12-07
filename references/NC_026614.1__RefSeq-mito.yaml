@@ -1,0 +1,21 @@
+organism: Neurospora crassa OR74A
+taxid: 367110
+assembly:
+  accession: NC_026614.1
+  name: NC_026614.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026614.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Neurospora crassa OR74A mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026614.1&rettype=gff3&retmode=text
+    file: NC_026614.1.gff3
+    sha256: 7f8feed3f1056ac823c336ec57ca0c0826f68c728e4645b06c125f17feb3a71e
+    md5: 7ad85f91284105441c62f4ca3e656903
+    retrieved: "2026-12-06"

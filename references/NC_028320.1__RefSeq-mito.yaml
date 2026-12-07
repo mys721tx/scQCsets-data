@@ -1,0 +1,21 @@
+organism: Leopardus geoffroyi
+taxid: 46844
+assembly:
+  accession: NC_028320.1
+  name: NC_028320.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028320.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Leopardus geoffroyi isolate OGE mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028320.1&rettype=gff3&retmode=text
+    file: NC_028320.1.gff3
+    sha256: d7790b2baf78313d11afab5ae4b8c42d58fa4932def35dc88f9579285414b4ce
+    md5: c21cd1ba2bc7ef657181bc3258bb373e
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Trichomonas vaginalis G3
+taxid: 412133
+assembly:
+  accession: GCF_026262505.1
+  name: NYU_TvagG3_2
+  aliases: [GCA_026262505.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_New_York_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by New York University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/262/505/GCF_026262505.1_NYU_TvagG3_2/GCF_026262505.1_NYU_TvagG3_2_genomic.gff.gz
+    md5: 2f9946498f9770ad8ea92c5b60a56558
+    sha256: 43a8dcf1e9e746ffcc6e87464d92011d14cf366940ca193ec5e06547a8d8b6eb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/262/505/GCF_026262505.1_NYU_TvagG3_2/GCF_026262505.1_NYU_TvagG3_2_assembly_report.txt
+    md5: f349c8183366f228429d998ddb0f8236
+    sha256: d39aa8c990433ba55199c8af2f2073146cc6d16cd0c304bc8c29a69e46f952f9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/262/505/GCF_026262505.1_NYU_TvagG3_2/GCF_026262505.1_NYU_TvagG3_2_protein.faa.gz
+    md5: 8f773d7ccf304f4c0d28b166576b362f
+    sha256: dde1cb925c6a0c8a39dde6d373f5582e47d02eb2c0cfb4724cea467239392a5f
+    retrieved: "2026-12-06"

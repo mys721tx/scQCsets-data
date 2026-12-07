@@ -1,0 +1,30 @@
+organism: Bombus pascuorum
+taxid: 65598
+assembly:
+  accession: GCF_905332965.1
+  name: iyBomPasc1.1
+  aliases: [GCA_905332965.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome HG995285.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/65598/GCF_905332965.1-RS_2023_11/GCF_905332965.1_iyBomPasc1.1_genomic.gff.gz
+    md5: 74332701e7ccdc590aef924a892904c3
+    sha256: 42a3cc861741353f39370e553cd05e22171ae4e9b97eb095e7b43cc8c3d3462a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/65598/GCF_905332965.1-RS_2023_11/GCF_905332965.1_iyBomPasc1.1_assembly_report.txt
+    md5: 6d06a30aa42135a2539bf234ea33cf58
+    sha256: fc93f5f6adfe45408a97b062e17480f32004981290400ba7dde3c0d8fbd07271
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/65598/GCF_905332965.1-RS_2023_11/GCF_905332965.1_iyBomPasc1.1_protein.faa.gz
+    md5: 81206be47187e5e65ae057cb8ea82e5d
+    sha256: 515259270ed205f639dcb4bccf3789aaccfef850000e9b697d13e43df204eaf2
+    retrieved: "2026-12-07"

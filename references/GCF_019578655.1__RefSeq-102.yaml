@@ -1,0 +1,30 @@
+organism: Ricinus communis
+taxid: 3988
+assembly:
+  accession: GCF_019578655.1
+  name: ASM1957865v1
+  aliases: [GCA_019578655.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3988/102/GCF_019578655.1_ASM1957865v1/GCF_019578655.1_ASM1957865v1_genomic.gff.gz
+    md5: 31aac4af7285e3ae1ca6015cea2f2c34
+    sha256: 568a5ebc11cc9530d2a4aa2bc297361758f08a0a6cdcc458ea65b59d372a3e01
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3988/102/GCF_019578655.1_ASM1957865v1/GCF_019578655.1_ASM1957865v1_assembly_report.txt
+    md5: 090fef32ac86b42cf43884982dbddc61
+    sha256: e6429674e49eea463d0ffad6c6ee033abb0b8ad970319d9a717f0317a17b93ad
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3988/102/GCF_019578655.1_ASM1957865v1/GCF_019578655.1_ASM1957865v1_protein.faa.gz
+    md5: 24916ef6cbbcfd5b8e7a7c7a26d60dc7
+    sha256: 42099a766a120aeb0cf6b2b546048b4e945e053224aa972513643f5d9dfc89d7
+    retrieved: "2026-12-06"

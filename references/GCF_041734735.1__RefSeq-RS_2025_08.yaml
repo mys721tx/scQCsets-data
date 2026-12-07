@@ -1,0 +1,28 @@
+organism: Babylonia areolata
+taxid: 304850
+assembly:
+  accession: GCF_041734735.1
+  name: ASM4173473v1
+  aliases: [GCA_041734735.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NC_023080.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/304850/GCF_041734735.1-RS_2025_08/GCF_041734735.1_ASM4173473v1_genomic.gff.gz
+    md5: cd0811cdb58e93f4174b32918e9ff0c1
+    sha256: a263340c6583d1bb38cf1e3691ec231fc87328c00a6d0045b5ccd6180aac0303
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/304850/GCF_041734735.1-RS_2025_08/GCF_041734735.1_ASM4173473v1_assembly_report.txt
+    md5: db506e68c9df3517c1ee6b3b0ccc3627
+    sha256: cc7cee3b8fc2a5ae32b921fbb9e1bd38f457013779161a33d7ec0cc6ad530460
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/304850/GCF_041734735.1-RS_2025_08/GCF_041734735.1_ASM4173473v1_protein.faa.gz
+    md5: 4e49f4e78a8985a826de39eb99e0fa4d
+    sha256: 982ca5c62d7e64d600f368ca883fecf0633847f1047112c5a9ec68725c796a8b
+    retrieved: "2026-12-07"

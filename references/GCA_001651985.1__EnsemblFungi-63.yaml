@@ -1,0 +1,30 @@
+organism: Fonsecaea erecta
+taxid: 1367422
+assembly:
+  accession: GCA_001651985.1
+  name: ASM165198v1
+  aliases: [GCF_001651985.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/fonsecaea_erecta_gca_001651985/Fonsecaea_erecta_gca_001651985.ASM165198v1.63.gff3.gz
+    sum: 18474 1118
+    sha256: 0cd73fec047cd7c6c5afbd2ff6234c9cb58ca4e560581c176ca1d86895ab5564
+    md5: fa0c07bd4e7698b3ab6a2bca4ad4a815
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/651/985/GCA_001651985.1_ASM165198v1/GCA_001651985.1_ASM165198v1_assembly_report.txt
+    md5: f36ed31bc7d8b2999e8c8eabd0c812ba
+    sha256: 9a71705c833cb6bba23c01da6ebb6503de4197b85ccc9fd939cfab927f017449
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/fonsecaea_erecta_gca_001651985/pep/Fonsecaea_erecta_gca_001651985.ASM165198v1.pep.all.fa.gz
+    sum: 61291 3950
+    sha256: 49e71df4599768da0cefc75d2510a674cbe1b4471cd12f3701ffbd47b1aa6829
+    md5: 4cb6a5cc4d6dd3351917b153f5cf8126
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Emydura macquarii
+taxid: 90392
+assembly:
+  accession: NC_041302.1
+  name: NC_041302.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_041302.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Emydura macquarii isolate Emmac_AA33081 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_041302.1&rettype=gff3&retmode=text
+    file: NC_041302.1.gff3
+    sha256: db2feb4f6a405c7045c9339bf4722bb9bcae084292a974683315724c97d10f76
+    md5: b078247b31e726d4b370fa3842df5f16
+    retrieved: "2026-12-07"

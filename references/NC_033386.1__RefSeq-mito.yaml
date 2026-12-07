@@ -1,0 +1,21 @@
+organism: Eleginops maclovinus
+taxid: 56733
+assembly:
+  accession: NC_033386.1
+  name: NC_033386.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_033386.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eleginops maclovinus strain R013 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_033386.1&rettype=gff3&retmode=text
+    file: NC_033386.1.gff3
+    sha256: 0770bd5583daf136e05d85419551cef0ab479afc1190eddd6f79cdc5d43c3be1
+    md5: 592f16dd8853a62f168308aca7c92c3a
+    retrieved: "2026-12-07"

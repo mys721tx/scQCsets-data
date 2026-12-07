@@ -1,0 +1,30 @@
+organism: Musca vetustissima
+taxid: 27455
+assembly:
+  accession: GCF_032173495.1
+  name: APGP_CSIRO_Mvet_v1
+  aliases: [GCA_032173495.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27455/GCF_032173495.1-RS_2023_11/GCF_032173495.1_APGP_CSIRO_Mvet_v1_genomic.gff.gz
+    md5: 6b952a37971619502eec4230b345a7f2
+    sha256: a9529871d5060adb75336417f7b79e3496784c5cc3c89cdbb99e529528bd31c2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27455/GCF_032173495.1-RS_2023_11/GCF_032173495.1_APGP_CSIRO_Mvet_v1_assembly_report.txt
+    md5: 5d9a47c9cb31ba3f828000483ec39a49
+    sha256: 6694abbfd225f044d322efea0cf0efe958dd5fa9118c2b7f7e8ed4e2f9977375
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27455/GCF_032173495.1-RS_2023_11/GCF_032173495.1_APGP_CSIRO_Mvet_v1_protein.faa.gz
+    md5: 75b3ed9c6d6075b9c4cde3fc00a68d9c
+    sha256: 83a233182999f1eaa8d6201e965e1ec83909883e3c7af48f746ad0b198a84650
+    retrieved: "2026-12-06"

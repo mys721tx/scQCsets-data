@@ -1,0 +1,32 @@
+organism: Fusarium pseudograminearum CS3096
+taxid: 1028729
+assembly:
+  accession: GCA_000303195.1
+  name: FP7
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: Mt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_000303195.1. The RefSeq assembly pairs with GCA_000303195.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fusarium_pseudograminearum/Fusarium_pseudograminearum.GCA_000303195.1.63.gff3.gz
+    sum: 6131 1344
+    sha256: a39c1c8124b6a3b0e523f79bd5db21c647b257c0993189ba7c28e58d61974362
+    md5: e496bf7577c2ce249c6a22e6fd3d668e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/303/195/GCA_000303195.1_FP7/GCA_000303195.1_FP7_assembly_report.txt
+    md5: 9219383d33d25427b69292872763127d
+    sha256: 7e80c6fa090e697a56926944f523e2008e4ab43d41147de3ab1efd53d3a57b5e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fusarium_pseudograminearum/pep/Fusarium_pseudograminearum.GCA_000303195.1.pep.all.fa.gz
+    sum: 38849 3960
+    sha256: e6d9efb9edec5054d7759c8d81cda011a6604a576de6c6b2aa32dd989439bc73
+    md5: 5b4f3da20be91679d0792e011489b2fd
+    retrieved: "2026-12-07"

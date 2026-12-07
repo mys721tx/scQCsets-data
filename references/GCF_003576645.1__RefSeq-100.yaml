@@ -1,0 +1,31 @@
+organism: Ipomoea triloba
+taxid: 35885
+assembly:
+  accession: GCF_003576645.1
+  name: ASM357664v1
+  aliases: [GCA_003576645.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_037913.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35885/100/GCF_003576645.1_ASM357664v1/GCF_003576645.1_ASM357664v1_genomic.gff.gz
+    md5: 2f3edcac39fcea6606f7abcdf3402158
+    sha256: a6dd06e23e61eda1d4bec2913b71d73a6d6c04a50c878c08da9024fe7a1e5014
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35885/100/GCF_003576645.1_ASM357664v1/GCF_003576645.1_ASM357664v1_assembly_report.txt
+    md5: 1babe89331765c31f80087cb84595836
+    sha256: dcd66ff4f1942b06b39de6b5ea46e125aeec6d2d2c8dd69eae116bb2ac48efe2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35885/100/GCF_003576645.1_ASM357664v1/GCF_003576645.1_ASM357664v1_protein.faa.gz
+    md5: e548bdbb696a9e89ea550ac29196f92c
+    sha256: 75a2bcbd340b942513c4d535a88f3648c385f3d50ff605df36cca78c4c66d6aa
+    retrieved: "2026-12-06"

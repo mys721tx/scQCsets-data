@@ -1,0 +1,30 @@
+organism: Drosophila willistoni
+taxid: 7260
+assembly:
+  accession: GCF_018902025.1
+  name: UCI_dwil_1.1
+  aliases: [GCA_018902025.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7260/102/GCF_018902025.1_UCI_dwil_1.1/GCF_018902025.1_UCI_dwil_1.1_genomic.gff.gz
+    md5: 4e1ef0fa508eb48e1cc312a277fae684
+    sha256: 60d5225d38ae5812e3a0b72f554ba9674c77310de55ba11a23add0321a6a596f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7260/102/GCF_018902025.1_UCI_dwil_1.1/GCF_018902025.1_UCI_dwil_1.1_assembly_report.txt
+    md5: b396e91dbb0a1ed2ca2a72902e001b73
+    sha256: ef097eef9474f11e480c23893d236e8f3e2d163e62fab47981a36e09b280a894
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7260/102/GCF_018902025.1_UCI_dwil_1.1/GCF_018902025.1_UCI_dwil_1.1_protein.faa.gz
+    md5: 632e3872e21da1b69ee37ab3e3df2b74
+    sha256: a09a5369d51a893813ce2e6694c53ce3312555d6df1ae81407ba982f94f1d2a0
+    retrieved: "2026-12-06"

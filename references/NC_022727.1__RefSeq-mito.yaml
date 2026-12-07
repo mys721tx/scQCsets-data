@@ -1,0 +1,21 @@
+organism: Diuraphis noxia
+taxid: 143948
+assembly:
+  accession: NC_022727.1
+  name: NC_022727.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022727.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Diuraphis noxia mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022727.1&rettype=gff3&retmode=text
+    file: NC_022727.1.gff3
+    sha256: fbe22e35f4d6262c08e2ce272edee8e0812bba5636e46e644e6a7f6ca4280a51
+    md5: 1c0d2b37aa1c47f9ee273adb3e61371b
+    retrieved: "2026-12-07"

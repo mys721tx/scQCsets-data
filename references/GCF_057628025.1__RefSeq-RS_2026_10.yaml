@@ -1,0 +1,28 @@
+organism: Oncorhynchus mykiss
+taxid: 8022
+assembly:
+  accession: GCF_057628025.1
+  name: ASM5762802v1
+  aliases: [GCA_057628025.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_001717.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8022/GCF_057628025.1-RS_2026_10/GCF_057628025.1_ASM5762802v1_genomic.gff.gz
+    md5: 3416f315e2bacce6b3af499f45426ebf
+    sha256: 00a07942a85c2169484db0554d8ecb5aacc9c147c39ae6b0fe39facd104f6d6a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8022/GCF_057628025.1-RS_2026_10/GCF_057628025.1_ASM5762802v1_assembly_report.txt
+    md5: 4279506c6d50fd0eff993ae6d526c1f7
+    sha256: 87ab2711e5b8cd12ab59b8916bc6240d2f1301c403d1be18d8e6182f1a9c4c3f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8022/GCF_057628025.1-RS_2026_10/GCF_057628025.1_ASM5762802v1_protein.faa.gz
+    md5: dbb08344b50413e770a08aeed8e36616
+    sha256: 86c368c857838d3c65ac7ade45343a031bfd475b0044907d0c8b0c9f49bedcc1
+    retrieved: "2026-12-06"

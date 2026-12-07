@@ -1,0 +1,28 @@
+organism: Budorcas taxicolor
+taxid: 37181
+assembly:
+  accession: GCF_023091745.1
+  name: Takin1.1
+  aliases: [GCA_023091745.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_013069.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37181/GCF_023091745.1-RS_2023_02/GCF_023091745.1_Takin1.1_genomic.gff.gz
+    md5: a39fb1988f9b9871822301faf798d0cd
+    sha256: a4f505e13cae5d03817551c880ef76918f7a200ebf649da2cff73286b125132d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37181/GCF_023091745.1-RS_2023_02/GCF_023091745.1_Takin1.1_assembly_report.txt
+    md5: 53c8520d2bb449a4ac6cec78d2244265
+    sha256: 17867c5711ab662d0ad55603d3edcd7130768918bb15d35c6a30e471dcd76575
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37181/GCF_023091745.1-RS_2023_02/GCF_023091745.1_Takin1.1_protein.faa.gz
+    md5: c579f5d318d926ea368001acfc1c5a02
+    sha256: 0251107ca5e40f68181a17b34cdedd75b2a1572631e391bfc0ae071aabb89bb8
+    retrieved: "2026-12-06"

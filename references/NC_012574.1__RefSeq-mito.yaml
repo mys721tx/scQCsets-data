@@ -1,0 +1,21 @@
+organism: Tachypleus tridentatus
+taxid: 6853
+assembly:
+  accession: NC_012574.1
+  name: NC_012574.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012574.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tachypleus tridentatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012574.1&rettype=gff3&retmode=text
+    file: NC_012574.1.gff3
+    sha256: 0689fb729f5916d2e278ad7f5d84f95ac2bd1d9e0f29a60a63676631c70dc76e
+    md5: 967a9803e7f3ca15041368e2ca4cd9c3
+    retrieved: "2026-12-06"

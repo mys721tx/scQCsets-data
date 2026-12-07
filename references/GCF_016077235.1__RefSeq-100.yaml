@@ -1,0 +1,30 @@
+organism: Cyprinodon tularosa
+taxid: 77115
+assembly:
+  accession: GCF_016077235.1
+  name: ASM1607723v1
+  aliases: [GCA_016077235.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM027910.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77115/100/GCF_016077235.1_ASM1607723v1/GCF_016077235.1_ASM1607723v1_genomic.gff.gz
+    md5: 328241c9f6a6c60bf7bff7b3faa6b863
+    sha256: bb7f03599c12757cba2722437e0ec75fd4cf00d1b475e52f19f2f28a607ffff3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77115/100/GCF_016077235.1_ASM1607723v1/GCF_016077235.1_ASM1607723v1_assembly_report.txt
+    md5: dd1a6af24edb3e3f9959a602faf6475a
+    sha256: 86c7005389e3d749a723bf172e83572e6b72310733cd860cab90ee3d7baab90b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77115/100/GCF_016077235.1_ASM1607723v1/GCF_016077235.1_ASM1607723v1_protein.faa.gz
+    md5: bc8c67b3d8fcd43cfcc808336e5c55c6
+    sha256: da2e71018f8ae91d040279071c87bfe1176b2cd5a73c4a6aafd59b2d6c82c0f8
+    retrieved: "2026-12-07"

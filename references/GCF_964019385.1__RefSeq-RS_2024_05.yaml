@@ -1,0 +1,30 @@
+organism: Sycon ciliatum
+taxid: 27933
+assembly:
+  accession: GCF_964019385.1
+  name: ocSycCili1.1
+  aliases: [GCA_964019385.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27933/GCF_964019385.1-RS_2024_05/GCF_964019385.1_ocSycCili1.1_genomic.gff.gz
+    md5: c600582690884e19198c7a21a0b7b5b7
+    sha256: 47d6bdd2eda6cbade620a57dfa52fe84a92604c06cd127aed3c3c7489e7fdb54
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27933/GCF_964019385.1-RS_2024_05/GCF_964019385.1_ocSycCili1.1_assembly_report.txt
+    md5: 5fb6262de51b13cac99df888bd39bb76
+    sha256: ce527ed8f4e809a21f6146e70af49303dd5c3e70e64c63026dc927dfb2cd3d3d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27933/GCF_964019385.1-RS_2024_05/GCF_964019385.1_ocSycCili1.1_protein.faa.gz
+    md5: ae0602e9b6917e3ef97b9f4f4ac69850
+    sha256: 4dad5b6ac3e78577ee8c6b8075b8b3187e76dda6a54a72c668ab030e7e792a56
+    retrieved: "2026-12-06"

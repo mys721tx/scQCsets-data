@@ -1,0 +1,30 @@
+organism: Cardiocondyla obscurior
+taxid: 286306
+assembly:
+  accession: GCF_019399895.1
+  name: Cobs3.1
+  aliases: [GCA_019399895.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286306/GCF_019399895.1-RS_2024_12/GCF_019399895.1_Cobs3.1_genomic.gff.gz
+    md5: aec850400283e82dc550ee393cbf8f68
+    sha256: 5f6226e1c29ff217440d9dbf4108cc05ec19d76d222e12f120c8db12940721c7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286306/GCF_019399895.1-RS_2024_12/GCF_019399895.1_Cobs3.1_assembly_report.txt
+    md5: 154ff2cb29aba426aed100539b218dfe
+    sha256: 5715e8c12de93c8f73d26a10a7a65024dc9ee2bc22ec435a467071d8b7351e36
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286306/GCF_019399895.1-RS_2024_12/GCF_019399895.1_Cobs3.1_protein.faa.gz
+    md5: 4d963fdbf3c493c2161c2a5a442336cb
+    sha256: 9dbe0a04af1a04d9eab51324c2a1a5c1e0802332894951e691bc7d62fb39233b
+    retrieved: "2026-12-07"

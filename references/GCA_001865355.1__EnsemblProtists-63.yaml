@@ -1,0 +1,30 @@
+organism: Cryptosporidium andersoni
+taxid: 117008
+assembly:
+  accession: GCA_001865355.1
+  name: ASM186535v1
+  aliases: [GCF_001865355.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/cryptosporidium_andersoni_gca_001865355/Cryptosporidium_andersoni_gca_001865355.ASM186535v1.63.gff3.gz
+    sum: 11337 297
+    sha256: 8a069ec3b1f2b4aefa461fa27831e71849abbbeb1578b7dd27066e4e11b46a19
+    md5: e73bd6b89bf6555c8e375c88c6778956
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/865/355/GCA_001865355.1_ASM186535v1/GCA_001865355.1_ASM186535v1_assembly_report.txt
+    md5: fadaf90b61914d57f79f8174eac21a6b
+    sha256: d2ba5571ba085e1ace9727ea0fd6e64d9cd07bb86bbe86934f6ce845983f4929
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/cryptosporidium_andersoni_gca_001865355/pep/Cryptosporidium_andersoni_gca_001865355.ASM186535v1.pep.all.fa.gz
+    sum: 36557 1471
+    sha256: 126f567cbabafd561804ae5f7fded10ef2956780d754157fa86ded251c49dc1d
+    md5: 7fca7f73a988267b94a0985034229784
+    retrieved: "2026-12-07"

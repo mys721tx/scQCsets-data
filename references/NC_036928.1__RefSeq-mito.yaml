@@ -1,0 +1,21 @@
+organism: Haliotis rufescens
+taxid: 6454
+assembly:
+  accession: NC_036928.1
+  name: NC_036928.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036928.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Haliotis rufescens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036928.1&rettype=gff3&retmode=text
+    file: NC_036928.1.gff3
+    sha256: ffeebe08d256b165cf6ae02667e1f39aa6ee09366cec30efe8d78618f152df2f
+    md5: 9b4358db08932485d1f1445cc235b3d7
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Myxocyprinus asiaticus
+taxid: 70543
+assembly:
+  accession: NC_006401.1
+  name: NC_006401.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006401.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Myxocyprinus asiaticus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006401.1&rettype=gff3&retmode=text
+    file: NC_006401.1.gff3
+    sha256: 81efeb9a5e1859a188c603e5b8a6e2539844e390c0f647d437622215cf2e80cd
+    md5: d7ab398b8b8db7c27205806c4735ff45
+    retrieved: "2026-12-07"

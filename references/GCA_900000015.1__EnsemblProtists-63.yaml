@@ -1,0 +1,30 @@
+organism: Plasmopara halstedii
+taxid: 4781
+assembly:
+  accession: GCA_900000015.1
+  name: Plasmopara halstedii genome
+  aliases: [GCF_900000015.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_stramenopiles1_collection/plasmopara_halstedii_gca_900000015/Plasmopara_halstedii_gca_900000015.Plasmopara_halstedii_genome.63.gff3.gz
+    sum: 21374 2082
+    sha256: 23bb591172e4c4be4c833118eb0c7523e8c24aaa31d6b4c13dd54c3b2722e880
+    md5: 40ec98b20c104a87e0471f6b7e6213a5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/000/015/GCA_900000015.1_Plasmopara_halstedii_genome/GCA_900000015.1_Plasmopara_halstedii_genome_assembly_report.txt
+    md5: 85a0f38bb1ecd35eec2512ddd26b1442
+    sha256: 9ea3eda68dc233bf377f89ebbd17d34eaa5d6faea99749ef37d7c0c43a198c7c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_stramenopiles1_collection/plasmopara_halstedii_gca_900000015/pep/Plasmopara_halstedii_gca_900000015.Plasmopara_halstedii_genome.pep.all.fa.gz
+    sum: 55844 4148
+    sha256: 74b0b2dd4867d3a28a04626ed1a4ae6a274ca8df9e1884587d18cb5b31e62873
+    md5: df16c62a2b2f94fe97c9545068da61f7
+    retrieved: "2026-12-06"

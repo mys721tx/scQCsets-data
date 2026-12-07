@@ -1,0 +1,21 @@
+organism: Hoplias malabaricus
+taxid: 27720
+assembly:
+  accession: NC_057531.1
+  name: NC_057531.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_057531.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hoplias malabaricus voucher LAGENPE_11105 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_057531.1&rettype=gff3&retmode=text
+    file: NC_057531.1.gff3
+    sha256: 93e9044981cabe0904a506002c7df7dcb218e196e59b6f06ef88b19a1c50697e
+    md5: 3b7b3d06b7301d792d9443502aac59bb
+    retrieved: "2026-12-06"

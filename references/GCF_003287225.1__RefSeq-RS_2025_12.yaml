@@ -1,0 +1,28 @@
+organism: Phascolarctos cinereus
+taxid: 38626
+assembly:
+  accession: GCF_003287225.1
+  name: phaCin_HiC
+  aliases: [GCA_003287225.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NC_008133.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38626/GCF_003287225.1-RS_2025_12/GCF_003287225.1_phaCin_HiC_genomic.gff.gz
+    md5: 3940e18da967f4a32c0fe754ee709bc6
+    sha256: 766e0d1da51d6653fb243067c11630fefc3920616a45c178de34f353b128ab9b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38626/GCF_003287225.1-RS_2025_12/GCF_003287225.1_phaCin_HiC_assembly_report.txt
+    md5: b131a755578abbec15f9850ed4c13abb
+    sha256: d5373df07b6c21942654be6bdadf7ffb54a06ec5a553714107bcc05e054d3fce
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38626/GCF_003287225.1-RS_2025_12/GCF_003287225.1_phaCin_HiC_protein.faa.gz
+    md5: f50b5762db81560ac56eca996da5ba0b
+    sha256: efd7d27a83800ed169cd80895a3a8a6755998ba3e2a41195ae9e667ef0e878e3
+    retrieved: "2026-12-06"

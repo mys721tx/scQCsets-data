@@ -1,0 +1,21 @@
+organism: Manis pentadactyla pentadactyla
+taxid: 749565
+assembly:
+  accession: NC_060494.1
+  name: NC_060494.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_060494.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Manis pentadactyla pentadactyla isolate MT27 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_060494.1&rettype=gff3&retmode=text
+    file: NC_060494.1.gff3
+    sha256: 5fb42fd6aa9433254e06a22912d6061a86b0a91a12e7b82ecaf69014eab75837
+    md5: fd04e1ec76ba2cc956325caded80dcad
+    retrieved: "2026-12-07"

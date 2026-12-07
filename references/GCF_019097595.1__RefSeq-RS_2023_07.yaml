@@ -1,0 +1,28 @@
+organism: Hemibagrus wyckioides
+taxid: 337641
+assembly:
+  accession: GCF_019097595.1
+  name: SWU_Hwy_1.0
+  aliases: [GCA_019097595.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: NC_024278.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/337641/GCF_019097595.1-RS_2023_07/GCF_019097595.1_SWU_Hwy_1.0_genomic.gff.gz
+    md5: 77b4c877a9ba87fa400bf961dfc21e30
+    sha256: cd80f114566a2cd1526b11602e33a337599515e9a655caba4edcf492e833ea5f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/337641/GCF_019097595.1-RS_2023_07/GCF_019097595.1_SWU_Hwy_1.0_assembly_report.txt
+    md5: f65685894810e2e745ab7d4faabe0ab6
+    sha256: 7a91306a5b1f6a2644f85af14e86dec1033f767a2ee1c3f3d7dce67b6ddfee61
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/337641/GCF_019097595.1-RS_2023_07/GCF_019097595.1_SWU_Hwy_1.0_protein.faa.gz
+    md5: df5168db875365ec742824dcf509ec8f
+    sha256: 815509aff84da1d92f8a6db2900337c4763b05ad9752ec534fe1d78bde0f2a4a
+    retrieved: "2026-12-07"

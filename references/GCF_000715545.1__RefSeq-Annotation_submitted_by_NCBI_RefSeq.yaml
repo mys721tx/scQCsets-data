@@ -1,0 +1,31 @@
+organism: Opisthorchis viverrini
+taxid: 6198
+assembly:
+  accession: GCF_000715545.1
+  name: OpiViv1.0
+  aliases: [GCA_000715545.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/715/545/GCF_000715545.1_OpiViv1.0/GCF_000715545.1_OpiViv1.0_genomic.gff.gz
+    md5: 0b43ff5149dc4583bf005091c21005ec
+    sha256: acaed28e6043f2ace9cfe7068191487e07fa15b8a417f5496d694a4d0e602fdd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/715/545/GCF_000715545.1_OpiViv1.0/GCF_000715545.1_OpiViv1.0_assembly_report.txt
+    md5: 149d0bbae50e8929a8c6c409271126d4
+    sha256: f710afe0a32d47919e7aaafa70d90548f121b2ba16943f43d9a0ee53736cf49e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/715/545/GCF_000715545.1_OpiViv1.0/GCF_000715545.1_OpiViv1.0_protein.faa.gz
+    md5: fb05befbbd7c27770003fdc0e7ef4514
+    sha256: d93ec1a53efe876d4a886d6230c234ca1012ba4d5e77e9c7a066d408e91aa9d3
+    retrieved: "2026-12-06"

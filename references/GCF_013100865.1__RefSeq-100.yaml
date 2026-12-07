@@ -1,0 +1,28 @@
+organism: Trachemys scripta elegans
+taxid: 31138
+assembly:
+  accession: GCF_013100865.1
+  name: CAS_Tse_1.0
+  aliases: [GCA_013100865.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_011573.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31138/100/GCF_013100865.1_CAS_Tse_1.0/GCF_013100865.1_CAS_Tse_1.0_genomic.gff.gz
+    md5: 8205f16260eedddab15f2043321e251c
+    sha256: 71adf1ca6e761484d9833b7a2beca5b0b9b16a96cbdc5449da949bdcfd91f821
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31138/100/GCF_013100865.1_CAS_Tse_1.0/GCF_013100865.1_CAS_Tse_1.0_assembly_report.txt
+    md5: aefca42cc1b8af94a2b6ae0d9553e3d1
+    sha256: c83376b5bf18edd7d041093feaf97c4561642d14eb94cfcd7bb2039de9a3bf54
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31138/100/GCF_013100865.1_CAS_Tse_1.0/GCF_013100865.1_CAS_Tse_1.0_protein.faa.gz
+    md5: 76b37b2531976e36f6793cab6bf20ea0
+    sha256: 3261d23c6f5262bddc9cd77499b1676e0885e3e53fca1acca343dfd3aa9a107b
+    retrieved: "2026-12-06"

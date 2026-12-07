@@ -1,0 +1,30 @@
+organism: Acropora millepora
+taxid: 45264
+assembly:
+  accession: GCF_013753865.1
+  name: Amil_v2.1
+  aliases: [GCA_013753865.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45264/101/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_genomic.gff.gz
+    md5: 46970c0d0b034493fa243839916a6eda
+    sha256: 7745fa46a642b9ad4b0c986a6f1e78933fe767d37d245391c35e5ed802aec83f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45264/101/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_assembly_report.txt
+    md5: f538c958909a743c87679b0eb49760b4
+    sha256: 5210ed896e28433ffeacb55f2a7347c6b87646df3a24d1deda49b4531258915e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45264/101/GCF_013753865.1_Amil_v2.1/GCF_013753865.1_Amil_v2.1_protein.faa.gz
+    md5: 8bd0480c3109d1abf510c8c2bbc59803
+    sha256: 19d5ad8237aa85daba063c8e4693706029ebe27dba9bd3fffc9ddfea1313af6c
+    retrieved: "2026-12-06"

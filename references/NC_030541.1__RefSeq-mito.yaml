@@ -1,0 +1,21 @@
+organism: Wasmannia auropunctata
+taxid: 64793
+assembly:
+  accession: NC_030541.1
+  name: NC_030541.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030541.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Wasmannia auropunctata voucher WA20160314 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030541.1&rettype=gff3&retmode=text
+    file: NC_030541.1.gff3
+    sha256: 2ba38f69f353eec3aa5270aef8cc6b28cfe4b42e684294fd030cdb8a6f1095ba
+    md5: 97cd2a51ac372fec65824040589ae41e
+    retrieved: "2026-12-07"

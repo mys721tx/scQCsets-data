@@ -1,0 +1,28 @@
+organism: Spodoptera frugiperda
+taxid: 7108
+assembly:
+  accession: GCF_023101765.2
+  name: AGI-APGP_CSIRO_Sfru_2.0
+  aliases: [GCA_023101765.3]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_027836.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7108/102/GCF_023101765.2_AGI-APGP_CSIRO_Sfru_2.0/GCF_023101765.2_AGI-APGP_CSIRO_Sfru_2.0_genomic.gff.gz
+    md5: 85f957c969f25c92f1bf7d7c29a4b1e2
+    sha256: e9b028ae2f7d0b09f41783b493cd85fcdaaae560fad244d743ec3abf4ba576cf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7108/102/GCF_023101765.2_AGI-APGP_CSIRO_Sfru_2.0/GCF_023101765.2_AGI-APGP_CSIRO_Sfru_2.0_assembly_report.txt
+    md5: ab63279ca8842807c81f3d319d1503e6
+    sha256: 29f106cd2e5253575df7964e9cd958a9f79ba220fedb89af90a32200b9227d94
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7108/102/GCF_023101765.2_AGI-APGP_CSIRO_Sfru_2.0/GCF_023101765.2_AGI-APGP_CSIRO_Sfru_2.0_protein.faa.gz
+    md5: 4be3db7e31f053c2179e2fa2ef399979
+    sha256: 2dec508bf08df107a955bebe427d376406780c529928bbbde25675e7dc965e30
+    retrieved: "2026-12-06"

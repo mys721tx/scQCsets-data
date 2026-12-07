@@ -1,0 +1,21 @@
+organism: Eriocheir sinensis
+taxid: 95602
+assembly:
+  accession: NC_006992.1
+  name: NC_006992.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006992.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eriocheir sinensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006992.1&rettype=gff3&retmode=text
+    file: NC_006992.1.gff3
+    sha256: 913ef240fdd046d5a43402e8c20abe2de1354d8a024fea250ea33f6d89286d66
+    md5: 7934a829ac0d66d48386cce4f5c6ec59
+    retrieved: "2026-12-07"

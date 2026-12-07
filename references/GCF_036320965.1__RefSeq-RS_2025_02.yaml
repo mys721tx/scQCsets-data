@@ -1,0 +1,28 @@
+organism: Panulirus ornatus
+taxid: 150431
+assembly:
+  accession: GCF_036320965.1
+  name: ASM3632096v1
+  aliases: [GCA_036320965.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: NC_014854.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150431/GCF_036320965.1-RS_2025_02/GCF_036320965.1_ASM3632096v1_genomic.gff.gz
+    md5: baa1969d3926c93edbdd75a5fd4e6632
+    sha256: 4473c8a1f5a9b30dd3210e4c375ab0bd4d06498657c7d95476d812c9ddc1bc3b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150431/GCF_036320965.1-RS_2025_02/GCF_036320965.1_ASM3632096v1_assembly_report.txt
+    md5: abd8b0897d8e1821bceb97a6739aef77
+    sha256: dfc75c59db5fcfba3b5dc1e8dc923b8cb6577b504f47ec2f465c797e7fea75c7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150431/GCF_036320965.1-RS_2025_02/GCF_036320965.1_ASM3632096v1_protein.faa.gz
+    md5: 0bc3dc2ff26b2cbf86f706b8a825cc62
+    sha256: 841789daf2f503a2459ed9da9cee9c92dc625baa44980efa2f54fdf5b29d4da1
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Prunus mume
+taxid: 102107
+assembly:
+  accession: NC_065232.1
+  name: NC_065232.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065232.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Prunus mume mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065232.1&rettype=gff3&retmode=text
+    file: NC_065232.1.gff3
+    sha256: 66cb706e33f0a91e53ebffcd220b45c7b02eec8207b7b7157a38273e0f253837
+    md5: 2a9e10693f4471aec039e4adbb2ead03
+    retrieved: "2026-12-07"

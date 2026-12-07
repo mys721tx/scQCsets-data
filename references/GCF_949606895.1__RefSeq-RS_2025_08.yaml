@@ -1,0 +1,31 @@
+organism: Notothenia rossii
+taxid: 101497
+assembly:
+  accession: GCF_949606895.1
+  name: fNotRos5.1
+  aliases: [GCA_949606895.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_949606895.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX449123.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/606/895/GCF_949606895.1_fNotRos5.1/GCF_949606895.1_fNotRos5.1_genomic.gff.gz
+    md5: 9bf54eb2cc3940588ddcdcb7bb6f5f39
+    sha256: a5e034f2b31ae215664035d4203d2bc8c5a16307f4f1111fac293a454a6edba0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/606/895/GCF_949606895.1_fNotRos5.1/GCF_949606895.1_fNotRos5.1_assembly_report.txt
+    md5: 95dd5c412dec54f7d0e7d595b2260ac1
+    sha256: e95378e162a3d5ddee4fee583f71b95091b8ab6cda8b6373d7f9efe6e0a9be7b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/606/895/GCF_949606895.1_fNotRos5.1/GCF_949606895.1_fNotRos5.1_protein.faa.gz
+    md5: d18781b9a86e5291b3d33068f0446673
+    sha256: 48b4b5593c6b8a967d8acf4dcc7b9ba6350bbf97cba56f576840d7bb522a06fa
+    retrieved: "2026-12-07"

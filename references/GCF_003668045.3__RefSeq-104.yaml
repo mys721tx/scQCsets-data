@@ -1,0 +1,30 @@
+organism: Cricetulus griseus
+taxid: 10029
+assembly:
+  accession: GCF_003668045.3
+  name: CriGri-PICRH-1.0
+  aliases: [GCA_003668045.2]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10029/104/GCF_003668045.3_CriGri-PICRH-1.0/GCF_003668045.3_CriGri-PICRH-1.0_genomic.gff.gz
+    md5: 445e40a57776ab2dfbd4fffca5ec5d7e
+    sha256: e32db8b2e51ad0648eeba726c3ea9317eae9395306eb0cf943810cbf064b28b4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10029/104/GCF_003668045.3_CriGri-PICRH-1.0/GCF_003668045.3_CriGri-PICRH-1.0_assembly_report.txt
+    md5: 102ecb15eb6af00452a3bbb6033bc559
+    sha256: d370c0b813888b210a6583a8b751683516547afa13f470d1751ce0e25c4eb87f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10029/104/GCF_003668045.3_CriGri-PICRH-1.0/GCF_003668045.3_CriGri-PICRH-1.0_protein.faa.gz
+    md5: 91d9b216662a196d7a9e5ffe8977b7f5
+    sha256: 737317a55bc00e16d8b1661f66b9d94c77935704491ff3d0554765fd0c453ba9
+    retrieved: "2026-12-06"

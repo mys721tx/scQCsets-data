@@ -1,0 +1,21 @@
+organism: Triplophysa dalaica
+taxid: 1582913
+assembly:
+  accession: NC_037925.1
+  name: NC_037925.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037925.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Triplophysa dalaica voucher IHB20151304 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037925.1&rettype=gff3&retmode=text
+    file: NC_037925.1.gff3
+    sha256: 3806113ffe362e60805a4d816c6123258fdd4a50c627773ebbecee2c104c39b4
+    md5: bca2d57a97e00b070bff5550227c0fd0
+    retrieved: "2026-12-07"

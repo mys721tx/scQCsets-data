@@ -1,0 +1,30 @@
+organism: Lissotriton helveticus
+taxid: 256425
+assembly:
+  accession: GCF_964261635.1
+  name: aLisHel1.1
+  aliases: [GCA_964261635.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/256425/GCF_964261635.1-RS_2025_12/GCF_964261635.1_aLisHel1.1_genomic.gff.gz
+    md5: 8bedd0de086db419e022ff103f8db74c
+    sha256: a0bc8f077af3c3111beafe90983259942b427da057d39b423628f5afaaa152c4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/256425/GCF_964261635.1-RS_2025_12/GCF_964261635.1_aLisHel1.1_assembly_report.txt
+    md5: 769102704b12b8fd4fc94777bc5d5cf0
+    sha256: d2e0e4ddb0fff94e4aee1aa7cfd81e953a4b06a05eb6eec7cb2a5e90dc1b04c4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/256425/GCF_964261635.1-RS_2025_12/GCF_964261635.1_aLisHel1.1_protein.faa.gz
+    md5: cf6c5ab19eaeffc20616d0d01cf5b959
+    sha256: c20e85577db072bd4d5978a71191c755315be3ea1155efe51d1ec44f43808fff
+    retrieved: "2026-12-07"

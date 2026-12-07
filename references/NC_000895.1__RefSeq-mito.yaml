@@ -1,0 +1,21 @@
+organism: Dictyostelium discoideum
+taxid: 44689
+assembly:
+  accession: NC_000895.1
+  name: NC_000895.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000895.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dictyostelium discoideum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000895.1&rettype=gff3&retmode=text
+    file: NC_000895.1.gff3
+    sha256: 075d7f71d0517d5f036f67319a79382355dbb5386cdbb66a048bdb007eea8eee
+    md5: bff7ffc46774be80a56bc62cd9b254b3
+    retrieved: "2026-12-06"

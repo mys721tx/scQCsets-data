@@ -1,0 +1,31 @@
+organism: Cryptosporidium muris RN66
+taxid: 441375
+assembly:
+  accession: GCF_000006515.1
+  name: JCVI-cmg-v1.0
+  aliases: [GCA_000006515.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_TIGR
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by TIGR. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/515/GCF_000006515.1_JCVI_cmg_v1.0/GCF_000006515.1_JCVI_cmg_v1.0_genomic.gff.gz
+    md5: 8a9c4d4e080eebdacc05f50748f475ba
+    sha256: a8ed2cb630128d0d889200af252197c6db0b962ad17303234ecee3c8b6308126
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/515/GCF_000006515.1_JCVI_cmg_v1.0/GCF_000006515.1_JCVI_cmg_v1.0_assembly_report.txt
+    md5: be1ce957099246827cc6da85081e5edc
+    sha256: 8ff6737243efe724509100f819421e6473ab6ab03fdb218fddfc081f809ab9cb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/515/GCF_000006515.1_JCVI_cmg_v1.0/GCF_000006515.1_JCVI_cmg_v1.0_protein.faa.gz
+    md5: 8f8a362a6e93816c03f79628aade6379
+    sha256: cc5e98a8596e7634b1b88bc5f10db3956b82f6196fd77cff2b956599d8ebf14b
+    retrieved: "2026-12-06"

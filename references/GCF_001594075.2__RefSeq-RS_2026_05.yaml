@@ -1,0 +1,30 @@
+organism: Trachymyrmex cornetzi
+taxid: 471704
+assembly:
+  accession: GCF_001594075.2
+  name: Tcor1.1
+  aliases: [GCA_001594075.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/471704/GCF_001594075.2-RS_2026_05/GCF_001594075.2_Tcor1.1_genomic.gff.gz
+    md5: 1c3912b58bca3849b40d6a4efb6fb017
+    sha256: 465b123cd3ed973f238d7b8c9a477f4393df82e71350a201c3c990a839fbbb7f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/471704/GCF_001594075.2-RS_2026_05/GCF_001594075.2_Tcor1.1_assembly_report.txt
+    md5: 101d17a0e5e87038f671418d16aed0fb
+    sha256: cb80a4141bb0fc6e5ec8d700c420e47162f5a244bb88c2cd4e0d7866065a7b7e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/471704/GCF_001594075.2-RS_2026_05/GCF_001594075.2_Tcor1.1_protein.faa.gz
+    md5: e0f81a290c7266cf6f8fe223b33360a3
+    sha256: cde62b5d484c6e674ebb054d56b95981e0c563333517b6029343c5206a74c722
+    retrieved: "2026-12-07"

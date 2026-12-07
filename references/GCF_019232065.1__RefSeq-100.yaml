@@ -1,0 +1,30 @@
+organism: Centrocercus urophasianus
+taxid: 9002
+assembly:
+  accession: GCF_019232065.1
+  name: USGS_Curo_1.0
+  aliases: [GCA_019232065.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9002/100/GCF_019232065.1_USGS_Curo_1.0/GCF_019232065.1_USGS_Curo_1.0_genomic.gff.gz
+    md5: 1b1bf7110d2a54080e29e4243fd87ed1
+    sha256: e3d95bf47488cd243e2880894cb0a143a340343dbc0805a8d4c1fe9a8fd564b0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9002/100/GCF_019232065.1_USGS_Curo_1.0/GCF_019232065.1_USGS_Curo_1.0_assembly_report.txt
+    md5: baac7b3ffa5868b1ad8529f25764b938
+    sha256: a8de4acf70f200f00fafa07175149bad3549abfac9a6614e4e1a56c9425fd2d8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9002/100/GCF_019232065.1_USGS_Curo_1.0/GCF_019232065.1_USGS_Curo_1.0_protein.faa.gz
+    md5: 4dbc3b2bccf9796bfde9476a4edd0d12
+    sha256: 3834f3ba3951887c1303dedc0e00013c0ca2af3b0bcd6963c74d1ddd73657862
+    retrieved: "2026-12-06"

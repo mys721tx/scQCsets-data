@@ -1,0 +1,30 @@
+organism: Moschus berezovskii
+taxid: 68408
+assembly:
+  accession: GCF_049115385.1
+  name: NW_MosBer_1.0
+  aliases: [GCA_049115385.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM110828.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/68408/GCF_049115385.1-RS_2026_09/GCF_049115385.1_NW_MosBer_1.0_genomic.gff.gz
+    md5: ba5d05d0ff5a7a2601fe1da89e9b9df3
+    sha256: b7fa7a601dfb673cb2d4a5532dac6accc89d0d8d2dccb737724d5db21665cb55
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/68408/GCF_049115385.1-RS_2026_09/GCF_049115385.1_NW_MosBer_1.0_assembly_report.txt
+    md5: a116bdba2c34e6bef7327d86c9aa92dd
+    sha256: 422c6de644acbaa5175746a5c91a8db25bb4315e4d2afd989d92eb22b8acbca2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/68408/GCF_049115385.1-RS_2026_09/GCF_049115385.1_NW_MosBer_1.0_protein.faa.gz
+    md5: 7a7903a5897d568299fee1cccb1b812f
+    sha256: b6682858db7bcb46ca4fb536c32518eb2b841d70425f48b7364f41a00f0735b0
+    retrieved: "2026-12-07"

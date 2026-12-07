@@ -1,0 +1,21 @@
+organism: Beauveria bassiana
+taxid: 176275
+assembly:
+  accession: NC_010652.2
+  name: NC_010652.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010652.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Beauveria bassiana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010652.2&rettype=gff3&retmode=text
+    file: NC_010652.2.gff3
+    sha256: 3055acdf3cc4a61a421afc09fcce643d0d034cf4c32f30e525c836723a440197
+    md5: 7dc91c4066efda940cf324fdbf3835bd
+    retrieved: "2026-12-07"

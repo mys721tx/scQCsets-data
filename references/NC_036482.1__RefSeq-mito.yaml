@@ -1,0 +1,21 @@
+organism: Eupeodes corollae
+taxid: 290404
+assembly:
+  accession: NC_036482.1
+  name: NC_036482.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036482.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eupeodes corollae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036482.1&rettype=gff3&retmode=text
+    file: NC_036482.1.gff3
+    sha256: 42cfe00ec57aad34fa5c23bdab912e626e3831b7d18fc8b49ef514f14a4e5c4f
+    md5: eed7aa61919ee3d0638a680e10087bac
+    retrieved: "2026-12-07"

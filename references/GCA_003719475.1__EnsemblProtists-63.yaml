@@ -1,0 +1,30 @@
+organism: Trypanosoma rangeli
+taxid: 5698
+assembly:
+  accession: GCA_003719475.1
+  name: ASM371947v1
+  aliases: [GCF_003719475.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_euglenozoa1_collection/trypanosoma_rangeli_gca_003719475/Trypanosoma_rangeli_gca_003719475.ASM371947v1.63.gff3.gz
+    sum: 521 780
+    sha256: 597045e53272fae199601b4e5217934d86efb0a2a46db7f77de5f0f6ba5e687b
+    md5: 775850fedd186a5cb13ace9e62cbcab5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/719/475/GCA_003719475.1_ASM371947v1/GCA_003719475.1_ASM371947v1_assembly_report.txt
+    md5: ab79eb5e526e6508e169e173f97f6780
+    sha256: 5d7f08833a68d3988797b5f4edeef0ad6e1ed333c38fcf6f0223e4441a2f72ec
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_euglenozoa1_collection/trypanosoma_rangeli_gca_003719475/pep/Trypanosoma_rangeli_gca_003719475.ASM371947v1.pep.all.fa.gz
+    sum: 48836 3031
+    sha256: 5f5c87731f9370a24fbf9cf37f34cc55d213177d1ba4e854faa16cf99b233ebe
+    md5: f8ca88dcb740a38283948569233690c6
+    retrieved: "2026-12-06"

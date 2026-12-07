@@ -1,0 +1,30 @@
+organism: Plasmodium fragile
+taxid: 5857
+assembly:
+  accession: GCA_000956335.1
+  name: Plas_frag_nilgiri_V1
+  aliases: [GCF_000956335.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_fragile_gca_000956335/Plasmodium_fragile_gca_000956335.Plas_frag_nilgiri_V1.63.gff3.gz
+    sum: 31469 610
+    sha256: 83bc3c7135d9c07d37bed5d316590e3fca86d8a4036ecf81b9cd066fbf6448a2
+    md5: f1bef69a018cc729c6f6f202f71df404
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/956/335/GCA_000956335.1_Plas_frag_nilgiri_V1/GCA_000956335.1_Plas_frag_nilgiri_V1_assembly_report.txt
+    md5: b3c6fe2bf54b167a316195d81c2a8d38
+    sha256: 9a59ec878fb32421db1f00c6b77acf72e104c1a83b2b110544ae83e22eae1655
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_fragile_gca_000956335/pep/Plasmodium_fragile_gca_000956335.Plas_frag_nilgiri_V1.pep.all.fa.gz
+    sum: 12944 2470
+    sha256: 6ab5ea5c741849e3fc7a2ac3f90178d08b89ab70970484bdb30a23a26c57eb1e
+    md5: 03111d5b26f874299fa9dd251f9b3b10
+    retrieved: "2026-12-06"

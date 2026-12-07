@@ -1,0 +1,30 @@
+organism: Aspergillus versicolor CBS 583.65
+taxid: 1036611
+assembly:
+  accession: GCA_001890125.1
+  name: Aspve1
+  aliases: [GCF_001890125.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/aspergillus_versicolor_cbs_583_65_gca_001890125/Aspergillus_versicolor_cbs_583_65_gca_001890125.Aspve1.63.gff3.gz
+    sum: 63093 1586
+    sha256: b1e13ed3928e5be42882f38ff859866e8ebade7b58207a844ee3a3981ff9235c
+    md5: 4722ac2eda248ed922c697e9f1e7b21f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/890/125/GCA_001890125.1_Aspve1/GCA_001890125.1_Aspve1_assembly_report.txt
+    md5: 30701ceff69ca996675acb398f2618a2
+    sha256: ca296ff7852c4967a7c7dc78e9c28b4afd99d83433a969cd6b9909d20f91165c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/aspergillus_versicolor_cbs_583_65_gca_001890125/pep/Aspergillus_versicolor_cbs_583_65_gca_001890125.Aspve1.pep.all.fa.gz
+    sum: 45108 4206
+    sha256: 73afbea6701109d668728a7544b0f694b3b6fd90824c61a2d32bba22a5853142
+    md5: 5faf11f5dfad3a1655cd764e01e9869b
+    retrieved: "2026-12-06"

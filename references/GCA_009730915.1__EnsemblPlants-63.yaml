@@ -1,0 +1,32 @@
+organism: Dioscorea cayenensis subsp. rotundata
+taxid: 55577
+assembly:
+  accession: GCA_009730915.1
+  name: TDr96_F1_v2_PseudoChromosome
+  aliases: []
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/dioscorea_rotundata/Dioscorea_rotundata.TDr96_F1_v2_PseudoChromosome.63.gff3.gz
+    sum: 19403 9550
+    sha256: 82c055b1e40e07f0532f4ba9bd40be71bb57b69c2e399c266fb8f8c74b3348b8
+    md5: 410cc23c006b2f40dcc79700d8781d2b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/730/915/GCA_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta/GCA_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta_assembly_report.txt
+    md5: fa2a49d070352a6af99b595a9515dc36
+    sha256: 85ce0a6dfd3cc994e5a2d4ade55584cbf137bc301da358bffbc4c359901e81b6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/dioscorea_rotundata/pep/Dioscorea_rotundata.TDr96_F1_v2_PseudoChromosome.pep.all.fa.gz
+    sum: 24376 8184
+    sha256: 1cb737a2824d8f83276455bd6361c568f1a312136354625ccc37764cf365dce6
+    md5: c11236d9f7aaa8c3b7b30a57aedce741
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_009730915.1. The RefSeq assembly pairs with GCA_009730915.2. The two hold different sequences. The entries share no aliases.

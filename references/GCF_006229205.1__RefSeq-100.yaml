@@ -1,0 +1,30 @@
+organism: Suricata suricatta
+taxid: 37032
+assembly:
+  accession: GCF_006229205.1
+  name: meerkat_22Aug2017_6uvM2_HiC
+  aliases: [GCA_006229205.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37032/100/GCF_006229205.1_meerkat_22Aug2017_6uvM2_HiC/GCF_006229205.1_meerkat_22Aug2017_6uvM2_HiC_genomic.gff.gz
+    md5: e6f1ab271c0f23288fb1e1cfd143399f
+    sha256: a9e90cdac4ce39fcd106eab65c92e65e522fa1636e7918575267337c0554d9a4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37032/100/GCF_006229205.1_meerkat_22Aug2017_6uvM2_HiC/GCF_006229205.1_meerkat_22Aug2017_6uvM2_HiC_assembly_report.txt
+    md5: 71e69e0775705ad983f64070b2626719
+    sha256: ca5cb3e11c7e0be73471d11e145a13a5e8bd51b2e529eea8753011f57d1c2e6e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37032/100/GCF_006229205.1_meerkat_22Aug2017_6uvM2_HiC/GCF_006229205.1_meerkat_22Aug2017_6uvM2_HiC_protein.faa.gz
+    md5: 2c5b34e899ff8db4002aa1214b3072c6
+    sha256: 974aacb6a67b98b1666344ab5e86fbc342478911f11ae791b0684efd82bbe33e
+    retrieved: "2026-12-06"

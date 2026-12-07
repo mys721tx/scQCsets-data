@@ -1,0 +1,21 @@
+organism: Denticeps clupeoides
+taxid: 299321
+assembly:
+  accession: NC_007889.1
+  name: NC_007889.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007889.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Denticeps clupeoides mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007889.1&rettype=gff3&retmode=text
+    file: NC_007889.1.gff3
+    sha256: 1a391de6428ac00cd88d689e35f5333903b7f6c562765a8d0929cd70717ee191
+    md5: 0187881782573235b963602d34c952f6
+    retrieved: "2026-12-07"

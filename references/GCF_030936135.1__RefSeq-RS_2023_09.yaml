@@ -1,0 +1,30 @@
+organism: Gavia stellata
+taxid: 37040
+assembly:
+  accession: GCF_030936135.1
+  name: bGavSte3.hap2
+  aliases: [GCA_030936135.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM061733.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37040/GCF_030936135.1-RS_2023_09/GCF_030936135.1_bGavSte3.hap2_genomic.gff.gz
+    md5: e383d556e9d671a163e26985af9ee389
+    sha256: b204ad62147e9e5d965286708ce3b3619e3da920f50231881b2b29a9cfc0f919
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37040/GCF_030936135.1-RS_2023_09/GCF_030936135.1_bGavSte3.hap2_assembly_report.txt
+    md5: 09e1ddd58ffd14682746ca941d9ca38e
+    sha256: c5b82dcbe7e1e049dd661d9f09cdccf1b0fe3bf013a65f731f482d1b0fe60378
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37040/GCF_030936135.1-RS_2023_09/GCF_030936135.1_bGavSte3.hap2_protein.faa.gz
+    md5: b97cf369cb1639a809911a5a09622232
+    sha256: e18517989ed42a0693ae00b26bfd5dac57856413d0fb3398a3635c5c38ec19c4
+    retrieved: "2026-12-06"

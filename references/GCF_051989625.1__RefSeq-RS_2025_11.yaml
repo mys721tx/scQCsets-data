@@ -1,0 +1,30 @@
+organism: Stigmatopora argus
+taxid: 161581
+assembly:
+  accession: GCF_051989625.1
+  name: RoL_Sarg_1.0
+  aliases: [GCA_051989625.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161581/GCF_051989625.1-RS_2025_11/GCF_051989625.1_RoL_Sarg_1.0_genomic.gff.gz
+    md5: 39c1037f71b462c0a652ee91261e448e
+    sha256: e059272c01a9daa87f5ed5ae65e8f17d9ba374811583cb4b543aada5bdbd6d48
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161581/GCF_051989625.1-RS_2025_11/GCF_051989625.1_RoL_Sarg_1.0_assembly_report.txt
+    md5: 8ff13cf8a9646e890ea32bb9e9f4b258
+    sha256: 6307e99b4eb6699bbf982d2690ea4bfcb802760d097d52f53eb3718c655b1cd3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161581/GCF_051989625.1-RS_2025_11/GCF_051989625.1_RoL_Sarg_1.0_protein.faa.gz
+    md5: 9ea31bcc6a54160583f7002535258d65
+    sha256: 2096e24da75475602bf3aa9e9e3c9540a090c9c2981121dc37c1ae821e6d76b5
+    retrieved: "2026-12-07"

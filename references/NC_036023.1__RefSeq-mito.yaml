@@ -1,0 +1,21 @@
+organism: Kluyveromyces marxianus DMKU3-1042
+taxid: 1003335
+assembly:
+  accession: NC_036023.1
+  name: NC_036023.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036023.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Kluyveromyces marxianus DMKU3-1042 mitochondrial DNA, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036023.1&rettype=gff3&retmode=text
+    file: NC_036023.1.gff3
+    sha256: a0405a4e0287bb3c4630f0dc7364e4d69360c6701ed8c4af9feafe6deca4fc65
+    md5: 68f4304fe2ff50d6b8657745306b800f
+    retrieved: "2026-12-06"

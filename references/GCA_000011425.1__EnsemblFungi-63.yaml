@@ -1,0 +1,30 @@
+organism: Aspergillus nidulans FGSC A4
+taxid: 227321
+assembly:
+  accession: GCA_000011425.1
+  name: ASM1142v1
+  aliases: [GCF_000011425.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/aspergillus_nidulans/Aspergillus_nidulans.ASM1142v1.63.gff3.gz
+    sum: 63318 1443
+    sha256: 8c2b47dce9648f5a30bebf9ab679e332cc2ec6458f38ca2375aff0205ab1efa2
+    md5: a1386ae9ad934fa8ca3edfbe4e088a3d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/011/425/GCA_000011425.1_ASM1142v1/GCA_000011425.1_ASM1142v1_assembly_report.txt
+    md5: ab41e4a5ca8f96f6adf9c48b2872297b
+    sha256: f0e37b0314b237c450f74d2a5a3e3b6c556709102b870134c5686ad094c84943
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/aspergillus_nidulans/pep/Aspergillus_nidulans.ASM1142v1.pep.all.fa.gz
+    sum: 48447 3547
+    sha256: b0d3fc23513bf72cd633f6efba3a1379d5527c5fd17f056dc3332e96b287907f
+    md5: edc967a5b5ab1fdef0ca91a97100de8b
+    retrieved: "2026-12-07"

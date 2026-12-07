@@ -1,0 +1,30 @@
+organism: Uloborus diversus
+taxid: 327109
+assembly:
+  accession: GCF_026930045.1
+  name: Udiv.v.3.1
+  aliases: [GCA_026930045.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/327109/GCF_026930045.1-RS_2023_03/GCF_026930045.1_Udiv.v.3.1_genomic.gff.gz
+    md5: dbdcb1b265428c2e9f14c2b6fe20f7a0
+    sha256: 7f05129e09c66248dcf452ff445402173b65ccafeea51ecf13d6ef43632f48dd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/327109/GCF_026930045.1-RS_2023_03/GCF_026930045.1_Udiv.v.3.1_assembly_report.txt
+    md5: 65cf89af5cf30461a3cd833f90089484
+    sha256: 8c424306a130ef702f0a122206896a6df750dd12a6c04e7c7fba67a0f9b2542a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/327109/GCF_026930045.1-RS_2023_03/GCF_026930045.1_Udiv.v.3.1_protein.faa.gz
+    md5: f2115c482d89bebee66086855dfc2a29
+    sha256: b411cc87cb1232dbe684d1b2a252123a699ef405e4f38fe51a5fc18f04886755
+    retrieved: "2026-12-07"

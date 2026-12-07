@@ -1,0 +1,21 @@
+organism: Ostrea edulis
+taxid: 37623
+assembly:
+  accession: NC_016180.1
+  name: NC_016180.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016180.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ostrea edulis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016180.1&rettype=gff3&retmode=text
+    file: NC_016180.1.gff3
+    sha256: 290d0be2c58a2f847b62c2f0649f498430fc3b05baba21361acdb2220bab8fa0
+    md5: 442de31dcfc98a40b681f8b90fbc1b6e
+    retrieved: "2026-12-06"

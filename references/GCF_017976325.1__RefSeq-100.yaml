@@ -1,0 +1,30 @@
+organism: Chelmon rostratus
+taxid: 109905
+assembly:
+  accession: GCF_017976325.1
+  name: fCheRos1.pri
+  aliases: [GCA_017976325.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM030678.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109905/100/GCF_017976325.1_fCheRos1.pri/GCF_017976325.1_fCheRos1.pri_genomic.gff.gz
+    md5: 0a1efa8a2339c94e2921dae8f330b2e0
+    sha256: 7f67a8c582ed1030d10aaa67861078fe200d30cceb81b019b2ee5a5eb3ee4f19
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109905/100/GCF_017976325.1_fCheRos1.pri/GCF_017976325.1_fCheRos1.pri_assembly_report.txt
+    md5: daf7692a1260695953771cbe41cb22ad
+    sha256: c5ba98970556873eaf3a1823663ddbf04a4df1bf44d7e83ca073ad88d5dc9afb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109905/100/GCF_017976325.1_fCheRos1.pri/GCF_017976325.1_fCheRos1.pri_protein.faa.gz
+    md5: 0eef6f617067f98d151f099b7ae29b19
+    sha256: 21349fe46c867e9bec47ac1522ad81a0ac5e676def471c106c78476cd5284d05
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Cynocephalus volans
+taxid: 110931
+assembly:
+  accession: GCF_027409185.1
+  name: mCynVol1.pri
+  aliases: [GCA_027409185.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM050047.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110931/GCF_027409185.1-RS_2024_02/GCF_027409185.1_mCynVol1.pri_genomic.gff.gz
+    md5: 5eec500c37a6e09045c40cf33db8efb2
+    sha256: 637be3a054952445d5035a6df5aee41a0d9a70965402711666cbb167e6cc6f29
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110931/GCF_027409185.1-RS_2024_02/GCF_027409185.1_mCynVol1.pri_assembly_report.txt
+    md5: 328b262315ac02d40a39ba477f6e1039
+    sha256: d902919b233dbd4d6996e9eb434b6f4527e8054812f8d762a0d05bc2aac223ce
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110931/GCF_027409185.1-RS_2024_02/GCF_027409185.1_mCynVol1.pri_protein.faa.gz
+    md5: 171872403991b819813bf38aee6de4e6
+    sha256: bb355a53940357ffa50ce36617b7bf52dc8887c24fd59d91acca5a35bdaa60af
+    retrieved: "2026-12-07"

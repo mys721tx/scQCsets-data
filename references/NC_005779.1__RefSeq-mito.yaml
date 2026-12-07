@@ -1,0 +1,21 @@
+organism: Drosophila mauritiana
+taxid: 7226
+assembly:
+  accession: NC_005779.1
+  name: NC_005779.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005779.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila mauritiana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005779.1&rettype=gff3&retmode=text
+    file: NC_005779.1.gff3
+    sha256: eb61cae4736991b4be5ca02f91aff4b17e776629b20560823f39d46b42b6b620
+    md5: 24ab53cff867377f3a563cd48b903828
+    retrieved: "2026-12-06"

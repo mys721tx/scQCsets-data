@@ -1,0 +1,32 @@
+organism: Hyalella azteca
+taxid: 294128
+assembly:
+  accession: GCA_000764305.4
+  name: Hazt_2.0.2
+  aliases: [GCF_000764305.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/hyalella_azteca_gca000764305v4rs/Hyalella_azteca_gca000764305v4rs.Hazt_2.0.2.63.gff3.gz
+    sum: 46120 6307
+    sha256: 7422645ba380a207a7266beb1fda4b5682d9f969f64f5917ad111fed8cd080af
+    md5: 9a87144ff9fd76eb42ef360ab9688ca4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/764/305/GCA_000764305.4_Hazt_2.0.2/GCA_000764305.4_Hazt_2.0.2_assembly_report.txt
+    md5: 3b4f02c0dd23901019b9239d26642c25
+    sha256: 433f8bf63f70dbb3160a53fab7494e969cb441ebd17ec024889ac0c030de53e8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/hyalella_azteca_gca000764305v4rs/pep/Hyalella_azteca_gca000764305v4rs.Hazt_2.0.2.pep.all.fa.gz
+    sum: 22435 7144
+    sha256: 8d4733f095a9b0c3d77956c271cc5d07798389375c28d41bed9263b353df348e
+    md5: fd75f0c0a51bfa771d353734977ff758
+    retrieved: "2026-12-07"

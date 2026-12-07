@@ -1,0 +1,21 @@
+organism: Drosophila subobscura
+taxid: 7241
+assembly:
+  accession: NC_045530.1
+  name: NC_045530.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_045530.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila subobscura haplotype 1A mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045530.1&rettype=gff3&retmode=text
+    file: NC_045530.1.gff3
+    sha256: f6be67502efbec61cded93492458570345bcb706d66c4d254c11c0e773585488
+    md5: d6e3093a64f4d55bb17e3f7b67dd7d7d
+    retrieved: "2026-12-06"

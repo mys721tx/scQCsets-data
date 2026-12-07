@@ -1,0 +1,30 @@
+organism: Citrus x clementina
+taxid: 85681
+assembly:
+  accession: GCF_000493195.1
+  name: Citrus_clementina_v1.0
+  aliases: [GCA_000493195.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85681/100/GCF_000493195.1_Citrus_clementina_v1.0/GCF_000493195.1_Citrus_clementina_v1.0_genomic.gff.gz
+    md5: 42777ab846d1a5c75e31f4a0559b8106
+    sha256: 06c7d19779d366887c8aca4a046cc4a15753ff2aaabc88637fa140180913f59e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85681/100/GCF_000493195.1_Citrus_clementina_v1.0/GCF_000493195.1_Citrus_clementina_v1.0_assembly_report.txt
+    md5: 966552c5c9288857254e9e946ead4367
+    sha256: 44a926f9077279377301ff7bd4de6b9f14a559cf35e872c49a35dfea07d8a46b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85681/100/GCF_000493195.1_Citrus_clementina_v1.0/GCF_000493195.1_Citrus_clementina_v1.0_protein.faa.gz
+    md5: 356504fc72908385ce059574700b1cef
+    sha256: ef7fd7f5d5f9611e12f4d0d5d61a1f8965340c8887dc30593ee99572f6dc5d1a
+    retrieved: "2026-12-07"

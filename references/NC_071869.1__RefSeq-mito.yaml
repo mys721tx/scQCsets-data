@@ -1,0 +1,21 @@
+organism: Brachyistius frenatus
+taxid: 100188
+assembly:
+  accession: NC_071869.1
+  name: NC_071869.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_071869.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brachyistius frenatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_071869.1&rettype=gff3&retmode=text
+    file: NC_071869.1.gff3
+    sha256: 13d42881f85b8ebec4b957193a2246ec737eca88801a26d9f994f6c63012e320
+    md5: e4f653339cfbdc573ea468f42d4c806a
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Arthroderma uncinatum
+taxid: 74035
+assembly:
+  accession: NC_012828.1
+  name: NC_012828.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012828.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Arthroderma uncinatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012828.1&rettype=gff3&retmode=text
+    file: NC_012828.1.gff3
+    sha256: cd1255fc51703137147014b300196b213d5d200bfb4a8fa3aeb9d42fe31afd95
+    md5: df8987cd4f3c8a645023ff702cdc85ea
+    retrieved: "2026-12-07"

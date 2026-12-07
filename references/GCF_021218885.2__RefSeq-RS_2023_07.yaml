@@ -1,0 +1,28 @@
+organism: Marmota monax
+taxid: 9995
+assembly:
+  accession: GCF_021218885.2
+  name: Marmota_monax_Labrador192_F-V1.1
+  aliases: [GCA_021218885.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: NC_080739.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9995/GCF_021218885.2-RS_2023_07/GCF_021218885.2_Marmota_monax_Labrador192_F-V1.1_genomic.gff.gz
+    md5: 1d646e5796585b1fd03ae94cfa55827f
+    sha256: a8bff30c02aaa20811b23d63c168b15344e61e76db1519465b87f2ba87b27128
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9995/GCF_021218885.2-RS_2023_07/GCF_021218885.2_Marmota_monax_Labrador192_F-V1.1_assembly_report.txt
+    md5: 9eb71e84e24590604be5f9cbdd13c82a
+    sha256: 08a5d2aee60ba27b41cbbec33b383750ff49cb5c4ecdd7f602b883aaeda4bc22
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9995/GCF_021218885.2-RS_2023_07/GCF_021218885.2_Marmota_monax_Labrador192_F-V1.1_protein.faa.gz
+    md5: 939cfade740be57fc4f26e1348fed833
+    sha256: 8a8de80a12b62471da3518aafb047cae502a67c9b04a77df53252321f69b92ba
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Prunus persica
+taxid: 3760
+assembly:
+  accession: GCF_000346465.2
+  name: Prunus_persica_NCBIv2
+  aliases: [GCA_000346465.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_014697.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3760/100/GCF_000346465.2_Prunus_persica_NCBIv2/GCF_000346465.2_Prunus_persica_NCBIv2_genomic.gff.gz
+    md5: d525c164ee62b34b47814866b4fb8c9d
+    sha256: 718a03c5ff75a67076956d55141096cd39c566cde053724824821970bf0dc21a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3760/100/GCF_000346465.2_Prunus_persica_NCBIv2/GCF_000346465.2_Prunus_persica_NCBIv2_assembly_report.txt
+    md5: c0e703b5d63e5a0e623a9b755a1b3e39
+    sha256: 3ef1dec36574870d0ded0da941b69e16ef1a422860d7d35e9d45b53234744f86
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3760/100/GCF_000346465.2_Prunus_persica_NCBIv2/GCF_000346465.2_Prunus_persica_NCBIv2_protein.faa.gz
+    md5: f2a5f51d046fef611a7f866f7932e71b
+    sha256: 35bfc970991e171518b8493ce3e0682835ebd9ed59e5f5076e169a452cb0e7f8
+    retrieved: "2026-12-06"

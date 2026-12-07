@@ -1,0 +1,21 @@
+organism: Coccomyxa subellipsoidea C-169
+taxid: 574566
+assembly:
+  accession: NC_015316.1
+  name: NC_015316.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015316.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Coccomyxa sp. C-169 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015316.1&rettype=gff3&retmode=text
+    file: NC_015316.1.gff3
+    sha256: 665ec16785bca63a7215600a1018e0b4a06638845ff1ef5a10df61da52e1319e
+    md5: 1e36b205ef3df933082d1ace9910178d
+    retrieved: "2026-12-07"

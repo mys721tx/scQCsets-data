@@ -1,0 +1,28 @@
+organism: Passer domesticus
+taxid: 48849
+assembly:
+  accession: GCF_036417665.1
+  name: bPasDom1.hap1
+  aliases: [GCA_036417665.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: NC_025611.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48849/GCF_036417665.1-RS_2024_04/GCF_036417665.1_bPasDom1.hap1_genomic.gff.gz
+    md5: fb032a99afce9a940e687fc4a429b03b
+    sha256: 3d759f5b4fad41dfeafcba037fa02e4ca15b495842cc28e75e23b505a448e657
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48849/GCF_036417665.1-RS_2024_04/GCF_036417665.1_bPasDom1.hap1_assembly_report.txt
+    md5: 614f989cca205c4943d69cf21f79104d
+    sha256: eaa3b8fefbef030647f5dc4266fcbe75e1d2e300aa16c1867dd82ada1e0d11d4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48849/GCF_036417665.1-RS_2024_04/GCF_036417665.1_bPasDom1.hap1_protein.faa.gz
+    md5: 6d6b891833c660152690c826ee55cee6
+    sha256: cd76f982d5a9f3b911f05b2f444d413eed400472df7004bce8255004025981aa
+    retrieved: "2026-12-06"

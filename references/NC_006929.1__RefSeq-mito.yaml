@@ -1,0 +1,21 @@
+organism: Balaenoptera borealis
+taxid: 9768
+assembly:
+  accession: NC_006929.1
+  name: NC_006929.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006929.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Balaenoptera borealis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006929.1&rettype=gff3&retmode=text
+    file: NC_006929.1.gff3
+    sha256: cbfb0340d80c48ced877e1600b59e23569ab3919d86b92a0431c9d90b976fe0e
+    md5: edc688344723ef5ae1747c6127c6b7cf
+    retrieved: "2026-12-06"

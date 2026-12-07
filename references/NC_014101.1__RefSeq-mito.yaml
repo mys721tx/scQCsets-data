@@ -1,0 +1,21 @@
+organism: Thunnus maccoyii
+taxid: 8240
+assembly:
+  accession: NC_014101.1
+  name: NC_014101.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014101.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Thunnus maccoyii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014101.1&rettype=gff3&retmode=text
+    file: NC_014101.1.gff3
+    sha256: 8d1bd8529a7595b20f92c9b9b94cf4eb5b7f2c0a3ea3be6f51a21cfd1ca21377
+    md5: 42f68bf798fa6c2835bd8f6305f60df3
+    retrieved: "2026-12-06"

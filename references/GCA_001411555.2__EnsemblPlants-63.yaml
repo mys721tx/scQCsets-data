@@ -1,0 +1,30 @@
+organism: Juglans regia
+taxid: 51240
+assembly:
+  accession: GCA_001411555.2
+  name: Walnut_2.0
+  aliases: [GCF_001411555.2]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/juglans_regia/Juglans_regia.Walnut_2.0.63.gff3.gz
+    sum: 62949 7331
+    sha256: 14a5535c3da394f3c09e4d3ccfaeae7010c09ff8ff601a792e5c41fa6f3aa3f9
+    md5: 4a83fce0ac43cb9ea06a841b3b47825f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/411/555/GCA_001411555.2_Walnut_2.0/GCA_001411555.2_Walnut_2.0_assembly_report.txt
+    md5: 1fcf64ba181c400e14850410b80151b0
+    sha256: f1487e41b5aa5e425837cc8e1911070b5096f578bf2e22a77ade485fab1898cb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/juglans_regia/pep/Juglans_regia.Walnut_2.0.pep.all.fa.gz
+    sum: 20048 12336
+    sha256: 6323a00c9eaa1af26eddf36aed757ec0811caf6a982e565c51c53e4f7c1ef4f1
+    md5: 7311bb5786cbb77827d9eb6a8e389c08
+    retrieved: "2026-12-07"

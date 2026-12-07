@@ -1,0 +1,30 @@
+organism: Tupaia belangeri chinensis
+taxid: 246437
+assembly:
+  accession: GCF_000334495.1
+  name: TupChi_1.0
+  aliases: [GCA_000334495.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/246437/GCF_000334495.1-RS_2026_06/GCF_000334495.1_TupChi_1.0_genomic.gff.gz
+    md5: 1344203a6a50f6cfa87a532a2c6df33c
+    sha256: 3885f65035c648d3855ed405ccf86ff47ad373cb940026c7034d9de5fc736689
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/246437/GCF_000334495.1-RS_2026_06/GCF_000334495.1_TupChi_1.0_assembly_report.txt
+    md5: 575b912f2a8f07188d42a6567c81239b
+    sha256: c99c22fa8c6fdd72a24395846d8995cf6aa2ec6165ac83d2590147bb259af063
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/246437/GCF_000334495.1-RS_2026_06/GCF_000334495.1_TupChi_1.0_protein.faa.gz
+    md5: a63f87213c0b79bc93d88d812b50337b
+    sha256: b3e1a05779bf37c9567d96ad9dbe6a99418e5b6ffae687014a989c8566a6d681
+    retrieved: "2026-12-06"

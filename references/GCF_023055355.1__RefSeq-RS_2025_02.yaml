@@ -1,0 +1,30 @@
+organism: Agelaius tricolor
+taxid: 9191
+assembly:
+  accession: GCF_023055355.1
+  name: bAgeTri1.0.p
+  aliases: [GCA_023055355.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM041028.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9191/GCF_023055355.1-RS_2025_02/GCF_023055355.1_bAgeTri1.0.p_genomic.gff.gz
+    md5: db5c3e7d7fe1722b5bf3c9764eacc57a
+    sha256: 3c95468da77db07d9b14cc87811a63e8c9b23b2fcaac7251f713293ab619f297
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9191/GCF_023055355.1-RS_2025_02/GCF_023055355.1_bAgeTri1.0.p_assembly_report.txt
+    md5: f692f31e1a2d0fb7cf5ce85294646963
+    sha256: e590b72f7e21cd268966b206e8bad644467a3f7b8f1c4a4dd96d8150232ed034
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9191/GCF_023055355.1-RS_2025_02/GCF_023055355.1_bAgeTri1.0.p_protein.faa.gz
+    md5: dc23f0b2155ebc3d07165770c8ce93ec
+    sha256: 137379042610bf519950c18ac01489bb33fa1292b9f29e4ccc787ada55144b7a
+    retrieved: "2026-12-06"

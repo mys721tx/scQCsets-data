@@ -1,0 +1,30 @@
+organism: Emydura macquarii macquarii
+taxid: 1129001
+assembly:
+  accession: GCF_026122565.2
+  name: CSIRO-AGI_Emac_v2
+  aliases: [GCA_026122565.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1129001/GCF_026122565.2-RS_2024_08/GCF_026122565.2_CSIRO-AGI_Emac_v2_genomic.gff.gz
+    md5: 846ad2882ef45fb54850e3db36a8c586
+    sha256: 4eca1e9f4518ba0136ded58b0a643fa673970b973607da72b49488c40068e9b7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1129001/GCF_026122565.2-RS_2024_08/GCF_026122565.2_CSIRO-AGI_Emac_v2_assembly_report.txt
+    md5: e8c802057bd86ebef450fe5095c46dbc
+    sha256: 00a159e9ecbfe512a89938c615b45a169f40a82d3b84d77a707999dcd10c5780
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1129001/GCF_026122565.2-RS_2024_08/GCF_026122565.2_CSIRO-AGI_Emac_v2_protein.faa.gz
+    md5: 9764fdfdb11a6124564f7e99bba9a716
+    sha256: aa8fcc00612f3579a68533639527a1a4602e52557dda94772af300dd248ed481
+    retrieved: "2026-12-07"

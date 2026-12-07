@@ -1,0 +1,32 @@
+organism: Sphaeroforma arctica JP610
+taxid: 667725
+assembly:
+  accession: GCA_001186125.1
+  name: Spha_arctica_JP610_V1
+  aliases: [GCF_001186125.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_ichthyosporea1_collection/sphaeroforma_arctica_jp610_gca_001186125/Sphaeroforma_arctica_jp610_gca_001186125.Spha_arctica_JP610_V1.63.gff3.gz
+    sum: 34323 2989
+    sha256: b054ad1823616f26b42411cab6dd68f82866cbebb5361b2723b20497c1935349
+    md5: ac9aafd248d8ce197a524c342d617019
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/186/125/GCA_001186125.1_Spha_arctica_JP610_V1/GCA_001186125.1_Spha_arctica_JP610_V1_assembly_report.txt
+    md5: e9c3cee64bbb4964bacced4ffa5ee214
+    sha256: d8d3dd3a80b4ae28653fb5bb0920acaa3ec7a9ca056766b683f3ab62c120d435
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_ichthyosporea1_collection/sphaeroforma_arctica_jp610_gca_001186125/pep/Sphaeroforma_arctica_jp610_gca_001186125.Spha_arctica_JP610_V1.pep.all.fa.gz
+    sum: 38761 3761
+    sha256: e09924b5f7deb03f65a0959d24fa82234a8631023a46e7e5b0209f1ec2e2702d
+    md5: c1c8a82d9fc701b7e912c760cafec0c1
+    retrieved: "2026-12-07"

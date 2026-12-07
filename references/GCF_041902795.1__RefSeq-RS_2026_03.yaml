@@ -1,0 +1,30 @@
+organism: Electrophorus electricus
+taxid: 8005
+assembly:
+  accession: GCF_041902795.1
+  name: ASM4190279v1
+  aliases: [GCA_041902795.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8005/GCF_041902795.1-RS_2026_03/GCF_041902795.1_ASM4190279v1_genomic.gff.gz
+    md5: 392f7c7c79d3561d02cff7fc3525b9b4
+    sha256: a51527489096d527f277ec63535cafc669a8c1c927e01eccd1d755faddcac05d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8005/GCF_041902795.1-RS_2026_03/GCF_041902795.1_ASM4190279v1_assembly_report.txt
+    md5: c6ccbb8b8e062e5e928da2f79fe46930
+    sha256: ca8ea64144715b93cec0f8a05c1c7a318638d8676c7cd43c8e7afff245be1322
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8005/GCF_041902795.1-RS_2026_03/GCF_041902795.1_ASM4190279v1_protein.faa.gz
+    md5: 176d48b5b5da3c3ab2b15b1556bdc826
+    sha256: 15a9f812e076d0153ccc464b6fb0c2e20efe3018eb8a25519a63c5da3ad76e55
+    retrieved: "2026-12-06"

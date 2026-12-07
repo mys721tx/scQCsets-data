@@ -1,0 +1,21 @@
+organism: Larimichthys crocea
+taxid: 215358
+assembly:
+  accession: NC_011710.1
+  name: NC_011710.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011710.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Larimichthys crocea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011710.1&rettype=gff3&retmode=text
+    file: NC_011710.1.gff3
+    sha256: e8b16e99f928a36b5eaf76dea5744522571e1a6081d3194c74a696a45fbe5076
+    md5: f68e770d77cb1e32e335d19a3d7a0f3a
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Myzus persicae
+taxid: 13164
+assembly:
+  accession: GCF_001856785.1
+  name: MPER_G0061.0
+  aliases: [GCA_001856785.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_029727.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13164/100/GCF_001856785.1_MPER_G0061.0/GCF_001856785.1_MPER_G0061.0_genomic.gff.gz
+    md5: 9715815e6ccde032d8e976e69b1a326d
+    sha256: 66fd2497939b4534154cc3e79a4fa3c687e0982c5275210aea018eb059b085fb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13164/100/GCF_001856785.1_MPER_G0061.0/GCF_001856785.1_MPER_G0061.0_assembly_report.txt
+    md5: f17583c6853cba675c664da6a93e8929
+    sha256: 5e1c0f909f163af05dc9458411ca7defb1c9260a5cd4e14b5d4a7338a20c39f2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13164/100/GCF_001856785.1_MPER_G0061.0/GCF_001856785.1_MPER_G0061.0_protein.faa.gz
+    md5: 17bcea8eb31ac711e2ddc62c5b90fb7d
+    sha256: e90163a18bbbee6215f9badeda103133c79e61b6aabc03f3367e493eeef1cd39
+    retrieved: "2026-12-06"

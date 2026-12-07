@@ -1,0 +1,21 @@
+organism: Aspergillus niger
+taxid: 5061
+assembly:
+  accession: NC_007445.1
+  name: NC_007445.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007445.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus niger mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007445.1&rettype=gff3&retmode=text
+    file: NC_007445.1.gff3
+    sha256: b0be9d2f72a6df2653f43fce1aa3b4b89817c6c448f9be06ab961675e3c9d779
+    md5: 7c46e9aa5364f7e1c0cfcc57583e51e6
+    retrieved: "2026-12-06"

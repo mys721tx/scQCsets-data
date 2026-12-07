@@ -1,0 +1,21 @@
+organism: Brugia malayi
+taxid: 6279
+assembly:
+  accession: NC_004298.1
+  name: NC_004298.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004298.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brugia malayi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004298.1&rettype=gff3&retmode=text
+    file: NC_004298.1.gff3
+    sha256: 3e40b3dcad6fc021d6df952a14843e07946c55201a4fe6a6ba0ca31e351ba797
+    md5: 6ec84115ec50950e12bfa57cd0ed17bd
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Trypanosoma rangeli
+taxid: 5698
+assembly:
+  accession: GCF_003719475.1
+  name: ASM371947v1
+  aliases: [GCA_003719475.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Virginia_Commonwealth_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Virginia Commonwealth University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/719/475/GCF_003719475.1_ASM371947v1/GCF_003719475.1_ASM371947v1_genomic.gff.gz
+    md5: 91773695e73b2e3e4b6d7bfdf87586da
+    sha256: 824492bc39da59794758aa4053a0d986be96f42ebbb28a93faa3e2e7666491cc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/719/475/GCF_003719475.1_ASM371947v1/GCF_003719475.1_ASM371947v1_assembly_report.txt
+    md5: ab79eb5e526e6508e169e173f97f6780
+    sha256: 5d7f08833a68d3988797b5f4edeef0ad6e1ed333c38fcf6f0223e4441a2f72ec
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/719/475/GCF_003719475.1_ASM371947v1/GCF_003719475.1_ASM371947v1_protein.faa.gz
+    md5: c33a4c057f82de7d96af03be958f36e5
+    sha256: 3674126e12dc42d7b9243fe70e70c7b0b6df8dcb50f66b27015ef03625964391
+    retrieved: "2026-12-06"

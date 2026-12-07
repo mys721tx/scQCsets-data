@@ -1,0 +1,31 @@
+organism: Saxophila tyrrhenica
+taxid: 1690608
+assembly:
+  accession: GCF_035928015.1
+  name: ASM3592801v1
+  aliases: [GCA_035928015.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Shed_LighT_in_the_daRk_lineagES_of_the_Fungal_tree_of_life_(STRES)
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Shed LighT in the daRk lineagES of the Fungal tree of life (STRES). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/928/015/GCF_035928015.1_ASM3592801v1/GCF_035928015.1_ASM3592801v1_genomic.gff.gz
+    md5: 02a8894c3cd7efa3f4b1dbb06f147a58
+    sha256: 95b1acbb512e4c7f9d201bda6d8d41a3c7af9d8edf642c793e9c721a2848655c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/928/015/GCF_035928015.1_ASM3592801v1/GCF_035928015.1_ASM3592801v1_assembly_report.txt
+    md5: dbd8375e59151b7c51d154bfe8f36035
+    sha256: 0899f1fba62b53b7aeca71a7ffdf2ca8181f694571bc212feb6f89d7d2afa7f9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/928/015/GCF_035928015.1_ASM3592801v1/GCF_035928015.1_ASM3592801v1_protein.faa.gz
+    md5: d834647b37dbcb97d6f7fbffb882a743
+    sha256: dfb410e3139ba6a65e81661eff4709f5d9d7b26bfe3067d3b259fd5eb2887252
+    retrieved: "2026-12-07"

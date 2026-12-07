@@ -1,0 +1,28 @@
+organism: Trachypithecus francoisi
+taxid: 54180
+assembly:
+  accession: GCF_009764315.1
+  name: Tfra_2.0
+  aliases: [GCA_009764315.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_023970.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54180/100/GCF_009764315.1_Tfra_2.0/GCF_009764315.1_Tfra_2.0_genomic.gff.gz
+    md5: c58e61bda3b4667f85121c96a07dea0f
+    sha256: 8fd3fb5fba88c910e1f58ea791336cc57105950aca7a75b4449acb1861cf041d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54180/100/GCF_009764315.1_Tfra_2.0/GCF_009764315.1_Tfra_2.0_assembly_report.txt
+    md5: f768bb0dcecec60654308a12a792f78b
+    sha256: aabdf95f9bd990e55018528efb88cb529c0d4dbc7e1e0ad7d9034a0f4ce4eb9e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54180/100/GCF_009764315.1_Tfra_2.0/GCF_009764315.1_Tfra_2.0_protein.faa.gz
+    md5: dd33eefc833d6f4a1bcecedb91def455
+    sha256: 348c726cf06fc3cd77d1ec40ac898b8101cdafb97fae26ce03e0c0ff06959558
+    retrieved: "2026-12-07"

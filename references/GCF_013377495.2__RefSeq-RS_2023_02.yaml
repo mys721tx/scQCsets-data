@@ -1,0 +1,28 @@
+organism: Cygnus atratus
+taxid: 8868
+assembly:
+  accession: GCF_013377495.2
+  name: CAtr_DNAZoo_HiC_assembly
+  aliases: [GCA_013377495.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_012843.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8868/GCF_013377495.2-RS_2023_02/GCF_013377495.2_CAtr_DNAZoo_HiC_assembly_genomic.gff.gz
+    md5: d6e0357b11962aeacdbf912f3cc0d95d
+    sha256: 699f69d602e020b83f1be0c38ee40a45ffea8f8174390f498fe8be68f93b305c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8868/GCF_013377495.2-RS_2023_02/GCF_013377495.2_CAtr_DNAZoo_HiC_assembly_assembly_report.txt
+    md5: 8d260e00a12bbb3e515191aa243a00b0
+    sha256: c12c0c1aa2beaf817eb5263e23f702dd9c2e9e997a1ded25785518f37226e783
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8868/GCF_013377495.2-RS_2023_02/GCF_013377495.2_CAtr_DNAZoo_HiC_assembly_protein.faa.gz
+    md5: e80bffc58d397c4df2ecdc63cbbd8473
+    sha256: 459c276cb0161d0ebf3011b2634a1470dcbb4335f37df34b460298ace8d181aa
+    retrieved: "2026-12-06"

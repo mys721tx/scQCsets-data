@@ -1,0 +1,30 @@
+organism: Syngnathus scovelli
+taxid: 161590
+assembly:
+  accession: GCF_024217435.2
+  name: RoL_Ssco_1.2
+  aliases: [GCA_024217435.4]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JANCRE010000328.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161590/GCF_024217435.2-RS_2024_09/GCF_024217435.2_RoL_Ssco_1.2_genomic.gff.gz
+    md5: 7165989c8cb94921f4bbfe318685888f
+    sha256: bd4b3212d8a7127b915c3e56144df815526ed47016f3f9dc1a83d3ad4212ebf4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161590/GCF_024217435.2-RS_2024_09/GCF_024217435.2_RoL_Ssco_1.2_assembly_report.txt
+    md5: 8acddec7fd5e5aad393f8d3afbfb546d
+    sha256: 4b2c2ac0099b8f13d449d892260e57aeacb5e601decd95b080c4338f31b689ad
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161590/GCF_024217435.2-RS_2024_09/GCF_024217435.2_RoL_Ssco_1.2_protein.faa.gz
+    md5: 319bac316b4e8fa8da539b385ff13644
+    sha256: 9e05f60facafb3c208d58238cacb5a5ffbc34538783dacca3c3ac871f30a603f
+    retrieved: "2026-12-07"

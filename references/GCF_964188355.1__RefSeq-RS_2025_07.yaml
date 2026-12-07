@@ -1,0 +1,30 @@
+organism: Buteo buteo
+taxid: 30397
+assembly:
+  accession: GCF_964188355.1
+  name: bButBut1.hap1.1
+  aliases: [GCA_964188355.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ076953.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30397/GCF_964188355.1-RS_2025_07/GCF_964188355.1_bButBut1.hap1.1_genomic.gff.gz
+    md5: b04d9b4faf25aa1a8fd87ec8ab0c7479
+    sha256: d328ce05b09258ae2fc1b39f5498b3d8a862608bda2306a02c13cb080fecb65d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30397/GCF_964188355.1-RS_2025_07/GCF_964188355.1_bButBut1.hap1.1_assembly_report.txt
+    md5: f1a5f0e1bab03298a804883f1432f33c
+    sha256: e6d304b640018c889777677b57da2ade023b54291ae49d3abf7225e7490e16cb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30397/GCF_964188355.1-RS_2025_07/GCF_964188355.1_bButBut1.hap1.1_protein.faa.gz
+    md5: 902fb3a70d70fceba618c3099cd49a8f
+    sha256: 8037503d9a57349603240eccc3b671b77ddc7f2aa4ca5bd002c071df0955ee63
+    retrieved: "2026-12-06"

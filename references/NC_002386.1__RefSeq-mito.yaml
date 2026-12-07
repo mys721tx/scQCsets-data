@@ -1,0 +1,21 @@
+organism: Paralichthys olivaceus
+taxid: 8255
+assembly:
+  accession: NC_002386.1
+  name: NC_002386.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002386.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Paralichthys olivaceus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002386.1&rettype=gff3&retmode=text
+    file: NC_002386.1.gff3
+    sha256: dad9ff27b9b2c2a2d00e5dfa249b82c7894dca0f856ebb311fcdf8ad1c56e993
+    md5: 1cc581933bee5becf2b9574ba5c1ae5f
+    retrieved: "2026-12-06"

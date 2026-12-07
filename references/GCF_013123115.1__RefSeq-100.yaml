@@ -1,0 +1,30 @@
+organism: Colletes gigas
+taxid: 935657
+assembly:
+  accession: GCF_013123115.1
+  name: ASM1312311v1
+  aliases: [GCA_013123115.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/935657/100/GCF_013123115.1_ASM1312311v1/GCF_013123115.1_ASM1312311v1_genomic.gff.gz
+    md5: acd814fd0b9ab99d7265e6e614007a9b
+    sha256: c3c1e626ed13c98472aef9a192daddb6348798ca00fa024988086c27028e28bb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/935657/100/GCF_013123115.1_ASM1312311v1/GCF_013123115.1_ASM1312311v1_assembly_report.txt
+    md5: 6eb627bfa0432f81f6311bf0be477143
+    sha256: 8f92a923e9f415401bf3e9d1bef3a0200487d9fbc872e9719ac3f1d7dfd648ff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/935657/100/GCF_013123115.1_ASM1312311v1/GCF_013123115.1_ASM1312311v1_protein.faa.gz
+    md5: e6a4d1e6eb8ed95b1e8feb09cc317d34
+    sha256: 56852965ddd38d61aa5ed424eaea6c7a3dc64ef997374565c73e7ae2f2581653
+    retrieved: "2026-12-07"

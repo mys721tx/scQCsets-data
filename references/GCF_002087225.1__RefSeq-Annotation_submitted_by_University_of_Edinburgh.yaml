@@ -1,0 +1,31 @@
+organism: Trypanosoma theileri
+taxid: 67003
+assembly:
+  accession: GCF_002087225.1
+  name: Tth v3
+  aliases: [GCA_002087225.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Edinburgh
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Edinburgh. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/087/225/GCF_002087225.1_Tth_v3/GCF_002087225.1_Tth_v3_genomic.gff.gz
+    md5: 78569a21223050bd05b69608f55ec75b
+    sha256: 7d186bb0ac060b0f831f40d152306971805ed1c87b78a13cc3fa4e027feb77cb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/087/225/GCF_002087225.1_Tth_v3/GCF_002087225.1_Tth_v3_assembly_report.txt
+    md5: b7c7a56e542869c8b18d441efa18a2a1
+    sha256: ad835ab8421613d0ea55f2b927cf2dd37d84c64044cf485871bd04b3e3518443
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/087/225/GCF_002087225.1_Tth_v3/GCF_002087225.1_Tth_v3_protein.faa.gz
+    md5: fda5649014be7128630200108c8b1e45
+    sha256: a44c978266ed4f35000f2798de47aaba7559cb11bd095b8ca4a0ee9a5e02ebc7
+    retrieved: "2026-12-07"

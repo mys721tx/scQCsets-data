@@ -1,0 +1,31 @@
+organism: Leishmania panamensis
+taxid: 5679
+assembly:
+  accession: GCF_000755165.1
+  name: ASM75516v1
+  aliases: [GCA_000755165.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/755/165/GCF_000755165.1_ASM75516v1/GCF_000755165.1_ASM75516v1_genomic.gff.gz
+    md5: 0404584c4ee25f4417c7b09d0ee0b11e
+    sha256: 1f56ea9cb9ad043e99292f8703ab6a486793195516927e336ad2acbbe64e2d02
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/755/165/GCF_000755165.1_ASM75516v1/GCF_000755165.1_ASM75516v1_assembly_report.txt
+    md5: 674f535e828a85546498b065e48fa4e8
+    sha256: eb89acb23f7405ae233d169233c994fddb736168c6d400b4810c0cacc480bb7f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/755/165/GCF_000755165.1_ASM75516v1/GCF_000755165.1_ASM75516v1_protein.faa.gz
+    md5: b559d74200ec7991bf9dce852e56cd87
+    sha256: a0e5979ffb76d8113d04044890e48a2dfde75d1f83715396ac1b43fe648c80f1
+    retrieved: "2026-12-06"

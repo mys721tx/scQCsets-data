@@ -1,0 +1,31 @@
+organism: Cucumis melo
+taxid: 3656
+assembly:
+  accession: GCF_025177605.1
+  name: USDA_Cmelo_AY_1.0
+  aliases: [GCA_025177605.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+plastid: NC_015983.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3656/102/GCF_025177605.1_USDA_Cmelo_AY_1.0/GCF_025177605.1_USDA_Cmelo_AY_1.0_genomic.gff.gz
+    md5: 01e3895034aa89ce34f8a700e53b56c9
+    sha256: 4e5ad8450833a05034d09625f584e1436c90d7082e5e55eeaeef8a57f6caaf24
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3656/102/GCF_025177605.1_USDA_Cmelo_AY_1.0/GCF_025177605.1_USDA_Cmelo_AY_1.0_assembly_report.txt
+    md5: 085fab0a74094d16da13a02b20b0ddf9
+    sha256: 1f7c8a6429f7e26d4229c17a5e74dea1a09579edeaf9dedbe695522d06b53a25
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3656/102/GCF_025177605.1_USDA_Cmelo_AY_1.0/GCF_025177605.1_USDA_Cmelo_AY_1.0_protein.faa.gz
+    md5: 46ea7ed1ccda43a0dca1ff946ae67f02
+    sha256: 7a2f3e2110ce95bee76ead52610eaa6a67431a8a0805a6c7819ff6677d31bb86
+    retrieved: "2026-12-06"

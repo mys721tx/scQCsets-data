@@ -1,0 +1,21 @@
+organism: Cladophialophora bantiana
+taxid: 89940
+assembly:
+  accession: NC_030600.1
+  name: NC_030600.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030600.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cladophialophora bantiana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030600.1&rettype=gff3&retmode=text
+    file: NC_030600.1.gff3
+    sha256: 6445fdf89db926d18cbb6de480c9642bf1ae4bec8b0aa23b99a7d2cf7183a2ee
+    md5: eefbeb0a998930cd2ebd13e5ac2a75bf
+    retrieved: "2026-12-07"

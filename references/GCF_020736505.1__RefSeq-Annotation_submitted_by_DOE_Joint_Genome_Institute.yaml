@@ -1,0 +1,31 @@
+organism: Alternaria rosae
+taxid: 1187941
+assembly:
+  accession: GCF_020736505.1
+  name: Altro1
+  aliases: [GCA_020736505.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/736/505/GCF_020736505.1_Altro1/GCF_020736505.1_Altro1_genomic.gff.gz
+    md5: afa66d41f57d5daa61db59934e45b7d9
+    sha256: 02e392c68d08126cad278bfc07bd04ed3c8257fb5fce99a773a259f9251efe6d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/736/505/GCF_020736505.1_Altro1/GCF_020736505.1_Altro1_assembly_report.txt
+    md5: a5135459cb99fc46a8bdd4b31dbee3f6
+    sha256: 196e2f666f8faea711f2f08345ba99fdfd7fba8e36364b1d540abc34c4748bae
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/736/505/GCF_020736505.1_Altro1/GCF_020736505.1_Altro1_protein.faa.gz
+    md5: 7e2a53190e78ab3fcc8052b2fe591375
+    sha256: 91eae1115b0439bbcd083d1a9e381a3ee37b52dfcb72d5d641fb0e140b4cdb10
+    retrieved: "2026-12-07"

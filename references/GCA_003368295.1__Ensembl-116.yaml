@@ -1,0 +1,30 @@
+organism: Carassius auratus
+taxid: 7957
+assembly:
+  accession: GCA_003368295.1
+  name: ASM336829v1
+  aliases: [GCF_003368295.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/carassius_auratus/Carassius_auratus.ASM336829v1.116.gff3.gz
+    sum: 20302 41623
+    sha256: 2d3de44bd30b49da6bf3315f729ad1246b46d66e9fd4a60b56a5b4443720eaab
+    md5: a7d20811ece38cb81ac8b83fefc088ec
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/368/295/GCA_003368295.1_ASM336829v1/GCA_003368295.1_ASM336829v1_assembly_report.txt
+    md5: 13f303a6e31356157d2bce5270c630c5
+    sha256: ff66470b7040c9627ed377e95daa509df57bf07f20e9604a24dbf071dff2cc7b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/carassius_auratus/pep/Carassius_auratus.ASM336829v1.pep.all.fa.gz
+    sum: 3701 28803
+    sha256: a994d02a76c407d3ed7a83276e1a57b56eadad25b1767dbfeda372c8c0a43ad1
+    md5: dfc4de3c93c857d0745d83630be922af
+    retrieved: "2026-12-06"

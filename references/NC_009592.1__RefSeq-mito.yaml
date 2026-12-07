@@ -1,0 +1,21 @@
+organism: Sardina pilchardus
+taxid: 27697
+assembly:
+  accession: NC_009592.1
+  name: NC_009592.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009592.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sardina pilchardus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009592.1&rettype=gff3&retmode=text
+    file: NC_009592.1.gff3
+    sha256: 07571fe14fd25a16fdf8ac755aee661219bd5e6af807d80177335870bf110f53
+    md5: b63360df20598d9bdf6281ab5920fe22
+    retrieved: "2026-12-06"

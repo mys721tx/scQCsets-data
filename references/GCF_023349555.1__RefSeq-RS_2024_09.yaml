@@ -1,0 +1,30 @@
+organism: Cebidichthys violaceus
+taxid: 271503
+assembly:
+  accession: GCF_023349555.1
+  name: fCebVio1.0.p
+  aliases: [GCA_023349555.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAKSXS010000725.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/271503/GCF_023349555.1-RS_2024_09/GCF_023349555.1_fCebVio1.0.p_genomic.gff.gz
+    md5: f73fcb54278648c859712340eb334228
+    sha256: 08653886b862b9eeaf43fd757a5d693b3f11dcf786352b239c78b2b5100bbf16
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/271503/GCF_023349555.1-RS_2024_09/GCF_023349555.1_fCebVio1.0.p_assembly_report.txt
+    md5: ae5a034745dd2d68f7d1146053c85688
+    sha256: 72d3121b52f28b586998f42276468f0e28c47f2d0e7f96b32460dc92bd90cbc4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/271503/GCF_023349555.1-RS_2024_09/GCF_023349555.1_fCebVio1.0.p_protein.faa.gz
+    md5: 038122d89e8df87defdd3d2abb48c28f
+    sha256: 44539b4baf8cea5b7d2d71ae34eaecde99514b841dfc951a49387fb23448a4b0
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Drosophila kikkawai
+taxid: 30033
+assembly:
+  accession: GCF_030179895.1
+  name: DkikHiC1v2
+  aliases: [GCA_030179895.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30033/GCF_030179895.1-RS_2024_12/GCF_030179895.1_DkikHiC1v2_genomic.gff.gz
+    md5: cef2b1ced510d354f3f6a9d95ac3eed7
+    sha256: 8158e78397a3c57bd5f8509103f3cd5f640b4d473b591b865e07e0027bb04461
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30033/GCF_030179895.1-RS_2024_12/GCF_030179895.1_DkikHiC1v2_assembly_report.txt
+    md5: 5544654f4e280fdd4687d7810cd6bd4f
+    sha256: c6b491c9fe0e7680e9979764c4598528b7f76821899bd61fed0baff3370ed399
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30033/GCF_030179895.1-RS_2024_12/GCF_030179895.1_DkikHiC1v2_protein.faa.gz
+    md5: 3d0ec25783c3e02f981d65a20152a774
+    sha256: 788802b1c614dc692302b00ef24cdafe912e494cada35fb3fa37397de38e9e76
+    retrieved: "2026-12-06"

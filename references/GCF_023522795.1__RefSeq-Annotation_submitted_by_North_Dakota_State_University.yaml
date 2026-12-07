@@ -1,0 +1,31 @@
+organism: Fusarium solani
+taxid: 169388
+assembly:
+  accession: GCF_023522795.1
+  name: NDSU_Fsol_1.0
+  aliases: [GCA_023522795.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_North_Dakota_State_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by North Dakota State University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/522/795/GCF_023522795.1_NDSU_Fsol_1.0/GCF_023522795.1_NDSU_Fsol_1.0_genomic.gff.gz
+    md5: b523848d1ae930d6fb9166852c8696ce
+    sha256: 714b288e4e45da6f4d0cf0cf06c2a807cec61353497b90af232d3a432a6891ad
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/522/795/GCF_023522795.1_NDSU_Fsol_1.0/GCF_023522795.1_NDSU_Fsol_1.0_assembly_report.txt
+    md5: 8e6c51fc36a1acfdb28b8b7108c5f334
+    sha256: 258436e92d8274b39560f6c314a387c7a31391f975a8d5471bee3e892795ffc3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/522/795/GCF_023522795.1_NDSU_Fsol_1.0/GCF_023522795.1_NDSU_Fsol_1.0_protein.faa.gz
+    md5: ce4079ccec373f1ee02549ccd655d9d7
+    sha256: 3436845fcac0ac1f2215963fd0dc0c89abf414f7b63022eb7b499e38f621824f
+    retrieved: "2026-12-07"

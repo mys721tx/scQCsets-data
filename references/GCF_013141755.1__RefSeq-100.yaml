@@ -1,0 +1,30 @@
+organism: Anopheles stephensi
+taxid: 30069
+assembly:
+  accession: GCF_013141755.1
+  name: UCI_ANSTEP_V1.0
+  aliases: [GCA_013141755.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM023251.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30069/100/GCF_013141755.1_UCI_ANSTEP_V1.0/GCF_013141755.1_UCI_ANSTEP_V1.0_genomic.gff.gz
+    md5: cbf6570f09fbb677abb48d0209c644b4
+    sha256: df05ff71c38a4c725049b55848a71da54105523632440a0a00bac7701c860691
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30069/100/GCF_013141755.1_UCI_ANSTEP_V1.0/GCF_013141755.1_UCI_ANSTEP_V1.0_assembly_report.txt
+    md5: 04981bbcfc1676c34cae7499f36f5e80
+    sha256: e578d854bd0e0afb00d364e4029316fff26a19df35b63b337226828513407e3d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30069/100/GCF_013141755.1_UCI_ANSTEP_V1.0/GCF_013141755.1_UCI_ANSTEP_V1.0_protein.faa.gz
+    md5: 96bdb5e87d8d2a9d66178baaaeff4683
+    sha256: 17bc20061bd84150522cc1f691216fd3130394dad14257ac5f211a447ca996ca
+    retrieved: "2026-12-06"

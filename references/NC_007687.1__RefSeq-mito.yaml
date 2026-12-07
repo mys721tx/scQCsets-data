@@ -1,0 +1,21 @@
+organism: Mytilus trossulus
+taxid: 6551
+assembly:
+  accession: NC_007687.1
+  name: NC_007687.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007687.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mytilus trossulus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007687.1&rettype=gff3&retmode=text
+    file: NC_007687.1.gff3
+    sha256: 3e7e86651c7d5687b1e167110946abc8f0e765fc9c191db1059c9235da3ac776
+    md5: fbb756091fa484819cc1f707555b62ad
+    retrieved: "2026-12-06"

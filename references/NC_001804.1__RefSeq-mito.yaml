@@ -1,0 +1,21 @@
+organism: Latimeria chalumnae
+taxid: 7897
+assembly:
+  accession: NC_001804.1
+  name: NC_001804.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001804.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Latimeria chalumnae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001804.1&rettype=gff3&retmode=text
+    file: NC_001804.1.gff3
+    sha256: 4caca513fae870bf5f8dbf33875674ffc9fd0a23a8a476aabcaa82e050a1aa15
+    md5: 0f62390ec238c38cba45a8b6caf7fb68
+    retrieved: "2026-12-06"

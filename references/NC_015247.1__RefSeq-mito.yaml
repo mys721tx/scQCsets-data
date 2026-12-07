@@ -1,0 +1,21 @@
+organism: Odocoileus virginianus
+taxid: 9874
+assembly:
+  accession: NC_015247.1
+  name: NC_015247.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015247.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Odocoileus virginianus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015247.1&rettype=gff3&retmode=text
+    file: NC_015247.1.gff3
+    sha256: db5a622d48876a24ed4a0cbdab3e2085a9864dc872c3baf2177ae4670c709797
+    md5: 82407ce5dc500f9b54a5c5a7b4f8b821
+    retrieved: "2026-12-06"

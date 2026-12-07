@@ -1,0 +1,21 @@
+organism: Cavenderia fasciculata
+taxid: 261658
+assembly:
+  accession: NC_010653.1
+  name: NC_010653.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010653.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dictyostelium fasciculatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010653.1&rettype=gff3&retmode=text
+    file: NC_010653.1.gff3
+    sha256: c09ed23ddfd9994c45a9cc48446aeb167b8e694b37fcee82fdeb253d813a3266
+    md5: 053da6fe4b711d0d1496264da49aec6a
+    retrieved: "2026-12-07"

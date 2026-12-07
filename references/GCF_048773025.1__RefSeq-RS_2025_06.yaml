@@ -1,0 +1,28 @@
+organism: Camelus bactrianus
+taxid: 9837
+assembly:
+  accession: GCF_048773025.1
+  name: ASM4877302v1
+  aliases: [GCA_048773025.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_009628.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9837/GCF_048773025.1-RS_2025_06/GCF_048773025.1_ASM4877302v1_genomic.gff.gz
+    md5: 5ecc6a6510a7e1a268a4fdd8e5663067
+    sha256: 2aabcc57b3cc89cd41b4a08ad0cd0e0153193ec5d0f76c3073b36a553a4cb917
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9837/GCF_048773025.1-RS_2025_06/GCF_048773025.1_ASM4877302v1_assembly_report.txt
+    md5: 3b13f4accfa930ac69e9deb93275d781
+    sha256: 489ff784319ba7c449ea1e9b54a9fbc23accc69b1f94160a32334cf18ade6af0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9837/GCF_048773025.1-RS_2025_06/GCF_048773025.1_ASM4877302v1_protein.faa.gz
+    md5: 5d46c7776f11dce83a69e3914f67fbec
+    sha256: 92a248ff6ae15a1c20223f3c32cd5c1fa9b30f463a8e59e3491e0d57387db0f3
+    retrieved: "2026-12-06"

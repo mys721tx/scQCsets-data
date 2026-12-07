@@ -1,0 +1,30 @@
+organism: Hypanus sabinus
+taxid: 79690
+assembly:
+  accession: GCF_030144855.1
+  name: sHypSab1.hap1
+  aliases: [GCA_030144855.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM058039.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79690/GCF_030144855.1-RS_2023_09/GCF_030144855.1_sHypSab1.hap1_genomic.gff.gz
+    md5: 0115d0f2ac41307068b27b5e6bb9a194
+    sha256: c46d43756971418eb2c3262b61bfec976ad7dc0968e3cae75cce7130336988f3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79690/GCF_030144855.1-RS_2023_09/GCF_030144855.1_sHypSab1.hap1_assembly_report.txt
+    md5: 0c8ad8fb6f2e1d7f4b8b1bba1ef84148
+    sha256: 91a5514266449f8dddb3886b2923d7e56f5389afe1eb7fcf4c1c1b29d8739668
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79690/GCF_030144855.1-RS_2023_09/GCF_030144855.1_sHypSab1.hap1_protein.faa.gz
+    md5: 0cc516586f131e89857b3dbd626ea771
+    sha256: 86379adb20b42e81431ab5a0a9286da611aaaebfd5b73517dcf6cd1a24a1ef7f
+    retrieved: "2026-12-07"

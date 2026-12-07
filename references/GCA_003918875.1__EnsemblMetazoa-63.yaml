@@ -1,0 +1,32 @@
+organism: Haliotis rubra
+taxid: 36100
+assembly:
+  accession: GCA_003918875.1
+  name: ASM391887v1
+  aliases: [GCF_003918875.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/haliotis_rubra_gca003918875v1rs/Haliotis_rubra_gca003918875v1rs.ASM391887v1.63.gff3.gz
+    sum: 185 11888
+    sha256: bd8a8c17563fcbd981bd46a94b1b4eb72948a7e87b11a47bda452eb068971161
+    md5: bc2f3f4805b6e3bc18a2311b3b11d83e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/918/875/GCA_003918875.1_ASM391887v1/GCA_003918875.1_ASM391887v1_assembly_report.txt
+    md5: a868131629bfd5d84fc46608fb8b7fc5
+    sha256: c6d36bf59ee240af07c0777230a4c57927c412cfb73ec1b979ade879817e99ad
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/haliotis_rubra_gca003918875v1rs/pep/Haliotis_rubra_gca003918875v1rs.ASM391887v1.pep.all.fa.gz
+    sum: 38576 11057
+    sha256: a53fdf5855f64b00f4b8f0da99b3429ff51e7e672258d02d4ba720b2905d98f8
+    md5: 6e22646127fc6fba81ccf65e23cfabe8
+    retrieved: "2026-12-06"

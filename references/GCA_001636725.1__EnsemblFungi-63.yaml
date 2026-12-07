@@ -1,0 +1,30 @@
+organism: Cordyceps fumosorosea ARSEF 2679
+taxid: 1081104
+assembly:
+  accession: GCA_001636725.1
+  name: ISF 1.0
+  aliases: [GCF_001636725.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/cordyceps_fumosorosea_arsef_2679_gca_001636725/Cordyceps_fumosorosea_arsef_2679_gca_001636725.ISF_1.0.63.gff3.gz
+    sum: 39612 1113
+    sha256: 7a910ce3078ca1573e7ea1ff28596a49e9facc72becf268a0a703c21025a44af
+    md5: 97e38a3c84f444a643ae15c52487e8f9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/636/725/GCA_001636725.1_ISF_1.0/GCA_001636725.1_ISF_1.0_assembly_report.txt
+    md5: 06320a085ce785b6d499161719211ed4
+    sha256: 0ee22658f9f3d9afe73e0cf7a966da3fe80bf6f447d2a9887b3d89315c36671f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/cordyceps_fumosorosea_arsef_2679_gca_001636725/pep/Cordyceps_fumosorosea_arsef_2679_gca_001636725.ISF_1.0.pep.all.fa.gz
+    sum: 7204 3336
+    sha256: b56e5f6104ab1dce524a4607caab11753c1efaec185552c7035ebbd0cf71fa5c
+    md5: 3397af96da5af6cb76264ae8f30ef28b
+    retrieved: "2026-12-07"

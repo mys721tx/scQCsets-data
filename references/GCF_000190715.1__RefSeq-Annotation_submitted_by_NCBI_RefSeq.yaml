@@ -1,0 +1,31 @@
+organism: Dictyostelium purpureum
+taxid: 5786
+assembly:
+  accession: GCF_000190715.1
+  name: v1.0
+  aliases: [GCA_000190715.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/190/715/GCF_000190715.1_v1.0/GCF_000190715.1_v1.0_genomic.gff.gz
+    md5: 4bbc0719963817f151d54ca65b61cb39
+    sha256: c290d4b9568d4bfdfdad8b17c20009941fc7cf04b531a82f607d66ca79d9c027
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/190/715/GCF_000190715.1_v1.0/GCF_000190715.1_v1.0_assembly_report.txt
+    md5: 85b07aba60b5e04f1a2e644e3c9c4550
+    sha256: 48684d9e41637b5d4811aaab72914cca2f2ff754e0017199b5cff847d42e464c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/190/715/GCF_000190715.1_v1.0/GCF_000190715.1_v1.0_protein.faa.gz
+    md5: 331fc9a9b246032ce200ed832c0ce8e8
+    sha256: 8ae004e888db4425c16835842286be9c0e77189d7a43ef40973a79ab8c4085ca
+    retrieved: "2026-12-06"

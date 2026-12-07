@@ -1,0 +1,28 @@
+organism: Anopheles nili
+taxid: 185578
+assembly:
+  accession: GCF_943737925.1
+  name: idAnoNiliSN_F5_01
+  aliases: [GCA_943737925.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_064610.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/185578/GCF_943737925.1-RS_2023_02/GCF_943737925.1_idAnoNiliSN_F5_01_genomic.gff.gz
+    md5: 47941d4911aa162ed687c048bfa4817b
+    sha256: e232a659dddcb24a936d28ce5f57fb7a17418b72815d8d8c4607be61199cc437
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/185578/GCF_943737925.1-RS_2023_02/GCF_943737925.1_idAnoNiliSN_F5_01_assembly_report.txt
+    md5: 93f1d3172b94ebf1f826671c273bcfce
+    sha256: 01312808a6bfe3f22b3f49aee9e1b5fb15f674560ce4ce814459a494c7ae3bf0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/185578/GCF_943737925.1-RS_2023_02/GCF_943737925.1_idAnoNiliSN_F5_01_protein.faa.gz
+    md5: 4bd9d4ea0df77f103e395fecaee77dee
+    sha256: 55a9fc7908981b73a400ffbfe4c1c97d8271ddd7eb62b5b22cfc8fdae8343192
+    retrieved: "2026-12-07"

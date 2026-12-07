@@ -1,0 +1,30 @@
+organism: Sardina pilchardus
+taxid: 27697
+assembly:
+  accession: GCF_963854185.1
+  name: fSarPil1.1
+  aliases: [GCA_963854185.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY974110.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27697/GCF_963854185.1-RS_2024_01/GCF_963854185.1_fSarPil1.1_genomic.gff.gz
+    md5: 419a00be7647e69c951c9ed174826c8b
+    sha256: 518b08d7d8ca7d31a751ac80795a4d7c06abe775637d77bdac16bcdd94042422
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27697/GCF_963854185.1-RS_2024_01/GCF_963854185.1_fSarPil1.1_assembly_report.txt
+    md5: 8edd65407019f815dab06df517334527
+    sha256: 4a3a32f7069baf28c8b43627fa2838d5d3235b2bebe429b92bf227edc7f5922a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27697/GCF_963854185.1-RS_2024_01/GCF_963854185.1_fSarPil1.1_protein.faa.gz
+    md5: 01cdb5a897c2a104965eb00b57406d8c
+    sha256: fa2ef3c256428c0dd69d83d32993e258999405ea46cf92e2d65d1c942cc549e6
+    retrieved: "2026-12-06"

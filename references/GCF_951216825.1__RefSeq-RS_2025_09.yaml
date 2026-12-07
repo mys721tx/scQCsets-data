@@ -1,0 +1,30 @@
+organism: Electrona antarctica
+taxid: 206093
+assembly:
+  accession: GCF_951216825.1
+  name: fEleAnt2.1
+  aliases: [GCA_951216825.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_027638780.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_951216825.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/216/825/GCF_951216825.1_fEleAnt2.1/GCF_951216825.1_fEleAnt2.1_genomic.gff.gz
+    md5: 21ac20001a29002ba5c719ac08929a0b
+    sha256: 0225bf7d586ba0124fbc4ff0beab90df47e38983569224dfee69a74c68bb0b42
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/216/825/GCF_951216825.1_fEleAnt2.1/GCF_951216825.1_fEleAnt2.1_assembly_report.txt
+    md5: 081b0cca95804d976b4342f8c12c8910
+    sha256: c8f7e25874d7c6de246cbe1daf0a490d8995c884bca3d57b3a4b85cfe17ab2c8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/216/825/GCF_951216825.1_fEleAnt2.1/GCF_951216825.1_fEleAnt2.1_protein.faa.gz
+    md5: 216767ce2e8d6003f8509c574924e2b3
+    sha256: 52a76e8e1b46de0321d1d336343853f53dd38d9385c443b7788b54b04ca342b2
+    retrieved: "2026-12-07"

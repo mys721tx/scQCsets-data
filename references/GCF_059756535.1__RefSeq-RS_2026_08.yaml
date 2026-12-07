@@ -1,0 +1,30 @@
+organism: Pantherophis guttatus
+taxid: 94885
+assembly:
+  accession: GCF_059756535.1
+  name: ASM5975653v1
+  aliases: [GCA_059756535.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94885/GCF_059756535.1-RS_2026_08/GCF_059756535.1_ASM5975653v1_genomic.gff.gz
+    md5: 92535e48c0ec711947bfb6500a19db55
+    sha256: 27fedf5625924165966799a7724084a02f550df3d545879564481e01f9953c3b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94885/GCF_059756535.1-RS_2026_08/GCF_059756535.1_ASM5975653v1_assembly_report.txt
+    md5: 6a7a56e1463180cc42e12cdff27cd5cc
+    sha256: 5b943ad7028ce0b7e3fb89bfe09f54cea83f987db877e7982b9968bd26978835
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94885/GCF_059756535.1-RS_2026_08/GCF_059756535.1_ASM5975653v1_protein.faa.gz
+    md5: 99dec4b4499eb489c597b7c960386ee2
+    sha256: 8b5d9a71f506bf53176a137ae3c8ffef03d3c49b50b35b5cb2a000682d1a964a
+    retrieved: "2026-12-07"

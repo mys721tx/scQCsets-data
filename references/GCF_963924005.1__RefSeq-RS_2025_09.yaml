@@ -1,0 +1,30 @@
+organism: Protomyctophum bolini
+taxid: 443714
+assembly:
+  accession: GCF_963924005.1
+  name: fProBol1.1
+  aliases: [GCA_963924005.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_027665325.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963924005.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/924/005/GCF_963924005.1_fProBol1.1/GCF_963924005.1_fProBol1.1_genomic.gff.gz
+    md5: 16e656d761596424b9d1ee7863c26adc
+    sha256: 6c39d12cc297112304a7f26ccf2d91e97b904e499e80a8fc96d371fc932b32a2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/924/005/GCF_963924005.1_fProBol1.1/GCF_963924005.1_fProBol1.1_assembly_report.txt
+    md5: 015ebd9b9f6a37015777c05bde02b4ca
+    sha256: 0cf084299f1d741a1cbc2a9f21058c857922dbde8b7b4b590acecd9d7e60df7a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/924/005/GCF_963924005.1_fProBol1.1/GCF_963924005.1_fProBol1.1_protein.faa.gz
+    md5: 1aa74a12a0c8ed1fc7dafbfad149bb02
+    sha256: b52248eb38a9d142e44d6ee8c8bfbcafe6cd78259e731983ca5a2c76d8b77031
+    retrieved: "2026-12-07"

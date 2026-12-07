@@ -1,0 +1,30 @@
+organism: Triturus cristatus
+taxid: 8323
+assembly:
+  accession: GCF_964204655.1
+  name: aTriCri1.1
+  aliases: [GCA_964204655.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ123764.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8323/GCF_964204655.1-RS_2026_06/GCF_964204655.1_aTriCri1.1_genomic.gff.gz
+    md5: c5377db470a23d4ad2a7ccdc2c3970d5
+    sha256: 1dedee9b10c402ae411f009b0931378a593d36f270dc29687ab3f23168669d4a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8323/GCF_964204655.1-RS_2026_06/GCF_964204655.1_aTriCri1.1_assembly_report.txt
+    md5: 324f24bc4156753cdf72657dbe818127
+    sha256: c71de6a77079b0de091feb335ddb18d3b902cac33bede8f52c134ffa2ad928d8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8323/GCF_964204655.1-RS_2026_06/GCF_964204655.1_aTriCri1.1_protein.faa.gz
+    md5: c0bb78b1c8dd6560759f741c5984d18c
+    sha256: b92d961903dbe3e2f1e8723db4cb0a544d7bcc7c1bb741a2af14cd4f90c32310
+    retrieved: "2026-12-06"

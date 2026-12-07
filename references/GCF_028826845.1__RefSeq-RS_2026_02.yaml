@@ -1,0 +1,31 @@
+organism: Penicillium canariense
+taxid: 189055
+assembly:
+  accession: GCF_028826845.1
+  name: ASM2882684v1
+  aliases: [GCA_028826845.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028826845.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/845/GCF_028826845.1_ASM2882684v1/GCF_028826845.1_ASM2882684v1_genomic.gff.gz
+    md5: 145b8be9a4b18eb1f9a331e81d0bab1e
+    sha256: 6ed2cd16add6e325f6f3832ae5f0d59d7516c6bd962419ae54c253d447009da8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/845/GCF_028826845.1_ASM2882684v1/GCF_028826845.1_ASM2882684v1_assembly_report.txt
+    md5: f31abe66df6ea3e5bfdc03667863dded
+    sha256: 31afb9ba9704bd603c34bcf7c649a3fd4300a63c293615c5a513f7ed45ff583a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/845/GCF_028826845.1_ASM2882684v1/GCF_028826845.1_ASM2882684v1_protein.faa.gz
+    md5: 6d2591c31997a936aa4ad5a24d955a26
+    sha256: c31616a21a466082fd570dbac6b899236105cdab5582230efcf11f1bd0aab83c
+    retrieved: "2026-12-07"

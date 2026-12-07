@@ -1,0 +1,28 @@
+organism: Ambystoma mexicanum
+taxid: 8296
+assembly:
+  accession: GCF_040938575.1
+  name: UKY_AmexF1_1
+  aliases: [GCA_040938575.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: NC_005797.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8296/GCF_040938575.1-RS_2024_10/GCF_040938575.1_UKY_AmexF1_1_genomic.gff.gz
+    md5: 25efb94a2bcfb52f328be4e837fd0965
+    sha256: 93678f90c49f8412655a87b6d74744e6007ccd1ed62f3c5fe56e82c319d4ab35
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8296/GCF_040938575.1-RS_2024_10/GCF_040938575.1_UKY_AmexF1_1_assembly_report.txt
+    md5: 42c6f39cd8f18e7feebde666bd445283
+    sha256: bbc6a0ead13515ee886ab9b07845e5f5eeeca2428d4e3d698d9814c11a63e0b9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8296/GCF_040938575.1-RS_2024_10/GCF_040938575.1_UKY_AmexF1_1_protein.faa.gz
+    md5: 6b1bd4abb303e632f8e32645e7ed4fdb
+    sha256: e4174d926f0cbd2dc8eb8f687826d3c0e171c0e1b53aec3035ea4b3e969d625c
+    retrieved: "2026-12-06"

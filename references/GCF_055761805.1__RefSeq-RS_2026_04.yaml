@@ -1,0 +1,29 @@
+organism: Camellia sinensis
+taxid: 4442
+assembly:
+  accession: GCF_055761805.1
+  name: ASM5576180v1
+  aliases: [GCA_055761805.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_043914.1
+plastid: NC_020019.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4442/GCF_055761805.1-RS_2026_04/GCF_055761805.1_ASM5576180v1_genomic.gff.gz
+    md5: e51eed59d0fd787dd004b930c1a5d2ed
+    sha256: 58676616446d7c0115208e8bae4c22639c639488828c95fd09b29380f513b40d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4442/GCF_055761805.1-RS_2026_04/GCF_055761805.1_ASM5576180v1_assembly_report.txt
+    md5: e8c90f519b1dc3f1832ccbf9ff8c2864
+    sha256: 8561d2ba288acf84a0e485c668622603606ebd84305361d2d8acb9882df5e143
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4442/GCF_055761805.1-RS_2026_04/GCF_055761805.1_ASM5576180v1_protein.faa.gz
+    md5: 0b0eed3311f8398512bd14677f55947d
+    sha256: a46e6df51a340a61cd0657c640f59906cd1a3c2c569cda03e07c3eef68565157
+    retrieved: "2026-12-06"

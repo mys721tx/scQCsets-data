@@ -1,0 +1,21 @@
+organism: Hydra vulgaris
+taxid: 6087
+assembly:
+  accession: NC_011221.1
+  name: NC_011221.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011221.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hydra vulgaris mitochondrion chromosome 2, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011221.1&rettype=gff3&retmode=text
+    file: NC_011221.1.gff3
+    sha256: 6416e0cbab4d8e58af5a9b530fd65eab92bfe8d71ba62f48526f525abc3332e3
+    md5: 5fd48133d4699e3cbccd3efa4245f998
+    retrieved: "2026-12-06"

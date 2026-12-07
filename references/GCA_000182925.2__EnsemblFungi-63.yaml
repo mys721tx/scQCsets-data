@@ -1,0 +1,30 @@
+organism: Neurospora crassa OR74A
+taxid: 367110
+assembly:
+  accession: GCA_000182925.2
+  name: NC12
+  aliases: [GCF_000182925.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: Mt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/neurospora_crassa/Neurospora_crassa.NC12.63.gff3.gz
+    sum: 11278 1405
+    sha256: 744812575ca9f3732a120d8023080a0ef5e3bf3326d49490deb4888e65b4c842
+    md5: 71e74f7e670405c9d491e7746bac867f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/182/925/GCA_000182925.2_NC12/GCA_000182925.2_NC12_assembly_report.txt
+    md5: a7127b97ca776770a2a278324053fe26
+    sha256: 34456b4521b16b0d22e2b68ef8e18f54d810de49f056bd448b1de6933930dd46
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/neurospora_crassa/pep/Neurospora_crassa.NC12.pep.all.fa.gz
+    sum: 35217 3408
+    sha256: 56cee3d271374057ea20f5fd38f89312270671575717bc0bb95bccdf9931df4e
+    md5: c4a61aaf393db3030cb1f7bc1c7a9d6a
+    retrieved: "2026-12-06"

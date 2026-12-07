@@ -1,0 +1,21 @@
+organism: Cyprinus carpio
+taxid: 7962
+assembly:
+  accession: NC_001606.1
+  name: NC_001606.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001606.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cyprinus carpio mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001606.1&rettype=gff3&retmode=text
+    file: NC_001606.1.gff3
+    sha256: 278a2799de95f52b7a42f2680b79a7523a455b2c0ea387c433e36d8a06758991
+    md5: 66639b729a5b0e7ead2e5f7e31a5838e
+    retrieved: "2026-12-06"

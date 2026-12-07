@@ -1,0 +1,21 @@
+organism: Hippopotamus amphibius
+taxid: 9833
+assembly:
+  accession: NC_000889.1
+  name: NC_000889.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000889.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hippopotamus amphibius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000889.1&rettype=gff3&retmode=text
+    file: NC_000889.1.gff3
+    sha256: 5182be956fdb2bcb7599788a26129ec15ad72c694620647a23b6e8eca168aced
+    md5: db673f6e440b0c5bf2797e17bec7a255
+    retrieved: "2026-12-06"

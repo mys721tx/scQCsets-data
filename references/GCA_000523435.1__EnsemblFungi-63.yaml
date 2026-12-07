@@ -1,0 +1,30 @@
+organism: Bipolaris zeicola 26-R-13
+taxid: 930089
+assembly:
+  accession: GCA_000523435.1
+  name: Cochliobolus carbonum v1.0
+  aliases: [GCF_000523435.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/bipolaris_zeicola_26_r_13_gca_000523435/Bipolaris_zeicola_26_r_13_gca_000523435.Cochliobolus_carbonum_v1.0.63.gff3.gz
+    sum: 45697 1261
+    sha256: 210a97a0addd521126a3ddbb0b878803e980d1751e653bd5b03f981b66352e2a
+    md5: 84543abae4373b3958116dd5aa966b0b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/523/435/GCA_000523435.1_Cochliobolus_carbonum_v1.0/GCA_000523435.1_Cochliobolus_carbonum_v1.0_assembly_report.txt
+    md5: 47572cab03d990c8fbc6fcd75369d7dd
+    sha256: c8b179347f3e10ac80b41f03d6c91880c37952b3c11c531019ad03ad62e0717b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/bipolaris_zeicola_26_r_13_gca_000523435/pep/Bipolaris_zeicola_26_r_13_gca_000523435.Cochliobolus_carbonum_v1.0.pep.all.fa.gz
+    sum: 49541 3666
+    sha256: 7969758b9d535f9ed3c8128e4c57cfc475b2be06473b8f51e9b99b29385d0553
+    md5: a561b5a96dd513ae3376ced77d4e8255
+    retrieved: "2026-12-06"

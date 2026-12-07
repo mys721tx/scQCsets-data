@@ -1,0 +1,30 @@
+organism: Vespula pensylvanica
+taxid: 30213
+assembly:
+  accession: GCF_014466175.1
+  name: ASM1446617v1
+  aliases: [GCA_014466175.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30213/100/GCF_014466175.1_ASM1446617v1/GCF_014466175.1_ASM1446617v1_genomic.gff.gz
+    md5: 42a349efbcbc240db24e639233f539c1
+    sha256: 8fb6212b6051e8583fbc067bf0215d4054b4b2a57a03d8849f2b68a4d313a4ef
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30213/100/GCF_014466175.1_ASM1446617v1/GCF_014466175.1_ASM1446617v1_assembly_report.txt
+    md5: 82f703b929cf6ec61c47be081020ca09
+    sha256: b3253f71d443217a34999c2400e85b50356a6c82bdb7ef007639b7658ec74fa4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30213/100/GCF_014466175.1_ASM1446617v1/GCF_014466175.1_ASM1446617v1_protein.faa.gz
+    md5: 2af580f573885d4059f501fe01df45b4
+    sha256: 851bed90408911b8285e8664e25548393f91587e66234398dca33c3db9388884
+    retrieved: "2026-12-06"

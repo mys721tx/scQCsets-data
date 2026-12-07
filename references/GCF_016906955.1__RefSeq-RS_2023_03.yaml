@@ -1,0 +1,30 @@
+organism: Phacochoerus africanus
+taxid: 41426
+assembly:
+  accession: GCF_016906955.1
+  name: ROS_Pafr_v1
+  aliases: [GCA_016906955.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM029269.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41426/GCF_016906955.1-RS_2023_03/GCF_016906955.1_ROS_Pafr_v1_genomic.gff.gz
+    md5: b18a8eff7a79663943efdcc4176d3605
+    sha256: da09b19b31f7614613ec649a47061ef9f5e2b753ab512940758664d0d6b165f6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41426/GCF_016906955.1-RS_2023_03/GCF_016906955.1_ROS_Pafr_v1_assembly_report.txt
+    md5: 0dfa4f17e41780023e6fbb4b030f3ed7
+    sha256: 55aaa8bf708e0d43a5063ebea8a5cec6aadca6cea4c0e6318df73917bf7db39f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41426/GCF_016906955.1-RS_2023_03/GCF_016906955.1_ROS_Pafr_v1_protein.faa.gz
+    md5: 9d0baeb2e3b7bf2e783fd4ae9d3f42cc
+    sha256: 736266ccedc664a8ac947e0afd0f3eae0d214bc82bd3c8247783e275346e3e2c
+    retrieved: "2026-12-06"

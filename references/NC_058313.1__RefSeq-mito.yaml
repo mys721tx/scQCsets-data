@@ -1,0 +1,21 @@
+organism: Apium graveolens
+taxid: 4045
+assembly:
+  accession: NC_058313.1
+  name: NC_058313.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_058313.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Apium graveolens strain L.+W99A mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_058313.1&rettype=gff3&retmode=text
+    file: NC_058313.1.gff3
+    sha256: 67c2bc569a132c0fb9da65c8cc17a78eef316c947e4afff17b6b5d1e010b703b
+    md5: 6a9180ea00c0c55230ec902cb0746e25
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Spinacia oleracea
+taxid: 3562
+assembly:
+  accession: NC_035618.1
+  name: NC_035618.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035618.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Spinacia oleracea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035618.1&rettype=gff3&retmode=text
+    file: NC_035618.1.gff3
+    sha256: 2a40d5ff50730b397a116e688d7210be3bcefebebc2c15c0acd33b860ccc2e51
+    md5: f759c02c244bb8a7f4e4d7b45abaf202
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Meles meles
+taxid: 9662
+assembly:
+  accession: GCF_922984935.2
+  name: mMelMel3.2 paternal haplotype
+  aliases: [GCA_922984935.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OW159452.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9662/GCF_922984935.2-RS_2026_03/GCF_922984935.2_mMelMel3.2_paternal_haplotype_genomic.gff.gz
+    md5: 76a805eae2e6c7e506b26b265c9dbdba
+    sha256: 79898062ffe824c2bf3382d6e1e3968f4c241f7844f6caceafcfd1b2cc1196d9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9662/GCF_922984935.2-RS_2026_03/GCF_922984935.2_mMelMel3.2_paternal_haplotype_assembly_report.txt
+    md5: 197b4ad91463541305dd033edd9dbf77
+    sha256: 5c156b2c6b6385709baadd630283129c43b8f6d4d297f27a6fed47919d1ea15f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9662/GCF_922984935.2-RS_2026_03/GCF_922984935.2_mMelMel3.2_paternal_haplotype_protein.faa.gz
+    md5: 6a6fda3c80f696f5bc08062d42fbda5e
+    sha256: 8141f4dfb88e16e889729656db91bdeb076039d656e5200f52f9ebbb60508337
+    retrieved: "2026-12-06"

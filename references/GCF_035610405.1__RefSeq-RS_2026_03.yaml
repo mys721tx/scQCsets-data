@@ -1,0 +1,31 @@
+organism: Australozyma saopauloensis
+taxid: 291208
+assembly:
+  accession: GCF_035610405.1
+  name: ASM3561040v1
+  aliases: [GCA_035610405.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_035610405.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP138902.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/610/405/GCF_035610405.1_ASM3561040v1/GCF_035610405.1_ASM3561040v1_genomic.gff.gz
+    md5: b0dd46e9a4ee67a98fd41a56305a96d4
+    sha256: dbf00afb2ed3a18ba8a7a0c367ff5410b74cca3c474b0c7232ab566de5204393
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/610/405/GCF_035610405.1_ASM3561040v1/GCF_035610405.1_ASM3561040v1_assembly_report.txt
+    md5: f8e98343fe31508d421ad1a5eebea576
+    sha256: 14c0d62efdcb2ebcca2bddc443502ac742fd6c3193be673c0f346ff2eec82011
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/610/405/GCF_035610405.1_ASM3561040v1/GCF_035610405.1_ASM3561040v1_protein.faa.gz
+    md5: 15d86d8f292c1d9e7c566b032517ea67
+    sha256: 6d7eb2377fc1341c95a23e4b29abdbb1e7acd6bb735b2f9e42c3cdf189ebf801
+    retrieved: "2026-12-07"

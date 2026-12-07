@@ -1,0 +1,21 @@
+organism: Spodoptera litura
+taxid: 69820
+assembly:
+  accession: NC_022676.1
+  name: NC_022676.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022676.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Spodoptera litura mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022676.1&rettype=gff3&retmode=text
+    file: NC_022676.1.gff3
+    sha256: 4e650518c61791dbff906884639d28f5612332ef2216426a06240c600b319dd1
+    md5: 91b169270481bf03ed6b69e32581c5a9
+    retrieved: "2026-12-07"

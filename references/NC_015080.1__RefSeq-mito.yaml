@@ -1,0 +1,21 @@
+organism: Penicillium digitatum
+taxid: 36651
+assembly:
+  accession: NC_015080.1
+  name: NC_015080.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015080.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Penicillium digitatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015080.1&rettype=gff3&retmode=text
+    file: NC_015080.1.gff3
+    sha256: 2672d332db0f1ec4c214ca5dc7e9e9b15eb36c2b2970347ff31bde94ef226108
+    md5: 91bc29f5816a0a614f2d9ba5dbdde121
+    retrieved: "2026-12-06"

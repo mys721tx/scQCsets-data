@@ -1,0 +1,31 @@
+organism: Nematocida minor
+taxid: 1912983
+assembly:
+  accession: GCF_024244105.1
+  name: nmin_JUm1510
+  aliases: [GCA_024244105.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Toronto
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Toronto. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/244/105/GCF_024244105.1_nmin_JUm1510/GCF_024244105.1_nmin_JUm1510_genomic.gff.gz
+    md5: 593f7f7d96cc458579c1b5413d2c116c
+    sha256: 65d2b32994b6e6c38c380ffe3ea696cb54130fe3ca1076d3871d773ed9477fdc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/244/105/GCF_024244105.1_nmin_JUm1510/GCF_024244105.1_nmin_JUm1510_assembly_report.txt
+    md5: 7de8874b494eb71a189ae7be43f35e10
+    sha256: e1db513e3e76e4df2d42fd12e51779999d5ea4019daa7aa59212f1d8e2d62fdd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/244/105/GCF_024244105.1_nmin_JUm1510/GCF_024244105.1_nmin_JUm1510_protein.faa.gz
+    md5: ae3d8d407ded59dbb6bfb43277ea5a47
+    sha256: 920576e37ec230b212184053598328264bb585a6781a90ade49699336b490600
+    retrieved: "2026-12-07"

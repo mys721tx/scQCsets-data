@@ -1,0 +1,21 @@
+organism: Eretmochelys imbricata
+taxid: 27787
+assembly:
+  accession: NC_012398.1
+  name: NC_012398.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012398.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eretmochelys imbricata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012398.1&rettype=gff3&retmode=text
+    file: NC_012398.1.gff3
+    sha256: 8c736b07f45c5952bf0f9fa6a0aa7517aaedde5e7f82655268a8a651473fc61c
+    md5: 4097ec1fb89e27478e8968cbf5a38228
+    retrieved: "2026-12-06"

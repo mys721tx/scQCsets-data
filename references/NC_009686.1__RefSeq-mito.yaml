@@ -1,0 +1,21 @@
+organism: Canis lupus lupus
+taxid: 443256
+assembly:
+  accession: NC_009686.1
+  name: NC_009686.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009686.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Canis lupus lupus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009686.1&rettype=gff3&retmode=text
+    file: NC_009686.1.gff3
+    sha256: c0623a92f8439a6b5c80254a703d0eaf4add168f33cfd2864a2bd96dc8ba30c4
+    md5: 5301c016efa2ea9828830455f70a6a1e
+    retrieved: "2026-12-06"

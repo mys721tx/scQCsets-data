@@ -1,0 +1,30 @@
+organism: Crinia signifera
+taxid: 326986
+assembly:
+  accession: GCF_055691185.1
+  name: ASM5569118v1
+  aliases: [GCA_055691185.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326986/GCF_055691185.1-RS_2026_05/GCF_055691185.1_ASM5569118v1_genomic.gff.gz
+    md5: bdb4f387b568d6ad8106e7c70bf38b90
+    sha256: b6337f23c9ec8dcbb26894372ea39ae0adbd30ae07652a82404c0b53906c6071
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326986/GCF_055691185.1-RS_2026_05/GCF_055691185.1_ASM5569118v1_assembly_report.txt
+    md5: 989fc915bf4ea891c08afacb6231a70e
+    sha256: 0a5b47f797f6d3c94f9158dd8ccbd22b103a62176a01d7432f0e78b5b6257260
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326986/GCF_055691185.1-RS_2026_05/GCF_055691185.1_ASM5569118v1_protein.faa.gz
+    md5: 8a38c27bc6c38bd4e61f89da920cacdb
+    sha256: 1ba34ba0dd65f86f7d7d69d37098460eb9094139a80c9c01a95fc9f8c8117fe7
+    retrieved: "2026-12-07"

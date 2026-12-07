@@ -1,0 +1,32 @@
+organism: Amyelois transitella
+taxid: 680683
+assembly:
+  accession: GCA_032362555.1
+  name: ilAmyTran1.1
+  aliases: [GCF_032362555.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/amyelois_transitella_gca032362555v1rs/Amyelois_transitella_gca032362555v1rs.ilAmyTran1.1.63.gff3.gz
+    sum: 17239 5154
+    sha256: 100864f7ccd855ae2f1c053d0a7770c005a7fba3768e021e06a0e4433a937c6e
+    md5: 97a3e819c7953c9ab223f13f4bfc0e26
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/032/362/555/GCA_032362555.1_ilAmyTran1.1/GCA_032362555.1_ilAmyTran1.1_assembly_report.txt
+    md5: dabb7b2c85984cae77194883baad9734
+    sha256: aa0c45f6604edff8d69a091f34e1c26e8272490e66f353b2592a5a95a20a409e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/amyelois_transitella_gca032362555v1rs/pep/Amyelois_transitella_gca032362555v1rs.ilAmyTran1.1.pep.all.fa.gz
+    sum: 62268 5819
+    sha256: 04e594f7fc5c2087d583009888da0ac4315c5415f870e8bc90ca41c736f839be
+    md5: d41a2b42719dd43799aebb65ada5ccbd
+    retrieved: "2026-12-07"

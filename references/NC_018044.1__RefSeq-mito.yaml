@@ -1,0 +1,21 @@
+organism: Saccharomyces paradoxus
+taxid: 27291
+assembly:
+  accession: NC_018044.1
+  name: NC_018044.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018044.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccharomyces paradoxus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018044.1&rettype=gff3&retmode=text
+    file: NC_018044.1.gff3
+    sha256: efbd77015559aef02fcf1cbed78074f24cb75704b646354bfdb2caf288adffaa
+    md5: 1a75f3499bd36412479d148ed70321cd
+    retrieved: "2026-12-06"

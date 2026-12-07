@@ -1,0 +1,30 @@
+organism: Magallana gigas
+taxid: 29159
+assembly:
+  accession: GCF_963853765.1
+  name: xbMagGiga1.1
+  aliases: [GCA_963853765.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY970755.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29159/GCF_963853765.1-RS_2024_06/GCF_963853765.1_xbMagGiga1.1_genomic.gff.gz
+    md5: f358436291fd77299046268947f8d6bb
+    sha256: a4c21634e7fcb1284c29a6446a4befd7fa31ea945bf2cd732710c94acf05ff72
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29159/GCF_963853765.1-RS_2024_06/GCF_963853765.1_xbMagGiga1.1_assembly_report.txt
+    md5: 39ba1c5002c65180b741064a4cf12300
+    sha256: 010cb95d5322d2319cfc528cd49c56ce76df116559ac5c3cd5f0b37438565757
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29159/GCF_963853765.1-RS_2024_06/GCF_963853765.1_xbMagGiga1.1_protein.faa.gz
+    md5: 7a66587e2de760d1b6143da9f4a2d713
+    sha256: fae754270a71fd23ecfe36e6fd2b49dfe555fb55f6135dae95fa9167cea7ce2f
+    retrieved: "2026-12-06"

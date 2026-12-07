@@ -1,0 +1,28 @@
+organism: Amblyomma americanum
+taxid: 6943
+assembly:
+  accession: GCF_052857255.1
+  name: ASM5285725v1
+  aliases: [GCA_052857255.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: NC_027609.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6943/GCF_052857255.1-RS_2025_11/GCF_052857255.1_ASM5285725v1_genomic.gff.gz
+    md5: 5ae90c98b50fdbaec61b702ea8533e87
+    sha256: 1ff9959d20f2659250e8399d71e9c3ecd7800c030d105ca54b4ff5a637638aa6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6943/GCF_052857255.1-RS_2025_11/GCF_052857255.1_ASM5285725v1_assembly_report.txt
+    md5: 529c23a28420a8eb8b98d9a5986bb752
+    sha256: aaf938a752dce80e3bb1abfbdd65954227be1ca928009ae92441c216069897a3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6943/GCF_052857255.1-RS_2025_11/GCF_052857255.1_ASM5285725v1_protein.faa.gz
+    md5: 381231d0db064033346122ad27950ef5
+    sha256: 24a39913838172c036f6122ccb61535c4b608d0cd0701d85ac41b6b03dde5a2a
+    retrieved: "2026-12-06"

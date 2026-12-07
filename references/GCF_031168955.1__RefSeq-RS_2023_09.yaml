@@ -1,0 +1,28 @@
+organism: Gadus macrocephalus
+taxid: 80720
+assembly:
+  accession: GCF_031168955.1
+  name: ASM3116895v1
+  aliases: [GCA_031168955.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: NC_036931.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80720/GCF_031168955.1-RS_2023_09/GCF_031168955.1_ASM3116895v1_genomic.gff.gz
+    md5: 8723874c69d5adadcf71a8a588a13ca3
+    sha256: 6fd6a89e4c3d67cf43df9e532e5a6c23c93c37eca94c3c8742bddbd46270ed83
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80720/GCF_031168955.1-RS_2023_09/GCF_031168955.1_ASM3116895v1_assembly_report.txt
+    md5: b9df9586f25eb9ed500a578cad672ad2
+    sha256: 48ce53ae3d02758499a60132703e187218d784d1dd5edc8c0b0a19e27e3dda95
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80720/GCF_031168955.1-RS_2023_09/GCF_031168955.1_ASM3116895v1_protein.faa.gz
+    md5: 41a221c190fe5ba83ee77c343d98950d
+    sha256: 3fbb427fcf5c786debad123e02a2b0a9730c3d31ecd7229499d6f401d6d4a6e5
+    retrieved: "2026-12-07"

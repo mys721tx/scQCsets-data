@@ -1,0 +1,30 @@
+organism: Latimeria chalumnae
+taxid: 7897
+assembly:
+  accession: GCF_037176945.1
+  name: fLatCha1.pri
+  aliases: [GCA_037176945.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM074276.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7897/GCF_037176945.1-RS_2024_04/GCF_037176945.1_fLatCha1.pri_genomic.gff.gz
+    md5: 636d113b68f503b37dd303143daf78c7
+    sha256: c918ee43406202aa63b8d6c319c307451173c2d4d306e4e445325b8a3e8bd947
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7897/GCF_037176945.1-RS_2024_04/GCF_037176945.1_fLatCha1.pri_assembly_report.txt
+    md5: 3891182edb57a395f82c3825933a8444
+    sha256: 3b85696fd848708f39ea6b0cb0fdb2a6fcdb8d10612a13abfd8069101402d50c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7897/GCF_037176945.1-RS_2024_04/GCF_037176945.1_fLatCha1.pri_protein.faa.gz
+    md5: cf9b94604937ca387f5aa9e58603ad2d
+    sha256: cf540b1a4eba6764f27189fd8ff258c6cd1963a9f597cfd258e3f1bed171109b
+    retrieved: "2026-12-06"

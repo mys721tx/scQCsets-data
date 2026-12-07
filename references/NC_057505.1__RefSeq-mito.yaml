@@ -1,0 +1,21 @@
+organism: Drosophila busckii
+taxid: 30019
+assembly:
+  accession: NC_057505.1
+  name: NC_057505.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_057505.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila busckii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_057505.1&rettype=gff3&retmode=text
+    file: NC_057505.1.gff3
+    sha256: 620b1d89780a3c79acdfb2541127c68b7f6049e8c24bf3eccb784e430d87703a
+    md5: 59ebef9c92ee8b57583754b1ebca5632
+    retrieved: "2026-12-06"

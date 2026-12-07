@@ -1,0 +1,21 @@
+organism: Bombyx mandarina
+taxid: 7092
+assembly:
+  accession: NC_003395.1
+  name: NC_003395.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003395.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bombyx mandarina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003395.1&rettype=gff3&retmode=text
+    file: NC_003395.1.gff3
+    sha256: 0dd34cc2b3332a0db58baabd22f37bceb3a372663a65f803160ddc054b1ec30f
+    md5: 77b7591cecb09aff1c20229ca2f2fd5f
+    retrieved: "2026-12-06"

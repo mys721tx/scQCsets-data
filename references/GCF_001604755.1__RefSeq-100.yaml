@@ -1,0 +1,30 @@
+organism: Lepidothrix coronata
+taxid: 321398
+assembly:
+  accession: GCF_001604755.1
+  name: Lepidothrix_coronata-1.0
+  aliases: [GCA_001604755.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/321398/100/GCF_001604755.1_Lepidothrix_coronata-1.0/GCF_001604755.1_Lepidothrix_coronata-1.0_genomic.gff.gz
+    md5: 348e8fc8073b946bf6fbd0a922d829ef
+    sha256: 2d46fc4a806c88409dd63dd7069cfb6371b823eaa042a626070893270e19d908
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/321398/100/GCF_001604755.1_Lepidothrix_coronata-1.0/GCF_001604755.1_Lepidothrix_coronata-1.0_assembly_report.txt
+    md5: aa5a41bb36e7831236cdfa2965569e7b
+    sha256: 0a3a727ae261075f289347db4500be646f6f1ca95e0f88f6380c919c4562c005
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/321398/100/GCF_001604755.1_Lepidothrix_coronata-1.0/GCF_001604755.1_Lepidothrix_coronata-1.0_protein.faa.gz
+    md5: 432a1373996d813a61e9be11eb1351fa
+    sha256: c9feadc7ed9ac2bcdac46568ea22aaf3d53b07773ffda523b6e484c77d57ec97
+    retrieved: "2026-12-07"

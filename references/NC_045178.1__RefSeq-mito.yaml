@@ -1,0 +1,21 @@
+organism: Bombus terrestris lusitanicus
+taxid: 1255231
+assembly:
+  accession: NC_045178.1
+  name: NC_045178.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_045178.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bombus terrestris lusitanicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045178.1&rettype=gff3&retmode=text
+    file: NC_045178.1.gff3
+    sha256: f8e885a7ae02f92b7428e797c17651b42be247403925000c1fec5a9273492119
+    md5: b12abe5a18ee7494995f7fd401beed78
+    retrieved: "2026-12-06"

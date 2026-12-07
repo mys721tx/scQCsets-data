@@ -1,0 +1,21 @@
+organism: Pongo abelii
+taxid: 9601
+assembly:
+  accession: NC_002083.1
+  name: NC_002083.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002083.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pongo abelii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002083.1&rettype=gff3&retmode=text
+    file: NC_002083.1.gff3
+    sha256: fbc9eab9b696d52bbadea35e2ceb0b4fc99cfd52c122b24fb7a729ec70f965e2
+    md5: c31c6c56cb4a08be1ed2e5f6c0726fbb
+    retrieved: "2026-12-06"

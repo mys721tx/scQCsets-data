@@ -1,0 +1,21 @@
+organism: Pneumocystis carinii
+taxid: 4754
+assembly:
+  accession: NC_013660.2
+  name: NC_013660.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013660.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pneumocystis carinii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013660.2&rettype=gff3&retmode=text
+    file: NC_013660.2.gff3
+    sha256: 7e05ea254a5775dcb9cc48c2513fbaf18aced450ff92b64361d79b3519e664fe
+    md5: 61d0ce83432f4c4dc16ccccdd0d65288
+    retrieved: "2026-12-06"

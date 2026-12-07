@@ -1,0 +1,21 @@
+organism: Pyrus communis
+taxid: 23211
+assembly:
+  accession: NC_065229.1
+  name: NC_065229.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065229.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pyrus communis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065229.1&rettype=gff3&retmode=text
+    file: NC_065229.1.gff3
+    sha256: 318e688508605acd4e6bde873a3a05cd3db9ca9e567f78ed5ab34d61cb357a40
+    md5: 6d184156e7e3499b68aa8e069e8ccbf0
+    retrieved: "2026-12-06"

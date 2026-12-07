@@ -1,0 +1,28 @@
+organism: Pelodiscus sinensis
+taxid: 13735
+assembly:
+  accession: GCF_052426305.1
+  name: ASM5242630v1
+  aliases: [GCA_052426305.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_068236.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13735/GCF_052426305.1-RS_2026_10/GCF_052426305.1_ASM5242630v1_genomic.gff.gz
+    md5: 3bd86acf79275354fd7bf9b5abab27c1
+    sha256: f8261c01ffe2274725ccfb97c412109a2dc7cfd793fa2c9fa43a37f520d23869
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13735/GCF_052426305.1-RS_2026_10/GCF_052426305.1_ASM5242630v1_assembly_report.txt
+    md5: b94ca5e4c18f7fb6f4bd5ce2bcc4c4bf
+    sha256: 4581721a050db841d0aff3fcd716e89fbfa88a0b0023c4d681d7a9d497f6fece
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13735/GCF_052426305.1-RS_2026_10/GCF_052426305.1_ASM5242630v1_protein.faa.gz
+    md5: 84d1cb978b39683bd10e9de1328db61b
+    sha256: a04c0b996c667d6badb409a86e15c467854f2dde091693aeb7cb7c34f5c2994c
+    retrieved: "2026-12-06"

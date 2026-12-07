@@ -1,0 +1,30 @@
+organism: Capronia coronata CBS 617.96
+taxid: 1182541
+assembly:
+  accession: GCA_000585585.1
+  name: Capr_coro_CBS_617_96_V1
+  aliases: [GCF_000585585.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/capronia_coronata_cbs_617_96_gca_000585585/Capronia_coronata_cbs_617_96_gca_000585585.Capr_coro_CBS_617_96_V1.63.gff3.gz
+    sum: 33825 842
+    sha256: 15a237a418a6b2f81574aaf8ba8f314e3c253813855bac0d327f8830766ff6b1
+    md5: bf0bcdc43583d3bfbb71ad1ae74418d8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/585/585/GCA_000585585.1_Capr_coro_CBS_617_96_V1/GCA_000585585.1_Capr_coro_CBS_617_96_V1_assembly_report.txt
+    md5: fc70948ecf7ffca1263273366dff73ed
+    sha256: 65900529d35597f65164c217bb0eef976170380c83961ff35b0304c6a87c135c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/capronia_coronata_cbs_617_96_gca_000585585/pep/Capronia_coronata_cbs_617_96_gca_000585585.Capr_coro_CBS_617_96_V1.pep.all.fa.gz
+    sum: 27891 3115
+    sha256: 0e38398747d12b9362cd339b2e2cf2536cf97450f24e73f46e915515d9a80d52
+    md5: abe211648bfe800ec79522c04674fdd9
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Colletotrichum tamarilloi
+taxid: 1209934
+assembly:
+  accession: NC_029706.1
+  name: NC_029706.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029706.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Colletotrichum tamarilloi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029706.1&rettype=gff3&retmode=text
+    file: NC_029706.1.gff3
+    sha256: 0eec8614a67653f87c20c08e5182939cf00bbe7658682d5a73a857a74e24c29c
+    md5: a625d81a6c520451e148e15f7d980231
+    retrieved: "2026-12-07"

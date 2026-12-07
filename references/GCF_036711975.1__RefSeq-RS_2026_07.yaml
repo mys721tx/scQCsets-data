@@ -1,0 +1,30 @@
+organism: Onthophagus taurus
+taxid: 166361
+assembly:
+  accession: GCF_036711975.1
+  name: IU_Otau_3.0
+  aliases: [GCA_036711975.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166361/GCF_036711975.1-RS_2026_07/GCF_036711975.1_IU_Otau_3.0_genomic.gff.gz
+    md5: b0d686e60e0c1b7797020c3c1f180fb8
+    sha256: 3880f8331840c10211c7dec6fa23c8f3d3c98a92eb14a075cd3f20609e5655da
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166361/GCF_036711975.1-RS_2026_07/GCF_036711975.1_IU_Otau_3.0_assembly_report.txt
+    md5: f1cee9b1ce524a11042a0a63233ea8f2
+    sha256: ad6a69771ef1ed4df2ad3aef1ab4c392ff8ce99b2f9edafb5673d7b9bae8faf6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166361/GCF_036711975.1-RS_2026_07/GCF_036711975.1_IU_Otau_3.0_protein.faa.gz
+    md5: 6ac4d0223ddbf0d91734783de2a9a790
+    sha256: 98ff9a715d534f9e806c49645ca0166f3a4f8653aa2d94802b99ccc5da97f817
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Drosophila sechellia
+taxid: 7238
+assembly:
+  accession: NC_005780.1
+  name: NC_005780.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005780.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila sechellia mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005780.1&rettype=gff3&retmode=text
+    file: NC_005780.1.gff3
+    sha256: 29b15743d6e01a1d2daeb12d00abac8b0cf573185011e51502a9d144800e07d4
+    md5: e50501cee677b6da07cf566c508cc953
+    retrieved: "2026-12-06"

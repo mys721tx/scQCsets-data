@@ -1,0 +1,30 @@
+organism: Dipodomys ordii
+taxid: 10020
+assembly:
+  accession: GCA_000151885.2
+  name: Dord_2.0
+  aliases: [GCF_000151885.1, Dord_2.0]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/dipodomys_ordii/Dipodomys_ordii.Dord_2.0.116.gff3.gz
+    sum: 11462 15007
+    sha256: e305482aaccbf7859ec20d24fc5e44adc7a84d60822c7a6d19805b6d17429dd1
+    md5: 331abb6eb3ef633c7267e226b4120c74
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/151/885/GCA_000151885.2_Dord_2.0/GCA_000151885.2_Dord_2.0_assembly_report.txt
+    md5: c5c6e309c83d16a518896fefaccfa797
+    sha256: 9ba9ff12b1ead636bdf39889b02ef1aff61cfbfcdcd59850363db45df6295070
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/dipodomys_ordii/pep/Dipodomys_ordii.Dord_2.0.pep.all.fa.gz
+    sum: 26542 6951
+    sha256: fb8f8c4447f26b44737ccb08cce7cff759eb424f44d8c029ffec68332018a061
+    md5: da2416ee833a3601ff961da49f5eb1e9
+    retrieved: "2026-12-06"

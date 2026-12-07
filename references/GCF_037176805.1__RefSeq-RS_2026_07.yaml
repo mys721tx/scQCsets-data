@@ -1,0 +1,31 @@
+organism: Vigna unguiculata
+taxid: 3917
+assembly:
+  accession: GCF_037176805.1
+  name: ASM3717680v1
+  aliases: [GCA_037176805.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+plastid: NC_018051.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3917/GCF_037176805.1-RS_2026_07/GCF_037176805.1_ASM3717680v1_genomic.gff.gz
+    md5: f96d4fa444761083ba9ecf1b394c494f
+    sha256: d72ff33c12d8b05469cbf8eaeb56ed20b818cd4ba98168782a946120602e293c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3917/GCF_037176805.1-RS_2026_07/GCF_037176805.1_ASM3717680v1_assembly_report.txt
+    md5: 59ee32fb6368fa1bd25278b4c7014719
+    sha256: ba8790301e03b3ae6f74bd658b7f348ef95236f1812b01f9a71e36e2df925968
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3917/GCF_037176805.1-RS_2026_07/GCF_037176805.1_ASM3717680v1_protein.faa.gz
+    md5: b8a36e8c7e4d43c4616c8bbfa10ccf75
+    sha256: e4f7ece2f472ab8b89672dc6d5563bd242e2cf9dc61bb0feaf6bfd36500dd906
+    retrieved: "2026-12-06"

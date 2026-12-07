@@ -1,0 +1,29 @@
+organism: Phaseolus vulgaris
+taxid: 3885
+assembly:
+  accession: GCF_051622355.1
+  name: ASM5162235v1
+  aliases: [GCA_051622355.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_045135.1
+plastid: NC_009259.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3885/GCF_051622355.1-RS_2026_11/GCF_051622355.1_ASM5162235v1_genomic.gff.gz
+    md5: a8afb089f9dea8e30c248ec8dd7e3860
+    sha256: 60f05ab57a6b9ec9362bf45f0acc08c903211fd6725bde2dcc8afb5d8224171e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3885/GCF_051622355.1-RS_2026_11/GCF_051622355.1_ASM5162235v1_assembly_report.txt
+    md5: c2548118ca97c09581d5c51f4e931079
+    sha256: cb86d46c24a5bdfdf6dc986edba6987a7088ba9e2ce48b4319528a9e173f5e27
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3885/GCF_051622355.1-RS_2026_11/GCF_051622355.1_ASM5162235v1_protein.faa.gz
+    md5: 07c108e937a4144064877723876802b9
+    sha256: 062e218e3196356a370f4f42d10ff3b9f548d249e6d6b158ae96ef6a7f83ef40
+    retrieved: "2026-12-06"

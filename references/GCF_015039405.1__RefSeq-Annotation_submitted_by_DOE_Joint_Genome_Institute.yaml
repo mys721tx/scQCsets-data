@@ -1,0 +1,31 @@
+organism: Cantharellus anzutake
+taxid: 1750568
+assembly:
+  accession: GCF_015039405.1
+  name: Cananz1
+  aliases: [GCA_015039405.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/039/405/GCF_015039405.1_Cananz1/GCF_015039405.1_Cananz1_genomic.gff.gz
+    md5: d07f3f000e5e3e64941d6a2e64bf52b8
+    sha256: c2251ede42dbce95670fc6e603b9671e4f6b65a7aa3ce4b577dc36bc76cfe287
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/039/405/GCF_015039405.1_Cananz1/GCF_015039405.1_Cananz1_assembly_report.txt
+    md5: 256ab713b9b91a59118d11747892196f
+    sha256: 403f1070a440b461b29e09d999c0ac74dffa9fd826b48d7e75410550d842972f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/039/405/GCF_015039405.1_Cananz1/GCF_015039405.1_Cananz1_protein.faa.gz
+    md5: bbaef3ad0cd507a83369788b61394618
+    sha256: ba5e2b903c7fbd9462446ba5dd3fcc7630e7a4963b44360c40c4f562ab407590
+    retrieved: "2026-12-07"

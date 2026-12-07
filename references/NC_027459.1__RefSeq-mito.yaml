@@ -1,0 +1,21 @@
+organism: Torulaspora globosa
+taxid: 48254
+assembly:
+  accession: NC_027459.1
+  name: NC_027459.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027459.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Torulaspora globosa strain CBS 2947 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027459.1&rettype=gff3&retmode=text
+    file: NC_027459.1.gff3
+    sha256: 8fd83bb8efaeeec13ab56e6050b91f8d6ae49d9f3b92c83f744599301c137bf0
+    md5: 1fff55373e37a132bdca891fa82e9021
+    retrieved: "2026-12-06"

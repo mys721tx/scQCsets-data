@@ -1,0 +1,21 @@
+organism: Alosa pseudoharengus
+taxid: 34774
+assembly:
+  accession: NC_009576.1
+  name: NC_009576.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009576.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Alosa pseudoharengus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009576.1&rettype=gff3&retmode=text
+    file: NC_009576.1.gff3
+    sha256: 47d86585e01f1335ef1ca946a9f9e69ed59fa381f7b49a4d1bb21f8876627379
+    md5: 4952346a8bed6f551d4e487a5fc32bb9
+    retrieved: "2026-12-06"

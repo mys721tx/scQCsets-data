@@ -1,0 +1,30 @@
+organism: Pseudomyrmex gracilis
+taxid: 219809
+assembly:
+  accession: GCF_002006095.1
+  name: ASM200609v1
+  aliases: [GCA_002006095.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219809/100/GCF_002006095.1_ASM200609v1/GCF_002006095.1_ASM200609v1_genomic.gff.gz
+    md5: 3a53e6b7335f0bca2d0c84b8c1a99219
+    sha256: 3c7114564bda675cc08b62c2ae32db5ee45327f5f0acc8189318daaddfc293b7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219809/100/GCF_002006095.1_ASM200609v1/GCF_002006095.1_ASM200609v1_assembly_report.txt
+    md5: ab0c35a3d6b13f19aed783fc3b9ddbd6
+    sha256: 50ab73369665b2340075fbe730cf3ebc43a9d1626a860a7a26ae3ec19b5f16b2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219809/100/GCF_002006095.1_ASM200609v1/GCF_002006095.1_ASM200609v1_protein.faa.gz
+    md5: 3a0414b92ef026c9bd42e8de3de9247a
+    sha256: f93a0f238f4bfd6ea3a027ad3b3b096b1a34abf0fd27030c4129d3c7b8b1c9a7
+    retrieved: "2026-12-07"

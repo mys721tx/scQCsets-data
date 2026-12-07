@@ -1,0 +1,21 @@
+organism: Anopheles coustani
+taxid: 139045
+assembly:
+  accession: NC_064611.1
+  name: NC_064611.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064611.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles coustani mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064611.1&rettype=gff3&retmode=text
+    file: NC_064611.1.gff3
+    sha256: c040a157b681f327285c81b0f7da354dcfc26c0dac0d8f13d071c8df99a978fc
+    md5: 1b09c0d7387e1964074624acebbdbcd6
+    retrieved: "2026-12-07"

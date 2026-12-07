@@ -1,0 +1,31 @@
+organism: Knufia obscura
+taxid: 1635080
+assembly:
+  accession: GCF_036327395.1
+  name: ASM3632739v1
+  aliases: [GCA_036327395.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Brasilia
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Brasilia. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/327/395/GCF_036327395.1_ASM3632739v1/GCF_036327395.1_ASM3632739v1_genomic.gff.gz
+    md5: ed4fbefd81d3c32ee061eee138e2ef56
+    sha256: 2d444922ba3d67ad7d2f4e022c59dd5b77d0589d1be4ce79186aa853f6dc6260
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/327/395/GCF_036327395.1_ASM3632739v1/GCF_036327395.1_ASM3632739v1_assembly_report.txt
+    md5: 3108092aa53b3654652e34ed6d894839
+    sha256: b8c04cdf2e3d59b7aca854ee956359086462f7e42624516dad2f145429bbd703
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/327/395/GCF_036327395.1_ASM3632739v1/GCF_036327395.1_ASM3632739v1_protein.faa.gz
+    md5: cec977c8daa06152df8ae4b61b5bfa86
+    sha256: 3c23db3b7fdefdeb81d9dbc0a35de19f24f2b8e723216f432dc2a27c2fc76fdb
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Talaromyces amestolkiae
+taxid: 1196081
+assembly:
+  accession: GCA_001896365.1
+  name: ASM189636v1
+  aliases: [GCF_001896365.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/talaromyces_amestolkiae_gca_001896365/Talaromyces_amestolkiae_gca_001896365.ASM189636v1.63.gff3.gz
+    sum: 53093 1141
+    sha256: 5759c48d05d154a38e2ad1bd68ba83dc975f8c90ecd669673126d88bb5eb4f50
+    md5: 7199ed0228eaf4ca2288b04e967ea510
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/896/365/GCA_001896365.1_ASM189636v1/GCA_001896365.1_ASM189636v1_assembly_report.txt
+    md5: 7e0007b74b97a5cbf80ac819057e9e0b
+    sha256: 5097066a5a1787054ee66a8ac3437a06f929c561527015d64fa98ed869a828da
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/talaromyces_amestolkiae_gca_001896365/pep/Talaromyces_amestolkiae_gca_001896365.ASM189636v1.pep.all.fa.gz
+    sum: 54169 3691
+    sha256: 94fd0129f23d2e438d7c2ba3d078e9aa5025a17932c9d2b8fef0a9661f681750
+    md5: 245c7948b1d03dd791fd3d6961aee5eb
+    retrieved: "2026-12-07"

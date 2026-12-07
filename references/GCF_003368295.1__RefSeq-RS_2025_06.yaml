@@ -1,0 +1,30 @@
+organism: Carassius auratus
+taxid: 7957
+assembly:
+  accession: GCF_003368295.1
+  name: ASM336829v1
+  aliases: [GCA_003368295.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM010491.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7957/GCF_003368295.1-RS_2025_06/GCF_003368295.1_ASM336829v1_genomic.gff.gz
+    md5: f6cb0a6ced96506dcb0d57c945380402
+    sha256: 76b5541294db2a7a9c80a114f998c8869f00e78c7383d8464371297da6e516ee
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7957/GCF_003368295.1-RS_2025_06/GCF_003368295.1_ASM336829v1_assembly_report.txt
+    md5: 6ad4ac2b0196839822e3d65758fa848d
+    sha256: d92b296bcf5ef4df4ef2110b2cafeb9efcd1eee212b3eed0ca94c7f0600970bd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7957/GCF_003368295.1-RS_2025_06/GCF_003368295.1_ASM336829v1_protein.faa.gz
+    md5: 6dc76a113cd74d144d56b8afc61ab717
+    sha256: 44f7b818a3b2c2133e5c587c48d233359f5581ced71513a5b89a8d7b08758399
+    retrieved: "2026-12-06"

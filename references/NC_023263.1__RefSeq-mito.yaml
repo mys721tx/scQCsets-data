@@ -1,0 +1,21 @@
+organism: Meriones unguiculatus
+taxid: 10047
+assembly:
+  accession: NC_023263.1
+  name: NC_023263.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023263.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Meriones unguiculatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023263.1&rettype=gff3&retmode=text
+    file: NC_023263.1.gff3
+    sha256: b2df860707db70ad22cc14766ee7b3bf6c3794111bbb233b6f3ed18b2ae9d849
+    md5: 554f59ca3cc176de652eef235930f967
+    retrieved: "2026-12-06"

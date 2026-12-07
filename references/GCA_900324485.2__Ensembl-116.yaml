@@ -1,0 +1,32 @@
+organism: Mastacembelus armatus
+taxid: 205130
+assembly:
+  accession: GCA_900324485.2
+  name: fMasArm1.2
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_900324485.2. The RefSeq assembly pairs with GCA_900324485.3. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/mastacembelus_armatus/Mastacembelus_armatus.fMasArm1.2.116.gff3.gz
+    sum: 58772 18770
+    sha256: 8a0a5b16378c8a91ee49b0d1a2159f4e934bc2c641974af5a348fdde2cf89eb2
+    md5: 5cda89b1f145c52bbe32c4e8802fd9ee
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/324/485/GCA_900324485.2_fMasArm1.2/GCA_900324485.2_fMasArm1.2_assembly_report.txt
+    md5: 28b9b5c5488d8f683777da9bc97d2d77
+    sha256: 807e07e704579af723dded69e47d74176ccfb6229a87377e46d1aebfc85fdd80
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/mastacembelus_armatus/pep/Mastacembelus_armatus.fMasArm1.2.pep.all.fa.gz
+    sum: 26327 12181
+    sha256: 1a762238c7a5dc37852faecfc1d17f9a4b4fabd0d53cc1b611b6d26c96c2a61a
+    md5: 37e119807b9dedda3cb4d035e39c1370
+    retrieved: "2026-12-07"

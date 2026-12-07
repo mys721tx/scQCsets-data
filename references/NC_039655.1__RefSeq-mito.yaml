@@ -1,0 +1,21 @@
+organism: Puccinia striiformis f. sp. tritici
+taxid: 168172
+assembly:
+  accession: NC_039655.1
+  name: NC_039655.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039655.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Puccinia striiformis f. sp. tritici isolate CYR32 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039655.1&rettype=gff3&retmode=text
+    file: NC_039655.1.gff3
+    sha256: b7d143f2acfc6f18507501359a0be2ad5c63c0602a866ccef095ef86d3fc56ab
+    md5: fd087f18858946eb7ba071f49f010084
+    retrieved: "2026-12-06"

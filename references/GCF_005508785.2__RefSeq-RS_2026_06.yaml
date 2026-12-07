@@ -1,0 +1,28 @@
+organism: Acyrthosiphon pisum
+taxid: 7029
+assembly:
+  accession: GCF_005508785.2
+  name: pea_aphid_22Mar2018_4r6ur_v2
+  aliases: [GCA_005508785.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_011594.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7029/GCF_005508785.2-RS_2026_06/GCF_005508785.2_pea_aphid_22Mar2018_4r6ur_v2_genomic.gff.gz
+    md5: 86bd85148c8191d2c3029694f5a9e0f4
+    sha256: 13b348b43fce60a619a0ec65818142e20ad7667510e20be0a54173432e05d8b2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7029/GCF_005508785.2-RS_2026_06/GCF_005508785.2_pea_aphid_22Mar2018_4r6ur_v2_assembly_report.txt
+    md5: b93f4af1b91d0ad9a43250ea7e9819f3
+    sha256: 08195824161a5d0ad043c1b4bd44615f7e4fe726000037cd8aaa3283af9e5e64
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7029/GCF_005508785.2-RS_2026_06/GCF_005508785.2_pea_aphid_22Mar2018_4r6ur_v2_protein.faa.gz
+    md5: 6492e7736898c94101712732a8f88b44
+    sha256: ac74993533ccdeb520e8eb2e96c7334c4eb195d984419c0371e00a0a72ab2753
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Festucalex cinctus
+taxid: 1073243
+assembly:
+  accession: GCF_051991245.1
+  name: RoL_Fcin_1.0
+  aliases: [GCA_051991245.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1073243/GCF_051991245.1-RS_2025_11/GCF_051991245.1_RoL_Fcin_1.0_genomic.gff.gz
+    md5: bcd3f9272e311761ae63dadbac6ac182
+    sha256: 5afc0802907dc75b9e2a3ff7b7841168777adcc838294011faa2d8cf0dfb79a1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1073243/GCF_051991245.1-RS_2025_11/GCF_051991245.1_RoL_Fcin_1.0_assembly_report.txt
+    md5: 206134d3ee4e0b80df916a5a5fc1238a
+    sha256: 304a9cde9ff3328ebb0fa3f97f5693f41107a357270749f1c99ff8e4c47746b1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1073243/GCF_051991245.1-RS_2025_11/GCF_051991245.1_RoL_Fcin_1.0_protein.faa.gz
+    md5: 2b007624605cbfd5213b3ea3fdb9134e
+    sha256: ddc2489341b73bd78eb598a4b87cf4bb45d4b1025c6ac9150b070e016a4bd0f9
+    retrieved: "2026-12-07"

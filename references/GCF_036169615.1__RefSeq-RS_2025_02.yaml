@@ -1,0 +1,30 @@
+organism: Heliangelus exortis
+taxid: 472823
+assembly:
+  accession: GCF_036169615.1
+  name: bHelExo1.hap1
+  aliases: [GCA_036169615.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/472823/GCF_036169615.1-RS_2025_02/GCF_036169615.1_bHelExo1.hap1_genomic.gff.gz
+    md5: 0ec6f8f27725da77521533f0baae9457
+    sha256: d5ecb4597f9c2b7982c24f6ec68bece81143daf894928e76f3d2efbb8f7c9812
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/472823/GCF_036169615.1-RS_2025_02/GCF_036169615.1_bHelExo1.hap1_assembly_report.txt
+    md5: 1910454f794e17b82c091f686fa519b2
+    sha256: 48280575ebd440830b3bd0d11b44a9787a905628c4305f6590e3929a036d6bae
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/472823/GCF_036169615.1-RS_2025_02/GCF_036169615.1_bHelExo1.hap1_protein.faa.gz
+    md5: b118ea8575ce16f6a07a16f2dc6e5073
+    sha256: 374fc101b534879d81a2c0114b361c7175f1bbe9b97a0f4d04d6c99846a031bf
+    retrieved: "2026-12-07"

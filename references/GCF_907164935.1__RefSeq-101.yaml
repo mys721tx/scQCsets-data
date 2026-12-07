@@ -1,0 +1,30 @@
+organism: Osmia bicornis bicornis
+taxid: 1437191
+assembly:
+  accession: GCF_907164935.1
+  name: iOsmBic2.1
+  aliases: [GCA_907164935.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1437191/101/GCF_907164935.1_iOsmBic2.1/GCF_907164935.1_iOsmBic2.1_genomic.gff.gz
+    md5: fcf91f5db164ef0b6ea367ce2990e808
+    sha256: 98f8d0e4d4ae081f18bf4a3389dfa829b2846ab5f8562160e9cb8adea93d6e1e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1437191/101/GCF_907164935.1_iOsmBic2.1/GCF_907164935.1_iOsmBic2.1_assembly_report.txt
+    md5: d00e90d5abd287507daba20477decae0
+    sha256: c320f4815a511b5d0190d5e8c9c1fcff48834b8e40e17f068dce47bbcf73d425
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1437191/101/GCF_907164935.1_iOsmBic2.1/GCF_907164935.1_iOsmBic2.1_protein.faa.gz
+    md5: d7336ee3f3ea339221090e9c520b6a5d
+    sha256: 3b52cf9ef6d9250b73926a12f4ec0e9b07dbf30d5323fafba773fa3005b597b1
+    retrieved: "2026-12-07"

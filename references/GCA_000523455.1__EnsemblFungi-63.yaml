@@ -1,0 +1,30 @@
+organism: Bipolaris oryzae ATCC 44560
+taxid: 930090
+assembly:
+  accession: GCA_000523455.1
+  name: Cochliobolus miyabeanus v1.0
+  aliases: [GCF_000523455.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/bipolaris_oryzae_atcc_44560_gca_000523455/Bipolaris_oryzae_atcc_44560_gca_000523455.Cochliobolus_miyabeanus_v1.0.63.gff3.gz
+    sum: 53865 1183
+    sha256: 3713789df6f1d4399a81979ca90103d3f18c390a55be8a6cb3a49638050ab1a1
+    md5: 0dbb56b4d9d95c76d43796038be502b1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/523/455/GCA_000523455.1_Cochliobolus_miyabeanus_v1.0/GCA_000523455.1_Cochliobolus_miyabeanus_v1.0_assembly_report.txt
+    md5: f4b2463bc9a2f8bc01c88498a498d305
+    sha256: f7db3d3b3cf36e5258dda09c21225ee343456f44d6259ee5dab507a08ecc6bda
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/bipolaris_oryzae_atcc_44560_gca_000523455/pep/Bipolaris_oryzae_atcc_44560_gca_000523455.Cochliobolus_miyabeanus_v1.0.pep.all.fa.gz
+    sum: 7779 3552
+    sha256: 06b4077ba8a104725eb297813ad8c7c780c8114c431b8c11c8f4d422c5f99ac0
+    md5: 4e18d078c876b41c12fcf2aacbc3fcec
+    retrieved: "2026-12-07"

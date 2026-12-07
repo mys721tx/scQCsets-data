@@ -1,0 +1,21 @@
+organism: Camelus dromedarius
+taxid: 9838
+assembly:
+  accession: NC_009849.1
+  name: NC_009849.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009849.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Camelus dromedarius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009849.1&rettype=gff3&retmode=text
+    file: NC_009849.1.gff3
+    sha256: dd52636effb54203b240f6ab4a95792476898d95c63e390f9fc524303df9cba3
+    md5: 1d8716bf79bc26d22620f37a397a1515
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Daktulosphaira vitifoliae
+taxid: 58002
+assembly:
+  accession: GCF_025091365.1
+  name: ASM2509136v1
+  aliases: [GCA_025091365.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/58002/100/GCF_025091365.1_ASM2509136v1/GCF_025091365.1_ASM2509136v1_genomic.gff.gz
+    md5: ef98f09ebf9b6a0b1dcdb2caadff1945
+    sha256: 1812f078702bb5c69bbeb542b18d01d5e3096c52ba44d22b37b1139416747ad9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/58002/100/GCF_025091365.1_ASM2509136v1/GCF_025091365.1_ASM2509136v1_assembly_report.txt
+    md5: 41403f839d2b9c7c476b979acccc4d88
+    sha256: 9d6303739fcc725701752a5a8c1b1da55f8fb1797cd8a747b97aecb42c92ff11
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/58002/100/GCF_025091365.1_ASM2509136v1/GCF_025091365.1_ASM2509136v1_protein.faa.gz
+    md5: 52c269f6efb1cd0e1d363a81b51408f0
+    sha256: e159b9f704ecf89a56a30bd72da3cb7027c5b188ee7816e19a4cbaca35cf5ce1
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Taxus baccata
+taxid: 25629
+assembly:
+  accession: GCF_982231675.1
+  name: B236-h1
+  aliases: [GCA_982231675.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+plastid: NC_035066.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/25629/GCF_982231675.1-RS_2026_11/GCF_982231675.1_B236-h1_genomic.gff.gz
+    md5: 715511621db99df1655fe7bef437727e
+    sha256: a5b5563da443bc487cc54ba8c2a725caa5e507495c574ea2a7b3feb955dd9838
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/25629/GCF_982231675.1-RS_2026_11/GCF_982231675.1_B236-h1_assembly_report.txt
+    md5: e948e712b20786bfd0609345ebc0e9f1
+    sha256: a7d4fad494dc0e5960c0f991112a171fce32d725e9f674e7f9c196d06ea88bc4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/25629/GCF_982231675.1-RS_2026_11/GCF_982231675.1_B236-h1_protein.faa.gz
+    md5: ac642a82a651b5048313bf6819947950
+    sha256: 37290e8fb1b3ae500146dab6c4022126ed81e6d64396f7efb7d032fffd82df05
+    retrieved: "2026-12-06"

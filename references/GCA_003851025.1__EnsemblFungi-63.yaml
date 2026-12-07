@@ -1,0 +1,30 @@
+organism: Sparassis crispa
+taxid: 139825
+assembly:
+  accession: GCA_003851025.1
+  name: SCP_1.1
+  aliases: [GCF_003851025.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota2_collection/sparassis_crispa_gca_003851025/Sparassis_crispa_gca_003851025.SCP_1.1.63.gff3.gz
+    sum: 17137 2226
+    sha256: 877de4c9496ee4f787d46e025dfaf182f3b963da1e9fba81abccc147e3b56ac5
+    md5: 97995d603a50eda26e7bfbaa7e5ae86e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/851/025/GCA_003851025.1_SCP_1.1/GCA_003851025.1_SCP_1.1_assembly_report.txt
+    md5: 040bdf384c94b0a8240bcedde78a3e3c
+    sha256: d829d191e42c606e5ae0c7ee1bf9ff473d1fd4d85f4485d39a8599acd92bbad2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota2_collection/sparassis_crispa_gca_003851025/pep/Sparassis_crispa_gca_003851025.SCP_1.1.pep.all.fa.gz
+    sum: 41749 3933
+    sha256: 3b4a61294e18720907aa024a31588be76cc64f7503b18cb8d74b4724bba4f6c3
+    md5: ef4ffedeb043dcfcb2f778ebae3fa755
+    retrieved: "2026-12-07"

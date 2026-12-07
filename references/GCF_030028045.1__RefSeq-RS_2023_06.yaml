@@ -1,0 +1,28 @@
+organism: Hippopotamus amphibius kiboko
+taxid: 575201
+assembly:
+  accession: GCF_030028045.1
+  name: mHipAmp2.hap2
+  aliases: [GCA_030028045.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: NC_000889.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/575201/GCF_030028045.1-RS_2023_06/GCF_030028045.1_mHipAmp2.hap2_genomic.gff.gz
+    md5: 906bc3de2455d4ced709a4b1deb61558
+    sha256: b8e5a7dee32d2a8523af3a71e7c8abd2357c2a694354731101f4a57454ba1a70
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/575201/GCF_030028045.1-RS_2023_06/GCF_030028045.1_mHipAmp2.hap2_assembly_report.txt
+    md5: 8ca15e449fa007154a996aac78864464
+    sha256: 147aa06d44be18dffb65fefb8f4be7e460b63a119ab2c70dbc5e649d9e309c62
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/575201/GCF_030028045.1-RS_2023_06/GCF_030028045.1_mHipAmp2.hap2_protein.faa.gz
+    md5: 5546987f7d530ac78605237952ec79d7
+    sha256: 7cc31e9f771e296f665721e67cdc342b40ae75603dbd17da18ffbf1bc089b08d
+    retrieved: "2026-12-06"

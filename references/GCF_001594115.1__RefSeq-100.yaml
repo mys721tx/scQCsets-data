@@ -1,0 +1,30 @@
+organism: Trachymyrmex septentrionalis
+taxid: 34720
+assembly:
+  accession: GCF_001594115.1
+  name: Tsep1.0
+  aliases: [GCA_001594115.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34720/100/GCF_001594115.1_Tsep1.0/GCF_001594115.1_Tsep1.0_genomic.gff.gz
+    md5: e7f7e03675f5a8f98120beefecbc9a77
+    sha256: 543d422049435e9c96ad8abbcc428038224c225260909db156d9795516b93a1f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34720/100/GCF_001594115.1_Tsep1.0/GCF_001594115.1_Tsep1.0_assembly_report.txt
+    md5: 3b8cc71f17ccedb4e924f5f64bd3e7ce
+    sha256: c12c225d7c263d6437a61b7c428bb57d6b3dcf359995650ed40f6ced87853557
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34720/100/GCF_001594115.1_Tsep1.0/GCF_001594115.1_Tsep1.0_protein.faa.gz
+    md5: e964e30d277ca2ab6941df62bcf04d55
+    sha256: 58ace6815654cbb57bf358555d78fd3531ca57915efa914f462ce168e11bd940
+    retrieved: "2026-12-06"

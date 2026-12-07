@@ -1,0 +1,31 @@
+organism: Squalius cephalus
+taxid: 8284
+assembly:
+  accession: GCF_949319135.1
+  name: fSquCep2.1
+  aliases: [GCA_949319135.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_949319135.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX439272.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/319/135/GCF_949319135.1_fSquCep2.1/GCF_949319135.1_fSquCep2.1_genomic.gff.gz
+    md5: c7f3f680d0cc0224ae313472273fde1e
+    sha256: 9bfda532b8973a6cd95dc4ef72dc7d1235019771804cb01a7b018ee66bd9f2d4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/319/135/GCF_949319135.1_fSquCep2.1/GCF_949319135.1_fSquCep2.1_assembly_report.txt
+    md5: 06f43cd0d0ea96ef8751554136c12bb5
+    sha256: 8f6cead6d64d072edac852f37296281c3d112a62cf20100643e0b0e98577f716
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/319/135/GCF_949319135.1_fSquCep2.1/GCF_949319135.1_fSquCep2.1_protein.faa.gz
+    md5: 642b9fd68e2fc63000a8b5cde72890f3
+    sha256: 8879d821b7fc6e8fe554adb0b735d97b464b5a66a46aa96a96fa251e5d29e929
+    retrieved: "2026-12-06"

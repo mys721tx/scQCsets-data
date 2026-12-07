@@ -1,0 +1,30 @@
+organism: Plasmodium cynomolgi strain B
+taxid: 1120755
+assembly:
+  accession: GCA_000321355.1
+  name: PcynB_1.0
+  aliases: [GCF_000321355.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_cynomolgi_strain_b_gca_000321355/Plasmodium_cynomolgi_strain_b_gca_000321355.PcynB_1.0.63.gff3.gz
+    sum: 25512 666
+    sha256: e393de73e870b2e94999f4cb91aface5e723a9b6d03fafe4fcd1c93615430aaf
+    md5: f2f3e67627a29e4c1f2bbd45e1a30634
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/321/355/GCA_000321355.1_PcynB_1.0/GCA_000321355.1_PcynB_1.0_assembly_report.txt
+    md5: b13bd99c1c738ef6a86949fedc54195d
+    sha256: 4ad196b92ee76aa34811ebbcac3175275c8f8b81e3b6846cd85ec20e10bbe54e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_cynomolgi_strain_b_gca_000321355/pep/Plasmodium_cynomolgi_strain_b_gca_000321355.PcynB_1.0.pep.all.fa.gz
+    sum: 27400 2142
+    sha256: 0345bbb82351f98983aa0f6632f07dcab89127520b5fd63cfdd90c7ddab7bfb6
+    md5: 7b31e826a6d5f30e7848f04894f3fdc3
+    retrieved: "2026-12-06"

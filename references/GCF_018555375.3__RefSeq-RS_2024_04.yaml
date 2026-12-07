@@ -1,0 +1,30 @@
+organism: Anguilla rostrata
+taxid: 7938
+assembly:
+  accession: GCF_018555375.3
+  name: ASM1855537v3
+  aliases: [GCA_018555375.3]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM031800.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7938/GCF_018555375.3-RS_2024_04/GCF_018555375.3_ASM1855537v3_genomic.gff.gz
+    md5: 3accfbb7d72f464823779a5b30c95c17
+    sha256: e56f49f796480dc90f4cc7d700642f5722904fba43e47cb25dde425b671f2b33
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7938/GCF_018555375.3-RS_2024_04/GCF_018555375.3_ASM1855537v3_assembly_report.txt
+    md5: 535a55dfd092a179910e64c1c4e62c8e
+    sha256: f1cb8c2da493a08659bb7e0e273b3170873253cb54bcc7cc5a13db6482e77e86
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7938/GCF_018555375.3-RS_2024_04/GCF_018555375.3_ASM1855537v3_protein.faa.gz
+    md5: d7a61518f24b00fb559e7c64430846f1
+    sha256: 720e7c896070dc5cf98f3915c4920fdbaac3c0a9d24847b2fa02edad276dfbc9
+    retrieved: "2026-12-06"

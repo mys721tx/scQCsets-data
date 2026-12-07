@@ -1,0 +1,21 @@
+organism: Rhodotorula toruloides
+taxid: 5286
+assembly:
+  accession: NC_052704.1
+  name: NC_052704.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_052704.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhodotorula toruloides strain NP11 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_052704.1&rettype=gff3&retmode=text
+    file: NC_052704.1.gff3
+    sha256: fc16e90abcb46b996eb55092d3adbfa803891573750334289fad2c1dad0c0159
+    md5: 8c99ca516692dd68c69139ed2da44438
+    retrieved: "2026-12-06"

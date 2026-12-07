@@ -1,0 +1,21 @@
+organism: Laccaria bicolor
+taxid: 29883
+assembly:
+  accession: NC_042773.1
+  name: NC_042773.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042773.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Laccaria bicolor mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042773.1&rettype=gff3&retmode=text
+    file: NC_042773.1.gff3
+    sha256: a092cc7104fc97dde442ae9f935cfd2dc4c0fe7659696f730a1c26248bbf6bd3
+    md5: a180cb585598abf92b4f128264b91aab
+    retrieved: "2026-12-06"

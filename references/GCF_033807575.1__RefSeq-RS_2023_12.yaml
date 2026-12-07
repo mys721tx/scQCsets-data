@@ -1,0 +1,30 @@
+organism: Cydia pomonella
+taxid: 82600
+assembly:
+  accession: GCF_033807575.1
+  name: ilCydPomo1
+  aliases: [GCA_033807575.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAPFFR010000217.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82600/GCF_033807575.1-RS_2023_12/GCF_033807575.1_ilCydPomo1_genomic.gff.gz
+    md5: 27a3b1a993371471e00c33c4a1bc37e6
+    sha256: 7a098e48df882fce7bf7657043d6a9ec13c2199e74225e01d98e8d827a2bb79e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82600/GCF_033807575.1-RS_2023_12/GCF_033807575.1_ilCydPomo1_assembly_report.txt
+    md5: 66c72465e774d1f0b1c12e8d92126284
+    sha256: 130e75e6d99ecc7018b89d6a9ba3da7978b3fc3664bd583d4580231c95f52bfe
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82600/GCF_033807575.1-RS_2023_12/GCF_033807575.1_ilCydPomo1_protein.faa.gz
+    md5: a0760a00e78faf5e60d6864b319899cb
+    sha256: 8b5f7199822917415ca7f8d0f97af3bcd598ab480fb8d588681ef8b75aa3977b
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Trypanosoma conorhini
+taxid: 83891
+assembly:
+  accession: GCA_003719485.1
+  name: ASM371948v1
+  aliases: [GCF_003719485.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_euglenozoa1_collection/trypanosoma_conorhini_gca_003719485/Trypanosoma_conorhini_gca_003719485.ASM371948v1.63.gff3.gz
+    sum: 52314 816
+    sha256: a331b5334f5815a1b5e43b29a2c8dcd83b4f0343fc47b8591efe4d7c7a0dc63e
+    md5: bada7370e2b8e956e0e182a74b689059
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/719/485/GCA_003719485.1_ASM371948v1/GCA_003719485.1_ASM371948v1_assembly_report.txt
+    md5: 3a14a380da28f0e99a6a98b337b1dd4e
+    sha256: 72769dabf0f28ba69e960359c8c2f5bd60a42b1c5faef54e08293cfd1aa12e63
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_euglenozoa1_collection/trypanosoma_conorhini_gca_003719485/pep/Trypanosoma_conorhini_gca_003719485.ASM371948v1.pep.all.fa.gz
+    sum: 54316 3150
+    sha256: 30ced51d73f14acb463da715e1cbd5bc99491fd048ed01885579d75c247045e0
+    md5: 3a0cb27740c61706718af4ca39fcba05
+    retrieved: "2026-12-07"

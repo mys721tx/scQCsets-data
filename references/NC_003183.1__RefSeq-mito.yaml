@@ -1,0 +1,21 @@
+organism: Cololabis saira
+taxid: 129043
+assembly:
+  accession: NC_003183.1
+  name: NC_003183.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003183.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cololabis saira mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003183.1&rettype=gff3&retmode=text
+    file: NC_003183.1.gff3
+    sha256: 4d96c69c312caf03699e60bf293c1cc12d1cb347d7ef340d0a534ce8c11f7f1d
+    md5: dcd7c1ec220d5926c178163367ec7905
+    retrieved: "2026-12-07"

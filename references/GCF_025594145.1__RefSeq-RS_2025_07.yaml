@@ -1,0 +1,31 @@
+organism: Primulina tabacum
+taxid: 48773
+assembly:
+  accession: GCF_025594145.1
+  name: ASM2559414v2
+  aliases: [GCA_025594145.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+plastid: NC_069828.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48773/GCF_025594145.1-RS_2025_07/GCF_025594145.1_ASM2559414v2_genomic.gff.gz
+    md5: 3bb3616ac1051a3e73daf818957087f6
+    sha256: 661c0876b8bdaf3c44e7a27f0393c13e4e6d3d6b418a75fd3729f1ae807eb030
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48773/GCF_025594145.1-RS_2025_07/GCF_025594145.1_ASM2559414v2_assembly_report.txt
+    md5: b76f9889f7600be12618fb96a0cabd59
+    sha256: 1624ddb10dd7642e016a4c8a20baf4e73f50f4abebdb1bf8632d87767788b8ab
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48773/GCF_025594145.1-RS_2025_07/GCF_025594145.1_ASM2559414v2_protein.faa.gz
+    md5: 2bdaf25cc6b6b7cfc0da3cc0658c4d4f
+    sha256: fce470f83af76b554db5d1520f9b7cf33e6a4edd19b3bab32c69aaa86b0e05f1
+    retrieved: "2026-12-06"

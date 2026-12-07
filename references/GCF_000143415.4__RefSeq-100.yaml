@@ -1,0 +1,30 @@
+organism: Selaginella moellendorffii
+taxid: 88036
+assembly:
+  accession: GCF_000143415.4
+  name: v1.0
+  aliases: [GCA_000143415.2, GCA_000143415.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome GL377739.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/88036/100/GCF_000143415.4_v1.0/GCF_000143415.4_v1.0_genomic.gff.gz
+    md5: c49a1cc693b1db8af169135cf2f09202
+    sha256: 62301e735e115c78ad3012ee7cb4ceec8d41051cb4beab9295ef4a4a2848548f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/88036/100/GCF_000143415.4_v1.0/GCF_000143415.4_v1.0_assembly_report.txt
+    md5: 942eba3f68cefdfdbb21ff4b66bb9e26
+    sha256: d64e8fb6d790bd8343c619c8df30594ac92277e5fac265912b2399d93f1dae80
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/88036/100/GCF_000143415.4_v1.0/GCF_000143415.4_v1.0_protein.faa.gz
+    md5: 917b635095e77d0524814cd48433a84a
+    sha256: 17dfe54bf460ed942f9b452c39bc55412920933eb3ba498d9089a1b0c677a168
+    retrieved: "2026-12-07"

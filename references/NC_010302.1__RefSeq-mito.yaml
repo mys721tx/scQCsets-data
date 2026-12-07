@@ -1,0 +1,21 @@
+organism: Trichechus manatus
+taxid: 9778
+assembly:
+  accession: NC_010302.1
+  name: NC_010302.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010302.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trichechus manatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010302.1&rettype=gff3&retmode=text
+    file: NC_010302.1.gff3
+    sha256: 8808aeade864ea0b7b2717df2220481cfc1efe9835593e015356d20221d4d842
+    md5: 36cd9f8e200b18d168f992dced450fcb
+    retrieved: "2026-12-06"

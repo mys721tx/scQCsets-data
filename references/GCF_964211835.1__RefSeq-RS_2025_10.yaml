@@ -1,0 +1,31 @@
+organism: Anser anser
+taxid: 8843
+assembly:
+  accession: GCF_964211835.1
+  name: bAnsAns1.hap1.1
+  aliases: [GCA_964211835.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964211835.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ124297.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/211/835/GCF_964211835.1_bAnsAns1.hap1.1/GCF_964211835.1_bAnsAns1.hap1.1_genomic.gff.gz
+    md5: 38d611f7715e472f00cc8a2076ba3701
+    sha256: da111db7a1e23bafed614c35852f0e27892d4fbd34cdcd253e15107b1202381b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/211/835/GCF_964211835.1_bAnsAns1.hap1.1/GCF_964211835.1_bAnsAns1.hap1.1_assembly_report.txt
+    md5: 40a14f9587b45ef916e7f45a934c775c
+    sha256: f1614e1219f632d3d1c332a57a495fef5bd11c6bacb829cc4ed14c82d9b1b953
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/211/835/GCF_964211835.1_bAnsAns1.hap1.1/GCF_964211835.1_bAnsAns1.hap1.1_protein.faa.gz
+    md5: 0fe29cf89b04730c68a61bec35c119b2
+    sha256: be4e19c4081bbbb775da1e242cfe0b3d2aad8b16db7e82dfc5e65835fb138183
+    retrieved: "2026-12-06"

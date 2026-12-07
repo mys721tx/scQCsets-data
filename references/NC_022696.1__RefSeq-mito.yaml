@@ -1,0 +1,21 @@
+organism: Aquarana catesbeiana
+taxid: 8400
+assembly:
+  accession: NC_022696.1
+  name: NC_022696.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022696.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rana catesbeiana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022696.1&rettype=gff3&retmode=text
+    file: NC_022696.1.gff3
+    sha256: 5d616dbd49c22117cc1d95ceadc8f8ca8b4f68c3cb14680ad3d4fef35c1b610f
+    md5: 0708d4e283b4e1fca7ef539970328353
+    retrieved: "2026-12-06"

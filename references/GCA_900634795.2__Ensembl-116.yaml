@@ -1,0 +1,33 @@
+organism: Betta splendens
+taxid: 158456
+assembly:
+  accession: GCA_900634795.2
+  name: fBetSpl5.2
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_900634795.2. The RefSeq assembly pairs with GCA_900634795.4. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/betta_splendens/Betta_splendens.fBetSpl5.2.116.gff3.gz
+    sum: 17298 18795
+    sha256: 350be060f0b09c7a82c99d587f83c9e62c8c0bb265acbbf535271075e01eb7a9
+    md5: ca58e665767daa9f2e58a1f95763e11a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/634/795/GCA_900634795.2_fBetSpl5.2/GCA_900634795.2_fBetSpl5.2_assembly_report.txt
+    md5: d1d48abcdef667f48ec079da463cd55a
+    sha256: 3a6913a0f5a739fa9450bea385605503564e9f79d3acfe2a4cb5dacb9fff5d37
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/betta_splendens/pep/Betta_splendens.fBetSpl5.2.pep.all.fa.gz
+    sum: 32531 11976
+    sha256: 6bd55b370c7b8b0210bfa7c7afdddf16929f2f127d65cbf98708b76b6ea62fed
+    md5: e0e0e725209956dc67c6de67f70d8895
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Cheilinus undulatus
+taxid: 241271
+assembly:
+  accession: GCF_018320785.1
+  name: ASM1832078v1
+  aliases: [GCA_018320785.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_013842.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/241271/100/GCF_018320785.1_ASM1832078v1/GCF_018320785.1_ASM1832078v1_genomic.gff.gz
+    md5: 814cdc3b109d5c836ff59385c8f17df0
+    sha256: e8adc69431209800fa791d40086f84b6f1eb2e3ca6d5d498348a8fce9b431a4c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/241271/100/GCF_018320785.1_ASM1832078v1/GCF_018320785.1_ASM1832078v1_assembly_report.txt
+    md5: a252925f0119a661b21783b1c08cd21a
+    sha256: 14ff69aaa7b8d22eae8c34409aeb23e97c696f13426e2827f4b71de0753be9c2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/241271/100/GCF_018320785.1_ASM1832078v1/GCF_018320785.1_ASM1832078v1_protein.faa.gz
+    md5: b0f7fbc48c6cb5b474c85feb25f5fcc6
+    sha256: 8bef2bf8e066aa8297ad4a1b4ce88adb855752b3d2109ee5c58f3211e156749f
+    retrieved: "2026-12-07"

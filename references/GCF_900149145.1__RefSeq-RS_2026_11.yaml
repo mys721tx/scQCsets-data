@@ -1,0 +1,30 @@
+organism: Malassezia sympodialis ATCC 42132
+taxid: 1230383
+assembly:
+  accession: GCF_900149145.1
+  name: Msy_ATCC_42132_Feb2016
+  aliases: [GCA_900149145.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NW_028329716.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_900149145.1-RS_2026_11. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/149/145/GCF_900149145.1_Msy_ATCC_42132_Feb2016/GCF_900149145.1_Msy_ATCC_42132_Feb2016_genomic.gff.gz
+    md5: 1bd5e6bdd7fc59debc1097a88706a06e
+    sha256: 72190bbbe2f5bf32946b576020cdf9ebbe22767cce7308676a1f6837bb00f83c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/149/145/GCF_900149145.1_Msy_ATCC_42132_Feb2016/GCF_900149145.1_Msy_ATCC_42132_Feb2016_assembly_report.txt
+    md5: 1e4e1037fc72fa1fd9152cc62e7270a7
+    sha256: 5cb54f68a370b06c52fd74a3da883f9efd77d6f0a668e2f479ab60ea389e2fc6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/149/145/GCF_900149145.1_Msy_ATCC_42132_Feb2016/GCF_900149145.1_Msy_ATCC_42132_Feb2016_protein.faa.gz
+    md5: 40c9cc983767fb91e202672b3a06b979
+    sha256: 33d6911b2e45d9ba5ed55611fe863280c734a1c6e5bd0bfd5354d0f7631f00f8
+    retrieved: "2026-12-07"

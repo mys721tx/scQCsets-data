@@ -1,0 +1,21 @@
+organism: Fusarium musae
+taxid: 1042133
+assembly:
+  accession: NC_065326.1
+  name: NC_065326.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065326.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fusarium musae strain IHEM_19981 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065326.1&rettype=gff3&retmode=text
+    file: NC_065326.1.gff3
+    sha256: 618ad136953f0029895d4272f95f205e6ed1d61ddc4ef873bb5ce5ba05db3dbb
+    md5: 5379d76c879c22fb0a9af208f0288aa0
+    retrieved: "2026-12-07"

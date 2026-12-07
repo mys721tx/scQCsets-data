@@ -1,0 +1,30 @@
+organism: Rhizopus microsporus ATCC 52813
+taxid: 1340429
+assembly:
+  accession: GCA_002708625.1
+  name: Rhimi1_1
+  aliases: [GCF_002708625.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_mucoromycota1_collection/rhizopus_microsporus_atcc_52813_gca_002708625/Rhizopus_microsporus_atcc_52813_gca_002708625.Rhimi1_1.63.gff3.gz
+    sum: 16652 1625
+    sha256: b97ef50eac14b64945089b1750cfe8d2252ee2c865b1450a4db602f1931dc38b
+    md5: e8ffa027328e45ee1619728bb6a9ae72
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/708/625/GCA_002708625.1_Rhimi1_1/GCA_002708625.1_Rhimi1_1_assembly_report.txt
+    md5: 218d9e34c24bb0ae58c2e64a6c6b9959
+    sha256: 4301e943b8a7c5c8a527121f999a39d87563cd6801fd4cd8f37fbe2b4774a6ae
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_mucoromycota1_collection/rhizopus_microsporus_atcc_52813_gca_002708625/pep/Rhizopus_microsporus_atcc_52813_gca_002708625.Rhimi1_1.pep.all.fa.gz
+    sum: 7556 2865
+    sha256: c65797ede8eb08e356c20032e0c23d2632f13162a334301cd55a7e344c7fcdd2
+    md5: e4f89ecfa526cdbef04ec685defd32c5
+    retrieved: "2026-12-07"

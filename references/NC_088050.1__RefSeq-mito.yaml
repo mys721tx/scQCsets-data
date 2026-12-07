@@ -1,0 +1,21 @@
+organism: Vanessa tameamea
+taxid: 334116
+assembly:
+  accession: NC_088050.1
+  name: NC_088050.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_088050.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vanessa tameamea isolate Waianae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_088050.1&rettype=gff3&retmode=text
+    file: NC_088050.1.gff3
+    sha256: b43325af401e64e9a28fd1e72e0e4c08924edb183cba8315164e74e45590c651
+    md5: 3da3ca675654fb89b7664b3f0425a7ba
+    retrieved: "2026-12-07"

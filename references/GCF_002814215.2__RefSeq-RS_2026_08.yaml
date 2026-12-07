@@ -1,0 +1,28 @@
+organism: Seriola lalandi dorsalis
+taxid: 1841481
+assembly:
+  accession: GCF_002814215.2
+  name: Sedor1
+  aliases: [GCA_002814215.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_016869.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1841481/GCF_002814215.2-RS_2026_08/GCF_002814215.2_Sedor1_genomic.gff.gz
+    md5: 23e0e9894fd26e41d12feacd602afbf1
+    sha256: 59177005aa4cfb0e7881093ab36cf4adce59274a3517ae8137a3617ec44702e4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1841481/GCF_002814215.2-RS_2026_08/GCF_002814215.2_Sedor1_assembly_report.txt
+    md5: 399ad10e78186c7d84754a5b3227d496
+    sha256: 27293835026ba124b82d7505d2fcf2073cb3832504a7b13414ecd7eec9c49248
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1841481/GCF_002814215.2-RS_2026_08/GCF_002814215.2_Sedor1_protein.faa.gz
+    md5: 2c26250d4a760db6067b31bffb2948a7
+    sha256: 704793100b991d82bdad0bcbb603b88d43ff36b7c0a422419d756ecf2f2331ee
+    retrieved: "2026-12-07"

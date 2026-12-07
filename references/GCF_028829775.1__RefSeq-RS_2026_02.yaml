@@ -1,0 +1,30 @@
+organism: Penicillium samsonianum
+taxid: 1882272
+assembly:
+  accession: GCF_028829775.1
+  name: ASM2882977v1
+  aliases: [GCA_028829775.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643270.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028829775.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/775/GCF_028829775.1_ASM2882977v1/GCF_028829775.1_ASM2882977v1_genomic.gff.gz
+    md5: a18efc7dc33e93bdc97c664a8af5f6cf
+    sha256: 7c3280fb0cc64c9e226619218a2709e913c1639282790c6f1fd1df3d257cf7ba
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/775/GCF_028829775.1_ASM2882977v1/GCF_028829775.1_ASM2882977v1_assembly_report.txt
+    md5: 0fc5cf89d03435c839000d6ee4f549ad
+    sha256: 71e2fb18c15bb2cb7a97f468a4a011f30c6e3f862fdbcd8a7109b8d93540356f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/775/GCF_028829775.1_ASM2882977v1/GCF_028829775.1_ASM2882977v1_protein.faa.gz
+    md5: 9619aac8b2ef1e7535b1be3b8f062f72
+    sha256: 058059b645345e484818bb543dee971aefbedbc3c5c5cbe8e4dfe251e7475075
+    retrieved: "2026-12-07"

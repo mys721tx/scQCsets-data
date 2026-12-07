@@ -1,0 +1,30 @@
+organism: Magallana gigas
+taxid: 29159
+assembly:
+  accession: GCA_963853765.1
+  name: xbMagGiga1.1
+  aliases: [GCF_963853765.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/magallana_gigas_gca963853765v1rs/Magallana_gigas_gca963853765v1rs.xbMagGiga1.1.63.gff3.gz
+    sum: 32417 14842
+    sha256: d0298ee95ae8daa1661f214c29fd96974efabdd5f3a58b47b9537c60b08040f3
+    md5: a9134a55838504615aa6f25b6dabd5f6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/853/765/GCA_963853765.1_xbMagGiga1.1/GCA_963853765.1_xbMagGiga1.1_assembly_report.txt
+    md5: 39ba1c5002c65180b741064a4cf12300
+    sha256: 010cb95d5322d2319cfc528cd49c56ce76df116559ac5c3cd5f0b37438565757
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/magallana_gigas_gca963853765v1rs/pep/Magallana_gigas_gca963853765v1rs.xbMagGiga1.1.pep.all.fa.gz
+    sum: 31085 12114
+    sha256: 0dcfaf88cba6597030b39413282b91e72749bb06b0456f85e7cde3d2bbaef6fe
+    md5: c9c4a6d50a7b035527636174361af22d
+    retrieved: "2026-12-06"

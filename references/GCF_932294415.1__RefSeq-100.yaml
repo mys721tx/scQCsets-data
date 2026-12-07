@@ -1,0 +1,30 @@
+organism: Quercus robur
+taxid: 38942
+assembly:
+  accession: GCF_932294415.1
+  name: dhQueRobu3.1
+  aliases: [GCA_932294415.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OW028777.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38942/100/GCF_932294415.1_dhQueRobu3.1/GCF_932294415.1_dhQueRobu3.1_genomic.gff.gz
+    md5: d53319579f11c83b36ac0916be734a9a
+    sha256: fcde28c6f59fb2a116f4c148effa81b128084145e79f7060b73a8d532233caa4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38942/100/GCF_932294415.1_dhQueRobu3.1/GCF_932294415.1_dhQueRobu3.1_assembly_report.txt
+    md5: ddea044e4bd6e6141d0ca836f6027949
+    sha256: 17fb26e19fa00c90ac2603925345fc60862d12a10dfcd029e5818dca7b84b336
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38942/100/GCF_932294415.1_dhQueRobu3.1/GCF_932294415.1_dhQueRobu3.1_protein.faa.gz
+    md5: 4870620f04168b9db09e7e7f84c89f90
+    sha256: 36d98ad73458845962ffb4efc737b8fbe08c86b552dcc525a585d99b67d43687
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Cordyceps militaris
+taxid: 73501
+assembly:
+  accession: NC_022834.1
+  name: NC_022834.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022834.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cordyceps militaris strain EFCC-C2 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022834.1&rettype=gff3&retmode=text
+    file: NC_022834.1.gff3
+    sha256: b0b160d6ad3b691ce8f5035856a5d1fcf4a47eb542ef018413f62006ea8bdf9a
+    md5: 5a1f589a4b2d9ada241390628c8f4340
+    retrieved: "2026-12-07"

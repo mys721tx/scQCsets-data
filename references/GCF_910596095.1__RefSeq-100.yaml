@@ -1,0 +1,30 @@
+organism: Thunnus maccoyii
+taxid: 8240
+assembly:
+  accession: GCF_910596095.1
+  name: fThuMac1.1
+  aliases: [GCA_910596095.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OU343215.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8240/100/GCF_910596095.1_fThuMac1.1/GCF_910596095.1_fThuMac1.1_genomic.gff.gz
+    md5: cf6f25fa9f6d66d348e222634a28e5f5
+    sha256: a9f6f2855ec90741aa7a81628eed179c9cd9c2f74869ef84402008faf9e5f24e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8240/100/GCF_910596095.1_fThuMac1.1/GCF_910596095.1_fThuMac1.1_assembly_report.txt
+    md5: dc23c9083c9043eeb6ae6296f33365bc
+    sha256: d2056f0d56bd72ef38aef254ddc35b8ff0fd0cabba9b2bf9eace8d61db38008c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8240/100/GCF_910596095.1_fThuMac1.1/GCF_910596095.1_fThuMac1.1_protein.faa.gz
+    md5: adf0dcb22daa4aef32e38e7c39a8cee7
+    sha256: e2d58e21f58f9f20744a688688da0fcd810018fc032229fc0a3cef515afaac7f
+    retrieved: "2026-12-06"

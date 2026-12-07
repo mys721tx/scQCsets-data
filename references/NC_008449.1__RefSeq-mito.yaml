@@ -1,0 +1,21 @@
+organism: Plectropomus leopardus
+taxid: 160734
+assembly:
+  accession: NC_008449.1
+  name: NC_008449.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008449.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plectropomus leopardus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008449.1&rettype=gff3&retmode=text
+    file: NC_008449.1.gff3
+    sha256: 78b0b4758469d8d35892037dd117fdaff0ce54a73e2f733170a61c971e2e0ea6
+    md5: b12518f015ac47628733d9ecf169cdb9
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Arabidopsis thaliana
+taxid: 3702
+assembly:
+  accession: NC_037304.1
+  name: NC_037304.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037304.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Arabidopsis thaliana ecotype Col-0 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037304.1&rettype=gff3&retmode=text
+    file: NC_037304.1.gff3
+    sha256: 89c8a259b6f6acbcbc2a91c7b3d82cf99bb7c61b2ffd8153dacf1bbaa2d3105d
+    md5: 21fa463bcd9776d96c6dfdd6c98e23bc
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Rattus norvegicus
+taxid: 10116
+assembly:
+  accession: NC_001665.2
+  name: NC_001665.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001665.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rattus norvegicus strain BN/SsNHsdMCW mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001665.2&rettype=gff3&retmode=text
+    file: NC_001665.2.gff3
+    sha256: bfd817b1dc4a2228a81b61fa09c1a512fa0ebce76b003fca8656c5f3cc7da511
+    md5: bc75fc571b671835d97df2893121abd3
+    retrieved: "2026-12-06"

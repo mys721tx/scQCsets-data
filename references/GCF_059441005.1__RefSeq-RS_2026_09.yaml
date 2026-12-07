@@ -1,0 +1,30 @@
+organism: Hippichthys cyanospilos
+taxid: 670488
+assembly:
+  accession: GCF_059441005.1
+  name: RoL_Hcya_1.0
+  aliases: [GCA_059441005.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/670488/GCF_059441005.1-RS_2026_09/GCF_059441005.1_RoL_Hcya_1.0_genomic.gff.gz
+    md5: 5d2039d716e866544274b2fd6a539b60
+    sha256: 0ce1056f7a4ae2af63d71fdf08033c7956fc758b3905fc5f57517941e9fb50b6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/670488/GCF_059441005.1-RS_2026_09/GCF_059441005.1_RoL_Hcya_1.0_assembly_report.txt
+    md5: cd2c65866b60d6aacc4504138f595b03
+    sha256: c49e33c5b50c03fb0aa1b0db2ba96f8598d4f62b35a7efe2cdf6b932fba22b27
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/670488/GCF_059441005.1-RS_2026_09/GCF_059441005.1_RoL_Hcya_1.0_protein.faa.gz
+    md5: 478a0860583947b589dda2967e305261
+    sha256: 5161221a491f5a5ab6fd2c2cd9234f6e7364ea6792e79f839be8c27ce2591f2c
+    retrieved: "2026-12-07"

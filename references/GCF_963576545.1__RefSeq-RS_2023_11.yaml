@@ -1,0 +1,30 @@
+organism: Limanda limanda
+taxid: 27771
+assembly:
+  accession: GCF_963576545.1
+  name: fLimLim1.1
+  aliases: [GCA_963576545.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY755015.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27771/GCF_963576545.1-RS_2023_11/GCF_963576545.1_fLimLim1.1_genomic.gff.gz
+    md5: 61e39adba29d19b99e264796cf218bb3
+    sha256: acf4216fe7e4aaeeb81a0e1032cab0ac64d24602bdf60bb6bf4d2e9ac4e38344
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27771/GCF_963576545.1-RS_2023_11/GCF_963576545.1_fLimLim1.1_assembly_report.txt
+    md5: 117c424ac1e67122da3906ee62f8ff8d
+    sha256: 662d17f25585fc55eb2360bcaaba946883095bcaf45b84daf5a5a9694d1f48f1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27771/GCF_963576545.1-RS_2023_11/GCF_963576545.1_fLimLim1.1_protein.faa.gz
+    md5: 60c7dec53a378e615d5f495ddaf0ed34
+    sha256: 9f18ecb6df86a3f1dae6b560bc42386d9270970cf79bced218cc440d701b1f8b
+    retrieved: "2026-12-06"

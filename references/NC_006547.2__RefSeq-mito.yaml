@@ -1,0 +1,21 @@
+organism: Anguilla rostrata
+taxid: 7938
+assembly:
+  accession: NC_006547.2
+  name: NC_006547.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006547.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anguilla rostrata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006547.2&rettype=gff3&retmode=text
+    file: NC_006547.2.gff3
+    sha256: 3d0712a8bfc03eb0a2c65f8708ba067c25272ddb721c689dac174adb951a89c9
+    md5: 8300a4327b7874d835b1abfa1d7374af
+    retrieved: "2026-12-06"

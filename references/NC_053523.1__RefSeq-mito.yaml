@@ -1,0 +1,21 @@
+organism: Gallus gallus
+taxid: 9031
+assembly:
+  accession: NC_053523.1
+  name: NC_053523.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053523.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gallus gallus isolate bGalGal1 mitochondrion, complete sequence, whole genome shotgun sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053523.1&rettype=gff3&retmode=text
+    file: NC_053523.1.gff3
+    sha256: bc5755da615237342463ebbff2a437e5bae7f8897c2da7e7b35106ba0a4f7b84
+    md5: 5fe5f1b20cf5747ad646cd450392abd7
+    retrieved: "2026-12-06"

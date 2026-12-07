@@ -1,0 +1,21 @@
+organism: Metarhizium robertsii
+taxid: 568076
+assembly:
+  accession: NC_087745.1
+  name: NC_087745.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_087745.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Metarhizium robertsii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_087745.1&rettype=gff3&retmode=text
+    file: NC_087745.1.gff3
+    sha256: 630796b1ea16e7ed3fe5a60511c8b18fd16fa6bb73e503ba39808b195deb77d2
+    md5: 5688575f4d06c98b96e0a02bd17125c8
+    retrieved: "2026-12-07"

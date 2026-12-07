@@ -1,0 +1,30 @@
+organism: Citrus x clementina
+taxid: 85681
+assembly:
+  accession: GCA_000493195.1
+  name: Citrus_clementina_v1.0
+  aliases: [GCF_000493195.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/citrus_clementina/Citrus_clementina.Citrus_clementina_v1.0.63.gff3.gz
+    sum: 60994 5568
+    sha256: 37601a57af4d96f87f91ef3c8b7ec52cdf330c868c6bf793739ccd9da5d01dec
+    md5: 7c88437bbd45015e0bcfe017079bc82b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/493/195/GCA_000493195.1_Citrus_clementina_v1.0/GCA_000493195.1_Citrus_clementina_v1.0_assembly_report.txt
+    md5: 966552c5c9288857254e9e946ead4367
+    sha256: 44a926f9077279377301ff7bd4de6b9f14a559cf35e872c49a35dfea07d8a46b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/citrus_clementina/pep/Citrus_clementina.Citrus_clementina_v1.0.pep.all.fa.gz
+    sum: 58054 7203
+    sha256: 4b3db593126d7ad2c045d153e99f87b6b2511f6111f5ffade8e6e8d2d1261704
+    md5: 075a7c72c76083417fc86133b514f665
+    retrieved: "2026-12-07"

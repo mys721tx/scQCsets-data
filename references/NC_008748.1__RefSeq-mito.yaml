@@ -1,0 +1,21 @@
+organism: Bactrocera dorsalis
+taxid: 27457
+assembly:
+  accession: NC_008748.1
+  name: NC_008748.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008748.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bactrocera dorsalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008748.1&rettype=gff3&retmode=text
+    file: NC_008748.1.gff3
+    sha256: 1b451ef49701df621e0d525318e7a4ba426e43801d99017148ee973c5697e80f
+    md5: 3cfe01766ed17506226748f6f3ed0e2d
+    retrieved: "2026-12-06"

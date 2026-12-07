@@ -1,0 +1,30 @@
+organism: Pneumocystis murina B123
+taxid: 1069680
+assembly:
+  accession: GCA_000349005.2
+  name: Pneumo_murina_B123_V4
+  aliases: [GCF_000349005.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/pneumocystis_murina_b123_gca_000349005/Pneumocystis_murina_b123_gca_000349005.Pneumo_murina_B123_V4.63.gff3.gz
+    sum: 54530 666
+    sha256: 8bfa4bec499c60da00c5fa8d77507d1a745802100c62720b32a0796b7ef6e8c0
+    md5: 414bc772a0251a3425ef408bb16963cf
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/349/005/GCA_000349005.2_Pneumo_murina_B123_V4/GCA_000349005.2_Pneumo_murina_B123_V4_assembly_report.txt
+    md5: 69aa66a24733a4ab228f20e908c79fd1
+    sha256: eacde06fd6f172e935ef34f4a1533925e128a102c57cf97e3f862b0f49163d62
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/pneumocystis_murina_b123_gca_000349005/pep/Pneumocystis_murina_b123_gca_000349005.Pneumo_murina_B123_V4.pep.all.fa.gz
+    sum: 31617 1106
+    sha256: fd6ab5a9998db248e769b5fc870a0efcd9016d217825effe0658b4c9d01828ff
+    md5: ba543ce975d934ec09c56e2b7b206b83
+    retrieved: "2026-12-07"

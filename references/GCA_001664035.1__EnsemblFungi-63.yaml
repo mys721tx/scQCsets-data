@@ -1,0 +1,30 @@
+organism: Metschnikowia bicuspidata var. bicuspidata NRRL YB-4993
+taxid: 869754
+assembly:
+  accession: GCA_001664035.1
+  name: Metbi1
+  aliases: [GCF_001664035.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/metschnikowia_bicuspidata_var_bicuspidata_nrrl_yb_4993_gca_001664035/Metschnikowia_bicuspidata_var_bicuspidata_nrrl_yb_4993_gca_001664035.Metbi1.63.gff3.gz
+    sum: 35129 530
+    sha256: 1bd17214f1c9177cc49dda2a62213620800f52c478eebc62d8fbfc140374898e
+    md5: 69a2391979c2bbd04a22e4eb85f2b34e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/664/035/GCA_001664035.1_Metbi1/GCA_001664035.1_Metbi1_assembly_report.txt
+    md5: 6d17048b0e3943347e2d9c7e806981af
+    sha256: 6931d631cb18b46bcb79fc8929903f16c9d378580c9f76ceb51f2e94088dadd4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/metschnikowia_bicuspidata_var_bicuspidata_nrrl_yb_4993_gca_001664035/pep/Metschnikowia_bicuspidata_var_bicuspidata_nrrl_yb_4993_gca_001664035.Metbi1.pep.all.fa.gz
+    sum: 62899 1753
+    sha256: e12d6517527dca2581fa6364ed14f585d2137eacf9275d1df573999cc154bf07
+    md5: 223596de27f53cf5b401151098d22bf3
+    retrieved: "2026-12-06"

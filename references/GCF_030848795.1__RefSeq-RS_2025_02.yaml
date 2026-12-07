@@ -1,0 +1,30 @@
+organism: Temnothorax nylanderi
+taxid: 102681
+assembly:
+  accession: GCF_030848795.1
+  name: tnyl_v1.0
+  aliases: [GCA_030848795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/102681/GCF_030848795.1-RS_2025_02/GCF_030848795.1_tnyl_v1.0_genomic.gff.gz
+    md5: d391e42a5c7d51e9a21d936cc01f7a71
+    sha256: 2d48a647cbab80cefc1854e950e79e20f655ca7b35d07644b5100f21f03dc74f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/102681/GCF_030848795.1-RS_2025_02/GCF_030848795.1_tnyl_v1.0_assembly_report.txt
+    md5: 04fb2f6fa9a0ff5b4f4a57282fac0021
+    sha256: 41441adb7869f7e08269a38aa5b844f69d3c46fa3e29cbd0decde803a406064e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/102681/GCF_030848795.1-RS_2025_02/GCF_030848795.1_tnyl_v1.0_protein.faa.gz
+    md5: 97876687c559965e2dfbca637f69553b
+    sha256: 9fb0447ee4130796bf86ade2d5a96f055feb1bae18f01e4d7df56a4a94cc8791
+    retrieved: "2026-12-07"

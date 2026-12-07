@@ -1,0 +1,30 @@
+organism: Hyaloscypha bicolor E
+taxid: 1095630
+assembly:
+  accession: GCA_002865645.1
+  name: Melbi2
+  aliases: [GCF_002865645.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/hyaloscypha_bicolor_e_gca_002865645/Hyaloscypha_bicolor_e_gca_002865645.Melbi2.63.gff3.gz
+    sum: 23803 2317
+    sha256: a362a8755ecae9d1592acabe7ac839132c818235ec3d2ec649a544788369f503
+    md5: 3f3aae0c82330e24715d7896d5d2c5eb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/865/645/GCA_002865645.1_Melbi2/GCA_002865645.1_Melbi2_assembly_report.txt
+    md5: d5f5a46206c9bdfa32ad5a4ee4d6cc7f
+    sha256: b9576fd3a1586e99a39bd8604b9354e78eff6b0a1888849d239c117f3ed46b3a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/hyaloscypha_bicolor_e_gca_002865645/pep/Hyaloscypha_bicolor_e_gca_002865645.Melbi2.pep.all.fa.gz
+    sum: 14050 5402
+    sha256: 48f43ebacd57661c8b78e231c10d1c64dc097ee4cb4b347473867f22282a99f0
+    md5: c0c50a9ea4bb1569530392a2786fd9b2
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Morchella importuna
+taxid: 1174673
+assembly:
+  accession: GCF_003444635.1
+  name: ASM344463v2
+  aliases: [GCA_003444635.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Huazhong_Agricultural_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Huazhong Agricultural University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/444/635/GCF_003444635.1_ASM344463v2/GCF_003444635.1_ASM344463v2_genomic.gff.gz
+    md5: 254d34ef7339da9957cea88fa3d684c4
+    sha256: b5587ef0308d24696b1287d8d934aaed33eab9e666e709f951e6bdd9aabaf79c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/444/635/GCF_003444635.1_ASM344463v2/GCF_003444635.1_ASM344463v2_assembly_report.txt
+    md5: ee9805f4beae05671237edac0dc85f76
+    sha256: 7debadbb5a197d72f260f462b009d628e09aaef6ec0df3416f6c4695e4605ca0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/444/635/GCF_003444635.1_ASM344463v2/GCF_003444635.1_ASM344463v2_protein.faa.gz
+    md5: 8f6bc9d8546aa26eb3f4151e18ee68fc
+    sha256: 8f5a214c2339e3cfd169bdcb79b1e2de01c25a6705a41efcf0c1c2af03741bb2
+    retrieved: "2026-12-07"

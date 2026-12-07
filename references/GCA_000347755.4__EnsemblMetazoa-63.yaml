@@ -1,0 +1,32 @@
+organism: Ceratitis capitata
+taxid: 7213
+assembly:
+  accession: GCA_000347755.4
+  name: Ccap_2.0
+  aliases: [GCF_000347755.3]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/ceratitis_capitata_gca000347755v4/Ceratitis_capitata_gca000347755v4.Ccap_2.0.63.gff3.gz
+    sum: 29395 4661
+    sha256: 07d653bce9303ad65b1fed4211d43d137bc9976c7bf86b422e2a30d210076918
+    md5: c9152a346dc161ec6cb96bc544498da9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/347/755/GCA_000347755.4_Ccap_2.1/GCA_000347755.4_Ccap_2.1_assembly_report.txt
+    md5: 44db4fe45a445f8931fb5267b12792d4
+    sha256: 8f58105e7fe83f8bcd4aeed5387659fd4f0a4a5325df636c7f7b27d271a25fae
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/ceratitis_capitata_gca000347755v4/pep/Ceratitis_capitata_gca000347755v4.Ccap_2.0.pep.all.fa.gz
+    sum: 53694 5945
+    sha256: 6262e8e910aa9c34cf7baf3e7c41aea2a943a257c92d2518e54aaa3df3b0332c
+    md5: 84ad435c968bef43194e5c93504a8311
+    retrieved: "2026-12-06"

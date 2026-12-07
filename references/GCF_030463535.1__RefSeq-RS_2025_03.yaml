@@ -1,0 +1,30 @@
+organism: Salminus brasiliensis
+taxid: 930266
+assembly:
+  accession: GCF_030463535.1
+  name: fSalBra1.hap2
+  aliases: [GCA_030463535.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM059865.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/930266/GCF_030463535.1-RS_2025_03/GCF_030463535.1_fSalBra1.hap2_genomic.gff.gz
+    md5: f468648c566abe50a0736fde0f9afdb8
+    sha256: dad5bbb3a8ff13ebcf179cfa701a1a1c3efe7e43cbac93e5368c7ce0d3442099
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/930266/GCF_030463535.1-RS_2025_03/GCF_030463535.1_fSalBra1.hap2_assembly_report.txt
+    md5: 353616afc7c406fbb748b30b590dc661
+    sha256: a2327c6bde778840777cac4513c6932e8227e446306708e59b305827eaa67ccb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/930266/GCF_030463535.1-RS_2025_03/GCF_030463535.1_fSalBra1.hap2_protein.faa.gz
+    md5: 65243e291eede805e24a497792881180
+    sha256: 87d805371f13d9cfb123adc2fb9f2ad94cf30dc63d023e0b4c2aa84b04f68bd9
+    retrieved: "2026-12-07"

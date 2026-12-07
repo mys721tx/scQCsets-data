@@ -1,0 +1,30 @@
+organism: Wyeomyia smithii
+taxid: 174621
+assembly:
+  accession: GCA_029784165.1
+  name: ASM2978416v1
+  aliases: [GCF_029784165.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/wyeomyia_smithii_gca029784165v1rs/Wyeomyia_smithii_gca029784165v1rs.ASM2978416v1.63.gff3.gz
+    sum: 1930 5466
+    sha256: 799d9cd7f51fc5ef6359f11bac8e85f1f1205cef98b459e7d7b8e970838bb6b5
+    md5: c2dece76e739b3ac41cba6c82dc01562
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/029/784/165/GCA_029784165.1_ASM2978416v1/GCA_029784165.1_ASM2978416v1_assembly_report.txt
+    md5: e7917d6c963fee241ee8a96330750152
+    sha256: 6b73d64e994ccc2b7b0e9980ab1c4ec7fe68078e22ea83f2bf7e785e3d96ce03
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/wyeomyia_smithii_gca029784165v1rs/pep/Wyeomyia_smithii_gca029784165v1rs.ASM2978416v1.pep.all.fa.gz
+    sum: 20272 6849
+    sha256: 69a6fce401d6cccff4a007c1c1154ee2522866b9aed37b0f388a572ad4c3aa91
+    md5: 6eeedc940fbe7070942f0616622fd59d
+    retrieved: "2026-12-07"

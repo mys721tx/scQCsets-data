@@ -1,0 +1,21 @@
+organism: Williopsis jadinii
+taxid: 4903
+assembly:
+  accession: NC_022163.1
+  name: NC_022163.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022163.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cyberlindnera jadinii strain CBS 1600 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022163.1&rettype=gff3&retmode=text
+    file: NC_022163.1.gff3
+    sha256: c78b3838178d8d410a0830c438719537379d9d3ec338bbff93a3d7084e49be40
+    md5: 916cefd0f72498e70f183562f0541c5e
+    retrieved: "2026-12-06"

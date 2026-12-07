@@ -1,0 +1,32 @@
+organism: Manacus vitellinus
+taxid: 328815
+assembly:
+  accession: GCA_001715985.2
+  name: ASM171598v2
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_001715985.2. The RefSeq assembly pairs with GCA_001715985.3. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/manacus_vitellinus/Manacus_vitellinus.ASM171598v2.116.gff3.gz
+    sum: 57226 9086
+    sha256: f81756372bb35eaf3c13343e4654d9106d519fa5cfdd66c50aae51612cf88504
+    md5: 62d0dd01444afdf96bab3e73247d935f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/715/985/GCA_001715985.2_ASM171598v2/GCA_001715985.2_ASM171598v2_assembly_report.txt
+    md5: 99901b3284b6976171bdfb23b114b0b1
+    sha256: 371e57de338978ed49cd74ded9a2d2e13dd690a82ed75b4de3b7424d261ed826
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/manacus_vitellinus/pep/Manacus_vitellinus.ASM171598v2.pep.all.fa.gz
+    sum: 49330 6416
+    sha256: d54553f3949d34dca8909afd6dcf90ba9c50389d452f0f24bb94adba4afc7e51
+    md5: d980337a717fbed2dccfaf41dbd6a609
+    retrieved: "2026-12-07"

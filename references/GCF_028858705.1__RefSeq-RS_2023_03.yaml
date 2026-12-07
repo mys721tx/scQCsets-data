@@ -1,0 +1,28 @@
+organism: Grus americana
+taxid: 9117
+assembly:
+  accession: GCF_028858705.1
+  name: bGruAme1.mat
+  aliases: [GCA_028858705.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_020576.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9117/GCF_028858705.1-RS_2023_03/GCF_028858705.1_bGruAme1.mat_genomic.gff.gz
+    md5: 8795b0d6798fbeda095169cc58afeb80
+    sha256: 87552336b0f94007dce183933ac72695019b2c0bfe9921982e33af8c8e94f822
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9117/GCF_028858705.1-RS_2023_03/GCF_028858705.1_bGruAme1.mat_assembly_report.txt
+    md5: 00ba32f244f22ec0fb39af8c6f75d4d5
+    sha256: a01c90af712937692b36fdf86d88a3c5d13c8f8fa8def27ac88a5a0279c3eb3c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9117/GCF_028858705.1-RS_2023_03/GCF_028858705.1_bGruAme1.mat_protein.faa.gz
+    md5: 2324752756f7781c6bb887116ae503f6
+    sha256: 7a0e9f3223febdac15e757ade5111f7007fbe32a56020e380cfc4dbf8c730393
+    retrieved: "2026-12-06"

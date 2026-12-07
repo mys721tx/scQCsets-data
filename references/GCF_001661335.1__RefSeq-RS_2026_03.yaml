@@ -1,0 +1,31 @@
+organism: Babjeviella inositovora NRRL Y-12698
+taxid: 984486
+assembly:
+  accession: GCF_001661335.1
+  name: Babin1
+  aliases: [GCA_001661335.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_001661335.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/335/GCF_001661335.1_Babin1/GCF_001661335.1_Babin1_genomic.gff.gz
+    md5: e49f4368bee88e31ba8c319fcf155e9c
+    sha256: 37da75ee7c70c49bc1205d544663125aedae43759c5340ba691f19d3062569c9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/335/GCF_001661335.1_Babin1/GCF_001661335.1_Babin1_assembly_report.txt
+    md5: e4df81e3909e779abdfe76cbad450849
+    sha256: 22ba9521df9280d5146272a4407104ea21d24f6bb4f5b0d2f703f91b474d4119
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/335/GCF_001661335.1_Babin1/GCF_001661335.1_Babin1_protein.faa.gz
+    md5: db47bef2ca0c4eb79fa10ed032246b40
+    sha256: ef53efffa46279a1eaf380a52b93e9451778d38ab04007de885d04c08689dba5
+    retrieved: "2026-12-06"

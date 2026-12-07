@@ -1,0 +1,28 @@
+organism: Alligator mississippiensis
+taxid: 8496
+assembly:
+  accession: GCF_030867095.1
+  name: rAllMis1
+  aliases: [GCA_030867095.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: NC_001922.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8496/GCF_030867095.1-RS_2023_09/GCF_030867095.1_rAllMis1_genomic.gff.gz
+    md5: b94232d7e293070929baee71a0c072b7
+    sha256: 793a5c9a4aa69c2db8e1add4547f8bc669cf0fe50a7568c45f62ca02a540b6c6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8496/GCF_030867095.1-RS_2023_09/GCF_030867095.1_rAllMis1_assembly_report.txt
+    md5: 573194725a18688d306a93426a9d4b7e
+    sha256: e8c697507c561fddb999358278cb166f15da3855b93736a956fef4feef14e3c1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8496/GCF_030867095.1-RS_2023_09/GCF_030867095.1_rAllMis1_protein.faa.gz
+    md5: d41a37136aa776b3da38d0c9c6d4764b
+    sha256: 73da718bba84480934658b4e6c88963384cc3e8142cb5be6dec94da892e8b6df
+    retrieved: "2026-12-06"

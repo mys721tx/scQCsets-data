@@ -1,0 +1,30 @@
+organism: Perognathus longimembris pacificus
+taxid: 214514
+assembly:
+  accession: GCF_023159225.1
+  name: ASM2315922v1
+  aliases: [GCA_023159225.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/214514/100/GCF_023159225.1_ASM2315922v1/GCF_023159225.1_ASM2315922v1_genomic.gff.gz
+    md5: 615cf02ce82800b1583e992372fea1c4
+    sha256: 124f93e6214e56424844ce73130ddc6ba7fc04d6726d5908a8b612d5cb926a5e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/214514/100/GCF_023159225.1_ASM2315922v1/GCF_023159225.1_ASM2315922v1_assembly_report.txt
+    md5: 2a60438cc955fa2bb2aae41e8aafb589
+    sha256: 4d26e92aad7a4b844a9d88c47cd59df35f992f356516f5984b87081d8c823a39
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/214514/100/GCF_023159225.1_ASM2315922v1/GCF_023159225.1_ASM2315922v1_protein.faa.gz
+    md5: 88038dbbf1260808607a5408b71bf8b0
+    sha256: b20e6896c304efdd53970253ad19668307043fc344fd6f09d4aaa2d8ba2733f0
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Penicillium citrinum
+taxid: 5077
+assembly:
+  accession: NC_047444.1
+  name: NC_047444.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_047444.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Penicillium citrinum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_047444.1&rettype=gff3&retmode=text
+    file: NC_047444.1.gff3
+    sha256: 79bd26806a5b2973509c0b285d2848360f966b519dcab15474b065f864d2c2e9
+    md5: 24be4b88055fa3c8681ae2ecf4b76972
+    retrieved: "2026-12-06"

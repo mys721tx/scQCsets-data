@@ -1,0 +1,30 @@
+organism: Mirounga angustirostris
+taxid: 9716
+assembly:
+  accession: GCF_029215605.1
+  name: mMirAng1.0.hap1
+  aliases: [GCA_029215605.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM055130.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9716/GCF_029215605.1-RS_2024_04/GCF_029215605.1_mMirAng1.0.hap1_genomic.gff.gz
+    md5: b35f8d2d5cf636cc200296fe7c336853
+    sha256: 3343bcd5a5d25ce3f3cd03fa4a375f3dcfb95342b3b1a914ede18503e4461b52
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9716/GCF_029215605.1-RS_2024_04/GCF_029215605.1_mMirAng1.0.hap1_assembly_report.txt
+    md5: cca08283f1597ba1ade80e8a8d9268e6
+    sha256: 25fec77018b7785c4795a73e8d7295bce89bf9c0af7dd242ab7a169baf787d2c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9716/GCF_029215605.1-RS_2024_04/GCF_029215605.1_mMirAng1.0.hap1_protein.faa.gz
+    md5: 1d64e2010e90723135f9003728679fe7
+    sha256: 8d8b2d70ba04761e014a553d8c274055e9b924956b372fa0aa3b7564a7ae4c53
+    retrieved: "2026-12-06"

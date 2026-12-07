@@ -1,0 +1,30 @@
+organism: Ceratotherium simum simum
+taxid: 73337
+assembly:
+  accession: GCF_057802395.1
+  name: ASM5780239v1
+  aliases: [GCA_057802395.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/73337/GCF_057802395.1-RS_2026_08/GCF_057802395.1_ASM5780239v1_genomic.gff.gz
+    md5: f2abef85d8b84f9b012cc8e26b2256a7
+    sha256: 88e6ec0243688a091b32986eb01179efaccaf9b2bfff9ae16b06b7f474d0ffb9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/73337/GCF_057802395.1-RS_2026_08/GCF_057802395.1_ASM5780239v1_assembly_report.txt
+    md5: b7dc42f11917865863e6509d58c414b0
+    sha256: e443827db5a21724650c3193e84f617942ed356c913ae362803180919028c6b5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/73337/GCF_057802395.1-RS_2026_08/GCF_057802395.1_ASM5780239v1_protein.faa.gz
+    md5: c1d225a4969ba5ebe955909398d43b80
+    sha256: 1376dead8410f1e353b7e341394ab9f35c1d895080b5bee0a59240d6f8be160e
+    retrieved: "2026-12-06"

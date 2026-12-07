@@ -1,0 +1,33 @@
+organism: Ailuropoda melanoleuca
+taxid: 9646
+assembly:
+  accession: GCA_002007445.2
+  name: ASM200744v2
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_002007445.2. The RefSeq assembly pairs with GCA_002007445.3. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/ailuropoda_melanoleuca/Ailuropoda_melanoleuca.ASM200744v2.116.gff3.gz
+    sum: 20922 15769
+    sha256: 891eb9140fb102a395c8f886f7470ef5c27e463db9b2bebc1683e80708a11ece
+    md5: 304ef872fb80734fb91a9e17c6b0c899
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/007/445/GCA_002007445.2_ASM200744v2/GCA_002007445.2_ASM200744v2_assembly_report.txt
+    md5: 48306e316192c0561a326d268c9872a0
+    sha256: c58a07feccadf7de5824019ec368660c2dbb30fd773f8c8b57a20336b2ee08ce
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/ailuropoda_melanoleuca/pep/Ailuropoda_melanoleuca.ASM200744v2.pep.all.fa.gz
+    sum: 42539 9293
+    sha256: 51dd0b82dc6767d62527c96693400da3c4ceb5fca45a0de74403e9ed9253a2da
+    md5: 0597a57db6690785abf2a2b382aedfc1
+    retrieved: "2026-12-06"

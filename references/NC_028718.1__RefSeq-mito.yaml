@@ -1,0 +1,21 @@
+organism: Microcebus murinus
+taxid: 30608
+assembly:
+  accession: NC_028718.1
+  name: NC_028718.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028718.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Microcebus murinus isolate 920FAG mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028718.1&rettype=gff3&retmode=text
+    file: NC_028718.1.gff3
+    sha256: 1bad932d31b27766f1c5f01551660789af5254846f178a2f42bc6c5537919087
+    md5: c05b3f1b1baebf5312d6892187ce609a
+    retrieved: "2026-12-06"

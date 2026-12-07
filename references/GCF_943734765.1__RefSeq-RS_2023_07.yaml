@@ -1,0 +1,30 @@
+organism: Anopheles ziemanni
+taxid: 345580
+assembly:
+  accession: GCF_943734765.1
+  name: idAnoZiCoDA_A2_x.2
+  aliases: [GCA_943734765.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX030922.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345580/GCF_943734765.1-RS_2023_07/GCF_943734765.1_idAnoZiCoDA_A2_x.2_genomic.gff.gz
+    md5: d78cae7cb9974f0e754c31ac86f35549
+    sha256: 24a9377cdf9db3fb6c97c5407ddba61c4c62f1f947d6a3c4c1f2796f593b2716
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345580/GCF_943734765.1-RS_2023_07/GCF_943734765.1_idAnoZiCoDA_A2_x.2_assembly_report.txt
+    md5: 5e9af00a05dc9e173b31fb105ca9fcc0
+    sha256: a4f9744c9b00fb935f3c49b2e1f9ddbe07b3eb639b49abf505a92b60163091b1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345580/GCF_943734765.1-RS_2023_07/GCF_943734765.1_idAnoZiCoDA_A2_x.2_protein.faa.gz
+    md5: 5fb82488a82392067f805feee6fdd67d
+    sha256: 6f597626dab148b04df5f65b3f23a303ae0a98af7a22093a4818e3ffba4213f2
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Amblyomma americanum
+taxid: 6943
+assembly:
+  accession: NC_027609.1
+  name: NC_027609.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027609.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Amblyomma americanum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027609.1&rettype=gff3&retmode=text
+    file: NC_027609.1.gff3
+    sha256: 6ee6dadb98beb72060cc2ac4fa7d9e11fdf5cd55ac90fcc647a06ebae130a9a2
+    md5: 016d41c906ea8eeb3141a332e72e3964
+    retrieved: "2026-12-06"

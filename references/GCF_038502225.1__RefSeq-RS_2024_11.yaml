@@ -1,0 +1,28 @@
+organism: Cherax quadricarinatus
+taxid: 27406
+assembly:
+  accession: GCF_038502225.1
+  name: ASM3850222v1
+  aliases: [GCA_038502225.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: NC_022937.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27406/GCF_038502225.1-RS_2024_11/GCF_038502225.1_ASM3850222v1_genomic.gff.gz
+    md5: 4b0899561d374f1eb0d4093d5e81ca84
+    sha256: 443c47a05982f163db16fb2c9fc00fc966f27e7da7bc99554601f72bb68d359c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27406/GCF_038502225.1-RS_2024_11/GCF_038502225.1_ASM3850222v1_assembly_report.txt
+    md5: d0b4fb0d9ee8adff1a20e635fc214471
+    sha256: f9ff1c5e5d700c89016191d1845d62d90bb40c1b005b364895af6c58700d27bc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27406/GCF_038502225.1-RS_2024_11/GCF_038502225.1_ASM3850222v1_protein.faa.gz
+    md5: 2041560c64f78ac2233ef7da7ff1c7a4
+    sha256: 0fc3f66b6595aeb753b789880a890743be61ed955e5918cfafb757018e5c9c2c
+    retrieved: "2026-12-06"

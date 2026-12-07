@@ -1,0 +1,21 @@
+organism: Vulpes vulpes
+taxid: 9627
+assembly:
+  accession: NC_008434.1
+  name: NC_008434.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008434.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vulpes vulpes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008434.1&rettype=gff3&retmode=text
+    file: NC_008434.1.gff3
+    sha256: a0fbd847b844b8505aefc139783a5489a9289bb306a79ceb576954b3e512fdb9
+    md5: 5efcf4622f9d48bc43921773b2f88875
+    retrieved: "2026-12-06"

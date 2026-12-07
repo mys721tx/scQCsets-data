@@ -1,0 +1,30 @@
+organism: Salvelinus alpinus
+taxid: 8036
+assembly:
+  accession: GCF_045679555.1
+  name: SLU_Salpinus.1
+  aliases: [GCA_045679555.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM098937.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8036/GCF_045679555.1-RS_2025_01/GCF_045679555.1_SLU_Salpinus.1_genomic.gff.gz
+    md5: 8e78d53afbb69f99e5a5e98d9c88cea7
+    sha256: 3cbed08bfd3a14d915d0b34830a094072c51479622a38c7e5728934dcc8d0d52
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8036/GCF_045679555.1-RS_2025_01/GCF_045679555.1_SLU_Salpinus.1_assembly_report.txt
+    md5: 91f79377155b2c9d9936ba7e7d2c791c
+    sha256: 170324f2e53701dc117fb0d58495175110203b854bd0954f7efd6fbc7cbf4aef
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8036/GCF_045679555.1-RS_2025_01/GCF_045679555.1_SLU_Salpinus.1_protein.faa.gz
+    md5: c22f4f7c39010347ef6806ef66f3bfe0
+    sha256: b4397fb67e41d3b7ec743c83643a28d9bfa1ae4c34b074359dfa5cd9fa0146a5
+    retrieved: "2026-12-06"

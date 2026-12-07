@@ -1,0 +1,30 @@
+organism: Dermatophagoides pteronyssinus
+taxid: 6956
+assembly:
+  accession: GCF_027571235.1
+  name: Derpt_VIB-CSIC_2022.12
+  aliases: [GCA_027571235.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM050403.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6956/GCF_027571235.1-RS_2025_07/GCF_027571235.1_Derpt_VIB-CSIC_2022.12_genomic.gff.gz
+    md5: 746356e0012017b4f0679adc43afeb73
+    sha256: 7e5940c8bf739fad2c06c2fb3cec56f3e061b3dfe00ae40bfad570372e5bf890
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6956/GCF_027571235.1-RS_2025_07/GCF_027571235.1_Derpt_VIB-CSIC_2022.12_assembly_report.txt
+    md5: d24ef7d0e3cc20258193b30ed9f4221d
+    sha256: b0efef8da091e95e455e9ae5521548c55f8a4d16ef8a0767f913b6ddcbe2f3a3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6956/GCF_027571235.1-RS_2025_07/GCF_027571235.1_Derpt_VIB-CSIC_2022.12_protein.faa.gz
+    md5: 5b336d32995ca422a8e13a1abcf32f56
+    sha256: 877da197ca9461b2683be0a922364a70a8d5d2688b29c28fa04b48c19b4c6989
+    retrieved: "2026-12-06"

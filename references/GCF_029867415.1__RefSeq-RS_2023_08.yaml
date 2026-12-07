@@ -1,0 +1,30 @@
+organism: Vicia villosa
+taxid: 3911
+assembly:
+  accession: GCF_029867415.1
+  name: Vvil1.0
+  aliases: [GCA_029867415.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3911/GCF_029867415.1-RS_2023_08/GCF_029867415.1_Vvil1.0_genomic.gff.gz
+    md5: 8f5ffff6105c84ba578c87d90b5837dc
+    sha256: cec1c13c1f20f7bbf4485a638a45cc5808c35d19b4b48016bf7c0d63a3b4c0cb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3911/GCF_029867415.1-RS_2023_08/GCF_029867415.1_Vvil1.0_assembly_report.txt
+    md5: 96ae34de0adea0a06ce884208ecc19da
+    sha256: 8f7748ecbc332144c89fc3668ab27e4164c8b847914ff08b2473e9a4f3a72eec
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3911/GCF_029867415.1-RS_2023_08/GCF_029867415.1_Vvil1.0_protein.faa.gz
+    md5: 6b1d4d3cbd89072bb050e268cf1f2eac
+    sha256: c6578fc8bc5e1a8ec67ac5908b5b1fd9eef5683a3052a6f560294363d9b27d1f
+    retrieved: "2026-12-06"

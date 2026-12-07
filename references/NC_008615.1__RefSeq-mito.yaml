@@ -1,0 +1,21 @@
+organism: Oncorhynchus nerka
+taxid: 8023
+assembly:
+  accession: NC_008615.1
+  name: NC_008615.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008615.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus nerka mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008615.1&rettype=gff3&retmode=text
+    file: NC_008615.1.gff3
+    sha256: 570491cc3917481d1d9d4006b6f7ee411557c3e67250fe37d51884a7b7f00349
+    md5: 2c5232e274eda2adb4cac42aaeb2ccc8
+    retrieved: "2026-12-06"

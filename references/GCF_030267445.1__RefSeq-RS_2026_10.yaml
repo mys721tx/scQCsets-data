@@ -1,0 +1,28 @@
+organism: Bombyx mandarina
+taxid: 7092
+assembly:
+  accession: GCF_030267445.1
+  name: ASM3026744v2
+  aliases: [GCA_030267445.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_003395.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7092/GCF_030267445.1-RS_2026_10/GCF_030267445.1_ASM3026744v2_genomic.gff.gz
+    md5: 42f1272fae91621225491c6c179c718a
+    sha256: 123a08ba5875d61bdcd7364adb7ffdfaf1c0bd5d0a99200bdf1a440c28686ca4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7092/GCF_030267445.1-RS_2026_10/GCF_030267445.1_ASM3026744v2_assembly_report.txt
+    md5: a0f5b96d5ff945962a7fe7891ac130f0
+    sha256: 7b586267d5750a8cae37bf23968b81acbdb9941300e99d77cfd2e0de107377da
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7092/GCF_030267445.1-RS_2026_10/GCF_030267445.1_ASM3026744v2_protein.faa.gz
+    md5: 1c7fe2bce49ab560e03539d64b4a9a71
+    sha256: 2a1ca1b7b6293c8ad805abe649ede0787d49db50f891b9144bfa93873901178c
+    retrieved: "2026-12-06"

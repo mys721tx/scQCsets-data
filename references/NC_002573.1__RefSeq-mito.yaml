@@ -1,0 +1,21 @@
+organism: Naegleria gruberi
+taxid: 5762
+assembly:
+  accession: NC_002573.1
+  name: NC_002573.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002573.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Naegleria gruberi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002573.1&rettype=gff3&retmode=text
+    file: NC_002573.1.gff3
+    sha256: ad46f9fd82f048fb092ff55dcd636ab7b0b3651ac531ee16f5aadf84bb87b9aa
+    md5: d2f3ca25558edee56399cf9b5aabb9d7
+    retrieved: "2026-12-06"

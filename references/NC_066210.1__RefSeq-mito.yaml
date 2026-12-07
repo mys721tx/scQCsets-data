@@ -1,0 +1,21 @@
+organism: Aspergillus pseudotamarii
+taxid: 132259
+assembly:
+  accession: NC_066210.1
+  name: NC_066210.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066210.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus pseudotamarii culture CBS:117625 strain CBS 117625 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066210.1&rettype=gff3&retmode=text
+    file: NC_066210.1.gff3
+    sha256: fe2f1438cb3a3e41b3265b85e42921aee371ddd544543b655766849999c80d71
+    md5: 7c1e8f793ea3e281063f3961b8ba7703
+    retrieved: "2026-12-07"

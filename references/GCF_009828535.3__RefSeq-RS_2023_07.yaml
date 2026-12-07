@@ -1,0 +1,30 @@
+organism: Hylobates moloch
+taxid: 81572
+assembly:
+  accession: GCF_009828535.3
+  name: HMol_V3
+  aliases: [GCA_009828535.3]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM020645.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81572/GCF_009828535.3-RS_2023_07/GCF_009828535.3_HMol_V3_genomic.gff.gz
+    md5: 5a2ec3ffb3722b8d0f0a7b0ff3c9e70b
+    sha256: 890f7c5ed4fe76ce11f68738352eb552acc59c086d801050ee9e118c9b627406
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81572/GCF_009828535.3-RS_2023_07/GCF_009828535.3_HMol_V3_assembly_report.txt
+    md5: a16605013021953b8e0b9a01c5af73d2
+    sha256: 5e4a384070d58b3ff67de97b65991a15237ee85bb76d74429c1be7f6a3cba66f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81572/GCF_009828535.3-RS_2023_07/GCF_009828535.3_HMol_V3_protein.faa.gz
+    md5: 454498405e55873526fa9fd82347c486
+    sha256: c791a85e3b364cb49836ed93c45cf4cc21c2a76e82ba049f3cce0dfb8c1ac1c4
+    retrieved: "2026-12-07"

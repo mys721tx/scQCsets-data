@@ -1,0 +1,21 @@
+organism: Gasterosteus aculeatus
+taxid: 69293
+assembly:
+  accession: NC_041244.1
+  name: NC_041244.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_041244.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gasterosteus aculeatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_041244.1&rettype=gff3&retmode=text
+    file: NC_041244.1.gff3
+    sha256: 8bdfbd5145c618a09661e07c436cd3eeb15b3102508ec158a2a689d26e32c3af
+    md5: 5d2a3c506e36aee5d325376c7115c324
+    retrieved: "2026-12-07"

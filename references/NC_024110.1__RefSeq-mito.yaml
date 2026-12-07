@@ -1,0 +1,21 @@
+organism: Pristiophorus japonicus
+taxid: 55135
+assembly:
+  accession: NC_024110.1
+  name: NC_024110.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024110.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pristiophorus japonicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024110.1&rettype=gff3&retmode=text
+    file: NC_024110.1.gff3
+    sha256: 9d494de51200c394cb8dc59f335a75c23f253da96787e1d2068ecc9b07200a44
+    md5: 3a0850071d58b4288b684597ef5b4dff
+    retrieved: "2026-12-07"

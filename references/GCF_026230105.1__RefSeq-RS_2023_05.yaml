@@ -1,0 +1,30 @@
+organism: Diorhabda sublineata
+taxid: 1163346
+assembly:
+  accession: GCF_026230105.1
+  name: icDioSubl1.1
+  aliases: [GCA_026230105.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1163346/GCF_026230105.1-RS_2023_05/GCF_026230105.1_icDioSubl1.1_genomic.gff.gz
+    md5: 5be02f78fb7aae6ac7290ecfbf3a8204
+    sha256: 18f1eb2d4b41b4115e52b928f752f0c5d881453f428441fb018db22965969151
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1163346/GCF_026230105.1-RS_2023_05/GCF_026230105.1_icDioSubl1.1_assembly_report.txt
+    md5: 68db86bd10fc89018713e4f83eae81b9
+    sha256: a3750e0f0a0f493ea9b6bd617e88af0607d6125310bcec11bd91e0dcacf89a88
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1163346/GCF_026230105.1-RS_2023_05/GCF_026230105.1_icDioSubl1.1_protein.faa.gz
+    md5: 52cebcf905cdcd4d04d875a4d777215e
+    sha256: fa319dae8b86a0f016c4d3124e078d11c55221c9d029f7f5d4e32aa818a4b6c1
+    retrieved: "2026-12-07"

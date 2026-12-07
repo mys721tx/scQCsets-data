@@ -1,0 +1,28 @@
+organism: Anas platyrhynchos
+taxid: 8839
+assembly:
+  accession: GCF_047663525.1
+  name: IASCAAS_PekinDuck_T2T
+  aliases: [GCA_047663525.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_009684.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8839/GCF_047663525.1-RS_2025_03/GCF_047663525.1_IASCAAS_PekinDuck_T2T_genomic.gff.gz
+    md5: e7b1a5b035c034e4441c452b999bddd6
+    sha256: 4546ffa2daccb5e2847d7821434b9d70de5349d74984687687d5951461e16cd6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8839/GCF_047663525.1-RS_2025_03/GCF_047663525.1_IASCAAS_PekinDuck_T2T_assembly_report.txt
+    md5: 0c6ad13f4c0d9c652d2c9c57415745ab
+    sha256: c7046ec9e9a90a40d47d1acab92460aee920cd37490c7a3c07526edfbf6dcfb5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8839/GCF_047663525.1-RS_2025_03/GCF_047663525.1_IASCAAS_PekinDuck_T2T_protein.faa.gz
+    md5: 0b7a279c9d1f462d84d97fbd592d00e0
+    sha256: 80cf830d70dfdd1bfc05732534ba0f281922ad1efd8311e3a1e8b0eed5d12930
+    retrieved: "2026-12-06"

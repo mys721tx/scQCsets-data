@@ -1,0 +1,28 @@
+organism: Mauremys reevesii
+taxid: 260615
+assembly:
+  accession: GCF_016161935.1
+  name: ASM1616193v1
+  aliases: [GCA_016161935.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_006082.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/260615/100/GCF_016161935.1_ASM1616193v1/GCF_016161935.1_ASM1616193v1_genomic.gff.gz
+    md5: c3710c848a70abffd4999973ff51f712
+    sha256: 94002ecd4e27312f352f1dd414863b7d36b5236aac29287209b178ac2a372691
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/260615/100/GCF_016161935.1_ASM1616193v1/GCF_016161935.1_ASM1616193v1_assembly_report.txt
+    md5: bec807c16647934fb4853397343f51e4
+    sha256: f7a9ab3703a28453bb2cecec03a31372d4593e36391e3a59706759e1b12c8c78
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/260615/100/GCF_016161935.1_ASM1616193v1/GCF_016161935.1_ASM1616193v1_protein.faa.gz
+    md5: 4c2aeb85764b2e2c0e453bfd890c1872
+    sha256: dab7364d50ebab35acf0966fdf4a574e3dd440b94e5dfaed96e9bab507606de4
+    retrieved: "2026-12-07"

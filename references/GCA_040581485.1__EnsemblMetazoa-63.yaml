@@ -1,0 +1,32 @@
+organism: Linepithema humile
+taxid: 83485
+assembly:
+  accession: GCA_040581485.1
+  name: Lhum_UNIL_v1.0
+  aliases: [GCF_040581485.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/linepithema_humile_gca040581485v1rs/Linepithema_humile_gca040581485v1rs.Lhum_UNIL_v1.0.63.gff3.gz
+    sum: 36226 6910
+    sha256: 826a90b4a3e89007a429dc2a5e3520b5ff0532ff9b292f17faee52e9a855f72e
+    md5: 0a4055138acc3fca03a6d0d4d06b56f0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/040/581/485/GCA_040581485.1_Lhum_UNIL_v1.0/GCA_040581485.1_Lhum_UNIL_v1.0_assembly_report.txt
+    md5: 6e4e9fd99990c9e2e760d35e060ea515
+    sha256: 51fabff1afc9a93c4f1ecd7e9043ba332f8e164b0b24a38ab6d08b05ffa46237
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/linepithema_humile_gca040581485v1rs/pep/Linepithema_humile_gca040581485v1rs.Lhum_UNIL_v1.0.pep.all.fa.gz
+    sum: 46968 6562
+    sha256: 82ef0b0031a9dba55057a8c4fcc54a7a255b1e60dafabe96821da17a98466381
+    md5: 9ee1e83983ad3c848b660f3be174eebb
+    retrieved: "2026-12-07"

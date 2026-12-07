@@ -1,0 +1,30 @@
+organism: Rhodotorula toruloides NP11
+taxid: 1130832
+assembly:
+  accession: GCA_000320785.2
+  name: RHOziaDV1.0
+  aliases: [GCF_000320785.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/rhodotorula_toruloides_np11_gca_000320785/Rhodotorula_toruloides_np11_gca_000320785.RHOziaDV1.0.63.gff3.gz
+    sum: 23912 1562
+    sha256: 7b24f5b409bd5955c4a877a7d506d9623ffd6efefd3bffdfd10fbc25f32d5bb9
+    md5: 40b79375c0bbb02f5380e3375d7cf9c2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/320/785/GCA_000320785.2_RHOziaDV1.0/GCA_000320785.2_RHOziaDV1.0_assembly_report.txt
+    md5: 77518e5500a56ea40c8ef309ceac787a
+    sha256: ac86db6f25c20bbe11538a35a1df1787e0fa25238bb3b5400eb79a555c3a93f5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/rhodotorula_toruloides_np11_gca_000320785/pep/Rhodotorula_toruloides_np11_gca_000320785.RHOziaDV1.0.pep.all.fa.gz
+    sum: 63087 2906
+    sha256: 30d359adf4b8cd2aefa5cbe18c66641d20658cfa85022cac63f7c4bcf5959e44
+    md5: 5397d890ad838b6b91aa3ed73f3746d9
+    retrieved: "2026-12-06"

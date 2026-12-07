@@ -1,0 +1,31 @@
+organism: Plasmodium cynomolgi strain B
+taxid: 1120755
+assembly:
+  accession: GCF_000321355.1
+  name: PcynB_1.0
+  aliases: [GCA_000321355.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/321/355/GCF_000321355.1_PcynB_1.0/GCF_000321355.1_PcynB_1.0_genomic.gff.gz
+    md5: c943cf157266e2ecc0a5614319d5b587
+    sha256: cdc7d5228c055c4ee17c53333bc383ce8fa521da8b071d82c5bb418f14de9efc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/321/355/GCF_000321355.1_PcynB_1.0/GCF_000321355.1_PcynB_1.0_assembly_report.txt
+    md5: b13bd99c1c738ef6a86949fedc54195d
+    sha256: 4ad196b92ee76aa34811ebbcac3175275c8f8b81e3b6846cd85ec20e10bbe54e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/321/355/GCF_000321355.1_PcynB_1.0/GCF_000321355.1_PcynB_1.0_protein.faa.gz
+    md5: daa46f960ae1b96e9ed97580db928bc7
+    sha256: df8576a6634c2ec03d415dbe644079c6ef09c0185e940f524e0c2b3f1f420990
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Panthera uncia
+taxid: 29064
+assembly:
+  accession: GCF_023721935.1
+  name: Puncia_PCG_1.0
+  aliases: [GCA_023721935.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_010638.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29064/GCF_023721935.1-RS_2023_02/GCF_023721935.1_Puncia_PCG_1.0_genomic.gff.gz
+    md5: a5688bb65b11b0f3ddece245774ad3c5
+    sha256: aa790fd3bde58d37e88d1c07a45ec2453fc243430f96b365f2a882ce7881b768
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29064/GCF_023721935.1-RS_2023_02/GCF_023721935.1_Puncia_PCG_1.0_assembly_report.txt
+    md5: e26b3383aed9137b66ac15f10b30cf64
+    sha256: 96fabae44a733fcd02fe3e37a6d7711b4228b02d271cadf0c82e0d07c81c29b0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29064/GCF_023721935.1-RS_2023_02/GCF_023721935.1_Puncia_PCG_1.0_protein.faa.gz
+    md5: e2b2a0f815194418df22ef8cc830890f
+    sha256: 56487e4bee8f468be40cf1ce164490f7a99ae9de1a2d688eca7ac971028dc40b
+    retrieved: "2026-12-06"

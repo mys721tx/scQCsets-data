@@ -1,0 +1,30 @@
+organism: Anopheles albimanus
+taxid: 7167
+assembly:
+  accession: GCF_013758885.1
+  name: VT_AalbS3_pri_1.0
+  aliases: [GCA_013758885.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7167/100/GCF_013758885.1_VT_AalbS3_pri_1.0/GCF_013758885.1_VT_AalbS3_pri_1.0_genomic.gff.gz
+    md5: 6dfc871b13e94851e3686dfedd39080b
+    sha256: a1604a159d94278197bdd9715977d304bfb9bf9e18ef803c232a43dd47c9b915
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7167/100/GCF_013758885.1_VT_AalbS3_pri_1.0/GCF_013758885.1_VT_AalbS3_pri_1.0_assembly_report.txt
+    md5: d070f9d81e9aa092e8c33c240456dcb3
+    sha256: f8b7515b84e9ef628999eefb95df39ba38c39f49f6220013cd67aec048ac756f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7167/100/GCF_013758885.1_VT_AalbS3_pri_1.0/GCF_013758885.1_VT_AalbS3_pri_1.0_protein.faa.gz
+    md5: 1b920d6f34823965b9cfa2b032c986c9
+    sha256: b83bb8c876a9f67e4d4a7ff84919b3d92fdee99d39482d53f7e80af2fd677aa3
+    retrieved: "2026-12-06"

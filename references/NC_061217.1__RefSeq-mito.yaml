@@ -1,0 +1,21 @@
+organism: Dermacentor variabilis
+taxid: 34621
+assembly:
+  accession: NC_061217.1
+  name: NC_061217.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_061217.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dermacentor variabilis isolate DvarGA_F28HSL1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_061217.1&rettype=gff3&retmode=text
+    file: NC_061217.1.gff3
+    sha256: daf6b0a0e81131f3523ca894fdcfa5e04f5f6b7285292d616a51c8d7f3bceb37
+    md5: 31575cbe2d9a8355f47af84ee01b9d79
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Jatropha curcas
+taxid: 180498
+assembly:
+  accession: NC_077559.1
+  name: NC_077559.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_077559.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Jatropha curcas cultivar Chai Nat mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_077559.1&rettype=gff3&retmode=text
+    file: NC_077559.1.gff3
+    sha256: aef84f022e5859b4c8b6778cbb28bf3a7b6dae2e743e2a6ec60b8fad93dcbb81
+    md5: c098b49f42779a226376ba15a088e680
+    retrieved: "2026-12-07"

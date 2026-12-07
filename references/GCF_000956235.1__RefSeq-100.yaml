@@ -1,0 +1,30 @@
+organism: Wasmannia auropunctata
+taxid: 64793
+assembly:
+  accession: GCF_000956235.1
+  name: wasmannia.A_1.0
+  aliases: [GCA_000956235.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64793/100/GCF_000956235.1_wasmannia.A_1.0/GCF_000956235.1_wasmannia.A_1.0_genomic.gff.gz
+    md5: 38ffe6b43aa6abbf11983b252bc5061f
+    sha256: abdfdcc1e2fbd60c4752bcd070ebe21fb8ac6f6a30a90e4e875506967b5702a7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64793/100/GCF_000956235.1_wasmannia.A_1.0/GCF_000956235.1_wasmannia.A_1.0_assembly_report.txt
+    md5: 33cf522305c3ef6ee753c9ce15d42798
+    sha256: 730c0261400e2fc0068b48fed0e24cf189fd18fa68eb9c714f4d37f774c47a3d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64793/100/GCF_000956235.1_wasmannia.A_1.0/GCF_000956235.1_wasmannia.A_1.0_protein.faa.gz
+    md5: 5ea11b6d797c5e8f65200940e0e4c355
+    sha256: 416ff2b26795f5e249fe5157acb5024948a8a5ce6e620985bb3423a6f1548dc0
+    retrieved: "2026-12-07"

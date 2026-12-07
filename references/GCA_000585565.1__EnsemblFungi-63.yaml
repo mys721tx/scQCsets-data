@@ -1,0 +1,30 @@
+organism: Capronia epimyces CBS 606.96
+taxid: 1182542
+assembly:
+  accession: GCA_000585565.1
+  name: Capr_epim_CBS_606_96_V1
+  aliases: [GCF_000585565.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/capronia_epimyces_cbs_606_96_gca_000585565/Capronia_epimyces_cbs_606_96_gca_000585565.Capr_epim_CBS_606_96_V1.63.gff3.gz
+    sum: 13549 980
+    sha256: daf61440d50203437187cfc1e9b1d9853efde3f4c87b1ce4e56e48c2a4501daf
+    md5: 1183b734cb13020aba985bfb8a6b8547
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/585/565/GCA_000585565.1_Capr_epim_CBS_606_96_V1/GCA_000585565.1_Capr_epim_CBS_606_96_V1_assembly_report.txt
+    md5: 64416c5fe5da52e9b770c704480ccefb
+    sha256: e474c3a64b99c5baefe11e4e40d2b33662cc178ec5fc858055539b4a32394463
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/capronia_epimyces_cbs_606_96_gca_000585565/pep/Capronia_epimyces_cbs_606_96_gca_000585565.Capr_epim_CBS_606_96_V1.pep.all.fa.gz
+    sum: 51837 3452
+    sha256: f6f3ff013eec6aeff0fb1a77af72a5a4c9db5f834ec35c5c9bcf24a82383fbc6
+    md5: 6f081d0049b5b63d7686ba1399a6898a
+    retrieved: "2026-12-06"

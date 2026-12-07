@@ -1,0 +1,30 @@
+organism: Anopheles minimus
+taxid: 112268
+assembly:
+  accession: GCF_965234385.1
+  name: idAnoMini7.1
+  aliases: [GCA_965234385.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ248561.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112268/GCF_965234385.1-RS_2026_06/GCF_965234385.1_idAnoMini7.1_genomic.gff.gz
+    md5: b67c8b98c0807f9c77b70363dd7396f7
+    sha256: 81f2d7e46f8351187db579e5973de66992ae090048d61ce0b216b1ec101603da
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112268/GCF_965234385.1-RS_2026_06/GCF_965234385.1_idAnoMini7.1_assembly_report.txt
+    md5: 17fccc089af8cec10a887f3602f58e26
+    sha256: c2abd2241dc9eb0e2c82d6600a873e4fad72bfebf2de3cd1a54cc365cb302930
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112268/GCF_965234385.1-RS_2026_06/GCF_965234385.1_idAnoMini7.1_protein.faa.gz
+    md5: ae717561797790ff1bfb4382dbcb7d08
+    sha256: f66ffb99006b7c48bfc71bb082826e48446ea9257a1c5347937b1e6829b1f540
+    retrieved: "2026-12-07"

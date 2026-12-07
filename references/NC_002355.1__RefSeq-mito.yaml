@@ -1,0 +1,21 @@
+organism: Bombyx mori
+taxid: 7091
+assembly:
+  accession: NC_002355.1
+  name: NC_002355.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002355.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bombyx mori mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002355.1&rettype=gff3&retmode=text
+    file: NC_002355.1.gff3
+    sha256: b6e0408c55c76cc5d8ebb811a1334ea8fa7d1608c9db4e4b494b6d60c2c1444a
+    md5: 300bf3f6ff22a97126755caf72dcb199
+    retrieved: "2026-12-06"

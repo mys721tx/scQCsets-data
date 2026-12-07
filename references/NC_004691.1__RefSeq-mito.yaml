@@ -1,0 +1,21 @@
+organism: Nakaseomyces glabratus CBS 138
+taxid: 284593
+assembly:
+  accession: NC_004691.1
+  name: NC_004691.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004691.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida glabrata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004691.1&rettype=gff3&retmode=text
+    file: NC_004691.1.gff3
+    sha256: 611fef5e1b4097cfff8c0f16262a7db439996f5724600a19a595217d2630b8c2
+    md5: b582d9d5f77e09d7313615b686a71087
+    retrieved: "2026-12-06"

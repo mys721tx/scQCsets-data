@@ -1,0 +1,30 @@
+organism: Trypanosoma cruzi
+taxid: 5693
+assembly:
+  accession: GCA_000209065.1
+  name: ASM20906v1
+  aliases: [GCF_000209065.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_euglenozoa1_collection/trypanosoma_cruzi_gca_000209065/Trypanosoma_cruzi_gca_000209065.ASM20906v1.63.gff3.gz
+    sum: 27985 2691
+    sha256: 9924678f4679d5026e05bd93a965ba080335b94a8a20d871ad06e50dc37b4a6a
+    md5: 74955b20557951a32b77b6b8e3c8e0c9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/209/065/GCA_000209065.1_ASM20906v1/GCA_000209065.1_ASM20906v1_assembly_report.txt
+    md5: 6cd06d288fccb4589c32ca25f8479100
+    sha256: edc93ecd6373450a0f1443b7fbf7c4c54f312f963bd471a871d57675cf4da14e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_euglenozoa1_collection/trypanosoma_cruzi_gca_000209065/pep/Trypanosoma_cruzi_gca_000209065.ASM20906v1.pep.all.fa.gz
+    sum: 4546 6201
+    sha256: d8e1361caffdb9521944760bb3274c65418191474285ebf9600ba1038fff77a2
+    md5: 036a0e5397f179da00a68c61d6215edb
+    retrieved: "2026-12-06"

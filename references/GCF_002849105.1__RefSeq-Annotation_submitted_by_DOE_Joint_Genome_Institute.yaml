@@ -1,0 +1,31 @@
+organism: Aspergillus steynii IBT 23096
+taxid: 1392250
+assembly:
+  accession: GCF_002849105.1
+  name: Aspste1
+  aliases: [GCA_002849105.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/849/105/GCF_002849105.1_Aspste1/GCF_002849105.1_Aspste1_genomic.gff.gz
+    md5: 3545970294f74dc02d52b67d74c6e96c
+    sha256: 94840825e2fc5e2a457b89c92a0fa6c8f03da6b497aab681d07e5e6ca8cdb7e5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/849/105/GCF_002849105.1_Aspste1/GCF_002849105.1_Aspste1_assembly_report.txt
+    md5: cec36df2798ce993bb2001b1f6f00ae9
+    sha256: ba937baff9ac44a3619b42a7d7dbf3eabe04dccf48cc45fc0d1d1027ae50d426
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/849/105/GCF_002849105.1_Aspste1/GCF_002849105.1_Aspste1_protein.faa.gz
+    md5: f4c5ca21349f1b75866076c3cb252d77
+    sha256: 6680a108a6f1bec78e8df62563045398e52c3024c7c4790591ae40ecdfed942c
+    retrieved: "2026-12-07"

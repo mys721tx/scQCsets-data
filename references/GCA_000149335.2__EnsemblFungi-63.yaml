@@ -1,0 +1,32 @@
+organism: Coccidioides immitis RS
+taxid: 246410
+assembly:
+  accession: GCA_000149335.2
+  name: ASM14933v2
+  aliases: [GCF_000149335.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/coccidioides_immitis_rs_gca_000149335/Coccidioides_immitis_rs_gca_000149335.ASM14933v2.63.gff3.gz
+    sum: 36481 1353
+    sha256: 56350897db9df8628ed90d4b191d4e6eca45c75337d7d02f82ee99ae485092dd
+    md5: 4c8d22caab2f28cf503916e7d5064be7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/149/335/GCA_000149335.2_ASM14933v2/GCA_000149335.2_ASM14933v2_assembly_report.txt
+    md5: bf8ee9d7d24d0bc4cab4743d8d8051f5
+    sha256: 7ec13305b6f7a2641a41e147acc7ca0b50035fbcdb4aca2b5a9191f5a031778f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/coccidioides_immitis_rs_gca_000149335/pep/Coccidioides_immitis_rs_gca_000149335.ASM14933v2.pep.all.fa.gz
+    sum: 34683 2953
+    sha256: 8629d50c4039969c2300067df7e4d01623e43dff77e7f0909f9c2e612f0d18dd
+    md5: 95a206bbd737a96b8109627d924c1d24
+    retrieved: "2026-12-06"

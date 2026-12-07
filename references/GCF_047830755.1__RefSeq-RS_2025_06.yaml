@@ -1,0 +1,30 @@
+organism: Zonotrichia albicollis
+taxid: 44394
+assembly:
+  accession: GCF_047830755.1
+  name: bZonAlb1.hap1
+  aliases: [GCA_047830755.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM106273.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44394/GCF_047830755.1-RS_2025_06/GCF_047830755.1_bZonAlb1.hap1_genomic.gff.gz
+    md5: fe924b5fa7296c4c9c082917695876e8
+    sha256: a15e9a2b72dd9daae1db08deb40031022d305720b4f0533ca06760ff1bbe53ca
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44394/GCF_047830755.1-RS_2025_06/GCF_047830755.1_bZonAlb1.hap1_assembly_report.txt
+    md5: 88a4497452fe0976783c80249689a76b
+    sha256: b3a6d935e0de9d7941c2fdf334616ade63cce535511893fd2c5f698ae40a4665
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44394/GCF_047830755.1-RS_2025_06/GCF_047830755.1_bZonAlb1.hap1_protein.faa.gz
+    md5: fc987a885d6ee2f0ca09b005bcc72d2f
+    sha256: 6f5002791863a95e7e9267d28bad0051f5d7885b75432c83e7b64a6712d43692
+    retrieved: "2026-12-06"

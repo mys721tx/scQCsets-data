@@ -1,0 +1,30 @@
+organism: Neodiprion fabricii
+taxid: 2872261
+assembly:
+  accession: GCF_021155785.1
+  name: iyNeoFabr1.1
+  aliases: [GCA_021155785.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM037747.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2872261/100/GCF_021155785.1_iyNeoFabr1.1/GCF_021155785.1_iyNeoFabr1.1_genomic.gff.gz
+    md5: 9643de9d729a793b9c713caa26220109
+    sha256: a790e4321bdd919a704f54db304cf44f88cb15db5e4588866439545262c2fe7a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2872261/100/GCF_021155785.1_iyNeoFabr1.1/GCF_021155785.1_iyNeoFabr1.1_assembly_report.txt
+    md5: 6ecaa01b971c72908b9cf86210333f95
+    sha256: 5ce3914eb8362114088a51ca6c914c769eb1bd0c4b089ff84fc203cfdb21463c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2872261/100/GCF_021155785.1_iyNeoFabr1.1/GCF_021155785.1_iyNeoFabr1.1_protein.faa.gz
+    md5: 36f8b1440e0f160ca26483f779f661a9
+    sha256: c125ac8a7b981c8df95db3bddbe79bcebe1cf79c541f2f8589494c5e087a99ed
+    retrieved: "2026-12-07"

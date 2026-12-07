@@ -1,0 +1,21 @@
+organism: Xiphophorus couchianus
+taxid: 32473
+assembly:
+  accession: NC_028083.1
+  name: NC_028083.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028083.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Xiphophorus couchianus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028083.1&rettype=gff3&retmode=text
+    file: NC_028083.1.gff3
+    sha256: 8f3ac769efd5e6f2c6572abc9b4c4f5296d5ebf277fbea44944a757fb3bea960
+    md5: 2430c7f5d7b6bf1f142d5db61bd3e7d2
+    retrieved: "2026-12-06"

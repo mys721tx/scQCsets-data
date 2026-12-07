@@ -1,0 +1,30 @@
+organism: Syngnathus leptorhynchus
+taxid: 161587
+assembly:
+  accession: GCF_054491065.1
+  name: UIUO_Slep
+  aliases: [GCA_054491065.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM137099.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161587/GCF_054491065.1-RS_2026_07/GCF_054491065.1_UIUO_Slep_genomic.gff.gz
+    md5: 5e2fc02eacb9c4df08d4689f95f0dd25
+    sha256: e2a35e181e3bbe8a76af06b1ca16900fe33e5fc54483245be1db9adebd89c573
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161587/GCF_054491065.1-RS_2026_07/GCF_054491065.1_UIUO_Slep_assembly_report.txt
+    md5: de062f12eb2a48546140bb02e20e1cea
+    sha256: dfd63a4febb4a448971e35e7306c96187f7d43dc83b2323fa053f980a19f66dd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161587/GCF_054491065.1-RS_2026_07/GCF_054491065.1_UIUO_Slep_protein.faa.gz
+    md5: 11bee9fc16d71d4c6a19604a3532f7f8
+    sha256: b65028646efd07c0a6265d71923e126ec1030f79a69c514493557e2875df1b5f
+    retrieved: "2026-12-07"

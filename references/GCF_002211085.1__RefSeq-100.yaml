@@ -1,0 +1,30 @@
+organism: Panicum hallii
+taxid: 206008
+assembly:
+  accession: GCF_002211085.1
+  name: PHallii_v3.1
+  aliases: [GCA_002211085.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/206008/100/GCF_002211085.1_PHallii_v3.1/GCF_002211085.1_PHallii_v3.1_genomic.gff.gz
+    md5: c63e68bbec4b8c8e12b591f8a5a39f7a
+    sha256: ae4b14296b2286cf7296af7db2858c156502fe757ee462a7882c9e6c572a4bc6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/206008/100/GCF_002211085.1_PHallii_v3.1/GCF_002211085.1_PHallii_v3.1_assembly_report.txt
+    md5: 1baf7254d8db76f487dad8e05b2d766c
+    sha256: d58dcf2f75dcd40f26391fdae3605cc37d14d8498f001ac844700b8a95266661
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/206008/100/GCF_002211085.1_PHallii_v3.1/GCF_002211085.1_PHallii_v3.1_protein.faa.gz
+    md5: 721dae341929279dac75ad7a25c0a4f5
+    sha256: d3a7f3abc0f1d0f47c7579bd936e3a8ab414738cabcd2aec1756fef54d2540c3
+    retrieved: "2026-12-07"

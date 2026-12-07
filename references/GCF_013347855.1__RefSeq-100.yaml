@@ -1,0 +1,28 @@
+organism: Anguilla anguilla
+taxid: 7936
+assembly:
+  accession: GCF_013347855.1
+  name: fAngAng1.pri
+  aliases: [GCA_013347855.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_006531.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7936/100/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_genomic.gff.gz
+    md5: 9b82c42ebfa5bcae6f3a22a6efed0ce6
+    sha256: 6eeab56c822e09ae1abf6d0580394ee3006d7bd2f03283aee915865e401173f8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7936/100/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_assembly_report.txt
+    md5: f03254f7036d9ee9cc0c7f2c16a588a0
+    sha256: 71dbea78a2fabe82190a8f7cd8f49defb0a5ad4b152a156f28a5982387b2bec6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7936/100/GCF_013347855.1_fAngAng1.pri/GCF_013347855.1_fAngAng1.pri_protein.faa.gz
+    md5: e62fd60d341d07eb13372c3998b1b520
+    sha256: 0607081abf603421610cfd716fd7cab2b91f417c4016e0916f65639d53fb46c2
+    retrieved: "2026-12-06"

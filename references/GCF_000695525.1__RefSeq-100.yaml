@@ -1,0 +1,30 @@
+organism: Brassica oleracea var. oleracea
+taxid: 109376
+assembly:
+  accession: GCF_000695525.1
+  name: BOL
+  aliases: [GCA_000695525.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_016118.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Brassica oleracea Annotation Release 100. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/695/525/GCF_000695525.1_BOL/GCF_000695525.1_BOL_genomic.gff.gz
+    md5: 9a2c88911c8813d601f44ca89ff9c09d
+    sha256: 73e2f1ea0d0e193068d6005f8f4300271b87e6f9ba364118235d7160b6eca489
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/695/525/GCF_000695525.1_BOL/GCF_000695525.1_BOL_assembly_report.txt
+    md5: bda2c22923f00304325b7693ea5ba744
+    sha256: 37a3813a6f0b6d67ba669ec611bb8724f616cdfdc3d9fcd409a02eb4650aaad0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/695/525/GCF_000695525.1_BOL/GCF_000695525.1_BOL_protein.faa.gz
+    md5: 46a9d1b1c74adf0d01c968d9b31c2cae
+    sha256: 6b0af82012b426a473cab05b75aa93e597f4f3a528aa90e4f3dfdf60e9a2e0f7
+    retrieved: "2026-12-06"

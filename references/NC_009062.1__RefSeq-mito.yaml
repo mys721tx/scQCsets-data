@@ -1,0 +1,21 @@
+organism: Neolamprologus brichardi
+taxid: 32507
+assembly:
+  accession: NC_009062.1
+  name: NC_009062.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009062.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Neolamprologus brichardi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009062.1&rettype=gff3&retmode=text
+    file: NC_009062.1.gff3
+    sha256: 40788a563436f46f8fbc2d75ae06f2a175c1c68c6f6c24f3a92d4823f0e994a3
+    md5: 33e3bbb07b4b91ff4a1d87fd7139094f
+    retrieved: "2026-12-06"

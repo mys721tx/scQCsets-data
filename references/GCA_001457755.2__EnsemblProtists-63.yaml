@@ -1,0 +1,30 @@
+organism: Trypanosoma equiperdum
+taxid: 5694
+assembly:
+  accession: GCA_001457755.2
+  name: Trypanosoma equiperdum OVI V2
+  aliases: [GCF_001457755.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_euglenozoa1_collection/trypanosoma_equiperdum_gca_001457755/Trypanosoma_equiperdum_gca_001457755.Trypanosoma_equiperdum_OVI_V2.63.gff3.gz
+    sum: 4457 851
+    sha256: b040da5885b11c9bd64de3399f497a845648c0929b90c0e70cc657485d54eb9e
+    md5: c1a69cfd513dbaae8f6ee7bd134e7179
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/457/755/GCA_001457755.2_Trypanosoma_equiperdum_OVI_V2/GCA_001457755.2_Trypanosoma_equiperdum_OVI_V2_assembly_report.txt
+    md5: 0a0eb0fe9293a7c3f6f6ccedfe8bf3ed
+    sha256: 0ca734cca328078fc73ecb9aa0606941101f04299387a9db2d02c6add5850078
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_euglenozoa1_collection/trypanosoma_equiperdum_gca_001457755/pep/Trypanosoma_equiperdum_gca_001457755.Trypanosoma_equiperdum_OVI_V2.pep.all.fa.gz
+    sum: 59998 2601
+    sha256: c7735ef86e881c6334c7bbfc4343a4b6dd56d57a3c19dd7f955c11adc09b4901
+    md5: d72ae29423e9e3214dceb14c596ab080
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Salvelinus fontinalis
+taxid: 8038
+assembly:
+  accession: NC_000860.1
+  name: NC_000860.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000860.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Salvelinus fontinalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000860.1&rettype=gff3&retmode=text
+    file: NC_000860.1.gff3
+    sha256: 6de075008e9d4cef877fec05c7612c9bd31ae1f44a34d27c038fd24df84cda30
+    md5: 012a6da6bb28298b1529bc9381a83f47
+    retrieved: "2026-12-06"

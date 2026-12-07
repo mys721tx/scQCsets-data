@@ -1,0 +1,21 @@
+organism: Gigantopelta aegis
+taxid: 1735272
+assembly:
+  accession: NC_060766.1
+  name: NC_060766.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_060766.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gigantopelta aegis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_060766.1&rettype=gff3&retmode=text
+    file: NC_060766.1.gff3
+    sha256: 8447e9099c7f0c497ec21b31e66a6d0a45d7f9f78494f8bfb78b3849c4cea23b
+    md5: 442f9203fe8b1a870f775c5c9a8912b7
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Pristis pectinata
+taxid: 685728
+assembly:
+  accession: NC_027182.1
+  name: NC_027182.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027182.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pristis pectinata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027182.1&rettype=gff3&retmode=text
+    file: NC_027182.1.gff3
+    sha256: e5fe6dd3edaf232f1c6c0982977769a97b87044043c09b1b1949fca4af4224b8
+    md5: c68960809e4a82175151d1602fa7bc17
+    retrieved: "2026-12-07"

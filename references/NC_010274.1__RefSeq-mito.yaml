@@ -1,0 +1,21 @@
+organism: Fistularia commersonii
+taxid: 215343
+assembly:
+  accession: NC_010274.1
+  name: NC_010274.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010274.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fistularia commersonii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010274.1&rettype=gff3&retmode=text
+    file: NC_010274.1.gff3
+    sha256: a6ab40c435f9f970ff416752ed36ffb4746d1f897ea2c017f2f3ee63b5d81a9c
+    md5: e46e1a9eca3e15c01ea5025e99eb047e
+    retrieved: "2026-12-07"

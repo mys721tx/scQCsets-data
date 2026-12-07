@@ -1,0 +1,32 @@
+organism: Xiphophorus maculatus
+taxid: 8083
+assembly:
+  accession: GCA_002775205.2
+  name: X_maculatus-5.0-male
+  aliases: [GCF_002775205.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/xiphophorus_maculatus/Xiphophorus_maculatus.X_maculatus-5.0-male.116.gff3.gz
+    sum: 32983 11879
+    sha256: ad087957045c6af20dfbd267e28697758f4607fb052c47ac13c33beb9931d8f7
+    md5: 7d4271dd3f94c70040fd492f4f6b7f02
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/775/205/GCA_002775205.2_X_maculatus-5.0-male/GCA_002775205.2_X_maculatus-5.0-male_assembly_report.txt
+    md5: 64d8dafcf4f51836857f6f9053b90481
+    sha256: 8fa0898a10dfca134fd565ce0039f2d64d9b4f4b91c5949187526aceea4c8622
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/xiphophorus_maculatus/pep/Xiphophorus_maculatus.X_maculatus-5.0-male.pep.all.fa.gz
+    sum: 47882 10399
+    sha256: 0fa265aed6af0b3d80888b85d37a224c84606d6f3daaac6a1bffefc678c0a40f
+    md5: 99d5578d0ab3ba8b9ed2ee2585670fc7
+    retrieved: "2026-12-06"

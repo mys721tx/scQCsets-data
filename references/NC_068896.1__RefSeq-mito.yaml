@@ -1,0 +1,21 @@
+organism: Lathyrus oleraceus subsp. biflorus
+taxid: 47742
+assembly:
+  accession: NC_068896.1
+  name: NC_068896.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068896.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pisum sativum subsp. elatius voucher JI1092 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068896.1&rettype=gff3&retmode=text
+    file: NC_068896.1.gff3
+    sha256: 56dc6afb4b60d37c65d5aea34c4d019badfeea3fcd631adea47facc3109ff214
+    md5: 5ad0d7c8165195657c1f984423a1adfa
+    retrieved: "2026-12-06"

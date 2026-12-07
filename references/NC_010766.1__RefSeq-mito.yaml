@@ -1,0 +1,21 @@
+organism: Phalangium opilio
+taxid: 118624
+assembly:
+  accession: NC_010766.1
+  name: NC_010766.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010766.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phalangium opilio mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010766.1&rettype=gff3&retmode=text
+    file: NC_010766.1.gff3
+    sha256: cdfbbf6fba8947ff483cbf89fc04ed5eb39aff34a67d3097391122d3266f351b
+    md5: 5f5e55b2a826df75142f347335f19c9b
+    retrieved: "2026-12-07"

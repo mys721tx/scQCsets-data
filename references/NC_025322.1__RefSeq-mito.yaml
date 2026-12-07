@@ -1,0 +1,21 @@
+organism: Plutella xylostella
+taxid: 51655
+assembly:
+  accession: NC_025322.1
+  name: NC_025322.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025322.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plutella xylostella mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025322.1&rettype=gff3&retmode=text
+    file: NC_025322.1.gff3
+    sha256: 3cc169d25c6d6abd1e9f6f125646a42f654c4234791a4364acb8706d141cc3ea
+    md5: 853ff065d463d761e471d15c97ec7d8f
+    retrieved: "2026-12-07"

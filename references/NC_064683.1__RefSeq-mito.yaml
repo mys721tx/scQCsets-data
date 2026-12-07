@@ -1,0 +1,21 @@
+organism: Schistocerca gregaria
+taxid: 7010
+assembly:
+  accession: NC_064683.1
+  name: NC_064683.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064683.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schistocerca gregaria mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064683.1&rettype=gff3&retmode=text
+    file: NC_064683.1.gff3
+    sha256: 59dd0bd6328a65a864b0f296732eb95b8ed0f465b108cda3a5d4f384fbcfee93
+    md5: 4b1298f961e520d8a7e32ee41b71078a
+    retrieved: "2026-12-06"

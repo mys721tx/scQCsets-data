@@ -1,0 +1,30 @@
+organism: Mycetomoellerius zeteki
+taxid: 64791
+assembly:
+  accession: GCF_001594055.1
+  name: Tzet1.0
+  aliases: [GCA_001594055.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64791/GCF_001594055.1-RS_2025_04/GCF_001594055.1_Tzet1.0_genomic.gff.gz
+    md5: 47f383cf5dbe82b1d21700c75a5dc808
+    sha256: 0918083f3ca81d14668d1a53abdc1a1961ae26605931517e465b83f9cdce7a78
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64791/GCF_001594055.1-RS_2025_04/GCF_001594055.1_Tzet1.0_assembly_report.txt
+    md5: 0839ac1e74d05e457dfec9fc0f78e1e3
+    sha256: 56ad1fa2c76a62d38f8518bafcfd0a2682e0c7ffed14b40504508278be72cd5b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64791/GCF_001594055.1-RS_2025_04/GCF_001594055.1_Tzet1.0_protein.faa.gz
+    md5: 3e8748d173918046d702e1d2e3a96ce6
+    sha256: 32b1d0ec645426251653b85b015c35f3e6cd091ebeee5c19d4a55aa527b5e27c
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Ruditapes philippinarum
+taxid: 129788
+assembly:
+  accession: NC_031332.1
+  name: NC_031332.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031332.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ruditapes philippinarum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031332.1&rettype=gff3&retmode=text
+    file: NC_031332.1.gff3
+    sha256: de745b9d073018555557061b393ddda8a073c81ae7838f6a927a608873c16f5c
+    md5: 20112130fa7a4b7de5cc5b1b7d2cf37d
+    retrieved: "2026-12-07"

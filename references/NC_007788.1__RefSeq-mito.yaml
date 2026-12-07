@@ -1,0 +1,21 @@
+organism: Acanthaster planci
+taxid: 133434
+assembly:
+  accession: NC_007788.1
+  name: NC_007788.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007788.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Acanthaster planci mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007788.1&rettype=gff3&retmode=text
+    file: NC_007788.1.gff3
+    sha256: 6960f34c2eaf62c9a2de21d1904e50d43daa7c3446784319dface046ff8beca0
+    md5: a03c5db535f46cc99ba951711a978166
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Panthera tigris
+taxid: 9694
+assembly:
+  accession: NC_010642.1
+  name: NC_010642.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010642.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Panthera tigris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010642.1&rettype=gff3&retmode=text
+    file: NC_010642.1.gff3
+    sha256: 5f36526a254e360467d4c58fc775e9a2cf6e49acb04b9a9979a62eb19adb6577
+    md5: 3646bef79949f4986a433039b8c02e94
+    retrieved: "2026-12-06"

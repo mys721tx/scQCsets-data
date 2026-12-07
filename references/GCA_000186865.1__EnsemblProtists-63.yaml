@@ -1,0 +1,30 @@
+organism: Aureococcus anophagefferens
+taxid: 44056
+assembly:
+  accession: GCA_000186865.1
+  name: v 1.0
+  aliases: [GCF_000186865.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_stramenopiles1_collection/aureococcus_anophagefferens_gca_000186865/Aureococcus_anophagefferens_gca_000186865.v_1.0.63.gff3.gz
+    sum: 20629 1202
+    sha256: 31692c547dec44e6022646fe13ddcd3f8a8d72c034c46b9e245b1f2833c5d2b0
+    md5: 5a685b8b10651b1db58a506dfabd434f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/186/865/GCA_000186865.1_v_1.0/GCA_000186865.1_v_1.0_assembly_report.txt
+    md5: 746006949f283b513307baa6182a8115
+    sha256: c3d27b7903b7cb65c3db1c668ef6217d99158c28709c5256b8e2c78da41ee066
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_stramenopiles1_collection/aureococcus_anophagefferens_gca_000186865/pep/Aureococcus_anophagefferens_gca_000186865.v_1.0.pep.all.fa.gz
+    sum: 25845 3808
+    sha256: 9f5cfa01c71aa8d746dbe83f856e2250fabd5af52c973c704d91d3db96c02d1d
+    md5: 85d183e46f33b1038326056ede8ddc38
+    retrieved: "2026-12-06"

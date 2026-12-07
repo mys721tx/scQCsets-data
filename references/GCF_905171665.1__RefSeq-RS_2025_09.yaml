@@ -1,0 +1,31 @@
+organism: Trachurus trachurus
+taxid: 36212
+assembly:
+  accession: GCF_905171665.1
+  name: fTraTra1.2
+  aliases: [GCA_905171665.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_905171665.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome LR991652.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/665/GCF_905171665.1_fTraTra1.2/GCF_905171665.1_fTraTra1.2_genomic.gff.gz
+    md5: 5e8676e095197d567f715d67df19f5cf
+    sha256: 432726877713b939b4a9b9dce7d225040fadec5cb94a597828710aa95b98178b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/665/GCF_905171665.1_fTraTra1.2/GCF_905171665.1_fTraTra1.2_assembly_report.txt
+    md5: 486a8d29d6c739a0abc95c9f81995764
+    sha256: 0df150c5f4ea2cae20b4b4a88bf223a024340b06622f732b6ed5618f1a0a8ce3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/905/171/665/GCF_905171665.1_fTraTra1.2/GCF_905171665.1_fTraTra1.2_protein.faa.gz
+    md5: 1fad240bf8bba372a045d06af9083df4
+    sha256: e35f7c3f1ceb19740ac91dda5ffbda6ea54a50cc38d15d7a68708814ba7947a0
+    retrieved: "2026-12-06"

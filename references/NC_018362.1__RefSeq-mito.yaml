@@ -1,0 +1,21 @@
+organism: Perna viridis
+taxid: 73031
+assembly:
+  accession: NC_018362.1
+  name: NC_018362.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018362.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Perna viridis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018362.1&rettype=gff3&retmode=text
+    file: NC_018362.1.gff3
+    sha256: 01e7bcd91133ebac9098c71fa3d7b3796d1b22eb9fda314a187bdc3598c4f4e5
+    md5: a57d18c91ecc25ed87da5e9f6cbd9460
+    retrieved: "2026-12-07"

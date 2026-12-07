@@ -1,0 +1,30 @@
+organism: Fulmarus glacialis
+taxid: 30455
+assembly:
+  accession: GCF_000690835.1
+  name: ASM69083v1
+  aliases: [GCA_000690835.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30455/100/GCF_000690835.1_ASM69083v1/GCF_000690835.1_ASM69083v1_genomic.gff.gz
+    md5: dadf7b52ea2976c03add8ff590262a30
+    sha256: 897eb1b983620738644ffe6b399e73b5dcf3e677d485125d0e1221fbe9b396e6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30455/100/GCF_000690835.1_ASM69083v1/GCF_000690835.1_ASM69083v1_assembly_report.txt
+    md5: d9b27acede6c5641e16dc8f65980aa1c
+    sha256: 39ec576ebc38bf4d3f6428831b01c4f079ba8bc79c6a93da545bc53a56f9e40c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30455/100/GCF_000690835.1_ASM69083v1/GCF_000690835.1_ASM69083v1_protein.faa.gz
+    md5: 55b56945f6c407cab8bae8e708999e84
+    sha256: 713071677128fbf7e135250dc9c348a78fa5f182b64fd833918bea9b4a8b0eea
+    retrieved: "2026-12-06"

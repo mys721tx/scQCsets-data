@@ -1,0 +1,32 @@
+organism: Zeugodacus cucurbitae
+taxid: 28588
+assembly:
+  accession: GCA_028554725.2
+  name: idZeuCucr1.2
+  aliases: [GCF_028554725.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/zeugodacus_cucurbitae_gca028554725v2rs/Zeugodacus_cucurbitae_gca028554725v2rs.idZeuCucr1.2.63.gff3.gz
+    sum: 30863 5468
+    sha256: 640871d3978b90d2994fb9a21303c89bc1b54369ac11948b55f20fcde4e017d3
+    md5: 3dcdb429d77810a3073c65d13c98a852
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/028/554/725/GCA_028554725.2_idZeuCucr1.2/GCA_028554725.2_idZeuCucr1.2_assembly_report.txt
+    md5: 54ab3081f5ba6f2d36a010e997ddb00c
+    sha256: 9436bfc3f3e68fce2af97eeeca2dc9e7a3f7b19782601137a62c7fada20090c3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/zeugodacus_cucurbitae_gca028554725v2rs/pep/Zeugodacus_cucurbitae_gca028554725v2rs.idZeuCucr1.2.pep.all.fa.gz
+    sum: 62014 6501
+    sha256: 3f6eb48e4616dc0fb5ff1633fe4913cbbf8a4b8cad5f9f3219d496a1120fafe6
+    md5: aa1d77a8f2fe881949c473c5bbc59816
+    retrieved: "2026-12-06"

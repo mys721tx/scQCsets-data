@@ -1,0 +1,28 @@
+organism: Tachypleus tridentatus
+taxid: 6853
+assembly:
+  accession: GCF_004210375.1
+  name: ASM421037v1
+  aliases: [GCA_004210375.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NC_012574.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6853/GCF_004210375.1-RS_2025_08/GCF_004210375.1_ASM421037v1_genomic.gff.gz
+    md5: 1c5ec6a6ee65b634381ee558fbaaa032
+    sha256: 70a6efbc6473852dee94b373556b847b50b63bdfc4d05e40731f80bdb2204fb8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6853/GCF_004210375.1-RS_2025_08/GCF_004210375.1_ASM421037v1_assembly_report.txt
+    md5: 4fdadb64351030a107d6e9ff4d191589
+    sha256: 4c714a34ee98131512f18b54af9afb45602dbbb27931b2a78e32d8b3c8f57497
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6853/GCF_004210375.1-RS_2025_08/GCF_004210375.1_ASM421037v1_protein.faa.gz
+    md5: 7736a8ca1038e305dfc2259fcc4a288f
+    sha256: e3158f32eb65ccaa2e1b1209f4ed133982a8908b9fb2d92c385b1145f36fb076
+    retrieved: "2026-12-06"

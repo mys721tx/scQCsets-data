@@ -1,0 +1,21 @@
+organism: Cynoglossus semilaevis
+taxid: 244447
+assembly:
+  accession: NC_012825.1
+  name: NC_012825.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012825.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cynoglossus semilaevis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012825.1&rettype=gff3&retmode=text
+    file: NC_012825.1.gff3
+    sha256: dae2db84764dddfb17eed6684401e591d5d5d4c129694580f087fcb0d25b06e4
+    md5: c82792ab642cc13d7ac4d7bd7d9568d1
+    retrieved: "2026-12-07"

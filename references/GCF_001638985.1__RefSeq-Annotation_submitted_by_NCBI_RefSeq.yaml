@@ -1,0 +1,31 @@
+organism: Phycomyces blakesleeanus NRRL 1555(-)
+taxid: 763407
+assembly:
+  accession: GCF_001638985.1
+  name: Phybl2
+  aliases: [GCA_001638985.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_genomic.gff.gz
+    md5: 6f0a66ea5e36f44d6f50554c0091b9b1
+    sha256: cb74ff2857fd3d6d25dae2b477ee4e2f45876cd01246e0bd45b0b26586e9757d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_assembly_report.txt
+    md5: 74c08be41fed60ad6dc07b1a12f1fb67
+    sha256: 4a9f2c0d61643875e2f6e8ff098237d16a3879cf78c144d37c1e2092e4db8fd4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/638/985/GCF_001638985.1_Phybl2/GCF_001638985.1_Phybl2_protein.faa.gz
+    md5: d632a014de2953b2aeb684a93ccc802c
+    sha256: ea2d93e4f30b44bef2fd8bd7e3ba13ea2f80cdc0eb47ea8da4bb9e61f8e7633d
+    retrieved: "2026-12-06"

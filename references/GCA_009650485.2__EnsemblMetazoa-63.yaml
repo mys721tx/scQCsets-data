@@ -1,0 +1,30 @@
+organism: Drosophila albomicans
+taxid: 7291
+assembly:
+  accession: GCA_009650485.2
+  name: ASM965048v2
+  aliases: [GCF_009650485.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_albomicans_gca009650485v2rs/Drosophila_albomicans_gca009650485v2rs.ASM965048v2.63.gff3.gz
+    sum: 33276 4577
+    sha256: 326bc501fa6ebba3b0843c110ef4aebe690a0ed4ac512eb49a46e27a95630398
+    md5: d80241e26c53d6cb0926336131c423d5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/650/485/GCA_009650485.2_ASM965048v2/GCA_009650485.2_ASM965048v2_assembly_report.txt
+    md5: 3d5f5171881dda042086625166c79115
+    sha256: 7b958e4272f8d086cbc5e1d7b11a03ecd7cda5b01748d37bc67caef3c7abe918
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_albomicans_gca009650485v2rs/pep/Drosophila_albomicans_gca009650485v2rs.ASM965048v2.pep.all.fa.gz
+    sum: 63277 6176
+    sha256: 43001191c9562b2a434d6a7792f1c8559820a970950d93b16d243a1c72abe4cf
+    md5: 034e4e779a6ef8228323d05b1dbea88c
+    retrieved: "2026-12-06"

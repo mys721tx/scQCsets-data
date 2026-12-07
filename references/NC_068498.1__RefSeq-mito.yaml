@@ -1,0 +1,21 @@
+organism: Aspergillus alliaceus
+taxid: 209559
+assembly:
+  accession: NC_068498.1
+  name: NC_068498.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068498.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus alliaceus culture CBS:536.65 strain CBS 536.65 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068498.1&rettype=gff3&retmode=text
+    file: NC_068498.1.gff3
+    sha256: a273da72f425ecc9ce171d48d4306fed90aa419bf44758bed854238b3fbe09c3
+    md5: 3defab4d987f1fe415982f56dfc423db
+    retrieved: "2026-12-07"

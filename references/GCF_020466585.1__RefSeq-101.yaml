@@ -1,0 +1,30 @@
+organism: Dendroctonus ponderosae
+taxid: 77166
+assembly:
+  accession: GCF_020466585.1
+  name: Dpon_F_20191213v2
+  aliases: [GCA_020466585.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77166/101/GCF_020466585.1_Dpon_F_20191213v2/GCF_020466585.1_Dpon_F_20191213v2_genomic.gff.gz
+    md5: 6ec6d6e78a3c34b34759eafdb81a7486
+    sha256: b8a18549cb464d96c22b3c85c672e677d347bb5bf2c5b9e2d85b530370d5d5a7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77166/101/GCF_020466585.1_Dpon_F_20191213v2/GCF_020466585.1_Dpon_F_20191213v2_assembly_report.txt
+    md5: 7784ee783723291fa266e969bdfa032a
+    sha256: e3984e44e389cf829fbfe225fd2e70e9695aac959a78df1871dd5110622d0908
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77166/101/GCF_020466585.1_Dpon_F_20191213v2/GCF_020466585.1_Dpon_F_20191213v2_protein.faa.gz
+    md5: c71063c253b9392e4aa34783c3936cd0
+    sha256: 9b7d3b9804992916ea7d1d8412b75f7db386e87d39fc4f193d4fb874f0914fd3
+    retrieved: "2026-12-07"

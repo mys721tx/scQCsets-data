@@ -1,0 +1,21 @@
+organism: Hypomesus transpacificus
+taxid: 137520
+assembly:
+  accession: NC_072210.1
+  name: NC_072210.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_072210.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hypomesus transpacificus isolate NEFC_F20-074 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_072210.1&rettype=gff3&retmode=text
+    file: NC_072210.1.gff3
+    sha256: bcf484dd3b0ddfc896319a9c7c4fa84c10fd8c4162823190bb7b0aa66d02350e
+    md5: b227d0060d9afe0740258910537c0854
+    retrieved: "2026-12-07"

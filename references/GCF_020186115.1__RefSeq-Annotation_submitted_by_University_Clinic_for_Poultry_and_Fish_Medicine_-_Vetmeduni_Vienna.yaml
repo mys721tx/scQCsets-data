@@ -1,0 +1,31 @@
+organism: Histomonas meleagridis
+taxid: 135588
+assembly:
+  accession: GCF_020186115.1
+  name: ASM2018611v1
+  aliases: [GCA_020186115.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_Clinic_for_Poultry_and_Fish_Medicine_-_Vetmeduni_Vienna
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University Clinic for Poultry and Fish Medicine - Vetmeduni Vienna. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/186/115/GCF_020186115.1_ASM2018611v1/GCF_020186115.1_ASM2018611v1_genomic.gff.gz
+    md5: 10b116418973a3764bbb2d85e99ecea5
+    sha256: 00788899629c69a4e43729f655dc88e0b3d1c860acdee6d170417d8feebb5fdd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/186/115/GCF_020186115.1_ASM2018611v1/GCF_020186115.1_ASM2018611v1_assembly_report.txt
+    md5: 24f79eff1197af62fb694b926cdb19ee
+    sha256: 327db1ef139a62d3c017ae90d3ffe08312597d1c7f801561881e14460e40c9da
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/186/115/GCF_020186115.1_ASM2018611v1/GCF_020186115.1_ASM2018611v1_protein.faa.gz
+    md5: 1db8b0184fe4a8a46b265b9480ecf47a
+    sha256: 18e7e274bce8a2951634114177e1007aa5bd87f1714b2cb3afffcf8220c8b7c1
+    retrieved: "2026-12-07"

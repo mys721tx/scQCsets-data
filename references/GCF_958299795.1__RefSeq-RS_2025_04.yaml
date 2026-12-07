@@ -1,0 +1,30 @@
+organism: Porites lutea
+taxid: 51062
+assembly:
+  accession: GCF_958299795.1
+  name: jaPorLute2.1
+  aliases: [GCA_958299795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY283138.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51062/GCF_958299795.1-RS_2025_04/GCF_958299795.1_jaPorLute2.1_genomic.gff.gz
+    md5: c75001639f33173d88fe1158f4a43a4f
+    sha256: c44231eda53655e1c23d4bf846d50779bae37ef395b712019776481575be1325
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51062/GCF_958299795.1-RS_2025_04/GCF_958299795.1_jaPorLute2.1_assembly_report.txt
+    md5: 46bbefd9d2a9083dec4d9605544cf4a5
+    sha256: f799d4dd643bddd40aa4f021f8aedb1c4888f150b4a36f532c2bcc90c5499a12
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51062/GCF_958299795.1-RS_2025_04/GCF_958299795.1_jaPorLute2.1_protein.faa.gz
+    md5: c24e643aa68635c42715afd747fdb5be
+    sha256: 5e8c3379495fa1b1aa37bb407e1ae5ef912fc684964910363fa120bbe4c8e682
+    retrieved: "2026-12-07"

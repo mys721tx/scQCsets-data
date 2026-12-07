@@ -1,0 +1,21 @@
+organism: Salmo trutta
+taxid: 8032
+assembly:
+  accession: NC_024032.1
+  name: NC_024032.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024032.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Salmo trutta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024032.1&rettype=gff3&retmode=text
+    file: NC_024032.1.gff3
+    sha256: e348d5a329dd0f629a7852226658476619e7c852236184bb0624ed9c91a4915b
+    md5: 3e88e9819b41abe7334ad59fc461533e
+    retrieved: "2026-12-06"

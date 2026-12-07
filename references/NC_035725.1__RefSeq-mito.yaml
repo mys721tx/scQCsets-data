@@ -1,0 +1,21 @@
+organism: Phytophthora nicotianae
+taxid: 4792
+assembly:
+  accession: NC_035725.1
+  name: NC_035725.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035725.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phytophthora nicotianae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035725.1&rettype=gff3&retmode=text
+    file: NC_035725.1.gff3
+    sha256: 4649af8bd5e60b2b32b2afc2d45a149227536cc3936bba2472ffb1ef67d7522f
+    md5: 4bd1f621c8650f60392d4c9d22ee8567
+    retrieved: "2026-12-06"

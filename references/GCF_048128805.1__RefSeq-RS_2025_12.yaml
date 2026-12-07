@@ -1,0 +1,30 @@
+organism: Centroberyx gerrardi
+taxid: 166262
+assembly:
+  accession: GCF_048128805.1
+  name: fCenGer3.hap1.cur.20231027
+  aliases: [GCA_048128805.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166262/GCF_048128805.1-RS_2025_12/GCF_048128805.1_fCenGer3.hap1.cur.20231027_genomic.gff.gz
+    md5: d02b39b9174215db3030594838c74eb9
+    sha256: 490660f958c950083e908470ba04543e395b6f23e7b4398da23eabd2a9890b74
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166262/GCF_048128805.1-RS_2025_12/GCF_048128805.1_fCenGer3.hap1.cur.20231027_assembly_report.txt
+    md5: dd1a4d48a6b06862321c4f5896ae8a82
+    sha256: 3ce4d902339ba7241a835d1216c4478db8f52d662da23383ee8137207ab1dda7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166262/GCF_048128805.1-RS_2025_12/GCF_048128805.1_fCenGer3.hap1.cur.20231027_protein.faa.gz
+    md5: d6f06b8c00509d5f018d523c720b5de5
+    sha256: b6b40d3553ba3fca3710f9f6f01ffcf7a25ee93afdb9a0ccfa278c394ba499b1
+    retrieved: "2026-12-07"

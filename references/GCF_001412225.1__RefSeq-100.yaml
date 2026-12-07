@@ -1,0 +1,30 @@
+organism: Nicrophorus vespilloides
+taxid: 110193
+assembly:
+  accession: GCF_001412225.1
+  name: Nicve_v1.0
+  aliases: [GCA_001412225.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LJCH01001863.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110193/100/GCF_001412225.1_Nicve_v1.0/GCF_001412225.1_Nicve_v1.0_genomic.gff.gz
+    md5: 1874878a7b500da879950705f5b5937f
+    sha256: 3c682d31f60683a928d182cc5ede4237b626cf44a616c0fe84c88d5d8907d99f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110193/100/GCF_001412225.1_Nicve_v1.0/GCF_001412225.1_Nicve_v1.0_assembly_report.txt
+    md5: 086f2100e630c9d85169fc7bd5285ba4
+    sha256: d0b741200c168117d364146a7d33a3a085efb3cebedce54b425b3cb248729f4e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110193/100/GCF_001412225.1_Nicve_v1.0/GCF_001412225.1_Nicve_v1.0_protein.faa.gz
+    md5: 61bc4d23bd8aa778bff1a02c948f8e88
+    sha256: 5a89591db401d9e0468d18d179fca037fceff8ee386e1b2909504e81a7b5a0dc
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Cryptomonas paramaecium
+taxid: 2898
+assembly:
+  accession: GCF_000194455.1
+  name: ASM19445v1
+  aliases: [GCA_000194455.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+plastid: NC_013703.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/194/455/GCF_000194455.1_ASM19445v1/GCF_000194455.1_ASM19445v1_genomic.gff.gz
+    md5: 399aa4acc96a555039a5837e186b5397
+    sha256: a7693eb8e803bae64fbfa67c4724fb840d1ec85aaff9e73b1ccc6028d4bbc916
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/194/455/GCF_000194455.1_ASM19445v1/GCF_000194455.1_ASM19445v1_assembly_report.txt
+    md5: 458aadbd301548d79436f1dd322671dc
+    sha256: d1df0d4a4087591d74a42a07126941065c2fc1f846f65facc637535d73e90ae5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/194/455/GCF_000194455.1_ASM19445v1/GCF_000194455.1_ASM19445v1_protein.faa.gz
+    md5: f8c48258596c24c18e9b7875dc78ccd7
+    sha256: 06775d194fc10dddab7f5e0e05564f7753cb46a6458d9074526d59234a4d8fa1
+    retrieved: "2026-12-06"

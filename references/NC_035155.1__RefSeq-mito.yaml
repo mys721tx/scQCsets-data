@@ -1,0 +1,21 @@
+organism: Sclerotinia sclerotiorum 1980 UF-70
+taxid: 665079
+assembly:
+  accession: NC_035155.1
+  name: NC_035155.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035155.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sclerotinia sclerotiorum 1980 UF-70 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035155.1&rettype=gff3&retmode=text
+    file: NC_035155.1.gff3
+    sha256: 9f4bfeaad11de3caca5d5942de2ee3a3b73f0c4ca69305b55bf5548ac23de5e6
+    md5: 03b3c682787fb8350b233f584b46a20b
+    retrieved: "2026-12-06"

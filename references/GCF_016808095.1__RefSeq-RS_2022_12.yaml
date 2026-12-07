@@ -1,0 +1,29 @@
+organism: Vigna angularis
+taxid: 3914
+assembly:
+  accession: GCF_016808095.1
+  name: ASM1680809v1
+  aliases: [GCA_016808095.1]
+annotation:
+  source: RefSeq
+  release: RS_2022_12
+mito: NC_021092.1
+plastid: NC_021091.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3914/GCF_016808095.1-RS_2022_12/GCF_016808095.1_ASM1680809v1_genomic.gff.gz
+    md5: 59faa017767dbd8e4de1c3f1ce3998e5
+    sha256: a00a3d146d2a72bc3a4cac39219c9ac2efe1765cfc5d353207324b9f60fa66d4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3914/GCF_016808095.1-RS_2022_12/GCF_016808095.1_ASM1680809v1_assembly_report.txt
+    md5: 244605384d084a64181a37ca84007155
+    sha256: a214289af2a574c5672f4441dcf53c0c178c65f75aed359cac63e1ba1632d700
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3914/GCF_016808095.1-RS_2022_12/GCF_016808095.1_ASM1680809v1_protein.faa.gz
+    md5: aecd3cc8180deb33a66a1ad868a0bc72
+    sha256: 9684b339c0cbd582f3e384315a3d698d8662fca98eef1cad89cd4bccfe91ea05
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Microchloropsis gaditana
+taxid: 72520
+assembly:
+  accession: GCA_000240725.1
+  name: ASM24072v1
+  aliases: [GCF_000240725.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_stramenopiles1_collection/nannochloropsis_gaditana_ccmp526_gca_000240725/Nannochloropsis_gaditana_ccmp526_gca_000240725.ASM24072v1.63.gff3.gz
+    sum: 62287 550
+    sha256: f1a9e6d67952ce92332920133d8e067d6091a065d201c153999f84eb8e962de2
+    md5: f29379892570a421f157924aa9a77b80
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/240/725/GCA_000240725.1_ASM24072v1/GCA_000240725.1_ASM24072v1_assembly_report.txt
+    md5: 5705ac408f5c54e505a6c75faf0904ce
+    sha256: 3f816bcf5ac90a05d4e0ccbdc370cb9c99d0ec414a7660e5f234529d4f70fc56
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_stramenopiles1_collection/nannochloropsis_gaditana_ccmp526_gca_000240725/pep/Nannochloropsis_gaditana_ccmp526_gca_000240725.ASM24072v1.pep.all.fa.gz
+    sum: 9349 766
+    sha256: 4f57727d17114c0d96dced9b95d63dec3ff5855c1e68c7997aeb170b580eb017
+    md5: 22738fa653a7e83e0b8054b974fbbc53
+    retrieved: "2026-12-07"

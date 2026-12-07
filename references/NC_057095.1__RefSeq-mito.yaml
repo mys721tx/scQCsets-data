@@ -1,0 +1,21 @@
+organism: Bipolaris oryzae
+taxid: 101162
+assembly:
+  accession: NC_057095.1
+  name: NC_057095.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_057095.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bipolaris oryzae culture ATCC:44560 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_057095.1&rettype=gff3&retmode=text
+    file: NC_057095.1.gff3
+    sha256: aca9ab8bb427899a3ba275ccc2b9d250bb92df149f42e30a81e655afd7a1a045
+    md5: 0cfa1920376cc002ae973003ab5d8953
+    retrieved: "2026-12-07"

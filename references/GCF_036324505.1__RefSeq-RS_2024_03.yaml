@@ -1,0 +1,28 @@
+organism: Eleginops maclovinus
+taxid: 56733
+assembly:
+  accession: GCF_036324505.1
+  name: JC_Emac_rtc_rv5
+  aliases: [GCA_036324505.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: NC_033386.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56733/GCF_036324505.1-RS_2024_03/GCF_036324505.1_JC_Emac_rtc_rv5_genomic.gff.gz
+    md5: cb02c321f58c6fa226ef475f95e05288
+    sha256: 61eb17936159b7dae7cfff7c3ea47c196fe3bbc2da2b5a47091aeda484de5d01
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56733/GCF_036324505.1-RS_2024_03/GCF_036324505.1_JC_Emac_rtc_rv5_assembly_report.txt
+    md5: 3197f148bd634e19a7dab8853efd2aa3
+    sha256: 3b4a36c9e4f46d7f80036e5dcfa24d967b2fb866f8eece43073a3e1ff3e8d4b3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56733/GCF_036324505.1-RS_2024_03/GCF_036324505.1_JC_Emac_rtc_rv5_protein.faa.gz
+    md5: c7319a50acdc55edabd7a7b0ef8059af
+    sha256: bab4be3b3a2476bdbcf9f2daca8aea391d2c76e6680f1c5647b523fac4575984
+    retrieved: "2026-12-07"

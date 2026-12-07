@@ -1,0 +1,21 @@
+organism: Alexandromys fortis calamorum
+taxid: 3241090
+assembly:
+  accession: NC_015243.1
+  name: NC_015243.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015243.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Microtus fortis calamorum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015243.1&rettype=gff3&retmode=text
+    file: NC_015243.1.gff3
+    sha256: 3753c3b75400789eb3236e82115c3ba45593c5681bb50498830cf4c4388414bc
+    md5: 56ee9fa454adfac84d809697cf53fb75
+    retrieved: "2026-12-07"

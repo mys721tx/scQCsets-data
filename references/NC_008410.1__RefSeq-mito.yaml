@@ -1,0 +1,21 @@
+organism: Bufo gargarizans
+taxid: 30331
+assembly:
+  accession: NC_008410.1
+  name: NC_008410.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008410.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bufo gargarizans mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008410.1&rettype=gff3&retmode=text
+    file: NC_008410.1.gff3
+    sha256: 6807f633a994269c1e4d65e698346f31bb0507d7609e8e01edfd376174964478
+    md5: b1149f5019a4ede06da70f8176eb66e9
+    retrieved: "2026-12-06"

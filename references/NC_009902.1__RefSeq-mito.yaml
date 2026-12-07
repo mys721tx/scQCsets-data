@@ -1,0 +1,21 @@
+organism: Babesia bovis T2Bo
+taxid: 484906
+assembly:
+  accession: NC_009902.1
+  name: NC_009902.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009902.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Babesia bovis T2Bo mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009902.1&rettype=gff3&retmode=text
+    file: NC_009902.1.gff3
+    sha256: 61c7da05c518375cfda91d60e9a507feaf78d1338eda55b605019c01932a27bf
+    md5: e7d1c2b2dba94200e66077e212d311a0
+    retrieved: "2026-12-06"

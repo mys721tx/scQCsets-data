@@ -1,0 +1,30 @@
+organism: Sphaeramia orbicularis
+taxid: 375764
+assembly:
+  accession: GCF_902148855.1
+  name: fSphaOr1.1
+  aliases: [GCA_902148855.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/375764/GCF_902148855.1-RS_2025_07/GCF_902148855.1_fSphaOr1.1_genomic.gff.gz
+    md5: 0bd60e2804d52c92b7a37764e4ef39a6
+    sha256: 450a52dc88c48d7060c8455dfd3a76b207d00479959f2b27e1d1d8ae6397e354
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/375764/GCF_902148855.1-RS_2025_07/GCF_902148855.1_fSphaOr1.1_assembly_report.txt
+    md5: 2f47610ed09eb210120134133b47b1ea
+    sha256: 958176a206f383d51d043537d00b7fd42ef156e64a148088466d2933a322b8a0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/375764/GCF_902148855.1-RS_2025_07/GCF_902148855.1_fSphaOr1.1_protein.faa.gz
+    md5: a455122dd6bd313988b563278922c88b
+    sha256: 97ed56aacb4063d7091bf1bd9b0554ed7dcc4f75ea9a3c0341eb85c50ded7a81
+    retrieved: "2026-12-07"

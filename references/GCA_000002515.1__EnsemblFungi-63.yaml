@@ -1,0 +1,32 @@
+organism: Kluyveromyces lactis
+taxid: 28985
+assembly:
+  accession: GCA_000002515.1
+  name: ASM251v1
+  aliases: [GCF_000002515.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/kluyveromyces_lactis_gca_000002515/Kluyveromyces_lactis_gca_000002515.ASM251v1.63.gff3.gz
+    sum: 1148 328
+    sha256: e2808daaa143ed4f560b571468b7df87e3760b53d6eead730f676cc316696067
+    md5: 92d7cb68570d9d7e823405ef5b179faf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/515/GCA_000002515.1_ASM251v1/GCA_000002515.1_ASM251v1_assembly_report.txt
+    md5: a54a24ca32e252cf6d987b09b3674fa5
+    sha256: ef347a07e718804f87dabafa5429776fc5b2d07ff8f9c320cded178b439d79dd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/kluyveromyces_lactis_gca_000002515/pep/Kluyveromyces_lactis_gca_000002515.ASM251v1.pep.all.fa.gz
+    sum: 59576 1639
+    sha256: 3a5e53f14f60cbda339410f8fd218286225e64e53da17aa55b143c9977ca2eb3
+    md5: 851bdab67a25531b58135db32eb07326
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Drosophila subobscura
+taxid: 7241
+assembly:
+  accession: GCA_008121235.1
+  name: UCBerk_Dsub_1.0
+  aliases: [GCF_008121235.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_subobscura_gca008121235v1rs/Drosophila_subobscura_gca008121235v1rs.UCBerk_Dsub_1.0.63.gff3.gz
+    sum: 7298 4176
+    sha256: eee875cf938a7fefbf4a754a55365ee4c3a8229b9175e7a29973f81a69c512cc
+    md5: 6044462c6a4bdeedd5ff09833cd58f89
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/121/235/GCA_008121235.1_UCBerk_Dsub_1.0/GCA_008121235.1_UCBerk_Dsub_1.0_assembly_report.txt
+    md5: 3f9cc1f68d573cea71c4ee49c4a8f0fe
+    sha256: 13f2ae07dacb1074c9691bdac2d09643f8bba321e549daafb2dc17bb3fe3a2e5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_subobscura_gca008121235v1rs/pep/Drosophila_subobscura_gca008121235v1rs.UCBerk_Dsub_1.0.pep.all.fa.gz
+    sum: 59904 5889
+    sha256: 555eaf81281f749fd2474a11b3d6b68a0a939c3e3ce6b9784d472fd5b13d301a
+    md5: 1e2970667f1d428b2d14cf7e139389d1
+    retrieved: "2026-12-06"

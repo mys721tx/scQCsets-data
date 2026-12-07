@@ -1,0 +1,30 @@
+organism: Delphinapterus leucas
+taxid: 9749
+assembly:
+  accession: GCF_059928025.1
+  name: BTC_Dleu_Yukka2
+  aliases: [GCA_059928025.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM187785.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9749/GCF_059928025.1-RS_2026_10/GCF_059928025.1_BTC_Dleu_Yukka2_genomic.gff.gz
+    md5: 4c5691012d5acd650fb44433f2cfd04e
+    sha256: 743bcd10217e79d68ae80e92bb14fd175a1d65ac94a03bca2dc2278a9f59a88a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9749/GCF_059928025.1-RS_2026_10/GCF_059928025.1_BTC_Dleu_Yukka2_assembly_report.txt
+    md5: 45b40f8be6f52d2bad89ee5499ae4322
+    sha256: 8daefb87295485bcf47e26b01d0a4b867b1ef4c711d85cf371710a6b20913ca8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9749/GCF_059928025.1-RS_2026_10/GCF_059928025.1_BTC_Dleu_Yukka2_protein.faa.gz
+    md5: 5c8e9a2e56ec427af56df70fdcbc8b2c
+    sha256: 710dd269933495ed39a60fa1d7cf3fb921d29bc37b269c469f0da9c7ccde3b47
+    retrieved: "2026-12-06"

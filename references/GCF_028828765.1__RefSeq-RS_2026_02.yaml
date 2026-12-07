@@ -1,0 +1,30 @@
+organism: Penicillium canescens
+taxid: 5083
+assembly:
+  accession: GCF_028828765.1
+  name: ASM2882876v1
+  aliases: [GCA_028828765.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NC_059911.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028828765.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/765/GCF_028828765.1_ASM2882876v1/GCF_028828765.1_ASM2882876v1_genomic.gff.gz
+    md5: 209cdb987c8b97ab53aee96047f07355
+    sha256: a3683610d191b1a1837364bd2c5be9aa6fb0ed8d432eb27b0c1be8a3797359c4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/765/GCF_028828765.1_ASM2882876v1/GCF_028828765.1_ASM2882876v1_assembly_report.txt
+    md5: 250910a1fbb378e9292aca597ff0601a
+    sha256: 9dfe25b6f18d2ec932159a596f4be4b9e25f35576ae15470f6fcafa04adb8e71
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/765/GCF_028828765.1_ASM2882876v1/GCF_028828765.1_ASM2882876v1_protein.faa.gz
+    md5: bf6e077987e11cb0b1fb4fc2768118e6
+    sha256: 56525675a1a0bfd8b898d50a9feeb4e812b6fa6224e83402f199b7f3139b53ca
+    retrieved: "2026-12-06"

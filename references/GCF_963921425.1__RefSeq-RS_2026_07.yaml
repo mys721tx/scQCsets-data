@@ -1,0 +1,30 @@
+organism: Dryas octopetala
+taxid: 57948
+assembly:
+  accession: GCF_963921425.1
+  name: drDryOcto1.1
+  aliases: [GCA_963921425.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY992841.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57948/GCF_963921425.1-RS_2026_07/GCF_963921425.1_drDryOcto1.1_genomic.gff.gz
+    md5: 7f7d08715050e57cae2deb86923e7580
+    sha256: fc1d2b5927db8ff62eca519e9fe1a4d3cf9d090a6c50b170c1ff31d1e1c3c624
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57948/GCF_963921425.1-RS_2026_07/GCF_963921425.1_drDryOcto1.1_assembly_report.txt
+    md5: 115dc91ebd346731bed5ff31c4dd922f
+    sha256: 2f02337b30eaff0c14f36cb03bb34ba8e20452ccf3e9d45f3a0451503f1d833b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57948/GCF_963921425.1-RS_2026_07/GCF_963921425.1_drDryOcto1.1_protein.faa.gz
+    md5: 67ea644936522395d9723c7a52ea6dd9
+    sha256: eb02790bc825efaacdbbeb6834b7addab2631e98d711a814f00a5f6977859517
+    retrieved: "2026-12-07"

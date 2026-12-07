@@ -1,0 +1,30 @@
+organism: Prunus avium
+taxid: 42229
+assembly:
+  accession: GCF_965620075.1
+  name: drPruAviu1.hap1.1
+  aliases: [GCA_965620075.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ278095.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42229/GCF_965620075.1-RS_2026_09/GCF_965620075.1_drPruAviu1.hap1.1_genomic.gff.gz
+    md5: b1cc6e0e7eaf914ebfb9444c0bdd99ac
+    sha256: ac03595ce5d8411c3c1de5de4f8413c2e6b7afa582f4ea385b15bfd62f92b23f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42229/GCF_965620075.1-RS_2026_09/GCF_965620075.1_drPruAviu1.hap1.1_assembly_report.txt
+    md5: 9e1ff3a1da7d9d4b80df182bdb042c37
+    sha256: c6b8de875c48224ad3bcea2bae4cd1e57e8858501d46e516bb4f2afd1d29d834
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42229/GCF_965620075.1-RS_2026_09/GCF_965620075.1_drPruAviu1.hap1.1_protein.faa.gz
+    md5: 0a2f04024d3590e83fb9c469201ad398
+    sha256: 071008bf0671919a10de11086730164418011603d615d18ba2c93b5f4987196d
+    retrieved: "2026-12-06"

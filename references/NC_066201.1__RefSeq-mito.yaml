@@ -1,0 +1,21 @@
+organism: Nasonia vitripennis
+taxid: 7425
+assembly:
+  accession: NC_066201.1
+  name: NC_066201.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066201.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nasonia vitripennis strain AsymCx mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066201.1&rettype=gff3&retmode=text
+    file: NC_066201.1.gff3
+    sha256: 9aaac2b235198b8377719476e2bad799fb47b960743e2587aa8d861db1ff8aa7
+    md5: f69ffb4094fb9d6e018c5015d1493a8e
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Kazachstania africana CBS 2517
+taxid: 1071382
+assembly:
+  accession: GCF_000304475.1
+  name: Ka_CBS2517
+  aliases: [GCA_000304475.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Wolfe_Laboratory,_Smurfit_Institute_of_Genetics,_Trinity_College_Dublin,_Ireland
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Wolfe Laboratory, Smurfit Institute of Genetics, Trinity College Dublin, Ireland. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/304/475/GCF_000304475.1_Ka_CBS2517/GCF_000304475.1_Ka_CBS2517_genomic.gff.gz
+    md5: 15a6947d5b2d1138b0ee6ffdbb525ed7
+    sha256: 3b02071e54cbd15b72054d8cde6defdd9dcf9832a7866430ceefef20b4b1e0d2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/304/475/GCF_000304475.1_Ka_CBS2517/GCF_000304475.1_Ka_CBS2517_assembly_report.txt
+    md5: 105890184e17b77fd71ff112bc0c0e65
+    sha256: 0aa4a9cf33e6198d74ed8b7b6367318bc031837d4304664ffbdab087cc593a9d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/304/475/GCF_000304475.1_Ka_CBS2517/GCF_000304475.1_Ka_CBS2517_protein.faa.gz
+    md5: 1064192b2750e6f720f3aefe9c20bb65
+    sha256: 4bde3d371cccae3b0743d8b83f05ada8632eaddff075d126011ce9ee60b39616
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Drosophila subobscura
+taxid: 7241
+assembly:
+  accession: GCF_008121235.1
+  name: UCBerk_Dsub_1.0
+  aliases: [GCA_008121235.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_045530.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7241/100/GCF_008121235.1_UCBerk_Dsub_1.0/GCF_008121235.1_UCBerk_Dsub_1.0_genomic.gff.gz
+    md5: ace1b288ecfb24c982da57c41de1ea96
+    sha256: 97a77a5c7ac10a8dec5e1be6b3334c3fbe66b24969ef8a1895f683c81b07f316
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7241/100/GCF_008121235.1_UCBerk_Dsub_1.0/GCF_008121235.1_UCBerk_Dsub_1.0_assembly_report.txt
+    md5: 3f9cc1f68d573cea71c4ee49c4a8f0fe
+    sha256: 13f2ae07dacb1074c9691bdac2d09643f8bba321e549daafb2dc17bb3fe3a2e5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7241/100/GCF_008121235.1_UCBerk_Dsub_1.0/GCF_008121235.1_UCBerk_Dsub_1.0_protein.faa.gz
+    md5: d45462228a90765fd4fab888f0653c93
+    sha256: c446b0aacfb577f725ca80dcc503bafc3480b5f337010ae40e7b6495033831c6
+    retrieved: "2026-12-06"

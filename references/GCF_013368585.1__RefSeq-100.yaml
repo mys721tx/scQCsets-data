@@ -1,0 +1,30 @@
+organism: Megalops cyprinoides
+taxid: 118141
+assembly:
+  accession: GCF_013368585.1
+  name: fMegCyp1.pri
+  aliases: [GCA_013368585.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM023770.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118141/100/GCF_013368585.1_fMegCyp1.pri/GCF_013368585.1_fMegCyp1.pri_genomic.gff.gz
+    md5: 5b748125920be7b3fcb4d59aafd6c672
+    sha256: 16818691145b65bf40fc01e59cea6afb5e29a21fe848231c3335020e6efb63c8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118141/100/GCF_013368585.1_fMegCyp1.pri/GCF_013368585.1_fMegCyp1.pri_assembly_report.txt
+    md5: cc71d334eb0c3f25144b7499cb9c96b4
+    sha256: 3e5915d43749d38c911772a0b000350f7d02781010a9d0a2ad2456ad0c8574f8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118141/100/GCF_013368585.1_fMegCyp1.pri/GCF_013368585.1_fMegCyp1.pri_protein.faa.gz
+    md5: 663e7ec3dcf7594b7170ec104dd3ef5a
+    sha256: 4894d628ebca08fbf1eaea33abbc899206c5af4d7cfd0328428677286c86bc51
+    retrieved: "2026-12-07"

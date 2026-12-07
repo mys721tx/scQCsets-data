@@ -1,0 +1,30 @@
+organism: Uloborus diversus
+taxid: 327109
+assembly:
+  accession: GCA_026930045.1
+  name: Udiv.v.3.1
+  aliases: [GCF_026930045.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/uloborus_diversus_gca026930045v1rs/Uloborus_diversus_gca026930045v1rs.Udiv.v.3.1.63.gff3.gz
+    sum: 8888 5554
+    sha256: bcaf98121125d049caf0f0097f004a02601c7bd610d665ff5bd38ce7cf1752b3
+    md5: ef5ef70eb0d4cd33d1a685c6b13f5a9d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/930/045/GCA_026930045.1_Udiv.v.3.1/GCA_026930045.1_Udiv.v.3.1_assembly_report.txt
+    md5: 65cf89af5cf30461a3cd833f90089484
+    sha256: 8c424306a130ef702f0a122206896a6df750dd12a6c04e7c7fba67a0f9b2542a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/uloborus_diversus_gca026930045v1rs/pep/Uloborus_diversus_gca026930045v1rs.Udiv.v.3.1.pep.all.fa.gz
+    sum: 46454 6149
+    sha256: fb807d062d0269b5902f92a6a39cb0b43fcf7faaa776bef69d90607554da5b33
+    md5: ff4fcea273adaff750027d6272b62f0c
+    retrieved: "2026-12-07"

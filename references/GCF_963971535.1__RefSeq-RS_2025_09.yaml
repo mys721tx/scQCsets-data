@@ -1,0 +1,31 @@
+organism: Notolepis coatsorum
+taxid: 948063
+assembly:
+  accession: GCF_963971535.1
+  name: fNotCoa1.1
+  aliases: [GCA_963971535.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963971535.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ020603.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/971/535/GCF_963971535.1_fNotCoa1.1/GCF_963971535.1_fNotCoa1.1_genomic.gff.gz
+    md5: e0757478c77fdddd2a0d48844c7c7f72
+    sha256: 0e18cc063b3b93c05e05c83534bc64d29d579de1a1ab23cd17033570baa409ea
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/971/535/GCF_963971535.1_fNotCoa1.1/GCF_963971535.1_fNotCoa1.1_assembly_report.txt
+    md5: d1958583f7b46332558c0e388e633890
+    sha256: 6a66b101e6d330273c702ff160f88bc29178db62d45e794d37f400ccd82d719c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/971/535/GCF_963971535.1_fNotCoa1.1/GCF_963971535.1_fNotCoa1.1_protein.faa.gz
+    md5: e398666b9f227eec7f0df88ff1eeb7ba
+    sha256: faf0ec22322d6768b2dfb4beb29d039ca4b49befbee58b714bfad77c048540cd
+    retrieved: "2026-12-07"

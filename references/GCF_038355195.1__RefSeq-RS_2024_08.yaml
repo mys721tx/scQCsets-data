@@ -1,0 +1,28 @@
+organism: Osmerus mordax
+taxid: 8014
+assembly:
+  accession: GCF_038355195.1
+  name: fOsmMor3.pri
+  aliases: [GCA_038355195.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: NC_015246.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8014/GCF_038355195.1-RS_2024_08/GCF_038355195.1_fOsmMor3.pri_genomic.gff.gz
+    md5: 5280eb49cc883f9a6f1e3a88033de1af
+    sha256: 270ad8facffd7a7c1119ffa7458adc70a3245c9a0835354b6f51fe68d381d1ef
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8014/GCF_038355195.1-RS_2024_08/GCF_038355195.1_fOsmMor3.pri_assembly_report.txt
+    md5: 9cd65f82c7d27445dec38aa5e11895ae
+    sha256: 01bb73f2e1e307e01789c2bd10f04d706aa81ef9a146466d39f32e87697ffa3f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8014/GCF_038355195.1-RS_2024_08/GCF_038355195.1_fOsmMor3.pri_protein.faa.gz
+    md5: 7ebd11920968c6406df26d61723e76ca
+    sha256: ee0b33a34139561e90c8d92740c814e3cf900fbfdfd104fe98da9e59f99c8f59
+    retrieved: "2026-12-06"

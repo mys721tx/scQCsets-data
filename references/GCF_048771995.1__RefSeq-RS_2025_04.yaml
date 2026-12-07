@@ -1,0 +1,30 @@
+organism: Taeniopygia guttata
+taxid: 59729
+assembly:
+  accession: GCF_048771995.1
+  name: bTaeGut7.mat
+  aliases: [GCA_048771995.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM109829.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59729/GCF_048771995.1-RS_2025_04/GCF_048771995.1_bTaeGut7.mat_genomic.gff.gz
+    md5: 60e4c1d32ab1d884db5aac1004b6312a
+    sha256: ace616263ccda96292fbd39878f648df98eab10cb3df6d2ee956e2c3579f9d2d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59729/GCF_048771995.1-RS_2025_04/GCF_048771995.1_bTaeGut7.mat_assembly_report.txt
+    md5: 95318679e3f92cceee89518d5450cbd9
+    sha256: 3d0603b44e181e90f81ee402204d49bf31b3ab51bb18250b29357913049cb3fe
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59729/GCF_048771995.1-RS_2025_04/GCF_048771995.1_bTaeGut7.mat_protein.faa.gz
+    md5: a439af2ad63c1756ed4407d439d84880
+    sha256: 60e4212e11da6f7bb5c38777e628db5570d75e1e735ea85fa9e91df021032019
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Oculina patagonica
+taxid: 130080
+assembly:
+  accession: GCF_052425735.1
+  name: crgOcupat
+  aliases: [GCA_052425735.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/130080/GCF_052425735.1-RS_2025_12/GCF_052425735.1_crgOcupat_genomic.gff.gz
+    md5: 9d5428624c1fb5cf34b7b5459e7246c3
+    sha256: 823189fec909ef0b97d3842e2156de63c18ace59c7f77c1bcb05f037d66d56c3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/130080/GCF_052425735.1-RS_2025_12/GCF_052425735.1_crgOcupat_assembly_report.txt
+    md5: 4fc6fe3c2c6aae82b4aa5a4c19d3cd11
+    sha256: 2647c336755619273efd7ce6a0cc3bc6a0c3a7b421a4aadc9e23ceba63d58153
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/130080/GCF_052425735.1-RS_2025_12/GCF_052425735.1_crgOcupat_protein.faa.gz
+    md5: fc8cf1f874c340066e906d0ecadefec6
+    sha256: e283df2a23f2b591e75cdb05a3e51958b72ec028d5dc7cc41f5fd350f264f89d
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Peromyscus eremicus
+taxid: 42410
+assembly:
+  accession: GCF_949786415.1
+  name: PerEre_H2_v1
+  aliases: [GCA_949786415.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: NC_047188.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42410/GCF_949786415.1-RS_2023_08/GCF_949786415.1_PerEre_H2_v1_genomic.gff.gz
+    md5: e064a29520fc74ccb8642aa9fe0598c5
+    sha256: 1a954f6d05daeff9a8c9f7f08733d4e0ba6cff9eb9b91a9389fe9b91e3607231
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42410/GCF_949786415.1-RS_2023_08/GCF_949786415.1_PerEre_H2_v1_assembly_report.txt
+    md5: 2876a6aebfbae85e7236896ef774133b
+    sha256: 75ec729f6869e3eefe5198b09fb567a865b982c58ace419f433f8dab610bc4ac
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42410/GCF_949786415.1-RS_2023_08/GCF_949786415.1_PerEre_H2_v1_protein.faa.gz
+    md5: ae80cd44cd4001eab0bb89463a0647e0
+    sha256: cf8f8e8cb4682161d989be8f0963c42b340ee24f21df71ecdbf57eb0c061a835
+    retrieved: "2026-12-06"

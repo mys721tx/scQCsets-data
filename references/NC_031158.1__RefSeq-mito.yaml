@@ -1,0 +1,21 @@
+organism: Ipomoea nil
+taxid: 35883
+assembly:
+  accession: NC_031158.1
+  name: NC_031158.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031158.1
+members: null
+categories: [mito]
+notes:
+  - 'NCBI titles the record "Ipomoea nil mitochondrial DNA, complete sequence, cultivar: Tokyo-kokei standard". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.'
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031158.1&rettype=gff3&retmode=text
+    file: NC_031158.1.gff3
+    sha256: 40689c0dc0f1f10b1b8c0059e8649c01409452703133142563e3ffb8cc63bacf
+    md5: 55039ac778c27f66a4c0234c011e6f23
+    retrieved: "2026-12-06"

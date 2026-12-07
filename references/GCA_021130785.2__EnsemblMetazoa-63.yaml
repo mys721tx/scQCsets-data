@@ -1,0 +1,32 @@
+organism: Homalodisca vitripennis
+taxid: 197043
+assembly:
+  accession: GCA_021130785.2
+  name: UT_GWSS_2.1
+  aliases: [GCF_021130785.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/homalodisca_vitripennis_gca021130785v2rs/Homalodisca_vitripennis_gca021130785v2rs.UT_GWSS_2.1.63.gff3.gz
+    sum: 22008 8162
+    sha256: 69779b2d2e8812ff8f0f7e1992129f36dc2a0606bab25cdc184e9ae9b973071c
+    md5: 058d9009f291865315cece14cbb959be
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/130/785/GCA_021130785.2_UT_GWSS_2.1/GCA_021130785.2_UT_GWSS_2.1_assembly_report.txt
+    md5: 87d909b26ee5629fe4bc21ef074cff70
+    sha256: fd215c6d630615903e593960a8db37c240ea3b7b167dd8042e389b69315e6cdb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/homalodisca_vitripennis_gca021130785v2rs/pep/Homalodisca_vitripennis_gca021130785v2rs.UT_GWSS_2.1.pep.all.fa.gz
+    sum: 56367 7190
+    sha256: ef1b7b43c764353022274621ab4ddd76c43c13e1b54a02fe2dccdffe10e8b2ee
+    md5: 536d6e13c87b53240b3301c977eeaa34
+    retrieved: "2026-12-07"

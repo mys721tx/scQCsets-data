@@ -1,0 +1,21 @@
+organism: Hippoglossus hippoglossus
+taxid: 8267
+assembly:
+  accession: NC_009709.1
+  name: NC_009709.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009709.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hippoglossus hippoglossus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009709.1&rettype=gff3&retmode=text
+    file: NC_009709.1.gff3
+    sha256: db15fae98490560fa91a100b4084e3f5d7b217715b138d7ec456402ef7bc965d
+    md5: 8c3ef3dddb2c44c752bab1c5dbfa575d
+    retrieved: "2026-12-06"

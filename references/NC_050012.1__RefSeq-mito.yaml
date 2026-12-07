@@ -1,0 +1,21 @@
+organism: Sciurus carolinensis
+taxid: 30640
+assembly:
+  accession: NC_050012.1
+  name: NC_050012.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_050012.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sciurus carolinensis voucher USNM570626 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_050012.1&rettype=gff3&retmode=text
+    file: NC_050012.1.gff3
+    sha256: ea1954f75b616b1971dcde2ad60d30da9ff560738d9016b281848b01f5c588de
+    md5: d50e5a7224a99370db860b17244b6de7
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Fusarium mangiferae
+taxid: 192010
+assembly:
+  accession: GCA_900044065.1
+  name: Genome assembly version 1
+  aliases: [GCF_900044065.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/fusarium_mangiferae_gca_900044065/Fusarium_mangiferae_gca_900044065.Genome_assembly_version_1.63.gff3.gz
+    sum: 15940 2921
+    sha256: 0d1003850b8a96ada8743e191865afdac009d4c391b7616f912ac6b78a464e1b
+    md5: e4ccc1f78d3a1c99bf59bfc2017a491b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/044/065/GCA_900044065.1_Genome_assembly_version_1/GCA_900044065.1_Genome_assembly_version_1_assembly_report.txt
+    md5: e3ecd4b1dfbe698148b6cf9207e76955
+    sha256: abb2927afc715b9410947f4adea572eba4077de355ef14215d12efa75a814661
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/fusarium_mangiferae_gca_900044065/pep/Fusarium_mangiferae_gca_900044065.Genome_assembly_version_1.pep.all.fa.gz
+    sum: 12345 5250
+    sha256: 077a45a4df49ec1a9ff4032a7893e2953e9e5d15bcbe03281395f33d3e68ad29
+    md5: edd454cf59e6d87e00f410569a440208
+    retrieved: "2026-12-07"

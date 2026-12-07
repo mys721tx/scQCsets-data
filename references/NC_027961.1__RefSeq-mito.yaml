@@ -1,0 +1,21 @@
+organism: Plodia interpunctella
+taxid: 58824
+assembly:
+  accession: NC_027961.1
+  name: NC_027961.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027961.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plodia interpunctella mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027961.1&rettype=gff3&retmode=text
+    file: NC_027961.1.gff3
+    sha256: 6c9012affae8e0faf169699b555878fd6b8bea27737b09f247aefb27ca29f522
+    md5: dbc6992a07ad52afc8f6d2c120d10333
+    retrieved: "2026-12-07"

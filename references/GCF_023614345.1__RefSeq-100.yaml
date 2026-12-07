@@ -1,0 +1,30 @@
+organism: Adelges cooleyi
+taxid: 133065
+assembly:
+  accession: GCF_023614345.1
+  name: UGA_ACOO_1.1
+  aliases: [GCA_023614345.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/133065/100/GCF_023614345.1_UGA_ACOO_1.1/GCF_023614345.1_UGA_ACOO_1.1_genomic.gff.gz
+    md5: 9490a5f24d68f9eb0d1f589237d8840c
+    sha256: aec069ef3bc3b79b844676002e75918e9fbb5f64c94a7dbbdba6c609b556c036
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/133065/100/GCF_023614345.1_UGA_ACOO_1.1/GCF_023614345.1_UGA_ACOO_1.1_assembly_report.txt
+    md5: 1488e61dbf96c0a36c8c5a90c77a10e3
+    sha256: 630f46c74ff4253baa554e7aec9963097e73ba12f36193278f400ac596d36cb3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/133065/100/GCF_023614345.1_UGA_ACOO_1.1/GCF_023614345.1_UGA_ACOO_1.1_protein.faa.gz
+    md5: 96f81e14d8d7db4b325a26a1727b1f03
+    sha256: b6ad18aa636003d4f0873289f6682c2e38ead219a71ad315b36ab7aa936db8a1
+    retrieved: "2026-12-07"

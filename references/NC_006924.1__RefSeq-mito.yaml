@@ -1,0 +1,21 @@
+organism: Choloepus didactylus
+taxid: 27675
+assembly:
+  accession: NC_006924.1
+  name: NC_006924.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006924.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Choloepus didactylus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006924.1&rettype=gff3&retmode=text
+    file: NC_006924.1.gff3
+    sha256: 02b30c86a7f14264e7e2fd9e6d812c833c85e3227e6df85d7ce4717a2997ac43
+    md5: d8bebe0d74fab025c31bba05e391df70
+    retrieved: "2026-12-06"

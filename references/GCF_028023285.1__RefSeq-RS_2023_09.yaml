@@ -1,0 +1,30 @@
+organism: Balaenoptera ricei
+taxid: 2746895
+assembly:
+  accession: GCF_028023285.1
+  name: mBalRic1.hap2
+  aliases: [GCA_028023285.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2746895/GCF_028023285.1-RS_2023_09/GCF_028023285.1_mBalRic1.hap2_genomic.gff.gz
+    md5: 099ffb9bfb962bd811db2c08a136e60e
+    sha256: 98233b54b873af98463991a94eb1e2492ddf679a41c22ce52bd7ea2d750f0676
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2746895/GCF_028023285.1-RS_2023_09/GCF_028023285.1_mBalRic1.hap2_assembly_report.txt
+    md5: 71a511f59b6150dcf2092499404d0f1e
+    sha256: 1f93c55221a522fff2f76f128311acd5f084795496ff0289b5236add154b4b89
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2746895/GCF_028023285.1-RS_2023_09/GCF_028023285.1_mBalRic1.hap2_protein.faa.gz
+    md5: 48a0c66b6f7bc92089a8f8ac7a97d982
+    sha256: b3e6d5bb9b9b80377b8750bb573f1574fdfa0d6188e2fa0ad5c03aea0c5a5160
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Drosophila arizonae
+taxid: 7263
+assembly:
+  accession: GCF_054131065.1
+  name: UAZ_ARI_1.0
+  aliases: [GCA_054131065.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM134486.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7263/GCF_054131065.1-RS_2026_10/GCF_054131065.1_UAZ_ARI_1.0_genomic.gff.gz
+    md5: 7623b0365b2c8eadf3d5bebf3dd168f7
+    sha256: 17ceac6b53d99385978c9f72ccb420eb810ff849ad61746bd7af0a389e852bbb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7263/GCF_054131065.1-RS_2026_10/GCF_054131065.1_UAZ_ARI_1.0_assembly_report.txt
+    md5: 895a7b4d24ba575cab28b11bdfba4ead
+    sha256: 655739d28d8f70730d02246c1bbc0c408fcbef3ed06f1bf86dbbd5f63e3d75fa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7263/GCF_054131065.1-RS_2026_10/GCF_054131065.1_UAZ_ARI_1.0_protein.faa.gz
+    md5: 14253714133f0e35562ea1346e40dc11
+    sha256: 2005d674a26d41789e80c24c995a54d3089b924621e39a9f28432787e703990d
+    retrieved: "2026-12-06"

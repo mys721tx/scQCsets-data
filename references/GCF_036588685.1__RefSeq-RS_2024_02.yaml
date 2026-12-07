@@ -1,0 +1,28 @@
+organism: Mytilus trossulus
+taxid: 6551
+assembly:
+  accession: GCF_036588685.1
+  name: PNRI_Mtr1.1.1.hap1
+  aliases: [GCA_036588685.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: NC_007687.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6551/GCF_036588685.1-RS_2024_02/GCF_036588685.1_PNRI_Mtr1.1.1.hap1_genomic.gff.gz
+    md5: 9d2edc71bf94b51a6f42cde8a7a5eb6d
+    sha256: 411a596ecccc11a79b89c97d194dcac680b2b60560bf6f31c6908a6309931354
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6551/GCF_036588685.1-RS_2024_02/GCF_036588685.1_PNRI_Mtr1.1.1.hap1_assembly_report.txt
+    md5: 0264b627a9f59b28a074cfde3762fc84
+    sha256: 05d0444db9cb4bbc464b19a09b64658ba1c0884e830e427685e2778d3f20b88b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6551/GCF_036588685.1-RS_2024_02/GCF_036588685.1_PNRI_Mtr1.1.1.hap1_protein.faa.gz
+    md5: d0234c502b0cc643e6e5536d6839f876
+    sha256: 105baa60e6a473e33218316d073d6044356baca788b7db4e9c5fd0d49b4109d3
+    retrieved: "2026-12-06"

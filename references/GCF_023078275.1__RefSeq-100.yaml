@@ -1,0 +1,30 @@
+organism: Leguminivora glycinivorella
+taxid: 1035111
+assembly:
+  accession: GCF_023078275.1
+  name: LegGlyc_1.1
+  aliases: [GCA_023078275.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1035111/100/GCF_023078275.1_LegGlyc_1.1/GCF_023078275.1_LegGlyc_1.1_genomic.gff.gz
+    md5: 9aedbc9c9b853e2711ae38364e6abdec
+    sha256: 6ca53f1bcdd3dbe26dd01acb6f5cc6f4d15af10af59e90c9c6a6e062dd6e4df7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1035111/100/GCF_023078275.1_LegGlyc_1.1/GCF_023078275.1_LegGlyc_1.1_assembly_report.txt
+    md5: 191b01422fe6ffc6ae16a41b8c075c24
+    sha256: 959967269b6da25f6c6acd51f0b8590b82ccd00bd247c3df333cb2275be3a4bf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1035111/100/GCF_023078275.1_LegGlyc_1.1/GCF_023078275.1_LegGlyc_1.1_protein.faa.gz
+    md5: b27c1efb25474cef25babdc940265f3b
+    sha256: b4ac0f3b8f52f92476c8caaa645f8a92b002ccfd67a0b71b690ea84d1700f574
+    retrieved: "2026-12-07"

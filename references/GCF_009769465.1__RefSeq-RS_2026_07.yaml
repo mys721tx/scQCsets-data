@@ -1,0 +1,30 @@
+organism: Tauraco erythrolophus
+taxid: 121530
+assembly:
+  accession: GCF_009769465.1
+  name: bTauEry1.pri
+  aliases: [GCA_009769465.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121530/GCF_009769465.1-RS_2026_07/GCF_009769465.1_bTauEry1.pri_genomic.gff.gz
+    md5: 491f043386125390fc3e8603421f25a2
+    sha256: 9862bcfbf408af709a77766fc00234cf22957d3fe37c9d69a3185f2cc3eb6340
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121530/GCF_009769465.1-RS_2026_07/GCF_009769465.1_bTauEry1.pri_assembly_report.txt
+    md5: 177921e486c01a259cf4800b4d9f225d
+    sha256: 2938909dd38cb20b85b9e7b9ced796e834ed8ca1e5bc41f95ed62d56c348febc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121530/GCF_009769465.1-RS_2026_07/GCF_009769465.1_bTauEry1.pri_protein.faa.gz
+    md5: 0df37fae90dc8dc0785e227f570c29ca
+    sha256: 7da2b9545501330652da216f7b34477572608b592b2849516c3a15ca3248c61c
+    retrieved: "2026-12-07"

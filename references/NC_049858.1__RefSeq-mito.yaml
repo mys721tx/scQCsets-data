@@ -1,0 +1,21 @@
+organism: Ctenocephalides felis
+taxid: 7515
+assembly:
+  accession: NC_049858.1
+  name: NC_049858.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_049858.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ctenocephalides felis isolate EL2017-DRISC mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_049858.1&rettype=gff3&retmode=text
+    file: NC_049858.1.gff3
+    sha256: 78bf663c947307e9f2a5aa32ddfd0c1d9ab20a429a694bdeaab6ff02f0e160cc
+    md5: b72ce5783a2dc5c156f1b63b7d668c58
+    retrieved: "2026-12-06"

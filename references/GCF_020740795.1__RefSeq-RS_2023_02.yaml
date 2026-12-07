@@ -1,0 +1,28 @@
+organism: Apus apus
+taxid: 8895
+assembly:
+  accession: GCF_020740795.1
+  name: bApuApu2.pri.cur
+  aliases: [GCA_020740795.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_008540.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8895/GCF_020740795.1-RS_2023_02/GCF_020740795.1_bApuApu2.pri.cur_genomic.gff.gz
+    md5: 082a1f7ffac840d82ae2b0ebbb2eeb67
+    sha256: 812e37b6e326be58b8a7de06a0b764eec6c1df3173665e4123b368a7821c2e98
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8895/GCF_020740795.1-RS_2023_02/GCF_020740795.1_bApuApu2.pri.cur_assembly_report.txt
+    md5: 691dc842717aead7ca5c48b9dc9a0c7d
+    sha256: 9835ed61d084d1c24bdc6c3b35e9a429adc6898235c70007800dbf3e4b01688c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8895/GCF_020740795.1-RS_2023_02/GCF_020740795.1_bApuApu2.pri.cur_protein.faa.gz
+    md5: d178883e845904c58db65c84420cc068
+    sha256: 9db45c8ba4af166713f5edef12dd8bc3f5a9b520e29d9ac137558f6577f44e08
+    retrieved: "2026-12-06"

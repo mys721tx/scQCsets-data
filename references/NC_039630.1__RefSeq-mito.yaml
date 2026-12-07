@@ -1,0 +1,21 @@
+organism: Talpa occidentalis
+taxid: 50954
+assembly:
+  accession: NC_039630.1
+  name: NC_039630.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039630.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Talpa occidentalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039630.1&rettype=gff3&retmode=text
+    file: NC_039630.1.gff3
+    sha256: 4940cb65df739ceaac94c414d766c941cc747b0d93ed7f018b0c58c24d27fbad
+    md5: 47ba7c031a3e618997902af340aac5d0
+    retrieved: "2026-12-07"

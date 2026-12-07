@@ -1,0 +1,21 @@
+organism: Oncorhynchus tshawytscha
+taxid: 74940
+assembly:
+  accession: NC_002980.1
+  name: NC_002980.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002980.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus tshawytscha mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002980.1&rettype=gff3&retmode=text
+    file: NC_002980.1.gff3
+    sha256: 0e2e9c8c0b09f23742eb70cc8d4da968c9e7fff9d8d78250fc312b5e4051b94f
+    md5: 9a1e781329c5c6eb79aefb7b261db69d
+    retrieved: "2026-12-07"

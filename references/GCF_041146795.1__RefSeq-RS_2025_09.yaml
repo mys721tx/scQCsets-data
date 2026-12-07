@@ -1,0 +1,30 @@
+organism: Maylandia zebra
+taxid: 106582
+assembly:
+  accession: GCF_041146795.1
+  name: Mzebra_GT3a
+  aliases: [GCA_041146795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM083356.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/106582/GCF_041146795.1-RS_2025_09/GCF_041146795.1_Mzebra_GT3a_genomic.gff.gz
+    md5: a3c61e4b0d325586f2190cbc55dcb5d4
+    sha256: 4615c19cdb28fbfdf2848c1890331fc71416f16202e327fd4f5a5fc58a3d2dac
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/106582/GCF_041146795.1-RS_2025_09/GCF_041146795.1_Mzebra_GT3a_assembly_report.txt
+    md5: 3601722ee0fa6f85932a49a1a25621dd
+    sha256: cfc33a06e23b8a89ac1d8431d681413c2b01c3c31863a8576cf77fc7546a9dea
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/106582/GCF_041146795.1-RS_2025_09/GCF_041146795.1_Mzebra_GT3a_protein.faa.gz
+    md5: 89de4896c5377900483e23dc87184d2b
+    sha256: e955bdcbeaf547443afa09595c0007d0f7a32a83c8cdda764ba33c43907800ec
+    retrieved: "2026-12-07"

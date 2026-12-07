@@ -1,0 +1,32 @@
+organism: Erpetoichthys calabaricus
+taxid: 27687
+assembly:
+  accession: GCA_900747795.2
+  name: fErpCal1.1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/erpetoichthys_calabaricus/Erpetoichthys_calabaricus.fErpCal1.1.116.gff3.gz
+    sum: 8664 11104
+    sha256: 8259393ce071c202d790d82c080d4d4ad1a547f7e061bc9c571ac4589b431779
+    md5: c9412d8d8b3fc35c2db72a02f30e8628
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/747/795/GCA_900747795.2_fErpCal1.1/GCA_900747795.2_fErpCal1.1_assembly_report.txt
+    md5: 0e88ed9a78708496ec418d48afa96f9b
+    sha256: f9041d0f3e82b9815e84a775aff477f90a3acaa8ed83dbf588813bd5911c3158
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/erpetoichthys_calabaricus/pep/Erpetoichthys_calabaricus.fErpCal1.1.pep.all.fa.gz
+    sum: 17229 9046
+    sha256: 7ab69c45db0486d5645e6b2449912cffcd4505e568d05050390857a1c1e1a29a
+    md5: 11f27d081ea5bc02cfc639650835bb88
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_900747795.2. The RefSeq assembly pairs with GCA_900747795.4. The two hold different sequences. The entries share no aliases.

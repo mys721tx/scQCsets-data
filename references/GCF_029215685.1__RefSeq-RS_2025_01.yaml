@@ -1,0 +1,30 @@
+organism: Pituophis catenifer annectens
+taxid: 94852
+assembly:
+  accession: GCF_029215685.1
+  name: rPitCat1.0.hap2
+  aliases: [GCA_029215685.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94852/GCF_029215685.1-RS_2025_01/GCF_029215685.1_rPitCat1.0.hap2_genomic.gff.gz
+    md5: ac4f9ef401e9a98cd97edcabf464953f
+    sha256: e21e9b24da30757f5d5b78a88994f931016dcb627550a85ceb9b116894219027
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94852/GCF_029215685.1-RS_2025_01/GCF_029215685.1_rPitCat1.0.hap2_assembly_report.txt
+    md5: 0c3400116e1f2b2d5d05982db0647ca6
+    sha256: cba23cb1cf1eef5442928a45a03003f0b732f6544f1752c00fb3d4454ff21db7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94852/GCF_029215685.1-RS_2025_01/GCF_029215685.1_rPitCat1.0.hap2_protein.faa.gz
+    md5: ff0c6b86b4ee1fe779a461758010fa69
+    sha256: f1e9525bd40a7eb2ced287ff6863234462591b6a171e3dbea43a7fd638c72ec4
+    retrieved: "2026-12-07"

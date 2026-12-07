@@ -1,0 +1,28 @@
+organism: Drosophila pseudoobscura
+taxid: 7237
+assembly:
+  accession: GCF_009870125.1
+  name: UCI_Dpse_MV25
+  aliases: [GCA_009870125.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: NC_046603.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7237/GCF_009870125.1-RS_2025_01/GCF_009870125.1_UCI_Dpse_MV25_genomic.gff.gz
+    md5: 0ba24ec215b77ce4b890c1535f1e0534
+    sha256: ab7e912dc6597ad0dd2aab43ed9a01ad8794d314d96eb26e80ded1a4514ff870
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7237/GCF_009870125.1-RS_2025_01/GCF_009870125.1_UCI_Dpse_MV25_assembly_report.txt
+    md5: 1eb4b46875be54bd147a1d29f7985590
+    sha256: 645e74f4efa99764566d2431d3eb51f37aef304341794871f85ae2fa290cce55
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7237/GCF_009870125.1-RS_2025_01/GCF_009870125.1_UCI_Dpse_MV25_protein.faa.gz
+    md5: b425014da1760da0caafdcfbab43493f
+    sha256: 3163c818f99a09748b86253596fd461ac077cd6ec5a163aa10baa9df3daa1ee1
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Nanorana parkeri
+taxid: 125878
+assembly:
+  accession: GCF_000935625.1
+  name: ASM93562v1
+  aliases: [GCA_000935625.1, nanPar1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_026789.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/125878/100/GCF_000935625.1_ASM93562v1/GCF_000935625.1_ASM93562v1_genomic.gff.gz
+    md5: 7c82863e925fbbbeade2dcac80012ad4
+    sha256: 837bfbaa061d84710600b2ec7835a4b849dedc69f41176f6b8d339f837b7c825
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/125878/100/GCF_000935625.1_ASM93562v1/GCF_000935625.1_ASM93562v1_assembly_report.txt
+    md5: c9819de407f3dc91e03bfabed18a8170
+    sha256: 874c75a25c5a4a8f459d552574c4b776d59ca6670eef5897848dab1c5fd64886
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/125878/100/GCF_000935625.1_ASM93562v1/GCF_000935625.1_ASM93562v1_protein.faa.gz
+    md5: f6cfd8c23c481525fd2fc93d9764cbe6
+    sha256: 7a1b99a9859e00e3ac844e81ecce09822aecac488eb24020eb5ecfa4e5b9f23d
+    retrieved: "2026-12-07"

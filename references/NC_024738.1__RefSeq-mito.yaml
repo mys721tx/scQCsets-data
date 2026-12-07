@@ -1,0 +1,21 @@
+organism: Mya arenaria
+taxid: 6604
+assembly:
+  accession: NC_024738.1
+  name: NC_024738.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024738.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mya arenaria mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024738.1&rettype=gff3&retmode=text
+    file: NC_024738.1.gff3
+    sha256: ac3f6af35ae402c96a588135269b1779a4b6f7dd3beb64acd5547530aa44786b
+    md5: 5e1da1ed7c69cd7261f2d7c498650537
+    retrieved: "2026-12-06"

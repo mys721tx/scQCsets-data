@@ -1,0 +1,28 @@
+organism: Scyliorhinus canicula
+taxid: 7830
+assembly:
+  accession: GCF_902713615.2
+  name: sScyCan1.2
+  aliases: [GCA_902713615.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NC_001950.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7830/GCF_902713615.2-RS_2026_03/GCF_902713615.2_sScyCan1.2_genomic.gff.gz
+    md5: e8ecf4a78184c41ca6d360e470e93f8a
+    sha256: 8fed64d946e761e2a309836976b450bc9ec6923d5419abc91fad4c0e632f190e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7830/GCF_902713615.2-RS_2026_03/GCF_902713615.2_sScyCan1.2_assembly_report.txt
+    md5: 6478970fe602cbadd5e5402246a922a9
+    sha256: 62c519d0989bbc0a1d46573c8048c1065c993d05abf5cb8957d41f634bff6113
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7830/GCF_902713615.2-RS_2026_03/GCF_902713615.2_sScyCan1.2_protein.faa.gz
+    md5: aa6a4ec77c9e90641d320c91bfe77366
+    sha256: 17802d2b838ffbf6c1ad78b24ed716493602ed7ff6c1d0081f0e3a23623da42f
+    retrieved: "2026-12-06"

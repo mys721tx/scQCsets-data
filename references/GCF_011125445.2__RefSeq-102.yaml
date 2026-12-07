@@ -1,0 +1,28 @@
+organism: Fundulus heteroclitus
+taxid: 8078
+assembly:
+  accession: GCF_011125445.2
+  name: MU-UCD_Fhet_4.1
+  aliases: [GCA_011125445.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_012312.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8078/102/GCF_011125445.2_MU-UCD_Fhet_4.1/GCF_011125445.2_MU-UCD_Fhet_4.1_genomic.gff.gz
+    md5: 1988a6637a79feff695259c85d9a1974
+    sha256: f21813fde400227bf9c8c0915c6c718f80d17542809e5f2a5cfaff340a4ca825
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8078/102/GCF_011125445.2_MU-UCD_Fhet_4.1/GCF_011125445.2_MU-UCD_Fhet_4.1_assembly_report.txt
+    md5: 1296c826214430f91695eb067865346e
+    sha256: 5ee48abbadeffc13f6ec8666580d51dc1fb09dbb09513c48d4659a1383e8028d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8078/102/GCF_011125445.2_MU-UCD_Fhet_4.1/GCF_011125445.2_MU-UCD_Fhet_4.1_protein.faa.gz
+    md5: 8ed3ef3c22adbba640be5cbe6524f582
+    sha256: f73f96b55fcc92a0869391d89d9087b2b4c78d04220d7b96acb7c8ff65039a4f
+    retrieved: "2026-12-06"

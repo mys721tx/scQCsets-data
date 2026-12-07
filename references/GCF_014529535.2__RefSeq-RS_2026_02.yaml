@@ -1,0 +1,30 @@
+organism: Bradysia coprophila
+taxid: 38358
+assembly:
+  accession: GCF_014529535.2
+  name: BU_Bcop_v2.1
+  aliases: [GCA_014529535.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome VSDI02000579.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38358/GCF_014529535.2-RS_2026_02/GCF_014529535.2_BU_Bcop_v2.1_genomic.gff.gz
+    md5: 2d74021b66479f997bf0349610c4032a
+    sha256: da630590fb181f6db9ba7f0c38ac102790c10b1eaba17057e0a3286bb01d6fa7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38358/GCF_014529535.2-RS_2026_02/GCF_014529535.2_BU_Bcop_v2.1_assembly_report.txt
+    md5: 3101cd166c3e24bfe6543381b765e810
+    sha256: fdd0744fd3f63842e94c6f40de44f5a73cea776784528c4234561055253c2365
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38358/GCF_014529535.2-RS_2026_02/GCF_014529535.2_BU_Bcop_v2.1_protein.faa.gz
+    md5: b34e466ccb1f5c72716b1ff31a9a739b
+    sha256: 40e3394b4a65ea95fb7159cf4dc7e0115cf307fe7c27bb82cde96c539eae1af9
+    retrieved: "2026-12-06"

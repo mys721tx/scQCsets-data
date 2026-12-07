@@ -1,0 +1,30 @@
+organism: Aspergillus fumigatus Af293
+taxid: 330879
+assembly:
+  accession: GCA_000002655.1
+  name: GCA000002655v1
+  aliases: [GCF_000002655.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/aspergillus_fumigatus/Aspergillus_fumigatus.GCA000002655v1.63.gff3.gz
+    sum: 35130 1541
+    sha256: 918930461b501811fe225f98838141dfedf68b3b5b84389317a9bf429f89b949
+    md5: 188ce3c096ce379fecc6d4fced728636
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/655/GCA_000002655.1_ASM265v1/GCA_000002655.1_ASM265v1_assembly_report.txt
+    md5: b463966bdc2da11a8eacf996949fd16a
+    sha256: ce3985df8d34620e751efc51e3cbcb6aba0907bd0d911e78cc61b92ff5431ac7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/aspergillus_fumigatus/pep/Aspergillus_fumigatus.GCA000002655v1.pep.all.fa.gz
+    sum: 12310 3477
+    sha256: a8f4156bc3dbfdc6d13c1f2fb7488332a9e97f0467fbcefc5ae9f6ea7ada2900
+    md5: 608b1ebf9e03f3073634fb4e71913532
+    retrieved: "2026-12-07"

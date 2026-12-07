@@ -1,0 +1,21 @@
+organism: Bos grunniens
+taxid: 30521
+assembly:
+  accession: NC_006380.3
+  name: NC_006380.3
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006380.3
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bos grunniens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006380.3&rettype=gff3&retmode=text
+    file: NC_006380.3.gff3
+    sha256: 1544d098d60ef3f40bedc12d3ec07096c45af2bd355c6bc2fccf1bc4ca2b9cb5
+    md5: 6561b8bc56b55f963096056e151d77d2
+    retrieved: "2026-12-06"

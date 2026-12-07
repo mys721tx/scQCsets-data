@@ -1,0 +1,28 @@
+organism: Rhodnius prolixus
+taxid: 13249
+assembly:
+  accession: GCF_049639745.1
+  name: Rpr
+  aliases: [GCA_049639745.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: NC_050328.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13249/GCF_049639745.1-RS_2025_05/GCF_049639745.1_Rpr_genomic.gff.gz
+    md5: e8978ac555862da6ef1cff05848325d8
+    sha256: 8d5150e84c2368d44ac79ca0f11b4729ba844d66006a04d4493b196b24a3d758
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13249/GCF_049639745.1-RS_2025_05/GCF_049639745.1_Rpr_assembly_report.txt
+    md5: bc5824b8792e8ca74f8e642af7a33a92
+    sha256: 29b5bcac3e70b93048e960df2c8a4c5bb58f1985ce91a6c79d79f7027da2dbe9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13249/GCF_049639745.1-RS_2025_05/GCF_049639745.1_Rpr_protein.faa.gz
+    md5: 101eef389b9f04b452fb4a7e0f54c0a4
+    sha256: f5e0cc9f19ba73530516c0a8f07fa5dabc69ce553996dd0edcac09b76acede8d
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Malaclemys terrapin pileata
+taxid: 2991368
+assembly:
+  accession: GCF_027887155.1
+  name: rMalTer1.hap1
+  aliases: [GCA_027887155.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2991368/GCF_027887155.1-RS_2023_03/GCF_027887155.1_rMalTer1.hap1_genomic.gff.gz
+    md5: e3c063eea7042df42a035bec70d9ea11
+    sha256: 1a3f5bdf6632c3d77a74f58662fb8683ba5cbb7115d9959d8a4132ff9cac0368
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2991368/GCF_027887155.1-RS_2023_03/GCF_027887155.1_rMalTer1.hap1_assembly_report.txt
+    md5: bbd522c1dbb36a51f892345a698838a1
+    sha256: 9df97efe2fa829169373b3c22f9196f958ed17a83327ed6344d2c3a2905714bc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2991368/GCF_027887155.1-RS_2023_03/GCF_027887155.1_rMalTer1.hap1_protein.faa.gz
+    md5: 03274b70de6554849fa717a9e05586da
+    sha256: da86dc01c1474567a49d768c80d605637070cf5bb9f7d1cbaa4f396a7ec0f711
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Drosophila yakuba
+taxid: 7245
+assembly:
+  accession: GCA_016746365.2
+  name: Prin_Dyak_Tai18E2_2.1
+  aliases: [GCF_016746365.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_yakuba_gca016746365v2rs/Drosophila_yakuba_gca016746365v2rs.Prin_Dyak_Tai18E2_2.1.63.gff3.gz
+    sum: 26263 4836
+    sha256: 855845dc7ec6cd3f49a40ca54a9dcecc6f39ef27acf48adbcdff2d8b9616a5e9
+    md5: f593d9a2492fca9f94a0c8a09bc09ff1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/746/365/GCA_016746365.2_Prin_Dyak_Tai18E2_2.1/GCA_016746365.2_Prin_Dyak_Tai18E2_2.1_assembly_report.txt
+    md5: 0c473750978b75749b0f396fd0e9454a
+    sha256: 7c1fd659dcdc1034d00ebf92b151470726ae3402c654a648b8318a75db11bfd2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_yakuba_gca016746365v2rs/pep/Drosophila_yakuba_gca016746365v2rs.Prin_Dyak_Tai18E2_2.1.pep.all.fa.gz
+    sum: 65324 6390
+    sha256: d2d4178b876ccd8c9890e0d2baa2d4c2584dd60c0568450d7e93809a8eae7d63
+    md5: 99a890babfaefe073a3b478cc8dc3b7b
+    retrieved: "2026-12-06"

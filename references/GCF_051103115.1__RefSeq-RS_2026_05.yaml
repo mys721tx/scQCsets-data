@@ -1,0 +1,31 @@
+organism: Cordyceps javanica
+taxid: 43265
+assembly:
+  accession: GCF_051103115.1
+  name: ASM5110311v1
+  aliases: [GCA_051103115.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_051103115.1-RS_2026_05. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP146854.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/103/115/GCF_051103115.1_ASM5110311v1/GCF_051103115.1_ASM5110311v1_genomic.gff.gz
+    md5: 1384dd3f7728e7438898b61fb8fce00d
+    sha256: 0fc7a03497cf7bb790f89965771237aba935f58bc1b24251803664702f01d297
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/103/115/GCF_051103115.1_ASM5110311v1/GCF_051103115.1_ASM5110311v1_assembly_report.txt
+    md5: b1bc303882af4208ef3e461f53fd75b9
+    sha256: a981a306a062178bdca96368fd33311631914bc75e4047d6ba89db95e343aeff
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/103/115/GCF_051103115.1_ASM5110311v1/GCF_051103115.1_ASM5110311v1_protein.faa.gz
+    md5: e73a5c0a3a99e79ecf8e0c5825fa5f26
+    sha256: 3869ccfcc02c7a66a187509747a367d263632a8eccd3259b50059a00eca463e9
+    retrieved: "2026-12-06"

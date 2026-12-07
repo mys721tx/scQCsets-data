@@ -1,0 +1,32 @@
+organism: Gadus morhua
+taxid: 8049
+assembly:
+  accession: GCA_902167405.1
+  name: gadMor3.0
+  aliases: [GCF_902167405.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/gadus_morhua/Gadus_morhua.gadMor3.0.116.gff3.gz
+    sum: 43442 21017
+    sha256: 06a57a27c6bcafe615a28eaa07d2d6aa505d2f85879bc245588af45138a03506
+    md5: 08cac48893f4763dc5a935b009cad592
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/902/167/405/GCA_902167405.1_gadMor3.0/GCA_902167405.1_gadMor3.0_assembly_report.txt
+    md5: 85348047f3b6b4249daf6ceea86f3f4f
+    sha256: 36040820c2854730650d787162b185e1edd564a956e34b4d04e9b47a585394c3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/gadus_morhua/pep/Gadus_morhua.gadMor3.0.pep.all.fa.gz
+    sum: 27358 12876
+    sha256: b2cf7b277a026470742606a117112b083ec48b3018211718f91c5546b6891642
+    md5: 3b57f2365e8e73f50280488db0f9223a
+    retrieved: "2026-12-06"

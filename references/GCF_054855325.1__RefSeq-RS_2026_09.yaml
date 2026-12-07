@@ -1,0 +1,29 @@
+organism: Carica papaya
+taxid: 3649
+assembly:
+  accession: GCF_054855325.1
+  name: ASM5485532v1
+  aliases: [GCA_054855325.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_012116.1
+plastid: NC_010323.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3649/GCF_054855325.1-RS_2026_09/GCF_054855325.1_ASM5485532v1_genomic.gff.gz
+    md5: f6ab312d69b0781f11aa331e396f3944
+    sha256: 9bbd90f562ef3ff762ab1defa0312e3905289015931b16b863203554789fc4f3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3649/GCF_054855325.1-RS_2026_09/GCF_054855325.1_ASM5485532v1_assembly_report.txt
+    md5: 17fa6f941d18366b698ccaf46da90391
+    sha256: 9485394c5ed118f510b88ee9b196d174da4058ccdbbf7b79064981f1d31c9716
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3649/GCF_054855325.1-RS_2026_09/GCF_054855325.1_ASM5485532v1_protein.faa.gz
+    md5: 8c26ca914f383dc45433e2ab5ab58620
+    sha256: 9dbb2d2bd531d014f3e456e2f229d1a6516a980fff3f8445634ce6efd752f8c0
+    retrieved: "2026-12-06"

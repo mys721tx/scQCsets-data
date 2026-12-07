@@ -1,0 +1,31 @@
+organism: Phoxinus phoxinus
+taxid: 58324
+assembly:
+  accession: GCF_949152265.1
+  name: fPhoPho1.1
+  aliases: [GCA_949152265.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_949152265.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX424434.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/152/265/GCF_949152265.1_fPhoPho1.1/GCF_949152265.1_fPhoPho1.1_genomic.gff.gz
+    md5: 2c6cef3ae887512fe329147c9e623811
+    sha256: 6d6387e3e384f4d591b3820b74d115838fadc7ad9560e796ab4946a3325d71d9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/152/265/GCF_949152265.1_fPhoPho1.1/GCF_949152265.1_fPhoPho1.1_assembly_report.txt
+    md5: ee41d6793f4f6166a08c42241742f2ed
+    sha256: 053208b96fa672af7cf544b63ba4c4e27143b7744eb69169ec16b8916d699fa0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/152/265/GCF_949152265.1_fPhoPho1.1/GCF_949152265.1_fPhoPho1.1_protein.faa.gz
+    md5: 7b1fe03724bbde22a667b4dc74a02018
+    sha256: 62d339a78432db380f3200d3cb895719927d287203837b737eb514a20166743a
+    retrieved: "2026-12-07"

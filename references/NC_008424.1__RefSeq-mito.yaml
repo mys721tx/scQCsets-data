@@ -1,0 +1,21 @@
+organism: Leptonychotes weddellii
+taxid: 9713
+assembly:
+  accession: NC_008424.1
+  name: NC_008424.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008424.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Leptonychotes weddellii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008424.1&rettype=gff3&retmode=text
+    file: NC_008424.1.gff3
+    sha256: 5ad1a119a17ae80a694bb95d06d17c02853e1bd977698bf1136c815558e4e7fe
+    md5: 08f8c3163cf6dcd0a60caaf3d6ae9fd5
+    retrieved: "2026-12-06"

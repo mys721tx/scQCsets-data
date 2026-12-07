@@ -1,0 +1,31 @@
+organism: Mesoplodon bidens
+taxid: 48745
+assembly:
+  accession: GCF_964165515.1
+  name: mMesBid2.hap1.1
+  aliases: [GCA_964165515.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964165515.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ073234.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/165/515/GCF_964165515.1_mMesBid2.hap1.1/GCF_964165515.1_mMesBid2.hap1.1_genomic.gff.gz
+    md5: 85baf91c6f457da24ba956257b6b4930
+    sha256: 21ad692fb6bf231737b33f08b537a276990bfdd67acbfddb7b8125e7b35eaf06
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/165/515/GCF_964165515.1_mMesBid2.hap1.1/GCF_964165515.1_mMesBid2.hap1.1_assembly_report.txt
+    md5: 2543f501e770fb73957b989f57f02e8e
+    sha256: 5d12dfd3e5048fbf759b3e5c1d681216b31b589ed7045aa2f4c3abb291096539
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/165/515/GCF_964165515.1_mMesBid2.hap1.1/GCF_964165515.1_mMesBid2.hap1.1_protein.faa.gz
+    md5: 18d5b43dc89675a18704c904c7714e46
+    sha256: 34cb4de89ab4729f855568ad2789fd7607c96fcfd562e4b3b4170ad1ed8d172e
+    retrieved: "2026-12-06"

@@ -1,0 +1,29 @@
+organism: Nelumbo nucifera
+taxid: 4432
+assembly:
+  accession: GCF_055504915.1
+  name: China Antique-T2T
+  aliases: [GCA_055504915.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_030753.1
+plastid: NC_025339.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4432/GCF_055504915.1-RS_2026_09/GCF_055504915.1_China_Antique-T2T_genomic.gff.gz
+    md5: 5d1a36e911df39bfad1e38cc94279c24
+    sha256: 78ff77664b282eb87467785ce90df1c35b74357e5f0656f9c28ffec433256605
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4432/GCF_055504915.1-RS_2026_09/GCF_055504915.1_China_Antique-T2T_assembly_report.txt
+    md5: b60d122a41e675f807b141a409fd04ae
+    sha256: c659adf7b91b52025f8bb75d72d72f7da13feb8428dce637949e675ea1536af7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4432/GCF_055504915.1-RS_2026_09/GCF_055504915.1_China_Antique-T2T_protein.faa.gz
+    md5: 3ee6b77503eed81dfb2c10f8f679c369
+    sha256: 59f6cd85d5134e7917240b8ea4393aed640daaf8189a576b5a6f4b0a6620cf59
+    retrieved: "2026-12-06"

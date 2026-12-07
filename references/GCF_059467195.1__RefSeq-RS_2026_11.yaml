@@ -1,0 +1,29 @@
+organism: Physcomitrium patens
+taxid: 3218
+assembly:
+  accession: GCF_059467195.1
+  name: ASM5946719v1
+  aliases: [GCA_059467195.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_007945.1
+plastid: NC_005087.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3218/GCF_059467195.1-RS_2026_11/GCF_059467195.1_ASM5946719v1_genomic.gff.gz
+    md5: 9440c32d76b0020f6ef24dc1fb00aa1c
+    sha256: 217fb7fe25dd3c8285f3ebc69e4e92342f4a6af76b0f8fc86651e50432958027
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3218/GCF_059467195.1-RS_2026_11/GCF_059467195.1_ASM5946719v1_assembly_report.txt
+    md5: df088d8107f01fc045cd920f07cbab03
+    sha256: d2e282a7a0a71a1ba7187ac2829eb20bc7803d138ae41d5a1c2c83d258e21d47
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3218/GCF_059467195.1-RS_2026_11/GCF_059467195.1_ASM5946719v1_protein.faa.gz
+    md5: 9771ead583b9d258fbf85e7a9f3fc446
+    sha256: 168eb76355c8b4ebb67e595c0e397b30eca9afa4be4eb69addd9c1636cf7cb92
+    retrieved: "2026-12-06"

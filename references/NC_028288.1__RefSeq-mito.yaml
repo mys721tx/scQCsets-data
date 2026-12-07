@@ -1,0 +1,21 @@
+organism: Eucyclogobius newberryi
+taxid: 166745
+assembly:
+  accession: NC_028288.1
+  name: NC_028288.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028288.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eucyclogobius newberryi voucher LodgeLab Enewberryi_1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028288.1&rettype=gff3&retmode=text
+    file: NC_028288.1.gff3
+    sha256: 49e3974cb548af59dd5997068f17dc546696d4a33e0e686ae1191c315e5456e5
+    md5: 894a76738d8804acdb8d8c2047ff3caf
+    retrieved: "2026-12-07"

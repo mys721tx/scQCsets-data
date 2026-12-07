@@ -1,0 +1,30 @@
+organism: Pipra filicauda
+taxid: 649802
+assembly:
+  accession: GCF_003945595.2
+  name: ASM394559v2
+  aliases: [GCA_003945595.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/649802/101/GCF_003945595.2_ASM394559v2/GCF_003945595.2_ASM394559v2_genomic.gff.gz
+    md5: e312ca39c48a505d98631577a4440365
+    sha256: 6d40266052d8c7a9b97278768404bc1b188a07de1ac3a96f31dd4f8e9c0b23d6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/649802/101/GCF_003945595.2_ASM394559v2/GCF_003945595.2_ASM394559v2_assembly_report.txt
+    md5: 5c9eb3eda363b8c68b72eb9a2019d219
+    sha256: fad2f3fd4350a3f379fca8aeffba5c86dd31f56b8c6a9a675183abdc402913eb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/649802/101/GCF_003945595.2_ASM394559v2/GCF_003945595.2_ASM394559v2_protein.faa.gz
+    md5: 1818040e404c4b7dad0e28e66c32f2fc
+    sha256: 2192ffff25cf2f8c4cb238764df96e0c0c8a40ff7d6fd03cf5d4bb1f49825265
+    retrieved: "2026-12-07"

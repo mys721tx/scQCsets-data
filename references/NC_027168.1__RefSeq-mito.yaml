@@ -1,0 +1,21 @@
+organism: Sinocyclocheilus rhinocerous
+taxid: 307959
+assembly:
+  accession: NC_027168.1
+  name: NC_027168.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027168.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sinocyclocheilus rhinocerous mitochondrion,complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027168.1&rettype=gff3&retmode=text
+    file: NC_027168.1.gff3
+    sha256: fd73a4e92344217eb730126047b45614853f35f4f31db11787894c874c0ea898
+    md5: 8fe365e941c8d02259df22f21dd2e45e
+    retrieved: "2026-12-07"

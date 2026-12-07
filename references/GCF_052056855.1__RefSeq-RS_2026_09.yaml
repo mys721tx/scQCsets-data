@@ -1,0 +1,28 @@
+organism: Sturnus vulgaris
+taxid: 9172
+assembly:
+  accession: GCF_052056855.1
+  name: bStuVul1.hap1
+  aliases: [GCA_052056855.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_029360.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9172/GCF_052056855.1-RS_2026_09/GCF_052056855.1_bStuVul1.hap1_genomic.gff.gz
+    md5: 0852346518b5d3cb85219511c39455da
+    sha256: 09fe1663b8dde02ebf064864371cbf68c758f5f6004a94cf15bfaeeadc7bcc7a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9172/GCF_052056855.1-RS_2026_09/GCF_052056855.1_bStuVul1.hap1_assembly_report.txt
+    md5: ed2daf8f3e20c770fc0c230412d8a969
+    sha256: 8a9eb847453ef75b37c59f57f2fee8a2fcc02b8db29a914e82453f05b0473c58
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9172/GCF_052056855.1-RS_2026_09/GCF_052056855.1_bStuVul1.hap1_protein.faa.gz
+    md5: 1a385cf34238d3c54056af73bef74e56
+    sha256: 7dee8efb5f7fb0ebaa87df91093911ac1c52ee55a446518994bae2552267445b
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Zasmidium cellare
+taxid: 395010
+assembly:
+  accession: NC_030334.1
+  name: NC_030334.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030334.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zasmidium cellare mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030334.1&rettype=gff3&retmode=text
+    file: NC_030334.1.gff3
+    sha256: 8dc736bcde08818a1a01dd859d4deae8e73e7ec258e09e60c7196ccdd8e1176d
+    md5: 2302cef5993c4342a50c9f879a43df63
+    retrieved: "2026-12-07"

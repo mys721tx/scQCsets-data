@@ -1,0 +1,30 @@
+organism: Neomonachus schauinslandi
+taxid: 29088
+assembly:
+  accession: GCF_002201575.2
+  name: ASM220157v2
+  aliases: [GCA_002201575.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM035914.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29088/101/GCF_002201575.2_ASM220157v2/GCF_002201575.2_ASM220157v2_genomic.gff.gz
+    md5: 268acb03b456a5c611d4dd1471a8a41a
+    sha256: 3d48bb338797e1e35f454d0368e06c2b6e473ede46136eb92e49de7e881eb4cc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29088/101/GCF_002201575.2_ASM220157v2/GCF_002201575.2_ASM220157v2_assembly_report.txt
+    md5: 78401a924d8384f833e85362fe281c55
+    sha256: 8b5828998613606cab39a52cf0e3d5d3af3992f7f300061ea03e51512aae7090
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29088/101/GCF_002201575.2_ASM220157v2/GCF_002201575.2_ASM220157v2_protein.faa.gz
+    md5: dd1619e06176731435945e16e2c80844
+    sha256: 1b6e028502232e7ca950b87e54a6a3905a1677c9c41431342e73c638bf2db50a
+    retrieved: "2026-12-06"

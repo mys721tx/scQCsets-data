@@ -1,0 +1,30 @@
+organism: Metopolophium dirhodum
+taxid: 44670
+assembly:
+  accession: GCF_019925205.1
+  name: ASM1992520v1
+  aliases: [GCA_019925205.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44670/GCF_019925205.1-RS_2023_11/GCF_019925205.1_ASM1992520v1_genomic.gff.gz
+    md5: 6bfea22519087fe32282bf5e295cc1fa
+    sha256: 1081ce2f7a9427952a1a90fe81007adcaff5cc15de5b7fcded7fd00ed250a913
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44670/GCF_019925205.1-RS_2023_11/GCF_019925205.1_ASM1992520v1_assembly_report.txt
+    md5: 1868afbf6d02605a6e35cd6fa9ef318a
+    sha256: a4887525919badcf24638d5df6f1af7a1b61b8e6983ca59f4be7060a45cde641
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44670/GCF_019925205.1-RS_2023_11/GCF_019925205.1_ASM1992520v1_protein.faa.gz
+    md5: 4cbb1a76e76a2ffcd924fce6538bd5bc
+    sha256: 5f29fc74d14ac33ebe836b8ac338c39f229465fbffdd66575d8143056927201b
+    retrieved: "2026-12-06"

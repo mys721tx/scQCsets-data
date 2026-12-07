@@ -1,0 +1,30 @@
+organism: Brevipalpus obovatus
+taxid: 246614
+assembly:
+  accession: GCF_050580445.1
+  name: ASM5058044v1
+  aliases: [GCA_050580445.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/246614/GCF_050580445.1-RS_2025_06/GCF_050580445.1_ASM5058044v1_genomic.gff.gz
+    md5: b1ba3610d9116ea20e0e56884515dc96
+    sha256: edf98d4eb00e9b0e5d4ebcd31dd17656a71072cf6727754ec81145a2dc7375aa
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/246614/GCF_050580445.1-RS_2025_06/GCF_050580445.1_ASM5058044v1_assembly_report.txt
+    md5: 2ce769a899a3860cf8d4924803dcea64
+    sha256: 6a8c575e46abf8ed1fb35884b342f92df6cbb9532c0d63eddb44c43bf398b60f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/246614/GCF_050580445.1-RS_2025_06/GCF_050580445.1_ASM5058044v1_protein.faa.gz
+    md5: 56e946e716a2cfef3b9f4f5bcd38c34f
+    sha256: 66d6bcbe07df53fd930988aa7455775c51fee93bbd3f114ad69bf7b4aed0a58b
+    retrieved: "2026-12-07"

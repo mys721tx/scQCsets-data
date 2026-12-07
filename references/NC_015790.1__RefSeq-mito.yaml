@@ -1,0 +1,21 @@
+organism: Triturus cristatus
+taxid: 8323
+assembly:
+  accession: NC_015790.1
+  name: NC_015790.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015790.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Triturus cristatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015790.1&rettype=gff3&retmode=text
+    file: NC_015790.1.gff3
+    sha256: 4cbf54baa4786d2de9e781152f248264650e358d0c77811961d6eca6a20e6f79
+    md5: 1ec4b71e932264074d895c0dbac9ac5e
+    retrieved: "2026-12-06"

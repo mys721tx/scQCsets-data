@@ -1,0 +1,30 @@
+organism: Halichondria panicea
+taxid: 6063
+assembly:
+  accession: GCF_963675165.1
+  name: odHalPani1.1
+  aliases: [GCA_963675165.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY776077.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6063/GCF_963675165.1-RS_2024_04/GCF_963675165.1_odHalPani1.1_genomic.gff.gz
+    md5: 3bd5d1ee69cc2cac66c323496bb9b7a7
+    sha256: d64ab02b7f197dfa692372d2af8035ee79c8060fffd5f88e04e00aa0fc3a1105
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6063/GCF_963675165.1-RS_2024_04/GCF_963675165.1_odHalPani1.1_assembly_report.txt
+    md5: 5df3bc54f73aa76a2f057927b2284694
+    sha256: 3c9aa7f8422fe51926e7b8783a1cffb0cae9642e9436dc17a1d048cd6408d7b0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6063/GCF_963675165.1-RS_2024_04/GCF_963675165.1_odHalPani1.1_protein.faa.gz
+    md5: c990963ded30bfc38e065e284bc9bc52
+    sha256: c2bd870211a866a6291f5d957bafd69fbb96cfb4ba7739a24c3149f004235164
+    retrieved: "2026-12-06"

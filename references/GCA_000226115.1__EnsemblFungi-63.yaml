@@ -1,0 +1,30 @@
+organism: Thermothielavioides terrestris NRRL 8126
+taxid: 578455
+assembly:
+  accession: GCA_000226115.1
+  name: ASM22611v1
+  aliases: [GCF_000226115.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/thermothielavioides_terrestris_nrrl_8126_gca_000226115/Thermothielavioides_terrestris_nrrl_8126_gca_000226115.ASM22611v1.63.gff3.gz
+    sum: 40641 1146
+    sha256: 9cbdc5a69f26de1f3043650a5782082522ab6913664b8b3ee4ad300df25dc276
+    md5: 2b790ebae5f1eb480fa6231e46bfd87c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/226/115/GCA_000226115.1_ASM22611v1/GCA_000226115.1_ASM22611v1_assembly_report.txt
+    md5: ebd803d18e77cdb25e0b767a1f411aa8
+    sha256: 24d8e5283efa186036f53f0210c3917394361c8077c68ce6bd59a7b06a6ca4df
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/thermothielavioides_terrestris_nrrl_8126_gca_000226115/pep/Thermothielavioides_terrestris_nrrl_8126_gca_000226115.ASM22611v1.pep.all.fa.gz
+    sum: 54077 3002
+    sha256: 9579a94ea07abd7b0842f1c0312d088d85045a12af23caf05d06497c796869bb
+    md5: 7b73b7f12bc9b017c8f61f73687f132e
+    retrieved: "2026-12-07"

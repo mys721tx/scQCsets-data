@@ -1,0 +1,32 @@
+organism: Amphibalanus amphitrite
+taxid: 1232801
+assembly:
+  accession: GCA_019059575.1
+  name: NRLGWU_Aamphi_draft
+  aliases: [GCF_019059575.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/amphibalanus_amphitrite_gca019059575v1/Amphibalanus_amphitrite_gca019059575v1.NRLGWU_Aamphi_draft.63.gff3.gz
+    sum: 59521 13652
+    sha256: 7d4b1a33e972bdd4d2d18d594cf369a5564cf2de680096400c38153e0faf551b
+    md5: 99b8ac14aeb49e9415ead42f38928dbe
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/059/575/GCA_019059575.1_NRLGWU_Aamphi_draft/GCA_019059575.1_NRLGWU_Aamphi_draft_assembly_report.txt
+    md5: b69e61d290cf03ee93ad24dc405a1e73
+    sha256: f4d996bc3dde6868c2eb5a372afb3e9901b587c204f759ac74a9994263c2fb85
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/amphibalanus_amphitrite_gca019059575v1/pep/Amphibalanus_amphitrite_gca019059575v1.NRLGWU_Aamphi_draft.pep.all.fa.gz
+    sum: 34701 12480
+    sha256: 8fdd219bc0b93cac8da586e47c1222886f53b8cbf92d1eb99dbd87b0c4c983e8
+    md5: b6498f6dc93b1a25ee4910f43f8960ef
+    retrieved: "2026-12-07"

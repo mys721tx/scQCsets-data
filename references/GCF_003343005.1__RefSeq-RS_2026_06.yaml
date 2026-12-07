@@ -1,0 +1,28 @@
+organism: Rhea americana
+taxid: 8797
+assembly:
+  accession: GCF_003343005.1
+  name: rheAme1
+  aliases: [GCA_003343005.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_000846.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8797/GCF_003343005.1-RS_2026_06/GCF_003343005.1_rheAme1_genomic.gff.gz
+    md5: 71a2ac982b94179e90ab6329cf280062
+    sha256: c90bb16c61cb8d103656d3a300aa171d99880d7203acc99e6c669a13d9c4132c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8797/GCF_003343005.1-RS_2026_06/GCF_003343005.1_rheAme1_assembly_report.txt
+    md5: 64cc4a2a38e15437c19ec1ed46d79764
+    sha256: 0f322d73625ad9845f882308542eb411affc61428ed0c47294245a1b5710a798
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8797/GCF_003343005.1-RS_2026_06/GCF_003343005.1_rheAme1_protein.faa.gz
+    md5: b9a001ef9249968b0e9c8aa38e1b27ec
+    sha256: 9fd19d0e5e75d8ca65955e51bf52532c7afe3597993e92c768dd9f176e86d9c7
+    retrieved: "2026-12-06"

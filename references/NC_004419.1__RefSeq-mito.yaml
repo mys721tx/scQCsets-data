@@ -1,0 +1,21 @@
+organism: Polyodon spathula
+taxid: 7913
+assembly:
+  accession: NC_004419.1
+  name: NC_004419.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004419.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Polyodon spathula mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004419.1&rettype=gff3&retmode=text
+    file: NC_004419.1.gff3
+    sha256: 4a193505b52ab2d77aeb8029ec7a4addfa34c8beab09fe7cb09e3a0ee73381b0
+    md5: 90235fadcffefe0c3eae53accf451800
+    retrieved: "2026-12-06"

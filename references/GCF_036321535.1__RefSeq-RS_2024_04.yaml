@@ -1,0 +1,30 @@
+organism: Camelus dromedarius
+taxid: 9838
+assembly:
+  accession: GCF_036321535.1
+  name: mCamDro1.pat
+  aliases: [GCA_036321535.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM070348.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9838/GCF_036321535.1-RS_2024_04/GCF_036321535.1_mCamDro1.pat_genomic.gff.gz
+    md5: 471553d2359fbadb0163f402c1197217
+    sha256: 19799effe8586e8d6555a0c9fc789c3c1ed3fe3e1e68bc266be3866cfcc17b59
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9838/GCF_036321535.1-RS_2024_04/GCF_036321535.1_mCamDro1.pat_assembly_report.txt
+    md5: 83ed02eb3edcbd9a90667457d282a425
+    sha256: d8b547207035d3c052c024803f2b1387780e712e9fcf4d5bcc10847a45e33333
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9838/GCF_036321535.1-RS_2024_04/GCF_036321535.1_mCamDro1.pat_protein.faa.gz
+    md5: 158877b98ee890a6975a88f93f6624df
+    sha256: 8710fcd938c79aa05239679e9e9a9307a474557dfc42ae4d28471525ee645ff2
+    retrieved: "2026-12-06"

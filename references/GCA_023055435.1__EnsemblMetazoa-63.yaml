@@ -1,0 +1,30 @@
+organism: Haliotis rufescens
+taxid: 6454
+assembly:
+  accession: GCA_023055435.1
+  name: xgHalRufe1.0.p
+  aliases: [GCF_023055435.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/haliotis_rufescens_gca023055435v1rs/Haliotis_rufescens_gca023055435v1rs.xgHalRufe1.0.p.63.gff3.gz
+    sum: 9962 15595
+    sha256: 68edbe1fe531507146ddc5566b398431837cac03a7f94faba0f40081f0ce3535
+    md5: a4fe34d5ef862ff5a39cdc3d025ff109
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/055/435/GCA_023055435.1_xgHalRufe1.0.p/GCA_023055435.1_xgHalRufe1.0.p_assembly_report.txt
+    md5: fdb66578e171fec04d3601131311421d
+    sha256: 707f7ede5229897cf1b2db6ff15409316b96cdfab089a4d35b960e79a5710208
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/haliotis_rufescens_gca023055435v1rs/pep/Haliotis_rufescens_gca023055435v1rs.xgHalRufe1.0.p.pep.all.fa.gz
+    sum: 25196 13272
+    sha256: 95e758779671f10f173d0fd614db0383c5164f40ab4aa61aedf0ee0c0cdcfb62
+    md5: a9207b435dbe874ada4ddaab8d5cbd90
+    retrieved: "2026-12-06"

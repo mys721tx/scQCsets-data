@@ -1,0 +1,32 @@
+organism: Lodderomyces parapsilosis
+taxid: 5480
+assembly:
+  accession: GCA_000182765.2
+  name: GCA000182765v2
+  aliases: [GCF_000182765.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/candida_parapsilosis/Candida_parapsilosis.GCA000182765v2.63.gff3.gz
+    sum: 55037 419
+    sha256: 9f77e80a9dd7745b65ef287d1df3f9b6889ba977358882f8830fbede160c1d94
+    md5: f9852c6fef7727501a71dc10b91bb2c3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/182/765/GCA_000182765.2_ASM18276v2/GCA_000182765.2_ASM18276v2_assembly_report.txt
+    md5: e3469c84e9f1dbb2a902b53e48567f08
+    sha256: 6dc61e3e2c46e88b73aafe5b7b04c4365fb3bc72106f979403838bd89dd9974f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/candida_parapsilosis/pep/Candida_parapsilosis.GCA000182765v2.pep.all.fa.gz
+    sum: 33006 2024
+    sha256: 7a1107116ac9795806f77fbb266f6cc9504bc85663fc71b6f0df8ed3bd5c21ed
+    md5: afce79aa69f75c47f4ba10777d213ab2
+    retrieved: "2026-12-06"

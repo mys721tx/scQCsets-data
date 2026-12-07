@@ -1,0 +1,21 @@
+organism: Aulonocara stuartgranti
+taxid: 286572
+assembly:
+  accession: NC_029380.1
+  name: NC_029380.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029380.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aulonocara stuartgranti mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029380.1&rettype=gff3&retmode=text
+    file: NC_029380.1.gff3
+    sha256: 990808f95a063671553131ac0542a1b853ac3a273fe570ebad42835b39a6ff38
+    md5: cf93fbeeecb493f1b51e68da00774241
+    retrieved: "2026-12-07"

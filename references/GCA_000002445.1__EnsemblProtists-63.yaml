@@ -1,0 +1,30 @@
+organism: Trypanosoma brucei brucei TREU927
+taxid: 185431
+assembly:
+  accession: GCA_000002445.1
+  name: GCA000002445v1
+  aliases: [GCF_000002445.2]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/trypanosoma_brucei_gca000002445/Trypanosoma_brucei_gca000002445.GCA000002445v1.63.gff3.gz
+    sum: 43975 1154
+    sha256: 03c0b55e03602f837dc74e96e1eca1850571a4e46994c210a23b5f4676c835f1
+    md5: ef5c75df679510d6069aff1f5420b7e6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/445/GCA_000002445.1_ASM244v1/GCA_000002445.1_ASM244v1_assembly_report.txt
+    md5: b7df04b569e60f0f5c599048b1290cd5
+    sha256: a6a5ec9ad2d7a59277c1d5b03af2ea378462424ee9de4d960e9c79d799cb0119
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/trypanosoma_brucei_gca000002445/pep/Trypanosoma_brucei_gca000002445.GCA000002445v1.pep.all.fa.gz
+    sum: 2479 3434
+    sha256: 015f124e107d5b4141f00574be2f0ac554ab58c304eed9671c00f7d6d799eee6
+    md5: c34babe82e323b35bd4a94005022fde2
+    retrieved: "2026-12-06"

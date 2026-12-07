@@ -1,0 +1,30 @@
+organism: Mustela lutreola
+taxid: 9666
+assembly:
+  accession: GCF_030435805.1
+  name: mMusLut2.pri
+  aliases: [GCA_030435805.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM059646.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9666/GCF_030435805.1-RS_2023_08/GCF_030435805.1_mMusLut2.pri_genomic.gff.gz
+    md5: 41763b1fee5dde21ab1657a41eb6a015
+    sha256: 9de081eb0042c6f05c9ad2e6bbc94df9f4a6591009af9c733da7d5e40831c6ba
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9666/GCF_030435805.1-RS_2023_08/GCF_030435805.1_mMusLut2.pri_assembly_report.txt
+    md5: 406415246b20231a4e4d2c843421a39c
+    sha256: 7f71b7992dbc8c434fa5e02e25a233d8b60e588d786f3fc83bd900b1d46dc06d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9666/GCF_030435805.1-RS_2023_08/GCF_030435805.1_mMusLut2.pri_protein.faa.gz
+    md5: 89d8a706f59a4d946c7ab496342cfd7b
+    sha256: 31d1d4b06d88764a0f3164abd78f608e27a8c841f623dd323cded1e69863e15b
+    retrieved: "2026-12-06"

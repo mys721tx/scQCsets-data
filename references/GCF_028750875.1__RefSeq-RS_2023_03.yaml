@@ -1,0 +1,28 @@
+organism: Macrosteles quadrilineatus
+taxid: 74068
+assembly:
+  accession: GCF_028750875.1
+  name: UCM_ALF_1.0
+  aliases: [GCA_028750875.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_034781.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74068/GCF_028750875.1-RS_2023_03/GCF_028750875.1_UCM_ALF_1.0_genomic.gff.gz
+    md5: f30f0708763b88d91ccfc07f680c6d47
+    sha256: e0d00e09a2e77752634a0a52fa9e5ddcf3893beb08c8e13c19a783ef54c69216
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74068/GCF_028750875.1-RS_2023_03/GCF_028750875.1_UCM_ALF_1.0_assembly_report.txt
+    md5: f1f704dc1a92c64975c63fef18cd6fb4
+    sha256: 81a7eae6c2ea0a1aa07c5f230462f84ca834750d1bd6fee33f7d3494673b32b1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74068/GCF_028750875.1-RS_2023_03/GCF_028750875.1_UCM_ALF_1.0_protein.faa.gz
+    md5: 7627ec15f2d3dc2a5e96b5f2f16b5c53
+    sha256: 2b7d0320a20eec5b1cc0728372571e6e25e5dfc56be2657b2a74cc8383848a74
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Camelus ferus
+taxid: 419612
+assembly:
+  accession: NC_009629.2
+  name: NC_009629.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009629.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Camelus ferus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009629.2&rettype=gff3&retmode=text
+    file: NC_009629.2.gff3
+    sha256: f3b82b0f394a8d864f3e85e0753dd7a2960ff229646cad3d93fc94e87d3a0ba7
+    md5: b5a2469cd654525713504a0688159707
+    retrieved: "2026-12-07"

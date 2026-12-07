@@ -1,0 +1,30 @@
+organism: Talaromyces marneffei
+taxid: 37727
+assembly:
+  accession: GCA_009556855.1
+  name: ASM955685v1
+  aliases: [GCF_009556855.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/talaromyces_marneffei_gca_009556855/Talaromyces_marneffei_gca_009556855.ASM955685v1.63.gff3.gz
+    sum: 48802 1029
+    sha256: 85223e9c94629391c1396b6dd2eed83f7d89f3c46a3fb439f34e4ec9f3c9ee83
+    md5: 4dd7b76cbeb36d745a8ba9a5da296ec4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/556/855/GCA_009556855.1_ASM955685v1/GCA_009556855.1_ASM955685v1_assembly_report.txt
+    md5: 2fdf40179ece58761430087129bd5a79
+    sha256: e64bf2f310388df5508bfcac76e13936aeb417502777be3b5da16b00265396c0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/talaromyces_marneffei_gca_009556855/pep/Talaromyces_marneffei_gca_009556855.ASM955685v1.pep.all.fa.gz
+    sum: 36235 3295
+    sha256: 9c1fc80c35c6dd40fc312a8540dbd75d191145ee93b4f521a3e7af882f0a3def
+    md5: cd3e32fae3c878992100494c44236cbc
+    retrieved: "2026-12-06"

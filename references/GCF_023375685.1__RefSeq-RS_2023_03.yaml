@@ -1,0 +1,28 @@
+organism: Ictalurus furcatus
+taxid: 66913
+assembly:
+  accession: GCF_023375685.1
+  name: Billie_1.0
+  aliases: [GCA_023375685.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_028151.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66913/GCF_023375685.1-RS_2023_03/GCF_023375685.1_Billie_1.0_genomic.gff.gz
+    md5: 0b8f0f953cacb401a7269a2be8f96101
+    sha256: 12ab04a74dd1df6143b0eed4d7363db2c91c3edff2b18269a10a748331e90504
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66913/GCF_023375685.1-RS_2023_03/GCF_023375685.1_Billie_1.0_assembly_report.txt
+    md5: 7e893e4f192b9214dcb103b35d83b0fe
+    sha256: 43292ad1fd41979dacfcf1c394a6d5ea6816c1ad637e0840e4f679d77589bc60
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66913/GCF_023375685.1-RS_2023_03/GCF_023375685.1_Billie_1.0_protein.faa.gz
+    md5: ea1b317354c42ad5fcdace8042e83a74
+    sha256: f2b76b66f3450f4652997dae70ce1d086470b49afc0d7f8adcc20fd6bc6448eb
+    retrieved: "2026-12-07"

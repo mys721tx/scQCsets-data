@@ -1,0 +1,21 @@
+organism: Myxine glutinosa
+taxid: 7769
+assembly:
+  accession: NC_002639.1
+  name: NC_002639.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002639.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Myxine glutinosa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002639.1&rettype=gff3&retmode=text
+    file: NC_002639.1.gff3
+    sha256: 11a780c37247809e7cd50b22394c8562ccbbc8361b9be37e4e415328a3531bf9
+    md5: 5d3a00f51a7c79efd5bf46cdbe4c0b7c
+    retrieved: "2026-12-06"

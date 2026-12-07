@@ -1,0 +1,30 @@
+organism: Astyanax mexicanus
+taxid: 7994
+assembly:
+  accession: GCF_023375975.1
+  name: AstMex3_surface
+  aliases: [GCA_023375975.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7994/103/GCF_023375975.1_AstMex3_surface/GCF_023375975.1_AstMex3_surface_genomic.gff.gz
+    md5: 25a9f6b5ae32b22a29dda7c73afb47bf
+    sha256: 37b0b22510293b9fd4f78f985de0a19268ba58f24db9e3b56a52eb90a6c95d0a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7994/103/GCF_023375975.1_AstMex3_surface/GCF_023375975.1_AstMex3_surface_assembly_report.txt
+    md5: c645c186ccfea104b2516a3b679f124a
+    sha256: 35452c1f7eb9ce9ae4f315240de0997ac574d2c9f9fa7a5c5adbf57e21e1bfbf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7994/103/GCF_023375975.1_AstMex3_surface/GCF_023375975.1_AstMex3_surface_protein.faa.gz
+    md5: f1da06f041325005eb7529cdd1fe73af
+    sha256: 381a3d6cb9e5395c6d9a9c71f121c040e85d82720bcc21a1c392514913759a0a
+    retrieved: "2026-12-06"

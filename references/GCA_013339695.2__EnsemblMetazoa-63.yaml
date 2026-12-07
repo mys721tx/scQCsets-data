@@ -1,0 +1,30 @@
+organism: Rhipicephalus sanguineus
+taxid: 34632
+assembly:
+  accession: GCA_013339695.2
+  name: BIME_Rsan_1.4
+  aliases: [GCF_013339695.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/rhipicephalus_sanguineus_gca013339695v2rs/Rhipicephalus_sanguineus_gca013339695v2rs.BIME_Rsan_1.4.63.gff3.gz
+    sum: 34297 8243
+    sha256: a3ec0f8c65ff017b04202f259f81b060a4b350c220c1f2fb2d4d9272a65a2b4a
+    md5: 3980c1397dffddb55f8a6fc60695ed00
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/339/695/GCA_013339695.2_BIME_Rsan_1.4/GCA_013339695.2_BIME_Rsan_1.4_assembly_report.txt
+    md5: af203d514b69b40d9885cd51bbfc0769
+    sha256: 5b922c3e664b10c3f5ebf00e53db5adc8f53d788751f2c9b63360afe595a8dde
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/rhipicephalus_sanguineus_gca013339695v2rs/pep/Rhipicephalus_sanguineus_gca013339695v2rs.BIME_Rsan_1.4.pep.all.fa.gz
+    sum: 60507 7975
+    sha256: 51bb90da8da6e8802f90dd4c98f4413eace2dc3f3777b6183a36dee9a784f33f
+    md5: 5ebddace5705922c9661a583eec4b432
+    retrieved: "2026-12-06"

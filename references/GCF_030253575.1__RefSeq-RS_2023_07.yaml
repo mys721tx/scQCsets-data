@@ -1,0 +1,30 @@
+organism: Rhododendron vialii
+taxid: 182163
+assembly:
+  accession: GCF_030253575.1
+  name: ASM3025357v1
+  aliases: [GCA_030253575.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CP127079.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/182163/GCF_030253575.1-RS_2023_07/GCF_030253575.1_ASM3025357v1_genomic.gff.gz
+    md5: 6fc7b92bfd43c6f3f18d2fab4c93b0f7
+    sha256: 2f4adb09fbcb5e51bc5658261f951fa15a7363ec49ecd354d4af1100fc005c6d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/182163/GCF_030253575.1-RS_2023_07/GCF_030253575.1_ASM3025357v1_assembly_report.txt
+    md5: 8503202abbe88d2baec408dddae570c6
+    sha256: a63aa3a2418801a2cbe2e7deab9cd10e32060143e5114a337487ed66138fc7ee
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/182163/GCF_030253575.1-RS_2023_07/GCF_030253575.1_ASM3025357v1_protein.faa.gz
+    md5: c21381dff1e7010501b49406ad6dbd0c
+    sha256: a45b0dde14b113984d60dce59cc05a125a1cfaeef80a32545ed4a952646b9f79
+    retrieved: "2026-12-07"

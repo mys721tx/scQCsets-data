@@ -1,0 +1,28 @@
+organism: Callospermophilus lateralis
+taxid: 76772
+assembly:
+  accession: GCF_048772815.1
+  name: mCalLat2.hap1
+  aliases: [GCA_048772815.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NC_031210.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/76772/GCF_048772815.1-RS_2025_09/GCF_048772815.1_mCalLat2.hap1_genomic.gff.gz
+    md5: e61a6afddf2422538fbedf2f7bd4009b
+    sha256: 7353c23cac6d18bb2f359f891825b316ae6a1d44f3f46c46d8759df2d4462ebd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/76772/GCF_048772815.1-RS_2025_09/GCF_048772815.1_mCalLat2.hap1_assembly_report.txt
+    md5: 3baa38213e15f71f48d6a38c317e9f5e
+    sha256: 4fab0665135b217d07a1aeaf2d645b20d68378fe4fa76b395e47b0d0de041d70
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/76772/GCF_048772815.1-RS_2025_09/GCF_048772815.1_mCalLat2.hap1_protein.faa.gz
+    md5: a111c1edc59ad351ae6d324269b5d496
+    sha256: 7c418ecb5c0631839c60b05992691eef4a740e64676e2cd26f6e65b3da50b8c0
+    retrieved: "2026-12-07"

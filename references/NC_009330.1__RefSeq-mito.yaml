@@ -1,0 +1,21 @@
+organism: Mauremys mutica
+taxid: 74926
+assembly:
+  accession: NC_009330.1
+  name: NC_009330.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009330.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mauremys mutica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009330.1&rettype=gff3&retmode=text
+    file: NC_009330.1.gff3
+    sha256: 253d5b4c874406c5c7ef337fe4acb5bbb1f8aa4ec9644238b7724ff9f850ce52
+    md5: 6cdcd981d74ef303478ae6f71bd7d349
+    retrieved: "2026-12-07"

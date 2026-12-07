@@ -1,0 +1,31 @@
+organism: Stenella coeruleoalba
+taxid: 9737
+assembly:
+  accession: GCF_951394435.1
+  name: mSteCoe1.1
+  aliases: [GCA_951394435.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_951394435.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX596408.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/394/435/GCF_951394435.1_mSteCoe1.1/GCF_951394435.1_mSteCoe1.1_genomic.gff.gz
+    md5: 35c0085f4881214982a3d76f07fc7587
+    sha256: 6d86bc7c143f699a4275d6f2b0ef9ffa5defdcae40bf9914440f6390599dc458
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/394/435/GCF_951394435.1_mSteCoe1.1/GCF_951394435.1_mSteCoe1.1_assembly_report.txt
+    md5: b2909c4a8a0a02c21865b79db99bf348
+    sha256: 82e8e4de9559557a96706e06585ba65207b5d286e6e06a8b63b806e0caf366d0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/394/435/GCF_951394435.1_mSteCoe1.1/GCF_951394435.1_mSteCoe1.1_protein.faa.gz
+    md5: 7ae964cceb4ba71c87713d3b7e5cd11c
+    sha256: b77c95c270e52325f5e328fc480040c171faa745d6e902f9bbba5c0466002e6e
+    retrieved: "2026-12-06"

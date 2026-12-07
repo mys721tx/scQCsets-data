@@ -1,0 +1,21 @@
+organism: Osmerus eperlanus
+taxid: 29151
+assembly:
+  accession: NC_052758.1
+  name: NC_052758.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_052758.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Osmerus eperlanus isolate DM246 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_052758.1&rettype=gff3&retmode=text
+    file: NC_052758.1.gff3
+    sha256: ef213737610022a0492d65075d4a2483ed540d6c66f83a6748ac6fb8eec5d90b
+    md5: 5cefb92939ea8d1be878b91e67999fc3
+    retrieved: "2026-12-06"

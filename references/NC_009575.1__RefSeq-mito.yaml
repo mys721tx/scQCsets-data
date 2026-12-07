@@ -1,0 +1,21 @@
+organism: Alosa alosa
+taxid: 278164
+assembly:
+  accession: NC_009575.1
+  name: NC_009575.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009575.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Alosa alosa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009575.1&rettype=gff3&retmode=text
+    file: NC_009575.1.gff3
+    sha256: e24bd9b8fe214933345f92aade11c5770902e28724e02bc4611105639684ccb4
+    md5: ddcc81e20560c2ae5b6a659c76484643
+    retrieved: "2026-12-07"

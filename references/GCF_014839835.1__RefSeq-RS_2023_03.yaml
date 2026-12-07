@@ -1,0 +1,30 @@
+organism: Dryobates pubescens
+taxid: 118200
+assembly:
+  accession: GCF_014839835.1
+  name: bDryPub1.pri
+  aliases: [GCA_014839835.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM026040.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118200/GCF_014839835.1-RS_2023_03/GCF_014839835.1_bDryPub1.pri_genomic.gff.gz
+    md5: 924e6de551f27be24a8078eb32cc36c6
+    sha256: 6107b26b48e8608c689d824a5d4b40986cfa6b3e5aef6e8dc66f39cf442e649d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118200/GCF_014839835.1-RS_2023_03/GCF_014839835.1_bDryPub1.pri_assembly_report.txt
+    md5: 18c709345314d1c962ca0de738b1a659
+    sha256: c37a4cf75a88da13f77343791d83925262251673ac2e616ef0a1726b0b999d79
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118200/GCF_014839835.1-RS_2023_03/GCF_014839835.1_bDryPub1.pri_protein.faa.gz
+    md5: 3a6113b22bb99006b13fe55ca1cfac38
+    sha256: f709b232201d34121db59c2acd08bf81d3d0ff9474e698ed06585a172e3bc8a6
+    retrieved: "2026-12-07"

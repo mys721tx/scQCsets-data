@@ -1,0 +1,31 @@
+organism: Zychaea mexicana
+taxid: 64656
+assembly:
+  accession: GCF_025766255.1
+  name: Zycmex1
+  aliases: [GCA_025766255.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/766/255/GCF_025766255.1_Zycmex1/GCF_025766255.1_Zycmex1_genomic.gff.gz
+    md5: b8186d567da2f6dfa3ee506eca1f17a6
+    sha256: 323c776a9ad8b76319a9264956c281144f1e317604378e4c0d5cc0e4d5400f2c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/766/255/GCF_025766255.1_Zycmex1/GCF_025766255.1_Zycmex1_assembly_report.txt
+    md5: d262b33331862314179d1119769cf18f
+    sha256: aa23e33b030ce416a027f76a211ad6b9a2fb17b316f75f35281052f4fe157874
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/766/255/GCF_025766255.1_Zycmex1/GCF_025766255.1_Zycmex1_protein.faa.gz
+    md5: 728d5d7316eab39b7a5648a378aa492b
+    sha256: 66e705d2e261ee29e5a9f1b6ac29accfa60f09c7d19428c3583e669551118f4c
+    retrieved: "2026-12-07"

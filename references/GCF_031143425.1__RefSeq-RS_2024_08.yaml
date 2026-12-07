@@ -1,0 +1,30 @@
+organism: Pleurodeles waltl
+taxid: 8319
+assembly:
+  accession: GCF_031143425.1
+  name: aPleWal1.hap1.20221129
+  aliases: [GCA_031143425.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8319/GCF_031143425.1-RS_2024_08/GCF_031143425.1_aPleWal1.hap1.20221129_genomic.gff.gz
+    md5: 98e84628d91ff57d89be20f36e036b20
+    sha256: 741b4df2def0e1533974a5a22365c305fe46451b331d5bc377d11fad3095ce79
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8319/GCF_031143425.1-RS_2024_08/GCF_031143425.1_aPleWal1.hap1.20221129_assembly_report.txt
+    md5: 1ead6ee500232e2db6a916fa159b5e4a
+    sha256: f18e96587d78e5f6dcccd53286bb2ab80478591948b6b16119a714b761a85736
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8319/GCF_031143425.1-RS_2024_08/GCF_031143425.1_aPleWal1.hap1.20221129_protein.faa.gz
+    md5: 903145891b18cf4f37d8c86b5be4b58f
+    sha256: 4515202d97e6f16cbdd2c42049f37f19f84ec8a26c89cb840a38552d994c3946
+    retrieved: "2026-12-06"

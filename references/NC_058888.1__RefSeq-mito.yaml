@@ -1,0 +1,21 @@
+organism: Macadamia integrifolia
+taxid: 60698
+assembly:
+  accession: NC_058888.1
+  name: NC_058888.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_058888.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macadamia integrifolia cultivar HAES294 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_058888.1&rettype=gff3&retmode=text
+    file: NC_058888.1.gff3
+    sha256: a4228ba32d616e499e36330979a65954e59a027b7a273b97469cd45892d32bc5
+    md5: 6ab2befc4df3b0d634608979b862cbbe
+    retrieved: "2026-12-07"

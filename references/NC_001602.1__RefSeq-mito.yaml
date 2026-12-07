@@ -1,0 +1,21 @@
+organism: Halichoerus grypus
+taxid: 9711
+assembly:
+  accession: NC_001602.1
+  name: NC_001602.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001602.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Halichoerus grypus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001602.1&rettype=gff3&retmode=text
+    file: NC_001602.1.gff3
+    sha256: c96a6a0313baa0a3c87856dc083926d67eb1043d0884b049e2517e48e04b470e
+    md5: cddee481469e5d2ff57937cb179e103a
+    retrieved: "2026-12-06"

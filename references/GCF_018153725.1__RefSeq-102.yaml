@@ -1,0 +1,30 @@
+organism: Drosophila mojavensis
+taxid: 7230
+assembly:
+  accession: GCF_018153725.1
+  name: ASM1815372v1
+  aliases: [GCA_018153725.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7230/102/GCF_018153725.1_ASM1815372v1/GCF_018153725.1_ASM1815372v1_genomic.gff.gz
+    md5: c99922d422b2f65ebfa42c2d697cf1c1
+    sha256: 909241195a4d8b37c7d4cad8177ea59f814a7e54dec8824c5c17b84caba80a9d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7230/102/GCF_018153725.1_ASM1815372v1/GCF_018153725.1_ASM1815372v1_assembly_report.txt
+    md5: 05bb980cf9b25da2ecd2b7decf0f3e6f
+    sha256: e62b22ad5d0400f8e2ddde09a75cebb91766babafd15b5105ebd00f483d13764
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7230/102/GCF_018153725.1_ASM1815372v1/GCF_018153725.1_ASM1815372v1_protein.faa.gz
+    md5: b078964862d4940d04b609fb10087d75
+    sha256: 4a3386ed1b0e97dcae0c72b7928d93c917f7fc2e8ea2d212e0d2fea29dec0a5d
+    retrieved: "2026-12-06"

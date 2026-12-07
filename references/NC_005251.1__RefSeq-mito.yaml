@@ -1,0 +1,21 @@
+organism: Erpetoichthys calabaricus
+taxid: 27687
+assembly:
+  accession: NC_005251.1
+  name: NC_005251.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005251.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Erpetoichthys calabaricus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005251.1&rettype=gff3&retmode=text
+    file: NC_005251.1.gff3
+    sha256: 68540a2f2c1e08ad0cc14df1fc1b7cf21e29eaef7ed21ccaa68648c05fe06108
+    md5: d84d5261b042b6f73eef28118434cbe6
+    retrieved: "2026-12-06"

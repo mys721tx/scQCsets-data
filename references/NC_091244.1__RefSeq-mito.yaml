@@ -1,0 +1,21 @@
+organism: Equus caballus
+taxid: 9796
+assembly:
+  accession: NC_091244.1
+  name: NC_091244.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_091244.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Equus caballus isolate H_3958 breed thoroughbred mitochondrion, complete sequence, whole genome shotgun sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_091244.1&rettype=gff3&retmode=text
+    file: NC_091244.1.gff3
+    sha256: 71dc0a4ffd300c67f31d5bbc42532ffc013ceca457170a79f515d163eec3aa35
+    md5: 25aac12dde9194970afb4e625d5ada5d
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Penicillium oxalicum
+taxid: 69781
+assembly:
+  accession: GCF_001723175.1
+  name: ASM172317v3
+  aliases: [GCA_001723175.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_001723175.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/175/GCF_001723175.1_ASM172317v3/GCF_001723175.1_ASM172317v3_genomic.gff.gz
+    md5: de780138ab0414aa1045d7cb30fea081
+    sha256: ba8c4719d0b76512bcec11361350c14c4ed54e9d623dd85ac3dd392bd5f6addf
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/175/GCF_001723175.1_ASM172317v3/GCF_001723175.1_ASM172317v3_assembly_report.txt
+    md5: 8b8bc328ee50172749f0b0888fe92f87
+    sha256: 694a3d7b66d5d4db83e136252e9d610c17dcfda1db79add379fd1bd7ab59fd7e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/723/175/GCF_001723175.1_ASM172317v3/GCF_001723175.1_ASM172317v3_protein.faa.gz
+    md5: d7ed7deb7e7509ac2eef36b3e3dd2ac9
+    sha256: 1047564ee727b5beb7efed9126d166a2b240f7b65db4be86ab5963be77d8fdff
+    retrieved: "2026-12-07"

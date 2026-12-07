@@ -1,0 +1,21 @@
+organism: Auxenochlorella protothecoides
+taxid: 3075
+assembly:
+  accession: NC_026009.1
+  name: NC_026009.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026009.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Auxenochlorella protothecoides mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026009.1&rettype=gff3&retmode=text
+    file: NC_026009.1.gff3
+    sha256: 7216f0683b46765f6810a28ded28cab50cb4a09802f0d6b4886f064efbe870b5
+    md5: 515f9f050b60bfa93b05640910712ebc
+    retrieved: "2026-12-06"

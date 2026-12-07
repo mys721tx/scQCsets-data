@@ -1,0 +1,28 @@
+organism: Oncorhynchus masou masou
+taxid: 90313
+assembly:
+  accession: GCF_036934945.1
+  name: UVic_Omas_1.1
+  aliases: [GCA_036934945.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: NC_008747.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90313/GCF_036934945.1-RS_2024_04/GCF_036934945.1_UVic_Omas_1.1_genomic.gff.gz
+    md5: 606dd8fd484c6c70dd866b2a52371abf
+    sha256: cd84b223211265836f91ae3f934a05e19abd3e348677c33e4b0ac04776b6326b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90313/GCF_036934945.1-RS_2024_04/GCF_036934945.1_UVic_Omas_1.1_assembly_report.txt
+    md5: 84ab95abb637d5a6fb9fc0d299a93b2f
+    sha256: 84921dc677634c9896fcd20d29e165ebe98b5434ffc1d523340a2b3c04226b13
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90313/GCF_036934945.1-RS_2024_04/GCF_036934945.1_UVic_Omas_1.1_protein.faa.gz
+    md5: d51736b611c1e5641b4307185b2b8ecd
+    sha256: 28d7c848cf58f46d4d3bd5c707e1ed78da6d4b07542e092fee6fd89396f71eb8
+    retrieved: "2026-12-06"

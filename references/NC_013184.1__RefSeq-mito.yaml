@@ -1,0 +1,21 @@
+organism: Dermatophagoides farinae
+taxid: 6954
+assembly:
+  accession: NC_013184.1
+  name: NC_013184.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013184.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dermatophagoides farinae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013184.1&rettype=gff3&retmode=text
+    file: NC_013184.1.gff3
+    sha256: f37a861aeefb8af57c1161d96075e7f43acb6cf5e51bd85beaa40f0b77eeb608
+    md5: 75ca716ea2dfdde49708194618e2dda4
+    retrieved: "2026-12-06"

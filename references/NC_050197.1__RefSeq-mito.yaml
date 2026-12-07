@@ -1,0 +1,21 @@
+organism: Vespa mandarinia
+taxid: 7446
+assembly:
+  accession: NC_050197.1
+  name: NC_050197.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_050197.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vespa mandarinia isolate Nanaimo mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_050197.1&rettype=gff3&retmode=text
+    file: NC_050197.1.gff3
+    sha256: 7cb61251e6620910c854cf60da1110c3466e568d5c91013d4b98bae5689233c5
+    md5: 298a2f5b67be5dd86c2fc57c3a6dd858
+    retrieved: "2026-12-06"

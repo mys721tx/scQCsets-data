@@ -1,0 +1,28 @@
+organism: Anopheles merus
+taxid: 30066
+assembly:
+  accession: GCF_017562075.2
+  name: AmerM5.1
+  aliases: [GCA_017562075.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_028220.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30066/100/GCF_017562075.2_AmerM5.1/GCF_017562075.2_AmerM5.1_genomic.gff.gz
+    md5: a25f5de4e1730cd4c7216f13815f3864
+    sha256: 7d8845482982c8b3014be837f2b37e503be286fb2a16b7d0b9d5bf77a194cb00
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30066/100/GCF_017562075.2_AmerM5.1/GCF_017562075.2_AmerM5.1_assembly_report.txt
+    md5: 77fcd34bfdf59a31ef5d83c9c9d13465
+    sha256: 8c418437fa2264305772cbed3e11fb04b50eb0e1355daaba2e26cb30b9d34911
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30066/100/GCF_017562075.2_AmerM5.1/GCF_017562075.2_AmerM5.1_protein.faa.gz
+    md5: 84cdb10c789c71e7aeef27d47f3d30d4
+    sha256: 3f23430dcc9a3d10f0dc2ad8f3f7db8850c451ba590d8929bb7478d45cd171f5
+    retrieved: "2026-12-06"

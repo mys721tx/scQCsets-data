@@ -1,0 +1,30 @@
+organism: Arthrobotrys flagrans
+taxid: 97331
+assembly:
+  accession: GCA_004000055.1
+  name: DF_1.0
+  aliases: [GCF_004000055.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/arthrobotrys_flagrans_gca_004000055/Arthrobotrys_flagrans_gca_004000055.DF_1.0.63.gff3.gz
+    sum: 35625 1170
+    sha256: 7466640c9140fbb12cbe26a3555dad8604a413315c2e51d4c9014dd174b59428
+    md5: b334ca49ebbe6c15165d2eb288265db5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/000/055/GCA_004000055.1_DF_1.0/GCA_004000055.1_DF_1.0_assembly_report.txt
+    md5: 0b055bd800332b0944bcfc7c160cb330
+    sha256: 8956910ae1a2943175d1681df58e3a8a4c14bb38740dd38da6d71db1919ec274
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/arthrobotrys_flagrans_gca_004000055/pep/Arthrobotrys_flagrans_gca_004000055.DF_1.0.pep.all.fa.gz
+    sum: 10837 3188
+    sha256: f8148128a58283d07b1e20f6310800112bf57c41254926bd198ec5f8a791d3e3
+    md5: 46feef6ecd01fa534dd6665df1830942
+    retrieved: "2026-12-07"

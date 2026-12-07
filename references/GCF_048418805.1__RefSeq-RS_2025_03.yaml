@@ -1,0 +1,30 @@
+organism: Vulpes vulpes
+taxid: 9627
+assembly:
+  accession: GCF_048418805.1
+  name: VulVul3
+  aliases: [GCA_048418805.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9627/GCF_048418805.1-RS_2025_03/GCF_048418805.1_VulVul3_genomic.gff.gz
+    md5: 2709f21231cfb44e72dbad8d4c275b46
+    sha256: 79440235b1449025dcb755f3d4261645a512b7eccff8f247fee166dfaa25d890
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9627/GCF_048418805.1-RS_2025_03/GCF_048418805.1_VulVul3_assembly_report.txt
+    md5: de3cf2c17f4af1279d767d957eed472f
+    sha256: a9b58eac0f6f7133d0c8c52f1ac6d818598ab1589c7899188c7026115b9b27c3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9627/GCF_048418805.1-RS_2025_03/GCF_048418805.1_VulVul3_protein.faa.gz
+    md5: ad72ffb4ac3218aa464348c31f150a33
+    sha256: 3c88874e7c564f89fcaaaff2f7da14b390e9f9ff48dd3e6acb5c24f8e64e050e
+    retrieved: "2026-12-06"

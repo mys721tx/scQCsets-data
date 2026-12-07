@@ -1,0 +1,31 @@
+organism: Talaromyces marneffei
+taxid: 37727
+assembly:
+  accession: GCF_009556855.1
+  name: ASM955685v1
+  aliases: [GCA_009556855.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/556/855/GCF_009556855.1_ASM955685v1/GCF_009556855.1_ASM955685v1_genomic.gff.gz
+    md5: ba7208f345b79ec1b256fb8df84f4ae8
+    sha256: abb650ef29d7a886181add4ccfeb8f913e3eafd67442d554818f2b770ad710f4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/556/855/GCF_009556855.1_ASM955685v1/GCF_009556855.1_ASM955685v1_assembly_report.txt
+    md5: 2fdf40179ece58761430087129bd5a79
+    sha256: e64bf2f310388df5508bfcac76e13936aeb417502777be3b5da16b00265396c0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/556/855/GCF_009556855.1_ASM955685v1/GCF_009556855.1_ASM955685v1_protein.faa.gz
+    md5: 43e835a8f2573acab26bd14927b03c83
+    sha256: 199f057a15c963428162c998af1e60734a3fb1c1060c2a458b847978b056e31c
+    retrieved: "2026-12-06"

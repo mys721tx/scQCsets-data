@@ -1,0 +1,30 @@
+organism: Microstroma glucosiphilum
+taxid: 1684307
+assembly:
+  accession: GCA_003144135.1
+  name: Rhodsp1
+  aliases: [GCF_003144135.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/pseudomicrostroma_glucosiphilum_gca_003144135/Pseudomicrostroma_glucosiphilum_gca_003144135.Rhodsp1.63.gff3.gz
+    sum: 11477 810
+    sha256: c43e09741c8c2e23e6a1a05ebe9a68caecbf50a637b0e1f128caa95c885bf3f8
+    md5: d644085d62f3b1655917b8941682c996
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/144/135/GCA_003144135.1_Rhodsp1/GCA_003144135.1_Rhodsp1_assembly_report.txt
+    md5: 7c8b640cb6fb7556187489cce8e1de1a
+    sha256: 27911da7517e9bc89e28354e7d82f7f973d2e3c0a454128ec65ddb5838882b2d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/pseudomicrostroma_glucosiphilum_gca_003144135/pep/Pseudomicrostroma_glucosiphilum_gca_003144135.Rhodsp1.pep.all.fa.gz
+    sum: 45184 2409
+    sha256: 1b34b9bde959920b6406bd41ff2c81012f5dc24798fa9af7c71ccde1e0881f46
+    md5: 583956e450d599daf071ac03408282e5
+    retrieved: "2026-12-07"

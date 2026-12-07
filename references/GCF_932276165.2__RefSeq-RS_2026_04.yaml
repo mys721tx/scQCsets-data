@@ -1,0 +1,30 @@
+organism: Plutella xylostella
+taxid: 51655
+assembly:
+  accession: GCF_932276165.2
+  name: ilPluXylo3.2
+  aliases: [GCA_932276165.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OW026584.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51655/GCF_932276165.2-RS_2026_04/GCF_932276165.2_ilPluXylo3.2_genomic.gff.gz
+    md5: 13d978f992c11d5b458d4cd1d6fa457b
+    sha256: 7d65b05b0c87f04e8d335577ef23a2a7b993e25f48cc1c25c6db5482fc411b97
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51655/GCF_932276165.2-RS_2026_04/GCF_932276165.2_ilPluXylo3.2_assembly_report.txt
+    md5: 57bb949c7278512e5724961293f13dc5
+    sha256: 0a179d6237c40d0da21abb5f0f17842af15fe40e20d1c5e3dc8722eb7e0b549d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51655/GCF_932276165.2-RS_2026_04/GCF_932276165.2_ilPluXylo3.2_protein.faa.gz
+    md5: c2f27277b0c6e0359b68663d462f6a77
+    sha256: 3cda626a6452f3905cc82177b9ef1c4edfec55b59d66251ae3826f7f82df00ee
+    retrieved: "2026-12-07"

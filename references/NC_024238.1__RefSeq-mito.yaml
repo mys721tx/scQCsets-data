@@ -1,0 +1,21 @@
+organism: Poecilia reticulata
+taxid: 8081
+assembly:
+  accession: NC_024238.1
+  name: NC_024238.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024238.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Poecilia reticulata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024238.1&rettype=gff3&retmode=text
+    file: NC_024238.1.gff3
+    sha256: 5a487c63c3b5ab9143604cd2ef19fdbc661a60dce95816d50de2d98913e29624
+    md5: 8c9353a4fab567687096fb8ad7e8a0aa
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Helicoverpa zea
+taxid: 7113
+assembly:
+  accession: GCA_022581195.1
+  name: ilHelZeax1.1
+  aliases: [GCF_022581195.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/helicoverpa_zea_gca022581195v1rs/Helicoverpa_zea_gca022581195v1rs.ilHelZeax1.1.63.gff3.gz
+    sum: 38305 6151
+    sha256: f57f7eda9927556c69858d616f9dc5168c23dbf52d98d361baa928d4a10f3128
+    md5: c9ea7e87c20b62f1bed5f6a500749c35
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/581/195/GCA_022581195.1_ilHelZeax1.1/GCA_022581195.1_ilHelZeax1.1_assembly_report.txt
+    md5: 96f10ddf7ff5d0dcb0a6c93691a836e0
+    sha256: ec0c911ff54844814149ff8be29916d73e57b654fd14f5c6477e397cddfd8866
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/helicoverpa_zea_gca022581195v1rs/pep/Helicoverpa_zea_gca022581195v1rs.ilHelZeax1.1.pep.all.fa.gz
+    sum: 27176 6325
+    sha256: fa8e79c44058b2b8887003abd024c111de4dc1505f91c10314c7de623c0e1e64
+    md5: bfd69fc6552e2097405fc70824719d26
+    retrieved: "2026-12-06"

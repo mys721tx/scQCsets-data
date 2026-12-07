@@ -1,0 +1,30 @@
+organism: Exophiala dermatitidis NIH/UT8656
+taxid: 858893
+assembly:
+  accession: GCA_000230625.1
+  name: Exop_derm_V1
+  aliases: [GCF_000230625.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/exophiala_dermatitidis_nih_ut8656_gca_000230625/Exophiala_dermatitidis_nih_ut8656_gca_000230625.Exop_derm_V1.63.gff3.gz
+    sum: 3870 1034
+    sha256: a1ad796264afa63f467c27c5d0e586db6035aabeb83a24bd9b2b78247be4053f
+    md5: 489d1a67976196a54ccac5eac1282352
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/230/625/GCA_000230625.1_Exop_derm_V1/GCA_000230625.1_Exop_derm_V1_assembly_report.txt
+    md5: 1b20329a097795a4e648fea6492f7c1e
+    sha256: 7983fcbf458c6dc7fd0f82595f73f2abe5b2de6160e55fc5f6c552727dbc5982
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/exophiala_dermatitidis_nih_ut8656_gca_000230625/pep/Exophiala_dermatitidis_nih_ut8656_gca_000230625.Exop_derm_V1.pep.all.fa.gz
+    sum: 41729 3175
+    sha256: 118a846424870676bdb5f0f93af7e3ee7e98ef23e9889901cdb2f6046fbc6d06
+    md5: f02185918453e51c274e804a79667a2c
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Coenobita brevimanus
+taxid: 1547439
+assembly:
+  accession: GCF_032717465.1
+  name: ASM3271746v2
+  aliases: [GCA_032717465.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NC_050386.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1547439/GCF_032717465.1-RS_2026_02/GCF_032717465.1_ASM3271746v2_genomic.gff.gz
+    md5: 50ad8b40ec7914d5fa4ef23ff08445a3
+    sha256: 4bd63e313026bc03b1a8b29959678d9c2c547c27f655c298c0ea79f4999673c2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1547439/GCF_032717465.1-RS_2026_02/GCF_032717465.1_ASM3271746v2_assembly_report.txt
+    md5: 96c0d17e6bd55a153c3be282b13bccdd
+    sha256: f0f19f6fee895de0d98c5ce0bd44627797a5f0a8e44e077f44208d3c24822419
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1547439/GCF_032717465.1-RS_2026_02/GCF_032717465.1_ASM3271746v2_protein.faa.gz
+    md5: 8b457005f1bb76907ffd9bd2d45dec9e
+    sha256: 42e5a3703f3da8c578782d674aa6c981ce93f5b9aa0b5605b8434fdea5011213
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Colobus angolensis palliatus
+taxid: 336983
+assembly:
+  accession: GCA_000951035.1
+  name: Cang.pa_1.0
+  aliases: [GCF_000951035.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/colobus_angolensis_palliatus/Colobus_angolensis_palliatus.Cang.pa_1.0.116.gff3.gz
+    sum: 8407 11871
+    sha256: 2c9f2e193093ca2aebba0ffa693eba668d4b446aa88f27f5256979e555999f7d
+    md5: 5d0aafb8fe77628e264c91ad70329e7d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/951/035/GCA_000951035.1_Cang.pa_1.0/GCA_000951035.1_Cang.pa_1.0_assembly_report.txt
+    md5: 12f6cb9b1b1af0ef30c0cf61529d7966
+    sha256: 66ba3432b3bd6c45485df9f9145b816a3ae9e8d1809ccaf7e13e16b770aef771
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/colobus_angolensis_palliatus/pep/Colobus_angolensis_palliatus.Cang.pa_1.0.pep.all.fa.gz
+    sum: 59472 8530
+    sha256: 3c0c3d830dac843d80947ff85d7f6fc773311d255f784d0f01e8d75584204de8
+    md5: f68ba7ed86b36d88da59fc08b582d4e0
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Lepeophtheirus salmonis
+taxid: 72036
+assembly:
+  accession: GCF_016086655.4
+  name: UVic_Lsal_1.4
+  aliases: [GCA_016086655.5]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_056769.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72036/GCF_016086655.4-RS_2025_03/GCF_016086655.4_UVic_Lsal_1.4_genomic.gff.gz
+    md5: f8dffb7b0558c7226b14210ac7cb7fcd
+    sha256: 8cec2b1fc883536a95651855c0ba3b737510f47ab5d759d6825afefb30215758
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72036/GCF_016086655.4-RS_2025_03/GCF_016086655.4_UVic_Lsal_1.4_assembly_report.txt
+    md5: 604460f9cd211a03fc76ff7fcacccd53
+    sha256: 0b92d2fae64ad932387c837182e176bd5c44fc7dad18b917e2a84a577ffc19e9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72036/GCF_016086655.4-RS_2025_03/GCF_016086655.4_UVic_Lsal_1.4_protein.faa.gz
+    md5: 1273102d6c2803541a7f407c475836f4
+    sha256: 3a377c5c502104332b60f334b6121b81723d41f619a8359214d9e13b0860efe0
+    retrieved: "2026-12-07"

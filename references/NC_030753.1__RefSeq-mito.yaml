@@ -1,0 +1,21 @@
+organism: Nelumbo nucifera
+taxid: 4432
+assembly:
+  accession: NC_030753.1
+  name: NC_030753.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030753.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nelumbo nucifera mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030753.1&rettype=gff3&retmode=text
+    file: NC_030753.1.gff3
+    sha256: 7d03ff5f9d75dff5367ac8082a452089c74c732b3874b3d469dc25ef1a2421ca
+    md5: 13c04d293973df360186457187957e18
+    retrieved: "2026-12-06"

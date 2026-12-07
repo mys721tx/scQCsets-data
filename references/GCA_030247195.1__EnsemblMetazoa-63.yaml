@@ -1,0 +1,30 @@
+organism: Topomyia yanbarensis
+taxid: 2498891
+assembly:
+  accession: GCA_030247195.1
+  name: ASM3024719v1
+  aliases: [GCF_030247195.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/topomyia_yanbarensis_gca030247195v1rs/Topomyia_yanbarensis_gca030247195v1rs.ASM3024719v1.63.gff3.gz
+    sum: 39783 5574
+    sha256: 92dca371ed809239e4bd937dc5a981aa121ac5b03f57478b2609da16a87338ca
+    md5: 0d2cfdf20d484a64103c5c1afaba5eaf
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/247/195/GCA_030247195.1_ASM3024719v1/GCA_030247195.1_ASM3024719v1_assembly_report.txt
+    md5: de10fb6b7d452324dbf2136bb9a19cba
+    sha256: 1edd20208058175897dc0e12520a6080a5ffad6fc809556bce12bad084dffc10
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/topomyia_yanbarensis_gca030247195v1rs/pep/Topomyia_yanbarensis_gca030247195v1rs.ASM3024719v1.pep.all.fa.gz
+    sum: 19945 7859
+    sha256: 2329b84bf4a62103d5ab6b4b4d525ab4260b8d0349772116c7d0e728af28d224
+    md5: a2f08c104b2528f8c082d4e235b07619
+    retrieved: "2026-12-07"

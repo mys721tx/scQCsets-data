@@ -1,0 +1,30 @@
+organism: Calidris pugnax
+taxid: 198806
+assembly:
+  accession: GCA_001431845.1
+  name: ASM143184v1
+  aliases: [GCF_001431845.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/calidris_pugnax/Calidris_pugnax.ASM143184v1.116.gff3.gz
+    sum: 16695 9552
+    sha256: c9f30de3928e7f61f64837ba5c6b4339359f8d35a8deea7c95441df21e98b881
+    md5: f6cd6a05b7ff38f36045c1a7de6c0f42
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/431/845/GCA_001431845.1_ASM143184v1/GCA_001431845.1_ASM143184v1_assembly_report.txt
+    md5: 587919774e9077a9bb8866242c32c6a8
+    sha256: 0ae4849919eee7ca339b85c58a4817917d91700abc5a577bab070beba229479c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/calidris_pugnax/pep/Calidris_pugnax.ASM143184v1.pep.all.fa.gz
+    sum: 53934 6864
+    sha256: d48432fb2d0cb3cc3a5aa53566638e75d22180e7e10d7a9464f5cdb56261e0a3
+    md5: ffbf2a1d684c7094d766c79277240619
+    retrieved: "2026-12-07"

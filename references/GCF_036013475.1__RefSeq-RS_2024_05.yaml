@@ -1,0 +1,30 @@
+organism: Columba livia
+taxid: 8932
+assembly:
+  accession: GCF_036013475.1
+  name: bColLiv1.pat.W.v2
+  aliases: [GCA_036013475.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM070390.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8932/GCF_036013475.1-RS_2024_05/GCF_036013475.1_bColLiv1.pat.W.v2_genomic.gff.gz
+    md5: f757ba5b8acaa5ed4ee9707744e069c8
+    sha256: 5ccf3dc7a0e76dd1045a61a81bc9123323a1df230e6abdbbe4def1db9dcf7863
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8932/GCF_036013475.1-RS_2024_05/GCF_036013475.1_bColLiv1.pat.W.v2_assembly_report.txt
+    md5: fe759dc3547c74359b573ef110ce6cfb
+    sha256: 1c7edf34c0567026a273bca781f6243ffb370d82331ef07bd7c9fb9e40baf539
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8932/GCF_036013475.1-RS_2024_05/GCF_036013475.1_bColLiv1.pat.W.v2_protein.faa.gz
+    md5: c0ec50aa0fcad8d2932b05d1194ba4ba
+    sha256: a6643ab95dee06f1d1e5d50c8a0d87800bb89697dbece4bfc255e8f606f2ccba
+    retrieved: "2026-12-06"

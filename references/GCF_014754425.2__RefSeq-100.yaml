@@ -1,0 +1,28 @@
+organism: Oryx dammah
+taxid: 59534
+assembly:
+  accession: GCF_014754425.2
+  name: SCBI_Odam_1.1
+  aliases: [GCA_014754425.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_016421.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59534/100/GCF_014754425.2_SCBI_Odam_1.1/GCF_014754425.2_SCBI_Odam_1.1_genomic.gff.gz
+    md5: 10e23d9ed54a26244ba85874518281de
+    sha256: 6ec5a70ee7a981ecd04e3ea6fdf27a22eecbaf64e15955d1952b17777d171241
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59534/100/GCF_014754425.2_SCBI_Odam_1.1/GCF_014754425.2_SCBI_Odam_1.1_assembly_report.txt
+    md5: bfc0674c1162cc076808d1163beb2845
+    sha256: 8d9725d9b5f8e491bc1c32e2764ec3df1a287ba49e76722e8c0bd473c7490257
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59534/100/GCF_014754425.2_SCBI_Odam_1.1/GCF_014754425.2_SCBI_Odam_1.1_protein.faa.gz
+    md5: a6930fb9f98420f7aef58ec371b06fd6
+    sha256: 102d292e488258d1b750aad55cf3d17c5e000924cb3380ddc7ba9e2661ba7755
+    retrieved: "2026-12-07"

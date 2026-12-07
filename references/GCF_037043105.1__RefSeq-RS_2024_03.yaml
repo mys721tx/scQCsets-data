@@ -1,0 +1,30 @@
+organism: Vanessa tameamea
+taxid: 334116
+assembly:
+  accession: GCF_037043105.1
+  name: ilVanTame1 primary haplotype
+  aliases: [GCA_037043105.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/334116/GCF_037043105.1-RS_2024_03/GCF_037043105.1_ilVanTame1_primary_haplotype_genomic.gff.gz
+    md5: b905696ed0f9da75266fce012e09d87a
+    sha256: 3984d8f3ed0ce4fe429e9d29fb0b7463919edbedaee1d1bdb3d0ef3e1fc9c7d4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/334116/GCF_037043105.1-RS_2024_03/GCF_037043105.1_ilVanTame1_primary_haplotype_assembly_report.txt
+    md5: 98bfb49d1737943b9cd93b6b2b366125
+    sha256: cbf11734efe972f784539199b1af9cd1720a637de2a2d275ec5f14f18ae0a397
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/334116/GCF_037043105.1-RS_2024_03/GCF_037043105.1_ilVanTame1_primary_haplotype_protein.faa.gz
+    md5: 56f99765e78a07f6bf6c23d173d7da84
+    sha256: efd3d901cac5c291df777ed91930a6dbe2cffb31f979932ffbb3f19be5777985
+    retrieved: "2026-12-07"

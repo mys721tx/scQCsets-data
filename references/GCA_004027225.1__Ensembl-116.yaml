@@ -1,0 +1,32 @@
+organism: Strigops habroptila
+taxid: 2489341
+assembly:
+  accession: GCA_004027225.1
+  name: bStrHab1_v1.p
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_004027225.1. The RefSeq assembly pairs with GCA_004027225.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/strigops_habroptila/Strigops_habroptila.bStrHab1_v1.p.116.gff3.gz
+    sum: 21531 9662
+    sha256: 6001b128d7eaa67a0dfb8c0f250aa90a00dd6dcb80d9502f5038f4da410553af
+    md5: b8b0bdd66dc7981126923feb8052a6df
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/027/225/GCA_004027225.1_bStrHab1_v1.p/GCA_004027225.1_bStrHab1_v1.p_assembly_report.txt
+    md5: 725af126eefe63c431d57b0d772f3627
+    sha256: 270f2ca28c8c928555cde04942eef4c8d3c8909cb71cc4c89f02d85053edcbc7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/strigops_habroptila/pep/Strigops_habroptila.bStrHab1_v1.p.pep.all.fa.gz
+    sum: 64485 7137
+    sha256: 2d68d5833c3281f1664d913b9861c16b18268403275ba6590a60d49fdb9c28ee
+    md5: e6bab2c82cfa05a8665cdffa3d844221
+    retrieved: "2026-12-07"

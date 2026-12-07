@@ -1,0 +1,21 @@
+organism: Centropristis striata
+taxid: 184440
+assembly:
+  accession: NC_083055.1
+  name: NC_083055.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_083055.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Centropristis striata voucher USNM:FISH:416643 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_083055.1&rettype=gff3&retmode=text
+    file: NC_083055.1.gff3
+    sha256: 5b5361645f4da00eaa9a754b12b882c21aa3de9e46f5104d9637abf8d72a36b3
+    md5: 7ee158b2e3af7185e4e2c7e1eab74e05
+    retrieved: "2026-12-07"

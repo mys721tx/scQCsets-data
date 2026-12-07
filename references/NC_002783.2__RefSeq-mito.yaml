@@ -1,0 +1,21 @@
+organism: Rhea pennata
+taxid: 8795
+assembly:
+  accession: NC_002783.2
+  name: NC_002783.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002783.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pterocnemia pennata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002783.2&rettype=gff3&retmode=text
+    file: NC_002783.2.gff3
+    sha256: 473b767a51ea1c9bdbbcca50111fb4c8430afe01694dab69336efb30e656292c
+    md5: 94d62a2e5ce8619e30cc58002d6df5eb
+    retrieved: "2026-12-06"

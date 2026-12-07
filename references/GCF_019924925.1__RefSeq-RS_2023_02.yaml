@@ -1,0 +1,28 @@
+organism: Ctenopharyngodon idella
+taxid: 7959
+assembly:
+  accession: GCF_019924925.1
+  name: HZGC01
+  aliases: [GCA_019924925.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_010288.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7959/GCF_019924925.1-RS_2023_02/GCF_019924925.1_HZGC01_genomic.gff.gz
+    md5: 5948f6d57c8d8468fdb6a53df9d87e67
+    sha256: 3dd043d805b27dddb2d00ffb5c137b583d4f11c4c27516e64b5a6276773bd97b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7959/GCF_019924925.1-RS_2023_02/GCF_019924925.1_HZGC01_assembly_report.txt
+    md5: 54dc40ed17a271c137fce7818ccdb022
+    sha256: 87ac461e3bc3dafc7fd86edff269909f4bb5b6e6d69c181102124d2ae0cfe3bb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7959/GCF_019924925.1-RS_2023_02/GCF_019924925.1_HZGC01_protein.faa.gz
+    md5: 9608170970797e1155cfb52354077da7
+    sha256: 633f7accdd8d15fcacff99140b6e70c2eb1ac6f0e345af66b917afd7b714fb62
+    retrieved: "2026-12-06"

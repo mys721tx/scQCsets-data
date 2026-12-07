@@ -1,0 +1,30 @@
+organism: Lupinus angustifolius
+taxid: 3871
+assembly:
+  accession: GCA_001865875.1
+  name: LupAngTanjil_v1.0
+  aliases: [GCF_001865875.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/lupinus_angustifolius/Lupinus_angustifolius.LupAngTanjil_v1.0.63.gff3.gz
+    sum: 27478 5793
+    sha256: 1355c0eb2d1d57f628bba9be16ddda465d0abda15bdbdc052806801c574ef10b
+    md5: b83d96a2ec9b4aa13908ff2856fc46db
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/865/875/GCA_001865875.1_LupAngTanjil_v1.0/GCA_001865875.1_LupAngTanjil_v1.0_assembly_report.txt
+    md5: 38f9e2ab4ab5a904c30b686f79aa9989
+    sha256: b1df1c0c25d3005dce746471ab297c1af20f145af81e69dd0ce91c4e8837ae31
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/lupinus_angustifolius/pep/Lupinus_angustifolius.LupAngTanjil_v1.0.pep.all.fa.gz
+    sum: 27036 9354
+    sha256: d9daec280aead71379f43e3a43564382e64c76b04157dc3f0dfa236ef3215638
+    md5: da4ae907a994e3db1689a3cde8350dc8
+    retrieved: "2026-12-06"

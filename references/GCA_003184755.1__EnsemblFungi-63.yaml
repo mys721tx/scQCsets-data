@@ -1,0 +1,30 @@
+organism: Aspergillus piperis CBS 112811
+taxid: 1448313
+assembly:
+  accession: GCA_003184755.1
+  name: Asppip1
+  aliases: [GCF_003184755.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_piperis_cbs_112811_gca_003184755/Aspergillus_piperis_cbs_112811_gca_003184755.Asppip1.63.gff3.gz
+    sum: 55851 1686
+    sha256: f32635241259c13ace14b54d8adb0733f0f9bd5cb96c8a485971f78f202e2705
+    md5: 1d2ef5649fb7f383b8ae291d5f3fa512
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/184/755/GCA_003184755.1_Asppip1/GCA_003184755.1_Asppip1_assembly_report.txt
+    md5: 1f59b75ce17c96cb7872fa5d58b765cd
+    sha256: d94d06b11e54b4fd9954312a40cbefc8fe2bee8a745a92ec6780df6a969fc956
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_piperis_cbs_112811_gca_003184755/pep/Aspergillus_piperis_cbs_112811_gca_003184755.Asppip1.pep.all.fa.gz
+    sum: 44448 3953
+    sha256: ba3cf8b6ea356411cdbafeb1c4728d040386c672731f4bde73b4337d0d738ff6
+    md5: 6097636c210665f4a7c9d2b1345830d5
+    retrieved: "2026-12-07"

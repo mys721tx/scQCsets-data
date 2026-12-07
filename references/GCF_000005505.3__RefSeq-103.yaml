@@ -1,0 +1,31 @@
+organism: Brachypodium distachyon
+taxid: 15368
+assembly:
+  accession: GCF_000005505.3
+  name: Brachypodium_distachyon_v3.0
+  aliases: [GCA_000005505.4]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+plastid: NC_011032.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/15368/103/GCF_000005505.3_Brachypodium_distachyon_v3.0/GCF_000005505.3_Brachypodium_distachyon_v3.0_genomic.gff.gz
+    md5: a02bf0b5562a9861261a14d5bb960f04
+    sha256: bf9ed111e1e13594f2820e7f18cbf045d04225a3dbd27b47e7b23c4a9c3b81e0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/15368/103/GCF_000005505.3_Brachypodium_distachyon_v3.0/GCF_000005505.3_Brachypodium_distachyon_v3.0_assembly_report.txt
+    md5: 098e709f4234c56b7cdeeaec5eaa9f5a
+    sha256: 938a121ed4e1f4fa10401c17c81af45a66263dffb61ad9413ba2bf657a9ae7ff
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/15368/103/GCF_000005505.3_Brachypodium_distachyon_v3.0/GCF_000005505.3_Brachypodium_distachyon_v3.0_protein.faa.gz
+    md5: dd3ebcd2a4623efd2ca73e805085c58e
+    sha256: d7a846743d8f5aac866acebc81824d4dc4bf3c9eaab727601676736d3adf4b66
+    retrieved: "2026-12-06"

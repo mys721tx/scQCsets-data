@@ -1,0 +1,30 @@
+organism: Malaya genurostris
+taxid: 325434
+assembly:
+  accession: GCF_030247185.1
+  name: Malgen_1.1
+  aliases: [GCA_030247185.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/325434/GCF_030247185.1-RS_2023_07/GCF_030247185.1_Malgen_1.1_genomic.gff.gz
+    md5: e5de55053fc34902fa937f3713b34cba
+    sha256: 6b258cb9505d783df77b25909b77505f18d7dfcdbb41e1ba44f85c67f3bd8764
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/325434/GCF_030247185.1-RS_2023_07/GCF_030247185.1_Malgen_1.1_assembly_report.txt
+    md5: fb7fccdafbfe9e034bebe505aaf27265
+    sha256: 6e85bdd54d1c20f8d46a65f66c7eaa62b8e43025c14844c365cad97f2b6ae6ce
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/325434/GCF_030247185.1-RS_2023_07/GCF_030247185.1_Malgen_1.1_protein.faa.gz
+    md5: 7b17be0e0c8b62df0699727332724a39
+    sha256: cf37acdc86d3f83ca226274a775bbc1162496bf4364d375cff6b13fe9b2c75df
+    retrieved: "2026-12-07"

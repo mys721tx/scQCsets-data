@@ -1,0 +1,30 @@
+organism: Aspergillus sydowii CBS 593.65
+taxid: 1036612
+assembly:
+  accession: GCA_001890705.1
+  name: Aspsy1
+  aliases: [GCF_001890705.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/aspergillus_sydowii_cbs_593_65_gca_001890705/Aspergillus_sydowii_cbs_593_65_gca_001890705.Aspsy1.63.gff3.gz
+    sum: 4385 1620
+    sha256: fe0d2b1695133bd9583f6471b9ecff323704b067bd77069c76216825fdee45eb
+    md5: ade0798ae621a98950cdf3c1892c6f50
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/890/705/GCA_001890705.1_Aspsy1/GCA_001890705.1_Aspsy1_assembly_report.txt
+    md5: 8bba3cc5725131000d4569da13c245e6
+    sha256: f57944f97a027511b91cd0267d9a844d35df7d2fed220e5a5a00a817b6989fa3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/aspergillus_sydowii_cbs_593_65_gca_001890705/pep/Aspergillus_sydowii_cbs_593_65_gca_001890705.Aspsy1.pep.all.fa.gz
+    sum: 3887 4193
+    sha256: dd75825f61c928c461500528041416d4df6d2ba208d19ddadfa5df096de18257
+    md5: 342f3d9bfea8e509d15ce7f397fa4552
+    retrieved: "2026-12-07"

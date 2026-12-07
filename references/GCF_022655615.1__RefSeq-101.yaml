@@ -1,0 +1,30 @@
+organism: Tachysurus fulvidraco
+taxid: 1234273
+assembly:
+  accession: GCF_022655615.1
+  name: HZAU_PFXX_2.0
+  aliases: [GCA_022655615.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM040273.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1234273/101/GCF_022655615.1_HZAU_PFXX_2.0/GCF_022655615.1_HZAU_PFXX_2.0_genomic.gff.gz
+    md5: f4e92001478fba82833fb9c5ab81be26
+    sha256: 3a03a5b6561da06d168a066403069b3a63b69785f3754e54d1705a3014f2fc74
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1234273/101/GCF_022655615.1_HZAU_PFXX_2.0/GCF_022655615.1_HZAU_PFXX_2.0_assembly_report.txt
+    md5: 5a2340aeb39cfa0abe68159197a08de5
+    sha256: fd67ff46657b9a7a03051ca7a7877724b64741aad18b67f62230fba516da87f4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1234273/101/GCF_022655615.1_HZAU_PFXX_2.0/GCF_022655615.1_HZAU_PFXX_2.0_protein.faa.gz
+    md5: 7106e4df6c319defea8519bead3aaca1
+    sha256: 95a8e5052bb48f21705430fc20bc08a06e4bbf6176169455e4285979d04f24a8
+    retrieved: "2026-12-07"

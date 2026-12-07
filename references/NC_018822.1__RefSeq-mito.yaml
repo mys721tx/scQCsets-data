@@ -1,0 +1,21 @@
+organism: Protopterus annectens
+taxid: 7888
+assembly:
+  accession: NC_018822.1
+  name: NC_018822.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018822.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Protopterus annectens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018822.1&rettype=gff3&retmode=text
+    file: NC_018822.1.gff3
+    sha256: 63b373c0a6ba563b4ab4e4e14fcf556e65fc1626522f55dcb3e3270ea588dd61
+    md5: 38c8d69318620ed1a7a0843cdb438a11
+    retrieved: "2026-12-06"

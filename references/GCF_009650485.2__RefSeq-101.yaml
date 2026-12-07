@@ -1,0 +1,30 @@
+organism: Drosophila albomicans
+taxid: 7291
+assembly:
+  accession: GCF_009650485.2
+  name: ASM965048v2
+  aliases: [GCA_009650485.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM018886.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7291/101/GCF_009650485.2_ASM965048v2/GCF_009650485.2_ASM965048v2_genomic.gff.gz
+    md5: 7660b0dbf4a854767100ca8d2903beae
+    sha256: 5ead21aaa63cdc938c7bab98a7e468e3b537b0ec11771f2f9d113c758411a5d7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7291/101/GCF_009650485.2_ASM965048v2/GCF_009650485.2_ASM965048v2_assembly_report.txt
+    md5: 6fc30c2b3d8829ac135547df84907349
+    sha256: 1b6e3b20d250c54419125b61f681049f2aab5971691ff9442db21261536a6fa2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7291/101/GCF_009650485.2_ASM965048v2/GCF_009650485.2_ASM965048v2_protein.faa.gz
+    md5: 22f36633542273ce1c0f2005473f910a
+    sha256: 2b8555204119afc0847c0aee48e48e577b2b2e43f3d457309c6facdfe4292f70
+    retrieved: "2026-12-06"

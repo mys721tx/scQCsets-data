@@ -1,0 +1,30 @@
+organism: Malassezia pachydermatis
+taxid: 77020
+assembly:
+  accession: GCA_001278385.1
+  name: MalaPachy
+  aliases: [GCF_001278385.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/malassezia_pachydermatis_gca_001278385/Malassezia_pachydermatis_gca_001278385.MalaPachy.63.gff3.gz
+    sum: 55570 431
+    sha256: 601afe0755d0fe209bb01f49d6ffdbd8188289052123fbe89c6a809c81861726
+    md5: 395675c49a2c0c53660b097b894872fd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/278/385/GCA_001278385.1_MalaPachy/GCA_001278385.1_MalaPachy_assembly_report.txt
+    md5: f4f81b73f0983b99cf4d577ec9a1a144
+    sha256: b2bde32b4c821654dba847428b48553e67d9550781d64da9b8b9ef5699848c43
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/malassezia_pachydermatis_gca_001278385/pep/Malassezia_pachydermatis_gca_001278385.MalaPachy.pep.all.fa.gz
+    sum: 56070 1452
+    sha256: c4d15a0af2228e6324d7549e9f4c870ff0a77d8571fdbd1c7fcbb3999f2c0954
+    md5: 5a9d3263a5f1f4512ddfd81a918be38b
+    retrieved: "2026-12-07"

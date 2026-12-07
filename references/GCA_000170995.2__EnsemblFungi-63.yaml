@@ -1,0 +1,30 @@
+organism: Trichoderma virens Gv29-8
+taxid: 413071
+assembly:
+  accession: GCA_000170995.2
+  name: ASM17099v1
+  aliases: [GCF_000170995.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/trichoderma_virens/Trichoderma_virens.ASM17099v1.63.gff3.gz
+    sum: 32350 1476
+    sha256: 7ff133d405975a79e9936f3a786319c0fd08db724191094e68f490410970f721
+    md5: f5d52886e36b3a9e01e8e56c7b6c96ae
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/170/995/GCA_000170995.2_TRIVI_v2.0/GCA_000170995.2_TRIVI_v2.0_assembly_report.txt
+    md5: b6931995e81858ff4a48bccc8169a82b
+    sha256: 1bb3be023ef9ff2e3ae8c1d30b83ac40aec60b158023217efc711e85c8dd4a32
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/trichoderma_virens/pep/Trichoderma_virens.ASM17099v1.pep.all.fa.gz
+    sum: 62334 3885
+    sha256: a37a07f18f2cbd4002db40ea0d97b243c41652181241811ed89e287acf19942f
+    md5: 4fea7513cf8bfb95b8b81b526b62fcae
+    retrieved: "2026-12-06"

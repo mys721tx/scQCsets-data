@@ -1,0 +1,30 @@
+organism: Leptinotarsa decemlineata
+taxid: 7539
+assembly:
+  accession: GCF_025532065.1
+  name: Ldec_3_MD
+  aliases: [GCA_025532065.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7539/GCF_025532065.1-RS_2025_05/GCF_025532065.1_Ldec_3_MD_genomic.gff.gz
+    md5: 42cd53639cabcd83b3b9b5b0a995c3cb
+    sha256: d55da3cb556e4d283edb655e3745d62473995c5bebac844b559f81a12bcfe3e9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7539/GCF_025532065.1-RS_2025_05/GCF_025532065.1_Ldec_3_MD_assembly_report.txt
+    md5: 07011457bd3995ed4d1fdb859756fc1c
+    sha256: aafaa968ffa2763dfb7677c2eca66c2f32fec7826693010da128e99691ded08c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7539/GCF_025532065.1-RS_2025_05/GCF_025532065.1_Ldec_3_MD_protein.faa.gz
+    md5: aa8a7ce80cee6f249995b794770b272d
+    sha256: 953110aa6e7c7ecac5706f2264e86ddeba5e7b8f0e9ea4a23033ed7b2e46e733
+    retrieved: "2026-12-06"

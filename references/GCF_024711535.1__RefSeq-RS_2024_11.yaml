@@ -1,0 +1,30 @@
+organism: Dipodomys merriami
+taxid: 94247
+assembly:
+  accession: GCF_024711535.1
+  name: mDipMer1.0.p
+  aliases: [GCA_024711535.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JANKKJ010004354.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94247/GCF_024711535.1-RS_2024_11/GCF_024711535.1_mDipMer1.0.p_genomic.gff.gz
+    md5: 2abbaf604e0347d106f55b06d108440b
+    sha256: 3a61740b1adf17216de75787d86f1c3843be1a336199f2e1278be52fc30af691
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94247/GCF_024711535.1-RS_2024_11/GCF_024711535.1_mDipMer1.0.p_assembly_report.txt
+    md5: 137420dbb741007494212efa065e3d4c
+    sha256: a4db01889f8a3d55c10ccf41a79d1ed54c51bf5e4162579595ed264dd3ab49d1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94247/GCF_024711535.1-RS_2024_11/GCF_024711535.1_mDipMer1.0.p_protein.faa.gz
+    md5: f87cce54a03596d0f1b86a405ed6f8ef
+    sha256: 948d8d73004a079d89dc262d1dc1c0788ac6cb5b8f38e11910ec6c88fa2804ff
+    retrieved: "2026-12-07"

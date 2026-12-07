@@ -1,0 +1,21 @@
+organism: Hermetia illucens
+taxid: 343691
+assembly:
+  accession: NC_035232.1
+  name: NC_035232.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035232.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hermetia illucens voucher hsm-1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035232.1&rettype=gff3&retmode=text
+    file: NC_035232.1.gff3
+    sha256: d97fd7e6a1beb007432da66d8ff6d14bd293e722bee5cf4e999527fbd2ace20c
+    md5: 05ce2dc5d1d9cea8468617bdeeba4d94
+    retrieved: "2026-12-07"

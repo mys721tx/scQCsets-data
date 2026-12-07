@@ -1,0 +1,30 @@
+organism: Sparus aurata
+taxid: 8175
+assembly:
+  accession: GCF_900880675.2
+  name: fSpaAur1.2
+  aliases: [GCA_900880675.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OD909577.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8175/GCF_900880675.2-RS_2026_02/GCF_900880675.2_fSpaAur1.2_genomic.gff.gz
+    md5: cd2caf794ca2896c622184cd9304e2ce
+    sha256: 3173a34b369ce580c52754143e1c8f08df9950fa020d40be9818ea8c1287d93a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8175/GCF_900880675.2-RS_2026_02/GCF_900880675.2_fSpaAur1.2_assembly_report.txt
+    md5: 3c84be17157a9c5affe34ccae8914a76
+    sha256: 59f631b345ed63ba16443c579ac4ca29f5614e054004c175ae357580bfcfa670
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8175/GCF_900880675.2-RS_2026_02/GCF_900880675.2_fSpaAur1.2_protein.faa.gz
+    md5: aa5076ef88fc170310931d7c6e25e1df
+    sha256: 3db3eb5eefb8ba686a97a1dcad3d53d17def39b694dc8cadb6dfb6fd591dec7d
+    retrieved: "2026-12-06"

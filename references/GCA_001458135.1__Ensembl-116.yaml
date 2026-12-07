@@ -1,0 +1,32 @@
+organism: Marmota marmota marmota
+taxid: 9994
+assembly:
+  accession: GCA_001458135.1
+  name: marMar2.1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/marmota_marmota_marmota/Marmota_marmota_marmota.marMar2.1.116.gff3.gz
+    sum: 3729 11357
+    sha256: 3861a3f2bd1fb320d7b3c34c722e7d8bcacf427c41f67230c197079f0f7d86ea
+    md5: 1d017f5f35bfc94fe48bb78a29c56b31
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/458/135/GCA_001458135.1_marMar2.1/GCA_001458135.1_marMar2.1_assembly_report.txt
+    md5: 954e66682a8b3d946b6e3383cd81dfa1
+    sha256: 88487aa46a25afef026fb8776a5ebc69ac61f03dafdaaafeeb768d6fbf886c1e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/marmota_marmota_marmota/pep/Marmota_marmota_marmota.marMar2.1.pep.all.fa.gz
+    sum: 8622 7770
+    sha256: 003b6032f49f235b4d006a6cfb323e7ac65a15750456b6048c4933d2127b1b31
+    md5: 0a4c0d8d0f7ea59f6a07bdf2e2eb4205
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_001458135.1. The RefSeq assembly pairs with GCA_001458135.2. The two hold different sequences. The entries share no aliases.

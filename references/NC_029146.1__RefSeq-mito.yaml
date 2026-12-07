@@ -1,0 +1,21 @@
+organism: Zosterops lateralis
+taxid: 43581
+assembly:
+  accession: NC_029146.1
+  name: NC_029146.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029146.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zosterops lateralis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029146.1&rettype=gff3&retmode=text
+    file: NC_029146.1.gff3
+    sha256: eb344fbc2d0dd1da2dca874707d2c1a8897f8e1d6ca2dc8c98af60557ee94559
+    md5: e8f75fe5e18030719f9400aee6b2c7cb
+    retrieved: "2026-12-06"

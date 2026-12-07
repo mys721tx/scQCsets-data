@@ -1,0 +1,21 @@
+organism: Pochonia chlamydosporia
+taxid: 280754
+assembly:
+  accession: NC_022835.1
+  name: NC_022835.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022835.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Metacordyceps chlamydosporia strain 170 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022835.1&rettype=gff3&retmode=text
+    file: NC_022835.1.gff3
+    sha256: 8a0ee310bf93db5bc4b304d308e1250d06380102a87e453dd88864de73bd0cad
+    md5: 2637965405f1915b75fa0e8049ecd04d
+    retrieved: "2026-12-07"

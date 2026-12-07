@@ -1,0 +1,32 @@
+organism: Cryptococcus bacillisporus CA1280
+taxid: 1296109
+assembly:
+  accession: GCA_000836335.1
+  name: Cryp_gatt_CA1280_V1
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_000836335.1. The RefSeq assembly pairs with GCA_000836335.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/cryptococcus_gattii_ca1280_gca_000836335/Cryptococcus_gattii_ca1280_gca_000836335.Cryp_gatt_CA1280_V1.63.gff3.gz
+    sum: 2591 1190
+    sha256: e992046f2e2521b3c26869d7220e9d07a6d64d3ecf6a1cc6c899cd92565718f9
+    md5: c347ced52bb3f01005fab51920167037
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/836/335/GCA_000836335.1_Cryp_gatt_CA1280_V1/GCA_000836335.1_Cryp_gatt_CA1280_V1_assembly_report.txt
+    md5: fa6954b8922f5f63175d16c97561f250
+    sha256: 506be5572d74ed9f26eb3f3153267ef2a8ad37b28affb07a6be1162eb005e7c7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/cryptococcus_gattii_ca1280_gca_000836335/pep/Cryptococcus_gattii_ca1280_gca_000836335.Cryp_gatt_CA1280_V1.pep.all.fa.gz
+    sum: 60507 2216
+    sha256: ef13a7c1267aa24049d60564be53995eff96f3d9c45b602f2ad944095815f75d
+    md5: d6f2385071cdc654cc9c7f0deb76e46f
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Egretta garzetta
+taxid: 188379
+assembly:
+  accession: GCF_000687185.1
+  name: ASM68718v1
+  aliases: [GCA_000687185.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_023981.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188379/101/GCF_000687185.1_ASM68718v1/GCF_000687185.1_ASM68718v1_genomic.gff.gz
+    md5: 8e05c32b36edcc70d2fc70d405aaf70f
+    sha256: 60b85e99399fa989714b32022915a70bc5fa1dfeefd807e2c6ff6e1a001676c3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188379/101/GCF_000687185.1_ASM68718v1/GCF_000687185.1_ASM68718v1_assembly_report.txt
+    md5: 16bc969d19dbc66f398d2fb39501db94
+    sha256: 625830a3818f570fb23b863044e9588e132e36fadfa7d82f8f57437e62c8c76e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188379/101/GCF_000687185.1_ASM68718v1/GCF_000687185.1_ASM68718v1_protein.faa.gz
+    md5: 944904a65a02f4f2ef165f094521e52a
+    sha256: bcc6dd722a24b4eccd9d0827a176f33d4a9d65f48ac1dc394e7ae888ca145930
+    retrieved: "2026-12-07"

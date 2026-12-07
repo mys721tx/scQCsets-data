@@ -1,0 +1,28 @@
+organism: Aethalodelphis obliquidens
+taxid: 3371155
+assembly:
+  accession: GCF_003676395.1
+  name: ASM367639v1
+  aliases: [GCA_003676395.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_035426.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3371155/GCF_003676395.1-RS_2026_08/GCF_003676395.1_ASM367639v1_genomic.gff.gz
+    md5: 53cfa6ebb603dda74052f9b2aaa2b5e5
+    sha256: 0a9812818c7a9786bee49b2e80e576957f9194ee2a39239e8896adac35783360
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3371155/GCF_003676395.1-RS_2026_08/GCF_003676395.1_ASM367639v1_assembly_report.txt
+    md5: 922508ab957b6ac0e3e066c80aaaf6d7
+    sha256: d5b7e13ea8ed50a675fca23ea90a957462727eda6d61520ae56567082f0cc873
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3371155/GCF_003676395.1-RS_2026_08/GCF_003676395.1_ASM367639v1_protein.faa.gz
+    md5: 0447ab3494e4a3e9dbc05b263f1f69db
+    sha256: a9c981f8faaf03e29b6b74b0d77ae37221c1ee3783071b812aab1943a8b1d4d4
+    retrieved: "2026-12-07"

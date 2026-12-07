@@ -1,0 +1,21 @@
+organism: Salminus brasiliensis
+taxid: 930266
+assembly:
+  accession: NC_024941.1
+  name: NC_024941.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024941.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Salminus brasiliensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024941.1&rettype=gff3&retmode=text
+    file: NC_024941.1.gff3
+    sha256: 7ea1ce28ed7b710b5a5cc639bedf80aaef050b4bd307043131e7bcf78650206b
+    md5: fe3c63c39bfe2f0ad0cfed4ff106b8a8
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Candidozyma auris
+taxid: 498019
+assembly:
+  accession: NC_053321.1
+  name: NC_053321.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053321.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "[Candida] auris isolate B8441 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053321.1&rettype=gff3&retmode=text
+    file: NC_053321.1.gff3
+    sha256: e0c73efdf82a8070ea13d24c32d9c0ba263cb5522e76a259424845b9dd8a1e21
+    md5: c7841595ef61dc6bf566f345269001a1
+    retrieved: "2026-12-07"

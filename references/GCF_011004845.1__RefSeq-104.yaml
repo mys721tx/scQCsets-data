@@ -1,0 +1,30 @@
+organism: Esox lucius
+taxid: 8010
+assembly:
+  accession: GCF_011004845.1
+  name: fEsoLuc1.pri
+  aliases: [GCA_011004845.1]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM021655.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8010/104/GCF_011004845.1_fEsoLuc1.pri/GCF_011004845.1_fEsoLuc1.pri_genomic.gff.gz
+    md5: 96573a41dc15719e15c7f459f9683010
+    sha256: 04446af70f8f1e6c248caf7c44135b1bf734a277cd4bbef49af2320e2b144bc4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8010/104/GCF_011004845.1_fEsoLuc1.pri/GCF_011004845.1_fEsoLuc1.pri_assembly_report.txt
+    md5: 3f73e2506dd3326c19052e7ce98b9b78
+    sha256: 4a5e85f44da5ebc42d08ccd41e43f172faac53d39730e936877b1a830e070b65
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8010/104/GCF_011004845.1_fEsoLuc1.pri/GCF_011004845.1_fEsoLuc1.pri_protein.faa.gz
+    md5: 24a1a5ddbf040c9106a6817beb1ccea1
+    sha256: a421794ff330587ff552d15e756dcf06ba240d5a60e6fd0e49e70cb36a4f9734
+    retrieved: "2026-12-06"

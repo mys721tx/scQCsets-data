@@ -1,0 +1,31 @@
+organism: Cordyceps militaris CM01
+taxid: 983644
+assembly:
+  accession: GCF_000225605.1
+  name: CmilitarisCM01_v01
+  aliases: [GCA_000225605.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Shanghai_Institutes_for_Biological_Sciences_(SIBS),_Chinese_Academy_of_Sciences
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Shanghai Institutes for Biological Sciences (SIBS), Chinese Academy of Sciences. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/225/605/GCF_000225605.1_CmilitarisCM01_v01/GCF_000225605.1_CmilitarisCM01_v01_genomic.gff.gz
+    md5: 02bb28e75d4b213384207418bd6ef61f
+    sha256: 635fcfaec601e761b293040b8fe123c10771cf93a9afbc13fda06fd5220d1d21
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/225/605/GCF_000225605.1_CmilitarisCM01_v01/GCF_000225605.1_CmilitarisCM01_v01_assembly_report.txt
+    md5: b32a0ba8cefd0d329fffff8dd4537a21
+    sha256: 31c4e5d7e9244b5c0b98b8081fce9ad0d4aa98ed70f885de00a1c02984cbf6ce
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/225/605/GCF_000225605.1_CmilitarisCM01_v01/GCF_000225605.1_CmilitarisCM01_v01_protein.faa.gz
+    md5: f84e981faf375b666a39b7bf83b50fd1
+    sha256: 92bb487bbeb99656349bf4dfc81740d5ac7bfab7928dc4086e6b821fccb3d35d
+    retrieved: "2026-12-07"

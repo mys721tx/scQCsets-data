@@ -1,0 +1,30 @@
+organism: Scaptodrosophila lebanonensis
+taxid: 7225
+assembly:
+  accession: GCF_003285725.1
+  name: SlebRS2
+  aliases: [GCA_003285725.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7225/100/GCF_003285725.1_SlebRS2/GCF_003285725.1_SlebRS2_genomic.gff.gz
+    md5: f3153a79e3929a37b055690062f2c002
+    sha256: 1b9a337a26a904e3cee56842f6c108fb8954ec936e7cac7601fc9468fb2acb65
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7225/100/GCF_003285725.1_SlebRS2/GCF_003285725.1_SlebRS2_assembly_report.txt
+    md5: 6733a4c4e85c4a5cdf6b4cab7281c55a
+    sha256: 6e378c251a12e114c56749562375cdb2a5f36443e4f4d07db466eec9fa452b6d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7225/100/GCF_003285725.1_SlebRS2/GCF_003285725.1_SlebRS2_protein.faa.gz
+    md5: 66be43e7b26ee658a3ef4c5152faa2ce
+    sha256: cacb205051bd21a1e170319d36c4d5ebc992f70beb1ff70dcc16fd59c70c45a2
+    retrieved: "2026-12-06"

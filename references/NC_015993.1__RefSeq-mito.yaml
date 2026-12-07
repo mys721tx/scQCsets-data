@@ -1,0 +1,21 @@
+organism: Mytilus californianus
+taxid: 6549
+assembly:
+  accession: NC_015993.1
+  name: NC_015993.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015993.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mytilus californianus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015993.1&rettype=gff3&retmode=text
+    file: NC_015993.1.gff3
+    sha256: 4109885caa2df98fa031366b56ca93daf8c69d95d6979e09286718cfd34bd953
+    md5: eda7a9983b9ee8b1a5aefaf22c0aee8b
+    retrieved: "2026-12-06"

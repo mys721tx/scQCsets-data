@@ -1,0 +1,21 @@
+organism: Poecilia mexicana
+taxid: 48701
+assembly:
+  accession: NC_035306.1
+  name: NC_035306.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035306.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Poecilia mexicana isolate 1644 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035306.1&rettype=gff3&retmode=text
+    file: NC_035306.1.gff3
+    sha256: 2809671ddf5d827835806fe58ec036cb77aea7ba2fae15b0f23c683e68a37593
+    md5: ebb50a7ebfb21b0c8c90d1f746d88a15
+    retrieved: "2026-12-06"

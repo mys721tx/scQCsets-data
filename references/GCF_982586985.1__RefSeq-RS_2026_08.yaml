@@ -1,0 +1,30 @@
+organism: Callionymus lyra
+taxid: 34785
+assembly:
+  accession: GCF_982586985.1
+  name: fCalLyr1.hap1.1
+  aliases: [GCA_982586985.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ464665.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34785/GCF_982586985.1-RS_2026_08/GCF_982586985.1_fCalLyr1.hap1.1_genomic.gff.gz
+    md5: d99a360f93870bac95de09a6d8f3ad87
+    sha256: aa7890059532086989041caec0b4095fef55eb0e34dbecbccd44205128fb8da1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34785/GCF_982586985.1-RS_2026_08/GCF_982586985.1_fCalLyr1.hap1.1_assembly_report.txt
+    md5: d6b585f86fe2ef29ff71bd4e58a1c966
+    sha256: 471c630a0ec87a4708e77ee49d7e01e4b9a8b0c5c0d1ab1922c6e789bd5da943
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34785/GCF_982586985.1-RS_2026_08/GCF_982586985.1_fCalLyr1.hap1.1_protein.faa.gz
+    md5: 43144e7e263dd1e9b73daadac9345c80
+    sha256: 106d66b62bdecf2a866b086b6dbfca0646d243f264314b58eede21e42015ec48
+    retrieved: "2026-12-06"

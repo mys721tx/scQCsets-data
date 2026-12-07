@@ -1,0 +1,28 @@
+organism: Oryzias melastigma
+taxid: 30732
+assembly:
+  accession: GCF_002922805.2
+  name: ASM292280v2
+  aliases: [GCA_002922805.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_018546.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30732/101/GCF_002922805.2_ASM292280v2/GCF_002922805.2_ASM292280v2_genomic.gff.gz
+    md5: 9592254b9adfbcd403385757d989e831
+    sha256: ae9c9f1b2b141787ae8bb577064cbd82ccf09277726a7b029d9c7ac3a06cd231
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30732/101/GCF_002922805.2_ASM292280v2/GCF_002922805.2_ASM292280v2_assembly_report.txt
+    md5: 886213856bae68fff492ff9bd05099cf
+    sha256: e63758f4fa81e35cea288c4d9df3bc5278f6f0178f26eeaf6ec0d774c7034185
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30732/101/GCF_002922805.2_ASM292280v2/GCF_002922805.2_ASM292280v2_protein.faa.gz
+    md5: 971855b6c630cf87b3d1031d032d3960
+    sha256: ff75697c7d48f07b0b34ab596a49135bcd19781c350edd15b70820b80b269428
+    retrieved: "2026-12-06"

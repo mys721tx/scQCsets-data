@@ -1,0 +1,30 @@
+organism: Wollemia nobilis
+taxid: 56998
+assembly:
+  accession: GCF_028583015.1
+  name: Wnob1.0
+  aliases: [GCA_028583015.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAQPPZ010017261.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56998/GCF_028583015.1-RS_2026_11/GCF_028583015.1_Wnob1.0_genomic.gff.gz
+    md5: 179ccba30548ced4e4d84c166dad64b5
+    sha256: e8898aa7b1d5c1e9c73fc37a633fee2fcaa95f8ffc2442d85e4eba6dd9001c40
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56998/GCF_028583015.1-RS_2026_11/GCF_028583015.1_Wnob1.0_assembly_report.txt
+    md5: debe5920ce902138d1bc8c0d047180cf
+    sha256: 3cf2f38d163411023ede94b407cb99ed6e0d5f4a54c4686263989aadce380c2a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/56998/GCF_028583015.1-RS_2026_11/GCF_028583015.1_Wnob1.0_protein.faa.gz
+    md5: 37cb3f1f334fd54bbb52ad6bf7622bd6
+    sha256: 96a0addc83ea71d6cd0c0f33babf8519c377b3305d6ba1d4d88d7f84d482a060
+    retrieved: "2026-12-07"

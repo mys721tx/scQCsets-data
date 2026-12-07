@@ -1,0 +1,21 @@
+organism: Lagopus muta
+taxid: 64668
+assembly:
+  accession: NC_034002.1
+  name: NC_034002.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_034002.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lagopus muta voucher UWBM 51660 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_034002.1&rettype=gff3&retmode=text
+    file: NC_034002.1.gff3
+    sha256: 65349af0a1587fb130fe898a5964881bd2f9d61fe6dde1e94aadb4f89da84c14
+    md5: e93e46da8c331820c075b95497d78cec
+    retrieved: "2026-12-07"

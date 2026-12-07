@@ -1,0 +1,28 @@
+organism: Morone saxatilis
+taxid: 34816
+assembly:
+  accession: GCF_004916995.1
+  name: NCSU_SB_2.0
+  aliases: [GCA_004916995.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_014353.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34816/100/GCF_004916995.1_NCSU_SB_2.0/GCF_004916995.1_NCSU_SB_2.0_genomic.gff.gz
+    md5: d4676b38ad9e094ab5713473dfad54e1
+    sha256: c1a3b8246c3af04b97bea24344eaca6c82b147a01bf25b24750451cd4e46c6f1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34816/100/GCF_004916995.1_NCSU_SB_2.0/GCF_004916995.1_NCSU_SB_2.0_assembly_report.txt
+    md5: 4b4e81d668d337e697ab450400d5d2a0
+    sha256: 17043186713634dbec1e7a9fe577da4616d949e61db5a84becbe54eed6f4e1de
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34816/100/GCF_004916995.1_NCSU_SB_2.0/GCF_004916995.1_NCSU_SB_2.0_protein.faa.gz
+    md5: 62c98166bcc264fbd9e497168ebac0da
+    sha256: 862e89e4964ae39105a2f7ed1551369f61be5cde5aaeb28e435abfa2ad0da81f
+    retrieved: "2026-12-06"

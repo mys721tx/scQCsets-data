@@ -1,0 +1,21 @@
+organism: Lucilia sericata
+taxid: 13632
+assembly:
+  accession: NC_009733.1
+  name: NC_009733.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009733.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lucilia sericata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009733.1&rettype=gff3&retmode=text
+    file: NC_009733.1.gff3
+    sha256: 4ec6e8d30f9bd107bd1c63cac80c7a26944fc395d140e37458255e30daeb24e9
+    md5: 288a2f34bfab7509aefa2d03f63793f4
+    retrieved: "2026-12-06"

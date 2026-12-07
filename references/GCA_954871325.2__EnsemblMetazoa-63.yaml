@@ -1,0 +1,30 @@
+organism: Gordionus sp. m RMFG-2023
+taxid: 3053472
+assembly:
+  accession: GCA_954871325.2
+  name: tfGorSpeb1_WG_v2
+  aliases: [GCF_954871325.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/gordionus_sp_gca954871325v1rs/Gordionus_sp_gca954871325v1rs.tfGorSpeb1_WG_v2.63.gff3.gz
+    sum: 3651 3778
+    sha256: bb1ba6ba990a4112a37d1efa53dca94541b6dc9f00403de3a6fd6ba43ec98f0a
+    md5: 49ef408820b543c43f7e4f24b61ab592
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/954/871/325/GCA_954871325.2_tfGorSpeb1-WG-v2/GCA_954871325.2_tfGorSpeb1-WG-v2_assembly_report.txt
+    md5: 240ac97580d1bb025c9e962f940a0741
+    sha256: 745a1cd3506b58e1a7a43c1557144a94f53fb57f12a9daa7e171c894c8b1fbb7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/gordionus_sp_gca954871325v1rs/pep/Gordionus_sp_gca954871325v1rs.tfGorSpeb1_WG_v2.pep.all.fa.gz
+    sum: 52409 3558
+    sha256: 94abb7e20b3106caad69946b4de53b7529e0f2cc5a96fc45d6ea7a4129d2309d
+    md5: d87eeb7b64824c3843f36c7ba162b6fe
+    retrieved: "2026-12-07"

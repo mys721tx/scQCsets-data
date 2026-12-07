@@ -1,0 +1,31 @@
+organism: Saprolegnia diclina VS20
+taxid: 1156394
+assembly:
+  accession: GCF_000281045.1
+  name: Sap_diclina_VS20_V1
+  aliases: [GCA_000281045.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/281/045/GCF_000281045.1_Sap_diclina_VS20_V1/GCF_000281045.1_Sap_diclina_VS20_V1_genomic.gff.gz
+    md5: f0373dbc925cd74f65f28737db381a61
+    sha256: 2437d2bdf88efd119335ed53717562207abd66d8972872fca07d99b8b8160851
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/281/045/GCF_000281045.1_Sap_diclina_VS20_V1/GCF_000281045.1_Sap_diclina_VS20_V1_assembly_report.txt
+    md5: 93db9830d668e3bbfa03533b55c43985
+    sha256: d45764335203b47295e1a4e7d270401535904753401d691188c24dcfad304162
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/281/045/GCF_000281045.1_Sap_diclina_VS20_V1/GCF_000281045.1_Sap_diclina_VS20_V1_protein.faa.gz
+    md5: 43c11c62880897d6ef74915c4b780226
+    sha256: 375a0d557d601fc499f9a349d99c27e87f1b00582d83e051dcf195e1fe5e7eb3
+    retrieved: "2026-12-07"

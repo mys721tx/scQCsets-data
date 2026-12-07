@@ -1,0 +1,21 @@
+organism: Aphidius gifuensis
+taxid: 684658
+assembly:
+  accession: NC_054223.1
+  name: NC_054223.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_054223.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aphidius gifuensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_054223.1&rettype=gff3&retmode=text
+    file: NC_054223.1.gff3
+    sha256: a35a206fd09b2a6d6912cc63de8e4e5a3e4e5ff94893aeebfff325fc102739df
+    md5: 5c2cff4a8bafbdc6ac1e59449e381635
+    retrieved: "2026-12-07"

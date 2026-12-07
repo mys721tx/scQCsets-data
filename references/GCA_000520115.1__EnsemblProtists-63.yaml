@@ -1,0 +1,30 @@
+organism: Aphanomyces invadans
+taxid: 157072
+assembly:
+  accession: GCA_000520115.1
+  name: GCA000520115v1
+  aliases: [GCF_000520115.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/aphanomyces_invadans_gca000520115/Aphanomyces_invadans_gca000520115.GCA000520115v1.63.gff3.gz
+    sum: 58623 3383
+    sha256: 46d0349cfacbdd412c9b4114dc81015523826401ee565b557be7619eb6c36f64
+    md5: bd11b517f48539de26eba043a56b155a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/520/115/GCA_000520115.1_Apha_inva_NJM9701_V1/GCA_000520115.1_Apha_inva_NJM9701_V1_assembly_report.txt
+    md5: 899bc7979471607e61c51f6f2d47d5f4
+    sha256: 5cebf6d9e982488bd94e755672c5cd647cc098112fbb2df9082a4e57c3c01a8a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/aphanomyces_invadans_gca000520115/pep/Aphanomyces_invadans_gca000520115.GCA000520115v1.pep.all.fa.gz
+    sum: 23826 5206
+    sha256: 03821229738ae25747efa0fec96c6bdc420c2f9fd661a1bbeaef130b3a504580
+    md5: 55e9fe02dd2ef8dea9238d1ad25b7064
+    retrieved: "2026-12-07"

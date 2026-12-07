@@ -1,0 +1,21 @@
+organism: Eptatretus burgeri
+taxid: 7764
+assembly:
+  accession: NC_002807.1
+  name: NC_002807.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002807.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eptatretus burgeri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002807.1&rettype=gff3&retmode=text
+    file: NC_002807.1.gff3
+    sha256: afe988dbd2587d3d4e2868e041d8f8118cf76b36ed4af732403351466a93c17b
+    md5: 62ae13995f2a82191515a86c0aeeda53
+    retrieved: "2026-12-06"

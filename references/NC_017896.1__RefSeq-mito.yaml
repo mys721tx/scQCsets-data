@@ -1,0 +1,21 @@
+organism: Aspergillus nidulans FGSC A4
+taxid: 227321
+assembly:
+  accession: NC_017896.1
+  name: NC_017896.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_017896.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus nidulans FGSC A4 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_017896.1&rettype=gff3&retmode=text
+    file: NC_017896.1.gff3
+    sha256: f7fa98b01468aa3c31bf43695c1b7293299d71222c7d850903f145e2ef723e6c
+    md5: d139e8f1aa1a7a29a5d9e2c937c03e49
+    retrieved: "2026-12-07"

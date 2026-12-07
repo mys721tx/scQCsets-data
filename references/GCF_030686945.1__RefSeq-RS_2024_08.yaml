@@ -1,0 +1,30 @@
+organism: Centruroides vittatus
+taxid: 120091
+assembly:
+  accession: GCF_030686945.1
+  name: ASM3068694v2
+  aliases: [GCA_030686945.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JASCZU010000769.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120091/GCF_030686945.1-RS_2024_08/GCF_030686945.1_ASM3068694v2_genomic.gff.gz
+    md5: 13e15d9be16c9ea37fa93c0bbf987880
+    sha256: 611a9f5a6252cc6bddcd7dd5e369cdc19aff45a05f88164344da72b4efaad85a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120091/GCF_030686945.1-RS_2024_08/GCF_030686945.1_ASM3068694v2_assembly_report.txt
+    md5: 9e2e89c72a59ebc11132f8bb0bc79d4c
+    sha256: 1bcd1b5dc99e6c411a29d9f7c4027ad3dd1e3925af6aacdb022b7a5ad59f8dde
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120091/GCF_030686945.1-RS_2024_08/GCF_030686945.1_ASM3068694v2_protein.faa.gz
+    md5: de6832a93c313f90057237400a649e8a
+    sha256: b8d80b61705e17429e93599af073368af70bc435bb460c3dec499d3c25680d75
+    retrieved: "2026-12-07"

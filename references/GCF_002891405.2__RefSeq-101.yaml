@@ -1,0 +1,30 @@
+organism: Cryptotermes secundus
+taxid: 105785
+assembly:
+  accession: GCF_002891405.2
+  name: Csec_1.0
+  aliases: [GCA_002891405.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105785/101/GCF_002891405.2_Csec_1.0/GCF_002891405.2_Csec_1.0_genomic.gff.gz
+    md5: 412e4c37400f71044f567c87fd709f0a
+    sha256: f693564fb7a8326b5ecfd5a9fd249b15314742b43e730dd49c185483158fb023
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105785/101/GCF_002891405.2_Csec_1.0/GCF_002891405.2_Csec_1.0_assembly_report.txt
+    md5: 338b5e74a648f8fc75d51f47ed860798
+    sha256: ee4e3b8379ce320362ffae3a2bb0d761d94595223acea9e4b27bff144c90e1a8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105785/101/GCF_002891405.2_Csec_1.0/GCF_002891405.2_Csec_1.0_protein.faa.gz
+    md5: c234aef33f87d31c36a0d78376d85689
+    sha256: cd4b1df0c67b09a5f0eadd678aa06e229eca4967f8180eede6be92c47dda7582
+    retrieved: "2026-12-07"

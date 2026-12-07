@@ -1,0 +1,21 @@
+organism: Lagenorhynchus albirostris
+taxid: 27610
+assembly:
+  accession: NC_083094.1
+  name: NC_083094.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_083094.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lagenorhynchus albirostris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_083094.1&rettype=gff3&retmode=text
+    file: NC_083094.1.gff3
+    sha256: 0d890273021962891f795d24d5298473493618e9ca913f7847628376fd02808c
+    md5: 2f8bb1e51fba630292a4f10f23d9a5be
+    retrieved: "2026-12-06"

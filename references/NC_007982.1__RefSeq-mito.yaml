@@ -1,0 +1,21 @@
+organism: Zea mays subsp. mays
+taxid: 381124
+assembly:
+  accession: NC_007982.1
+  name: NC_007982.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007982.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zea mays subsp. mays mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007982.1&rettype=gff3&retmode=text
+    file: NC_007982.1.gff3
+    sha256: d970f3402d984e52b4018cdf4be8ad4821dc8199e7f1368c1cf25f24fcc613f6
+    md5: 013167ed1c636ed4651a8bc2493b7509
+    retrieved: "2026-12-06"

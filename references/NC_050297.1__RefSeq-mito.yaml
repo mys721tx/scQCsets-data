@@ -1,0 +1,21 @@
+organism: Hirundo rustica tytleri
+taxid: 768643
+assembly:
+  accession: NC_050297.1
+  name: NC_050297.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_050297.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hirundo rustica tytleri voucher NB021 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_050297.1&rettype=gff3&retmode=text
+    file: NC_050297.1.gff3
+    sha256: 26c124416628d427d43f8b31579de6329c5f815c4d428e25a5b98bcbefc66d9f
+    md5: df89de7001f9a5a9ff91c970ad1ed1b1
+    retrieved: "2026-12-06"

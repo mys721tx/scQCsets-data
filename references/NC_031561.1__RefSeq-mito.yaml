@@ -1,0 +1,21 @@
+organism: Scardinius erythrophthalmus
+taxid: 58319
+assembly:
+  accession: NC_031561.1
+  name: NC_031561.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031561.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Scardinius erythrophthalmus mitochondrial DNA, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031561.1&rettype=gff3&retmode=text
+    file: NC_031561.1.gff3
+    sha256: 29cb7241a9e4ca640fb16f6a8e32d019f5d2932dd128e8476de188b77945bdc1
+    md5: e07acbb4892faa9237c2d3bd28e06948
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Lipotes vexillifer
+taxid: 118797
+assembly:
+  accession: GCF_000442215.2
+  name: Lipotes_vexillifer_v1.1
+  aliases: [GCA_000442215.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_007629.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118797/GCF_000442215.2-RS_2026_04/GCF_000442215.2_Lipotes_vexillifer_v1.1_genomic.gff.gz
+    md5: c5f2989e637f3d32e9cbbfabf3d5dbfd
+    sha256: f9b1d1f84714c9b24189458870d2d0165af12c3210bcc6739be2f4f34df8e3b4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118797/GCF_000442215.2-RS_2026_04/GCF_000442215.2_Lipotes_vexillifer_v1.1_assembly_report.txt
+    md5: ff227a8bb8bdceebe399165b563166d4
+    sha256: c0c67476763fc2a38b22706fd5d8a94423720b324e64781619d617e5a64e8fd9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118797/GCF_000442215.2-RS_2026_04/GCF_000442215.2_Lipotes_vexillifer_v1.1_protein.faa.gz
+    md5: 4b58cf5ffa13eb9b14a12bf18f41d862
+    sha256: 2ab47fb537e11bae8b3ac7b0ea0227db5522595675c2954f315e47a9f987a983
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Panthera uncia
+taxid: 29064
+assembly:
+  accession: NC_010638.1
+  name: NC_010638.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010638.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Uncia uncia mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010638.1&rettype=gff3&retmode=text
+    file: NC_010638.1.gff3
+    sha256: f575ea7319ec6efdadd287b1f425c7a000f1bc4697031690f584848fa428ffb6
+    md5: bf92d5ece25b700b03eb7d1b77744b0c
+    retrieved: "2026-12-06"

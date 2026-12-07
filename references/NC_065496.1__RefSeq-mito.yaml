@@ -1,0 +1,21 @@
+organism: Phyllopteryx taeniolatus
+taxid: 161469
+assembly:
+  accession: NC_065496.1
+  name: NC_065496.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065496.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phyllopteryx taeniolatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065496.1&rettype=gff3&retmode=text
+    file: NC_065496.1.gff3
+    sha256: 82d04e36a16f7baeebc4ed486d66d752289c4130815422c15cda668b0c87fdae
+    md5: a77d77721aec472f97082be3d5556830
+    retrieved: "2026-12-07"

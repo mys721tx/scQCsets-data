@@ -1,0 +1,30 @@
+organism: Salpingoeca rosetta
+taxid: 946362
+assembly:
+  accession: GCA_000188695.1
+  name: Proterospongia_sp_ATCC50818
+  aliases: [GCF_000188695.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_choanoflagellida1_collection/salpingoeca_rosetta_gca_000188695/Salpingoeca_rosetta_gca_000188695.Proterospongia_sp_ATCC50818.63.gff3.gz
+    sum: 12724 2923
+    sha256: 9faf742d6226fad4dca3df47a9f59efb391c08ccb5c62e9ca702dfa9885ecd81
+    md5: fe69db72ccd014d0bce73abc5a9a0d74
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/188/695/GCA_000188695.1_Proterospongia_sp_ATCC50818/GCA_000188695.1_Proterospongia_sp_ATCC50818_assembly_report.txt
+    md5: b4bfbad30675f15e152f58957d5478b9
+    sha256: 9e0b662b57d7ddca1b54c7c7f0b9c69412fb3ace9ef78ffd2de54b002e861760
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_choanoflagellida1_collection/salpingoeca_rosetta_gca_000188695/pep/Salpingoeca_rosetta_gca_000188695.Proterospongia_sp_ATCC50818.pep.all.fa.gz
+    sum: 11116 4888
+    sha256: 114d5cc8d521712575b94e923fd095678415070c9008e43e5a4541ea11583504
+    md5: 1d29c81a32b9790482093f30b4492ffb
+    retrieved: "2026-12-07"

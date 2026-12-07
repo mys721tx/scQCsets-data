@@ -1,0 +1,30 @@
+organism: Aristolochia californica
+taxid: 171875
+assembly:
+  accession: GCF_029961685.1
+  name: dmAriCali1.0.hap1
+  aliases: [GCA_029961685.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171875/GCF_029961685.1-RS_2024_09/GCF_029961685.1_dmAriCali1.0.hap1_genomic.gff.gz
+    md5: de71c7cda961b7b0ab8bb19de5b75c1e
+    sha256: 955c36ea25a07ce1e2581825e5df6300a270682b34dc5266d54e63a63aea6edd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171875/GCF_029961685.1-RS_2024_09/GCF_029961685.1_dmAriCali1.0.hap1_assembly_report.txt
+    md5: 4f8e732483bfe6d9cc5e7982471024ba
+    sha256: 47a003e35ad89fd2549b138b7fa51f73058f9667d012f736ca3f871ff258b8d4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/171875/GCF_029961685.1-RS_2024_09/GCF_029961685.1_dmAriCali1.0.hap1_protein.faa.gz
+    md5: 4bd6ff14d59a3914c2102e1164da1858
+    sha256: fceed44c211b4807d993e7ade5841267b7bd79e4743a35d2a14705fa0888b11c
+    retrieved: "2026-12-07"

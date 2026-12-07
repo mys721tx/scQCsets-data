@@ -1,0 +1,21 @@
+organism: Actinia tenebrosa
+taxid: 6105
+assembly:
+  accession: NC_044902.1
+  name: NC_044902.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044902.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Actinia tenebrosa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044902.1&rettype=gff3&retmode=text
+    file: NC_044902.1.gff3
+    sha256: ebd486342a584f6f67443c73d05dcd37e106076dbeafb1f62057f8c1649300fb
+    md5: 367d57811f4ed12a4e0a6e98e14fbc28
+    retrieved: "2026-12-06"

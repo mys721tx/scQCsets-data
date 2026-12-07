@@ -1,0 +1,30 @@
+organism: Alnus glutinosa
+taxid: 3517
+assembly:
+  accession: GCF_958979055.1
+  name: dhAlnGlut1.1
+  aliases: [GCA_958979055.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY340912.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3517/GCF_958979055.1-RS_2024_01/GCF_958979055.1_dhAlnGlut1.1_genomic.gff.gz
+    md5: b6a077246ab729da7c5b83cc41eb60df
+    sha256: 12a32b9f5d66f6636504bf1cebe16907682b238db98d3c73729cc26709c3fd54
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3517/GCF_958979055.1-RS_2024_01/GCF_958979055.1_dhAlnGlut1.1_assembly_report.txt
+    md5: b3cfd3a20b191f6bd782849172f4873f
+    sha256: d7695140bb95a8efcbbed1f472db8026acd63059a6951b5615244ac62bbc0a29
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3517/GCF_958979055.1-RS_2024_01/GCF_958979055.1_dhAlnGlut1.1_protein.faa.gz
+    md5: 930b803aaf20afe8a02f7468cb76a5d9
+    sha256: b7977dbb08faad58229c78432e3d15eafe3c4499b6b7e7033cbe04c8e5f36249
+    retrieved: "2026-12-06"

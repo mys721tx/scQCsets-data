@@ -1,0 +1,21 @@
+organism: Gavialis gangeticus
+taxid: 94835
+assembly:
+  accession: NC_008241.1
+  name: NC_008241.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008241.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gavialis gangeticus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008241.1&rettype=gff3&retmode=text
+    file: NC_008241.1.gff3
+    sha256: eecd8e769271c15eb438d31c5e68f9a343029d48cbdd02f983a8cd0111fd3472
+    md5: 35f685c5a1bccbe96af19d3cda177357
+    retrieved: "2026-12-07"

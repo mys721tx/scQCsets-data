@@ -1,0 +1,30 @@
+organism: Pochonia chlamydosporia 170
+taxid: 1380566
+assembly:
+  accession: GCA_001653235.2
+  name: ASM165323v2
+  aliases: [GCF_001653235.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/pochonia_chlamydosporia_170_gca_001653235/Pochonia_chlamydosporia_170_gca_001653235.ASM165323v2.63.gff3.gz
+    sum: 41378 1504
+    sha256: 41a4ed7e54d7956d2f7c8879149491d51067ddc25002ff964dd93a5ac7f3c362
+    md5: df20c332e04786d49bf31d3494985d31
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/653/235/GCA_001653235.2_ASM165323v2/GCA_001653235.2_ASM165323v2_assembly_report.txt
+    md5: 12f1cd4893453d7015ae167d27b369b5
+    sha256: f3b40a07d5d9532b875650a4a734fdd2b9b51db60d6d29bd111c12e4fe2033cf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/pochonia_chlamydosporia_170_gca_001653235/pep/Pochonia_chlamydosporia_170_gca_001653235.ASM165323v2.pep.all.fa.gz
+    sum: 31172 4533
+    sha256: 3cdcdbc2851e8bab56cd9055c5a5119a7b2f73fd25fc3f8c838c41ba5ce0619e
+    md5: 64ae7d2f8ac9caffbe9b512a83daf353
+    retrieved: "2026-12-07"

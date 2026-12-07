@@ -1,0 +1,28 @@
+organism: Lates calcarifer
+taxid: 8187
+assembly:
+  accession: GCF_001640805.2
+  name: TLL_Latcal_v3
+  aliases: [GCA_001640805.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_007439.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8187/GCF_001640805.2-RS_2023_02/GCF_001640805.2_TLL_Latcal_v3_genomic.gff.gz
+    md5: 81e08e2b352880120dcd56367f130710
+    sha256: 9fcfbdcb0e014c61e45748b238c9c4e0edc66c65fe7287ed3906da9c40149e31
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8187/GCF_001640805.2-RS_2023_02/GCF_001640805.2_TLL_Latcal_v3_assembly_report.txt
+    md5: ab8e8ca3893566f10640fb5adff564b8
+    sha256: 9fdf4768b7559c3e7bdcc1c180066d610b6d442917d21a3f6fc151c9aa71e413
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8187/GCF_001640805.2-RS_2023_02/GCF_001640805.2_TLL_Latcal_v3_protein.faa.gz
+    md5: 842474e429893449d4194858b02a4051
+    sha256: 4d7f63c3fea6dc8d5281f00539cab938400ac840b4e217dce88e946db3036e50
+    retrieved: "2026-12-06"

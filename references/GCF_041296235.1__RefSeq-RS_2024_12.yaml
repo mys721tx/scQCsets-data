@@ -1,0 +1,28 @@
+organism: Equus asinus
+taxid: 9793
+assembly:
+  accession: GCF_041296235.1
+  name: EquAss-T2T_v2
+  aliases: [GCA_041296235.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_001788.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9793/GCF_041296235.1-RS_2024_12/GCF_041296235.1_EquAss-T2T_v2_genomic.gff.gz
+    md5: d6f9a30ccfcd3760cb205c8c8bc29580
+    sha256: 7abef95deb53b666281cdcbe3ace8f6d68a24a32d26da443035d0c1ebc2c4ee7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9793/GCF_041296235.1-RS_2024_12/GCF_041296235.1_EquAss-T2T_v2_assembly_report.txt
+    md5: 6d31ad48a7bbaf660099effe45089f7c
+    sha256: b1d3ef34c8896ddf9d9e6fbb44013fb6669f3f5384659c85d8afff2ffbedb569
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9793/GCF_041296235.1-RS_2024_12/GCF_041296235.1_EquAss-T2T_v2_protein.faa.gz
+    md5: 67b62ae314d5ee00c833319b9a34de12
+    sha256: 93ded7e8196b6f759ee6cfa06fd17ef184cd886b65d589be8014fccde5067dcb
+    retrieved: "2026-12-06"

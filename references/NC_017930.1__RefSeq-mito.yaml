@@ -1,0 +1,21 @@
+organism: Fusarium oxysporum
+taxid: 5507
+assembly:
+  accession: NC_017930.1
+  name: NC_017930.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_017930.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fusarium oxysporum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_017930.1&rettype=gff3&retmode=text
+    file: NC_017930.1.gff3
+    sha256: bbfb5bef1ae01b6bb78100e5c0788d73eb679eb7016e875cde25edaba788cd71
+    md5: b5d587a401a016e7d997742f0e86556b
+    retrieved: "2026-12-06"

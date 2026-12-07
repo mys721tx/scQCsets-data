@@ -1,0 +1,30 @@
+organism: Coffea eugenioides
+taxid: 49369
+assembly:
+  accession: GCF_003713205.1
+  name: Ceug_1.0
+  aliases: [GCA_003713205.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/49369/100/GCF_003713205.1_Ceug_1.0/GCF_003713205.1_Ceug_1.0_genomic.gff.gz
+    md5: a21f5dc651de3e80b8c66772dd10bc36
+    sha256: e521013df8bfeda01a61fcd019a7ff09f105a9e742b083b5d0d9bda18e0a0267
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/49369/100/GCF_003713205.1_Ceug_1.0/GCF_003713205.1_Ceug_1.0_assembly_report.txt
+    md5: 62cc7abb493a1a5faf8adb4a7507ce31
+    sha256: 227253c47f4b97f1c25c7087c0673d7cf6ab1e6eea039ee5a01f04159ae932bc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/49369/100/GCF_003713205.1_Ceug_1.0/GCF_003713205.1_Ceug_1.0_protein.faa.gz
+    md5: 1613a86186da8f0c06f4461d9b9b1010
+    sha256: 0a3af250c2da333928947658e69fefbba3ea039c4a1b3a75a6c8f057dcae1910
+    retrieved: "2026-12-07"

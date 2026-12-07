@@ -1,0 +1,30 @@
+organism: Aspergillus terreus NIH2624
+taxid: 341663
+assembly:
+  accession: GCA_000149615.1
+  name: ASM14961v1
+  aliases: [GCF_000149615.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: Mt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/aspergillus_terreus/Aspergillus_terreus.ASM14961v1.63.gff3.gz
+    sum: 15843 1162
+    sha256: dd50af62cc9072ac9e65abede08127b18fd08b507e8f82f8f4122b2f44ee1b89
+    md5: 94d761da9a5370769ae080977632e20a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/149/615/GCA_000149615.1_ASM14961v1/GCA_000149615.1_ASM14961v1_assembly_report.txt
+    md5: d85023396c82b9dd1397fb9fa91c81b5
+    sha256: fdd6e489de465b0d5029320c0b256ecac8f7ca38ce8f928b21ebea5bae437715
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/aspergillus_terreus/pep/Aspergillus_terreus.ASM14961v1.pep.all.fa.gz
+    sum: 22861 3463
+    sha256: e7cfd21fc6b221ea05d254e8710c98f5175e39ccafe1994788768d882ffbb297
+    md5: f8f7291b8394474ce59359a21defff83
+    retrieved: "2026-12-06"

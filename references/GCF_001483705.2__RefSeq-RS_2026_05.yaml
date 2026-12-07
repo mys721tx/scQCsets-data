@@ -1,0 +1,30 @@
+organism: Eufriesea mexicana
+taxid: 516756
+assembly:
+  accession: GCF_001483705.2
+  name: ASM148370v2
+  aliases: [GCA_001483705.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/516756/GCF_001483705.2-RS_2026_05/GCF_001483705.2_ASM148370v2_genomic.gff.gz
+    md5: 0e0d2b17dbcedb7542a68210ee74e6a8
+    sha256: aa15e0c4d554bc942efb140882509143e2fda99fb2bb205b556776eddd7851b4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/516756/GCF_001483705.2-RS_2026_05/GCF_001483705.2_ASM148370v2_assembly_report.txt
+    md5: 5e5c1cecac0372baa9533b61cffb0239
+    sha256: b6dfeca21061d9214ed11f25a1ec46fc9422597ccd4cb5d348ee896fef293659
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/516756/GCF_001483705.2-RS_2026_05/GCF_001483705.2_ASM148370v2_protein.faa.gz
+    md5: f2bdeaee61df77fe9b8e2d120b53c804
+    sha256: 8192e7c9cd30152b410c5caa7d24ee0214e7f4875b1865285b9650e0876ea8bf
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Drosophila montana
+taxid: 40370
+assembly:
+  accession: GCF_035044405.1
+  name: ASM3504440v1
+  aliases: [GCA_035044405.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40370/GCF_035044405.1-RS_2024_04/GCF_035044405.1_ASM3504440v1_genomic.gff.gz
+    md5: c4e8478f4c9ce311cdd2c65ba74a52fb
+    sha256: b536b20fe460216d9fa35d90327b77767b99f2503405ec22232123096db7c4f5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40370/GCF_035044405.1-RS_2024_04/GCF_035044405.1_ASM3504440v1_assembly_report.txt
+    md5: 6d37651ca393b801d4be741e236bcc19
+    sha256: 3bf08cac92dab9c41880d4d46e9db3b9efca92b06523c7e0c7019a4040ebd5aa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40370/GCF_035044405.1-RS_2024_04/GCF_035044405.1_ASM3504440v1_protein.faa.gz
+    md5: 39bd334d258800da4b1fc85368b34f24
+    sha256: ee43cb4297da35f52801ae63291d9cf67f7fb5843e54781cbf1109e485aba1e9
+    retrieved: "2026-12-06"

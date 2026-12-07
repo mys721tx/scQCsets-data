@@ -1,0 +1,21 @@
+organism: Penicillium expansum
+taxid: 27334
+assembly:
+  accession: NC_079663.1
+  name: NC_079663.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_079663.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Penicillium expansum strain G36_2 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_079663.1&rettype=gff3&retmode=text
+    file: NC_079663.1.gff3
+    sha256: 001a455b977e2076f166181da731f2a0ed875b2fcf8457a761dd62025cf32bc4
+    md5: 70f5618eb13ff94d4dbf8eac5aa2e54b
+    retrieved: "2026-12-06"

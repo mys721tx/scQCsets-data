@@ -1,0 +1,21 @@
+organism: Aptenodytes patagonicus
+taxid: 9234
+assembly:
+  accession: NC_045377.1
+  name: NC_045377.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_045377.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aptenodytes patagonicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045377.1&rettype=gff3&retmode=text
+    file: NC_045377.1.gff3
+    sha256: b0da929e1a1754437f0bf1eaaead353353154c63167067b72145316d4c9de3b2
+    md5: d42a22e084e4a63a14e1f57642996a2b
+    retrieved: "2026-12-06"

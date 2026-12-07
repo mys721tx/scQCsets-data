@@ -1,0 +1,30 @@
+organism: Drosophila ananassae
+taxid: 7217
+assembly:
+  accession: GCF_017639315.1
+  name: ASM1763931v2
+  aliases: [GCA_017639315.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM029947.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7217/102/GCF_017639315.1_ASM1763931v2/GCF_017639315.1_ASM1763931v2_genomic.gff.gz
+    md5: 16d7a7045f6924c3a6525b1130826d0a
+    sha256: 05f516cc0ab73b28cd7b4d5d5810dac096ed4d72c849bfce93fe760fedc267fe
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7217/102/GCF_017639315.1_ASM1763931v2/GCF_017639315.1_ASM1763931v2_assembly_report.txt
+    md5: d6594b960cd1b79c424b9a66b9109452
+    sha256: cb1d667414ca39df3d40b8477cd2e84806786f5550e164a7bb369815d1c04f8b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7217/102/GCF_017639315.1_ASM1763931v2/GCF_017639315.1_ASM1763931v2_protein.faa.gz
+    md5: f46321c39a5530259f7d0e7bc71e8cb9
+    sha256: 4a53e6c51012777635391bfdec3c8ddb78ceaa4ebcedbd472ba951bdaabf86b7
+    retrieved: "2026-12-06"

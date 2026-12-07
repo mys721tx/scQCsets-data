@@ -1,0 +1,21 @@
+organism: Penicillium roqueforti
+taxid: 5082
+assembly:
+  accession: NC_027416.1
+  name: NC_027416.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027416.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Penicillium roqueforti strain UASWS P1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027416.1&rettype=gff3&retmode=text
+    file: NC_027416.1.gff3
+    sha256: 10fcd4961263c9fd1f6fbb2c52a650f057615cfd7edd03903e0144173f01e44f
+    md5: 1947b3bebaf3db7332714082a9750418
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Metarhizium robertsii ARSEF 23
+taxid: 655844
+assembly:
+  accession: GCA_000187425.2
+  name: MAA 2.0
+  aliases: [GCF_000187425.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/metarhizium_anisopliae_arsef_23_gca_000187425/Metarhizium_anisopliae_arsef_23_gca_000187425.MAA_2.0.63.gff3.gz
+    sum: 11408 1313
+    sha256: 5c41383b5bf6dbb0fafc6173f412a44e4abeaeca14409aae13353fd1abc29bb3
+    md5: 8b63ea2f180444b7afbf91c3c87ebc29
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/187/425/GCA_000187425.2_MAA_2.0/GCA_000187425.2_MAA_2.0_assembly_report.txt
+    md5: e9672804e6efe5d1945d7f6da8b9c671
+    sha256: c02e250eccdceba2bac5a3bc419014b8e3cdcd9408a41ad66bab99260fbe060d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/metarhizium_anisopliae_arsef_23_gca_000187425/pep/Metarhizium_anisopliae_arsef_23_gca_000187425.MAA_2.0.pep.all.fa.gz
+    sum: 8616 3957
+    sha256: 98e3311c932dcaa33d05e69812b9532db1968d100ddc888e4fa6712dc06ff091
+    md5: cc59c65d694dad89258fbd1927dc851e
+    retrieved: "2026-12-07"

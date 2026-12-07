@@ -1,0 +1,30 @@
+organism: Mytilus californianus
+taxid: 6549
+assembly:
+  accession: GCF_021869535.1
+  name: xbMytCali1.0.p
+  aliases: [GCA_021869535.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM038905.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6549/100/GCF_021869535.1_xbMytCali1.0.p/GCF_021869535.1_xbMytCali1.0.p_genomic.gff.gz
+    md5: 908cfc9d6b699e50716e53573a4e975e
+    sha256: 9852f97fb045e194b2c8a514e75d6aaa63d23f11bde383f5712807910b2f4ade
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6549/100/GCF_021869535.1_xbMytCali1.0.p/GCF_021869535.1_xbMytCali1.0.p_assembly_report.txt
+    md5: e8663f5403fce708d3fda6286372ad8d
+    sha256: 1c402761325e2d9ce6f7edd9330d99282a0786e9bb67cb2fea2c5eae443ec89a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6549/100/GCF_021869535.1_xbMytCali1.0.p/GCF_021869535.1_xbMytCali1.0.p_protein.faa.gz
+    md5: 42a7e083d192886cd2e256797785cd19
+    sha256: 6a113b468f22c9119b3dc5c7b7df609fe57a2665267329d96425125cedaa5732
+    retrieved: "2026-12-06"

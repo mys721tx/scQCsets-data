@@ -1,0 +1,30 @@
+organism: Thunnus thynnus
+taxid: 8237
+assembly:
+  accession: GCF_963924715.1
+  name: fThuThy2.1
+  aliases: [GCA_963924715.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ004756.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8237/GCF_963924715.1-RS_2024_07/GCF_963924715.1_fThuThy2.1_genomic.gff.gz
+    md5: 23809eca897d1151f065c1db3d1a8235
+    sha256: 90d39accf3c4d3f24a8e2883f9f39ee2509cac0072b9e7dbf71ce0eaefbbbf32
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8237/GCF_963924715.1-RS_2024_07/GCF_963924715.1_fThuThy2.1_assembly_report.txt
+    md5: 5b5c1b90956dde2be9b961005f21d312
+    sha256: b798d4b4bb7bfbc2b61864e5aac4a66cc97bc3a4042567c841c31fb7364dabce
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8237/GCF_963924715.1-RS_2024_07/GCF_963924715.1_fThuThy2.1_protein.faa.gz
+    md5: 222b7c8a979fb9a36cc927dbbaeb16d4
+    sha256: 9cac5183d109ab48ca3d2c6253d80897528307f66f75450f309d87726bc66bde
+    retrieved: "2026-12-06"

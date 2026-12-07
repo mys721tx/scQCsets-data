@@ -1,0 +1,30 @@
+organism: Geospiza fortis
+taxid: 48883
+assembly:
+  accession: GCF_000277835.1
+  name: GeoFor_1.0
+  aliases: [GCA_000277835.1, geoFor1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48883/102/GCF_000277835.1_GeoFor_1.0/GCF_000277835.1_GeoFor_1.0_genomic.gff.gz
+    md5: 634ec7bea6d8251f959501cb5e23eeac
+    sha256: d2b2e27c2b37376b73f06560b8f82fef66f2ade8d493210b50f559fb9b17b8a2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48883/102/GCF_000277835.1_GeoFor_1.0/GCF_000277835.1_GeoFor_1.0_assembly_report.txt
+    md5: 4646a0943b53505b76fe861997e5c75e
+    sha256: e323680519ce64083617bd272e41cc7dd84391e488fd3daef28cfd4bbac84ce5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48883/102/GCF_000277835.1_GeoFor_1.0/GCF_000277835.1_GeoFor_1.0_protein.faa.gz
+    md5: 7226d625158c5ce5903693edaeb30fa4
+    sha256: dbdc6f62dad6c8dc5246e2e26ba8e6c7704f0a6c08592cea41ddc5195b1e5ec5
+    retrieved: "2026-12-06"

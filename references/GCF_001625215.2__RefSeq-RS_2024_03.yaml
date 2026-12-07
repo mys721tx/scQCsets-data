@@ -1,0 +1,29 @@
+organism: Daucus carota subsp. sativus
+taxid: 79200
+assembly:
+  accession: GCF_001625215.2
+  name: DH1 v3.0
+  aliases: [GCA_001625215.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: NC_087060.1
+plastid: NC_087061.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79200/GCF_001625215.2-RS_2024_03/GCF_001625215.2_DH1_v3.0_genomic.gff.gz
+    md5: 5bdfc49cbf6da2ae8f120c3ddfab1cd7
+    sha256: c56b57d422d40ba7002de739eb9253bf7442a4e7af0dcb6239aebf4558d803c5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79200/GCF_001625215.2-RS_2024_03/GCF_001625215.2_DH1_v3.0_assembly_report.txt
+    md5: 9e18acf1c3948ab27b44f0eb10c0ba67
+    sha256: ec14751e6ea30960848fa1d76e62243c978b488fe1353d33f52a83eb43195269
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79200/GCF_001625215.2-RS_2024_03/GCF_001625215.2_DH1_v3.0_protein.faa.gz
+    md5: b9348bc240d165dfe0dbe1e7b4670797
+    sha256: be5305e6922fa956474c1de03ec5a9912fb47ed7f2e59d740faf294969799c0e
+    retrieved: "2026-12-06"

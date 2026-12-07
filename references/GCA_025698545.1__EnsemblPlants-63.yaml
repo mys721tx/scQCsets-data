@@ -1,0 +1,32 @@
+organism: Gossypium raimondii
+taxid: 29730
+assembly:
+  accession: GCA_025698545.1
+  name: ASM2569854v1
+  aliases: [GCF_025698545.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/gossypium_raimondii_gca025698545v1rs/Gossypium_raimondii_gca025698545v1rs.ASM2569854v1.63.gff3.gz
+    sum: 21149 10630
+    sha256: f69c7e9472f7caa00d512c63dc68201e8f837f97b7fdf80d03ba89ad75138f6e
+    md5: 8fff3c139843076c01f13f452fe0af38
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/698/545/GCA_025698545.1_ASM2569854v1/GCA_025698545.1_ASM2569854v1_assembly_report.txt
+    md5: 82548a09b33e0dc367f3d80b5031b433
+    sha256: 8efe88f7bd0b7837415dc5984eda0e97fe30125d7a8a1d0ffb99f0aa582bb02a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/gossypium_raimondii_gca025698545v1rs/pep/Gossypium_raimondii_gca025698545v1rs.ASM2569854v1.pep.all.fa.gz
+    sum: 60978 10864
+    sha256: c5a9cf94b087d7a9b81c4dec669f67a16934cc4aa71b0efa17ecf6d97626c579
+    md5: a35cfa9ff55f0816a3a8eb31ecc3371c
+    retrieved: "2026-12-06"

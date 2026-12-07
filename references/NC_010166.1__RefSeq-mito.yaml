@@ -1,0 +1,21 @@
+organism: Debaryomyces hansenii
+taxid: 4959
+assembly:
+  accession: NC_010166.1
+  name: NC_010166.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010166.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Debaryomyces hansenii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010166.1&rettype=gff3&retmode=text
+    file: NC_010166.1.gff3
+    sha256: b48cd6ced2082b8f2d1a078525d0dc1f33fdb5d5fa4440d2adc457cf81604ea0
+    md5: 638be7497e0e776664a80e4afc458bf3
+    retrieved: "2026-12-06"

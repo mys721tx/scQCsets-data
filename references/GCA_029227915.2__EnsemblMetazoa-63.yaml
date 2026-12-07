@@ -1,0 +1,30 @@
+organism: Hydractinia symbiolongicarpus
+taxid: 13093
+assembly:
+  accession: GCA_029227915.2
+  name: HSymV2.1
+  aliases: [GCF_029227915.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/hydractinia_symbiolongicarpus_gca029227915v2rs/Hydractinia_symbiolongicarpus_gca029227915v2rs.HSymV2.1.63.gff3.gz
+    sum: 58955 8743
+    sha256: 57da0b7e7a3f80eacaacb9f67dc61db7957560821f7e49092062c87d87fbb346
+    md5: 6191b2b708bb94cdf88a5824da0cba69
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/029/227/915/GCA_029227915.2_HSymV2.1/GCA_029227915.2_HSymV2.1_assembly_report.txt
+    md5: 19287bbd264485a6be76535f0e845b2b
+    sha256: 7b309d7c6f47927f753084b91692c4ac00bddd4565fddcc9969a675213a4c42d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/hydractinia_symbiolongicarpus_gca029227915v2rs/pep/Hydractinia_symbiolongicarpus_gca029227915v2rs.HSymV2.1.pep.all.fa.gz
+    sum: 53558 8392
+    sha256: a6a3534ddd4abc22f9102b1d6db72d119b7406ed3110bff74c7ea893f672118a
+    md5: c6f769b1a7967017b2618609dd70ed8e
+    retrieved: "2026-12-06"

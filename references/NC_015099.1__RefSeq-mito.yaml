@@ -1,0 +1,21 @@
+organism: Beta vulgaris subsp. maritima
+taxid: 350892
+assembly:
+  accession: NC_015099.1
+  name: NC_015099.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015099.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Beta vulgaris subsp. maritima mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015099.1&rettype=gff3&retmode=text
+    file: NC_015099.1.gff3
+    sha256: 9d69a08dec5a778e6b401a6e9952230afe3f80a0918cf14a40d33a25f9b0c020
+    md5: d067183225c18464641d50dcdb879a1b
+    retrieved: "2026-12-07"

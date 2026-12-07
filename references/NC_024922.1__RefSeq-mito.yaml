@@ -1,0 +1,21 @@
+organism: Netta rufina
+taxid: 30387
+assembly:
+  accession: NC_024922.1
+  name: NC_024922.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024922.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Netta rufina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024922.1&rettype=gff3&retmode=text
+    file: NC_024922.1.gff3
+    sha256: dfc70424f1bb7da67b74949211f3994ef15195b73905e67b3dfbeab47e8fe544
+    md5: ef7fd7bced9b0c901dfba0c87d95ecf6
+    retrieved: "2026-12-06"

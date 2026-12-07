@@ -1,0 +1,21 @@
+organism: Haplochromis burtoni
+taxid: 8153
+assembly:
+  accession: NC_027289.1
+  name: NC_027289.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027289.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Haplochromis burtoni mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027289.1&rettype=gff3&retmode=text
+    file: NC_027289.1.gff3
+    sha256: 76bc5eb5770b18be2983a0d5b659ab134c4fb72fd917f4a672da7d54bfe2574c
+    md5: 62f91860b723377c82c6d6bcdd30ab2e
+    retrieved: "2026-12-06"

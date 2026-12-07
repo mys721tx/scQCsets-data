@@ -1,0 +1,30 @@
+organism: Pelmatolapia mariae
+taxid: 158779
+assembly:
+  accession: GCF_036321145.2
+  name: Pm_UMD_F_2
+  aliases: [GCA_036321145.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM076199.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158779/GCF_036321145.2-RS_2024_05/GCF_036321145.2_Pm_UMD_F_2_genomic.gff.gz
+    md5: a70ce3e9e9fe14d4ce63569c506560d6
+    sha256: dab2087dc26590cdcf7bfc3d556710b37c4d2d3ecbe46658fc5b5a7eb227111d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158779/GCF_036321145.2-RS_2024_05/GCF_036321145.2_Pm_UMD_F_2_assembly_report.txt
+    md5: fab82d1d415aee8867927c85841a2b3e
+    sha256: a25534f9347ed1e03b1db09c52b5fed3c1f05f1b31a49bea30835a19095460cf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158779/GCF_036321145.2-RS_2024_05/GCF_036321145.2_Pm_UMD_F_2_protein.faa.gz
+    md5: e432c4c36c7051065f44c27eee23b7d2
+    sha256: 0aa2c9365c0d4f40c98020c20f53965ef24f64651a5ed310f10cd724707ba80e
+    retrieved: "2026-12-07"

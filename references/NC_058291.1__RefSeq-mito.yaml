@@ -1,0 +1,21 @@
+organism: Coccidioides immitis
+taxid: 5501
+assembly:
+  accession: NC_058291.1
+  name: NC_058291.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_058291.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Coccidioides immitis strain WA221 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_058291.1&rettype=gff3&retmode=text
+    file: NC_058291.1.gff3
+    sha256: 0146924e77676c86337b5e9f68c3d82d140f9a1dede81f349ab2185da2875de9
+    md5: 2305596fe0e8376b372ad88a8566292c
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Nasonia vitripennis
+taxid: 7425
+assembly:
+  accession: GCF_009193385.2
+  name: Nvit_psr_1.1
+  aliases: [GCA_009193385.2]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7425/104/GCF_009193385.2_Nvit_psr_1.1/GCF_009193385.2_Nvit_psr_1.1_genomic.gff.gz
+    md5: ca458483fe82cfe462d4f8fe4d9fd106
+    sha256: fe01f0e4d564f349d84616b6276d3e0f7f643ed310433e3a6d73568f36f8eb18
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7425/104/GCF_009193385.2_Nvit_psr_1.1/GCF_009193385.2_Nvit_psr_1.1_assembly_report.txt
+    md5: c1eca27e8004b5a56a0550e868dc3104
+    sha256: 2ebaef1d8d44f2b307a36263b09fbfd64af9196cd15758236afe36a2c30f1295
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7425/104/GCF_009193385.2_Nvit_psr_1.1/GCF_009193385.2_Nvit_psr_1.1_protein.faa.gz
+    md5: 75d528408695a4463117f1750d0be9fa
+    sha256: 45cc393347132de26b29661815112714c4dd3c0e3c06cf50a9c9236ab63835b6
+    retrieved: "2026-12-06"

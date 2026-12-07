@@ -1,0 +1,30 @@
+organism: Corvus moneduloides
+taxid: 1196302
+assembly:
+  accession: GCF_009650955.1
+  name: bCorMon1.pri
+  aliases: [GCA_009650955.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM018859.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1196302/100/GCF_009650955.1_bCorMon1.pri/GCF_009650955.1_bCorMon1.pri_genomic.gff.gz
+    md5: cac7e9d5e9af522b12aca41cb1fd12f5
+    sha256: 97b24a3861a28acecc9f7c17690d6f273094cb737501f5b56f436f800d1995eb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1196302/100/GCF_009650955.1_bCorMon1.pri/GCF_009650955.1_bCorMon1.pri_assembly_report.txt
+    md5: b49fe65bac6c528924e7f6a764f9ce8a
+    sha256: 1b4c1dcaff23cecdd49f84320654aa5f0c1e20a89a04b65ec1aba566577cad9b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1196302/100/GCF_009650955.1_bCorMon1.pri/GCF_009650955.1_bCorMon1.pri_protein.faa.gz
+    md5: 9f09caa5c4ff6fdb735c110b3d760865
+    sha256: 51f478f744278c0b8221849f747f62f2a9af13ba6c2f370676c070784f12d5ee
+    retrieved: "2026-12-07"

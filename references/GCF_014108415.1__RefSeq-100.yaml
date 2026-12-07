@@ -1,0 +1,30 @@
+organism: Molossus molossus
+taxid: 27622
+assembly:
+  accession: GCF_014108415.1
+  name: mMolMol1.p
+  aliases: [GCA_014108415.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM024385.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27622/100/GCF_014108415.1_mMolMol1.p/GCF_014108415.1_mMolMol1.p_genomic.gff.gz
+    md5: 1ec8edfa1605b74b4f682fd0870c980c
+    sha256: c85239a2c06206bea1d324b1bc3749e63651de8916def166ce544c1469b5a2c8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27622/100/GCF_014108415.1_mMolMol1.p/GCF_014108415.1_mMolMol1.p_assembly_report.txt
+    md5: a370c85c760f91b3fe88c258cf050125
+    sha256: 189a9557f9892df78e2523a100c5a200d2bd7d4a695751c658e16025bf1ab8eb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27622/100/GCF_014108415.1_mMolMol1.p/GCF_014108415.1_mMolMol1.p_protein.faa.gz
+    md5: 846b02139a13224e5281372a2b459632
+    sha256: e55c22c1a1277a225233fc838c0ef20b03d2c891bd92bcfc57ba44c6223beb83
+    retrieved: "2026-12-06"

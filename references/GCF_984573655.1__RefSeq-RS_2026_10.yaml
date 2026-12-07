@@ -1,0 +1,30 @@
+organism: Nuphar pumila
+taxid: 38861
+assembly:
+  accession: GCF_984573655.1
+  name: dmNupPumi1.hap1.1
+  aliases: [GCA_984573655.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ476141.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38861/GCF_984573655.1-RS_2026_10/GCF_984573655.1_dmNupPumi1.hap1.1_genomic.gff.gz
+    md5: ce7ec122e855e2399167ea078bfebe69
+    sha256: 259f8fae7c28dd1118a0d8238ce519404323daa40cf2dc6dbb8eceb0eeb85bd9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38861/GCF_984573655.1-RS_2026_10/GCF_984573655.1_dmNupPumi1.hap1.1_assembly_report.txt
+    md5: 7d809848dbe29ff45b037fb0d982a1b1
+    sha256: deed31458444e9d36433ec427c0546b7ce8137dbbc571884291ae3cc6d4b3643
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38861/GCF_984573655.1-RS_2026_10/GCF_984573655.1_dmNupPumi1.hap1.1_protein.faa.gz
+    md5: 19e97a041bf8f9d1f82d04306278a9ce
+    sha256: 67558e236b9989926914820eee2a454b701d38c83e030fd2728076c2902ab9b5
+    retrieved: "2026-12-06"

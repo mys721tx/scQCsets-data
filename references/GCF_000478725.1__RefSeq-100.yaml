@@ -1,0 +1,30 @@
+organism: Eutrema salsugineum
+taxid: 72664
+assembly:
+  accession: GCF_000478725.1
+  name: Eutsalg1_0
+  aliases: [GCA_000478725.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72664/100/GCF_000478725.1_Eutsalg1_0/GCF_000478725.1_Eutsalg1_0_genomic.gff.gz
+    md5: c243e612d440d44894c35e3c206dd37e
+    sha256: cb2d67f1798741003488bbecdd7a692ba7eab84295048c10ed9c8f548e3071ce
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72664/100/GCF_000478725.1_Eutsalg1_0/GCF_000478725.1_Eutsalg1_0_assembly_report.txt
+    md5: f2bffd18c06752d07ac2e76ba434bc2e
+    sha256: 8b7a0d51f4245d0ecebe8ea323ea1df0d37916d8a6fe02fe3b6d0226ade9df24
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72664/100/GCF_000478725.1_Eutsalg1_0/GCF_000478725.1_Eutsalg1_0_protein.faa.gz
+    md5: 065c4f58eb5e523b0b8798576bfc66fa
+    sha256: 79095f87102ad457c8de576b3e8dd418c29eb19fb5370cf9bcaf2faed62fa3d6
+    retrieved: "2026-12-07"

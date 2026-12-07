@@ -1,0 +1,28 @@
+organism: Portunus trituberculatus
+taxid: 210409
+assembly:
+  accession: GCF_017591435.1
+  name: ASM1759143v1
+  aliases: [GCA_017591435.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_005037.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/210409/100/GCF_017591435.1_ASM1759143v1/GCF_017591435.1_ASM1759143v1_genomic.gff.gz
+    md5: 5d97f398d25eb43e00a6a0562fb3a942
+    sha256: ff3baead4114a548f87084c7e7f82bfeaa1dcda05a3644f6d3ddc5ef0bb995df
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/210409/100/GCF_017591435.1_ASM1759143v1/GCF_017591435.1_ASM1759143v1_assembly_report.txt
+    md5: 55bf333e99de5687393e17234fc4156e
+    sha256: 265bdaa9aaa02e5a8ad262761841736760b330a9320b30f547af86334360a460
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/210409/100/GCF_017591435.1_ASM1759143v1/GCF_017591435.1_ASM1759143v1_protein.faa.gz
+    md5: f0d8beb4074d657935b692bf45a17413
+    sha256: f3c8d64e79e2a174a8fbd765b894243e9625e2a9ff29d8dfc76235c3a41a7c7c
+    retrieved: "2026-12-07"

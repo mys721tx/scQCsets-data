@@ -1,0 +1,30 @@
+organism: Pichia membranifaciens NRRL Y-2026
+taxid: 763406
+assembly:
+  accession: GCA_001661235.1
+  name: Picme2
+  aliases: [GCF_001661235.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/pichia_membranifaciens_nrrl_y_2026_gca_001661235/Pichia_membranifaciens_nrrl_y_2026_gca_001661235.Picme2.63.gff3.gz
+    sum: 41361 427
+    sha256: c20bb267312e3f866dba8f03a9b4f91f652a1851751050b8ad31af37e8130032
+    md5: 6d79026252a061217a922de1597806dc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/661/235/GCA_001661235.1_Picme2/GCA_001661235.1_Picme2_assembly_report.txt
+    md5: de10c00b158f390de0b5cc44f232999a
+    sha256: 824458e9fbb4022c10816cae11cd370861ebb99340ca6530f925c832d7595ec8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/pichia_membranifaciens_nrrl_y_2026_gca_001661235/pep/Pichia_membranifaciens_nrrl_y_2026_gca_001661235.Picme2.pep.all.fa.gz
+    sum: 29740 1763
+    sha256: 1a932f6dadbd5e660776657730efa12e08301eea51aa5e20c2ab2ce8859b3db4
+    md5: aac05b7c458992b5f3d1e0c6f64bda80
+    retrieved: "2026-12-06"

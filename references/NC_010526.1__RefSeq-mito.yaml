@@ -1,0 +1,21 @@
+organism: Tetranychus urticae
+taxid: 32264
+assembly:
+  accession: NC_010526.1
+  name: NC_010526.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010526.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tetranychus urticae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010526.1&rettype=gff3&retmode=text
+    file: NC_010526.1.gff3
+    sha256: d916232c23fea1d3e343def630ab684de0ed874c48f4825fc2d9095981237c72
+    md5: 5a9690f2363f4c9c52303720c5378da0
+    retrieved: "2026-12-06"

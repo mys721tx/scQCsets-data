@@ -1,0 +1,30 @@
+organism: Podarcis bocagei
+taxid: 90520
+assembly:
+  accession: GCF_964188305.1
+  name: rPodBoc1.hap1.1
+  aliases: [GCA_964188305.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NW_027670337.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964188305.1-RS_2025_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/188/305/GCF_964188305.1_rPodBoc1.hap1.1/GCF_964188305.1_rPodBoc1.hap1.1_genomic.gff.gz
+    md5: c3b5a82b2ad5209480568adc6cf902d8
+    sha256: 2285b2dea55ade8ab04b0a67391efb7033ee29566fdfeba591a4394bf518d5a2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/188/305/GCF_964188305.1_rPodBoc1.hap1.1/GCF_964188305.1_rPodBoc1.hap1.1_assembly_report.txt
+    md5: 4f9824f567e74d7f19147659a178889c
+    sha256: 9607a39e610278febde7f90a579e149f3582d67eeecef54be7a69008cabd8d0c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/188/305/GCF_964188305.1_rPodBoc1.hap1.1/GCF_964188305.1_rPodBoc1.hap1.1_protein.faa.gz
+    md5: 25880949f1674d23b8d029cb8078fb69
+    sha256: d7abf2e4580e4eee62a85db21d16bf21f6321af598f8f5445da5a8e0956b7972
+    retrieved: "2026-12-07"

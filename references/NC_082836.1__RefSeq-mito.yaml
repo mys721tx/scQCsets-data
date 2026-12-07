@@ -1,0 +1,21 @@
+organism: Ophidiomyces ophidiicola
+taxid: 1387563
+assembly:
+  accession: NC_082836.1
+  name: NC_082836.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_082836.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ophidiomyces ophidiicola culture CBS:122913 strain CBS 122913 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_082836.1&rettype=gff3&retmode=text
+    file: NC_082836.1.gff3
+    sha256: 3b167af3f5b7236fde114a608401bf8a24fdcbf7e67452203c4b0740afe2f528
+    md5: 65f355f2155d0d9e00e1487eb42aaabb
+    retrieved: "2026-12-07"

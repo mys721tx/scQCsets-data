@@ -1,0 +1,21 @@
+organism: Frankliniella occidentalis
+taxid: 133901
+assembly:
+  accession: NC_018370.1
+  name: NC_018370.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018370.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Frankliniella occidentalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018370.1&rettype=gff3&retmode=text
+    file: NC_018370.1.gff3
+    sha256: 05ddf29e1f427ffceedbc531629f4f7299bad2086d4ea36bb833fea66d8e8ebe
+    md5: 914c7fa78a58292199b85d8d8c8e8b81
+    retrieved: "2026-12-07"

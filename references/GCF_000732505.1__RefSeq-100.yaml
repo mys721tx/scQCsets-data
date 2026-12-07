@@ -1,0 +1,28 @@
+organism: Cyprinodon variegatus
+taxid: 28743
+assembly:
+  accession: GCF_000732505.1
+  name: C_variegatus-1.0
+  aliases: [GCA_000732505.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_028088.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28743/100/GCF_000732505.1_C_variegatus-1.0/GCF_000732505.1_C_variegatus-1.0_genomic.gff.gz
+    md5: 8242c97c1eff803903afc54c59cae1bd
+    sha256: c43cd438eaa2d0f057f108720b4460a54adf7d0f7ff252888e571215cadd1f18
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28743/100/GCF_000732505.1_C_variegatus-1.0/GCF_000732505.1_C_variegatus-1.0_assembly_report.txt
+    md5: 16e3caa4a8994f46b13b9d6a859cb547
+    sha256: 01bc00916c7d482d57ea5a3d7118dfde70a4ec5e2e704b3a18cc870647f9ea91
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28743/100/GCF_000732505.1_C_variegatus-1.0/GCF_000732505.1_C_variegatus-1.0_protein.faa.gz
+    md5: 9937638567e5e26bd259c2bdc503db75
+    sha256: 62795ba0bbea77d9286a39a44944baaa9fb2be64b63ced64c979d7c4ce40fdec
+    retrieved: "2026-12-06"

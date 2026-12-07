@@ -1,0 +1,30 @@
+organism: Ceratosolen solmsi marchali
+taxid: 326594
+assembly:
+  accession: GCF_000503995.2
+  name: CerSol_1.0
+  aliases: [GCA_000503995.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326594/GCF_000503995.2-RS_2026_04/GCF_000503995.2_CerSol_1.0_genomic.gff.gz
+    md5: 93536da5d303f0d7f57aaaf7d924533d
+    sha256: 3e5b381e0eeb4b55a42fd2664b0176a0d7e68cc533e6aa4d33585ff0d287e8c6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326594/GCF_000503995.2-RS_2026_04/GCF_000503995.2_CerSol_1.0_assembly_report.txt
+    md5: 33f202a79f82b8a665a5be1c96313777
+    sha256: 420410cb9c6dbbedd5751e44dda9a0182b89d054bf9a424647311df611eb2623
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326594/GCF_000503995.2-RS_2026_04/GCF_000503995.2_CerSol_1.0_protein.faa.gz
+    md5: a68d0395fc20bba2f45c7b0b16547564
+    sha256: cb5405f95280c31d8ff0295dba1d856ec3a075f34fcce139b1e7c1003d6ee143
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Lutra lutra
+taxid: 9657
+assembly:
+  accession: GCF_902655055.1
+  name: mLutLut1.2
+  aliases: [GCA_902655055.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_062277.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9657/GCF_902655055.1-RS_2023_03/GCF_902655055.1_mLutLut1.2_genomic.gff.gz
+    md5: 9c0753195b8fe288e6222ab2c0907295
+    sha256: 3017d46bf25824bdb70084ef80d499a6450088c0f5dc5c69923997f997f4cc6d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9657/GCF_902655055.1-RS_2023_03/GCF_902655055.1_mLutLut1.2_assembly_report.txt
+    md5: b57fcb05d29cd4fa956581292e0589e8
+    sha256: 13fb304e917f9614c88000ca6de23e4c51305324e94abf5c13a67442a808baaa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9657/GCF_902655055.1-RS_2023_03/GCF_902655055.1_mLutLut1.2_protein.faa.gz
+    md5: 7e39518d22bc6365f237339fd3f1ff09
+    sha256: 082934d3ea544669b81d56078f20fa5ae296b5868a73e3eba5b755e0bbe863e4
+    retrieved: "2026-12-06"

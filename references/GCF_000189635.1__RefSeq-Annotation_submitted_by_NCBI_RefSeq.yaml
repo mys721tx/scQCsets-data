@@ -1,0 +1,31 @@
+organism: Tetrahymena thermophila SB210
+taxid: 312017
+assembly:
+  accession: GCF_000189635.1
+  name: JCVI-TTA1-2.2
+  aliases: [GCA_000189635.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/GCF_000189635.1_JCVI-TTA1-2.2_genomic.gff.gz
+    md5: 88b79cc39f7da9cbce7b7741e3ee42b6
+    sha256: 95d89fb28d8e5f163d2160fef1f0bbe9935aed3f70da44b631bdca369d5adab4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/GCF_000189635.1_JCVI-TTA1-2.2_assembly_report.txt
+    md5: f296e35b5741bcc4fc7e96ea4cd9f407
+    sha256: cf8d7959bc3fd98485163e4b78c500b8db60b8e597e2f741dc9092f6c0e0817f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/189/635/GCF_000189635.1_JCVI-TTA1-2.2/GCF_000189635.1_JCVI-TTA1-2.2_protein.faa.gz
+    md5: 45a286a1cfaa950f093777ba612b0cfd
+    sha256: 9c6c51f432b5a8806dc034ec846213215514ab1a384edf9f298d6cf4a0af5bc5
+    retrieved: "2026-12-06"

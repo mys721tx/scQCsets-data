@@ -1,0 +1,21 @@
+organism: Triplophysa rosa
+taxid: 992332
+assembly:
+  accession: NC_019587.1
+  name: NC_019587.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_019587.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Triplophysa rosa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_019587.1&rettype=gff3&retmode=text
+    file: NC_019587.1.gff3
+    sha256: 19871106c99bdb18fe6ddd144e470ab216b8e36e624a5ce542e55751b1ff176e
+    md5: 6435f6d4028142cb2b1887d54dd46f30
+    retrieved: "2026-12-07"

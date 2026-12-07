@@ -1,0 +1,21 @@
+organism: Neogale vison
+taxid: 452646
+assembly:
+  accession: NC_020641.1
+  name: NC_020641.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020641.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Neovison vison voucher ROM102488 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020641.1&rettype=gff3&retmode=text
+    file: NC_020641.1.gff3
+    sha256: fbbb67f564bc64e4ebe9b71cb1409380c596725e834857ac43ba2ca0e42bc706
+    md5: 39d0262b2063e2da6e52a605f92d37d8
+    retrieved: "2026-12-07"

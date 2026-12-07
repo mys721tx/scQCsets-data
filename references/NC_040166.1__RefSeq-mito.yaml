@@ -1,0 +1,21 @@
+organism: Aspergillus luchuensis
+taxid: 1069201
+assembly:
+  accession: NC_040166.1
+  name: NC_040166.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_040166.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus luchuensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_040166.1&rettype=gff3&retmode=text
+    file: NC_040166.1.gff3
+    sha256: 37edfa5205229c921e7802725b19fc7ca51e8aa5dfa7d080f962249f8416aa5e
+    md5: fb903a407a1f7c00942a336d8fa7f0c6
+    retrieved: "2026-12-07"

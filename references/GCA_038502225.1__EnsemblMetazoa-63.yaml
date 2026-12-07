@@ -1,0 +1,32 @@
+organism: Cherax quadricarinatus
+taxid: 27406
+assembly:
+  accession: GCA_038502225.1
+  name: ASM3850222v1
+  aliases: [GCF_038502225.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/cherax_quadricarinatus_gca038502225v1rs/Cherax_quadricarinatus_gca038502225v1rs.ASM3850222v1.63.gff3.gz
+    sum: 38231 10360
+    sha256: e5ef4ef2429b8c72ee77d53ee3eafebf31b03a88c1b3705c7865f5896eb326f8
+    md5: 3f5b0e978960ba07326efef7377a40cd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/038/502/225/GCA_038502225.1_ASM3850222v1/GCA_038502225.1_ASM3850222v1_assembly_report.txt
+    md5: d0b4fb0d9ee8adff1a20e635fc214471
+    sha256: f9ff1c5e5d700c89016191d1845d62d90bb40c1b005b364895af6c58700d27bc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/cherax_quadricarinatus_gca038502225v1rs/pep/Cherax_quadricarinatus_gca038502225v1rs.ASM3850222v1.pep.all.fa.gz
+    sum: 13687 8658
+    sha256: 429163020e2d457ecea73733dea34d7f29302baa10c7528f2c99edd73600d077
+    md5: aaa656ff7e0daaf83822202721dd5000
+    retrieved: "2026-12-06"

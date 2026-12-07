@@ -1,0 +1,21 @@
+organism: Manis pentadactyla
+taxid: 143292
+assembly:
+  accession: NC_016008.1
+  name: NC_016008.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016008.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Manis pentadactyla mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016008.1&rettype=gff3&retmode=text
+    file: NC_016008.1.gff3
+    sha256: db9853f86f8dd51f0b946fa0be771a27a8345071a2818bc549a57db82f9cbb51
+    md5: 55ed2885841a7d6a6cbc72d435411eeb
+    retrieved: "2026-12-07"

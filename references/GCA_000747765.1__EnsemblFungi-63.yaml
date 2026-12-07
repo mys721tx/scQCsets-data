@@ -1,0 +1,30 @@
+organism: Moesziomyces antarcticus
+taxid: 84753
+assembly:
+  accession: GCA_000747765.1
+  name: ASM74776v1
+  aliases: [GCF_000747765.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/moesziomyces_antarcticus_gca_000747765/Moesziomyces_antarcticus_gca_000747765.ASM74776v1.63.gff3.gz
+    sum: 58777 437
+    sha256: c9e90c1544941fcc43a6d23d45a62311e770b5b19fc1b3aedfac4db0dae03036
+    md5: 51cbaba6fbaa073eb41f518aad44eb46
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/747/765/GCA_000747765.1_ASM74776v1/GCA_000747765.1_ASM74776v1_assembly_report.txt
+    md5: 39fff57a609197d161e76431f0cebfac
+    sha256: a17e59e1b3393c45733b2ec3bc5c65a17cbf5eef7fe625d11e17171c8f733f83
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/moesziomyces_antarcticus_gca_000747765/pep/Moesziomyces_antarcticus_gca_000747765.ASM74776v1.pep.all.fa.gz
+    sum: 8869 1881
+    sha256: 93936186482908ba55a9f4a6066558a3ccfab73d4f6aa6ce65086d49d552d148
+    md5: 306f50eb7b1ec7df73b758b16c6cfc4f
+    retrieved: "2026-12-07"

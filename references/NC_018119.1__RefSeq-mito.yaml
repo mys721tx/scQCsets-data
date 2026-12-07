@@ -1,0 +1,21 @@
+organism: Anoplopoma fimbria
+taxid: 229290
+assembly:
+  accession: NC_018119.1
+  name: NC_018119.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018119.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anoplopoma fimbria mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018119.1&rettype=gff3&retmode=text
+    file: NC_018119.1.gff3
+    sha256: 9461719947f54bab8dd8b355c7462fcdeb0da4397ecfad6e4a57e544ac8b8d3d
+    md5: 89045dda783a4c69c521b290bee42851
+    retrieved: "2026-12-07"

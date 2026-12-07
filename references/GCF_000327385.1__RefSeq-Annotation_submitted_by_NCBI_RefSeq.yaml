@@ -1,0 +1,31 @@
+organism: Lottia gigantea
+taxid: 225164
+assembly:
+  accession: GCF_000327385.1
+  name: Helro1
+  aliases: [GCA_000327385.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/327/385/GCF_000327385.1_Helro1/GCF_000327385.1_Helro1_genomic.gff.gz
+    md5: e7f5b81b43bc334ffa9d95041dc22fa0
+    sha256: 21f8587e7ce52183eed4f714adb5453229d7e4543181c129be4c81ba82a3003f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/327/385/GCF_000327385.1_Helro1/GCF_000327385.1_Helro1_assembly_report.txt
+    md5: c90c8fc404896edca6a394eb02fa8dde
+    sha256: b0a5af949f9852fdb1cedf417870781ea2aa0ffe6d3c14f0505e8989177b5b99
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/327/385/GCF_000327385.1_Helro1/GCF_000327385.1_Helro1_protein.faa.gz
+    md5: d29a76a1b9528c67b88885f326e0ba65
+    sha256: bbc975828386cd2e76c89729108c1d113a2cebf6f317c16709b97c8b228d4817
+    retrieved: "2026-12-07"

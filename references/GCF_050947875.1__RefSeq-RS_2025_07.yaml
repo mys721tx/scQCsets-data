@@ -1,0 +1,28 @@
+organism: Dermacentor variabilis
+taxid: 34621
+assembly:
+  accession: GCF_050947875.1
+  name: ASM5094787v1
+  aliases: [GCA_050947875.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_061217.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34621/GCF_050947875.1-RS_2025_07/GCF_050947875.1_ASM5094787v1_genomic.gff.gz
+    md5: 39658c7980edd222c2fad953eaf302d6
+    sha256: c95f047ac6791044a596cb67c7f1100477a69f53feaec98f60327edd6e06ee54
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34621/GCF_050947875.1-RS_2025_07/GCF_050947875.1_ASM5094787v1_assembly_report.txt
+    md5: d0a157896da5ba98de26c9b09bb55ba7
+    sha256: ae645d48efc3f5895dc7cc6f9b1785ac5dab91e9aa8413e4ff1195e4c67bd453
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34621/GCF_050947875.1-RS_2025_07/GCF_050947875.1_ASM5094787v1_protein.faa.gz
+    md5: 8bc4e9b7b1b36fd075076d0d18d29db7
+    sha256: 48e5cdff838f072a8d3c1637610fa7e5a8864f73e05d613fd568e2c2d0594c31
+    retrieved: "2026-12-06"

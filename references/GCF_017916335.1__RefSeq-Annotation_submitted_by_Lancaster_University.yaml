@@ -1,0 +1,31 @@
+organism: Leishmania orientalis
+taxid: 2249476
+assembly:
+  accession: GCF_017916335.1
+  name: LU_Lori_1.0
+  aliases: [GCA_017916335.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Lancaster_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Lancaster University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/916/335/GCF_017916335.1_LU_Lori_1.0/GCF_017916335.1_LU_Lori_1.0_genomic.gff.gz
+    md5: 12f0d7427045f9a89c67d0c8ac45fe55
+    sha256: f6ff8e9c229db25f53b29be6b896f563c3cf59b3fe336331bdf640b4379019de
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/916/335/GCF_017916335.1_LU_Lori_1.0/GCF_017916335.1_LU_Lori_1.0_assembly_report.txt
+    md5: 40a7391e8d3fe3f3efde854bd4afee29
+    sha256: bfd9443012445d5c1b344ec7701cca88d1f14ffdbe6c97cde1f6cadba995229e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/017/916/335/GCF_017916335.1_LU_Lori_1.0/GCF_017916335.1_LU_Lori_1.0_protein.faa.gz
+    md5: 8ed5fbeab524362f416190138d602a51
+    sha256: 713c7e7a7bd7bdd95bcf9c4f713889ae2105d1b4b8a19624759cc457c5a2e809
+    retrieved: "2026-12-07"

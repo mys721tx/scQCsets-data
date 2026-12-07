@@ -1,0 +1,21 @@
+organism: Verticillium nonalfalfae
+taxid: 1051616
+assembly:
+  accession: NC_029238.1
+  name: NC_029238.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029238.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Verticillium nonalfalfae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029238.1&rettype=gff3&retmode=text
+    file: NC_029238.1.gff3
+    sha256: ca8383bf39d6ae70974542ef1b2acf2b447ff0e5ed2e0e79951b2de44cd00bf2
+    md5: effe87175bf52e91353964ffd93cb0d1
+    retrieved: "2026-12-07"

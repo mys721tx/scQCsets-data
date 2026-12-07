@@ -1,0 +1,28 @@
+organism: Mizuhopecten yessoensis
+taxid: 6573
+assembly:
+  accession: GCF_002113885.1
+  name: ASM211388v2
+  aliases: [GCA_002113885.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_009081.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6573/100/GCF_002113885.1_ASM211388v2/GCF_002113885.1_ASM211388v2_genomic.gff.gz
+    md5: 6505cce4a051d4ea32b22ae4f683e9e4
+    sha256: 8487b75e86804346cb659183d0d975b274280d49d30210a47e79800dbe607d12
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6573/100/GCF_002113885.1_ASM211388v2/GCF_002113885.1_ASM211388v2_assembly_report.txt
+    md5: ee3a3edc1c6532abe1e7da7467f63204
+    sha256: 18ee7ca2080ec25e6b5ca9bea746c98542259872f1304ff86d460dbb900802e5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6573/100/GCF_002113885.1_ASM211388v2/GCF_002113885.1_ASM211388v2_protein.faa.gz
+    md5: b0d5b59bb9bad93f240f769cac77e859
+    sha256: 806a61b61bb6d309704b22723b17da103801d62d936a5f499993f9222a7e5f7a
+    retrieved: "2026-12-06"

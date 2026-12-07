@@ -1,0 +1,31 @@
+organism: Penicillium griseofulvum
+taxid: 5078
+assembly:
+  accession: GCF_001561935.1
+  name: ASM156193v1
+  aliases: [GCA_001561935.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_001561935.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/561/935/GCF_001561935.1_ASM156193v1/GCF_001561935.1_ASM156193v1_genomic.gff.gz
+    md5: c78b43b785d30862a54fa5e3d5882e9f
+    sha256: 5309d78d14af3ffe2fb4741dbf7b010f6a1fa08684da2f16f114544571f779d8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/561/935/GCF_001561935.1_ASM156193v1/GCF_001561935.1_ASM156193v1_assembly_report.txt
+    md5: 78e0417f9ab872652639e42ccd1d9ad2
+    sha256: b59100a9bf7d01af558e5602171780f937b86f04a56820a7d775f71ff77aaa19
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/561/935/GCF_001561935.1_ASM156193v1/GCF_001561935.1_ASM156193v1_protein.faa.gz
+    md5: 88aeb66d556d789a75b74f74ec6d8cb1
+    sha256: 5ef3a65258acb9243715633f77122bff096d9996555ea271c603b8e0ab9bfe71
+    retrieved: "2026-12-06"

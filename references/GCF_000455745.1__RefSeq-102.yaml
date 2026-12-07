@@ -1,0 +1,28 @@
+organism: Alligator sinensis
+taxid: 38654
+assembly:
+  accession: GCF_000455745.1
+  name: ASM45574v1
+  aliases: [GCA_000455745.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_004448.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38654/102/GCF_000455745.1_ASM45574v1/GCF_000455745.1_ASM45574v1_genomic.gff.gz
+    md5: 214edd2c43a1b369977b34d30cd7efef
+    sha256: d3161966ae9379a5a30f872e5baf071635b1dab0779ff90eca296c3cf3cb3795
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38654/102/GCF_000455745.1_ASM45574v1/GCF_000455745.1_ASM45574v1_assembly_report.txt
+    md5: a25cf8a23cff536ac712dd29e5bf834b
+    sha256: 926df768dbdfcdd62c9d0ee8dbea0d36d4b23858e52a95461b8ee04ae8daea6f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38654/102/GCF_000455745.1_ASM45574v1/GCF_000455745.1_ASM45574v1_protein.faa.gz
+    md5: ddcbba8c08185e45535ca4845b3fc5fc
+    sha256: 754e81ab85e0c61f532506b1cf998bef5ae8463c258ea0bb705eeefa193535f2
+    retrieved: "2026-12-06"

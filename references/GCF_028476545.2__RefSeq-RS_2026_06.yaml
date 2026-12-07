@@ -1,0 +1,28 @@
+organism: Physella acuta
+taxid: 109671
+assembly:
+  accession: GCF_028476545.2
+  name: ASM2847654v3
+  aliases: [GCA_028476545.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_023253.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109671/GCF_028476545.2-RS_2026_06/GCF_028476545.2_ASM2847654v3_genomic.gff.gz
+    md5: 4c2fc2cbec6ded72863e80528ace14c9
+    sha256: 5308fe00bd8ade80252b38e2e6bb0eb23132d4c70c9d28939ad567591a25181f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109671/GCF_028476545.2-RS_2026_06/GCF_028476545.2_ASM2847654v3_assembly_report.txt
+    md5: a616107003d5120630b76f0b8bdf1eea
+    sha256: e7c607a266f8e55d188f15b4a962b5258ce1c61a89bd377266b778ac1fd9cca6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109671/GCF_028476545.2-RS_2026_06/GCF_028476545.2_ASM2847654v3_protein.faa.gz
+    md5: 31d9b217aa68fbf7a7e6f3136df0a5ec
+    sha256: 26678c2524915b50808a9c92ae22d244c4d0dfcdf9df8950719cf46514068046
+    retrieved: "2026-12-07"

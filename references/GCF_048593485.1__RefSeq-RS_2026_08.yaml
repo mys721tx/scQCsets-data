@@ -1,0 +1,28 @@
+organism: Apis florea
+taxid: 7463
+assembly:
+  accession: GCF_048593485.1
+  name: ASM4859348v1
+  aliases: [GCA_048593485.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_021401.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7463/GCF_048593485.1-RS_2026_08/GCF_048593485.1_ASM4859348v1_genomic.gff.gz
+    md5: 422ce3dfe2c5e1310e26f35ec6795440
+    sha256: 80d4dae2f5bc9fb09d1b92050b63614d509c935dfa40f7058083e5fa394af0cf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7463/GCF_048593485.1-RS_2026_08/GCF_048593485.1_ASM4859348v1_assembly_report.txt
+    md5: 93478c49a563de7599a6ef50db13f6fc
+    sha256: 22a8b495b59b881762bf2cb9781ac7b98dc774aa4199f76d5ef107634b279072
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7463/GCF_048593485.1-RS_2026_08/GCF_048593485.1_ASM4859348v1_protein.faa.gz
+    md5: ba7edc36e35c8b0458eddb5778b7444e
+    sha256: 0c7b3e16df6ae1577468591135979cdfdb24bca917f5b718cf1db9967415b34a
+    retrieved: "2026-12-06"

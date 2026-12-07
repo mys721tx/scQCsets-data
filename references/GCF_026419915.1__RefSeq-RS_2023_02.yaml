@@ -1,0 +1,30 @@
+organism: Harpia harpyja
+taxid: 202280
+assembly:
+  accession: GCF_026419915.1
+  name: bHarHar1 primary haplotype
+  aliases: [GCA_026419915.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/202280/GCF_026419915.1-RS_2023_02/GCF_026419915.1_bHarHar1_primary_haplotype_genomic.gff.gz
+    md5: 3b221126f2b7bf2d26d23a60e7203b20
+    sha256: ee207feced236e7d1596e635347ec75eecf6ff36876fcb2ca97896e25c311d58
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/202280/GCF_026419915.1-RS_2023_02/GCF_026419915.1_bHarHar1_primary_haplotype_assembly_report.txt
+    md5: ddeae1fbe1f21d5607cf3d3f69da13be
+    sha256: f691c4784d654e96d034cfca1fef478729dc86c20e105d8e9829c7e024ba95c2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/202280/GCF_026419915.1-RS_2023_02/GCF_026419915.1_bHarHar1_primary_haplotype_protein.faa.gz
+    md5: 910bd9b89a7cc33c4822cb65e67859d8
+    sha256: 8d7f8d637a09fac3ac3df72c4a41e9cbadf5964fb02e3864de6bab1e113e3201
+    retrieved: "2026-12-07"

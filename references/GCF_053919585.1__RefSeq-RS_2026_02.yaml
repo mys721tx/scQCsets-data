@@ -1,0 +1,30 @@
+organism: Euprymna scolopes
+taxid: 6613
+assembly:
+  accession: GCF_053919585.1
+  name: ASM5391958v1
+  aliases: [GCA_053919585.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6613/GCF_053919585.1-RS_2026_02/GCF_053919585.1_ASM5391958v1_genomic.gff.gz
+    md5: ade87d3ee2896912f27eda850357bd71
+    sha256: 7d86f2ecb6e93bc0015dd6cec55f2fc048a7268bf076b9a40441fa53e57cbd4a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6613/GCF_053919585.1-RS_2026_02/GCF_053919585.1_ASM5391958v1_assembly_report.txt
+    md5: 53a6d7363856fdbe66b84f4eb0c567de
+    sha256: e9204e07d989643fe9670c3c6b4059e624cbec3e19e688ac62dd772f9ea07fe8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6613/GCF_053919585.1-RS_2026_02/GCF_053919585.1_ASM5391958v1_protein.faa.gz
+    md5: a01a85b1f92098a95a00142196f1c475
+    sha256: 4d1a242515a3d2240add78cd5fe7813beb4e15344a146c9217bf192e9e289caa
+    retrieved: "2026-12-06"

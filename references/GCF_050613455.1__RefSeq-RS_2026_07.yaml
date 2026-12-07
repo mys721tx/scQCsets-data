@@ -1,0 +1,28 @@
+organism: Vespa mandarinia
+taxid: 7446
+assembly:
+  accession: GCF_050613455.1
+  name: ASM5061345v1
+  aliases: [GCA_050613455.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_050197.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7446/GCF_050613455.1-RS_2026_07/GCF_050613455.1_ASM5061345v1_genomic.gff.gz
+    md5: c464b1004f05bade704857318806dfaa
+    sha256: a690961773241a77e1ce479cdb3f4d681ad67b7c97c3be39b008deab6da1d98d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7446/GCF_050613455.1-RS_2026_07/GCF_050613455.1_ASM5061345v1_assembly_report.txt
+    md5: f3895af669ea28818ce42cffcfe26411
+    sha256: b9ed642981a4ff1ed53d75588a5c13feaebb59419e3848d9656250faff36888e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7446/GCF_050613455.1-RS_2026_07/GCF_050613455.1_ASM5061345v1_protein.faa.gz
+    md5: 780b70e74ddf9f4e83b4cf0be6cd07ee
+    sha256: 0aa71f842118c6ac38980b3334b26339f38fff5c32d86e7f0a27cfb015114cc0
+    retrieved: "2026-12-06"

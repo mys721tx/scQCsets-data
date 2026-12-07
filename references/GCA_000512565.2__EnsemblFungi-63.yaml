@@ -1,0 +1,32 @@
+organism: Kwoniella dejecticola CBS 10117
+taxid: 1296121
+assembly:
+  accession: GCA_000512565.2
+  name: Cryp_deje_CBS10117_V1
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_000512565.2. The RefSeq assembly pairs with GCA_000512565.3. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/kwoniella_dejecticola_cbs_10117_gca_000512565/Kwoniella_dejecticola_cbs_10117_gca_000512565.Cryp_deje_CBS10117_V1.63.gff3.gz
+    sum: 40529 1534
+    sha256: 9572c2ac6deef9ee93863109e53167d527afd040b58136b0b021f1af10f70c7f
+    md5: d4759a52ec5c484d6e8bfe2050c8a864
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/512/565/GCA_000512565.2_Cryp_deje_CBS10117_V1/GCA_000512565.2_Cryp_deje_CBS10117_V1_assembly_report.txt
+    md5: 84fe43093a1feb3bc6deb8bc4a1b46e4
+    sha256: 5eece1a61926a3933e4a6c48acab2db1cfa0e11d2bd336ba14d454f011d6dd2f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/kwoniella_dejecticola_cbs_10117_gca_000512565/pep/Kwoniella_dejecticola_cbs_10117_gca_000512565.Cryp_deje_CBS10117_V1.pep.all.fa.gz
+    sum: 42166 2948
+    sha256: c68807bf3f02e39e04a8386271d3179944f8adcacd1a63a0082ce9b69925c421
+    md5: 88aed620675b4aea1423003b010c2681
+    retrieved: "2026-12-07"

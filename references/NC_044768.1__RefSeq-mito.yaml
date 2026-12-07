@@ -1,0 +1,21 @@
+organism: Prunus avium
+taxid: 42229
+assembly:
+  accession: NC_044768.1
+  name: NC_044768.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044768.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Prunus avium cultivar summit mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044768.1&rettype=gff3&retmode=text
+    file: NC_044768.1.gff3
+    sha256: 743774873535bfefc3de8b815a04ef330ff7bbc7e4012d0875963577989cb956
+    md5: c5bf8ab4cb4562fcb4b19c86ca19e848
+    retrieved: "2026-12-06"

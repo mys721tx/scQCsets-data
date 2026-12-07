@@ -1,0 +1,21 @@
+organism: Episyrphus balteatus
+taxid: 286459
+assembly:
+  accession: NC_036481.1
+  name: NC_036481.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036481.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Episyrphus balteatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036481.1&rettype=gff3&retmode=text
+    file: NC_036481.1.gff3
+    sha256: 76edd5eff2d0a56c33763a79373a80c21ccb5895f69c35c80a9b70126e1b3c2e
+    md5: 074d13bf02698d86c558ca6bdca69eb6
+    retrieved: "2026-12-07"
