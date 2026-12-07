@@ -1,0 +1,32 @@
+organism: Anopheles coluzzii
+taxid: 1518534
+assembly:
+  accession: GCA_943734685.1
+  name: AcolN3
+  aliases: [GCF_943734685.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/anopheles_coluzzii_gca943734685v1rs/Anopheles_coluzzii_gca943734685v1rs.AcolN3.63.gff3.gz
+    sum: 34652 4702
+    sha256: ab694d5d16dc20d0ad7aff10acbdb90d43501985da816f866375c7f70c944a0f
+    md5: 0589f97ffa42639f4cd778c5378bdac9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/943/734/685/GCA_943734685.1_AcolN3/GCA_943734685.1_AcolN3_assembly_report.txt
+    md5: adb91907d3ee6f927edc703cf1ff90bb
+    sha256: 402bceaf1aee82de0043bd90db2998cd493e2564e56c6596da08da9e1249fabb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/anopheles_coluzzii_gca943734685v1rs/pep/Anopheles_coluzzii_gca943734685v1rs.AcolN3.pep.all.fa.gz
+    sum: 16809 5932
+    sha256: 48bbd74cdb98e85fe26804d70194e0d6f2c1e41981a8668a71e3700e199e8bdf
+    md5: 0e88b8388fe00cf6bda6112d29093669
+    retrieved: "2026-12-07"

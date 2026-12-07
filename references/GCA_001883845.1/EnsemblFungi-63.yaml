@@ -1,0 +1,30 @@
+organism: Diplodia corticola
+taxid: 236234
+assembly:
+  accession: GCA_001883845.1
+  name: ASM188384v1
+  aliases: [GCF_001883845.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/diplodia_corticola_gca_001883845/Diplodia_corticola_gca_001883845.ASM188384v1.63.gff3.gz
+    sum: 53474 1307
+    sha256: afc9a6eb2eb4cb6f330964b7141f36aa344538700f5b92e1203c911b49824785
+    md5: 9af3e1707ce42be5c8d8c1c2a35244ea
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/883/845/GCA_001883845.1_ASM188384v1/GCA_001883845.1_ASM188384v1_assembly_report.txt
+    md5: 36c11e759a9246c495dec38a17b77eb7
+    sha256: 393dcd27529bad0c1596d86ddbb062080801a961d9707aa0da9605894454d535
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/diplodia_corticola_gca_001883845/pep/Diplodia_corticola_gca_001883845.ASM188384v1.pep.all.fa.gz
+    sum: 30820 3883
+    sha256: ab8ecd2f0389f482ec15973183ea59661d78c789dc8fdd0893ae0e975acca2e7
+    md5: 533e7ef6ef714dd741c8d211de44680a
+    retrieved: "2026-12-07"

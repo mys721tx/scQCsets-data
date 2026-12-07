@@ -1,0 +1,31 @@
+organism: Kwoniella mangroviensis CBS 8507
+taxid: 1296122
+assembly:
+  accession: GCF_000507465.2
+  name: ASM50746v4
+  aliases: [GCA_000507465.4]
+annotation:
+  source: RefSeq
+  release: "2024-05-28"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/507/465/GCF_000507465.2_ASM50746v4/GCF_000507465.2_ASM50746v4_genomic.gff.gz
+    md5: 76eb07c4f57133671b92a9bd6fc859ce
+    sha256: 50ff88d331e9c6b0a068dc81a238472ec90fdcff814a4698466c4a52032d95c9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/507/465/GCF_000507465.2_ASM50746v4/GCF_000507465.2_ASM50746v4_assembly_report.txt
+    md5: e26527df7a628fd7aa76f9893e652484
+    sha256: b06dbee0903955100f248bdeea29e33e5938fb2ba84db638b8846cbdf6069738
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/507/465/GCF_000507465.2_ASM50746v4/GCF_000507465.2_ASM50746v4_protein.faa.gz
+    md5: dc472de883f6711cf8f85fd7636f054e
+    sha256: b7c02a356f05504e405e9660f13c441839e2b5c779de31987e1ad2d450b77380
+    retrieved: "2026-12-07"

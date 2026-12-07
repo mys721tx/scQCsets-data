@@ -1,0 +1,28 @@
+organism: Thrips palmi
+taxid: 161013
+assembly:
+  accession: GCF_012932325.1
+  name: TpBJ-2018v1
+  aliases: [GCA_012932325.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_039437.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161013/100/GCF_012932325.1_TpBJ-2018v1/GCF_012932325.1_TpBJ-2018v1_genomic.gff.gz
+    md5: a3d8e34cbae457894282e42985f61de2
+    sha256: 2261c031c027c93d1f9e4f94fd26b0d8e94b4d438de003081084509957fe8df9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161013/100/GCF_012932325.1_TpBJ-2018v1/GCF_012932325.1_TpBJ-2018v1_assembly_report.txt
+    md5: 1f11d1cb5efa28600ebb022771ba1049
+    sha256: 0456c485eb153ce6acd3205974769fd5fae6f03e23aa916be30ede5938cdaedc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161013/100/GCF_012932325.1_TpBJ-2018v1/GCF_012932325.1_TpBJ-2018v1_protein.faa.gz
+    md5: 00bdca52da1af0f32c102d2c7f8ac748
+    sha256: b800fd4170682f69148f25d330ac125080e0f1afbd2bc258c5a17026f1d69dba
+    retrieved: "2026-12-07"

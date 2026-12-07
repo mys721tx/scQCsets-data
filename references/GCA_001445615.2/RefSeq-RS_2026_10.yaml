@@ -1,0 +1,31 @@
+organism: Aspergillus lentulus
+taxid: 293939
+assembly:
+  accession: GCF_001445615.1
+  name: Alt_assembly01
+  aliases: [GCA_001445615.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_001445615.1-RS_2026_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/445/615/GCF_001445615.1_Alt_assembly01/GCF_001445615.1_Alt_assembly01_genomic.gff.gz
+    md5: e99ed9e380d505c12704285462c95320
+    sha256: c44c02e3acc9440370b70328c136f29deca55403df6e11283708c7763db0393c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/445/615/GCF_001445615.1_Alt_assembly01/GCF_001445615.1_Alt_assembly01_assembly_report.txt
+    md5: 11d7d28234244864a0baf71e9e4f8625
+    sha256: 04be3d59756fa3ff39c4439ce36465158aa72d7724038256e8dd31ee9132dde2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/445/615/GCF_001445615.1_Alt_assembly01/GCF_001445615.1_Alt_assembly01_protein.faa.gz
+    md5: ddd211f1b07770262d0bfe038bda505c
+    sha256: 5c09f27c626bc0540b0d3291c8a8cd0830799e5b7856b1b62d7c98ba79318c93
+    retrieved: "2026-12-07"
