@@ -83,7 +83,7 @@ class FakeAligner:
     def database(self, name, proteins):
         return name
 
-    def search(self, query, database):
+    def search(self, query, database, targets="50", dbsize=None):
         return [hit.split() for hit in self.hits.get((query, database), [])]
 
 
@@ -102,9 +102,9 @@ def test_run(root, monkeypatch):
         "resources": {},
         "references": {"B": {"categories": ["ribosomal", "hemoglobin"]}},
     }
-    loaded = {"human": {}, "B": {}}
+    loaded = {"human": {}, "B": ({}, {"T1": "G1", "T2": "G2"})}
     results = list(aligners.run("blast", manifest, ["B"], root, loaded))
     assert [(bundle, category, kept) for bundle, category, _, kept in results] == [
         ("", "shared databases", set()),
-        ("B", "ribosomal", {"T1"}),
+        ("B", "ribosomal", {"G1"}),
     ]

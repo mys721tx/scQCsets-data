@@ -29,12 +29,13 @@ sources:
          reads the human lists in bundles/. Build those first.
 
 The blast search runs blastp twice with an e-value of at most 1e-5. The
-human members are searched against the bundle's proteins. Each protein
-they hit is searched against all human proteins. A gene is kept when its
-best human hit is a member. It is also kept when its best member hit M
-and its best hit T are in-paralogs. That holds when M scores higher
-against T than the gene does. M and T then duplicated after human and
-the other species split. The gene is co-orthologous to both.
+human members are searched against every distinct protein of the
+bundle. Each protein they hit is searched against all human proteins.
+A protein passes when its best human hit is a member. It also passes
+when its best member hit M and its best hit T are in-paralogs. That
+holds when M scores higher against T than the protein does. A gene is
+kept when one of its proteins passes. The first search sizes its
+e-values by the longest protein of each gene.
 
 A bundle with a plastid sequence drops plastid proteins. A gene on the
 plastid sequence is dropped. A gene on the mito sequence is kept. A
@@ -94,6 +95,9 @@ PROTEIN_ID = re.compile(r"protein_id=[^;]+")
 # Gene IDs such as SPAC212.11 of PomBase keep their dot.
 STABLE_VERSION = re.compile(r"^([A-Za-z][A-Za-z_]*[0-9]{6,})\.[0-9]+$")
 EVALUE = "1e-5"
+# A member can hit every protein of a gene. The forward search keeps more.
+FORWARD_TARGETS = "250"
+REVERSE_TARGETS = "50"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
 
 
@@ -159,13 +163,14 @@ def alliance_members(
     return column, sorted(rows, key=lambda row: "\t".join(row))
 
 
-def proteome(ref: dict) -> dict[str, str]:
-    """Return the longest protein of each gene of a reference.
+def proteins(ref: dict) -> list[tuple[str, str, str]]:
+    """Return the gene, protein ID, and sequence of each protein of a reference.
 
-    The gene IDs match those of build.py. RefSeq links a protein to its
-    GeneID on the CDS lines of the GFF3. RefSeq readthrough genes are left
-    out. Each fuses two genes and would outscore both of them. Ensembl
-    names the gene in each header. GHOST names a transcript. Its gene is
+    A sequence that repeats within one gene is kept once. The gene IDs
+    match those of build.py. RefSeq links a protein to its GeneID on the
+    CDS lines of the GFF3. RefSeq readthrough genes are left out. Each
+    fuses two genes and would outscore both of them. Ensembl names the
+    gene in each header. GHOST names a transcript. Its gene is
     the part before ".v". Stop codons are removed. Most sources mark them
     with "*". GHOST KH marks them with "+".
     """
@@ -196,11 +201,40 @@ def proteome(ref: dict) -> dict[str, str]:
             return STABLE_VERSION.sub(r"\1", match.group()[5:]) if match else ""
         return re.sub(r"\.v[0-9].*$", "", first, count=1)
 
-    best: dict[str, str] = {}
+    seen = set()
+    found = []
     for header, sequence in SimpleFastaParser(read_lines(ref["files"]["proteins"])):
         gene = gene_name(header)
         sequence = re.sub(r"[*+]", "", sequence)
-        if gene and len(sequence) > len(best.get(gene, "")):
+        if gene and sequence and (gene, sequence) not in seen:
+            seen.add((gene, sequence))
+            found.append((gene, header.split()[0], sequence))
+    return found
+
+
+def keyed(ref: dict) -> tuple[dict[str, str], dict[str, str], dict[str, str]]:
+    """Return the proteins of a reference by key, and the gene and ID of each key."""
+    target, gene_of, protein_of = {}, {}, {}
+    for number, (gene, protein, sequence) in enumerate(proteins(ref)):
+        key = f"p{number}"
+        target[key], gene_of[key], protein_of[key] = sequence, gene, protein
+    return target, gene_of, protein_of
+
+
+def gene_residues(target: dict[str, str], gene_of: dict[str, str]) -> int:
+    """Return the summed residues of the longest protein of each gene."""
+    longest: dict[str, int] = {}
+    for key, sequence in target.items():
+        gene = gene_of[key]
+        longest[gene] = max(longest.get(gene, 0), len(sequence))
+    return sum(longest.values())
+
+
+def proteome(ref: dict) -> dict[str, str]:
+    """Return the longest protein of each gene of a reference."""
+    best: dict[str, str] = {}
+    for gene, _, sequence in proteins(ref):
+        if len(sequence) > len(best.get(gene, "")):
             best[gene] = sequence
     return best
 
@@ -239,10 +273,17 @@ class Blast:
         )
         return path
 
-    def search(self, query: Path, database: Path) -> Iterator[list[str]]:
+    def search(
+        self,
+        query: Path,
+        database: Path,
+        targets: str = REVERSE_TARGETS,
+        dbsize: int | None = None,
+    ) -> Iterator[list[str]]:
         result = subprocess.run(
             [self.program("blastp"), "-query", query, "-db", database]
-            + ["-evalue", EVALUE, "-max_target_seqs", "50"]
+            + ["-evalue", EVALUE, "-max_target_seqs", targets]
+            + (["-dbsize", str(dbsize)] if dbsize else [])
             + ["-num_threads", self.threads, "-outfmt", BLAST_FIELDS],
             check=True,
             capture_output=True,
@@ -265,10 +306,17 @@ def reciprocal(
     human_db: Path,
     target: dict[str, str],
     target_db: Path,
+    gene_of: dict[str, str] | None = None,
+    dbsize: int | None = None,
 ) -> list[tuple]:
-    """Return the target genes whose best human hits include a member."""
+    """Return the target genes with a protein whose best human hit is a member.
+
+    gene_of gives the gene of each target key. Without it each key is a
+    gene. dbsize sizes the database of the first search.
+    """
     query = blast.fasta("members", human, members)
-    candidates = {hit[1] for hit in blast.search(query, target_db)}
+    found = blast.search(query, target_db, FORWARD_TARGETS, dbsize)
+    candidates = {hit[1] for hit in found}
     query = blast.fasta("candidates", target, candidates)
     reverse = sorted(
         blast.search(query, human_db),
@@ -292,23 +340,33 @@ def reciprocal(
             pair = (hit[0], hit[1])
             paralogs[pair] = max(paralogs.get(pair, float("-inf")), float(hit[5]))
 
-    rows = []
-    for gene, member, pident, length, evalue, bits, top_gene, top_bits in best:
+    kept: dict[str, tuple] = {}
+    for key, member, pident, length, evalue, bits, top_gene, top_bits in best:
         paralog = ""
         if member != top_gene:
             pair_score = paralogs.get((member, top_gene))
             if pair_score is None or pair_score <= float(top_bits):
                 continue
             paralog = score(pair_score)
-        rows.append(
-            (gene, member, members[member], pident, length, evalue, bits)
-            + (top_gene, top_bits, paralog)
-        )
-    return rows
+        gene = gene_of[key] if gene_of else key
+        if gene in kept and float(kept[gene][7]) >= float(bits):
+            continue
+        kept[gene] = (
+            gene,
+            key,
+            member,
+            members[member],
+            pident,
+            length,
+            evalue,
+            bits,
+        ) + (top_gene, top_bits, paralog)
+    return [kept[gene] for gene in sorted(kept)]
 
 
 BLAST_HEADER = (
     "gene_id",
+    "protein_id",
     "human_gene_id",
     "human_Name",
     "pident",
@@ -358,13 +416,13 @@ def drop_plastid(
 ) -> list[tuple]:
     """Drop plastid genes by location, or by their best outgroup hit."""
     located = organelle_genes(ref)
-    query = blast.fasta("kept", target, {row[0] for row in rows})
+    query = blast.fasta("kept", target, {row[1] for row in rows})
     cyano, alpha = (best_scores(blast, query, db) for db in outgroups)
     kept = []
     for row in rows:
-        gene, human_bits = row[0], float(row[8])
-        cyano_bits = cyano.get(gene, float("-inf"))
-        alpha_bits = alpha.get(gene, float("-inf"))
+        gene, key, human_bits = row[0], row[1], float(row[9])
+        cyano_bits = cyano.get(key, float("-inf"))
+        alpha_bits = alpha.get(key, float("-inf"))
         seqid = located.get(gene)
         if seqid == ref["plastid"]:
             continue
@@ -396,22 +454,32 @@ def refresh_blast(
             ref = references[bundle]
             if ref["members"] != "blast":
                 continue
-            target = proteome(ref)
+            target, gene_of, protein_of = keyed(ref)
             target_db = blast.database("target", target)
             if ref.get("plastid") and not outgroups:
                 for name in ("cyanobacterium", "alphaproteobacterium"):
-                    proteins = fasta(resources[manifest["blast"][name]])
-                    outgroups.append(blast.database(name, proteins))
+                    outgroup = fasta(resources[manifest["blast"][name]])
+                    outgroups.append(blast.database(name, outgroup))
             for category in ref["categories"]:
                 if category not in categories:
                     continue
                 path = ROOT / "bundles" / human_bundle / f"{category}.tsv"
                 members = {row[0]: row[1] for row in read_tsv(path)}
-                rows = reciprocal(blast, members, human, human_db, target, target_db)
+                rows = reciprocal(
+                    blast,
+                    members,
+                    human,
+                    human_db,
+                    target,
+                    target_db,
+                    gene_of,
+                    gene_residues(target, gene_of),
+                )
                 header = BLAST_HEADER
                 if ref.get("plastid"):
                     rows = drop_plastid(blast, rows, ref, target, outgroups)
                     header += OUTGROUP_HEADER
+                rows = [(row[0], protein_of[row[1]], *row[2:]) for row in rows]
                 out = ROOT / "blast" / bundle / f"{category}.tsv"
                 write_tsv(out, header, rows)
                 print(out)
