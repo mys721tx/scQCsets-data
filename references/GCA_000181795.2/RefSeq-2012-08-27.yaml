@@ -1,0 +1,31 @@
+organism: Trichinella spiralis
+taxid: 6334
+assembly:
+  accession: GCF_000181795.1
+  name: Trichinella spiralis-3.7.1
+  aliases: [GCA_000181795.2]
+annotation:
+  source: RefSeq
+  release: "2012-08-27"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/181/795/GCF_000181795.1_Trichinella_spiralis-3.7.1/GCF_000181795.1_Trichinella_spiralis-3.7.1_genomic.gff.gz
+    md5: 55cafaeaba5db697ab7e52626bca0462
+    sha256: da0f3bf2e8f17bf495e832c92a9654b99bba043a2c589beadf2597ce7d5e106f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/181/795/GCF_000181795.1_Trichinella_spiralis-3.7.1/GCF_000181795.1_Trichinella_spiralis-3.7.1_assembly_report.txt
+    md5: fa47103f87ffaa0dc90f9685bf7b4b82
+    sha256: b93032cc732a50c01eecbfe758972af296cd8c4f9e5171753c4ccff3b3c10829
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/181/795/GCF_000181795.1_Trichinella_spiralis-3.7.1/GCF_000181795.1_Trichinella_spiralis-3.7.1_protein.faa.gz
+    md5: d5607e6a1e1dbbc3fb6ed8abc2bcbe5c
+    sha256: b062ba2498f4d07dfe0e17a4b55aeaf45b2ec7fd6c829dcdbb7f39189d967681
+    retrieved: "2026-12-06"

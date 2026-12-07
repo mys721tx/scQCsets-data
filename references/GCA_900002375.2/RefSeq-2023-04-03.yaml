@@ -1,0 +1,31 @@
+organism: Plasmodium berghei ANKA
+taxid: 5823
+assembly:
+  accession: GCF_900002375.2
+  name: GCA_900002375
+  aliases: [GCA_900002375.2]
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: NC_015303.1
+plastid: NC_030892.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WTSI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/002/375/GCF_900002375.2_GCA_900002375/GCF_900002375.2_GCA_900002375_genomic.gff.gz
+    md5: fcc55d4b58b0d8c6a19dc85c86e35735
+    sha256: 4112c37516ead64aa4b0baf093f9a5c4e68a9d26e7f7c9301c2ca733f97197aa
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/002/375/GCF_900002375.2_GCA_900002375/GCF_900002375.2_GCA_900002375_assembly_report.txt
+    md5: dced7e3fb65fb327263b6989fece7259
+    sha256: 2c702d6c488a6dc9d7fdbe63e40db8d0f1fd1316147789e480763b0db759c118
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/002/375/GCF_900002375.2_GCA_900002375/GCF_900002375.2_GCA_900002375_protein.faa.gz
+    md5: 2a835ca29c6d94fef8c0bc3f87ab961f
+    sha256: 64921e7d7fc3dd61f0faa274848a1f6854a16c872a4b8b5daeeceab748629e25
+    retrieved: "2026-12-06"

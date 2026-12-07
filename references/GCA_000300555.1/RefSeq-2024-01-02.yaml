@@ -1,0 +1,31 @@
+organism: Agaricus bisporus var. burnettii JB137-S8
+taxid: 597362
+assembly:
+  accession: GCF_000300555.1
+  name: Agabi_varbur_1
+  aliases: [GCA_000300555.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-02"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JGI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/300/555/GCF_000300555.1_Agabi_varbur_1/GCF_000300555.1_Agabi_varbur_1_genomic.gff.gz
+    md5: bf7a7be442bc95eb1aaa1fd2c66b84ee
+    sha256: 002b5bf183df39a0964ad2ad85abaf3d0845ee0768eee75f3ce213daf2e54dac
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/300/555/GCF_000300555.1_Agabi_varbur_1/GCF_000300555.1_Agabi_varbur_1_assembly_report.txt
+    md5: b821b6e5b3f766a301f643f0cd5c60fd
+    sha256: 869a947386b392a99c8b5d70204d8c1f4821a048b8538ffbb10e3929d5df0864
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/300/555/GCF_000300555.1_Agabi_varbur_1/GCF_000300555.1_Agabi_varbur_1_protein.faa.gz
+    md5: 5184fcef91c8c3deb4334b916344d1d4
+    sha256: 2c0395291029b5dfbf6647852e89370ca9542ddd8221361a63b49cb260829cd7
+    retrieved: "2026-12-06"

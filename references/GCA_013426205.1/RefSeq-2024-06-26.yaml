@@ -1,0 +1,31 @@
+organism: Metarhizium brunneum
+taxid: 500148
+assembly:
+  accession: GCF_013426205.1
+  name: ASM1342620v1
+  aliases: [GCA_013426205.1]
+annotation:
+  source: RefSeq
+  release: "2024-06-26"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Swansea University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP058939.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/426/205/GCF_013426205.1_ASM1342620v1/GCF_013426205.1_ASM1342620v1_genomic.gff.gz
+    md5: 1e9a2d8d5c493775083b4f43ca1fe467
+    sha256: ccae185dc87434effb7aeacfb8cd0523db34046d4112b9cc2e1de752df6d5fd1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/426/205/GCF_013426205.1_ASM1342620v1/GCF_013426205.1_ASM1342620v1_assembly_report.txt
+    md5: 632c50ac633f0fbc5b1bcf3af9759cfa
+    sha256: e2d0c0683db9bebbc356d73e354de7b3913caf640938a54b1d2a7c66109b7b28
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/426/205/GCF_013426205.1_ASM1342620v1/GCF_013426205.1_ASM1342620v1_protein.faa.gz
+    md5: 5e3ca6cc6e3d604500ce15d8cc3ca09d
+    sha256: bb7fc1ecffbe134a517eb04ad61cb4229b653f47aa02735c3da02622cea3f95d
+    retrieved: "2026-12-07"

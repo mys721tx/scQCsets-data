@@ -1,0 +1,31 @@
+organism: Aspergillus clavatus NRRL 1
+taxid: 344612
+assembly:
+  accession: GCF_000002715.2
+  name: ASM271v1
+  aliases: [GCA_000002715.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by J. Craig Venter Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/715/GCF_000002715.2_ASM271v1/GCF_000002715.2_ASM271v1_genomic.gff.gz
+    md5: 3bb63aad692af9c3b8f1cff9deaeec7c
+    sha256: e45d378fad4684fa768599f4f94263ad401dada020290136340ca6aa60b6771f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/715/GCF_000002715.2_ASM271v1/GCF_000002715.2_ASM271v1_assembly_report.txt
+    md5: 07438125ba8c883365c7deb4290e3109
+    sha256: 6847ac5a45d02aeccf289031e4d0c164146a0cd6220426ebee2d0de88d32ebe8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/715/GCF_000002715.2_ASM271v1/GCF_000002715.2_ASM271v1_protein.faa.gz
+    md5: f470e81fd8f358fcee4bcfd37e03b75c
+    sha256: ea19a71cf5ca1c0e3ba6a57ffa4a9cf0aadd04f512069bb88650fd43b7b3c6de
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Trypanosoma conorhini
+taxid: 83891
+assembly:
+  accession: GCF_003719485.1
+  name: ASM371948v1
+  aliases: [GCA_003719485.1]
+annotation:
+  source: RefSeq
+  release: "2019-05-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Virginia Commonwealth University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/719/485/GCF_003719485.1_ASM371948v1/GCF_003719485.1_ASM371948v1_genomic.gff.gz
+    md5: 128cecad3b4b8069bc988c20e8abd932
+    sha256: 9b2f69c1298f9a6db4298ab017047e10f8e8f76a5996e87e668cc851809f73f2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/719/485/GCF_003719485.1_ASM371948v1/GCF_003719485.1_ASM371948v1_assembly_report.txt
+    md5: 3a14a380da28f0e99a6a98b337b1dd4e
+    sha256: 72769dabf0f28ba69e960359c8c2f5bd60a42b1c5faef54e08293cfd1aa12e63
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/719/485/GCF_003719485.1_ASM371948v1/GCF_003719485.1_ASM371948v1_protein.faa.gz
+    md5: 39355859b1ab54082857c94b901faa4f
+    sha256: a6e60a7a131577db6f3738cd4670fbea85c06c9a477ff7397b66f8f96c71d92b
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Kuraishia capsulata CBS 1993
+taxid: 1382522
+assembly:
+  accession: GCF_000576695.1
+  name: AUH_PRJEB4427_v1
+  aliases: [GCA_000576695.1]
+annotation:
+  source: RefSeq
+  release: "2020-02-04"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Genoscope CEA. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/576/695/GCF_000576695.1_AUH_PRJEB4427_v1/GCF_000576695.1_AUH_PRJEB4427_v1_genomic.gff.gz
+    md5: a8829c687877cf5da190a6b017ebd39f
+    sha256: c470f16af377aaabb467c6b01f4264d07e62ee88646f97954c344b3bbbf69b8d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/576/695/GCF_000576695.1_AUH_PRJEB4427_v1/GCF_000576695.1_AUH_PRJEB4427_v1_assembly_report.txt
+    md5: 0dda5cae42f79d2dc56a5eb3f5ffeaa1
+    sha256: 6cf1d297a8c46dc4a9bd415247b1ec2d951662291a88a0dd4c062e2d754aaa36
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/576/695/GCF_000576695.1_AUH_PRJEB4427_v1/GCF_000576695.1_AUH_PRJEB4427_v1_protein.faa.gz
+    md5: e547b924c31226542ce97e8c2df14a71
+    sha256: 069d89d2bbdd9f44490479a47c02e877f8fe2cd33a25df95521e6398388580dd
+    retrieved: "2026-12-07"

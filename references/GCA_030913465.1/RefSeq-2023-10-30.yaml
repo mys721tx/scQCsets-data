@@ -1,0 +1,31 @@
+organism: Colletotrichum navitas
+taxid: 681940
+assembly:
+  accession: GCF_030913465.1
+  name: Colna1
+  aliases: [GCA_030913465.1]
+annotation:
+  source: RefSeq
+  release: "2023-10-30"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/913/465/GCF_030913465.1_Colna1/GCF_030913465.1_Colna1_genomic.gff.gz
+    md5: 46a3ab8c6d447f4e4f31ef7a4e035ba0
+    sha256: 9485b721e25218e6cf174fe9f9da9b96f39c5cbdb4d6254cf762de86c08063a7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/913/465/GCF_030913465.1_Colna1/GCF_030913465.1_Colna1_assembly_report.txt
+    md5: 67029a75330b45271bfa2ce647afccc7
+    sha256: 1bfa61dfcaf18502828bb804079bbb079e9cfcd6d48f53688ea5ae8d1a30e37c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/913/465/GCF_030913465.1_Colna1/GCF_030913465.1_Colna1_protein.faa.gz
+    md5: c9992897ad8f63783c5cb4c6eb37f9cd
+    sha256: f3eb61a4c07af54ae8615d474f3597f4ef00823d7e1b5e34c4b2ad5e33b3d1d4
+    retrieved: "2026-12-07"

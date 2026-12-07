@@ -1,0 +1,31 @@
+organism: Fusarium flagelliforme
+taxid: 2675880
+assembly:
+  accession: GCF_020744385.1
+  name: Fuseq1
+  aliases: [GCA_020744385.1]
+annotation:
+  source: RefSeq
+  release: "2022-01-28"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/744/385/GCF_020744385.1_Fuseq1/GCF_020744385.1_Fuseq1_genomic.gff.gz
+    md5: c44cf208d7a798aa765c2cd415dbf8a8
+    sha256: 8b567d9434f13febe779d0f133a05b56f4217500765f2665d1243c99815ce8dd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/744/385/GCF_020744385.1_Fuseq1/GCF_020744385.1_Fuseq1_assembly_report.txt
+    md5: ad75516d0bf82fd6f518660965f6abd0
+    sha256: 78704440f80c0ac0877405047514d2a439df1056b321cb47f6683e1df36501dc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/744/385/GCF_020744385.1_Fuseq1/GCF_020744385.1_Fuseq1_protein.faa.gz
+    md5: f31d700acd6296bbe82e0cc9acf36429
+    sha256: 4be22451234ff8cd7a522954c255361621b6270a6886da495bc20407c250bfd1
+    retrieved: "2026-12-07"

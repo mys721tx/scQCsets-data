@@ -1,0 +1,31 @@
+organism: Lichtheimia ornata
+taxid: 688661
+assembly:
+  accession: GCF_029851405.1
+  name: ASM2985140v1
+  aliases: [GCA_029851405.1]
+annotation:
+  source: RefSeq
+  release: "2023-07-27"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/851/405/GCF_029851405.1_ASM2985140v1/GCF_029851405.1_ASM2985140v1_genomic.gff.gz
+    md5: fb20c1445bf7176f0a889be7622e55d1
+    sha256: eddfe931278920d599f67893d967985975b57fa9f7c17db293d7e31ba7196f7f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/851/405/GCF_029851405.1_ASM2985140v1/GCF_029851405.1_ASM2985140v1_assembly_report.txt
+    md5: bf515c4857cbb7e72e5431cdcdea0574
+    sha256: 27fa274bf94047b1ebf22523c72c4f01fc227635dec4b24140310eafb57c15a9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/851/405/GCF_029851405.1_ASM2985140v1/GCF_029851405.1_ASM2985140v1_protein.faa.gz
+    md5: 24841267418cbd81dafb9ee0b1ca3616
+    sha256: 24fcfcd2363be34ff16ee17f8dede6d3b410b7a9c18a85e495bc35b77c143c77
+    retrieved: "2026-12-07"

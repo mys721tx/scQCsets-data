@@ -1,0 +1,31 @@
+organism: Perkinsus marinus ATCC 50983
+taxid: 423536
+assembly:
+  accession: GCF_000006405.1
+  name: JCVI_PMG_1.0
+  aliases: [GCA_000006405.1]
+annotation:
+  source: RefSeq
+  release: "2012-09-12"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/405/GCF_000006405.1_JCVI_PMG_1.0/GCF_000006405.1_JCVI_PMG_1.0_genomic.gff.gz
+    md5: a00c73ac650c51b20634cbaf777a7b38
+    sha256: 8fda9ecc3634dbd4d3addc8139f2249e6d8c6f6b6b9314f96da9a347e2aeff4e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/405/GCF_000006405.1_JCVI_PMG_1.0/GCF_000006405.1_JCVI_PMG_1.0_assembly_report.txt
+    md5: c63b03bbb79edef8d640dde7fc0c3f3f
+    sha256: c1a52c301f7d56cfb543321b66bbe0517bc355e1fee33bfae3ed85e68701b4bf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/405/GCF_000006405.1_JCVI_PMG_1.0/GCF_000006405.1_JCVI_PMG_1.0_protein.faa.gz
+    md5: b6650f128e180e60bd0661273acdd926
+    sha256: 801f56e43dec8a997c4e711a36ca65347258caa561a074da0be9f364869eb8bf
+    retrieved: "2026-12-06"

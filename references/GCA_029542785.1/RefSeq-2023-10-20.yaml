@@ -1,0 +1,31 @@
+organism: Malassezia japonica
+taxid: 223818
+assembly:
+  accession: GCF_029542785.1
+  name: ASM2954278v1
+  aliases: [GCA_029542785.1]
+annotation:
+  source: RefSeq
+  release: "2023-10-20"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Duke University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/542/785/GCF_029542785.1_ASM2954278v1/GCF_029542785.1_ASM2954278v1_genomic.gff.gz
+    md5: 313cadae5ade4f088488c6821fab9368
+    sha256: ccbf1bf8fe2d4115bd3090ec30f0c7064cc9924ac156005341f1b3148ea7fe32
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/542/785/GCF_029542785.1_ASM2954278v1/GCF_029542785.1_ASM2954278v1_assembly_report.txt
+    md5: c9a5deb4359e8b2276dae79903dc0b1e
+    sha256: b671780df7a5e71c06ecab8e5120b628f954af03582f7bfea172667a95c11089
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/542/785/GCF_029542785.1_ASM2954278v1/GCF_029542785.1_ASM2954278v1_protein.faa.gz
+    md5: 0fc1e5d44cd0df6cc211c0db41f29f21
+    sha256: f51526e4734566e9c850e150d4474bddf790af971568137a454f407deeace31b
+    retrieved: "2026-12-07"

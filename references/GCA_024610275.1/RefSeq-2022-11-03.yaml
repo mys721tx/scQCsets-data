@@ -1,0 +1,30 @@
+organism: Lodderomyces theae
+taxid: 1198502
+assembly:
+  accession: GCF_024610275.1
+  name: ASM2461027v1
+  aliases: [GCA_024610275.1]
+annotation:
+  source: RefSeq
+  release: "2022-11-03"
+mito: NC_022169.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Barcelona Supercomputing Center. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/610/275/GCF_024610275.1_ASM2461027v1/GCF_024610275.1_ASM2461027v1_genomic.gff.gz
+    md5: 0baf63d4a78175d1ea0ccfe81c6ed404
+    sha256: b8052012ee7c39c51640d6ea253a2d5ffdf83017fa8ee26bb1af7bfb8518b4ab
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/610/275/GCF_024610275.1_ASM2461027v1/GCF_024610275.1_ASM2461027v1_assembly_report.txt
+    md5: 8d536cce015906cb195b5b8e67d6f571
+    sha256: 953a6e563ab0bbdd6ec2a18024cea17c3d5b994b6548d57cef64a6a4a52a3783
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/610/275/GCF_024610275.1_ASM2461027v1/GCF_024610275.1_ASM2461027v1_protein.faa.gz
+    md5: 2f5126936608731a50edcb7ec75d52e2
+    sha256: d86a09d024253009d862232123db6fdde2fad7dfb5658807d0cd89b65f59e0b5
+    retrieved: "2026-12-07"

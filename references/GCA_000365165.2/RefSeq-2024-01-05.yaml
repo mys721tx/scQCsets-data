@@ -1,0 +1,31 @@
+organism: Cladophialophora carrionii CBS 160.54
+taxid: 1279043
+assembly:
+  accession: GCF_000365165.1
+  name: Clad_carr_CBS_160_54_V1
+  aliases: [GCA_000365165.2]
+annotation:
+  source: RefSeq
+  release: "2024-01-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/365/165/GCF_000365165.1_Clad_carr_CBS_160_54_V1/GCF_000365165.1_Clad_carr_CBS_160_54_V1_genomic.gff.gz
+    md5: b665000b697a6cc8ced413293dccbfdf
+    sha256: 566ac6465227724246b5a97b666e92e7eeaa34f343c6a1e7a7e188cc7fe03b20
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/365/165/GCF_000365165.1_Clad_carr_CBS_160_54_V1/GCF_000365165.1_Clad_carr_CBS_160_54_V1_assembly_report.txt
+    md5: f977c4bf00d5abdb684f08ad80f98176
+    sha256: 866199f1e91bbc2f273f6832fe8efbf668a68a0b99b35d6c1e5b87c13f822559
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/365/165/GCF_000365165.1_Clad_carr_CBS_160_54_V1/GCF_000365165.1_Clad_carr_CBS_160_54_V1_protein.faa.gz
+    md5: 653385b6daf29033abaecabb70287379
+    sha256: 394825c22eb237f15a5f4b9e2fdb1f7e58201e16101fcc3b1ae4ba0060326491
+    retrieved: "2026-12-07"

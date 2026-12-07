@@ -1,0 +1,30 @@
+organism: Vanrija pseudolonga
+taxid: 143232
+assembly:
+  accession: GCF_020906515.1
+  name: ASM2090651v1
+  aliases: [GCA_020906515.1]
+annotation:
+  source: RefSeq
+  release: "2024-02-06"
+mito: NW_026944021.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Dankook University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/906/515/GCF_020906515.1_ASM2090651v1/GCF_020906515.1_ASM2090651v1_genomic.gff.gz
+    md5: 83de151281a32796da1ced0334e92382
+    sha256: c4464d72da1241e60ffc38f40991be7a37c41e7453bd09abf6906ea00ccba8d3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/906/515/GCF_020906515.1_ASM2090651v1/GCF_020906515.1_ASM2090651v1_assembly_report.txt
+    md5: f630ff731b34d9ed519672baf18a475e
+    sha256: 85e64257af301750b41bd28dc7a9b0fb64300de4710442fb9e77176bad7d331f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/906/515/GCF_020906515.1_ASM2090651v1/GCF_020906515.1_ASM2090651v1_protein.faa.gz
+    md5: f9a411689dca15d0afffd11df080ba2b
+    sha256: 81680edf528bb838f60e3837a9d7cf8824b751088f0a112ef57349bb7850daba
+    retrieved: "2026-12-07"

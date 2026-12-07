@@ -1,0 +1,31 @@
+organism: Trichoderma breve
+taxid: 2034170
+assembly:
+  accession: GCF_028502605.1
+  name: ASM2850260v1
+  aliases: [GCA_028502605.1]
+annotation:
+  source: RefSeq
+  release: "2023-05-19"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Hainan University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/502/605/GCF_028502605.1_ASM2850260v1/GCF_028502605.1_ASM2850260v1_genomic.gff.gz
+    md5: 3c3116f8a663e59de0d1c9965ea187f8
+    sha256: d877e0fb88465fceb6e5dec73cb7d2a1c31cdb4bac401dbcc4bad99483d3d5ef
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/502/605/GCF_028502605.1_ASM2850260v1/GCF_028502605.1_ASM2850260v1_assembly_report.txt
+    md5: ed1ad755014b83b01208701d6b39f25b
+    sha256: cd2c7fd8a73735f5257aa9091061050837a9a951486af03a1fae94e69ba32fed
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/502/605/GCF_028502605.1_ASM2850260v1/GCF_028502605.1_ASM2850260v1_protein.faa.gz
+    md5: f5d08263d42665367dd60ec146004243
+    sha256: 5679355ad055b17881d4a09ea433dbe0b798e3d4814fd8b2795967cbcd86956d
+    retrieved: "2026-12-07"

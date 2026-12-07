@@ -1,0 +1,31 @@
+organism: Penicilliopsis zonata CBS 506.65
+taxid: 1073090
+assembly:
+  accession: GCF_001890105.1
+  name: Aspzo1
+  aliases: [GCA_001890105.1]
+annotation:
+  source: RefSeq
+  release: "2017-10-03"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/105/GCF_001890105.1_Aspzo1/GCF_001890105.1_Aspzo1_genomic.gff.gz
+    md5: 6c6d3eef487d91700804377b92741b41
+    sha256: 38aae1f73b056ebd84b24f33789fb0ab24ad48d61c524bd9f7771a7cc2bc7672
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/105/GCF_001890105.1_Aspzo1/GCF_001890105.1_Aspzo1_assembly_report.txt
+    md5: 9e88ec5db172954a2e123c3b6fff9917
+    sha256: b1be8cd71f9f669b02f68e791692175987e95533aa4ccea271b95d3f5060c3bd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/105/GCF_001890105.1_Aspzo1/GCF_001890105.1_Aspzo1_protein.faa.gz
+    md5: c622a45e6f03783caeac90b683bdb1b1
+    sha256: 7a7cca3077ba8f051a6f1593a0cb34f3fc71bc1c06aa852ea90d990c2a8924c1
+    retrieved: "2026-12-06"

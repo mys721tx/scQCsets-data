@@ -1,0 +1,31 @@
+organism: Wallemia ichthyophaga EXF-994
+taxid: 1299270
+assembly:
+  accession: GCF_000400465.1
+  name: Wallemia ichthyophaga version 1.0
+  aliases: [GCA_000400465.1]
+annotation:
+  source: RefSeq
+  release: "2023-09-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by BGI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/400/465/GCF_000400465.1_Wallemia_ichthyophaga_version_1.0/GCF_000400465.1_Wallemia_ichthyophaga_version_1.0_genomic.gff.gz
+    md5: 80958177d98233238e390dd91b2dbb8c
+    sha256: 6419810c39f07247a7cad92b11119909de32a603d5a539c391da9aec8ed25560
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/400/465/GCF_000400465.1_Wallemia_ichthyophaga_version_1.0/GCF_000400465.1_Wallemia_ichthyophaga_version_1.0_assembly_report.txt
+    md5: 2dc21a14ad4468baa7e2a458ea71f260
+    sha256: a747c433cf25eac47cd958a931d721091e43e2102c0577c142ec898db571cf5c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/400/465/GCF_000400465.1_Wallemia_ichthyophaga_version_1.0/GCF_000400465.1_Wallemia_ichthyophaga_version_1.0_protein.faa.gz
+    md5: 774ebc46e067ef5c3c9efaed7dabe302
+    sha256: 5f87b5321611bef2e052cbf98149d014c136776b8fae00d8f15da7c21168f5f7
+    retrieved: "2026-12-07"

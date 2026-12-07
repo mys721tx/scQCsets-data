@@ -1,0 +1,31 @@
+organism: Plasmodium gallinaceum
+taxid: 5849
+assembly:
+  accession: GCF_900005855.1
+  name: PGAL8A
+  aliases: [GCA_900005855.1]
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: NC_008288.1
+plastid: NC_031963.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WTSI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/005/855/GCF_900005855.1_PGAL8A/GCF_900005855.1_PGAL8A_genomic.gff.gz
+    md5: a9781db3f6717e8f96daa4013d270e45
+    sha256: bdeb63cdd099f2fca34305a206ff3ba567da6e35dba37c1829b8fcf25b300994
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/005/855/GCF_900005855.1_PGAL8A/GCF_900005855.1_PGAL8A_assembly_report.txt
+    md5: 0b2eab5486bad26c45ff92127e76c5ee
+    sha256: 526592071b9c20a9d60d3d7101ca9ab974c04d69eae8aae69140145401283118
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/005/855/GCF_900005855.1_PGAL8A/GCF_900005855.1_PGAL8A_protein.faa.gz
+    md5: d9a33e0d3f3757de02e05d5e1053a2f3
+    sha256: 24d4880c1e887de8c0754ea450e40a7c8f1453ea15f120f2230cfc90a718f5d3
+    retrieved: "2026-12-06"

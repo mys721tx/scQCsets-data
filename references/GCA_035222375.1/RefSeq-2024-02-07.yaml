@@ -1,0 +1,30 @@
+organism: Podospora pseudocomata
+taxid: 2093779
+assembly:
+  accession: GCF_035222375.1
+  name: CBS415.72m_1.0
+  aliases: [GCA_035222375.1]
+annotation:
+  source: RefSeq
+  release: "2024-02-07"
+mito: NW_026946362.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Uppsala University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/222/375/GCF_035222375.1_CBS415.72m_1.0/GCF_035222375.1_CBS415.72m_1.0_genomic.gff.gz
+    md5: 9395247847ab6496a24f3f54e15d8ae5
+    sha256: 9bbf1229793ef26755818dd028b6611b4d739543ef543072ea157f7e41cf0e9b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/222/375/GCF_035222375.1_CBS415.72m_1.0/GCF_035222375.1_CBS415.72m_1.0_assembly_report.txt
+    md5: 00ed21a6660f587a31117aa7080b0119
+    sha256: df5977951c2d8919bbf8adb22d66d8706611501551fac0e9c422bf06b308a500
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/035/222/375/GCF_035222375.1_CBS415.72m_1.0/GCF_035222375.1_CBS415.72m_1.0_protein.faa.gz
+    md5: ec4d580c7edbedd35316f11059722565
+    sha256: 33e35b87cffe0e400d3c92c396c123937338014725c0b59cd2c57d39614df64d
+    retrieved: "2026-12-07"

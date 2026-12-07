@@ -1,0 +1,31 @@
+organism: Rhizopus microsporus ATCC 52813
+taxid: 1340429
+assembly:
+  accession: GCF_002708625.1
+  name: Rhimi1_1
+  aliases: [GCA_002708625.1]
+annotation:
+  source: RefSeq
+  release: "2022-04-18"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/708/625/GCF_002708625.1_Rhimi1_1/GCF_002708625.1_Rhimi1_1_genomic.gff.gz
+    md5: 109beba336b2441dde36b7a2ea725c18
+    sha256: 2f47cb2bcacda73efc55baf54901a48effb2f072b831048c7b23d2d2409c9b47
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/708/625/GCF_002708625.1_Rhimi1_1/GCF_002708625.1_Rhimi1_1_assembly_report.txt
+    md5: 218d9e34c24bb0ae58c2e64a6c6b9959
+    sha256: 4301e943b8a7c5c8a527121f999a39d87563cd6801fd4cd8f37fbe2b4774a6ae
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/708/625/GCF_002708625.1_Rhimi1_1/GCF_002708625.1_Rhimi1_1_protein.faa.gz
+    md5: 4d4ca6c59bc387b8abc40c176d6deee2
+    sha256: f6528fe8d85f23b2ec6f445fe9d1cb9d1d404b2ecf79ec52a94f42a77399a680
+    retrieved: "2026-12-07"

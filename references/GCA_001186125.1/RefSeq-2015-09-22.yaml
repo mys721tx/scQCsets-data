@@ -1,0 +1,30 @@
+organism: Sphaeroforma arctica JP610
+taxid: 667725
+assembly:
+  accession: GCF_001186125.1
+  name: Spha_arctica_JP610_V1
+  aliases: [GCA_001186125.1]
+annotation:
+  source: RefSeq
+  release: "2015-09-22"
+mito: NW_014024939.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/186/125/GCF_001186125.1_Spha_arctica_JP610_V1/GCF_001186125.1_Spha_arctica_JP610_V1_genomic.gff.gz
+    md5: b3691a7ab70040c176f0ffa98a47fa77
+    sha256: 4ca171e88ef74295621e063f0e3cfc08b1812a10ea142052975f8bc7d75e550c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/186/125/GCF_001186125.1_Spha_arctica_JP610_V1/GCF_001186125.1_Spha_arctica_JP610_V1_assembly_report.txt
+    md5: e9c3cee64bbb4964bacced4ffa5ee214
+    sha256: d8d3dd3a80b4ae28653fb5bb0920acaa3ec7a9ca056766b683f3ab62c120d435
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/186/125/GCF_001186125.1_Spha_arctica_JP610_V1/GCF_001186125.1_Spha_arctica_JP610_V1_protein.faa.gz
+    md5: d2cf21978b8072978e9c90eed1871201
+    sha256: 99208469b8bdbe0c6cd8a78e15873a33385abaab9d56edfa331b673a19bf943c
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Cyanidioschyzon merolae strain 10D
+taxid: 280699
+assembly:
+  accession: GCF_000091205.1
+  name: ASM9120v1
+  aliases: [GCA_000091205.1]
+annotation:
+  source: RefSeq
+  release: "2017-06-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by National Institute of Genetics, Japan. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/205/GCF_000091205.1_ASM9120v1/GCF_000091205.1_ASM9120v1_genomic.gff.gz
+    md5: 780b6654d102bf4e6ab4e19257118d17
+    sha256: 4e6c951dc8f80db9568cda4eb05b9bd8dc1958d446661855a01316302c80b2dd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/205/GCF_000091205.1_ASM9120v1/GCF_000091205.1_ASM9120v1_assembly_report.txt
+    md5: 40ae84ac823e790b1844964b79da4335
+    sha256: 051f7fc661f5ba3c73ed5f6524cc66db95642ecaf43448a5b69963c5dd2e6121
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/205/GCF_000091205.1_ASM9120v1/GCF_000091205.1_ASM9120v1_protein.faa.gz
+    md5: 65de93d5c97c155fa6c73a85675f522d
+    sha256: 1c145732485384f30ea53c5a52b66d2025499d2537901f809a21a2d8fd366018
+    retrieved: "2026-12-06"

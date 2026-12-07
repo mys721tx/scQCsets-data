@@ -1,0 +1,31 @@
+organism: Babesia duncani
+taxid: 323732
+assembly:
+  accession: GCF_028658345.1
+  name: Bduncani_v1
+  aliases: [GCA_028658345.1]
+annotation:
+  source: RefSeq
+  release: "2024-08-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of California. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/658/345/GCF_028658345.1_Bduncani_v1/GCF_028658345.1_Bduncani_v1_genomic.gff.gz
+    md5: 5ae7d9c3d11769e67f3c03cb5e72fbd2
+    sha256: 22f71ba8e8417d668ca615c8dc2d2990c9b2c377effb18c670a09a53dfeb1af2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/658/345/GCF_028658345.1_Bduncani_v1/GCF_028658345.1_Bduncani_v1_assembly_report.txt
+    md5: cd7e3727d65cf9d158c948219caa1c67
+    sha256: 51c6547c7bdc5ce4f689bbdc98d59d6a8717100361900e54232e290ee8521639
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/658/345/GCF_028658345.1_Bduncani_v1/GCF_028658345.1_Bduncani_v1_protein.faa.gz
+    md5: ed4788694de59abdd8154c853ddef0f5
+    sha256: 4e63c8f802d4d70d6a4da1823a386310a12d9c5391d28fcfd1a61887a27736c4
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Cryptococcus deneoformans JEC21
+taxid: 214684
+assembly:
+  accession: GCF_000091045.1
+  name: ASM9104v1
+  aliases: [GCA_000091045.1]
+annotation:
+  source: RefSeq
+  release: "2018-04-11"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by TIGR. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/045/GCF_000091045.1_ASM9104v1/GCF_000091045.1_ASM9104v1_genomic.gff.gz
+    md5: 80abcce9c051cd1322be1107200717a3
+    sha256: 1c5b24dafe2f7817096bdb7272e19092ec1f990deebb2de17dbb2a1393f759bd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/045/GCF_000091045.1_ASM9104v1/GCF_000091045.1_ASM9104v1_assembly_report.txt
+    md5: 4601273964f2ff9eb957d5404f573f76
+    sha256: 5fe5e9c845713768e09e379be3f63eb00876afd6cd7908f5562e1c01560ec6f8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/091/045/GCF_000091045.1_ASM9104v1/GCF_000091045.1_ASM9104v1_protein.faa.gz
+    md5: a5a3c15b3998fbc21ae138d21c7219f2
+    sha256: cbc193339ddf8bd371fdc1478d0216ea28d7d29c7b01f9f2746b2ecfc54767a4
+    retrieved: "2026-12-06"

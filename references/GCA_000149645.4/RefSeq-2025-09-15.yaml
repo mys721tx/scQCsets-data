@@ -1,0 +1,31 @@
+organism: Aspergillus fischeri NRRL 181
+taxid: 331117
+assembly:
+  accession: GCF_000149645.3
+  name: ASM14964v4
+  aliases: [GCA_000149645.4]
+annotation:
+  source: RefSeq
+  release: "2025-09-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by TIGR. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/645/GCF_000149645.3_ASM14964v4/GCF_000149645.3_ASM14964v4_genomic.gff.gz
+    md5: ef5ed963b0a44405b343b6d7d2c3b4ac
+    sha256: 939aa6240d00e1ca9f8399213e5e211cd9b906f6ddb64ead545a748b0d632265
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/645/GCF_000149645.3_ASM14964v4/GCF_000149645.3_ASM14964v4_assembly_report.txt
+    md5: b1d22c0fc5729245251541f2693f3999
+    sha256: d39e396d05c0925da303a88b60e5e352e9bd204a5bb0a672eb5537a1ce3476cc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/645/GCF_000149645.3_ASM14964v4/GCF_000149645.3_ASM14964v4_protein.faa.gz
+    md5: 4c3d88f4d7c8562253c78b27c5c2902c
+    sha256: 627d9cac3a3426de5905afe5aaf23344b40e22f9dee52f18dcbf84abb3b57df2
+    retrieved: "2026-12-06"

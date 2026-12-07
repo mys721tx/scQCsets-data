@@ -1,0 +1,30 @@
+organism: Aspergillus oryzae RIB40
+taxid: 510516
+assembly:
+  accession: GCF_000184455.2
+  name: ASM18445v3
+  aliases: [GCA_000184455.3]
+annotation:
+  source: RefSeq
+  release: "2025-09-15"
+mito: NC_008282.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by National Institute of Technology and Evaluation (NITE), Japan. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/184/455/GCF_000184455.2_ASM18445v3/GCF_000184455.2_ASM18445v3_genomic.gff.gz
+    md5: a19ae73aac35e2e70eb69ce7f62a778d
+    sha256: 0cbc36733521103569459f14195574f3a82fb40caf9129fc775691349a7852d9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/184/455/GCF_000184455.2_ASM18445v3/GCF_000184455.2_ASM18445v3_assembly_report.txt
+    md5: 808e0106a4e9e087343aece3a36a0e3c
+    sha256: 1a065607f7fceb726303d5fa853139d8a1eca38bfe767721de77f8242f18987e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/184/455/GCF_000184455.2_ASM18445v3/GCF_000184455.2_ASM18445v3_protein.faa.gz
+    md5: c9c8502d63b1709403b13928e50db319
+    sha256: 7cdc757dbac57ac63ae97e642584a4bb00d84e2dcc7944a6aa737282feca14ea
+    retrieved: "2026-12-06"

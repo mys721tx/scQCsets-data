@@ -1,0 +1,31 @@
+organism: Alternaria atra
+taxid: 119953
+assembly:
+  accession: GCF_907166805.1
+  name: ALTATR162
+  aliases: [GCA_907166805.1]
+annotation:
+  source: RefSeq
+  release: "2021-11-22"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by TECHNICAL UNIVERSITY MUNICH. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/907/166/805/GCF_907166805.1_ALTATR162/GCF_907166805.1_ALTATR162_genomic.gff.gz
+    md5: b4bd2794c11473881ce293a10305ca13
+    sha256: 3abfde0c41889c7e63fc8e9ab2cacf18d358e1c10d0388a1cda397d5e4bbed1f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/907/166/805/GCF_907166805.1_ALTATR162/GCF_907166805.1_ALTATR162_assembly_report.txt
+    md5: 40f0972e791d9c657eb2898d2bc27e8d
+    sha256: 26739c45b78e278932b4498f49805f8c6bc572961e55a0326ab2d8f4e1a3055a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/907/166/805/GCF_907166805.1_ALTATR162/GCF_907166805.1_ALTATR162_protein.faa.gz
+    md5: 149475bfecef2851d621e9de0eee3ef9
+    sha256: 029afcdd211fda0458ba3610befa5166c97fb2054feb3c6eb343e7544a167cf4
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Aspergillus campestris IBT 28561
+taxid: 1392248
+assembly:
+  accession: GCF_002847485.1
+  name: Aspcam1
+  aliases: [GCA_002847485.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/847/485/GCF_002847485.1_Aspcam1/GCF_002847485.1_Aspcam1_genomic.gff.gz
+    md5: 34ec84bbaaf6aae1858df3033af3d5c4
+    sha256: 05ee88817b67af5ae652bdfe2150f1998867814792c658c1ca8f28508451ab6c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/847/485/GCF_002847485.1_Aspcam1/GCF_002847485.1_Aspcam1_assembly_report.txt
+    md5: fe35656572c6128a6bede4bd396c1f08
+    sha256: 6f8e68f8a12108e87d20b28fc444907b5b47315f2fa73a96e36e1d76e2a6a077
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/847/485/GCF_002847485.1_Aspcam1/GCF_002847485.1_Aspcam1_protein.faa.gz
+    md5: 1f4d3115bbd9f0113b78f6cb90145f98
+    sha256: 19977ca78c41ba13661b45d81054654c88c4d04bafc168d7293e635c6a4358a4
+    retrieved: "2026-12-06"

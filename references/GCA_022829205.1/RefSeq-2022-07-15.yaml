@@ -1,0 +1,31 @@
+organism: Neoarthrinium moseri
+taxid: 1658444
+assembly:
+  accession: GCF_022829205.1
+  name: ASM2282920v1
+  aliases: [GCA_022829205.1]
+annotation:
+  source: RefSeq
+  release: "2022-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by TU Wien. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/829/205/GCF_022829205.1_ASM2282920v1/GCF_022829205.1_ASM2282920v1_genomic.gff.gz
+    md5: ad03073630f30d343462c434563f69db
+    sha256: 186972c258c973121bcbedab6e78488e8190cae55860cfcad1163f9b818ac010
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/829/205/GCF_022829205.1_ASM2282920v1/GCF_022829205.1_ASM2282920v1_assembly_report.txt
+    md5: 085ce33ad78688ee3380dc307394687f
+    sha256: 98928a8c219363848070e79a759debc9b4761adc02d3cfdba793b48fc033e85a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/829/205/GCF_022829205.1_ASM2282920v1/GCF_022829205.1_ASM2282920v1_protein.faa.gz
+    md5: 08c5eb2a461deaf06c858f4273dd77be
+    sha256: 16ce4100b33171a36edb1d2ce37075fea1cad3019bcf04098679944a528a9679
+    retrieved: "2026-12-07"

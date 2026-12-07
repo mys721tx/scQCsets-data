@@ -1,0 +1,31 @@
+organism: Westerdykella ornata
+taxid: 318751
+assembly:
+  accession: GCF_010094085.1
+  name: Wesor1
+  aliases: [GCA_010094085.1]
+annotation:
+  source: RefSeq
+  release: "2020-04-27"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/094/085/GCF_010094085.1_Wesor1/GCF_010094085.1_Wesor1_genomic.gff.gz
+    md5: 1f08a7d671f386b35ff9d669a6025749
+    sha256: 9546bdd35c4f0811478be9e80067b585c5a4cdb67ee8eac082c4e35bde9ca743
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/094/085/GCF_010094085.1_Wesor1/GCF_010094085.1_Wesor1_assembly_report.txt
+    md5: 929bdcdcdde896e228b9b2cc3ebb7928
+    sha256: 9e14e3e6941af91c82bc44b4860e10627a8213568271e791082ba8737c038d27
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/010/094/085/GCF_010094085.1_Wesor1/GCF_010094085.1_Wesor1_protein.faa.gz
+    md5: d574fef6cc1277086f0cadfc145ff3fe
+    sha256: 40c9bb9d91fbd452d548c9d6c7db88393424af1c068b734478319a26e114bae0
+    retrieved: "2026-12-07"

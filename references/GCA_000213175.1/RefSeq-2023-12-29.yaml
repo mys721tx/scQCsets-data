@@ -1,0 +1,31 @@
+organism: Neurospora tetrasperma FGSC 2508
+taxid: 510951
+assembly:
+  accession: GCF_000213175.1
+  name: v2.0
+  aliases: [GCA_000213175.1]
+annotation:
+  source: RefSeq
+  release: "2023-12-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by US DOE Joint Genome Institute (JGI-PGF). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/213/175/GCF_000213175.1_v2.0/GCF_000213175.1_v2.0_genomic.gff.gz
+    md5: 866b74c48b69974a89d95abb5625e4b3
+    sha256: c243d9317d9a198dbfde25e66b699fcc4280f3ae4770da30fcd795bd697940b4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/213/175/GCF_000213175.1_v2.0/GCF_000213175.1_v2.0_assembly_report.txt
+    md5: 0205dd7ef6476f27ddd3466041d72b8b
+    sha256: a96894792e20add420fa67c0ddc39b9f02012dc9957e1f510941d449739e2a90
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/213/175/GCF_000213175.1_v2.0/GCF_000213175.1_v2.0_protein.faa.gz
+    md5: af5c9f3cf70b822824edc52b9ad03919
+    sha256: aae1cff14aa3b3f84e26ea6bebc95a5367753d77a80f9f4c9cfc65f817285588
+    retrieved: "2026-12-06"

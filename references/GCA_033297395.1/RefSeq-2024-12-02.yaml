@@ -1,0 +1,31 @@
+organism: Canariomyces notabilis
+taxid: 2074819
+assembly:
+  accession: GCF_033297395.1
+  name: Thiar1
+  aliases: [GCA_033297395.1]
+annotation:
+  source: RefSeq
+  release: "2024-12-02"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/297/395/GCF_033297395.1_Thiar1/GCF_033297395.1_Thiar1_genomic.gff.gz
+    md5: e6558326280fc31f7577b97a43ae56a8
+    sha256: 248cd2e9447585f167aee70ad5bf85611d586cfedaf64778e84369df2646dcca
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/297/395/GCF_033297395.1_Thiar1/GCF_033297395.1_Thiar1_assembly_report.txt
+    md5: 637470b955fb7ec85fe09fee0d242c26
+    sha256: 99f3657ea430c9f25f9864204800525fa61b72693b52722784d26c238f552b39
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/033/297/395/GCF_033297395.1_Thiar1/GCF_033297395.1_Thiar1_protein.faa.gz
+    md5: deb6ffa36e78e38513a3f2796ef82444
+    sha256: 4638bf2aae4c8661ad65b06018025f639c8e9a20dea37d327710c22176a196ea
+    retrieved: "2026-12-07"

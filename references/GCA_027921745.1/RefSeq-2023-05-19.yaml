@@ -1,0 +1,31 @@
+organism: Schizosaccharomyces osmophilus
+taxid: 2545709
+assembly:
+  accession: GCF_027921745.1
+  name: ASM2792174v1
+  aliases: [GCA_027921745.1]
+annotation:
+  source: RefSeq
+  release: "2023-05-19"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by National Institute of Biological Sciences, Beijing China. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/921/745/GCF_027921745.1_ASM2792174v1/GCF_027921745.1_ASM2792174v1_genomic.gff.gz
+    md5: 103a9427abd50c23da0f76fa55dad936
+    sha256: c459c0c41adf7e69301f636b5fa65b3d221d604052c2f9a22f172e5d90714a45
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/921/745/GCF_027921745.1_ASM2792174v1/GCF_027921745.1_ASM2792174v1_assembly_report.txt
+    md5: b32cfd621f0a7fe1f3b43e66c1ecd0c9
+    sha256: 1f694869ab8f18242930296171dbeee48ee96e60010aec52eb324ee077492ec9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/027/921/745/GCF_027921745.1_ASM2792174v1/GCF_027921745.1_ASM2792174v1_protein.faa.gz
+    md5: ed8011c0ee0d6e242377c448b3ae5c65
+    sha256: 690f02d20022c653a39f634f41d54ac9474354da02dc45ced5286791c9d53a00
+    retrieved: "2026-12-07"

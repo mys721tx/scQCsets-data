@@ -1,0 +1,31 @@
+organism: Aphanomyces astaci
+taxid: 112090
+assembly:
+  accession: GCF_000520075.1
+  name: Apha_asta_APO3_V1
+  aliases: [GCA_000520075.1]
+annotation:
+  source: RefSeq
+  release: "2014-10-21"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/520/075/GCF_000520075.1_Apha_asta_APO3_V1/GCF_000520075.1_Apha_asta_APO3_V1_genomic.gff.gz
+    md5: 9375cf3f1356405af6c32a7bed20d7d0
+    sha256: fba2b5562a5fe064ec5e43f64b43b9cdc4cc0391808ff7c29215857d89268d53
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/520/075/GCF_000520075.1_Apha_asta_APO3_V1/GCF_000520075.1_Apha_asta_APO3_V1_assembly_report.txt
+    md5: 6718b8044464d6e5cc5cac29569574e7
+    sha256: aa286460ea90c98dc6bf1631701cec4dd352e7c7df0653ffa7b6bba0f7a0dd18
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/520/075/GCF_000520075.1_Apha_asta_APO3_V1/GCF_000520075.1_Apha_asta_APO3_V1_protein.faa.gz
+    md5: a3ac36e302e50deedfcb47e17edcaa5e
+    sha256: d07a463bac24b8f43d37dc5d2fcd4179479042ea329572b93eb8a0a1b72f0c4f
+    retrieved: "2026-12-07"

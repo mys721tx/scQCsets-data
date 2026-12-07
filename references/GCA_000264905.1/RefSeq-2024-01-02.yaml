@@ -1,0 +1,31 @@
+organism: Stereum hirsutum FP-91666 SS1
+taxid: 721885
+assembly:
+  accession: GCF_000264905.1
+  name: Stehi1
+  aliases: [GCA_000264905.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-02"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JGI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/264/905/GCF_000264905.1_Stehi1/GCF_000264905.1_Stehi1_genomic.gff.gz
+    md5: 417647623b79e9372dd5d4767f0a381a
+    sha256: 44544357b8707d2196e88bbe20c448694d856cd31f2ba57ce2e3b1c96ae3ad60
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/264/905/GCF_000264905.1_Stehi1/GCF_000264905.1_Stehi1_assembly_report.txt
+    md5: 36e5ed77998e838e484a4ff26e54d826
+    sha256: 217d86b4e4af53787b6ff332f23536832689552be0eb9d19b9b83efb7d48edde
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/264/905/GCF_000264905.1_Stehi1/GCF_000264905.1_Stehi1_protein.faa.gz
+    md5: 976272db0d28af0e1d8669d3cd349b39
+    sha256: dcb1ce1c2f88d2a8f19fdae7b1ae594d879fa66f2c12ad950b2543a77e4108c4
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Plasmodium brasilianum
+taxid: 5824
+assembly:
+  accession: GCF_023973825.1
+  name: ASM2397382v1
+  aliases: [GCA_023973825.1]
+annotation:
+  source: RefSeq
+  release: "2024-08-12"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Centers for Disease Control and Prevention. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CM043783.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/973/825/GCF_023973825.1_ASM2397382v1/GCF_023973825.1_ASM2397382v1_genomic.gff.gz
+    md5: 67758733feaa72cee8efe7922e11e070
+    sha256: 370d0cc6a9eb68158f2943cee6afff1454bea612f4ec9c596be0c0a942bcc806
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/973/825/GCF_023973825.1_ASM2397382v1/GCF_023973825.1_ASM2397382v1_assembly_report.txt
+    md5: ed22643c17d0fc21d4dbadf09da234cc
+    sha256: dbb21e21a0c8dd6a51ea3303e51bec3927116e2d44f7401cb2946878c8a77c60
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/973/825/GCF_023973825.1_ASM2397382v1/GCF_023973825.1_ASM2397382v1_protein.faa.gz
+    md5: 39b330f56b3a44308cc32118e5eddf0d
+    sha256: 54652796637f406c7168c0323e0405268b9cfe331c5a05f88d91e71975adcf22
+    retrieved: "2026-12-06"

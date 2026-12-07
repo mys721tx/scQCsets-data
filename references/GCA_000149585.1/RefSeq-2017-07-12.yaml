@@ -1,0 +1,30 @@
+organism: Histoplasma mississippiense
+taxid: 2059318
+assembly:
+  accession: GCF_000149585.1
+  name: ASM14958v1
+  aliases: [GCA_000149585.1]
+annotation:
+  source: RefSeq
+  release: "2017-07-12"
+mito: NW_001813912.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/585/GCF_000149585.1_ASM14958v1/GCF_000149585.1_ASM14958v1_genomic.gff.gz
+    md5: c27e486873679ad7e99b418912037592
+    sha256: 688206342d24887f06c05d15e3090c7e02be313ae35f824b9eab3f4233a704a6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/585/GCF_000149585.1_ASM14958v1/GCF_000149585.1_ASM14958v1_assembly_report.txt
+    md5: f6878008e313497dcddf7600d778b474
+    sha256: cefa3536ae743dcb84237236852febcfe3d9c5ceb5b7a83b879917d370c473a5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/585/GCF_000149585.1_ASM14958v1/GCF_000149585.1_ASM14958v1_protein.faa.gz
+    md5: 07a65f73ee17ea60156064869b39a207
+    sha256: 55081eb963393e30aae8a2c8d1101431cd68393a1255a4dbb8f6e2856bf65df7
+    retrieved: "2026-12-07"

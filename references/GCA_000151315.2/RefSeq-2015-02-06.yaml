@@ -1,0 +1,31 @@
+organism: Capsaspora owczarzaki ATCC 30864
+taxid: 595528
+assembly:
+  accession: GCF_000151315.2
+  name: C_owczarzaki_V2
+  aliases: [GCA_000151315.2]
+annotation:
+  source: RefSeq
+  release: "2015-02-06"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/315/GCF_000151315.2_C_owczarzaki_V2/GCF_000151315.2_C_owczarzaki_V2_genomic.gff.gz
+    md5: 56f3dbe0ac204f5c30ecba4d622d6c2e
+    sha256: 32aa23e97511642d222081f97552df3867f6ba067ae809b2955615b911d495fa
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/315/GCF_000151315.2_C_owczarzaki_V2/GCF_000151315.2_C_owczarzaki_V2_assembly_report.txt
+    md5: 05251394bda51411b476922118b1ce40
+    sha256: e40b7a1ac3dbea803f5621ce10273a763722120e34993779014a8f1ab14f714c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/315/GCF_000151315.2_C_owczarzaki_V2/GCF_000151315.2_C_owczarzaki_V2_protein.faa.gz
+    md5: 2397b406e77751a122367d032ccf76b0
+    sha256: 45fbf87e2a5278d043b7860bb08824a3938b394ad6ab77443fdddca7c6191d76
+    retrieved: "2026-12-07"

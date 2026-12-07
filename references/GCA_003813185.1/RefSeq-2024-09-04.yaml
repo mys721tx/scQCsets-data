@@ -1,0 +1,31 @@
+organism: Lentinus tigrinus ALCF2SS1-7
+taxid: 1328758
+assembly:
+  accession: GCF_003813185.1
+  name: Lenti7_1
+  aliases: [GCA_003813185.1]
+annotation:
+  source: RefSeq
+  release: "2024-09-04"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/813/185/GCF_003813185.1_Lenti7_1/GCF_003813185.1_Lenti7_1_genomic.gff.gz
+    md5: f1c9fd75d238d80d5074268d1e80ecac
+    sha256: f64ca281af25c1b94052f7d16026086e038d1244552694d8bd6107a86768f5d5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/813/185/GCF_003813185.1_Lenti7_1/GCF_003813185.1_Lenti7_1_assembly_report.txt
+    md5: 2615b7c2fff501679d07f2a22b0adba8
+    sha256: 5dce9fd75c44afb82e6f17cfc6fd5fee66fcf45b81f8a8328738ef5b73692bae
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/813/185/GCF_003813185.1_Lenti7_1/GCF_003813185.1_Lenti7_1_protein.faa.gz
+    md5: 413b77d4810ac37198be391b33f6f7ea
+    sha256: b36567eb77cd3647f7597a538c98c07eb58d52d94e32ff1ed79e0a27cf39221b
+    retrieved: "2026-12-06"

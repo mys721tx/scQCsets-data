@@ -1,0 +1,31 @@
+organism: Daldinia caldariorum
+taxid: 326644
+assembly:
+  accession: GCF_022478825.1
+  name: Dalcal1
+  aliases: [GCA_022478825.1]
+annotation:
+  source: RefSeq
+  release: "2022-05-06"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/478/825/GCF_022478825.1_Dalcal1/GCF_022478825.1_Dalcal1_genomic.gff.gz
+    md5: 2bb2f8dd321def9175e800e417584af2
+    sha256: 2ee0436f4c7b44405efd9281ed6c6030ad10c8a19ac0d53d3b12c8e53a391640
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/478/825/GCF_022478825.1_Dalcal1/GCF_022478825.1_Dalcal1_assembly_report.txt
+    md5: 745a0b328002ebdbc346cacdec2adfae
+    sha256: fed5ff0734938ca74772956939c659c8f55cbf32e676cd1abf12c997772f3c5c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/478/825/GCF_022478825.1_Dalcal1/GCF_022478825.1_Dalcal1_protein.faa.gz
+    md5: 332c49aec1f4ce65f46be864780bc792
+    sha256: 806ccc851283de2b35a77ecb3caaf8db7f3edb41e1da9c02e906e1f1d65c0487
+    retrieved: "2026-12-07"

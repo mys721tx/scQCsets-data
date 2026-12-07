@@ -1,0 +1,31 @@
+organism: Capronia coronata CBS 617.96
+taxid: 1182541
+assembly:
+  accession: GCF_000585585.1
+  name: Capr_coro_CBS_617_96_V1
+  aliases: [GCA_000585585.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/585/585/GCF_000585585.1_Capr_coro_CBS_617_96_V1/GCF_000585585.1_Capr_coro_CBS_617_96_V1_genomic.gff.gz
+    md5: 26f3b44e8794c86f43de218b12e45b33
+    sha256: 95ab59ea8e3eadd50b396b326c24543702420df7e494b029f87181689ca5e2dc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/585/585/GCF_000585585.1_Capr_coro_CBS_617_96_V1/GCF_000585585.1_Capr_coro_CBS_617_96_V1_assembly_report.txt
+    md5: fc70948ecf7ffca1263273366dff73ed
+    sha256: 65900529d35597f65164c217bb0eef976170380c83961ff35b0304c6a87c135c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/585/585/GCF_000585585.1_Capr_coro_CBS_617_96_V1/GCF_000585585.1_Capr_coro_CBS_617_96_V1_protein.faa.gz
+    md5: f48d26791917630352971858bc4e0381
+    sha256: a6bed4678459d455184f7b8949b8f2cb21ea45a411384d3438cc8d00066379cf
+    retrieved: "2026-12-06"

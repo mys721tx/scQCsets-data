@@ -1,0 +1,31 @@
+organism: Aspergillus brunneoviolaceus CBS 621.78
+taxid: 1450534
+assembly:
+  accession: GCF_003184695.1
+  name: Aspbru1
+  aliases: [GCA_003184695.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/695/GCF_003184695.1_Aspbru1/GCF_003184695.1_Aspbru1_genomic.gff.gz
+    md5: f9a7cbae2596ab43ca86437a1d21720e
+    sha256: 22db1fb2e3a6e6c4c9ad5ff89f828c9bf1ab75d1f2c20457cdf7cb90a0ac9780
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/695/GCF_003184695.1_Aspbru1/GCF_003184695.1_Aspbru1_assembly_report.txt
+    md5: 61806e3ee843d487248b23f79ac90114
+    sha256: 9793d32c963d9c20835030e4d37f10dbf44f9729393a80b7c3f1b0db3f867dff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/695/GCF_003184695.1_Aspbru1/GCF_003184695.1_Aspbru1_protein.faa.gz
+    md5: 88f4e52136867f01a621eace6dafcadd
+    sha256: 59ea19427f792b5e9978f662fe7fa916c30b3393035bc4ae6e2671ec81a0617e
+    retrieved: "2026-12-07"

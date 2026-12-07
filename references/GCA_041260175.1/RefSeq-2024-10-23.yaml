@@ -1,0 +1,31 @@
+organism: Vanrija albida
+taxid: 181172
+assembly:
+  accession: GCF_041260175.1
+  name: TUD_VanAlb_v1.0
+  aliases: [GCA_041260175.1]
+annotation:
+  source: RefSeq
+  release: "2024-10-23"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by TU Dresden - IHI Zittau. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/260/175/GCF_041260175.1_TUD_VanAlb_v1.0/GCF_041260175.1_TUD_VanAlb_v1.0_genomic.gff.gz
+    md5: acf55b00e7fc03f6504d3c6471e9bb29
+    sha256: 568cd759eb73b910e53f811f0d614b0d5b115d396ad0367f53c73ad4e4882a38
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/260/175/GCF_041260175.1_TUD_VanAlb_v1.0/GCF_041260175.1_TUD_VanAlb_v1.0_assembly_report.txt
+    md5: cd9efeb1b901e01843ad766687ac1586
+    sha256: c672de07df10e73af855263eaa3c47c4d9254f2e5a2fda0cf9aa20edfdae7582
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/260/175/GCF_041260175.1_TUD_VanAlb_v1.0/GCF_041260175.1_TUD_VanAlb_v1.0_protein.faa.gz
+    md5: c22cb65cb02a3d9b1ec0024655b4cbad
+    sha256: 3a8c541ae56e57b1ad01e0b70886e074aac1488fa3ed94e9aeff60d3b16c9b62
+    retrieved: "2026-12-07"

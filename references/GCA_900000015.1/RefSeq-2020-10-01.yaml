@@ -1,0 +1,31 @@
+organism: Plasmopara halstedii
+taxid: 4781
+assembly:
+  accession: GCF_900000015.1
+  name: Plasmopara halstedii genome
+  aliases: [GCA_900000015.1]
+annotation:
+  source: RefSeq
+  release: "2020-10-01"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by IPF. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/000/015/GCF_900000015.1_Plasmopara_halstedii_genome/GCF_900000015.1_Plasmopara_halstedii_genome_genomic.gff.gz
+    md5: 82a2b4c7744dac774e638884a86ce180
+    sha256: fc463445435070fc18250223f38122acb7fe6b9bb3b6e0aeeeca922b723836e7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/000/015/GCF_900000015.1_Plasmopara_halstedii_genome/GCF_900000015.1_Plasmopara_halstedii_genome_assembly_report.txt
+    md5: 85a0f38bb1ecd35eec2512ddd26b1442
+    sha256: 9ea3eda68dc233bf377f89ebbd17d34eaa5d6faea99749ef37d7c0c43a198c7c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/000/015/GCF_900000015.1_Plasmopara_halstedii_genome/GCF_900000015.1_Plasmopara_halstedii_genome_protein.faa.gz
+    md5: d22db156de3ba00a4df35c37b7bac227
+    sha256: 1152427f4e50890c537dae0b4ec1a34ba1334c821b79000e1450d40fb3762177
+    retrieved: "2026-12-06"

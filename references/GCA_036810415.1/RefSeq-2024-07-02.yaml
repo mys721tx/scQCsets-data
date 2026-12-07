@@ -1,0 +1,31 @@
+organism: Kwoniella dendrophila CBS 6074
+taxid: 1295534
+assembly:
+  accession: GCF_036810415.1
+  name: ASM3681041v1
+  aliases: [GCA_036810415.1]
+annotation:
+  source: RefSeq
+  release: "2024-07-02"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/810/415/GCF_036810415.1_ASM3681041v1/GCF_036810415.1_ASM3681041v1_genomic.gff.gz
+    md5: d363ec70bc98bbddee489da1880452e6
+    sha256: dad7537d1437c39ef12629ae12a407581c46a994b7ece76dd4b37d53895ee84d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/810/415/GCF_036810415.1_ASM3681041v1/GCF_036810415.1_ASM3681041v1_assembly_report.txt
+    md5: 2c7407f7850b037997a125215efdf30e
+    sha256: 2727c0f1b7d904a2b35f8d3c85bcfeb94e9db3c6d54e187cf41f44f60162e464
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/810/415/GCF_036810415.1_ASM3681041v1/GCF_036810415.1_ASM3681041v1_protein.faa.gz
+    md5: a8e332502148650ec5b1ce787d3583ce
+    sha256: 90a734047945735888399f4b55a56e616e5ada07fb5df1904657545c04b245df
+    retrieved: "2026-12-06"

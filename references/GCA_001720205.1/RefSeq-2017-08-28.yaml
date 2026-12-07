@@ -1,0 +1,31 @@
+organism: Cryptococcus amylolentus CBS 6039
+taxid: 1295533
+assembly:
+  accession: GCF_001720205.1
+  name: Cryp_amyl_CBS6039_V3
+  aliases: [GCA_001720205.1]
+annotation:
+  source: RefSeq
+  release: "2017-08-28"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/720/205/GCF_001720205.1_Cryp_amyl_CBS6039_V3/GCF_001720205.1_Cryp_amyl_CBS6039_V3_genomic.gff.gz
+    md5: fe0aa4244fd9f9df9f4d82a7b77d28cd
+    sha256: 945b635a920d83ae2421a8f51e85b2a308e6433bec3d058d28a405ae22781d63
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/720/205/GCF_001720205.1_Cryp_amyl_CBS6039_V3/GCF_001720205.1_Cryp_amyl_CBS6039_V3_assembly_report.txt
+    md5: cb62d8241e6af108af7f78eda53487e4
+    sha256: b9b6ab394672b15657baecf92818e740bf8165123887758a135c74651c27bcd0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/720/205/GCF_001720205.1_Cryp_amyl_CBS6039_V3/GCF_001720205.1_Cryp_amyl_CBS6039_V3_protein.faa.gz
+    md5: 249ce31d2bf355d51bf5e4abaad17908
+    sha256: 86dfc4ebaf5edcdf6ec0044c34610ab892163f9bb38785e36359cdead126bd58
+    retrieved: "2026-12-07"

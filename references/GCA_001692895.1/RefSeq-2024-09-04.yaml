@@ -1,0 +1,31 @@
+organism: Cenococcum geophilum 1.58
+taxid: 794803
+assembly:
+  accession: GCF_001692895.1
+  name: Cenococcum geophilum 1.58 v2.0
+  aliases: [GCA_001692895.1]
+annotation:
+  source: RefSeq
+  release: "2024-09-04"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/692/895/GCF_001692895.1_Cenococcum_geophilum_1.58_v2.0/GCF_001692895.1_Cenococcum_geophilum_1.58_v2.0_genomic.gff.gz
+    md5: e5a91d1af9ed6e2c1158476fa991c356
+    sha256: df308413242d5e0e6b1ab17888214a864ad62bca4dc579a566c9c516f680298e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/692/895/GCF_001692895.1_Cenococcum_geophilum_1.58_v2.0/GCF_001692895.1_Cenococcum_geophilum_1.58_v2.0_assembly_report.txt
+    md5: abd399af90edfac943b4c85ff62344ad
+    sha256: f6f13f8a53759ac857cd2823ae0f8a375745a125c305be3d2500636595caacc3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/692/895/GCF_001692895.1_Cenococcum_geophilum_1.58_v2.0/GCF_001692895.1_Cenococcum_geophilum_1.58_v2.0_protein.faa.gz
+    md5: 81c4da5b77a1b1b740b10e42a9b5f7ce
+    sha256: e2b7b5977a881e81d7c35ab81e9ff1598f774d00fde0b59475a8d6403074f202
+    retrieved: "2026-12-06"

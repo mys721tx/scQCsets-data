@@ -1,0 +1,31 @@
+organism: Nakaseomyces bracarensis
+taxid: 273131
+assembly:
+  accession: GCF_045282275.1
+  name: CBM3
+  aliases: [GCA_045282275.1]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by BSC. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/045/282/275/GCF_045282275.1_CBM3/GCF_045282275.1_CBM3_genomic.gff.gz
+    md5: 09cba37ebdbfd042e26505577e181b4b
+    sha256: ea1a13928163800fb63453588ae79327fc10b6c7f44f4bc0f8624b209c84a6ad
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/045/282/275/GCF_045282275.1_CBM3/GCF_045282275.1_CBM3_assembly_report.txt
+    md5: 306905439c379764751a8a37a3d5f877
+    sha256: 3c2b9cac725387fda357535553aa66052a8415a366cc7ca73f2e0c61d38b5f7f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/045/282/275/GCF_045282275.1_CBM3/GCF_045282275.1_CBM3_protein.faa.gz
+    md5: d1fa3e96e7a077b90ebf0e6befdee1d9
+    sha256: 14dc3835b0609a754f26c3e8adb4889a8c6ff18f6a696053985fc6357f0ba6b1
+    retrieved: "2026-12-07"

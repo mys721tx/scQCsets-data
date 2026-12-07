@@ -1,0 +1,31 @@
+organism: Metschnikowia bicuspidata var. bicuspidata NRRL YB-4993
+taxid: 869754
+assembly:
+  accession: GCF_001664035.1
+  name: Metbi1
+  aliases: [GCA_001664035.1]
+annotation:
+  source: RefSeq
+  release: "2017-08-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/664/035/GCF_001664035.1_Metbi1/GCF_001664035.1_Metbi1_genomic.gff.gz
+    md5: f3c6515dc954e1dcf8f20f9f411e288e
+    sha256: efd0aeedac847bff27fff5dc0221bfc9d6db7eb8bb271fb52b289170607a403b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/664/035/GCF_001664035.1_Metbi1/GCF_001664035.1_Metbi1_assembly_report.txt
+    md5: 7f5fd686d1272033d4448c805c726029
+    sha256: e53cbee436dcb492838ca8576a637869fdde9c907b8960caef165c4e2a965278
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/664/035/GCF_001664035.1_Metbi1/GCF_001664035.1_Metbi1_protein.faa.gz
+    md5: 23e6131a3378c11b8957db7e08616d56
+    sha256: 65cae60ccaee62c98d90d1949e3502446bcaf65662b0a6c974ab5c1d7c67c08f
+    retrieved: "2026-12-06"

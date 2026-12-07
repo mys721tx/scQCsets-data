@@ -81,7 +81,7 @@ members:
 # BLAST against the proteins of the human reference named here. That step
 # is scripts/members.py blast.
 blast:
-  human: GCF_000001405.40__RefSeq-RS_2026_11
+  human: GCA_000001405.29/RefSeq-RS_2026_11
   # Plastids come from cyanobacteria. Mitochondria come from
   # alphaproteobacteria. A reference with a plastid sequence drops BLAST
   # members whose best cyanobacterial hit beats their best human and

@@ -1,0 +1,31 @@
+organism: Cryptococcus decagattii
+taxid: 1859122
+assembly:
+  accession: GCF_036417295.1
+  name: ASM3641729v1
+  aliases: [GCA_036417295.1]
+annotation:
+  source: RefSeq
+  release: "2024-05-01"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/417/295/GCF_036417295.1_ASM3641729v1/GCF_036417295.1_ASM3641729v1_genomic.gff.gz
+    md5: 5e3f3253e701e3a10c451d0519481d78
+    sha256: f981f64db0635ed715b0042d41bf468a4e07eddd26a1b526989d62abfd2a7663
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/417/295/GCF_036417295.1_ASM3641729v1/GCF_036417295.1_ASM3641729v1_assembly_report.txt
+    md5: 3212dd76e6466bcc191349bb02ba4b11
+    sha256: 6b074495f33997bb679b881d3be29fb0e312535bdf263d29e0d9d0a10661411d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/417/295/GCF_036417295.1_ASM3641729v1/GCF_036417295.1_ASM3641729v1_protein.faa.gz
+    md5: 84dcb63d70acc52ebcedd51476f43606
+    sha256: bee4911d0b8c127691f92e02fd159cebd4f4faca0eac36f1d1e1b2e325fbcd4c
+    retrieved: "2026-12-07"

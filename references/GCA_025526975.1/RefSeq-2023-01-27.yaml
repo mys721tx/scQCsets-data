@@ -1,0 +1,31 @@
+organism: Fimicolochytrium jonesii
+taxid: 1396493
+assembly:
+  accession: GCF_025526975.1
+  name: Fimjon1
+  aliases: [GCA_025526975.1]
+annotation:
+  source: RefSeq
+  release: "2023-01-27"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/526/975/GCF_025526975.1_Fimjon1/GCF_025526975.1_Fimjon1_genomic.gff.gz
+    md5: 573c51eec29f777908465ece50967642
+    sha256: 90be2723f4d06e248bb8c3f119addeee9b0e31371d8cf8c5dec4da280d8ff7cc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/526/975/GCF_025526975.1_Fimjon1/GCF_025526975.1_Fimjon1_assembly_report.txt
+    md5: a301b21cce70aec02e7a9d3918fd062a
+    sha256: 254810e20dbc71a22f102d1cf9fe3e1faacae649e62a4623dabfa5fe9f4cd64c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/526/975/GCF_025526975.1_Fimjon1/GCF_025526975.1_Fimjon1_protein.faa.gz
+    md5: 7586bbf992115e9f072aae9d10c0d5df
+    sha256: b112190f822cb48f47e67dd7ce51c9c1c8061bc9769e2d32629a72cc8df771c4
+    retrieved: "2026-12-07"

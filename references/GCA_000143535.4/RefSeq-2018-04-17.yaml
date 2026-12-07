@@ -1,0 +1,31 @@
+organism: Botrytis cinerea B05.10
+taxid: 332648
+assembly:
+  accession: GCF_000143535.2
+  name: ASM14353v4
+  aliases: [GCA_000143535.4]
+annotation:
+  source: RefSeq
+  release: "2018-04-17"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Syngenta Biotechnology, Inc.. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_genomic.gff.gz
+    md5: d5921c15efbb0b550c12efc1282e5d35
+    sha256: acafe1b717834014bd9e4c01ccec3184b9b65bd614a838c264a80b7340875057
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_assembly_report.txt
+    md5: c880637d9d1a1d8f1a5cbfdc0e1e78cc
+    sha256: 7190f879f13a10d386b73f6d5d0013017b050cfba065ec1c9c2a52b684b6a33a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/535/GCF_000143535.2_ASM14353v4/GCF_000143535.2_ASM14353v4_protein.faa.gz
+    md5: f1e99ba54b304b401a32be46da24a336
+    sha256: 28b24777078f225fbe70d043a1303d0eba4328b847ddcd91055b12f3c95147a5
+    retrieved: "2026-12-06"

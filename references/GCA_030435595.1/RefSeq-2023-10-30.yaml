@@ -1,0 +1,31 @@
+organism: Desarmillaria tabescens
+taxid: 1929756
+assembly:
+  accession: GCF_030435595.1
+  name: Armtab1
+  aliases: [GCA_030435595.1]
+annotation:
+  source: RefSeq
+  release: "2023-10-30"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/435/595/GCF_030435595.1_Armtab1/GCF_030435595.1_Armtab1_genomic.gff.gz
+    md5: 28c5823db77f53618b80cc5c3450939b
+    sha256: e764d4bf2c77bb7a5f64f74f1cd3b2262f15c3173f8172b37e096dfccaaf0b1b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/435/595/GCF_030435595.1_Armtab1/GCF_030435595.1_Armtab1_assembly_report.txt
+    md5: 132188d9d95d77a659604d5ec708783f
+    sha256: b4e22c781208009fa8d80e83633078076c99fb246954d092004fe50465c123e0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/435/595/GCF_030435595.1_Armtab1/GCF_030435595.1_Armtab1_protein.faa.gz
+    md5: 334cc353cf5a98d79ee810038aa16d78
+    sha256: 11c63129b1117f29b5739f1f43a930e3c271a7ff9f9ee1ddcab7fb22cff1a442
+    retrieved: "2026-12-07"

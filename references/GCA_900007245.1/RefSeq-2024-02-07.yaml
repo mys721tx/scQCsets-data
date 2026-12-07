@@ -1,0 +1,31 @@
+organism: Priceomyces carsonii
+taxid: 28549
+assembly:
+  accession: GCF_900007245.1
+  name: AQF_AC_PRJEB9495_v1
+  aliases: [GCA_900007245.1]
+annotation:
+  source: RefSeq
+  release: "2024-02-07"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Genoscope CEA. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/007/245/GCF_900007245.1_AQF_AC_PRJEB9495_v1/GCF_900007245.1_AQF_AC_PRJEB9495_v1_genomic.gff.gz
+    md5: 9f2a440822cc8b64253eac0cc85336e2
+    sha256: f77cbba5f8d4ef088f7a6ebc866b39df3e7accae23e6044cb7880bebd24be618
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/007/245/GCF_900007245.1_AQF_AC_PRJEB9495_v1/GCF_900007245.1_AQF_AC_PRJEB9495_v1_assembly_report.txt
+    md5: 449fa764f0e01542033ae96a8d434ed6
+    sha256: b6ce953b461515ec503ec3154443995145b22198be5d8c213939e2cffcbc2419
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/007/245/GCF_900007245.1_AQF_AC_PRJEB9495_v1/GCF_900007245.1_AQF_AC_PRJEB9495_v1_protein.faa.gz
+    md5: 8a0e52c68aba9917a59b76627b7e6174
+    sha256: 683bf7e74074363007874a2a9877eefa20e1c27e61611807575d2b1fceed0eeb
+    retrieved: "2026-12-06"

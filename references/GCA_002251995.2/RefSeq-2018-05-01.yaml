@@ -1,0 +1,30 @@
+organism: Wickerhamiella sorbophila
+taxid: 45607
+assembly:
+  accession: GCF_002251995.1
+  name: ASM225199v2
+  aliases: [GCA_002251995.2]
+annotation:
+  source: RefSeq
+  release: "2018-05-01"
+mito: NW_020193996.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by KRIBB. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/251/995/GCF_002251995.1_ASM225199v2/GCF_002251995.1_ASM225199v2_genomic.gff.gz
+    md5: 672f0e4877238026f8c40aea2680dfc8
+    sha256: 935fe5e0ccf911c04f657769ea0b8f62b2f80f45e52918854c262981e88d7579
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/251/995/GCF_002251995.1_ASM225199v2/GCF_002251995.1_ASM225199v2_assembly_report.txt
+    md5: b68cd41a446a15c3d37db23effc54355
+    sha256: 1a9f0b962b27f530f3b5020d2320fda73bc01296d81d05752228d19b2ca9406c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/251/995/GCF_002251995.1_ASM225199v2/GCF_002251995.1_ASM225199v2_protein.faa.gz
+    md5: e79d69c6eaeb23737ad0f1d6d4b6b959
+    sha256: 22314c3b418cbdf55a3e9ae93f8bca596d33f1b7326b615bd551b9ecd13399b2
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Gloeophyllum trabeum ATCC 11539
+taxid: 670483
+assembly:
+  accession: GCF_000344685.1
+  name: Glotr1_1
+  aliases: [GCA_000344685.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-02"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JGI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/344/685/GCF_000344685.1_Glotr1_1/GCF_000344685.1_Glotr1_1_genomic.gff.gz
+    md5: e0965a498a079f6360e5ba053696f02d
+    sha256: af523e22e3872e6bad400447927aca39d0f9505dabab2420fae07959ae8d0454
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/344/685/GCF_000344685.1_Glotr1_1/GCF_000344685.1_Glotr1_1_assembly_report.txt
+    md5: a6a1cf4ada9e48d61ca8d854ba0262ea
+    sha256: 7f019717b70e5aafc8520dde408c13b244750b2be808c11edd2d8c971f045a65
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/344/685/GCF_000344685.1_Glotr1_1/GCF_000344685.1_Glotr1_1_protein.faa.gz
+    md5: 61c46e4fc292aa5dc24e1b8484999d65
+    sha256: 25d210c45783113e4436b4c68a4b8e819d5a90c31a251f9936397e292e02f1d1
+    retrieved: "2026-12-07"

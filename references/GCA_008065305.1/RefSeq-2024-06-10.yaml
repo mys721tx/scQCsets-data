@@ -1,0 +1,31 @@
+organism: Cutaneotrichosporon oleaginosum
+taxid: 879819
+assembly:
+  accession: GCF_008065305.1
+  name: ASM806530v1
+  aliases: [GCA_008065305.1]
+annotation:
+  source: RefSeq
+  release: "2024-06-10"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Ruhr-University Bochum. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/065/305/GCF_008065305.1_ASM806530v1/GCF_008065305.1_ASM806530v1_genomic.gff.gz
+    md5: d3f1dd705d69ce3847cf1ce13837c15f
+    sha256: 6d61276e31108d8a5e46734d1c813042d1c054e24afd1ece18876c3d3c13484d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/065/305/GCF_008065305.1_ASM806530v1/GCF_008065305.1_ASM806530v1_assembly_report.txt
+    md5: 73dfec9f3e428d611e0e29ba8cf2dde8
+    sha256: 493dd518920aeb324d37939a4ff583d0451d62a9363e53e9f989fcd8e5ee7ec7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/065/305/GCF_008065305.1_ASM806530v1/GCF_008065305.1_ASM806530v1_protein.faa.gz
+    md5: 5e73660ea07378ebe058a2378f2ba295
+    sha256: 275459ff2e9532b7d09c4eca47254ccd106e59ab38a215e10ccdbb331d629e3c
+    retrieved: "2026-12-07"

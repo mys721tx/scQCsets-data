@@ -1,0 +1,31 @@
+organism: Mycena indigotica
+taxid: 2126181
+assembly:
+  accession: GCF_014461135.1
+  name: ASM1446113v1
+  aliases: [GCA_014461135.1]
+annotation:
+  source: RefSeq
+  release: "2020-11-09"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Academia Sinica. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/461/135/GCF_014461135.1_ASM1446113v1/GCF_014461135.1_ASM1446113v1_genomic.gff.gz
+    md5: ccf24e17f4d9cb3bd7f6d6b94c855995
+    sha256: bedbe7527387187b753cdb087cba09f43b5ff3b8fe8fd8ee0c5feb7d3113cba8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/461/135/GCF_014461135.1_ASM1446113v1/GCF_014461135.1_ASM1446113v1_assembly_report.txt
+    md5: e41b1f727c4b0f976b9e9f69dd061d4d
+    sha256: 252e8cf355517cbad46aea02958f6cdefa9c6659bca5fd4b58784fa1b2828628
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/461/135/GCF_014461135.1_ASM1446113v1/GCF_014461135.1_ASM1446113v1_protein.faa.gz
+    md5: 56f3259983c270f93a63fe5a97d0ac26
+    sha256: a860d55dd9ad501f758486d938774ab53c3b73a4dfea636b004590a47913e52b
+    retrieved: "2026-12-07"

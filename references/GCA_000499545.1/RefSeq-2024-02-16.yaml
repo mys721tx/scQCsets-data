@@ -1,0 +1,32 @@
+organism: Eimeria tenella
+taxid: 5802
+assembly:
+  accession: GCF_000499545.2
+  name: ETH001
+  aliases: [GCA_000499545.1]
+annotation:
+  source: RefSeq
+  release: "2024-02-16"
+mito: null
+plastid: NC_004823.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by SC. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/499/545/GCF_000499545.2_ETH001/GCF_000499545.2_ETH001_genomic.gff.gz
+    md5: 3008cbf50a211f42b3fd91ab8713bf15
+    sha256: 92c241c1643106e2e0c707805371fd92d91581d536efcb5d2aeb7d3ffd8a8433
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/499/545/GCF_000499545.2_ETH001/GCF_000499545.2_ETH001_assembly_report.txt
+    md5: 771184a9d60c46169c9a6b95fec4db36
+    sha256: aa026f7d25b9224814ededc601b49581febfa34bc80d8a3148733d941787a0d4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/499/545/GCF_000499545.2_ETH001/GCF_000499545.2_ETH001_protein.faa.gz
+    md5: 302f5f31a8d15ec410804be6aefd2d01
+    sha256: f6e96aeaea53abcd44277b5b523993462653ec0991b27ed009d57e3490d4ad2e
+    retrieved: "2026-12-06"

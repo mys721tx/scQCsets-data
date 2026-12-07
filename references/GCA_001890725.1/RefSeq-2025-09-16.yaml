@@ -1,0 +1,31 @@
+organism: Aspergillus wentii DTO 134E9
+taxid: 1073089
+assembly:
+  accession: GCF_001890725.1
+  name: Aspwe1
+  aliases: [GCA_001890725.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/725/GCF_001890725.1_Aspwe1/GCF_001890725.1_Aspwe1_genomic.gff.gz
+    md5: ca8b3b80706cfad93cefd0595f099324
+    sha256: cd45c40e7b159965e4a7fe6bf715072c4d147c1a74fa59e097774f0953fffe3b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/725/GCF_001890725.1_Aspwe1/GCF_001890725.1_Aspwe1_assembly_report.txt
+    md5: 4485dcc988b6425630129bd8c973bc2c
+    sha256: 9abee44992459d191ce92ea0bacfa8cb3155f210a494251a7f361bda729fe296
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/725/GCF_001890725.1_Aspwe1/GCF_001890725.1_Aspwe1_protein.faa.gz
+    md5: df0202183fe02ab577ce3e26a5903c29
+    sha256: 062b288ee376585ed40994b05c6877886d70327878e7d861c625bc07db45ed0e
+    retrieved: "2026-12-06"

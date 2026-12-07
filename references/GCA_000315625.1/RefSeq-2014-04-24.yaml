@@ -1,0 +1,31 @@
+organism: Guillardia theta CCMP2712
+taxid: 905079
+assembly:
+  accession: GCF_000315625.1
+  name: Guith1
+  aliases: [GCA_000315625.1]
+annotation:
+  source: RefSeq
+  release: "2014-04-24"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/315/625/GCF_000315625.1_Guith1/GCF_000315625.1_Guith1_genomic.gff.gz
+    md5: 6ba7be1d7e72a71c54f9a27b011e2f3b
+    sha256: 2be678d2b8dfe0490b541f0a4b1acd3e18a53780bae3c774884e9c505123f131
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/315/625/GCF_000315625.1_Guith1/GCF_000315625.1_Guith1_assembly_report.txt
+    md5: 403d617e9aff2a0d6561629366303140
+    sha256: 4ab1dd7fba1924e2dca1d8a05ab05a4812367399ec031861a968a235293a21e8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/315/625/GCF_000315625.1_Guith1/GCF_000315625.1_Guith1_protein.faa.gz
+    md5: 083d4a0885206b07e9e04f9475074002
+    sha256: a08b3198877b8f1a4e430eae20a062e213540787d19b501a6ae88ff9b615bb81
+    retrieved: "2026-12-07"

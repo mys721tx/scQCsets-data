@@ -1,0 +1,31 @@
+organism: Alternaria alternata
+taxid: 5599
+assembly:
+  accession: GCF_001642055.1
+  name: Altal1
+  aliases: [GCA_001642055.1]
+annotation:
+  source: RefSeq
+  release: "2016-09-26"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/055/GCF_001642055.1_Altal1/GCF_001642055.1_Altal1_genomic.gff.gz
+    md5: 7c0f45c484003936a29d5327bfa71aa9
+    sha256: a33e56ad23cacf994efe8dca8dc2364b5066b1e55ec2327d82b9872b816d7b6d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/055/GCF_001642055.1_Altal1/GCF_001642055.1_Altal1_assembly_report.txt
+    md5: dcca2701a60cabc3d64ffeb641be4286
+    sha256: dbdcb40056b2c546e58ee86c977b2690969062a6f4efa6fb17b77f447c9af30b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/642/055/GCF_001642055.1_Altal1/GCF_001642055.1_Altal1_protein.faa.gz
+    md5: f88a398fb501dcbd11c9f6bd802b3ec9
+    sha256: 6e3aef2fdb383102ff9d3e80335936c49c1d48fe6d1cdd81e5f5040637d7bf65
+    retrieved: "2026-12-06"

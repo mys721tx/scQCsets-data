@@ -1,0 +1,31 @@
+organism: Fusarium redolens
+taxid: 48865
+assembly:
+  accession: GCF_020744475.1
+  name: Fusre1
+  aliases: [GCA_020744475.1]
+annotation:
+  source: RefSeq
+  release: "2022-01-28"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/744/475/GCF_020744475.1_Fusre1/GCF_020744475.1_Fusre1_genomic.gff.gz
+    md5: af15a0caf30f951097987f3237847ba8
+    sha256: 1e52c1b8d3ad867abf29817d01800e8d88b7e5ba648e2db85f4244e72b247b23
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/744/475/GCF_020744475.1_Fusre1/GCF_020744475.1_Fusre1_assembly_report.txt
+    md5: 209c08d050aaf98884e08dffb15a301d
+    sha256: b30c8f925ed0d5eea28b3e05717600f71c100f0026b384c3d7d71ef6e204c966
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/744/475/GCF_020744475.1_Fusre1/GCF_020744475.1_Fusre1_protein.faa.gz
+    md5: fece9e7cd85363ac85e2b6f7ed444af0
+    sha256: 604cdfa96a35716192b2bf5615a935e0d1cf94b3610f009a3ec0df3b940702ef
+    retrieved: "2026-12-07"

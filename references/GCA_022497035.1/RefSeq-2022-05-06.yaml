@@ -1,0 +1,31 @@
+organism: Daldinia vernicosa
+taxid: 114800
+assembly:
+  accession: GCF_022497035.1
+  name: Dalver1
+  aliases: [GCA_022497035.1]
+annotation:
+  source: RefSeq
+  release: "2022-05-06"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/497/035/GCF_022497035.1_Dalver1/GCF_022497035.1_Dalver1_genomic.gff.gz
+    md5: d4b15edae127fb41cbc2dfd064821457
+    sha256: 27eea414ac79968a1e9279c4c7a3c841d5e9a708f57b683efbf8d119b3a66dc3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/497/035/GCF_022497035.1_Dalver1/GCF_022497035.1_Dalver1_assembly_report.txt
+    md5: 36265ea1a20b6b00356367c87d83e33a
+    sha256: c452e284f0e27c0324afe903972a9d2e38b46581c14ce47cba30b3de2f8522ef
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/497/035/GCF_022497035.1_Dalver1/GCF_022497035.1_Dalver1_protein.faa.gz
+    md5: 24ad54c2bc53ec39fdf073f5d6975233
+    sha256: 99582456a42066a1dfd3955c4f84deb0db06bb324a07a55f6a94a414d9dbf783
+    retrieved: "2026-12-07"

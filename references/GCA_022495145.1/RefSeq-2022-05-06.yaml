@@ -1,0 +1,31 @@
+organism: Xylaria bambusicola
+taxid: 326684
+assembly:
+  accession: GCF_022495145.1
+  name: Xylbam139988_1
+  aliases: [GCA_022495145.1]
+annotation:
+  source: RefSeq
+  release: "2022-05-06"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/495/145/GCF_022495145.1_Xylbam139988_1/GCF_022495145.1_Xylbam139988_1_genomic.gff.gz
+    md5: 2652a8137ed5b37b2dcd4fb8d75df9a9
+    sha256: 7bae9c17fd47f6fc29572d1054f5436a5f93ecff965df05c5a5841f22b29501f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/495/145/GCF_022495145.1_Xylbam139988_1/GCF_022495145.1_Xylbam139988_1_assembly_report.txt
+    md5: ed2ef7981f1b15f171c6a76c73dea33f
+    sha256: 102589081d8c547ffe92295f38aa80cf948c5c7e1dfd378909623f54228ef669
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/495/145/GCF_022495145.1_Xylbam139988_1/GCF_022495145.1_Xylbam139988_1_protein.faa.gz
+    md5: 0a5ea7f6b77fa93e61179c7b14809d05
+    sha256: ce091c5476e407591e2570831be9e770cb0dc4e50a75741d494648f0a251fe90
+    retrieved: "2026-12-07"

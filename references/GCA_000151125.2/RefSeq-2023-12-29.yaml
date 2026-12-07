@@ -1,0 +1,31 @@
+organism: Trichophyton benhamiae CBS 112371
+taxid: 663331
+assembly:
+  accession: GCF_000151125.1
+  name: ASM15112v2
+  aliases: [GCA_000151125.2]
+annotation:
+  source: RefSeq
+  release: "2023-12-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Arthroderma Genome Sequencing Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/125/GCF_000151125.1_ASM15112v2/GCF_000151125.1_ASM15112v2_genomic.gff.gz
+    md5: 57482c10b807d80f2a159507a2672fa2
+    sha256: e7aa5f29da42eef3f20f79076ef8434817c59d3f2368a069f2be3f8369fa458a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/125/GCF_000151125.1_ASM15112v2/GCF_000151125.1_ASM15112v2_assembly_report.txt
+    md5: 585a19f7b31f705f62205cb5de776604
+    sha256: 71ec5e60c43d8792a89c9616bfdb545ecb0d5e5c5b96ed8cef0726e371b69f15
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/125/GCF_000151125.1_ASM15112v2/GCF_000151125.1_ASM15112v2_protein.faa.gz
+    md5: 03f7efb53110277ee908ca1d21f19a3f
+    sha256: c4e0858fad1be5d5c40d94459e9f80f9465a4b2ef56d75107e719df6c2cdbb81
+    retrieved: "2026-12-07"

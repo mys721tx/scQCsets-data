@@ -1,0 +1,31 @@
+organism: Acanthamoeba castellanii str. Neff
+taxid: 1257118
+assembly:
+  accession: GCF_000313135.1
+  name: Acastellanii.strNEFF v1
+  aliases: [GCA_000313135.1]
+annotation:
+  source: RefSeq
+  release: "2021-10-07"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JCVI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/313/135/GCF_000313135.1_Acastellanii.strNEFF_v1/GCF_000313135.1_Acastellanii.strNEFF_v1_genomic.gff.gz
+    md5: 7fd60997be12effcafedd8ea6ee0a23a
+    sha256: cef5b5e0708505ff9391035c3b14d2124826f34afd41b12f5148ea0a86fdd974
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/313/135/GCF_000313135.1_Acastellanii.strNEFF_v1/GCF_000313135.1_Acastellanii.strNEFF_v1_assembly_report.txt
+    md5: 1f72c9465713a82eb326222664bf12af
+    sha256: a8000faada9351a8951f44c7f0049df66ba654cfcb018e657d8dd6d6ef901519
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/313/135/GCF_000313135.1_Acastellanii.strNEFF_v1/GCF_000313135.1_Acastellanii.strNEFF_v1_protein.faa.gz
+    md5: 008d0849ccb92d2de79e773bf298dd01
+    sha256: 51c52d333d42696f7046e058603245a405a4d529a1bfca2bb490a2135b002a9b
+    retrieved: "2026-12-06"

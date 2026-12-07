@@ -1,0 +1,31 @@
+organism: Entamoeba invadens IP1
+taxid: 370355
+assembly:
+  accession: GCF_000330505.1
+  name: EIA2 v2
+  aliases: [GCA_000330505.1]
+annotation:
+  source: RefSeq
+  release: "2013-03-27"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/330/505/GCF_000330505.1_EIA2_v2/GCF_000330505.1_EIA2_v2_genomic.gff.gz
+    md5: 42be5cd78f84f2bc7eeabb5b6cd6055a
+    sha256: 4ba76f30f6d6d90451e2d032e289b909adb799a3e673135cb14413fbfa0a68ac
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/330/505/GCF_000330505.1_EIA2_v2/GCF_000330505.1_EIA2_v2_assembly_report.txt
+    md5: 1cf6dcf7a8f089080822225047fcd9ba
+    sha256: 34af04de45d79705fed09b6a73af980f8a67526a5fa962a0ac34973a9f73fba7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/330/505/GCF_000330505.1_EIA2_v2/GCF_000330505.1_EIA2_v2_protein.faa.gz
+    md5: 9979aa7c6be5e2e251c604c2d5dd459d
+    sha256: fb472cdaa5c622527868c3f164f65a6b77c2bcccb80fc1482de86a5aaae6c854
+    retrieved: "2026-12-06"

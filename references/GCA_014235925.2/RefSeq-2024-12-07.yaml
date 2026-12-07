@@ -1,0 +1,31 @@
+organism: Colletotrichum truncatum
+taxid: 5467
+assembly:
+  accession: GCF_014235925.2
+  name: CTRU02v2
+  aliases: [GCA_014235925.2]
+annotation:
+  source: RefSeq
+  release: "2024-12-07"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Salamanca. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/235/925/GCF_014235925.2_CTRU02v2/GCF_014235925.2_CTRU02v2_genomic.gff.gz
+    md5: 3298b591cd355559072d6fdf629739ae
+    sha256: 14064bf81bf301b1eb1ed3794d7a5e4de6563ff077a3ebfe145ec35e6beeec5d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/235/925/GCF_014235925.2_CTRU02v2/GCF_014235925.2_CTRU02v2_assembly_report.txt
+    md5: 52eb767d13b7983397c74e904e1e13fd
+    sha256: 3d9982792707294cf6cc7a18ae66d8d90cd543c04d608bb614d2a680a19b1203
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/235/925/GCF_014235925.2_CTRU02v2/GCF_014235925.2_CTRU02v2_protein.faa.gz
+    md5: d38694a8e5c7fef33b9a8a004a5676d7
+    sha256: 9b53d191e6cde6ee5b7ccb7b145ca13ac132ed5c664b1959ee600cc2f8226edb
+    retrieved: "2026-12-06"

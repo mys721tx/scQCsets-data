@@ -1,0 +1,30 @@
+organism: Trichophyton rubrum CBS 118892
+taxid: 559305
+assembly:
+  accession: GCF_000151425.1
+  name: ASM15142v1
+  aliases: [GCA_000151425.1]
+annotation:
+  source: RefSeq
+  release: "2022-04-18"
+mito: NW_003456429.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/425/GCF_000151425.1_ASM15142v1/GCF_000151425.1_ASM15142v1_genomic.gff.gz
+    md5: 4171cc2692d3678f23beca4c4b11e999
+    sha256: 4c829548039a752d927ed01c447831134bcaa5cc69135a1c70ba699847897a6f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/425/GCF_000151425.1_ASM15142v1/GCF_000151425.1_ASM15142v1_assembly_report.txt
+    md5: a5211646f9783eb36f9a999cbbda8c7a
+    sha256: a18d65cc611b23be3d08da38bdd8e3ab509ab15de610a29b57e61e9768188aa8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/425/GCF_000151425.1_ASM15142v1/GCF_000151425.1_ASM15142v1_protein.faa.gz
+    md5: 33a65801ea2136afef8e6b01e954ce9e
+    sha256: 56699c102730a196dbcdea8eac60d1ab95b81f15e10895c07eece00c370eb32c
+    retrieved: "2026-12-06"

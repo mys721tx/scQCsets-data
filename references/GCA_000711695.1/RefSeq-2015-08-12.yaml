@@ -1,0 +1,31 @@
+organism: Tilletiaria anomala UBC 951
+taxid: 1037660
+assembly:
+  accession: GCF_000711695.1
+  name: Tilletiaria anomala UBC 951 v1.0
+  aliases: [GCA_000711695.1]
+annotation:
+  source: RefSeq
+  release: "2015-08-12"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/711/695/GCF_000711695.1_Tilletiaria_anomala_UBC_951_v1.0/GCF_000711695.1_Tilletiaria_anomala_UBC_951_v1.0_genomic.gff.gz
+    md5: 40bcb5992b7d18e552452fb71437fc50
+    sha256: 0eace1f7fef2f3eb1a13acc7735901f25fbca8cc338ca3da45af5a81b4a83be4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/711/695/GCF_000711695.1_Tilletiaria_anomala_UBC_951_v1.0/GCF_000711695.1_Tilletiaria_anomala_UBC_951_v1.0_assembly_report.txt
+    md5: 7c03af24ef9e50e07ce7bbd660921b9f
+    sha256: 91b34a797b9ec653a5518b23b6f5a4d7f39c870daf5544696e8e7901184b78d2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/711/695/GCF_000711695.1_Tilletiaria_anomala_UBC_951_v1.0/GCF_000711695.1_Tilletiaria_anomala_UBC_951_v1.0_protein.faa.gz
+    md5: 7a74b487696b12d69d4e02b02f1565bc
+    sha256: c19a022e1ffbbe4537e8df316a3ccf6f9c522b31f0c0a08416f933b0e964ddcd
+    retrieved: "2026-12-06"

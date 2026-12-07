@@ -1,0 +1,31 @@
+organism: Sugiyamaella lignohabitans
+taxid: 796027
+assembly:
+  accession: GCF_001640025.1
+  name: ASM164002v2
+  aliases: [GCA_001640025.2]
+annotation:
+  source: RefSeq
+  release: "2024-01-07"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Natural Resources and Life Sciences. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP014499.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/640/025/GCF_001640025.1_ASM164002v2/GCF_001640025.1_ASM164002v2_genomic.gff.gz
+    md5: 8a32224ccea4cc6ff13d86ff6b69a26e
+    sha256: e8091ff880d431de1b5beaf9386dc44f324b5926d2c505608f4cc7b3c3368b80
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/640/025/GCF_001640025.1_ASM164002v2/GCF_001640025.1_ASM164002v2_assembly_report.txt
+    md5: 871e55e6377010366de99aab7a528427
+    sha256: 546e571554ed2b3bb5d652c7b91cc8db4ebade5ff851276b090b5d0edf7370eb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/640/025/GCF_001640025.1_ASM164002v2/GCF_001640025.1_ASM164002v2_protein.faa.gz
+    md5: d696a80ced6210901ebe2bc61dee1f9c
+    sha256: 7a2cbd304e4ef4c7ffaf8e2dd383f95f5abfe4660e3cba0a8c736439c9a2b885
+    retrieved: "2026-12-07"

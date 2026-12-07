@@ -1,0 +1,31 @@
+organism: Aspergillus tanneri
+taxid: 1220188
+assembly:
+  accession: GCF_003426965.1
+  name: ASM342696v1
+  aliases: [GCA_003426965.1]
+annotation:
+  source: RefSeq
+  release: "2025-09-16"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JCVI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/426/965/GCF_003426965.1_ASM342696v1/GCF_003426965.1_ASM342696v1_genomic.gff.gz
+    md5: c7246de0ef8df0da8a37fcb3a7c06a22
+    sha256: 78b6eb52b690d2b08f9486e3a51769e94633243c1140ba7ead850545b7268f8a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/426/965/GCF_003426965.1_ASM342696v1/GCF_003426965.1_ASM342696v1_assembly_report.txt
+    md5: 3bd0a31e97c50f8d574c8f27c4d39714
+    sha256: b9ed8b966472b3b7b9657bbbbb8d3f3346d8bee63b853fe08a268ee9964e41f4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/426/965/GCF_003426965.1_ASM342696v1/GCF_003426965.1_ASM342696v1_protein.faa.gz
+    md5: aaaa99458c2b24184972328f11c5b9ec
+    sha256: 83352ec8e5660c5137b794de4d7c25bea4ee6c4b98a1b5fc7fa45d2fdd0605c8
+    retrieved: "2026-12-07"

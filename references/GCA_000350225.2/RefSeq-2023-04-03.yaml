@@ -1,0 +1,32 @@
+organism: Chondrus crispus
+taxid: 2769
+assembly:
+  accession: GCF_000350225.1
+  name: ASM35022v2
+  aliases: [GCA_000350225.2]
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: null
+plastid: NC_020795.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/350/225/GCF_000350225.1_ASM35022v2/GCF_000350225.1_ASM35022v2_genomic.gff.gz
+    md5: f94bbe11c2b795524f04b2678e8274f4
+    sha256: c0805505e1fe94c6d5c954eca0eb5ab55458bd6a92ea3039683470f0f4cd95b2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/350/225/GCF_000350225.1_ASM35022v2/GCF_000350225.1_ASM35022v2_assembly_report.txt
+    md5: 58c81c64807b3a9eb486f94346a1dab8
+    sha256: fa9a94e3101702aaee8d541d9b73da9fd733275d1ce6e77a7b253ebcae6c381d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/350/225/GCF_000350225.1_ASM35022v2/GCF_000350225.1_ASM35022v2_protein.faa.gz
+    md5: 1c1c3cbb35651912f984bcc09195d006
+    sha256: ea88bed411834c6172d65e13f62d7bf3892f18b4619d896d4d0ae36968da8468
+    retrieved: "2026-12-06"

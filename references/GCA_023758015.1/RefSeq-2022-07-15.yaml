@@ -1,0 +1,31 @@
+organism: Alternaria viburni
+taxid: 566460
+assembly:
+  accession: GCF_023758015.1
+  name: ASM2375801v1
+  aliases: [GCA_023758015.1]
+annotation:
+  source: RefSeq
+  release: "2022-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Cornell University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/015/GCF_023758015.1_ASM2375801v1/GCF_023758015.1_ASM2375801v1_genomic.gff.gz
+    md5: 76ed815c2523b38a3c36865eb06402dc
+    sha256: 5e3a08bbab53ef602c7989b2801a6baa3e2574c2192019f8d5aba0a7067e2cb7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/015/GCF_023758015.1_ASM2375801v1/GCF_023758015.1_ASM2375801v1_assembly_report.txt
+    md5: ef353c6964336913df911312130aae42
+    sha256: 7f68093c40d42e3d64d8eabcbfd436cc915c00c5549093acae05f9ef2015d0c1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/758/015/GCF_023758015.1_ASM2375801v1/GCF_023758015.1_ASM2375801v1_protein.faa.gz
+    md5: ba1c463d94a285f3f12e01ab9acb4e98
+    sha256: 73a73a3d50e60497b5d03a68d579ef22fc513dfef21a933409a08fff5679a2c2
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Ogataea parapolymorpha DL-1
+taxid: 871575
+assembly:
+  accession: GCF_000187245.1
+  name: Hansenula_2
+  aliases: [GCA_000187245.3]
+annotation:
+  source: RefSeq
+  release: "2023-12-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Centre. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/187/245/GCF_000187245.1_Hansenula_2/GCF_000187245.1_Hansenula_2_genomic.gff.gz
+    md5: 3e13f742c17ad9a2285f1f358d77d8c0
+    sha256: abf76feb47d8b47447d8cb96b9cb22fc3ae95b88dfe410ab73460351af2f5e5c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/187/245/GCF_000187245.1_Hansenula_2/GCF_000187245.1_Hansenula_2_assembly_report.txt
+    md5: acf987ece6a1d4d14f0b3998f5393f6a
+    sha256: e534c29d7e6c8d56453c29f37617ce5d13dba3b4d05f9d94da8a99ac92888e5d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/187/245/GCF_000187245.1_Hansenula_2/GCF_000187245.1_Hansenula_2_protein.faa.gz
+    md5: 58f1f233170e95c4b935ec323aa8be2e
+    sha256: daa9bd4ae9c7c4ae717f8e6fd180fb45e5088be45f9b3b4117b9ff6b7bc00305
+    retrieved: "2026-12-07"

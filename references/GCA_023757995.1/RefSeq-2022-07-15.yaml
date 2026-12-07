@@ -1,0 +1,31 @@
+organism: Alternaria metachromatica
+taxid: 283354
+assembly:
+  accession: GCF_023757995.1
+  name: ASM2375799v1
+  aliases: [GCA_023757995.1]
+annotation:
+  source: RefSeq
+  release: "2022-07-15"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Cornell University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/757/995/GCF_023757995.1_ASM2375799v1/GCF_023757995.1_ASM2375799v1_genomic.gff.gz
+    md5: 546ad4260de4925bcb7934c4fd17e68d
+    sha256: 7dda63c2f9cd536a51cc8831d3dd11d1e7a2782d960d92deb9b2c6c0b5f92214
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/757/995/GCF_023757995.1_ASM2375799v1/GCF_023757995.1_ASM2375799v1_assembly_report.txt
+    md5: f6259ef8d784d2e0b21cca6ecf86a4a7
+    sha256: 82e989f612f5680ae4ecb2fa5ea493f929ea503a3bbe8c0e7cc499ded23b85bd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/757/995/GCF_023757995.1_ASM2375799v1/GCF_023757995.1_ASM2375799v1_protein.faa.gz
+    md5: 33e05382db95cd60e548c72bbc8dbe4f
+    sha256: 2338b005f082a18987ae02a1b369b01445c9de271b347592d7364a0035b6ff67
+    retrieved: "2026-12-07"

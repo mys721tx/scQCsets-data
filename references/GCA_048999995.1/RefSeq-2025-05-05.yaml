@@ -1,0 +1,30 @@
+organism: Berkeleyomyces rouxiae
+taxid: 2035830
+assembly:
+  accession: GCF_048999995.1
+  name: ASM4899999v1
+  aliases: [GCA_048999995.1]
+annotation:
+  source: RefSeq
+  release: "2025-05-05"
+mito: NW_027396490.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by The University of Queensland. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/999/995/GCF_048999995.1_ASM4899999v1/GCF_048999995.1_ASM4899999v1_genomic.gff.gz
+    md5: 32843fb5421334f9d92382ea286d056d
+    sha256: 80c3c539bfb63a79f1f837e48f999b96db494390fa132b0b34616a91c80ce3c6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/999/995/GCF_048999995.1_ASM4899999v1/GCF_048999995.1_ASM4899999v1_assembly_report.txt
+    md5: 9ab77568d4aa4eaf8e7007b333f51e1d
+    sha256: a14acfd3f4804767e536f9dc1556cce78967db0b13552eae6a2b25002fd3c596
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/048/999/995/GCF_048999995.1_ASM4899999v1/GCF_048999995.1_ASM4899999v1_protein.faa.gz
+    md5: 5bcf68283f2cc0170ce74e68717e3bf1
+    sha256: f289d9f2544e1f3829db20abf41bdf0abe0817036f883dbc70d7f2c047eceb8f
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Drechmeria coniospora
+taxid: 98403
+assembly:
+  accession: GCF_001625195.1
+  name: ASM162519v1
+  aliases: [GCA_001625195.1]
+annotation:
+  source: RefSeq
+  release: "2021-04-20"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Biotechnology Research Institute, Chinese Academy of Agricultural Sciences. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/625/195/GCF_001625195.1_ASM162519v1/GCF_001625195.1_ASM162519v1_genomic.gff.gz
+    md5: b7ad5c39e1e162377fbbf31effda396c
+    sha256: 1f086329eb7b223009d5a4b7b8d244d8d25e1026e3661bf2bf5b3b60843796bb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/625/195/GCF_001625195.1_ASM162519v1/GCF_001625195.1_ASM162519v1_assembly_report.txt
+    md5: 8921f7e425f6f43b18298bcf0b26da40
+    sha256: f7f56175f9658bee4dab1eccb64ca8bf6969abba67eb1201efe0ac4fead10213
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/625/195/GCF_001625195.1_ASM162519v1/GCF_001625195.1_ASM162519v1_protein.faa.gz
+    md5: 9ec8de0ac9121af4ec4b2f21b95f3578
+    sha256: 81441fcc48736e77ab2de6120ec2ca5f34df6caebc1d061d9b5964dbbfaaa8b8
+    retrieved: "2026-12-07"

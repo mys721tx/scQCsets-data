@@ -1,0 +1,30 @@
+organism: Zygotorulaspora mrakii
+taxid: 42260
+assembly:
+  accession: GCF_013402915.1
+  name: ASM1340291v1
+  aliases: [GCA_013402915.1]
+annotation:
+  source: RefSeq
+  release: "2025-07-15"
+mito: NW_023500906.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University College Dublin. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/402/915/GCF_013402915.1_ASM1340291v1/GCF_013402915.1_ASM1340291v1_genomic.gff.gz
+    md5: b6a1b814064d3c61447500b79038a236
+    sha256: 1997a3c86751e61ad7987796d13ebc50f0803aa1351cb5c30e7a352153182df8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/402/915/GCF_013402915.1_ASM1340291v1/GCF_013402915.1_ASM1340291v1_assembly_report.txt
+    md5: 683792c934a0ddfdb450d950d86496e5
+    sha256: 2a61808a3b8eb7530eb116f05ddca72c33b761b8c3e60bcb90fa4009492e9e70
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/402/915/GCF_013402915.1_ASM1340291v1/GCF_013402915.1_ASM1340291v1_protein.faa.gz
+    md5: 68bc4ea16779c8e940af849155717513
+    sha256: dd885968b4e3240a978524b3bc9f900f2a097af3c3df9c7c2575485f9ebb4ae5
+    retrieved: "2026-12-06"

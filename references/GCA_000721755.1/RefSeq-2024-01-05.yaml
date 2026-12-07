@@ -1,0 +1,31 @@
+organism: Aureobasidium subglaciale EXF-2481
+taxid: 1043005
+assembly:
+  accession: GCF_000721755.1
+  name: Aureobasidium pullulans var. subglaciale EXF-2481 v1.0
+  aliases: [GCA_000721755.1]
+annotation:
+  source: RefSeq
+  release: "2024-01-05"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JGI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/721/755/GCF_000721755.1_Aureobasidium_pullulans_var._subglaciale_EXF-2481_v1.0/GCF_000721755.1_Aureobasidium_pullulans_var._subglaciale_EXF-2481_v1.0_genomic.gff.gz
+    md5: 7280acbc20d1b9724f055ae318bbbf1f
+    sha256: a6dab57141768f7e36471e3975ce18091f8a65c869f46bf0cced7cc30f43b7f9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/721/755/GCF_000721755.1_Aureobasidium_pullulans_var._subglaciale_EXF-2481_v1.0/GCF_000721755.1_Aureobasidium_pullulans_var._subglaciale_EXF-2481_v1.0_assembly_report.txt
+    md5: daee3240ab29d759c154ecb5e3b08e41
+    sha256: 2d2c9b24691212b140b2540034da48595522c80ab938a108bf231bc6ee6b3260
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/721/755/GCF_000721755.1_Aureobasidium_pullulans_var._subglaciale_EXF-2481_v1.0/GCF_000721755.1_Aureobasidium_pullulans_var._subglaciale_EXF-2481_v1.0_protein.faa.gz
+    md5: efdcc26af4f7786ffe231c6b2b9643be
+    sha256: 939d84b619dc2225ebe2b807ce53c06ecb359ad1f49bebcb7482576d58018026
+    retrieved: "2026-12-07"

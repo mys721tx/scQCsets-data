@@ -1,0 +1,31 @@
+organism: Schistosoma mansoni
+taxid: 6183
+assembly:
+  accession: GCF_000237925.1
+  name: ASM23792v2
+  aliases: [GCA_000237925.2]
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Schistosoma Genome Network. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome HE601612.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/237/925/GCF_000237925.1_ASM23792v2/GCF_000237925.1_ASM23792v2_genomic.gff.gz
+    md5: 41e0077c1e63c44ccc6cfa57a2060aca
+    sha256: 4b4207e46e45c4a5d74a43a343e9d57c30dc9928e51fcb787d6a1f47f5fe0af7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/237/925/GCF_000237925.1_ASM23792v2/GCF_000237925.1_ASM23792v2_assembly_report.txt
+    md5: 8a58920dba470f6e1e36b0b69b3d5241
+    sha256: e86cd1c43e1afd3d65dd133913df759a5793c33fb17a09105185a678d4cd2350
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/237/925/GCF_000237925.1_ASM23792v2/GCF_000237925.1_ASM23792v2_protein.faa.gz
+    md5: 070b248942e5110e56032884912adc74
+    sha256: 6b3359af1f896e62a4344e5a1f0e923f27965c1cd2e610ee74ece425658f85ca
+    retrieved: "2026-12-06"

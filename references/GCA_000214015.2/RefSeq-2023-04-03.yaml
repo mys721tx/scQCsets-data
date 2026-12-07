@@ -1,0 +1,31 @@
+organism: Ostreococcus tauri
+taxid: 70448
+assembly:
+  accession: GCF_000214015.3
+  name: version 140606
+  aliases: [GCA_000214015.2]
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: NC_008290.1
+plastid: NC_008289.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Laboratoire Arago, France. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/214/015/GCF_000214015.3_version_140606/GCF_000214015.3_version_140606_genomic.gff.gz
+    md5: 1a04c2a63af80f353bf7f12db41d222a
+    sha256: 25c8555e525fa41b3e1d548922d21aae981784d2666ff8b39d2abd7673662d7a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/214/015/GCF_000214015.3_version_140606/GCF_000214015.3_version_140606_assembly_report.txt
+    md5: 24d8e45fe43c06796417aa116ad71aa0
+    sha256: 5f8a8839f93d3023603e8c570f8579627cda0120e74d24a1c21cbc16a0c04bb1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/214/015/GCF_000214015.3_version_140606/GCF_000214015.3_version_140606_protein.faa.gz
+    md5: 69148d01700da46f43d76f91d1d6fcfb
+    sha256: 7aeb39ca9e71715ac2a9c7e21eddbbec03bf02adc2bf5885f9a17cdb8f4b0ced
+    retrieved: "2026-12-07"

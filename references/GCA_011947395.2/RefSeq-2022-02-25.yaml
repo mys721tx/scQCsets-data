@@ -1,0 +1,31 @@
+organism: Colletotrichum karsti
+taxid: 1095194
+assembly:
+  accession: GCF_011947395.1
+  name: ASM1194739v2
+  aliases: [GCA_011947395.2]
+annotation:
+  source: RefSeq
+  release: "2022-02-25"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Central South University of Forestry and Technology. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/947/395/GCF_011947395.1_ASM1194739v2/GCF_011947395.1_ASM1194739v2_genomic.gff.gz
+    md5: 9ae866b1eda26309a3e2112386f94d88
+    sha256: ed05726587040f9ae0548cf7570ebab0075e20a30285dd18b3a8c5708347a971
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/947/395/GCF_011947395.1_ASM1194739v2/GCF_011947395.1_ASM1194739v2_assembly_report.txt
+    md5: 1b53715388cb0fa50a7a9f9d2388e6af
+    sha256: 8a22f0abb690c849a2477e6ea17615e04eb618f481746b98df6f3a5950599329
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/011/947/395/GCF_011947395.1_ASM1194739v2/GCF_011947395.1_ASM1194739v2_protein.faa.gz
+    md5: 71c755beccf2f469d632b87d5065ecc5
+    sha256: 2b80e789e9016c752cc508089fa9bb4208daacad67d9e7b6ce3184efa1b96d09
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Spizellomyces punctatus DAOM BR117
+taxid: 645134
+assembly:
+  accession: GCF_000182565.1
+  name: S_punctatus_V1
+  aliases: [GCA_000182565.2]
+annotation:
+  source: RefSeq
+  release: "2022-04-18"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/565/GCF_000182565.1_S_punctatus_V1/GCF_000182565.1_S_punctatus_V1_genomic.gff.gz
+    md5: c24736f9c48ac0e6f997468699757df5
+    sha256: 1d7ddf76ebc8c882dc141b3f5c62ed9cd2311119ded72716bbb85b2e900fa2ac
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/565/GCF_000182565.1_S_punctatus_V1/GCF_000182565.1_S_punctatus_V1_assembly_report.txt
+    md5: 0ec91e0975bad28b398a347999f251b1
+    sha256: 7d7023a5c8c74767d9d5b3999352f0b7f0397e540b32837c35bc4ac761aebca8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/565/GCF_000182565.1_S_punctatus_V1/GCF_000182565.1_S_punctatus_V1_protein.faa.gz
+    md5: b8290260a11096a5bef483fc4ee384cf
+    sha256: 399e9f3907b259941244aebba1d40617d9b129cc19d3212b32c729b52eee2562
+    retrieved: "2026-12-07"

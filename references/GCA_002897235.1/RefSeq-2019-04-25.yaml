@@ -1,0 +1,31 @@
+organism: Babesia ovata
+taxid: 189622
+assembly:
+  accession: GCF_002897235.1
+  name: Bovata_7.1
+  aliases: [GCA_002897235.1]
+annotation:
+  source: RefSeq
+  release: "2019-04-25"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Research Center for Zoonosis Control, Hokkaido univ. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/897/235/GCF_002897235.1_Bovata_7.1/GCF_002897235.1_Bovata_7.1_genomic.gff.gz
+    md5: 32bb53f7e46b40168546b1c50d9e89be
+    sha256: 5dd36aab152b95bed68bdb80bcf9f43fdfc654cc227a98477e9d7cacddd502e3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/897/235/GCF_002897235.1_Bovata_7.1/GCF_002897235.1_Bovata_7.1_assembly_report.txt
+    md5: bf1c804ec11c3b169c184cd92e2c3687
+    sha256: 8d71a2531f785b222f7cf302572ff9c624c64624003dec5e79f7ee48dd35a335
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/897/235/GCF_002897235.1_Bovata_7.1/GCF_002897235.1_Bovata_7.1_protein.faa.gz
+    md5: d9677cd59bd7aa0d55f8fca303fcc9f9
+    sha256: 47c2fb5e4b55c36c859dfbf994f07cee0b51a50990feade4c5250877e508780d
+    retrieved: "2026-12-07"

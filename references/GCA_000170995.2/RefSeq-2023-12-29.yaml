@@ -1,0 +1,31 @@
+organism: Trichoderma virens Gv29-8
+taxid: 413071
+assembly:
+  accession: GCF_000170995.1
+  name: TRIVI v2.0
+  aliases: [GCA_000170995.2]
+annotation:
+  source: RefSeq
+  release: "2023-12-29"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/170/995/GCF_000170995.1_TRIVI_v2.0/GCF_000170995.1_TRIVI_v2.0_genomic.gff.gz
+    md5: 5e45bf6fd0192654771f756ce8f27814
+    sha256: d713603673ea98fdce4043fc4df52f3dabf61bd0cc36f14fb539db2863305edd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/170/995/GCF_000170995.1_TRIVI_v2.0/GCF_000170995.1_TRIVI_v2.0_assembly_report.txt
+    md5: b6931995e81858ff4a48bccc8169a82b
+    sha256: 1bb3be023ef9ff2e3ae8c1d30b83ac40aec60b158023217efc711e85c8dd4a32
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/170/995/GCF_000170995.1_TRIVI_v2.0/GCF_000170995.1_TRIVI_v2.0_protein.faa.gz
+    md5: eb3d2b635a3522ec0684c2f9ccaf92b0
+    sha256: a1cc79d9274c86f06b62f238581ead3d22855a06d89f8df060b8019f2a23a003
+    retrieved: "2026-12-06"

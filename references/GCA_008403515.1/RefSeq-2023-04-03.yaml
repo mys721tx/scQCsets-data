@@ -1,0 +1,31 @@
+organism: Naegleria fowleri
+taxid: 5763
+assembly:
+  accession: GCF_008403515.1
+  name: ASM840351v1
+  aliases: [GCA_008403515.1]
+annotation:
+  source: RefSeq
+  release: "2023-04-03"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Bern. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CM017920.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/403/515/GCF_008403515.1_ASM840351v1/GCF_008403515.1_ASM840351v1_genomic.gff.gz
+    md5: cb34244bc492081ff2eaee37c0dc9eed
+    sha256: 13b6479a2c4260124258f2d5b3e993b141fd1ab51a99666b621bf9cc13cec6fa
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/403/515/GCF_008403515.1_ASM840351v1/GCF_008403515.1_ASM840351v1_assembly_report.txt
+    md5: 89c06bb57bcc58ba9294ea17611d8b2c
+    sha256: f2a11a7487b1f700e1ddb050ffd77d719df49ac525bf0b9e59ae8d0cb1296814
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/008/403/515/GCF_008403515.1_ASM840351v1/GCF_008403515.1_ASM840351v1_protein.faa.gz
+    md5: 489d0c2c9a30513521691266fdd608b0
+    sha256: 8aeaf3b1f1c26f72d0b23f52c25511c97b4d2052a62c32041370704998998ff9
+    retrieved: "2026-12-06"

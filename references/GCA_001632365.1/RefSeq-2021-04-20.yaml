@@ -1,0 +1,31 @@
+organism: Laetiporus sulphureus 93-53
+taxid: 1314785
+assembly:
+  accession: GCF_001632365.1
+  name: Laesu1
+  aliases: [GCA_001632365.1]
+annotation:
+  source: RefSeq
+  release: "2021-04-20"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/632/365/GCF_001632365.1_Laesu1/GCF_001632365.1_Laesu1_genomic.gff.gz
+    md5: c23edb2b7fa8e5dedbbaf651420ed0a3
+    sha256: 8b1548c55ab289d5499025991f5df26724635b22a1399290e15810f7dcbdd4f5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/632/365/GCF_001632365.1_Laesu1/GCF_001632365.1_Laesu1_assembly_report.txt
+    md5: 00b8f0e4408133872ed5a3f934664857
+    sha256: 2e40c018e757ca8f224c14dbf0fca867c85b219222e2c2bfb6096343400bea2f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/632/365/GCF_001632365.1_Laesu1/GCF_001632365.1_Laesu1_protein.faa.gz
+    md5: aeba17758d56fd7867e95e1471a013e7
+    sha256: 5da74e622a386177108cb640551ae1abe59b2696a8020ee5e6229cf1fad65494
+    retrieved: "2026-12-06"
