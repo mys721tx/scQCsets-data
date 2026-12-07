@@ -1,0 +1,21 @@
+organism: Spodoptera frugiperda
+taxid: 7108
+assembly:
+  accession: NC_027836.1
+  name: NC_027836.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027836.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Spodoptera frugiperda mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027836.1&rettype=gff3&retmode=text
+    file: NC_027836.1.gff3
+    sha256: 8276f9402224070f9c3c1550b91d81aec415f4440f6db2c78ccb746bd7e88ea8
+    md5: 07b7f03a7130f38764594997f420cd8d
+    retrieved: "2026-12-06"

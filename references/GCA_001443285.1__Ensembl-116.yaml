@@ -1,0 +1,30 @@
+organism: Poecilia latipinna
+taxid: 48699
+assembly:
+  accession: GCA_001443285.1
+  name: P_latipinna-1.0
+  aliases: [GCF_001443285.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/poecilia_latipinna/Poecilia_latipinna.P_latipinna-1.0.116.gff3.gz
+    sum: 27281 10304
+    sha256: 22fc4bb398a1fa8aa4b0989651aad8465ddd89fb45216cd17870ebba5d05f37d
+    md5: 0c498ee377cf8adaa55e153b77c670a9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/443/285/GCA_001443285.1_P_latipinna-1.0/GCA_001443285.1_P_latipinna-1.0_assembly_report.txt
+    md5: bef1801fd37c7c89b658b2c2afccb2a9
+    sha256: 204ef2b79603ad09b5e17f13b89be5baae22cc7bdae939ba65db98f82bbe37bf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/poecilia_latipinna/pep/Poecilia_latipinna.P_latipinna-1.0.pep.all.fa.gz
+    sum: 46868 9157
+    sha256: e61a664feefc6928e7fc5b9371603867f47ee45a6b2bb87f0b54f71126ac8c77
+    md5: e5c8c20a68bf322d08b6d452879c841e
+    retrieved: "2026-12-06"

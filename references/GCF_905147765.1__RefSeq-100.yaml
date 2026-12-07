@@ -1,0 +1,30 @@
+organism: Vanessa atalanta
+taxid: 42275
+assembly:
+  accession: GCF_905147765.1
+  name: ilVanAtal1.2
+  aliases: [GCA_905147765.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LR990581.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42275/100/GCF_905147765.1_ilVanAtal1.2/GCF_905147765.1_ilVanAtal1.2_genomic.gff.gz
+    md5: 71bda5c689b10b7cf16aa17dc0f6079d
+    sha256: 050dec1d9003b41b740680aaf15645e884d6ef32498c3d90d916954bdaf98f37
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42275/100/GCF_905147765.1_ilVanAtal1.2/GCF_905147765.1_ilVanAtal1.2_assembly_report.txt
+    md5: 7d55bdfa15d731994fc34132be6b64b1
+    sha256: 7da99716921a7546bea0da909cd13c9522170bce6a6c97a188c672103372479c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42275/100/GCF_905147765.1_ilVanAtal1.2/GCF_905147765.1_ilVanAtal1.2_protein.faa.gz
+    md5: 34b74e0ecd4ea9a3cefd1d896d6509da
+    sha256: 4602cf10f4f85c394987009d5774683a6216328e2876abd6d4b6648202cc4982
+    retrieved: "2026-12-06"

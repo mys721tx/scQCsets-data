@@ -1,0 +1,30 @@
+organism: Naegleria gruberi
+taxid: 5762
+assembly:
+  accession: GCA_000004985.1
+  name: V1.0
+  aliases: [GCF_000004985.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_heterolobosea1_collection/naegleria_gruberi_gca_000004985/Naegleria_gruberi_gca_000004985.V1.0.63.gff3.gz
+    sum: 39727 1511
+    sha256: b4ea741953cb7c1adc9c63ce49a07ad4226e704ff4f21877165f59716d5cad79
+    md5: 705693cbbdcae2a79982faeb5f1b82db
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/004/985/GCA_000004985.1_V1.0/GCA_000004985.1_V1.0_assembly_report.txt
+    md5: d401805a4372e7d2df2e1e6f252b9dd6
+    sha256: 2dd516dbe2b163996a4486cfb097309bad9e25187b72fb6f10778eae238fb266
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_heterolobosea1_collection/naegleria_gruberi_gca_000004985/pep/Naegleria_gruberi_gca_000004985.V1.0.pep.all.fa.gz
+    sum: 28709 5172
+    sha256: a96786ae2f377d50bf60e825761b890661c98ff84b0959223317d37bbd18273d
+    md5: d673f47d316b5078e097ac82fbfc5181
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Mugil cephalus
+taxid: 48193
+assembly:
+  accession: NC_003182.1
+  name: NC_003182.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003182.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mugil cephalus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003182.1&rettype=gff3&retmode=text
+    file: NC_003182.1.gff3
+    sha256: 220e070b30d11f30fbfd7ee5686e5d22d7a07c863fe9f69eebed8a3dc08d032f
+    md5: febaa8975b9d12a09a6bfe9c9828b4fc
+    retrieved: "2026-12-06"

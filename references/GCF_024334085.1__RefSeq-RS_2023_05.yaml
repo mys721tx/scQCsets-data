@@ -1,0 +1,30 @@
+organism: Lutzomyia longipalpis
+taxid: 7200
+assembly:
+  accession: GCF_024334085.1
+  name: ASM2433408v1
+  aliases: [GCA_024334085.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7200/GCF_024334085.1-RS_2023_05/GCF_024334085.1_ASM2433408v1_genomic.gff.gz
+    md5: b277af4c279cfe7b37898e04ae7083b9
+    sha256: fdb41e1f27bca551b31dfebdff2174497ecb9dbf1914580198ec4dc588368b65
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7200/GCF_024334085.1-RS_2023_05/GCF_024334085.1_ASM2433408v1_assembly_report.txt
+    md5: 29b13be680beaf4ef7b11395dcec3dbb
+    sha256: 88ce5f803a8c028a9b978d15fdc1a5a6f8c803b6c0f0b16e1bf60368af0dca2a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7200/GCF_024334085.1-RS_2023_05/GCF_024334085.1_ASM2433408v1_protein.faa.gz
+    md5: 4fae5db6c2bb9e9b655add40d64de5aa
+    sha256: 49338c276dc41fb3e5293ffbf3ebac04f5fadbbd735e44e6ba15039f1b3d26d9
+    retrieved: "2026-12-06"

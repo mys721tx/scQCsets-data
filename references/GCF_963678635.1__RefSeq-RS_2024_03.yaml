@@ -1,0 +1,30 @@
+organism: Symsagittifera roscoffensis
+taxid: 84072
+assembly:
+  accession: GCF_963678635.1
+  name: txSymRosc1.1
+  aliases: [GCA_963678635.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY783244.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/84072/GCF_963678635.1-RS_2024_03/GCF_963678635.1_txSymRosc1.1_genomic.gff.gz
+    md5: 526482d2f9e77fad052f8a7b7eb44aef
+    sha256: 755fb0b6ab6927a9679f0a7ee3e5cdd1bb314154f7c97aa7bf63c2866ea21b2e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/84072/GCF_963678635.1-RS_2024_03/GCF_963678635.1_txSymRosc1.1_assembly_report.txt
+    md5: d40a1b15d3b19cc084ecad7d6425cdfa
+    sha256: 82b7b12681dd017d28ab4df27bbc03b3b8deff2ce9e6f0eb15fbc37dc7727be4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/84072/GCF_963678635.1-RS_2024_03/GCF_963678635.1_txSymRosc1.1_protein.faa.gz
+    md5: b1b6c94f2e37eb6158f4c71f8f3b85d0
+    sha256: 123863e7eb7be24d1f2e6a5c9b61b21ce0b71c33a45bce51eb866337dae7fecc
+    retrieved: "2026-12-07"

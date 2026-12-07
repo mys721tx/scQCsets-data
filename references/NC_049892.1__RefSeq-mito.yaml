@@ -1,0 +1,21 @@
+organism: Brassica rapa
+taxid: 3711
+assembly:
+  accession: NC_049892.1
+  name: NC_049892.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_049892.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brassica rapa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_049892.1&rettype=gff3&retmode=text
+    file: NC_049892.1.gff3
+    sha256: cf5ab9da2d404a99155e3acc7c83e07973a1f74981bd2455f557e6bb79ff21f6
+    md5: 1f9937658ab3fd3c0bc721a5324ee689
+    retrieved: "2026-12-06"

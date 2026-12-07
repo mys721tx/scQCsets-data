@@ -1,0 +1,30 @@
+organism: Drosophila eugracilis
+taxid: 29029
+assembly:
+  accession: GCF_018153835.1
+  name: ASM1815383v1
+  aliases: [GCA_018153835.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29029/102/GCF_018153835.1_ASM1815383v1/GCF_018153835.1_ASM1815383v1_genomic.gff.gz
+    md5: 5d7f861d074309520f2b74f4182786b0
+    sha256: 664c8035a2967eaf2ee919026b947f36f2dd840a37e5d02eb117274e84539ce8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29029/102/GCF_018153835.1_ASM1815383v1/GCF_018153835.1_ASM1815383v1_assembly_report.txt
+    md5: 9b496b05e753e65f7efcce436ed8b73e
+    sha256: 259a37152885f6949714c74df930255f733b5dd489069e53c78261e308dadfc9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29029/102/GCF_018153835.1_ASM1815383v1/GCF_018153835.1_ASM1815383v1_protein.faa.gz
+    md5: 2416292c9b44d08fccbea900d0a73ea2
+    sha256: 94c0e75d5c8239c8b90b151d16ef89c8f061b7632b818bba9df1fdabf89b146f
+    retrieved: "2026-12-06"

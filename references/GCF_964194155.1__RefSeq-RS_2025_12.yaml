@@ -1,0 +1,30 @@
+organism: Cetorhinus maximus
+taxid: 57982
+assembly:
+  accession: GCF_964194155.1
+  name: sCetMax3.hap1.1
+  aliases: [GCA_964194155.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ077486.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57982/GCF_964194155.1-RS_2025_12/GCF_964194155.1_sCetMax3.hap1.1_genomic.gff.gz
+    md5: ffbb5aac4211b707d8a497e48a97718f
+    sha256: b6d517be8259bd478de6b9052f5459661c1d67c058ecc6c546575458d84dcbf6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57982/GCF_964194155.1-RS_2025_12/GCF_964194155.1_sCetMax3.hap1.1_assembly_report.txt
+    md5: 6ae95066767be1851fb93a566d650c6a
+    sha256: 2676f208279bdbc1af05fe2d3c88a2304d0ac7a004343d3dede838a7c56668ff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57982/GCF_964194155.1-RS_2025_12/GCF_964194155.1_sCetMax3.hap1.1_protein.faa.gz
+    md5: ddacc6ebdb97dd031e9e6accd20bea2e
+    sha256: 9027d9e18bdc7571a064484ddd171a7c7b6a2717324cc71b14ca200229ad5003
+    retrieved: "2026-12-07"

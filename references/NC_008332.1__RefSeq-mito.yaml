@@ -1,0 +1,21 @@
+organism: Zea mays subsp. parviglumis
+taxid: 76912
+assembly:
+  accession: NC_008332.1
+  name: NC_008332.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008332.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zea mays subsp. parviglumis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008332.1&rettype=gff3&retmode=text
+    file: NC_008332.1.gff3
+    sha256: 16b7bb81257d332e239d107300f88044b7b75e7e1e6621cf20ae846070a39aab
+    md5: 51d20baae368dd377a11d94cda378e02
+    retrieved: "2026-12-06"

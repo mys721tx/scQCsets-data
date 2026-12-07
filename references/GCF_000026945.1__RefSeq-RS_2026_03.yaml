@@ -1,0 +1,31 @@
+organism: Candida dubliniensis CD36
+taxid: 573826
+assembly:
+  accession: GCF_000026945.1
+  name: ASM2694v1
+  aliases: [GCA_000026945.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000026945.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/026/945/GCF_000026945.1_ASM2694v1/GCF_000026945.1_ASM2694v1_genomic.gff.gz
+    md5: 2a50c22e4be228cf5dafab18752dcee6
+    sha256: 79e9bf6532d7b451fe2535dbc3bd3bc2cf743af7f84079ff3431ebd2b02c2eaa
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/026/945/GCF_000026945.1_ASM2694v1/GCF_000026945.1_ASM2694v1_assembly_report.txt
+    md5: 83946fdd616f4e0506cd49abb0f35384
+    sha256: 06b37cc2bb981473acdbcd53ede9525cad12340605f864e70dab9a96c38f57da
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/026/945/GCF_000026945.1_ASM2694v1/GCF_000026945.1_ASM2694v1_protein.faa.gz
+    md5: 45f8c2e6af10f000ec2117629feeb2e0
+    sha256: dac84264f8d820d3f852e3ecf951d55d9ad0abe6dd8175c326dd18f7623ea43a
+    retrieved: "2026-12-06"

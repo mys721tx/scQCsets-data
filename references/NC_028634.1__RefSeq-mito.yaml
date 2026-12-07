@@ -1,0 +1,21 @@
+organism: Lepidochelys olivacea
+taxid: 27788
+assembly:
+  accession: NC_028634.1
+  name: NC_028634.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028634.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lepidochelys olivacea isolate CGG-01Lol mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028634.1&rettype=gff3&retmode=text
+    file: NC_028634.1.gff3
+    sha256: ec8b573148928e2282f759cd5c0052cfbede71c86d72ef724439b5c7adc810f2
+    md5: 1b9dcf742e91b89ffbbb632c6ddba8a6
+    retrieved: "2026-12-06"

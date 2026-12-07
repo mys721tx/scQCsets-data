@@ -1,0 +1,31 @@
+organism: Coccomyxa subellipsoidea C-169
+taxid: 574566
+assembly:
+  accession: GCF_000258705.1
+  name: Coccomyxa subellipsoidae v2.0
+  aliases: [GCA_000258705.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/258/705/GCF_000258705.1_Coccomyxa_subellipsoidae_v2.0/GCF_000258705.1_Coccomyxa_subellipsoidae_v2.0_genomic.gff.gz
+    md5: 129b67163c8fda8e2b3bdbc0561718ff
+    sha256: 2dbaa8c94255ba8701993c0e76cfb5d4560f96e60c331122f0efe6d4dfb09c2f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/258/705/GCF_000258705.1_Coccomyxa_subellipsoidae_v2.0/GCF_000258705.1_Coccomyxa_subellipsoidae_v2.0_assembly_report.txt
+    md5: 34ff31ba4eee35950b8d39468c5e77e7
+    sha256: b6639fe1d7a5d68d0df51a8c2e98afb7c1a7874d5a4399d43e2d4ac6552c29cd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/258/705/GCF_000258705.1_Coccomyxa_subellipsoidae_v2.0/GCF_000258705.1_Coccomyxa_subellipsoidae_v2.0_protein.faa.gz
+    md5: 7b44322a6ab86d862776f33d06d0061f
+    sha256: 8328ab330a3a47fd42abbe1304276c383d78f285411111525cc5921d51de567d
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Amblyraja radiata
+taxid: 386614
+assembly:
+  accession: NC_000893.1
+  name: NC_000893.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000893.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Amblyraja radiata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000893.1&rettype=gff3&retmode=text
+    file: NC_000893.1.gff3
+    sha256: bdfedd11d0e3eaa85846a6ae0cdfc4d4e5dfa4f7efad6cbbe3e6eaed7c7633a4
+    md5: 6c7202c2dd88833d8eb3b0a2164a0b52
+    retrieved: "2026-12-07"

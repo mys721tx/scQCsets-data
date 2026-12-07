@@ -1,0 +1,30 @@
+organism: Drosophila biarmipes
+taxid: 125945
+assembly:
+  accession: GCF_025231255.1
+  name: RU_DBia_V1.1
+  aliases: [GCA_025231255.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/125945/103/GCF_025231255.1_RU_DBia_V1.1/GCF_025231255.1_RU_DBia_V1.1_genomic.gff.gz
+    md5: 0b7afd1b3f2bc7c0cacbb554ec194a5b
+    sha256: 29eabd46c16342626e8d1a9e29ebda6de7f09db3691c1250f8479ed53343461a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/125945/103/GCF_025231255.1_RU_DBia_V1.1/GCF_025231255.1_RU_DBia_V1.1_assembly_report.txt
+    md5: 104b8c792663255b60d8054b4604ec27
+    sha256: 42bf3c1139534d1bcb003a896b73bdd3e31dd6cc982a19f11fe40050df6d1f39
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/125945/103/GCF_025231255.1_RU_DBia_V1.1/GCF_025231255.1_RU_DBia_V1.1_protein.faa.gz
+    md5: 041fb078bd31872c7b0810ba67b1d2e3
+    sha256: c41106dd06b285880ba557bd357895356687ee79065d86de4a3d4bb306349458
+    retrieved: "2026-12-07"

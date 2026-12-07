@@ -1,0 +1,21 @@
+organism: Balaenoptera physalus
+taxid: 9770
+assembly:
+  accession: NC_001321.1
+  name: NC_001321.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001321.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Balaenoptera physalus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001321.1&rettype=gff3&retmode=text
+    file: NC_001321.1.gff3
+    sha256: 336b063a08a4c402e8e3285179740e50eff7b613cfa2f51682f0f3dfe8171784
+    md5: a4e73387fdf7b936150fc9d2e0acedf0
+    retrieved: "2026-12-06"

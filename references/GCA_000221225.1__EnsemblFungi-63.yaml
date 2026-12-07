@@ -1,0 +1,30 @@
+organism: Thermochaetoides thermophila DSM 1495
+taxid: 759272
+assembly:
+  accession: GCA_000221225.1
+  name: CTHT_3.0
+  aliases: [GCF_000221225.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/chaetomium_thermophilum_var_thermophilum_dsm_1495_gca_000221225/Chaetomium_thermophilum_var_thermophilum_dsm_1495_gca_000221225.CTHT_3.0.63.gff3.gz
+    sum: 26632 826
+    sha256: a6db55db03fb3178ab598cca3cf54cc0561f3aa52685e921d4b0afe48d890a71
+    md5: 1986bdf54a28c39479bf9ef3bfa914eb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/221/225/GCA_000221225.1_CTHT_3.0/GCA_000221225.1_CTHT_3.0_assembly_report.txt
+    md5: ea6d3a5dc8ecd74c23e38730f850cef7
+    sha256: abcab7fbb55fda1fab3783ae1250aefffa53c4c3eefe6b71bdd5caf0f31534a6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/chaetomium_thermophilum_var_thermophilum_dsm_1495_gca_000221225/pep/Chaetomium_thermophilum_var_thermophilum_dsm_1495_gca_000221225.CTHT_3.0.pep.all.fa.gz
+    sum: 42631 2600
+    sha256: 167581df3cc372624dc2cf76ce8b481e9f8e959115ff7e7dfa065266fa546878
+    md5: efa2a41f900c1c14bc2bf9bd82e8c894
+    retrieved: "2026-12-07"

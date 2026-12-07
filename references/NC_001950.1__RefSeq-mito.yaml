@@ -1,0 +1,21 @@
+organism: Scyliorhinus canicula
+taxid: 7830
+assembly:
+  accession: NC_001950.1
+  name: NC_001950.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001950.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Scyliorhinus canicula mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001950.1&rettype=gff3&retmode=text
+    file: NC_001950.1.gff3
+    sha256: 4a9d322c3f9632256e8ee20096f501b178e7e592442fb6d0a9e2863f7ae87c8b
+    md5: d0c44af7cbb0567656891841fd7b9f99
+    retrieved: "2026-12-06"

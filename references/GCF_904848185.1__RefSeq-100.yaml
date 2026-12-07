@@ -1,0 +1,28 @@
+organism: Acanthopagrus latus
+taxid: 8177
+assembly:
+  accession: GCF_904848185.1
+  name: fAcaLat1.1
+  aliases: [GCA_904848185.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_010977.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8177/100/GCF_904848185.1_fAcaLat1.1/GCF_904848185.1_fAcaLat1.1_genomic.gff.gz
+    md5: 9a9583c8aacec2c6bb877708dea419a9
+    sha256: d2e69f1869c6cf2b76f63435d83e2c3ce0cfaf31fd4de3779c2e30b08435cdd1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8177/100/GCF_904848185.1_fAcaLat1.1/GCF_904848185.1_fAcaLat1.1_assembly_report.txt
+    md5: e50befd9b9c05503de14ad5af31fd163
+    sha256: 41d5a132112cf04599ab61fc855ed04543b1ed60f250cb7fb4acfcc9fc6d6235
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8177/100/GCF_904848185.1_fAcaLat1.1/GCF_904848185.1_fAcaLat1.1_protein.faa.gz
+    md5: f20aa3403b38a0e6fd70040e99e9ba76
+    sha256: 6aa69d252f6a322953a7ee76b6721918c7d65e0f6416f386faf6a774fd14717c
+    retrieved: "2026-12-06"

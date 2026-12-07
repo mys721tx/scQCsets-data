@@ -1,0 +1,31 @@
+organism: Naegleria gruberi
+taxid: 5762
+assembly:
+  accession: GCF_000004985.1
+  name: V1.0
+  aliases: [GCA_000004985.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_US_DOE_Joint_Genome_Institute_(JGI-PGF)
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by US DOE Joint Genome Institute (JGI-PGF). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/985/GCF_000004985.1_V1.0/GCF_000004985.1_V1.0_genomic.gff.gz
+    md5: fb36500ac11f5ee4347aeb35da779d7c
+    sha256: 81f528313e096d885ff1fb0c63f05b6746d1850a5d0e0f2364756f370a05f6bf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/985/GCF_000004985.1_V1.0/GCF_000004985.1_V1.0_assembly_report.txt
+    md5: d401805a4372e7d2df2e1e6f252b9dd6
+    sha256: 2dd516dbe2b163996a4486cfb097309bad9e25187b72fb6f10778eae238fb266
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/985/GCF_000004985.1_V1.0/GCF_000004985.1_V1.0_protein.faa.gz
+    md5: 7e74ec63ac2846ba78212b01fd7d5826
+    sha256: 2336751491df5ec42e956d4f65a42416e9d4cb94b008a3dd5ba6caffa415e00f
+    retrieved: "2026-12-06"

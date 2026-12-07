@@ -1,0 +1,30 @@
+organism: Podarcis erhardii
+taxid: 140042
+assembly:
+  accession: GCF_964252035.2
+  name: rPodErh1.hap1.2
+  aliases: [GCA_964252035.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NW_028112783.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964252035.2-RS_2025_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/252/035/GCF_964252035.2_rPodErh1.hap1.2/GCF_964252035.2_rPodErh1.hap1.2_genomic.gff.gz
+    md5: 4b7a0c6d896793a853c76ad720d82e77
+    sha256: 1c6b5177f7e75f7e315acd6b907c35904e6f43583bdcacb26614f5cf44222b42
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/252/035/GCF_964252035.2_rPodErh1.hap1.2/GCF_964252035.2_rPodErh1.hap1.2_assembly_report.txt
+    md5: e15945388cec9c227363aa2ef9eaed4a
+    sha256: 071803d8b856b4dfdaead381a2518cd9cba52bfd82561acedea096772751d6df
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/252/035/GCF_964252035.2_rPodErh1.hap1.2/GCF_964252035.2_rPodErh1.hap1.2_protein.faa.gz
+    md5: 00c70219024f9dd574ec2e6a4038d0b9
+    sha256: a9052672033699242078afedc667d20728b411953e2e7a22a33044532f615e96
+    retrieved: "2026-12-07"

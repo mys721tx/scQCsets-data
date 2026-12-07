@@ -1,0 +1,28 @@
+organism: Acropora muricata
+taxid: 159855
+assembly:
+  accession: GCF_036669905.1
+  name: ASM3666990v1
+  aliases: [GCA_036669905.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: NC_022824.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159855/GCF_036669905.1-RS_2024_08/GCF_036669905.1_ASM3666990v1_genomic.gff.gz
+    md5: 2d45fb223a3d0d01a736991bcca7d0f4
+    sha256: 3719b6e5f92ca9805a2e3f75ec9f76f643834033607d15b14d8bcc90ef6faf51
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159855/GCF_036669905.1-RS_2024_08/GCF_036669905.1_ASM3666990v1_assembly_report.txt
+    md5: 54eb19ec133e485cd538f168e7cea4ab
+    sha256: b7c534ab7fbb66ff0395323fa94e339296d789936783c6ec09a66fc0811e1c73
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159855/GCF_036669905.1-RS_2024_08/GCF_036669905.1_ASM3666990v1_protein.faa.gz
+    md5: 930da7378054e9e2f5ea20c319a2477c
+    sha256: e6f69e5534c7190ccd923575977799c6ecfb194aaf3d673f36842ae0afa389ef
+    retrieved: "2026-12-07"

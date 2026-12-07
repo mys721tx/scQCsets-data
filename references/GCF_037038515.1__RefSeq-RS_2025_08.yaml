@@ -1,0 +1,30 @@
+organism: Microtus pennsylvanicus
+taxid: 10058
+assembly:
+  accession: GCF_037038515.1
+  name: mMicPen1.hap1
+  aliases: [GCA_037038515.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM073192.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10058/GCF_037038515.1-RS_2025_08/GCF_037038515.1_mMicPen1.hap1_genomic.gff.gz
+    md5: bd84a92e3ee50ce8861233461dac8168
+    sha256: 8e360caf73b44fcd3e21c525fa62b9c6805ce4368cf3cbd981a41849b62b1002
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10058/GCF_037038515.1-RS_2025_08/GCF_037038515.1_mMicPen1.hap1_assembly_report.txt
+    md5: 483861ecac8ab883005191f019fe2df6
+    sha256: a063fefc1bf9b1d244a49c782db25e62b5b74e2a037e892efd9cfb23ce4d8393
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10058/GCF_037038515.1-RS_2025_08/GCF_037038515.1_mMicPen1.hap1_protein.faa.gz
+    md5: 86edc6e388f22442f5ad8d897387b0ed
+    sha256: 874160f3a27ee826c28e9589d2e79be2e996b1363b52116827c30c9aa868b6ee
+    retrieved: "2026-12-06"

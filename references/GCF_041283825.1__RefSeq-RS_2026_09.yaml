@@ -1,0 +1,29 @@
+organism: Pyrus communis
+taxid: 23211
+assembly:
+  accession: GCF_041283825.1
+  name: ASM4128382v1
+  aliases: [GCA_041283825.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_065229.1
+plastid: NC_045336.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/23211/GCF_041283825.1-RS_2026_09/GCF_041283825.1_ASM4128382v1_genomic.gff.gz
+    md5: cecd53f1b34976ffe0303a0629c2bed0
+    sha256: bb6cd2c1b4eb4d78d423a78b7b64d6506b3552f02369ff0bee76d9cfae6fb6c6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/23211/GCF_041283825.1-RS_2026_09/GCF_041283825.1_ASM4128382v1_assembly_report.txt
+    md5: e65fefea3a1ec30e1d1de342897eeb71
+    sha256: e472c7c62c48611c486e8b15b2e36f7117d35b7fb5af3175b59c205e9d892ce5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/23211/GCF_041283825.1-RS_2026_09/GCF_041283825.1_ASM4128382v1_protein.faa.gz
+    md5: bf9ff71875408babcd3a0186938c45fb
+    sha256: 21f8694b26fed8ac627d9c71b5d4616d586e194f0e4dc8d2497948c70716a275
+    retrieved: "2026-12-06"

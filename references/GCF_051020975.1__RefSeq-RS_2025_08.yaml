@@ -1,0 +1,30 @@
+organism: Osmia lignaria lignaria
+taxid: 1437193
+assembly:
+  accession: GCF_051020975.1
+  name: iyOsmLign1
+  aliases: [GCA_051020975.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1437193/GCF_051020975.1-RS_2025_08/GCF_051020975.1_iyOsmLign1_genomic.gff.gz
+    md5: bf2d1583ecd36572cc62ccca013aa1ae
+    sha256: ed33766e5d7ace81f19c60a2c6ac1b7adc7b5d2a763d265abdbf44f21fe7e939
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1437193/GCF_051020975.1-RS_2025_08/GCF_051020975.1_iyOsmLign1_assembly_report.txt
+    md5: 81b274176e3b0bd2270268ff104b3ce0
+    sha256: da63979b68a6babbd2b2334eea7ba84b2cac369ac379627bb803469d2823e3c7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1437193/GCF_051020975.1-RS_2025_08/GCF_051020975.1_iyOsmLign1_protein.faa.gz
+    md5: 6e588bfa96d8339055db9b1684ac2e81
+    sha256: 4d4e6b6404acb50cdb4ec2d0e7c3683a2f6bbe96f752a3ee30b85c1f4299d939
+    retrieved: "2026-12-07"

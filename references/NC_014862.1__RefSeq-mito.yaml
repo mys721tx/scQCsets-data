@@ -1,0 +1,21 @@
+organism: Tachysurus vachellii
+taxid: 175792
+assembly:
+  accession: NC_014862.1
+  name: NC_014862.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014862.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pelteobagrus vachellii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014862.1&rettype=gff3&retmode=text
+    file: NC_014862.1.gff3
+    sha256: 30833abc7654cb19ee5d0ee320950113c3db349f50ce84bdad00fb1d8bda0079
+    md5: 4d4f01e56b376358a5ba52ab7c935261
+    retrieved: "2026-12-07"

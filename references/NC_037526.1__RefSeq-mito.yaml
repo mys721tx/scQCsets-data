@@ -1,0 +1,21 @@
+organism: Plasmodium falciparum
+taxid: 5833
+assembly:
+  accession: NC_037526.1
+  name: NC_037526.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037526.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plasmodium falciparum complete mitochondrial genome, isolate K1". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037526.1&rettype=gff3&retmode=text
+    file: NC_037526.1.gff3
+    sha256: ae8e2b2e07a708b8f99b0aa2d226419f141ed2175179d1ab687c224d8e7811d9
+    md5: ec5e39047c1db1d5ac6c7bc9875e7a03
+    retrieved: "2026-12-06"

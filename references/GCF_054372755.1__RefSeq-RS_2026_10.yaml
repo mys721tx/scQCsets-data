@@ -1,0 +1,28 @@
+organism: Phalangium opilio
+taxid: 118624
+assembly:
+  accession: GCF_054372755.1
+  name: DU_Popi_V2
+  aliases: [GCA_054372755.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_010766.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118624/GCF_054372755.1-RS_2026_10/GCF_054372755.1_DU_Popi_V2_genomic.gff.gz
+    md5: 277c3cbb9fd4a40f88ced6b8f23a0a9d
+    sha256: b5c4b2addcadd4c5b28caa455e3f954bdfbbe76d24beed51d1d19d69ecd077d4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118624/GCF_054372755.1-RS_2026_10/GCF_054372755.1_DU_Popi_V2_assembly_report.txt
+    md5: ce9669f0fede79cc23009352eb64c5cd
+    sha256: fe6095a770089a5dcdeda17d0671873a1bd78397543fceca58fe223e975cf727
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/118624/GCF_054372755.1-RS_2026_10/GCF_054372755.1_DU_Popi_V2_protein.faa.gz
+    md5: fd689399fbfe37444307959e8580037a
+    sha256: cfa32df39db033d0fd10fcbe2293782c9750cebaa84d86c0d2a99b21611ee3f1
+    retrieved: "2026-12-07"

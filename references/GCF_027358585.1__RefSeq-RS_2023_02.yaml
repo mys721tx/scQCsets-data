@@ -1,0 +1,30 @@
+organism: Pangasianodon hypophthalmus
+taxid: 310915
+assembly:
+  accession: GCF_027358585.1
+  name: fPanHyp1.pri
+  aliases: [GCA_027358585.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM050177.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/310915/GCF_027358585.1-RS_2023_02/GCF_027358585.1_fPanHyp1.pri_genomic.gff.gz
+    md5: 1049a911a59dfc82acb9d96ecd8e6939
+    sha256: 0335bdf1b3de5c1206d87c7b7e13ef30d560e10f154f2878ba74fc2c4c96b937
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/310915/GCF_027358585.1-RS_2023_02/GCF_027358585.1_fPanHyp1.pri_assembly_report.txt
+    md5: c49155276f66c436af40db2f214f4251
+    sha256: a7c7eb1c8af2b276dcbf08e37629f2e2779c92f17969f1426951118eaef54210
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/310915/GCF_027358585.1-RS_2023_02/GCF_027358585.1_fPanHyp1.pri_protein.faa.gz
+    md5: d4ee6332e6e0a473efb1958b931bb477
+    sha256: 428269dec7b522963c968bdeb0ebea1820f3b2ae8b7f3be2af4426b56bcdc2ff
+    retrieved: "2026-12-07"

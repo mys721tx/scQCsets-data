@@ -1,0 +1,30 @@
+organism: Ahaetulla prasina
+taxid: 499056
+assembly:
+  accession: GCF_028640845.1
+  name: ASM2864084v1
+  aliases: [GCA_028640845.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/499056/GCF_028640845.1-RS_2023_07/GCF_028640845.1_ASM2864084v1_genomic.gff.gz
+    md5: 6c360c3e86cb9975359446079fca9500
+    sha256: 49194c94683e5229d1bf1ac795a229ee9cb6afb606ecd807dee9112c1c23cdb4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/499056/GCF_028640845.1-RS_2023_07/GCF_028640845.1_ASM2864084v1_assembly_report.txt
+    md5: df8da4c5e6cd1643182373ee9d0b1c25
+    sha256: 76a17ffde8b71684644343b50032706a42d066afeddb15948c1a150b85865c26
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/499056/GCF_028640845.1-RS_2023_07/GCF_028640845.1_ASM2864084v1_protein.faa.gz
+    md5: 0bd639156e645322f06bf996f98170cc
+    sha256: c790b78b1058edd91ecd1532c634e05b6470873c98d2034f5e6fb4ea852108cb
+    retrieved: "2026-12-07"

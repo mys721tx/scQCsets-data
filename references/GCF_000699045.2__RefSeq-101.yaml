@@ -1,0 +1,28 @@
+organism: Agrilus planipennis
+taxid: 224129
+assembly:
+  accession: GCF_000699045.2
+  name: Apla_2.0
+  aliases: [GCA_000699045.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_030758.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/224129/101/GCF_000699045.2_Apla_2.0/GCF_000699045.2_Apla_2.0_genomic.gff.gz
+    md5: a7a404c2ac63688f19fc58166754d52f
+    sha256: 4521860d2163c4e9f22f02e805297ae1b65f3b6f507af9b03343d16c7728bc59
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/224129/101/GCF_000699045.2_Apla_2.0/GCF_000699045.2_Apla_2.0_assembly_report.txt
+    md5: fbd101e9d80f0345f075b9475a97ea99
+    sha256: 71ca354d51456c4fc91c009e69a25b464fc778fa29e31e987f911697e0420002
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/224129/101/GCF_000699045.2_Apla_2.0/GCF_000699045.2_Apla_2.0_protein.faa.gz
+    md5: 9e9db2dbffc9759df7f473a3fd45a7f5
+    sha256: bf090aa54d450397e8360843d893787cf5150711a9f3c1d4218eb87dac210a72
+    retrieved: "2026-12-07"

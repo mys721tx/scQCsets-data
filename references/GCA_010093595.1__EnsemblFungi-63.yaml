@@ -1,0 +1,30 @@
+organism: Mytilinidion resinicola
+taxid: 574789
+assembly:
+  accession: GCA_010093595.1
+  name: Mytre1
+  aliases: [GCF_010093595.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/mytilinidion_resinicola_gca_010093595/Mytilinidion_resinicola_gca_010093595.Mytre1.63.gff3.gz
+    sum: 40715 2060
+    sha256: ad815befc969dc0a2142f1e0aec65c347344df0992576d71883612c9e215d1a6
+    md5: 112c1347e5c4cae16f8c9eade5ffc6e3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/010/093/595/GCA_010093595.1_Mytre1/GCA_010093595.1_Mytre1_assembly_report.txt
+    md5: 6903e93996bf55ae99f2710b65eed689
+    sha256: c7b33381041a265a5dfa2c5c4495e2ff3f5e0e3a62376f1f87417b73ca4d8c01
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/mytilinidion_resinicola_gca_010093595/pep/Mytilinidion_resinicola_gca_010093595.Mytre1.pep.all.fa.gz
+    sum: 39959 4673
+    sha256: af8eb6f48efc271e024b16ee78d2751a9dfb2623e695c8e644cde416777c25a9
+    md5: 28a3ddb3bb1dfa06842c85f331aade58
+    retrieved: "2026-12-07"

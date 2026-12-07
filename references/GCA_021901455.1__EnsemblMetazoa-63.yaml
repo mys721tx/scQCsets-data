@@ -1,0 +1,32 @@
+organism: Neodiprion lecontei
+taxid: 441921
+assembly:
+  accession: GCA_021901455.1
+  name: iyNeoLeco1.1
+  aliases: []
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_021901455.1. The RefSeq assembly pairs with GCA_021901455.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/neodiprion_lecontei_gca021901455v1rs/Neodiprion_lecontei_gca021901455v1rs.iyNeoLeco1.1.63.gff3.gz
+    sum: 31760 6498
+    sha256: e724686b4801d53a87e2af20aa5b4855dbf5f22d66c17e2cf3d562ec3d104b9d
+    md5: 10ae2d8c4000854e624f56eb75df1595
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/901/455/GCA_021901455.1_iyNeoLeco1.1/GCA_021901455.1_iyNeoLeco1.1_assembly_report.txt
+    md5: a1c5f990fd817a8da8601698036543a8
+    sha256: 4f6bc3e7a8cb5efa068020e2f27d4fbc6b6bb9b57ddc801c79358675d066322b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/neodiprion_lecontei_gca021901455v1rs/pep/Neodiprion_lecontei_gca021901455v1rs.iyNeoLeco1.1.pep.all.fa.gz
+    sum: 3348 6079
+    sha256: 610a7bd724cde252b9adb52f8679bdad7ec3892d010007e753234e2ccf0354f0
+    md5: 67559de185182d3472dc185470d846a8
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Tetrao urogallus
+taxid: 100830
+assembly:
+  accession: GCF_951394365.1
+  name: bTetUro1.1
+  aliases: [GCA_951394365.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_027639059.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_951394365.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/394/365/GCF_951394365.1_bTetUro1.1/GCF_951394365.1_bTetUro1.1_genomic.gff.gz
+    md5: 1c57d7b67432efe1fefc6229e93fa9af
+    sha256: 809989349ec6d9b90041f3467cbcdb348fae8e2a87d9b6df9f00b281970ec443
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/394/365/GCF_951394365.1_bTetUro1.1/GCF_951394365.1_bTetUro1.1_assembly_report.txt
+    md5: d98e9b29fa44c9b2ff696fc9da523320
+    sha256: 131962e87a36d1515540624d56b17930deab3d7b8e55e759fb2e5b53335ae0a1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/951/394/365/GCF_951394365.1_bTetUro1.1/GCF_951394365.1_bTetUro1.1_protein.faa.gz
+    md5: 22ceb2c248e05db1c770347714f17958
+    sha256: 0884bf72e480bc30f1a031d71566b63b758a95d8432c8518f913a3699f4d54b4
+    retrieved: "2026-12-07"

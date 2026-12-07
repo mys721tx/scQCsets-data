@@ -1,0 +1,29 @@
+organism: Gossypium hirsutum
+taxid: 3635
+assembly:
+  accession: GCF_007990345.1
+  name: Gossypium_hirsutum_v2.1
+  aliases: [GCA_007990345.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: NC_027406.1
+plastid: NC_007944.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3635/GCF_007990345.1-RS_2024_08/GCF_007990345.1_Gossypium_hirsutum_v2.1_genomic.gff.gz
+    md5: 3cd81ede73bf1fc30317ca6d4eb75de1
+    sha256: b90653f050f322608a14e42eb57c3af5433b9dbf4233a2a1e38211b05f397887
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3635/GCF_007990345.1-RS_2024_08/GCF_007990345.1_Gossypium_hirsutum_v2.1_assembly_report.txt
+    md5: 76b23b84eb50595a46e6bd518ef4d830
+    sha256: 8c0905bd98b9067b944274d7dbdaaaaac3d0eb30259bdca672444b26fe55ab81
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3635/GCF_007990345.1-RS_2024_08/GCF_007990345.1_Gossypium_hirsutum_v2.1_protein.faa.gz
+    md5: 5cde196cbb685d2b99f3aa0a88f848af
+    sha256: d9c05958dfcbd71fa551188bea30ea3d683fc704162e6c2f0d73f9e8dd8e7bcc
+    retrieved: "2026-12-06"

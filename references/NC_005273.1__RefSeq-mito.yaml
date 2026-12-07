@@ -1,0 +1,21 @@
+organism: Hyperoodon ampullatus
+taxid: 48744
+assembly:
+  accession: NC_005273.1
+  name: NC_005273.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005273.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hyperoodon ampullatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005273.1&rettype=gff3&retmode=text
+    file: NC_005273.1.gff3
+    sha256: 8315097ba64b01fa6bdd6dc59a87ca310fd7b2dbf07b30147d378d352b06b90d
+    md5: 81778d70ff79712656261877f81bd23a
+    retrieved: "2026-12-06"

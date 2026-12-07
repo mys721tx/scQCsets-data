@@ -1,0 +1,28 @@
+organism: Panthera leo
+taxid: 9689
+assembly:
+  accession: GCF_018350215.1
+  name: P.leo_Ple1_pat1.1
+  aliases: [GCA_018350215.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_028302.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9689/100/GCF_018350215.1_P.leo_Ple1_pat1.1/GCF_018350215.1_P.leo_Ple1_pat1.1_genomic.gff.gz
+    md5: 938ad01c1caaef625161a790004a4bda
+    sha256: 7a92f441b2a8d788e8ded9c290369addadf4040bb8417ba387082871ede6088e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9689/100/GCF_018350215.1_P.leo_Ple1_pat1.1/GCF_018350215.1_P.leo_Ple1_pat1.1_assembly_report.txt
+    md5: 19d331bf001ba357c728c9e1a99d8cf5
+    sha256: 0c7765d83fdf4db057d867844f7ca21146a43eeda0bff1e148dbcde8c16c3098
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9689/100/GCF_018350215.1_P.leo_Ple1_pat1.1/GCF_018350215.1_P.leo_Ple1_pat1.1_protein.faa.gz
+    md5: 421bb4f91625aa6eceb8d9c1c2065dac
+    sha256: d15e9b76154acd7c0490e22b1db3e61523d217b8b8de5a87097ea90827f0a3a7
+    retrieved: "2026-12-06"

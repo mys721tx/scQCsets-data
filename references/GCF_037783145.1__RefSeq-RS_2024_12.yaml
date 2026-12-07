@@ -1,0 +1,30 @@
+organism: Equus przewalskii
+taxid: 9798
+assembly:
+  accession: GCF_037783145.1
+  name: EquPr2
+  aliases: [GCA_037783145.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM075423.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9798/GCF_037783145.1-RS_2024_12/GCF_037783145.1_EquPr2_genomic.gff.gz
+    md5: 4eb8c6e6122bd1939fad17ec0f241db7
+    sha256: b72cb82fa4b2747df8b4acc366d1f9dfdaa5d361ea02d2e65adf80074eef2e33
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9798/GCF_037783145.1-RS_2024_12/GCF_037783145.1_EquPr2_assembly_report.txt
+    md5: b8341bb87123f17e959a1d3e3f014710
+    sha256: 9ae1199df054454a79c70aea2d4e845a5be7b2e30680d2e39ef30b846124622b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9798/GCF_037783145.1-RS_2024_12/GCF_037783145.1_EquPr2_protein.faa.gz
+    md5: 18ced3573d5b34cee6bab5d2f99d08c1
+    sha256: c1207828c33aac80b9d77bac6c91551c3a4e975795b763ad21262e5750b8ff19
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Oryza sativa
+taxid: 4530
+assembly:
+  accession: NC_066488.1
+  name: NC_066488.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066488.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oryza sativa cultivar Shen95(FA)A mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066488.1&rettype=gff3&retmode=text
+    file: NC_066488.1.gff3
+    sha256: 496427e743f02cb7c1a5e1b518741ac12ed69860e7d3707a85e48bcdb1d9dd93
+    md5: 661a807788609a06fc79c31ece391f72
+    retrieved: "2026-12-06"

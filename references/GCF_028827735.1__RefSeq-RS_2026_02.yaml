@@ -1,0 +1,30 @@
+organism: Penicillium macrosclerotiorum
+taxid: 303699
+assembly:
+  accession: GCF_028827735.1
+  name: ASM2882773v1
+  aliases: [GCA_028827735.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643092.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827735.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/735/GCF_028827735.1_ASM2882773v1/GCF_028827735.1_ASM2882773v1_genomic.gff.gz
+    md5: c78edb0bdb2657e244578bdb4919fc9a
+    sha256: 5c0bf3bfe6b0b095ce9917981329d0c39bc262f0a7592793c75af0c07e44bbb3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/735/GCF_028827735.1_ASM2882773v1/GCF_028827735.1_ASM2882773v1_assembly_report.txt
+    md5: d237b0e611ff1fd55ab2374d821e9096
+    sha256: 16593abb172f4a0ade5469a9fe90803e0c8b1af298db8a2e56008fc82ecac976
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/735/GCF_028827735.1_ASM2882773v1/GCF_028827735.1_ASM2882773v1_protein.faa.gz
+    md5: 45b42d175aaced3d8f2eab2d96035d87
+    sha256: d9ef365282cdbd5f4a26cd798d07f04d6e853ca845de200dec07a5aacdde0ee9
+    retrieved: "2026-12-07"

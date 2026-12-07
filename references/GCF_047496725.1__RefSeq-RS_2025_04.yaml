@@ -1,0 +1,30 @@
+organism: Anoplolepis gracilipes
+taxid: 354296
+assembly:
+  accession: GCF_047496725.1
+  name: ASM4749672v1
+  aliases: [GCA_047496725.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM105140.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/354296/GCF_047496725.1-RS_2025_04/GCF_047496725.1_ASM4749672v1_genomic.gff.gz
+    md5: ade6e960f977b9a4a49946086828e3e5
+    sha256: 4ce0a49a54f5ec352a4ab3fdbf5ab0acf7072ab518fb2c064f3ff30b69386628
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/354296/GCF_047496725.1-RS_2025_04/GCF_047496725.1_ASM4749672v1_assembly_report.txt
+    md5: 0f01d3832e3eef23da5ab4d8a724211d
+    sha256: 48d0dfc702d97dfecf9b51168a38cd969b2dd45fbb88bd784d4d5e75c66e669b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/354296/GCF_047496725.1-RS_2025_04/GCF_047496725.1_ASM4749672v1_protein.faa.gz
+    md5: 6266d7dfeb1a8574bb2c702603e1caa2
+    sha256: 62e8752773ecc43935330e0211259ce1a7561c9e83a02751edd337228c5b80fd
+    retrieved: "2026-12-07"

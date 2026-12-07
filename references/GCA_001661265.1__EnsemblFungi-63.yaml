@@ -1,0 +1,30 @@
+organism: Saitoella complicata NRRL Y-17804
+taxid: 698492
+assembly:
+  accession: GCA_001661265.1
+  name: Saico1
+  aliases: [GCF_001661265.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/saitoella_complicata_nrrl_y_17804_gca_001661265/Saitoella_complicata_nrrl_y_17804_gca_001661265.Saico1.63.gff3.gz
+    sum: 36826 774
+    sha256: 6770f89cc3796191dd025ded33b5c2edac3fb5da4feb8f4b8b6cf97ec791b242
+    md5: 1357d9b9c52d33df1750d97ab8cf5728
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/661/265/GCA_001661265.1_Saico1/GCA_001661265.1_Saico1_assembly_report.txt
+    md5: e26be375875e5f5752552fe55512d47f
+    sha256: 1a077c11bd01f26042f0aebd3f94a159c18e61611835985e43c523cf49b97a7e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/saitoella_complicata_nrrl_y_17804_gca_001661265/pep/Saitoella_complicata_nrrl_y_17804_gca_001661265.Saico1.pep.all.fa.gz
+    sum: 56963 2047
+    sha256: b19efbd37b6d9967c58d38923a181ab1d160dc34f20ba10c7897b5e6e84ca34a
+    md5: 7317082e650dc9e40e96cfff442ced7d
+    retrieved: "2026-12-06"

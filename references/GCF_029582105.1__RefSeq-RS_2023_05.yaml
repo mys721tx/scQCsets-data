@@ -1,0 +1,30 @@
+organism: Oenanthe melanoleuca
+taxid: 2939378
+assembly:
+  accession: GCF_029582105.1
+  name: OMel1.0
+  aliases: [GCA_029582105.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM055953.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2939378/GCF_029582105.1-RS_2023_05/GCF_029582105.1_OMel1.0_genomic.gff.gz
+    md5: a3368ed2f1b8344a2f37aee1b102e729
+    sha256: 4ec66157cbb04016f102466bdfac3166e7033730bb968f46e33a1f0453a304b0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2939378/GCF_029582105.1-RS_2023_05/GCF_029582105.1_OMel1.0_assembly_report.txt
+    md5: 01920af32429e8f2a4e8b0ec308dc56e
+    sha256: 6d10eacd27d624fceb3ddbbeca054ca6dc441f3a8eaca178c47182985e320135
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2939378/GCF_029582105.1-RS_2023_05/GCF_029582105.1_OMel1.0_protein.faa.gz
+    md5: 9747e3c82830b40814ca85125450a852
+    sha256: 4782525e4ee2a716836307d6be846ca9bcedb01ef54868de8a166a3a284335cd
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Embiotoca jacksoni
+taxid: 100190
+assembly:
+  accession: GCF_022577435.1
+  name: fEmbJac1.0.p
+  aliases: [GCA_022577435.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAKOON010000230.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100190/GCF_022577435.1-RS_2024_10/GCF_022577435.1_fEmbJac1.0.p_genomic.gff.gz
+    md5: fe81b5cb1f7af80d06e3469fc7e624ca
+    sha256: af5c2f39b17bc1d6fafa43e10fdd8b1d0e78c7f2c38a4989313f78a6e7207689
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100190/GCF_022577435.1-RS_2024_10/GCF_022577435.1_fEmbJac1.0.p_assembly_report.txt
+    md5: 3b12c71acf9ed6551fa9cbd6b0d72373
+    sha256: cdbfe6d25d2aa3151bc482add8ea7170c82383d6d439ed7cd30805c29c133bbb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100190/GCF_022577435.1-RS_2024_10/GCF_022577435.1_fEmbJac1.0.p_protein.faa.gz
+    md5: c4d07557e50cb82127a69e78ad99b515
+    sha256: 582d9c76e6d28bdb1381c084db50ad906ceba0ba5e23504358a13f6620c8b3dc
+    retrieved: "2026-12-07"

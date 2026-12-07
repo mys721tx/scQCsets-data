@@ -1,0 +1,28 @@
+organism: Meleagris gallopavo
+taxid: 9103
+assembly:
+  accession: GCF_905368555.1
+  name: MGAL_WU_HG_1.1
+  aliases: [GCA_905368555.5]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_010195.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9103/GCF_905368555.1-RS_2026_06/GCF_905368555.1_MGAL_WU_HG_1.1_genomic.gff.gz
+    md5: 03fddea9798f2226af5204058b396959
+    sha256: 41aeace249ab293ff364dfda718253a28bd059b5f174f6b5d7f78e279e37455a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9103/GCF_905368555.1-RS_2026_06/GCF_905368555.1_MGAL_WU_HG_1.1_assembly_report.txt
+    md5: 15cea6c0b9a2434d01cb79e2cf80cc22
+    sha256: 64c3194650b0d1a58d6564c9c8899c5bf6ed67e3985afaebf19f4c80c2697d23
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9103/GCF_905368555.1-RS_2026_06/GCF_905368555.1_MGAL_WU_HG_1.1_protein.faa.gz
+    md5: 3a6830e5793ef81049cd4b3b1f9e6ce6
+    sha256: 696b2537b8c1a875766c2b79420dc1d58b0d2fcda333d718ca96d64235c0b979
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Cynara cardunculus var. scolymus
+taxid: 59895
+assembly:
+  accession: GCF_001531365.2
+  name: CcrdV1.1
+  aliases: [GCA_001531365.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Cynara cardunculus subsp. cardunculus Annotation Release 100. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/531/365/GCF_001531365.2_CcrdV1.1/GCF_001531365.2_CcrdV1.1_genomic.gff.gz
+    md5: a89660fc97a5cd3cd5be7627fbdd3aa2
+    sha256: 11b6718a2d72dab7711161de987b62b49011dc7a8a94daf7f1bf4852d28909dd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/531/365/GCF_001531365.2_CcrdV1.1/GCF_001531365.2_CcrdV1.1_assembly_report.txt
+    md5: 05549ad8ad965488bdeabdd16e4d27ba
+    sha256: fd9d710cc57306ec6b247c9ebfbeffe3dd50cb1fc9f82a39d358d7e5e3f6cb7b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/531/365/GCF_001531365.2_CcrdV1.1/GCF_001531365.2_CcrdV1.1_protein.faa.gz
+    md5: 080955e77535662d1281cd131623206d
+    sha256: b0541be21d4119411ad947e0d335797b9dce9546be43cf5e4763db4c940789bc
+    retrieved: "2026-12-06"

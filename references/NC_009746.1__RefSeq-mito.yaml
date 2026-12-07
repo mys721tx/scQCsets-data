@@ -1,0 +1,21 @@
+organism: Parastagonospora nodorum SN15
+taxid: 321614
+assembly:
+  accession: NC_009746.1
+  name: NC_009746.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009746.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phaeosphaeria nodorum SN15 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009746.1&rettype=gff3&retmode=text
+    file: NC_009746.1.gff3
+    sha256: f093b34a32d260153607a76df046f9bcf779002eb9e8aeb1d1f6dc6f4ee452b4
+    md5: ef6ba45fe7695e15c2517020f3785ad4
+    retrieved: "2026-12-06"

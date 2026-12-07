@@ -1,0 +1,30 @@
+organism: Opisthocomus hoazin
+taxid: 30419
+assembly:
+  accession: GCF_030867145.1
+  name: bOpiHoa1.hap1
+  aliases: [GCA_030867145.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30419/GCF_030867145.1-RS_2025_07/GCF_030867145.1_bOpiHoa1.hap1_genomic.gff.gz
+    md5: c0ea1e9a4387de2628ccb6906e5963c0
+    sha256: 442d9e9a6046b2bce879ddb48fdac6538d72c632042796fe490110cb3a12bf11
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30419/GCF_030867145.1-RS_2025_07/GCF_030867145.1_bOpiHoa1.hap1_assembly_report.txt
+    md5: ee1b6eb477a4a35e85877195902fef99
+    sha256: 26e71611a766b65aa021ff309f72d9af0cb55c9ea1bd82e59031a9dcbb72599c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30419/GCF_030867145.1-RS_2025_07/GCF_030867145.1_bOpiHoa1.hap1_protein.faa.gz
+    md5: 640d09ee66c93ba155b2bce8d8026592
+    sha256: 84a521abbdb6f39e9e88a9ccb8bf69d8a5ee499668600b629e48d7d194044327
+    retrieved: "2026-12-06"

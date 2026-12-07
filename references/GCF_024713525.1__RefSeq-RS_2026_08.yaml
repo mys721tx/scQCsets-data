@@ -1,0 +1,30 @@
+organism: Acromyrmex echinatior
+taxid: 103372
+assembly:
+  accession: GCF_024713525.1
+  name: ASM2471352v2
+  aliases: [GCA_024713525.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103372/GCF_024713525.1-RS_2026_08/GCF_024713525.1_ASM2471352v2_genomic.gff.gz
+    md5: 7ada27c4289e2837fb410e264fbc60b1
+    sha256: e53894e6085c930bfa79a828f90c4e1d15db749eda5b9b43b591879928459573
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103372/GCF_024713525.1-RS_2026_08/GCF_024713525.1_ASM2471352v2_assembly_report.txt
+    md5: cef4e42c7c81605e4f4a539efbc25cf8
+    sha256: e3ea42daaa33ab25b4319860b6b8bf1bffd51667506c3795cd57edd5fc3315e5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103372/GCF_024713525.1-RS_2026_08/GCF_024713525.1_ASM2471352v2_protein.faa.gz
+    md5: ad0f186be1acf49c2a3950d2e20809b7
+    sha256: d9c1346dc04825ab8b067c1b12340df84fb4f5bdf09baf6ba6cbba93e9058f0c
+    retrieved: "2026-12-07"

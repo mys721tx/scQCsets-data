@@ -1,0 +1,21 @@
+organism: Saccopteryx leptura
+taxid: 249018
+assembly:
+  accession: NC_036421.1
+  name: NC_036421.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036421.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccopteryx leptura mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036421.1&rettype=gff3&retmode=text
+    file: NC_036421.1.gff3
+    sha256: 1958d6bb272814a645f9ba49d9b41e8a9151622b55a2f960326353cb13f337d2
+    md5: 838ef2d5ddde7c5a460af23e9d561788
+    retrieved: "2026-12-07"

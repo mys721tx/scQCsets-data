@@ -1,0 +1,30 @@
+organism: Styela clava
+taxid: 7725
+assembly:
+  accession: GCF_964204865.1
+  name: kaStyClav1.hap1.2
+  aliases: [GCA_964204865.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ123527.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7725/GCF_964204865.1-RS_2025_12/GCF_964204865.1_kaStyClav1.hap1.2_genomic.gff.gz
+    md5: 6741b76a34e0a286980a089cd94f0a8a
+    sha256: 0b8898dca671700657fc3edc133dbed450df80171bf8154859930347a91a34de
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7725/GCF_964204865.1-RS_2025_12/GCF_964204865.1_kaStyClav1.hap1.2_assembly_report.txt
+    md5: 376ae2dc8e1a2b16f7c03d2ebed520aa
+    sha256: 19547b5ae4fce153f58e32a9dce8463b84b408ffbb78134ccee5f882fa830ce3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7725/GCF_964204865.1-RS_2025_12/GCF_964204865.1_kaStyClav1.hap1.2_protein.faa.gz
+    md5: 51674295b9d7e9fb479acdec45e779d6
+    sha256: 2ab0c6a18e256ef53909826664449e9f2f1d533cdb00f6e2b5eaf080c759e4a7
+    retrieved: "2026-12-06"

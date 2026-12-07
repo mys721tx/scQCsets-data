@@ -1,0 +1,30 @@
+organism: Athene cunicularia
+taxid: 194338
+assembly:
+  accession: GCF_003259725.1
+  name: athCun1
+  aliases: [GCA_003259725.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/194338/100/GCF_003259725.1_athCun1/GCF_003259725.1_athCun1_genomic.gff.gz
+    md5: cb1761086f046636dde4bec4e4c46032
+    sha256: 5f987d4f70b55f1158befca7dfe5f077f416c6b3240c6a81144df95d20075bb6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/194338/100/GCF_003259725.1_athCun1/GCF_003259725.1_athCun1_assembly_report.txt
+    md5: 535b483853e1151a8329071c8d77738f
+    sha256: ebf131789b0d988f58baca645e143397d35f3eeabe336c52d6ddf756d620f0c7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/194338/100/GCF_003259725.1_athCun1/GCF_003259725.1_athCun1_protein.faa.gz
+    md5: 2c6014f104e33b3ebe9b961600baa11a
+    sha256: 0885d18b9750d505ead71dc70d269cdd1e596ec842ae3c179b986d7d326734cd
+    retrieved: "2026-12-07"

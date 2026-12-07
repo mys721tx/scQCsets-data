@@ -1,0 +1,30 @@
+organism: Chrysoperla carnea
+taxid: 189513
+assembly:
+  accession: GCA_905475395.1
+  name: inChrCarn1.1
+  aliases: [GCF_905475395.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/chrysoperla_carnea_gca905475395v1rs/Chrysoperla_carnea_gca905475395v1rs.inChrCarn1.1.63.gff3.gz
+    sum: 29661 3936
+    sha256: df17c9758732a30c679678a975c71a661dca8c38809e663fefc65f36216b3f4f
+    md5: ef66d66809721fef07b5b9911958c25b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/905/475/395/GCA_905475395.1_inChrCarn1.1/GCA_905475395.1_inChrCarn1.1_assembly_report.txt
+    md5: 8687189da4dea949e778f62c698c185d
+    sha256: c973de4c048d2e153202a595137c1716b991adec388350467d7806cbf7fe6674
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/chrysoperla_carnea_gca905475395v1rs/pep/Chrysoperla_carnea_gca905475395v1rs.inChrCarn1.1.pep.all.fa.gz
+    sum: 65090 5383
+    sha256: 7eb2597322b9ce8cbcf0d934865fd7b714c83e71ca399db21ff1b98f892ce6ab
+    md5: 29a979a4b2521c9e71cc1fe13a30b1fd
+    retrieved: "2026-12-07"

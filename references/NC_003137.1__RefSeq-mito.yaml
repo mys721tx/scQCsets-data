@@ -1,0 +1,21 @@
+organism: Heterodontus francisci
+taxid: 7792
+assembly:
+  accession: NC_003137.1
+  name: NC_003137.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003137.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Heterodontus francisci mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003137.1&rettype=gff3&retmode=text
+    file: NC_003137.1.gff3
+    sha256: 5d0bcd4748182d0fe763bccbf6cf9d2ae7241134fde136ea70ddf92610db041b
+    md5: 83bbcb9fb6dbde0329af35c64e3abe52
+    retrieved: "2026-12-06"

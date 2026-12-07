@@ -1,0 +1,21 @@
+organism: Coregonus clupeaformis
+taxid: 59861
+assembly:
+  accession: NC_020762.1
+  name: NC_020762.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020762.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Coregonus clupeaformis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020762.1&rettype=gff3&retmode=text
+    file: NC_020762.1.gff3
+    sha256: be3b7fa48d1c5e029dc895346620c6fe842168f41034ffe3bc0b71512210c1d4
+    md5: 271937a40b1ecfbf260362ba0e93d588
+    retrieved: "2026-12-07"

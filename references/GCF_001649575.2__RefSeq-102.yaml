@@ -1,0 +1,28 @@
+organism: Kryptolebias marmoratus
+taxid: 37003
+assembly:
+  accession: GCF_001649575.2
+  name: ASM164957v2
+  aliases: [GCA_001649575.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_003290.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37003/102/GCF_001649575.2_ASM164957v2/GCF_001649575.2_ASM164957v2_genomic.gff.gz
+    md5: 3a5e51790783a053654b8ebfbb1c4c31
+    sha256: 2e1a5b3dd924d1612390b360faa091496c31344860819f1de26113cd202d3856
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37003/102/GCF_001649575.2_ASM164957v2/GCF_001649575.2_ASM164957v2_assembly_report.txt
+    md5: ca017d9b281dd75b672c115a9d869cc8
+    sha256: 125d5f7748caa8ff7cb6b45cc5ea2dfd6793a48f75b02aa015f90c4db1caa4e4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37003/102/GCF_001649575.2_ASM164957v2/GCF_001649575.2_ASM164957v2_protein.faa.gz
+    md5: fcdf1818e70f93696f558c2e0a0667b6
+    sha256: 839a0231fbb27a797026b946e83b5505d7ab0c6416d6d3fa7e94e1dc4b0ff1ae
+    retrieved: "2026-12-06"

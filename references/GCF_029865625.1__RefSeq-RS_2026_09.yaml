@@ -1,0 +1,30 @@
+organism: Vigna umbellata
+taxid: 87088
+assembly:
+  accession: GCF_029865625.1
+  name: Vumbellata_1.0
+  aliases: [GCA_029865625.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/87088/GCF_029865625.1-RS_2026_09/GCF_029865625.1_Vumbellata_1.0_genomic.gff.gz
+    md5: f051f69254aabf92d935d06e086f74a0
+    sha256: 5c50d02f221c5e39d5193ed07904f2fa23e2f410e54a581f59db74929a57e46e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/87088/GCF_029865625.1-RS_2026_09/GCF_029865625.1_Vumbellata_1.0_assembly_report.txt
+    md5: b6046959b76cb109fe59499d5d8d48a9
+    sha256: 5db1a55731784c3dd42a1416a139572b0f8b45b6fcead40d70ec5e0fc14c9f5a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/87088/GCF_029865625.1-RS_2026_09/GCF_029865625.1_Vumbellata_1.0_protein.faa.gz
+    md5: 033b88bd4a08e580f344b1861b8ab5bc
+    sha256: 01aaae49f8e34a439a44583ded431d8db60db991c81210f57ba07ea0e5e4b600
+    retrieved: "2026-12-07"

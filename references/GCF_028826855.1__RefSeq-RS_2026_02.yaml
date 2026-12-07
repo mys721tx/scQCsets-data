@@ -1,0 +1,30 @@
+organism: Penicillium coprophilum
+taxid: 36646
+assembly:
+  accession: GCF_028826855.1
+  name: ASM2882685v1
+  aliases: [GCA_028826855.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026622727.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028826855.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/855/GCF_028826855.1_ASM2882685v1/GCF_028826855.1_ASM2882685v1_genomic.gff.gz
+    md5: 6adc5b8b4fc9e97c8a1c858ac8aa511e
+    sha256: 77c5365d0274dec1b541fbcc58a678740293225729954a57212b0eb598d7bd10
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/855/GCF_028826855.1_ASM2882685v1/GCF_028826855.1_ASM2882685v1_assembly_report.txt
+    md5: cda01eb2a24b27ea8713a9e3d2ff8a89
+    sha256: 64ff659e23c9fc08b4b1ca4e53a620788dbaa6f30f5a6bd4a0cefa478cbc0d49
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/826/855/GCF_028826855.1_ASM2882685v1/GCF_028826855.1_ASM2882685v1_protein.faa.gz
+    md5: ed0c3f343765e71b75fdca990f55418a
+    sha256: 9c7284d678ce78ecf10882816ed497890fc206583582c9349a8b0690f1c928db
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Corylus avellana
+taxid: 13451
+assembly:
+  accession: GCF_965113065.1
+  name: dhCorAvel1.hap1.2
+  aliases: [GCA_965113065.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ219485.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13451/GCF_965113065.1-RS_2026_09/GCF_965113065.1_dhCorAvel1.hap1.2_genomic.gff.gz
+    md5: beb3b7a84625a290c47c2f5f514da7c1
+    sha256: 02489183648ab50804f33354b5cd0c8e714d4b7fdbc7ca71a769ac17f334c901
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13451/GCF_965113065.1-RS_2026_09/GCF_965113065.1_dhCorAvel1.hap1.2_assembly_report.txt
+    md5: a2ec78206f2c25a290e36285b33e841c
+    sha256: 51e955e50385627a42b03c5c609e42b582e741cef82361b1991d403e22af0a77
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13451/GCF_965113065.1-RS_2026_09/GCF_965113065.1_dhCorAvel1.hap1.2_protein.faa.gz
+    md5: 02b78d2744b10e762c2253f042b0871d
+    sha256: 76cb01775fc7ab06f9232c0b8f3b34a285373e4098345a4d27e3997fbf6fddcd
+    retrieved: "2026-12-06"

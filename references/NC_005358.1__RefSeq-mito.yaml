@@ -1,0 +1,21 @@
+organism: Ochotona princeps
+taxid: 9978
+assembly:
+  accession: NC_005358.1
+  name: NC_005358.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005358.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ochotona princeps mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005358.1&rettype=gff3&retmode=text
+    file: NC_005358.1.gff3
+    sha256: 57c9a51436073b3c8638bd1d3ca50c0c536727beb52fab2fced44d52fa395b01
+    md5: 59c1fabaf4be3c0e1fbb006ff807c1ba
+    retrieved: "2026-12-06"

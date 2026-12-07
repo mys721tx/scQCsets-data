@@ -1,0 +1,21 @@
+organism: Branchiostoma lanceolatum
+taxid: 7740
+assembly:
+  accession: NC_001912.1
+  name: NC_001912.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001912.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Branchiostoma lanceolatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001912.1&rettype=gff3&retmode=text
+    file: NC_001912.1.gff3
+    sha256: 78848c22f1c1bc5cf74593e49c37cf89dd61683b2970cd35dbabf1ae22c9cfdf
+    md5: 2077c79d78124610e698e0ffa599ac0c
+    retrieved: "2026-12-06"

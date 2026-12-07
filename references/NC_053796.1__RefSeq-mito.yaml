@@ -1,0 +1,21 @@
+organism: Grammomys surdaster
+taxid: 491861
+assembly:
+  accession: NC_053796.1
+  name: NC_053796.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053796.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Grammomys surdaster voucher USB_RS0756 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053796.1&rettype=gff3&retmode=text
+    file: NC_053796.1.gff3
+    sha256: 15f44dd810a20676eec83469bf6d5eb2603f32860f1b732bd6642da2291fc38f
+    md5: 9e8df203b134861456b25d2464daa659
+    retrieved: "2026-12-07"

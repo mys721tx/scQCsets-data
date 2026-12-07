@@ -1,0 +1,30 @@
+organism: Aspergillus alliaceus
+taxid: 209559
+assembly:
+  accession: GCA_009176365.1
+  name: Aspalli1
+  aliases: [GCF_009176365.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/aspergillus_alliaceus_gca_009176365/Aspergillus_alliaceus_gca_009176365.Aspalli1.63.gff3.gz
+    sum: 4644 1779
+    sha256: ffc5364a37558242dc7d00f8e6f61a93734d60b1a6cc247eb2eeb6f1a8ee83bd
+    md5: c2290a64007a802c7e2e8b1138ded352
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/176/365/GCA_009176365.1_Aspalli1/GCA_009176365.1_Aspalli1_assembly_report.txt
+    md5: 670756fd2eb27a7f75b6c8f0214bb69d
+    sha256: ea1f0f07a8e072eba73bc6dadddd9b0a96d15e01fc009d084fa704eaca8bfd21
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/aspergillus_alliaceus_gca_009176365/pep/Aspergillus_alliaceus_gca_009176365.Aspalli1.pep.all.fa.gz
+    sum: 47407 4030
+    sha256: 96476a04a51de59dec353fa84d71b43b1fb3a9d1c063c8c1bc1412463dfa7955
+    md5: ece5cf449fb150861faf604aa346e8ba
+    retrieved: "2026-12-07"

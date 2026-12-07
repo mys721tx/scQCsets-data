@@ -1,0 +1,30 @@
+organism: Melozone crissalis
+taxid: 40204
+assembly:
+  accession: GCF_028551555.1
+  name: PUWL_Pcris_2
+  aliases: [GCA_028551555.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40204/GCF_028551555.1-RS_2023_03/GCF_028551555.1_PUWL_Pcris_2_genomic.gff.gz
+    md5: aae121c106afffd21c438493f0792cdd
+    sha256: aa8a268b0e9fc814effbb4ec986cbd1570ea6688d7c15ceae543696946beebc5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40204/GCF_028551555.1-RS_2023_03/GCF_028551555.1_PUWL_Pcris_2_assembly_report.txt
+    md5: cfc4674bf4e0bed42e75bf4fb6c3d526
+    sha256: faa6d2a8af9924c4341efc2d4320be38198a7b9c7026dd12f8c89ddea53734ec
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40204/GCF_028551555.1-RS_2023_03/GCF_028551555.1_PUWL_Pcris_2_protein.faa.gz
+    md5: c4a6b5504bc86f7c8a364effc357fe86
+    sha256: ae63427877dc18d574ea29b892a957d60ae2c25bb69d052a219e11dc5fa5e08c
+    retrieved: "2026-12-06"

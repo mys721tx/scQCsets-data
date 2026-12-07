@@ -1,0 +1,30 @@
+organism: Papilio xuthus
+taxid: 66420
+assembly:
+  accession: GCF_000836235.2
+  name: Pxut_1.1
+  aliases: [GCA_000836235.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66420/GCF_000836235.2-RS_2026_04/GCF_000836235.2_Pxut_1.1_genomic.gff.gz
+    md5: ea87e848b9183b184cc50e59daa8c31d
+    sha256: d2f343ed38361a10c0b3012120145ac97943dc48d873913b38c57109ebcd16a7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66420/GCF_000836235.2-RS_2026_04/GCF_000836235.2_Pxut_1.1_assembly_report.txt
+    md5: 9dd55e9c723c41ba243320c054be7a29
+    sha256: 8ec857e82692e420127cf15bf5f9a303e1a60542cd0f754eff672481d575ba44
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/66420/GCF_000836235.2-RS_2026_04/GCF_000836235.2_Pxut_1.1_protein.faa.gz
+    md5: f98f0396cae9b50bfce1a19c654a8888
+    sha256: 29a372710174de9a0f30e0b2de63f0fb49c6f10de017c0327e79b2df42edf7d8
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Charadrius vociferus
+taxid: 50402
+assembly:
+  accession: GCF_000708025.1
+  name: ASM70802v2
+  aliases: [GCA_000708025.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/50402/100/GCF_000708025.1_ASM70802v2/GCF_000708025.1_ASM70802v2_genomic.gff.gz
+    md5: dfea55d1a31c8e1de004ccf3a96e8885
+    sha256: 8bbb5ea49a9d4f822c50e7451d6405d66598ce8be59caf3c333247856aa3fcb0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/50402/100/GCF_000708025.1_ASM70802v2/GCF_000708025.1_ASM70802v2_assembly_report.txt
+    md5: 21ef2c9eab2fe16fedddb23a2a36c9b3
+    sha256: 51da4d4c81b210f02cee76caa1a962030e57ba36f7daf9f75c3f01a544caec51
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/50402/100/GCF_000708025.1_ASM70802v2/GCF_000708025.1_ASM70802v2_protein.faa.gz
+    md5: 29483ab7f46092d5b01b56696db49743
+    sha256: 187c6aa3a7347295f00119ff0209c288f60df671142d060c15433ab8d513c62a
+    retrieved: "2026-12-07"

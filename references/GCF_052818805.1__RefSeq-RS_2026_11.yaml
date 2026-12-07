@@ -1,0 +1,28 @@
+organism: Sinotaia quadrata
+taxid: 200191
+assembly:
+  accession: GCF_052818805.1
+  name: ASM5281880v1
+  aliases: [GCA_052818805.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_056961.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/200191/GCF_052818805.1-RS_2026_11/GCF_052818805.1_ASM5281880v1_genomic.gff.gz
+    md5: 5f492d274e10a9479bb2e1e4c9244124
+    sha256: 5897ea1d884f3c33c1f9d836c2bcd34456a90ee45996353b5403458eeaea40bc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/200191/GCF_052818805.1-RS_2026_11/GCF_052818805.1_ASM5281880v1_assembly_report.txt
+    md5: dddcd7642ad39463a330617a2708fd79
+    sha256: e845a4d148980706c995782fe8559c3a7c4241667bc213b2a0f3a79ef199849d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/200191/GCF_052818805.1-RS_2026_11/GCF_052818805.1_ASM5281880v1_protein.faa.gz
+    md5: 2d986bde086a3efb69a623f830582092
+    sha256: e5a5f2775b6ef3f602a7f1320a3e2179406fb60d621779eeb4a1b27795ad8398
+    retrieved: "2026-12-07"

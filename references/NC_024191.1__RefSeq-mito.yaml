@@ -1,0 +1,21 @@
+organism: Phycodurus eques
+taxid: 693459
+assembly:
+  accession: NC_024191.1
+  name: NC_024191.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024191.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phycodurus eques mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024191.1&rettype=gff3&retmode=text
+    file: NC_024191.1.gff3
+    sha256: 2fa497c077a1b8c47d3fbc44359bb4de458efb9113220d91381cad219b516e23
+    md5: a4274604063579e2f01a052cbc7afb7f
+    retrieved: "2026-12-07"

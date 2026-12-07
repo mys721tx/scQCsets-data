@@ -1,0 +1,21 @@
+organism: Humulus lupulus
+taxid: 3486
+assembly:
+  accession: NC_086845.1
+  name: NC_086845.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_086845.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Humulus lupulus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_086845.1&rettype=gff3&retmode=text
+    file: NC_086845.1.gff3
+    sha256: 0eeda21360bf621de9e88b10ca64d5775d4accc8f701459b3fe06a8cf7dd3a2f
+    md5: 73696692d2953b31b968fa3097613c88
+    retrieved: "2026-12-06"

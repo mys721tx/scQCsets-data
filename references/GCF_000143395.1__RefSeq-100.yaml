@@ -1,0 +1,30 @@
+organism: Atta cephalotes
+taxid: 12957
+assembly:
+  accession: GCF_000143395.1
+  name: Attacep1.0
+  aliases: [GCA_000143395.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome HQ415764.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/12957/100/GCF_000143395.1_Attacep1.0/GCF_000143395.1_Attacep1.0_genomic.gff.gz
+    md5: 4eeeee8bfbbf9990a163a0cc284fa10d
+    sha256: 2985cd8563ee8eef3ddfc3295ad97ac4a7a530ed38165d508779e20fe5af251f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/12957/100/GCF_000143395.1_Attacep1.0/GCF_000143395.1_Attacep1.0_assembly_report.txt
+    md5: 164afab7e7522472853d381b2ffeab05
+    sha256: 222cd16599876fd3f41e31009d1a3a1ed48af8461c73c73d87213156f14e42ec
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/12957/100/GCF_000143395.1_Attacep1.0/GCF_000143395.1_Attacep1.0_protein.faa.gz
+    md5: 254f99f5df78d7c49bcb23f11ae9b3be
+    sha256: f77746b33fcb5b6010dbf413ea126328e8efb068b4a3d226f788235e6e77d4ac
+    retrieved: "2026-12-06"

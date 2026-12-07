@@ -1,0 +1,21 @@
+organism: Phodopus roborovskii
+taxid: 109678
+assembly:
+  accession: NC_031809.1
+  name: NC_031809.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031809.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phodopus roborovskii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031809.1&rettype=gff3&retmode=text
+    file: NC_031809.1.gff3
+    sha256: d123ef4e4ea5d44ea7b4a15dc7e13ce564fd57f44e3e2b022f5808c670f55b55
+    md5: 90a26508f8e9176bd4375ccc9e804c2a
+    retrieved: "2026-12-07"

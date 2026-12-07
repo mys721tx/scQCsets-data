@@ -1,0 +1,28 @@
+organism: Serinus canaria
+taxid: 9135
+assembly:
+  accession: GCF_022539315.1
+  name: serCan2020
+  aliases: [GCA_022539315.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_037521.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9135/GCF_022539315.1-RS_2023_02/GCF_022539315.1_serCan2020_genomic.gff.gz
+    md5: c4947ee45e712def95c076e641e9cc10
+    sha256: 54fe45763fb9cfaa033d546c1840b61e3fa6fe7763b916c7aa8aede3d9e6e69d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9135/GCF_022539315.1-RS_2023_02/GCF_022539315.1_serCan2020_assembly_report.txt
+    md5: 34aaf84d5759a5c57cd0a7af47ad4a14
+    sha256: 38a89f266d72dd5836d3b848d789babe2b2841d92fd7a1a630e4dc85d5d60761
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9135/GCF_022539315.1-RS_2023_02/GCF_022539315.1_serCan2020_protein.faa.gz
+    md5: a921fd9b15ce8eeb1725e7713b09eff6
+    sha256: fa1e303722f895dd879b81a4e0f6d5f264f858cb7faf7575fafb6da4357e0580
+    retrieved: "2026-12-06"

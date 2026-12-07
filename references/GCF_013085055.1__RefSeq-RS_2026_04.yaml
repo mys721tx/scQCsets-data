@@ -1,0 +1,31 @@
+organism: Fusarium oxysporum Fo47
+taxid: 660027
+assembly:
+  accession: GCF_013085055.1
+  name: ASM1308505v1
+  aliases: [GCA_013085055.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_013085055.1-RS_2026_04. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/085/055/GCF_013085055.1_ASM1308505v1/GCF_013085055.1_ASM1308505v1_genomic.gff.gz
+    md5: 8d8db8fdf740b2c7a247a2237e2ccff7
+    sha256: edfb602cf45580a8d1756efb9c0b4df09e4a3ed441ab0a3467150f667a527172
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/085/055/GCF_013085055.1_ASM1308505v1/GCF_013085055.1_ASM1308505v1_assembly_report.txt
+    md5: b652eefca0319e0ed53cfb87fc793e35
+    sha256: cc69483e4959654c729b40d87d475189fb83bb5b561a9ed47d1df4853197c9dc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/085/055/GCF_013085055.1_ASM1308505v1/GCF_013085055.1_ASM1308505v1_protein.faa.gz
+    md5: d7c5b3cf22891b520b35aacaa6b347da
+    sha256: a8d540180cd9222abf2176f9d7952aecde171c4e701c1a1939fada1aca7bd48f
+    retrieved: "2026-12-06"

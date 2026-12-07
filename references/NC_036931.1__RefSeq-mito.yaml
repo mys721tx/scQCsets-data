@@ -1,0 +1,21 @@
+organism: Gadus macrocephalus
+taxid: 80720
+assembly:
+  accession: NC_036931.1
+  name: NC_036931.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036931.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gadus macrocephalus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036931.1&rettype=gff3&retmode=text
+    file: NC_036931.1.gff3
+    sha256: 9e9f46707df21728985c6ebf1b9fb6e93bbcbb123209beaa415714d02e916655
+    md5: be64ae9c899d309ea9aa596fb2b517c3
+    retrieved: "2026-12-07"

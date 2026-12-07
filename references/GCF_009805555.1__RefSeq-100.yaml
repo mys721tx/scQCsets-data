@@ -1,0 +1,31 @@
+organism: Andrographis paniculata
+taxid: 175694
+assembly:
+  accession: GCF_009805555.1
+  name: ASM980555v1
+  aliases: [GCA_009805555.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_022451.2
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175694/100/GCF_009805555.1_ASM980555v1/GCF_009805555.1_ASM980555v1_genomic.gff.gz
+    md5: 1f5ca959e519f7d33b1185f3eab9e352
+    sha256: c882c617ebffbf51ffb8a2c3981c9b6786f4459add73fdc4a6f89f7b45f1ca4c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175694/100/GCF_009805555.1_ASM980555v1/GCF_009805555.1_ASM980555v1_assembly_report.txt
+    md5: 0a65c75b3e60310c6903bb1db564be45
+    sha256: 5a33d2425de63bac5fbe7f790af71d47174bd9b7de692758a810f216303306c4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175694/100/GCF_009805555.1_ASM980555v1/GCF_009805555.1_ASM980555v1_protein.faa.gz
+    md5: d40b851510d0a63eeac23da34b8be1a8
+    sha256: 52905ce274923f60c310e4871b179cb83d4cc56eb4baf775a6edd6a79687647d
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Aureococcus anophagefferens
+taxid: 44056
+assembly:
+  accession: GCF_000186865.1
+  name: v 1.0
+  aliases: [GCA_000186865.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/186/865/GCF_000186865.1_v_1.0/GCF_000186865.1_v_1.0_genomic.gff.gz
+    md5: ba245c4ac1f34aec6e6abc44d8bd393c
+    sha256: 8ec8939fedb4ab4706c44575c43f0903d008956f18a1856f96f2a3494aa259c1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/186/865/GCF_000186865.1_v_1.0/GCF_000186865.1_v_1.0_assembly_report.txt
+    md5: 746006949f283b513307baa6182a8115
+    sha256: c3d27b7903b7cb65c3db1c668ef6217d99158c28709c5256b8e2c78da41ee066
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/186/865/GCF_000186865.1_v_1.0/GCF_000186865.1_v_1.0_protein.faa.gz
+    md5: ed1d8adbdc34dd29d93cee637b7d5cee
+    sha256: a66dc3f71d922f5c9a1d7449222c438065f68c72b0c3744409b8184f197e1cfc
+    retrieved: "2026-12-06"

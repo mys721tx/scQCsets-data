@@ -1,0 +1,21 @@
+organism: Bidens hawaiensis
+taxid: 980011
+assembly:
+  accession: NC_086732.1
+  name: NC_086732.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_086732.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bidens hawaiensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_086732.1&rettype=gff3&retmode=text
+    file: NC_086732.1.gff3
+    sha256: 1432c97061d50955d265ef954f8b357ea4bf120dc95e25add313b03628fae1cb
+    md5: fa05d48ffcaec9b10ec7159c5b984d8a
+    retrieved: "2026-12-07"

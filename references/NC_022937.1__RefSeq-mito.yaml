@@ -1,0 +1,21 @@
+organism: Cherax quadricarinatus
+taxid: 27406
+assembly:
+  accession: NC_022937.1
+  name: NC_022937.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022937.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cherax quadricarinatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022937.1&rettype=gff3&retmode=text
+    file: NC_022937.1.gff3
+    sha256: c70e54bfbbe36dd1a9ffce68a1f4a86d9ccee1f9d053cbac412ccba3d37072eb
+    md5: 917e5992053f39ac3de073cf7b44babe
+    retrieved: "2026-12-06"

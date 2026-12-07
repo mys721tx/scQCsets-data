@@ -1,0 +1,30 @@
+organism: Cydia fagiglandana
+taxid: 1458189
+assembly:
+  accession: GCF_963556715.1
+  name: ilCydFagi1.1
+  aliases: [GCA_963556715.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY750818.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1458189/GCF_963556715.1-RS_2024_02/GCF_963556715.1_ilCydFagi1.1_genomic.gff.gz
+    md5: 42357085507294948f4e4a379b69ee44
+    sha256: 1fa3c8f81f3fc39a91265d56b29b4ec86b20b00a01211f24ea8b004e5c911e41
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1458189/GCF_963556715.1-RS_2024_02/GCF_963556715.1_ilCydFagi1.1_assembly_report.txt
+    md5: 27938b5221925c67fb597f30ffbc5b7b
+    sha256: b66dd50cbac9c597d4c8a7e5d591575023e7055127b37b3bfa8df160f490329b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1458189/GCF_963556715.1-RS_2024_02/GCF_963556715.1_ilCydFagi1.1_protein.faa.gz
+    md5: 7d4d8c74926572b86a3dc6047cd6bc04
+    sha256: c5e1f67a4393cea6e22b4745eeab7f8ec24904bb0ebc9a745387c5a5f9e9ec84
+    retrieved: "2026-12-07"

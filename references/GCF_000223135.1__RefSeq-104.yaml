@@ -1,0 +1,28 @@
+organism: Cricetulus griseus
+taxid: 10029
+assembly:
+  accession: GCF_000223135.1
+  name: CriGri_1.0
+  aliases: [GCA_000223135.1, criGriChoV1, criGri1]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: NC_007936.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10029/104/GCF_000223135.1_CriGri_1.0/GCF_000223135.1_CriGri_1.0_genomic.gff.gz
+    md5: e48554014cb71916ac9c569a75a4efd9
+    sha256: 6ca81906a0ed52d4663fff58d0a4590028cfbfe37563161fdfd5198ffff7be37
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10029/104/GCF_000223135.1_CriGri_1.0/GCF_000223135.1_CriGri_1.0_assembly_report.txt
+    md5: c5d6ae830f8a89db54702260955e4108
+    sha256: a27cd19cd30b1bf5d8c62efeaf666eab2f7c9aa3a3c87ae9e12dced08e067e66
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10029/104/GCF_000223135.1_CriGri_1.0/GCF_000223135.1_CriGri_1.0_protein.faa.gz
+    md5: c0f6e8699614b9bd10637791570feb6c
+    sha256: ee76cc2eed7b1ce59d1f929045b324465fb27cc4212848de94008834b6bb9206
+    retrieved: "2026-12-06"

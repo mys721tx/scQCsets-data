@@ -1,0 +1,30 @@
+organism: Diaphorina citri
+taxid: 121845
+assembly:
+  accession: GCF_000475195.1
+  name: Diaci psyllid genome assembly version 1.1
+  aliases: [GCA_000475195.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121845/102/GCF_000475195.1_Diaci_psyllid_genome_assembly_version_1.1/GCF_000475195.1_Diaci_psyllid_genome_assembly_version_1.1_genomic.gff.gz
+    md5: 563abe15c18394c9167dd9f868469980
+    sha256: 0c070d7872eab0e56b258a013b7618f1adac3128fd492efb8e9001b8de824274
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121845/102/GCF_000475195.1_Diaci_psyllid_genome_assembly_version_1.1/GCF_000475195.1_Diaci_psyllid_genome_assembly_version_1.1_assembly_report.txt
+    md5: a6368588c74c07ec433b8901e9a8a892
+    sha256: 15c46a91e65a93c9c731afd21f9ba579a5e54becf0651cf0c55edd1da6a6f391
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121845/102/GCF_000475195.1_Diaci_psyllid_genome_assembly_version_1.1/GCF_000475195.1_Diaci_psyllid_genome_assembly_version_1.1_protein.faa.gz
+    md5: 402614d6f6cf266b611697f5b49c399f
+    sha256: 26666fb99bc0e99f85de6a8f204f7a34419850c818578bf7d6c1bb48c078bcc5
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Drosophila guanche
+taxid: 7266
+assembly:
+  accession: GCA_900245975.1
+  name: DGUA_6
+  aliases: [GCF_900245975.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_guanche_gca900245975v1rs/Drosophila_guanche_gca900245975v1rs.DGUA_6.63.gff3.gz
+    sum: 50767 4585
+    sha256: 9510cab0f57f84e395ac4ec8e83d1ffba3dafd9062b15e9ce4892b3633085e28
+    md5: 2452c90e03c1d2415088a530ae6c8fc6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/245/975/GCA_900245975.1_DGUA_6/GCA_900245975.1_DGUA_6_assembly_report.txt
+    md5: cfdb7bbd197cbc1acf5c6fbbedf86eb0
+    sha256: 01a774d8ce69d921821174cd07e8acfa219a319870de96ce43289a9766e12d03
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_guanche_gca900245975v1rs/pep/Drosophila_guanche_gca900245975v1rs.DGUA_6.pep.all.fa.gz
+    sum: 29626 5924
+    sha256: fac768553bb87e882e7c67ca48e35a8144c7ffbf05b3fda59fb7ea4bf02c6fe7
+    md5: f1e5bdf283503b4bf0bf5f228bb82a70
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Caenorhabditis briggsae
+taxid: 6238
+assembly:
+  accession: GCF_000004555.2
+  name: CB4
+  aliases: [GCA_000004555.3]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_The_C.briggsae_Sequencing_Consortium
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by The C.briggsae Sequencing Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/555/GCF_000004555.2_CB4/GCF_000004555.2_CB4_genomic.gff.gz
+    md5: 9df260207f8ac57e5b28827c2d8a7a18
+    sha256: 5551e2fbd8d44ba5f5a8ea937e4ea61eb435f9b4927f85a86615364b3545f84d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/555/GCF_000004555.2_CB4/GCF_000004555.2_CB4_assembly_report.txt
+    md5: dd3c4fa9b5e104ebcf8d704b3b2468b1
+    sha256: be739b435b7da6714865f70a29af7db6839630089db14d968e5b283bca11af18
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/555/GCF_000004555.2_CB4/GCF_000004555.2_CB4_protein.faa.gz
+    md5: c013da49d5a7afbdc4553b36e4b792fa
+    sha256: 9f3f9df3a5b4a7b8b195a0647f024f086357e2db43db497fae148f018055214d
+    retrieved: "2026-12-06"

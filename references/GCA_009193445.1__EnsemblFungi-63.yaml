@@ -1,0 +1,30 @@
+organism: Aspergillus pseudotamarii
+taxid: 132259
+assembly:
+  accession: GCA_009193445.1
+  name: Asppset1
+  aliases: [GCF_009193445.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/aspergillus_pseudotamarii_gca_009193445/Aspergillus_pseudotamarii_gca_009193445.Asppset1.63.gff3.gz
+    sum: 47974 1792
+    sha256: ef039c05e4f1ecbf8737025d14b7426f44e1f68da88c4897ee703aadc943515c
+    md5: ededcb6bd467bef5501608a94ff39aa0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/193/445/GCA_009193445.1_Asppset1/GCA_009193445.1_Asppset1_assembly_report.txt
+    md5: b354313122e7af6773bf3c16414d6e5e
+    sha256: fc8b3d710f91730d693468411bc667edcbfba677af00d82907792cf4eea19b1e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/aspergillus_pseudotamarii_gca_009193445/pep/Aspergillus_pseudotamarii_gca_009193445.Asppset1.pep.all.fa.gz
+    sum: 4742 4247
+    sha256: 092162fb14009a866140b59c1da151708b06a10bfd59d2d1a2411990cd0ef4bc
+    md5: 66940146ccf4611c9114bcf083e8814c
+    retrieved: "2026-12-07"

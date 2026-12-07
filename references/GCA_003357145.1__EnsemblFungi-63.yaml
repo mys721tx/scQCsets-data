@@ -1,0 +1,30 @@
+organism: Venustampulla echinocandica
+taxid: 2656787
+assembly:
+  accession: GCA_003357145.1
+  name: ASM335714v1
+  aliases: [GCF_003357145.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/venustampulla_echinocandica_gca_003357145/Venustampulla_echinocandica_gca_003357145.ASM335714v1.63.gff3.gz
+    sum: 22885 1204
+    sha256: 27cd36a5e758aa0fc6b324073f0e69de7dd47865777e05e1768c4f5a545aa21a
+    md5: 20db5766979926eb56065c3882ab55b4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/357/145/GCA_003357145.1_ASM335714v1/GCA_003357145.1_ASM335714v1_assembly_report.txt
+    md5: 76719509962f97842b57e43cff8b3e6d
+    sha256: 725ca5afbf980c0be8870a126ea0fbe5098922dd932416401c4fb784652be3c6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/venustampulla_echinocandica_gca_003357145/pep/Venustampulla_echinocandica_gca_003357145.ASM335714v1.pep.all.fa.gz
+    sum: 18849 3694
+    sha256: 8c7f9d8475f7d68d3d6bd21fb44bd471178e9d906ca4f0e6b6bd15b8b43932d0
+    md5: 7c879d4e55d02bc444c5a000b65a2e5f
+    retrieved: "2026-12-07"

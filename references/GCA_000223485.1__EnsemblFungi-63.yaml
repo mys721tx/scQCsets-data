@@ -1,0 +1,30 @@
+organism: Spathaspora passalidarum NRRL Y-27907
+taxid: 619300
+assembly:
+  accession: GCA_000223485.1
+  name: Spathaspora passalidarum v2.0
+  aliases: [GCF_000223485.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/spathaspora_passalidarum_nrrl_y_27907_gca_000223485/Spathaspora_passalidarum_nrrl_y_27907_gca_000223485.Spathaspora_passalidarum_v2.0.63.gff3.gz
+    sum: 52525 486
+    sha256: d084ece54b18de5d69e2a89b38b97bb354de3a0194b31de506df11c80e98b012
+    md5: 91b5293f45768f881e9ce774441e9f24
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/223/485/GCA_000223485.1_Spathaspora_passalidarum_v2.0/GCA_000223485.1_Spathaspora_passalidarum_v2.0_assembly_report.txt
+    md5: 6c727ce19680ce61d3107ca6398ece0e
+    sha256: a32cef82139ae4175c7cd511756699d108100734defd41aeebc89ef356c362ba
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/spathaspora_passalidarum_nrrl_y_27907_gca_000223485/pep/Spathaspora_passalidarum_nrrl_y_27907_gca_000223485.Spathaspora_passalidarum_v2.0.pep.all.fa.gz
+    sum: 6894 1821
+    sha256: 5623fe9753950e7fd22ca8eb70dd757e0bc3e02a553c574235a7e5b792a0a611
+    md5: 22adafaa7313c2a4ad5244e564aeb239
+    retrieved: "2026-12-07"

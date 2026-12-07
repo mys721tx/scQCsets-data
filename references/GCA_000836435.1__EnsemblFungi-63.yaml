@@ -1,0 +1,30 @@
+organism: Fonsecaea multimorphosa CBS 102226
+taxid: 1442371
+assembly:
+  accession: GCA_000836435.1
+  name: Fons_mult_CBS_102226_V1
+  aliases: [GCF_000836435.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota2_collection/fonsecaea_multimorphosa_cbs_102226_gca_000836435/Fonsecaea_multimorphosa_cbs_102226_gca_000836435.Fons_mult_CBS_102226_V1.63.gff3.gz
+    sum: 4236 1115
+    sha256: 68b970e2d96ff36281c9704ceed74b2a7775447bcbf9d1adabaedf8c22d1c6b4
+    md5: d9866979365a6b057bba67c01774d208
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/836/435/GCA_000836435.1_Fons_mult_CBS_102226_V1/GCA_000836435.1_Fons_mult_CBS_102226_V1_assembly_report.txt
+    md5: 38148384448ce1334cf3a0ed81cc2183
+    sha256: 0efdc188dc20efd871e1ce796604fa5e4ec36331b3f7f68d2d60113f1186c10e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota2_collection/fonsecaea_multimorphosa_cbs_102226_gca_000836435/pep/Fonsecaea_multimorphosa_cbs_102226_gca_000836435.Fons_mult_CBS_102226_V1.pep.all.fa.gz
+    sum: 56327 4031
+    sha256: e44934d2c9c12ad21d46b9ce4657bc73a7c21ee47eb22a2becd1f06464958082
+    md5: 4c700640398f8b78006efdb9e2157623
+    retrieved: "2026-12-07"

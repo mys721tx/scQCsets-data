@@ -1,0 +1,31 @@
+organism: Sprattus sprattus
+taxid: 196075
+assembly:
+  accession: GCF_963457725.1
+  name: fSprSpr1.1
+  aliases: [GCA_963457725.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963457725.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OY735306.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/457/725/GCF_963457725.1_fSprSpr1.1/GCF_963457725.1_fSprSpr1.1_genomic.gff.gz
+    md5: 55b26220b2aeee6cfc807f5668e6ac5c
+    sha256: 7e75a99de692b6bf61acb29f64c1906771e38c2b1e70da848fa29b6f0b485222
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/457/725/GCF_963457725.1_fSprSpr1.1/GCF_963457725.1_fSprSpr1.1_assembly_report.txt
+    md5: 726d0be788f0161c848a10b588eefd62
+    sha256: dc810a7eb08cb5d08f1e5483f2d51ba0c8c91fdde63d04b1f644da030346c81c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/457/725/GCF_963457725.1_fSprSpr1.1/GCF_963457725.1_fSprSpr1.1_protein.faa.gz
+    md5: ad18063786c31d6fc455ed5115269f71
+    sha256: 641495865006b93badce531d388bfb979542d47c069e55b5df13635eefcfdac8
+    retrieved: "2026-12-07"

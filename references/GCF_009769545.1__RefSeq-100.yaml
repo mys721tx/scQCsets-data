@@ -1,0 +1,30 @@
+organism: Cyclopterus lumpus
+taxid: 8103
+assembly:
+  accession: GCF_009769545.1
+  name: fCycLum1.pri
+  aliases: [GCA_009769545.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM020140.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8103/100/GCF_009769545.1_fCycLum1.pri/GCF_009769545.1_fCycLum1.pri_genomic.gff.gz
+    md5: b9c9ed5d021c8c49db38c94754b937d8
+    sha256: 01cc750423355e563701165e381ba22fbb1f480a9bf92c86584dbe588d49ab2e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8103/100/GCF_009769545.1_fCycLum1.pri/GCF_009769545.1_fCycLum1.pri_assembly_report.txt
+    md5: be79e20f910a016da48130b2259314bf
+    sha256: cf2211caa1ccb86f50e1f4911c91abca5d53c3bfcf7a7a887b64b7dbfb8cdf3c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8103/100/GCF_009769545.1_fCycLum1.pri/GCF_009769545.1_fCycLum1.pri_protein.faa.gz
+    md5: 66bab8034bdd5f127893fec4d18dd7bb
+    sha256: 9bc6afaf266cc7cddf7b6f6ac695fe9712358148a95928f00f31205a49c35f25
+    retrieved: "2026-12-06"

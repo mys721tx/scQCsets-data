@@ -1,0 +1,30 @@
+organism: Beauveria bassiana ARSEF 2860
+taxid: 655819
+assembly:
+  accession: GCF_000280675.1
+  name: ASM28067v1
+  aliases: [GCA_000280675.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Zhejiang_University,_China
+mito: NW_007931071.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Zhejiang University, China. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/280/675/GCF_000280675.1_ASM28067v1/GCF_000280675.1_ASM28067v1_genomic.gff.gz
+    md5: 264a8e222d52008ab56bef1570b95e8c
+    sha256: 9c984dc0ca63e248a61d55c0fcbc08250d8ff8c8a2b8d2c6e5368ae79fdc025b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/280/675/GCF_000280675.1_ASM28067v1/GCF_000280675.1_ASM28067v1_assembly_report.txt
+    md5: ae6b9a72be32256adb4cd9272a682aa8
+    sha256: c895c56c97c36f441a2790495df8d1670b30855d78150bfe91e98877f5f95b33
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/280/675/GCF_000280675.1_ASM28067v1/GCF_000280675.1_ASM28067v1_protein.faa.gz
+    md5: 6ef862adc5633496e7b497890a35caf0
+    sha256: f8a502b143c5e8cc640067637dc499eed1caabb4729164bfa46acfdb1efed8bd
+    retrieved: "2026-12-07"

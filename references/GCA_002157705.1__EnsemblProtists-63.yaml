@@ -1,0 +1,31 @@
+organism: Plasmodium gonderi
+taxid: 77519
+assembly:
+  accession: GCA_002157705.1
+  name: Pgonderi_assembly01
+  aliases: [GCF_002157705.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: Mt
+plastid: Pt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_gonderi_gca_002157705/Plasmodium_gonderi_gca_002157705.Pgonderi_assembly01.63.gff3.gz
+    sum: 29648 646
+    sha256: a25339a1b2001fff2912e60515975cf0a1ffa6f27c826a1c27ee8ec40ba889d0
+    md5: 81cd5ed4b36138b1cd2679e80f69e156
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/157/705/GCA_002157705.1_Pgonderi_assembly01/GCA_002157705.1_Pgonderi_assembly01_assembly_report.txt
+    md5: b41444f313a3231ee6467d1f85946f6f
+    sha256: 2b322acfc764ca65a775766244f211e57d3b8600f5be5fe65f7c142716b6a035
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_gonderi_gca_002157705/pep/Plasmodium_gonderi_gca_002157705.Pgonderi_assembly01.pep.all.fa.gz
+    sum: 7680 2585
+    sha256: 14f24ebd75b6f435b8326e2bf0b55970ca6546ea2eee2796f23b88e67fe4dd21
+    md5: 1c892034612d66d43568b9a5c031a990
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Cryptococcus neoformans
+taxid: 5207
+assembly:
+  accession: NC_004336.1
+  name: NC_004336.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004336.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cryptococcus neoformans var. grubii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004336.1&rettype=gff3&retmode=text
+    file: NC_004336.1.gff3
+    sha256: 7458610e4871ffeba831cdc5051bd6d5da2e04fc009e59f0c57d853155ce486d
+    md5: a3dc863c962fa8d893b25c6ffda43ef9
+    retrieved: "2026-12-06"

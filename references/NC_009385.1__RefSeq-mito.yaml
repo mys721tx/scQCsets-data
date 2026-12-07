@@ -1,0 +1,21 @@
+organism: Phytophthora sojae
+taxid: 67593
+assembly:
+  accession: NC_009385.1
+  name: NC_009385.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009385.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phytophthora sojae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009385.1&rettype=gff3&retmode=text
+    file: NC_009385.1.gff3
+    sha256: 664d7e67f2bdc972e6471960819f667df0896cc11051a34b0921db911a410658
+    md5: 3cb2674ac8453e2a1b5f9341d9824403
+    retrieved: "2026-12-07"

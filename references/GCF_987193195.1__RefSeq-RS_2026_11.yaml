@@ -1,0 +1,30 @@
+organism: Phasianus colchicus
+taxid: 9054
+assembly:
+  accession: GCF_987193195.1
+  name: bPhaCol1.hap1.1
+  aliases: [GCA_987193195.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ497693.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9054/GCF_987193195.1-RS_2026_11/GCF_987193195.1_bPhaCol1.hap1.1_genomic.gff.gz
+    md5: 4eff7da3289f330b79836fcbd89b0d8f
+    sha256: e12af9ce83ddb5f244090108cf052320ac12c1ba6247a95fd5dd6981c0bbfe14
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9054/GCF_987193195.1-RS_2026_11/GCF_987193195.1_bPhaCol1.hap1.1_assembly_report.txt
+    md5: 32642d5eff57cde71aeb9d4a9cb824e2
+    sha256: 98ca72e146e6f0c9fa48f61c80295b309d45ef32334197d839389a0488b4d232
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9054/GCF_987193195.1-RS_2026_11/GCF_987193195.1_bPhaCol1.hap1.1_protein.faa.gz
+    md5: c3a75f85d8420748284884e5b2a0abbf
+    sha256: f993b1089909cb38801979de5b376249f29776d0e6157600c8d425ec27a1a6f0
+    retrieved: "2026-12-06"

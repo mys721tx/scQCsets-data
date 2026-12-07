@@ -1,0 +1,21 @@
+organism: Brassica oleracea
+taxid: 3712
+assembly:
+  accession: NC_016118.1
+  name: NC_016118.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016118.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brassica oleracea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016118.1&rettype=gff3&retmode=text
+    file: NC_016118.1.gff3
+    sha256: 989234767dfa99207306e4b094b9ed6df707dd260499847361720eb3641f3fce
+    md5: 9de970cfda38aa5496fa21a9749a8e5b
+    retrieved: "2026-12-06"

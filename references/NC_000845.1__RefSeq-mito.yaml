@@ -1,0 +1,21 @@
+organism: Sus scrofa
+taxid: 9823
+assembly:
+  accession: NC_000845.1
+  name: NC_000845.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000845.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sus scrofa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000845.1&rettype=gff3&retmode=text
+    file: NC_000845.1.gff3
+    sha256: ea9fd31148a23be5c9f91d4de44fbef34c7776e9d03e9d041e6cb6c9b2b02be4
+    md5: 4696374be3a60fdcce570d86d2568718
+    retrieved: "2026-12-06"

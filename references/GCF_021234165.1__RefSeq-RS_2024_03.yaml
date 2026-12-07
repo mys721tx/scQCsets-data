@@ -1,0 +1,30 @@
+organism: Pteronotus mesoamericanus
+taxid: 1884717
+assembly:
+  accession: GCF_021234165.1
+  name: CSHL_Meso_final
+  aliases: [GCA_021234165.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1884717/GCF_021234165.1-RS_2024_03/GCF_021234165.1_CSHL_Meso_final_genomic.gff.gz
+    md5: 49bbc831240752b672e823ff1a0d3c25
+    sha256: f6dd5fc05ef62c60b71079c11091d2fa58cb51cfd3c697d7795fa352f0aed1c4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1884717/GCF_021234165.1-RS_2024_03/GCF_021234165.1_CSHL_Meso_final_assembly_report.txt
+    md5: 09167e6dcb769b3c0590f8115573ab34
+    sha256: 1fc9a2b164ba966ceb3ae3d1b35037007a4909cdef3e6eea7eebf58c16d03874
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1884717/GCF_021234165.1-RS_2024_03/GCF_021234165.1_CSHL_Meso_final_protein.faa.gz
+    md5: c1a882a686bfdd4ba6d25d1369a73d41
+    sha256: 5367d612f06ae9269224eea2008a8007e69faa12aaf0541e93ce3f9880e62ad2
+    retrieved: "2026-12-07"

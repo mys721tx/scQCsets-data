@@ -1,0 +1,30 @@
+organism: Podospora anserina S mat+
+taxid: 515849
+assembly:
+  accession: GCA_000226545.1
+  name: ASM22654v1
+  aliases: [GCF_000226545.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/podospora_anserina_s_mat_gca_000226545/Podospora_anserina_s_mat_gca_000226545.ASM22654v1.63.gff3.gz
+    sum: 63469 937
+    sha256: c5a75773460c2ca83eb2544de136b2554aa1fe1e5e7f1e08cc9db7ccc7730238
+    md5: f95f5f1e3e9a38c373a3249bf9aef27a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/226/545/GCA_000226545.1_ASM22654v1/GCA_000226545.1_ASM22654v1_assembly_report.txt
+    md5: f26f1f412d5b5a7654caf3716aa3cc22
+    sha256: 98b5eae62af42abcdeee70664815049b942cbb10ce00ff0c7f5fd6da74fff419
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/podospora_anserina_s_mat_gca_000226545/pep/Podospora_anserina_s_mat_gca_000226545.ASM22654v1.pep.all.fa.gz
+    sum: 43766 3406
+    sha256: b14b13b361d4f9e9984a26578e2a88460ae1c1a9eff7e17ca2ff100718e35307
+    md5: 609df5dd31b6d8849a86bd13abf10b8c
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Elgaria multicarinata webbii
+taxid: 159646
+assembly:
+  accession: GCF_023053635.1
+  name: rElgMul1.1.pri
+  aliases: [GCA_023053635.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM068594.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159646/GCF_023053635.1-RS_2024_02/GCF_023053635.1_rElgMul1.1.pri_genomic.gff.gz
+    md5: 8ef0f9362caf64d8ffce367607aa3975
+    sha256: be18a39c8f5e7c8e1d0bcc410527a4babd35a4fccda9142b6a031ad06d5ba612
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159646/GCF_023053635.1-RS_2024_02/GCF_023053635.1_rElgMul1.1.pri_assembly_report.txt
+    md5: a87751985655f7211be848f38b79277c
+    sha256: cc789bfa50e86fdc35c4bb7d6df8ecc26006828770a3b95879ae782ec72d12f0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159646/GCF_023053635.1-RS_2024_02/GCF_023053635.1_rElgMul1.1.pri_protein.faa.gz
+    md5: 3af6e3e997ecaca47c6b842a9c6111f4
+    sha256: 310e178abb2cf460024f5c77cd0e8b74c20f96eda621d1f36f396b30654e09d6
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Centruroides sculpturatus
+taxid: 218467
+assembly:
+  accession: GCF_000671375.1
+  name: Cexi_2.0
+  aliases: [GCA_000671375.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/218467/100/GCF_000671375.1_Cexi_2.0/GCF_000671375.1_Cexi_2.0_genomic.gff.gz
+    md5: 00b15b8aa39823522c9b1d0d1de444a6
+    sha256: 94a1f835d7af87d2c1ff54b85d186b821b50d32da923564a865e76dbf16f6da1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/218467/100/GCF_000671375.1_Cexi_2.0/GCF_000671375.1_Cexi_2.0_assembly_report.txt
+    md5: bbf06392d913281b9f8d6c007b7b116a
+    sha256: b204be30d9a9bc347844791d3a8726ca52c841ae8c5f13f494d8cca3def227ca
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/218467/100/GCF_000671375.1_Cexi_2.0/GCF_000671375.1_Cexi_2.0_protein.faa.gz
+    md5: 4bccf8b26e95a5be0e16f3a553e88207
+    sha256: 7ae2345285609a3928679bba92598cb27f7ed444fcba2b87ed15656637ef64a8
+    retrieved: "2026-12-07"

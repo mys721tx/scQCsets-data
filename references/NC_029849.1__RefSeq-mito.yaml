@@ -1,0 +1,21 @@
+organism: Myotis lucifugus
+taxid: 59463
+assembly:
+  accession: NC_029849.1
+  name: NC_029849.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029849.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Myotis lucifugus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029849.1&rettype=gff3&retmode=text
+    file: NC_029849.1.gff3
+    sha256: 5a36766725db6b509fb8266d947c5848f9d631aa1f2d0beb738e272682e889ef
+    md5: aceaa516dfe19b78c6307412200a0ac9
+    retrieved: "2026-12-07"

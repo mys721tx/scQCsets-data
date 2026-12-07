@@ -1,0 +1,31 @@
+organism: Aspergillus aculeatus ATCC 16872
+taxid: 690307
+assembly:
+  accession: GCF_001890905.1
+  name: Aspac1
+  aliases: [GCA_001890905.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_JGI
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JGI. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/905/GCF_001890905.1_Aspac1/GCF_001890905.1_Aspac1_genomic.gff.gz
+    md5: 291b16a6c82737788057282af39969cd
+    sha256: 4652399a3c49ea55b50bcbd83e2868b0df537688df23d1664db9dfbed975a853
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/905/GCF_001890905.1_Aspac1/GCF_001890905.1_Aspac1_assembly_report.txt
+    md5: 26cda19be0a75ed96ab92f7b0bdc64cb
+    sha256: f26b54f063340a038c6d3b16fba33e6796383976bdb53eea2311c1ee5b675fde
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/890/905/GCF_001890905.1_Aspac1/GCF_001890905.1_Aspac1_protein.faa.gz
+    md5: a168bc5615ae082afdbde025746e3026
+    sha256: 3b4a8e737d0406c41486a3f11d706920ab8c72f5951fe3d70a2a16bb9023ffc9
+    retrieved: "2026-12-06"

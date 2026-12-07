@@ -1,0 +1,31 @@
+organism: Paracoccidioides lutzii
+taxid: 1048829
+assembly:
+  accession: GCF_000150705.2
+  name: Paracocci_br_Pb01_V2
+  aliases: [GCA_000150705.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/705/GCF_000150705.2_Paracocci_br_Pb01_V2/GCF_000150705.2_Paracocci_br_Pb01_V2_genomic.gff.gz
+    md5: bad0bbe3359d558aae2a41c1b0263d20
+    sha256: 592a276333a6e0f21aac1da3d148106da1c467af34ab6b80fb964585d8e5bf47
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/705/GCF_000150705.2_Paracocci_br_Pb01_V2/GCF_000150705.2_Paracocci_br_Pb01_V2_assembly_report.txt
+    md5: 014e3bfc776aafc24aa02d5dfbf5c709
+    sha256: ab88ec7d9e807979aa8362c9555a01d6cfa47d358a7cd3f6d9942ada212aae4c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/705/GCF_000150705.2_Paracocci_br_Pb01_V2/GCF_000150705.2_Paracocci_br_Pb01_V2_protein.faa.gz
+    md5: 7672aeb1be01e212f7c3b23d62ccebe9
+    sha256: ebc0c762571ffa461a28302c257fa2820a6c3c61dbbf772a9f8410c4a04d2419
+    retrieved: "2026-12-07"

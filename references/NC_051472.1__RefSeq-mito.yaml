@@ -1,0 +1,21 @@
+organism: Chelonoidis abingdonii
+taxid: 106734
+assembly:
+  accession: NC_051472.1
+  name: NC_051472.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_051472.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chelonoidis abingdonii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_051472.1&rettype=gff3&retmode=text
+    file: NC_051472.1.gff3
+    sha256: f86de51140e217f61b9131a701e855cec57caa596145a2faf564d823092e8ba4
+    md5: 033c5f1a0bac7afaa54e32e1f3467b31
+    retrieved: "2026-12-07"

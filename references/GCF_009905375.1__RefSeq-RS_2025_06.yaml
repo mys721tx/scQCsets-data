@@ -1,0 +1,29 @@
+organism: Apium graveolens
+taxid: 4045
+assembly:
+  accession: GCF_009905375.1
+  name: ASM990537v1
+  aliases: [GCA_009905375.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_058313.1
+plastid: NC_041087.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4045/GCF_009905375.1-RS_2025_06/GCF_009905375.1_ASM990537v1_genomic.gff.gz
+    md5: 56a822f951fbdca55c4b546e8aab7eca
+    sha256: c1bcce0dfea06d71c4bd1dd1195823e8090f7edc7b611e09ff50fde53869137f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4045/GCF_009905375.1-RS_2025_06/GCF_009905375.1_ASM990537v1_assembly_report.txt
+    md5: 583039fe6c7915b0722222996b4fe802
+    sha256: 95a596473f8dcee27f1b0165cdc93c32022c516c97201712d806e03084105cf0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4045/GCF_009905375.1-RS_2025_06/GCF_009905375.1_ASM990537v1_protein.faa.gz
+    md5: 370ae9d46b985a610e857f8872f71ac1
+    sha256: ed87ba28387d417384dee9c870b28d41dc3a585805d8695858f476b56523475a
+    retrieved: "2026-12-06"

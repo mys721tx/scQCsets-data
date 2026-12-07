@@ -1,0 +1,28 @@
+organism: Ovis canadensis
+taxid: 37174
+assembly:
+  accession: GCF_042477335.2
+  name: ARS-UI_OviCan_v2
+  aliases: [GCA_042477335.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_015889.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37174/GCF_042477335.2-RS_2024_12/GCF_042477335.2_ARS-UI_OviCan_v2_genomic.gff.gz
+    md5: 597e276943c27b1d5d6f18c7f77c0727
+    sha256: a411c384b5774d3f106dce53f30f931adcf54b47ec654ded430c5856131d3e7a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37174/GCF_042477335.2-RS_2024_12/GCF_042477335.2_ARS-UI_OviCan_v2_assembly_report.txt
+    md5: 8b8a2af008b227baf15138b2a0af7700
+    sha256: 09c83902691639d4153448ddf7b0ec13e44b17c774ca77493e622d1e235140df
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37174/GCF_042477335.2-RS_2024_12/GCF_042477335.2_ARS-UI_OviCan_v2_protein.faa.gz
+    md5: 608bdecd7ca830c57db6851e925654e7
+    sha256: fcf7de5ddc65a26bf99ed2fc9452d1fc5766606be42d9f14b7a9d91614d48f33
+    retrieved: "2026-12-06"

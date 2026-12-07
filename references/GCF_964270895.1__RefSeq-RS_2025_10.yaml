@@ -1,0 +1,30 @@
+organism: Podarcis filfolensis
+taxid: 65481
+assembly:
+  accession: GCF_964270895.1
+  name: rPodFil1.hap1.1
+  aliases: [GCA_964270895.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_028149176.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964270895.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/270/895/GCF_964270895.1_rPodFil1.hap1.1/GCF_964270895.1_rPodFil1.hap1.1_genomic.gff.gz
+    md5: 8a05ca778402c63ad0e041036bea9344
+    sha256: b52c7b92c25e8f4af169c3820e7a5bb73c315c7403493ae085d30581431688e9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/270/895/GCF_964270895.1_rPodFil1.hap1.1/GCF_964270895.1_rPodFil1.hap1.1_assembly_report.txt
+    md5: 6490bc4e21c69e5498c333f657b8d879
+    sha256: 973be6344e0979fe8bf898a2efa464b76aeeadf40196d88c6e0371498b80e96d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/270/895/GCF_964270895.1_rPodFil1.hap1.1/GCF_964270895.1_rPodFil1.hap1.1_protein.faa.gz
+    md5: d79dae3a3f501c45b5f127804ff8640f
+    sha256: 2153c1797c832632ddd3ac327091b6c1850fc7c16c4b6f9c9c4a1a65bf82ee60
+    retrieved: "2026-12-07"

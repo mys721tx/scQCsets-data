@@ -1,0 +1,30 @@
+organism: Pterocles gutturalis
+taxid: 240206
+assembly:
+  accession: GCF_000699245.1
+  name: ASM69924v1
+  aliases: [GCA_000699245.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/240206/100/GCF_000699245.1_ASM69924v1/GCF_000699245.1_ASM69924v1_genomic.gff.gz
+    md5: aca0ea5e8362efd2c09352552a61ec6f
+    sha256: b816e41d6ec36f7401faeb4a828cfc2a465ca577f32c55ff10dc71e1d60b931c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/240206/100/GCF_000699245.1_ASM69924v1/GCF_000699245.1_ASM69924v1_assembly_report.txt
+    md5: 008e8cdf82bb6138b118d6493914fb7c
+    sha256: 1b55ea01849b5213ad5ce3c5dc089e9234d339ec8043839af7653bd5e5fe9cc2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/240206/100/GCF_000699245.1_ASM69924v1/GCF_000699245.1_ASM69924v1_protein.faa.gz
+    md5: 66287c8cd577c230a3d4b4bec6e731f3
+    sha256: 73cbace5191d42b5e62fc389a24343ff9167850c6173c03be1f869641c69cb0c
+    retrieved: "2026-12-07"

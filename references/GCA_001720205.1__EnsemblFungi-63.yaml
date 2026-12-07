@@ -1,0 +1,30 @@
+organism: Cryptococcus amylolentus CBS 6039
+taxid: 1295533
+assembly:
+  accession: GCA_001720205.1
+  name: Cryp_amyl_CBS6039_V3
+  aliases: [GCF_001720205.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/cryptococcus_amylolentus_cbs_6039_gca_001720205/Cryptococcus_amylolentus_cbs_6039_gca_001720205.Cryp_amyl_CBS6039_V3.63.gff3.gz
+    sum: 37432 1723
+    sha256: 4062e44bb28059a6cd059e6b0e406c6f7b49e1936591b07b6eaee406ed82a11f
+    md5: b5ca6f79bf229c0ea9b3843c368e377c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/720/205/GCA_001720205.1_Cryp_amyl_CBS6039_V3/GCA_001720205.1_Cryp_amyl_CBS6039_V3_assembly_report.txt
+    md5: cb62d8241e6af108af7f78eda53487e4
+    sha256: b9b6ab394672b15657baecf92818e740bf8165123887758a135c74651c27bcd0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/cryptococcus_amylolentus_cbs_6039_gca_001720205/pep/Cryptococcus_amylolentus_cbs_6039_gca_001720205.Cryp_amyl_CBS6039_V3.pep.all.fa.gz
+    sum: 43434 2792
+    sha256: 987d684e587db135a65313d133ccf66f115e092270b5f1f0c411d123c310fbd9
+    md5: 98c632042b4662134cc897e99d87690f
+    retrieved: "2026-12-07"

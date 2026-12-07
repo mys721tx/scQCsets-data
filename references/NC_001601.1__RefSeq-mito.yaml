@@ -1,0 +1,21 @@
+organism: Balaenoptera musculus
+taxid: 9771
+assembly:
+  accession: NC_001601.1
+  name: NC_001601.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001601.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Balaenoptera musculus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001601.1&rettype=gff3&retmode=text
+    file: NC_001601.1.gff3
+    sha256: c90b63eb709c9cccf27d536eee4df774799d47e9364f1f90b0fa28f01f0f3bd5
+    md5: d40967b5c42df082bb075b6a448e48ad
+    retrieved: "2026-12-06"

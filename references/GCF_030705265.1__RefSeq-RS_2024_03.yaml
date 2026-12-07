@@ -1,0 +1,28 @@
+organism: Helicoverpa armigera
+taxid: 29058
+assembly:
+  accession: GCF_030705265.1
+  name: ASM3070526v1
+  aliases: [GCA_030705265.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: NC_014668.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29058/GCF_030705265.1-RS_2024_03/GCF_030705265.1_ASM3070526v1_genomic.gff.gz
+    md5: 247b435413b552a2eb0f72bc32bf9e81
+    sha256: be1ccedd4a1fed3623b3cb7214b7ba35764dd634f646ae353ba7c955d94f244b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29058/GCF_030705265.1-RS_2024_03/GCF_030705265.1_ASM3070526v1_assembly_report.txt
+    md5: 017c6e59eaac74197a6ecfe47b557560
+    sha256: 018de27a8f20e3068220fc6c3f51874f172ac0a7fdea4307c07af44fee725670
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29058/GCF_030705265.1-RS_2024_03/GCF_030705265.1_ASM3070526v1_protein.faa.gz
+    md5: a60e4c662ebf7d1933f5c8e956a19f3c
+    sha256: d76dcd908c1c9fd48ac2974ec2627f661e75e431ad6f331d7fc42afa69a6ca38
+    retrieved: "2026-12-06"

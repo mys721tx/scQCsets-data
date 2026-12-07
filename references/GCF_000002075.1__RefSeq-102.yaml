@@ -1,0 +1,28 @@
+organism: Aplysia californica
+taxid: 6500
+assembly:
+  accession: GCF_000002075.1
+  name: AplCal3.0
+  aliases: [GCA_000002075.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_005827.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6500/102/GCF_000002075.1_AplCal3.0/GCF_000002075.1_AplCal3.0_genomic.gff.gz
+    md5: f64fef797cdc1744ebaaf1495ffbc17f
+    sha256: d1f21200d3a87a958eed12c4b56eda68e3a6bd392e1b89ecf8dbb0f6cc233396
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6500/102/GCF_000002075.1_AplCal3.0/GCF_000002075.1_AplCal3.0_assembly_report.txt
+    md5: f85d30d439196a73994d546a6902cfe5
+    sha256: 684e383469caaede8528e70ef2db993087d1467041df3e4ca2020b31482851fc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6500/102/GCF_000002075.1_AplCal3.0/GCF_000002075.1_AplCal3.0_protein.faa.gz
+    md5: f00dd495f1ed5c0baff8e144245ece42
+    sha256: b78238359ca5cf689fc851e900fcdd3ab70564960817c166daddcff4993f427d
+    retrieved: "2026-12-06"

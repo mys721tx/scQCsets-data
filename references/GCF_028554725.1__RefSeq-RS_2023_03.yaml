@@ -1,0 +1,28 @@
+organism: Zeugodacus cucurbitae
+taxid: 28588
+assembly:
+  accession: GCF_028554725.1
+  name: idZeuCucr1.2
+  aliases: [GCA_028554725.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_016056.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28588/GCF_028554725.1-RS_2023_03/GCF_028554725.1_idZeuCucr1.2_genomic.gff.gz
+    md5: 1c7ef9cb1aae860f83335e9cb9a901e1
+    sha256: 36cf51cc6b2a3d246f4977a499300dc369ba9faecaf2bfc2515a2b6df23ecb86
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28588/GCF_028554725.1-RS_2023_03/GCF_028554725.1_idZeuCucr1.2_assembly_report.txt
+    md5: 86afadf61e9997ace788ed6daf8d5404
+    sha256: 1e85dd72cb65ff974858c0dea0aeca8504293a1adb42c06387c336cceba3a1c2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28588/GCF_028554725.1-RS_2023_03/GCF_028554725.1_idZeuCucr1.2_protein.faa.gz
+    md5: ca5663163d97b23205d548cf2315a749
+    sha256: 009b75431d2c0f1caf8d874b9139872424c03a265dc0c8d1f06eeba98df5241c
+    retrieved: "2026-12-06"

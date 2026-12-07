@@ -1,0 +1,30 @@
+organism: Folsomia candida
+taxid: 158441
+assembly:
+  accession: GCF_002217175.1
+  name: ASM221717v1
+  aliases: [GCA_002217175.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158441/101/GCF_002217175.1_ASM221717v1/GCF_002217175.1_ASM221717v1_genomic.gff.gz
+    md5: b017ef8e4678f49869a3c67fe9be7f9b
+    sha256: 3022b85136992340c0a61ae30ec68d32bba1f934ae3f3632559223d992c28bf5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158441/101/GCF_002217175.1_ASM221717v1/GCF_002217175.1_ASM221717v1_assembly_report.txt
+    md5: 0392ffd69a7681818148711450ef75c8
+    sha256: 9954a36eaf517b9986078e2cd2aca9192641fa27040946c86c995236029d4750
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/158441/101/GCF_002217175.1_ASM221717v1/GCF_002217175.1_ASM221717v1_protein.faa.gz
+    md5: 32d491cf8f2bb712b17b8a7bbdd90917
+    sha256: c2848b4b8a8e5739c07bb62952b03956e4d20a7dd44c6ebadb38952366637f6e
+    retrieved: "2026-12-07"

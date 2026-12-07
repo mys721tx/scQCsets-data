@@ -1,0 +1,30 @@
+organism: Varroa jacobsoni
+taxid: 62625
+assembly:
+  accession: GCF_002532875.2
+  name: vjacob_1.0
+  aliases: [GCA_002532875.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/62625/GCF_002532875.2-RS_2026_08/GCF_002532875.2_vjacob_1.0_genomic.gff.gz
+    md5: 7e17ddebdc813b835bbe07148758e235
+    sha256: 0a47319bd1c01b555e6280df383253477040ba8d1ff65af0b8f37eceebb6f27d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/62625/GCF_002532875.2-RS_2026_08/GCF_002532875.2_vjacob_1.0_assembly_report.txt
+    md5: 600aae3ecbe15ea7c0493e64a5798bfa
+    sha256: e68456c7f3d829ff49b1acf9716a5d66c819219056e355c73566bc3485cb3435
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/62625/GCF_002532875.2-RS_2026_08/GCF_002532875.2_vjacob_1.0_protein.faa.gz
+    md5: 2ba03ff38639055773b71f71de2032a1
+    sha256: 27015b0a509fd59979f79858a8e9c1878ca366e417166974e63bfa7799623161
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Morchella importuna
+taxid: 1174673
+assembly:
+  accession: NC_045397.1
+  name: NC_045397.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_045397.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Morchella importuna mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045397.1&rettype=gff3&retmode=text
+    file: NC_045397.1.gff3
+    sha256: 5cfd0f2c16c21b4a31ff13d4332b547474666358ccdd4d67ed56b8e3be9bbcf0
+    md5: 68fba554a088edc25ca69014b774dbf0
+    retrieved: "2026-12-07"

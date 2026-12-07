@@ -1,0 +1,28 @@
+organism: Ylistrum balloti
+taxid: 509963
+assembly:
+  accession: GCF_031769215.1
+  name: AGI_CSIRO_Ybal_v1
+  aliases: [GCA_031769215.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_10
+mito: NC_068847.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/509963/GCF_031769215.1-RS_2023_10/GCF_031769215.1_AGI_CSIRO_Ybal_v1_genomic.gff.gz
+    md5: 21e73058fcc6843718276ed1eb3d8433
+    sha256: 9093836b78da0fb38dd375f89c4005528bf3b979b2d377545f605baa37c0cd08
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/509963/GCF_031769215.1-RS_2023_10/GCF_031769215.1_AGI_CSIRO_Ybal_v1_assembly_report.txt
+    md5: 92e514b6c60c9ba1f42d4deed8addb02
+    sha256: f4d47cdeee756544759c4d9c7894241fd6acd9207f15a82b29404358c0ff9f80
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/509963/GCF_031769215.1-RS_2023_10/GCF_031769215.1_AGI_CSIRO_Ybal_v1_protein.faa.gz
+    md5: e2640fff98fdcf19d12532bad8bab242
+    sha256: 522c970ce4de67de738983ccce68e0490754367bd68668d2b44e3c941d8b4328
+    retrieved: "2026-12-07"

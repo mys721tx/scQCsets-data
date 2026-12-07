@@ -1,0 +1,30 @@
+organism: Colletotrichum graminicola M1.001
+taxid: 645133
+assembly:
+  accession: GCF_000149035.1
+  name: C_graminicola_M1_001_V1
+  aliases: [GCA_000149035.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: NW_007361658.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/035/GCF_000149035.1_C_graminicola_M1_001_V1/GCF_000149035.1_C_graminicola_M1_001_V1_genomic.gff.gz
+    md5: 9de125b07c52ca1d5ac1ada8495b1598
+    sha256: 0b24c7711cc2b2df79e873f93989b7001ccacd164d9635ab4ab1dcfd521f3dfe
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/035/GCF_000149035.1_C_graminicola_M1_001_V1/GCF_000149035.1_C_graminicola_M1_001_V1_assembly_report.txt
+    md5: e10d01decd848fee08a367071fd740dc
+    sha256: 76fb98b58145fb8a1620ab691b02a515493dc255cf193eba06f0f465c499f615
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/035/GCF_000149035.1_C_graminicola_M1_001_V1/GCF_000149035.1_C_graminicola_M1_001_V1_protein.faa.gz
+    md5: 60086c0aa81fdfc9f14f0073191fdcd4
+    sha256: 67505b56471331dfe246250b711c3ac36a446b17cff7c778f689c08a97bc81c9
+    retrieved: "2026-12-06"

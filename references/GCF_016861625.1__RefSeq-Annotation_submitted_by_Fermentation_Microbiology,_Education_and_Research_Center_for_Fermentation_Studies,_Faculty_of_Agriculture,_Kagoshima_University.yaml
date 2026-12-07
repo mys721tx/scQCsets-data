@@ -1,0 +1,31 @@
+organism: Aspergillus luchuensis
+taxid: 1069201
+assembly:
+  accession: GCF_016861625.1
+  name: AkawachiiIFO4308_assembly01
+  aliases: [GCA_016861625.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Fermentation_Microbiology,_Education_and_Research_Center_for_Fermentation_Studies,_Faculty_of_Agriculture,_Kagoshima_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Fermentation Microbiology, Education and Research Center for Fermentation Studies, Faculty of Agriculture, Kagoshima University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome AP024433.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/861/625/GCF_016861625.1_AkawachiiIFO4308_assembly01/GCF_016861625.1_AkawachiiIFO4308_assembly01_genomic.gff.gz
+    md5: 0ba4485d1ae20adc4800274352b209c1
+    sha256: a266888cb8cc5d5c7c660a4b70803762892a84edf12989651148370e1b6c1541
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/861/625/GCF_016861625.1_AkawachiiIFO4308_assembly01/GCF_016861625.1_AkawachiiIFO4308_assembly01_assembly_report.txt
+    md5: dec056fbce0e4a2f9fb69767165bcf1f
+    sha256: 05f04d48f298b511b9a1e009708df58f7a290bca2a364f1638b901605dc1c2c5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/861/625/GCF_016861625.1_AkawachiiIFO4308_assembly01/GCF_016861625.1_AkawachiiIFO4308_assembly01_protein.faa.gz
+    md5: 9ce3f641ccf30552fc4beaca9b1f9945
+    sha256: 612e2329a8413168bc6d5432cbcf1258e48797a4dd8716760fb021ffcde8de98
+    retrieved: "2026-12-07"

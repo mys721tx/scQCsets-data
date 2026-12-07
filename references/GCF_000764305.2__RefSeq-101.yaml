@@ -1,0 +1,28 @@
+organism: Hyalella azteca
+taxid: 294128
+assembly:
+  accession: GCF_000764305.2
+  name: Hazt_2.0.2
+  aliases: [GCA_000764305.4]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_039403.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/294128/101/GCF_000764305.2_Hazt_2.0.2/GCF_000764305.2_Hazt_2.0.2_genomic.gff.gz
+    md5: b8615cc3e1f2a9fd0d9ba04adcebf1e5
+    sha256: e5fd270200342c0da44f1b5ebe487d0759826eb926f61c23166b3218c2c11103
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/294128/101/GCF_000764305.2_Hazt_2.0.2/GCF_000764305.2_Hazt_2.0.2_assembly_report.txt
+    md5: 39466313d7bc123efbc258dab1f43fb4
+    sha256: 159f7682cf08f33fd159172d94139516dadfe893ca50fb444268ece23a48afb6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/294128/101/GCF_000764305.2_Hazt_2.0.2/GCF_000764305.2_Hazt_2.0.2_protein.faa.gz
+    md5: 7ffb99bc5fe33f8e948581b8fe4dd3a7
+    sha256: 28d634e829fa07034537aa734904eb3c30f07e4675207fa4eaf5dde1e322afe6
+    retrieved: "2026-12-07"

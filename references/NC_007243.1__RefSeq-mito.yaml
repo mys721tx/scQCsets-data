@@ -1,0 +1,21 @@
+organism: Plasmodium vivax Sal-1
+taxid: 126793
+assembly:
+  accession: NC_007243.1
+  name: NC_007243.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007243.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plasmodium vivax SaI-1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007243.1&rettype=gff3&retmode=text
+    file: NC_007243.1.gff3
+    sha256: 23ea215328b7b81ec413963df007e59b0e209f11e0053ce1afc00346d6eef6e0
+    md5: 9520a6674c7ce48360916d5d23760128
+    retrieved: "2026-12-06"

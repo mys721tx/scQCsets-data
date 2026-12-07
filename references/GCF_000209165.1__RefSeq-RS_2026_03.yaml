@@ -1,0 +1,31 @@
+organism: Scheffersomyces stipitis CBS 6054
+taxid: 322104
+assembly:
+  accession: GCF_000209165.1
+  name: ASM20916v1
+  aliases: [GCA_000209165.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000209165.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/165/GCF_000209165.1_ASM20916v1/GCF_000209165.1_ASM20916v1_genomic.gff.gz
+    md5: 215808f8d150c38fc8dbf90c7264af5d
+    sha256: f5b9c98c7218b24b58f3fbbae5ea796c4607e65c856352046a493d57609de0d6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/165/GCF_000209165.1_ASM20916v1/GCF_000209165.1_ASM20916v1_assembly_report.txt
+    md5: 1a130e83c8d98dfb5f6d9d75cb0c8504
+    sha256: 6f59356316053812eb1395342cb1a759a4aad84a638dca00ac6f0e3f4aece56e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/165/GCF_000209165.1_ASM20916v1/GCF_000209165.1_ASM20916v1_protein.faa.gz
+    md5: 6916a8ee694cae9318487598aa28bec2
+    sha256: a8cdae13141cbfa22913078f4ef5f6853f2cd0c24f0f79599df4f404a769fa52
+    retrieved: "2026-12-06"

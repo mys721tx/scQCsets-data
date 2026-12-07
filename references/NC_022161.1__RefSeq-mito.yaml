@@ -1,0 +1,21 @@
+organism: Clavispora lusitaniae
+taxid: 36911
+assembly:
+  accession: NC_022161.1
+  name: NC_022161.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022161.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Clavispora lusitaniae strain CBS 6936 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022161.1&rettype=gff3&retmode=text
+    file: NC_022161.1.gff3
+    sha256: 37f62954c9ebede3a339423e5342bdc9fdc0e2504b363257220662c8df961b62
+    md5: 1ee7bccda8310839db23ddc23bb01260
+    retrieved: "2026-12-06"

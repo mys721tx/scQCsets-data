@@ -1,0 +1,30 @@
+organism: Rhamphochromis longiceps
+taxid: 304217
+assembly:
+  accession: GCF_057381845.1
+  name: R_longiceps_female_GT1.1
+  aliases: [GCA_057381845.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM171207.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/304217/GCF_057381845.1-RS_2026_06/GCF_057381845.1_R_longiceps_female_GT1.1_genomic.gff.gz
+    md5: 1969316c13855f8311fd2d297132002c
+    sha256: e86972e6031451064a5ffd0253b74e33d345418d62c346fd6a7657807c08050e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/304217/GCF_057381845.1-RS_2026_06/GCF_057381845.1_R_longiceps_female_GT1.1_assembly_report.txt
+    md5: a3b948589370b29db72a5500e5fe929d
+    sha256: 60d0e604e59b80d2795c7c00840fae547e161a41eea43e357e79866d6e92e0ab
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/304217/GCF_057381845.1-RS_2026_06/GCF_057381845.1_R_longiceps_female_GT1.1_protein.faa.gz
+    md5: c328ff468085382d9c6b93edcf3edcf6
+    sha256: ba4a35c0a3fc4ec6d55d3a94dcf19b0a6a2ebb831a4067a5b3dbffd1918fa6a1
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Lucilia cuprina
+taxid: 7375
+assembly:
+  accession: NC_085142.1
+  name: NC_085142.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_085142.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lucilia cuprina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_085142.1&rettype=gff3&retmode=text
+    file: NC_085142.1.gff3
+    sha256: 3c49f5b7f312af42bff81d000fe8598923de2fbed20aa51396bb43bfd9b36871
+    md5: 47ef7871958e7004dfb02dee149961d3
+    retrieved: "2026-12-06"

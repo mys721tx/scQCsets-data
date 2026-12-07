@@ -1,0 +1,31 @@
+organism: Pistacia vera
+taxid: 55513
+assembly:
+  accession: GCF_008641045.1
+  name: PisVer_v2
+  aliases: [GCA_008641045.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_034998.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome VTWI01001038.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55513/100/GCF_008641045.1_PisVer_v2/GCF_008641045.1_PisVer_v2_genomic.gff.gz
+    md5: aa2abf4740bfbfd76d86342d2e723c71
+    sha256: 728fc66ff7b2d0e65e3db33b5a81c9a01dc3cabe3395f67e80089d2112808290
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55513/100/GCF_008641045.1_PisVer_v2/GCF_008641045.1_PisVer_v2_assembly_report.txt
+    md5: ae0fd33ebe3cd75b1b9bb0f7111ab04e
+    sha256: 009af80e544b246548b192510de3cbfee95fd1d2926bd4a609812f1bbd2d7a4a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55513/100/GCF_008641045.1_PisVer_v2/GCF_008641045.1_PisVer_v2_protein.faa.gz
+    md5: 74eaeb7962ed9d97b9732aefa4d65e1a
+    sha256: f6bc7a7dadb31db0ace2fd2285edeb32dc1c02ae3cf6a2c15c48937790f5cf8f
+    retrieved: "2026-12-07"

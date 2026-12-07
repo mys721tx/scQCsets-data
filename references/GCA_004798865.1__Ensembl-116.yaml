@@ -1,0 +1,30 @@
+organism: Varanus komodoensis
+taxid: 61221
+assembly:
+  accession: GCA_004798865.1
+  name: ASM479886v1
+  aliases: [GCF_004798865.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/varanus_komodoensis/Varanus_komodoensis.ASM479886v1.116.gff3.gz
+    sum: 5292 9892
+    sha256: 8a46b128961369ebce5760ba1033118422ccad462faff46286fb7342f0d02a50
+    md5: a5e9aee747b1a14b7ad1e1dcd875deb6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/798/865/GCA_004798865.1_ASM479886v1/GCA_004798865.1_ASM479886v1_assembly_report.txt
+    md5: 25d21ecb94840bc6d6008c654c45157e
+    sha256: 3d2fad1af16ae07d44e82bbc25964530d1797327f43b89bc32ee800f9e443467
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/varanus_komodoensis/pep/Varanus_komodoensis.ASM479886v1.pep.all.fa.gz
+    sum: 16593 7402
+    sha256: 099fcf608bf572533b6a86494bba66ef348d4757efaeb382a4cce8f33d47c050
+    md5: a23e19aba1e2814f3a21d25b92a3767a
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Nerophis lumbriciformis
+taxid: 546530
+assembly:
+  accession: GCF_033978685.3
+  name: RoL_Nlum_v2.1
+  aliases: [GCA_033978685.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/546530/GCF_033978685.3-RS_2025_04/GCF_033978685.3_RoL_Nlum_v2.1_genomic.gff.gz
+    md5: f6612e567e193f1140011c1b0c6ba11e
+    sha256: 548f53942b0cd0f76e3058d5e22a94ed7a683aa9d570d6ae029fce54d723d354
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/546530/GCF_033978685.3-RS_2025_04/GCF_033978685.3_RoL_Nlum_v2.1_assembly_report.txt
+    md5: 204e13481cd7b62ae1542f235ac524e4
+    sha256: 2d48c238ea0bc3f2ef8423607c3525ef1e8e313bbae3299f8022b8bd3fdab55b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/546530/GCF_033978685.3-RS_2025_04/GCF_033978685.3_RoL_Nlum_v2.1_protein.faa.gz
+    md5: 36e1f3e68e415adb5e38f30e6a5e2558
+    sha256: f08de43c7119be45439cdaaeececed0dd87cece551b77ba5157a22d4fe5e493d
+    retrieved: "2026-12-07"

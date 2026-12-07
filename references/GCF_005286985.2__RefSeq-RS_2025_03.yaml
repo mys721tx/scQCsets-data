@@ -1,0 +1,31 @@
+organism: Setaria viridis
+taxid: 4556
+assembly:
+  accession: GCF_005286985.2
+  name: Setaria_viridis_v4.0
+  aliases: [GCA_005286985.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+plastid: NC_028075.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4556/GCF_005286985.2-RS_2025_03/GCF_005286985.2_Setaria_viridis_v4.0_genomic.gff.gz
+    md5: 72c83416c320b940feefc64cca881252
+    sha256: b5a87685886c9ef12b063ac9a0c6d9cf7a9735ad46d6bf5c8949147c6e83f0ab
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4556/GCF_005286985.2-RS_2025_03/GCF_005286985.2_Setaria_viridis_v4.0_assembly_report.txt
+    md5: a238d5964cbac87899bd50114281c168
+    sha256: 6567b079612b0efca6c5d9aef4ed678b868aeb91e19aa6e29a587fdc19ab98a0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4556/GCF_005286985.2-RS_2025_03/GCF_005286985.2_Setaria_viridis_v4.0_protein.faa.gz
+    md5: 9bb986080abc47425e4e5b0727d72013
+    sha256: f9e4dc5ea10e6bcfd5fc84ef413bcf03808bc177d0dba1fd6d009b175dbd8b70
+    retrieved: "2026-12-06"

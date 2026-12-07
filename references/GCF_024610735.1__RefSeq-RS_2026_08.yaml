@@ -1,0 +1,30 @@
+organism: Ursus americanus
+taxid: 9643
+assembly:
+  accession: GCF_024610735.1
+  name: mUrsAme1.1.p
+  aliases: [GCA_024610735.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM119854.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9643/GCF_024610735.1-RS_2026_08/GCF_024610735.1_mUrsAme1.1.p_genomic.gff.gz
+    md5: 41f040c5befe1745735caf6de9358eb9
+    sha256: bc64ddc85245cf605b176e5d28c193c4132f5f5dc40b471b1cc2e9d78f90d928
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9643/GCF_024610735.1-RS_2026_08/GCF_024610735.1_mUrsAme1.1.p_assembly_report.txt
+    md5: 188dc5aebcc6e0e409a076bffbc52ea2
+    sha256: 2f68c551a9c8f6051bcca3aa9ea33fe90fd8f50f9d5abd2930e5a83ac272d8d4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9643/GCF_024610735.1-RS_2026_08/GCF_024610735.1_mUrsAme1.1.p_protein.faa.gz
+    md5: 92df6e2f022d576c586872483e2ac10e
+    sha256: 7e0258bb4495fa995f93443db6a0849f5523c6584104f2e84cb4df5cafbf4e4d
+    retrieved: "2026-12-06"

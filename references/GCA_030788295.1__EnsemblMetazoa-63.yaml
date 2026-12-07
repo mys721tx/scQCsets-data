@@ -1,0 +1,30 @@
+organism: Drosophila virilis
+taxid: 7244
+assembly:
+  accession: GCA_030788295.1
+  name: Dvir_AGI_RSII_ME
+  aliases: [GCF_030788295.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_virilis_gca030788295v1rs/Drosophila_virilis_gca030788295v1rs.Dvir_AGI_RSII_ME.63.gff3.gz
+    sum: 19108 4821
+    sha256: fc00ebfaf424ff99a48d9935f768d17ca406a6ef7a42ebccdc2ba96ac705d216
+    md5: db737bf16d4914b58db2d895806f7bf7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/788/295/GCA_030788295.1_Dvir_AGI_RSII-ME/GCA_030788295.1_Dvir_AGI_RSII-ME_assembly_report.txt
+    md5: 0a32d74fd50ac35657e372e9b1c53ba4
+    sha256: 1e1999cb38104b2b4d8ee49cd89f9bbb0dc86d4201dc742820bdfb4b5883c836
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_virilis_gca030788295v1rs/pep/Drosophila_virilis_gca030788295v1rs.Dvir_AGI_RSII_ME.pep.all.fa.gz
+    sum: 22019 6446
+    sha256: 73248f1dd9b1e7fa6efb685f38a4aa19c699fdf9e65c3fc07d9705597937087a
+    md5: 87b524f66418f0d893ac0ade381afe13
+    retrieved: "2026-12-06"

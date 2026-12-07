@@ -1,0 +1,30 @@
+organism: Penicillium verrucosum
+taxid: 60171
+assembly:
+  accession: GCF_028828655.1
+  name: ASM2882865v1
+  aliases: [GCA_028828655.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643218.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028828655.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/655/GCF_028828655.1_ASM2882865v1/GCF_028828655.1_ASM2882865v1_genomic.gff.gz
+    md5: 8cbc0bd45cc64394d255695e5918081f
+    sha256: 12ccd8b5c89d30171c2d2c0559cdaaa4869177219e872575537fdefe4d814270
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/655/GCF_028828655.1_ASM2882865v1/GCF_028828655.1_ASM2882865v1_assembly_report.txt
+    md5: d20d159194dcd022865292c6ca22321e
+    sha256: 71ab227600fc07cb6ce83f19fa557875a34766e4af31b61259014dda7c5872da
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/655/GCF_028828655.1_ASM2882865v1/GCF_028828655.1_ASM2882865v1_protein.faa.gz
+    md5: b3ce942fd79436677c1d204fdb0fc256
+    sha256: 522e55f4fadecb009019836804ccbad50bf004ee30300803128a0cc57f461acd
+    retrieved: "2026-12-07"

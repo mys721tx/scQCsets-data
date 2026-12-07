@@ -1,0 +1,21 @@
+organism: Acropora muricata
+taxid: 159855
+assembly:
+  accession: NC_022824.1
+  name: NC_022824.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022824.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Acropora muricata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022824.1&rettype=gff3&retmode=text
+    file: NC_022824.1.gff3
+    sha256: dedbb1ebd686c669753953be68f6cc6e1970424bb4a3011e2cc36459a4851f3e
+    md5: 3d4088c78487fb99cbde20438b7957d9
+    retrieved: "2026-12-07"

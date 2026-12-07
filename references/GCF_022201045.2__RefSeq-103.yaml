@@ -1,0 +1,29 @@
+organism: Citrus sinensis
+taxid: 2711
+assembly:
+  accession: GCF_022201045.2
+  name: DVS_A1.0
+  aliases: [GCA_022201045.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: NC_037463.1
+plastid: NC_008334.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2711/103/GCF_022201045.2_DVS_A1.0/GCF_022201045.2_DVS_A1.0_genomic.gff.gz
+    md5: fad032a3f74838991f1da3da2e92ad28
+    sha256: 5f99ff2d8579d8ffb6b14c5d19e3f0a4f64601d46bf73498ee70285c2ef30ea9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2711/103/GCF_022201045.2_DVS_A1.0/GCF_022201045.2_DVS_A1.0_assembly_report.txt
+    md5: 4d923bd088576e8a605a61b0d95a5aa0
+    sha256: 910f9f4790a1dee7dfc705547607bc12c0513143f52a69f7d61059b33dc30934
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2711/103/GCF_022201045.2_DVS_A1.0/GCF_022201045.2_DVS_A1.0_protein.faa.gz
+    md5: 5237742162e943aca0e1bc7f9d46ce40
+    sha256: 7673cb2b0d02e81fa45ed4db43723c58354ac8b8409707716c432ac9fb30479f
+    retrieved: "2026-12-06"

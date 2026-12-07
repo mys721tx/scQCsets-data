@@ -1,0 +1,30 @@
+organism: Merops nubicus
+taxid: 57421
+assembly:
+  accession: GCF_000691845.1
+  name: ASM69184v1
+  aliases: [GCA_000691845.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57421/100/GCF_000691845.1_ASM69184v1/GCF_000691845.1_ASM69184v1_genomic.gff.gz
+    md5: 612224244503c6837367b2705efe4cfe
+    sha256: eefc38fa16e36e51725e00bd2543d5430698423b74c499c597d5b7ce501550f1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57421/100/GCF_000691845.1_ASM69184v1/GCF_000691845.1_ASM69184v1_assembly_report.txt
+    md5: b2a10bb151b564a56ca6f6a8ae510d72
+    sha256: 50dc9e6b6b4752d79dad34c9ba5b73682805b8c1d2d98e48146141fd0d6abfb5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57421/100/GCF_000691845.1_ASM69184v1/GCF_000691845.1_ASM69184v1_protein.faa.gz
+    md5: 5ccce20bd0bea98f3ee1e1bae6a65a8e
+    sha256: f6504ae00603f4a111070a5f6a493118bd85a91098f610f50d315bd31a08f50e
+    retrieved: "2026-12-07"

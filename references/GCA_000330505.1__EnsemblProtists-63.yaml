@@ -1,0 +1,30 @@
+organism: Entamoeba invadens IP1
+taxid: 370355
+assembly:
+  accession: GCA_000330505.1
+  name: EIA2 v2
+  aliases: [GCF_000330505.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_amoebozoa1_collection/entamoeba_invadens_ip1_gca_000330505/Entamoeba_invadens_ip1_gca_000330505.EIA2_v2.63.gff3.gz
+    sum: 41948 876
+    sha256: f4f4b11e224930424b9b7140722e7aa3e8ed52d8cdb3a332372a72a3a3c07dbf
+    md5: 88dbdf1bcd2c00d9160f40e931dc330c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/330/505/GCA_000330505.1_EIA2_v2/GCA_000330505.1_EIA2_v2_assembly_report.txt
+    md5: b0094f979311ceed1927eecda7089b27
+    sha256: 83bb4f04ceddd9ab2a78ac42782de3681fc3b7706812c3630131e58d59fb7c35
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_amoebozoa1_collection/entamoeba_invadens_ip1_gca_000330505/pep/Entamoeba_invadens_ip1_gca_000330505.EIA2_v2.pep.all.fa.gz
+    sum: 41864 2865
+    sha256: 4e6b7cf7238051bbf832b8d15ee0c01cdaca611a3a946bea248cc670512230d6
+    md5: f20ea2e336b14413222fe95692d3c3d1
+    retrieved: "2026-12-06"

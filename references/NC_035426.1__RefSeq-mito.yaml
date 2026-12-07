@@ -1,0 +1,21 @@
+organism: Aethalodelphis obliquidens
+taxid: 3371155
+assembly:
+  accession: NC_035426.1
+  name: NC_035426.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035426.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lagenorhynchus obliquidens voucher CRI007319 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035426.1&rettype=gff3&retmode=text
+    file: NC_035426.1.gff3
+    sha256: 99c701db3ab4a485239dec45362da4ffbe422047198e82c39aabf9ceae1ce78d
+    md5: 6bf9724464a30f41027e2c94f61a0225
+    retrieved: "2026-12-07"

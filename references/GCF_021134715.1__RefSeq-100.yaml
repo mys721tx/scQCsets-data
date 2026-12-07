@@ -1,0 +1,28 @@
+organism: Daphnia pulex
+taxid: 6669
+assembly:
+  accession: GCF_021134715.1
+  name: ASM2113471v1
+  aliases: [GCA_021134715.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_000844.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6669/100/GCF_021134715.1_ASM2113471v1/GCF_021134715.1_ASM2113471v1_genomic.gff.gz
+    md5: 6670ff773dee1f5c186ca20a5e565a25
+    sha256: 20c4f97398eed0082bc5b3dd9f240d19a1e657413123a9fb42ce7ae2e100fa43
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6669/100/GCF_021134715.1_ASM2113471v1/GCF_021134715.1_ASM2113471v1_assembly_report.txt
+    md5: 32a7f0cbe0199eb55849a6f193c8828a
+    sha256: a2063765c5b59b350d2950add94e5dd9186feea5d54c11144d64fb011126a9f6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6669/100/GCF_021134715.1_ASM2113471v1/GCF_021134715.1_ASM2113471v1_protein.faa.gz
+    md5: 4c799acc2b396e0bca1b721d7ab4dbe6
+    sha256: 3575be24d9f4499cf7f9dfa385608295f8ef1b8712385dce2a72337f2415e799
+    retrieved: "2026-12-06"

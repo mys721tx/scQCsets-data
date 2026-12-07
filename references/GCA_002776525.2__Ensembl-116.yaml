@@ -1,0 +1,32 @@
+organism: Piliocolobus tephrosceles
+taxid: 591936
+assembly:
+  accession: GCA_002776525.2
+  name: ASM277652v2
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_002776525.2. The RefSeq assembly pairs with GCA_002776525.5. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/piliocolobus_tephrosceles/Piliocolobus_tephrosceles.ASM277652v2.116.gff3.gz
+    sum: 13498 12737
+    sha256: 085659e0c5a7d9b9e589ed959941695b28cc3f3be125354637fda5e302994bc9
+    md5: 53aa5c4b140a7676832038c367579b08
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/776/525/GCA_002776525.2_ASM277652v2/GCA_002776525.2_ASM277652v2_assembly_report.txt
+    md5: 82b519fe2deeff31ea62375444cce46c
+    sha256: ad5e79eb84c6d0cacb6bb85b47654a9e5e991d6142c111f4620a595b0a4784e7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/piliocolobus_tephrosceles/pep/Piliocolobus_tephrosceles.ASM277652v2.pep.all.fa.gz
+    sum: 48267 9184
+    sha256: ff372593972a35d97d7ba10bf68b57cd838e02b5b03179ee9f9706617bfe9bb9
+    md5: f7b656d8a4cefc0d6c316dcbc0149e36
+    retrieved: "2026-12-07"

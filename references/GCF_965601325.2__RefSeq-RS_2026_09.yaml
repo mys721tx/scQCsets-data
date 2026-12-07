@@ -1,0 +1,28 @@
+organism: Salmo salar
+taxid: 8030
+assembly:
+  accession: GCF_965601325.2
+  name: fSalSal1
+  aliases: [GCA_965601325.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_001960.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8030/GCF_965601325.2-RS_2026_09/GCF_965601325.2_fSalSal1_genomic.gff.gz
+    md5: 409587ff15e42c0cdd253488374692c8
+    sha256: 85abc55dc76d242c9154fd77813b022154c2b225a8faf995f50520857b33a250
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8030/GCF_965601325.2-RS_2026_09/GCF_965601325.2_fSalSal1_assembly_report.txt
+    md5: 1d1bafbbc4d59e991d76be7cd84e4317
+    sha256: 2fc2ae2435235c23ab86a2bf8764e2442387279d81969c420059f5f08793681a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8030/GCF_965601325.2-RS_2026_09/GCF_965601325.2_fSalSal1_protein.faa.gz
+    md5: a5afc3f5b25d994a65fa20e905cd4cea
+    sha256: 9b68abd42716e449e4c7973ef1953e3419a7f232e1d2e999e9aa59258180cf98
+    retrieved: "2026-12-06"

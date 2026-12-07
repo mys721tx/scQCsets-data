@@ -1,0 +1,28 @@
+organism: Daphnia magna
+taxid: 35525
+assembly:
+  accession: GCF_020631705.1
+  name: ASM2063170v1.1
+  aliases: [GCA_020631705.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_026914.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35525/101/GCF_020631705.1_ASM2063170v1.1/GCF_020631705.1_ASM2063170v1.1_genomic.gff.gz
+    md5: 8ba1357f943e9903aaa936c9b3c42bec
+    sha256: 4f52b32ff3890bffa49e746ffc2ab43fdebe973161a391c25da81744dd544bca
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35525/101/GCF_020631705.1_ASM2063170v1.1/GCF_020631705.1_ASM2063170v1.1_assembly_report.txt
+    md5: 1b1447b69a49555fa1d27c14af469d84
+    sha256: d892425d648ba7534bbf4e110fd4abe139eb31bf9ab3c4d6f4c92682b22efefa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35525/101/GCF_020631705.1_ASM2063170v1.1/GCF_020631705.1_ASM2063170v1.1_protein.faa.gz
+    md5: 670b9ddbff6f5d3aa50550a69fdb0e1a
+    sha256: f3fb21112c9961a9b1a39075d3007c4035592e22fdc5cee0bf2190fbbbe592b3
+    retrieved: "2026-12-06"

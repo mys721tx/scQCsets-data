@@ -1,0 +1,30 @@
+organism: Orbicella franksi
+taxid: 48499
+assembly:
+  accession: GCF_964199315.1
+  name: jaOrbFran1.1
+  aliases: [GCA_964199315.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ116713.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48499/GCF_964199315.1-RS_2026_03/GCF_964199315.1_jaOrbFran1.1_genomic.gff.gz
+    md5: 979c9ee76843a4fdb22c5e3eb8977393
+    sha256: 79f3c5625110b533163e70039b67a0646725966ca11067445287a5fb77e1ce21
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48499/GCF_964199315.1-RS_2026_03/GCF_964199315.1_jaOrbFran1.1_assembly_report.txt
+    md5: 238e4514ffc723d6db3c64311a117251
+    sha256: e491b5d536c7b2854d88dac4e325f766c73fd058fcbf7b4b65de64fbf3802e7c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48499/GCF_964199315.1-RS_2026_03/GCF_964199315.1_jaOrbFran1.1_protein.faa.gz
+    md5: 51a5e3bc1b7a9a6f655604a51775615b
+    sha256: 737f0f25df46b3317321d46658338c2605ce1b68dc7ffd293c4d355cad7aa881
+    retrieved: "2026-12-06"

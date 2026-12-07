@@ -1,0 +1,30 @@
+organism: Melampsora larici-populina 98AG31
+taxid: 747676
+assembly:
+  accession: GCA_000204055.1
+  name: v1.0
+  aliases: [GCF_000204055.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/melampsora_laricipopulina/Melampsora_laricipopulina.GCA_000204055.1.63.gff3.gz
+    sum: 53241 2701
+    sha256: 1502ae02fa56ba1a59a463ad7b0d38448319df2c96904dbd6e0784cbe9e10164
+    md5: d7258fcedd5fd2fb1a131f38e1ff17a4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/204/055/GCA_000204055.1_v1.0/GCA_000204055.1_v1.0_assembly_report.txt
+    md5: f6b614d0395dc7cbfb287d2f628be57e
+    sha256: 7f711089dd0c867b109dc3c59f7bfba8f13906a2a1536eda1d310311dd4dbad7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/melampsora_laricipopulina/pep/Melampsora_laricipopulina.GCA_000204055.1.pep.all.fa.gz
+    sum: 36377 4133
+    sha256: f8f9dab03f37431febd26926af5af469c3a03e9b7464a0150445a9a320329e6a
+    md5: 95756bfb9217793a0311f2b0a25b70cf
+    retrieved: "2026-12-07"

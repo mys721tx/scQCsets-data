@@ -1,0 +1,21 @@
+organism: Scophthalmus maximus
+taxid: 52904
+assembly:
+  accession: NC_013183.1
+  name: NC_013183.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013183.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Scophthalmus maximus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013183.1&rettype=gff3&retmode=text
+    file: NC_013183.1.gff3
+    sha256: cfa4c1da8b21837fddf95a741d0db2e93ddd495976c48c840c88204c8e59f4b2
+    md5: 4736678b9cbad9db91e812e2d862e626
+    retrieved: "2026-12-07"

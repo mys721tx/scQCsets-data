@@ -1,0 +1,21 @@
+organism: Punica granatum
+taxid: 22663
+assembly:
+  accession: NC_071229.1
+  name: NC_071229.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_071229.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Punica granatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_071229.1&rettype=gff3&retmode=text
+    file: NC_071229.1.gff3
+    sha256: b7eae86777d6e14fd2e7e90a5d3fab0ef2eb3e8ebc6385259b8cc67108c0e7e9
+    md5: cfbad2e4fd6766be616709c542bd169b
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Odontomachus brunneus
+taxid: 486640
+assembly:
+  accession: GCF_010583005.1
+  name: Obru_v1
+  aliases: [GCA_010583005.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/486640/100/GCF_010583005.1_Obru_v1/GCF_010583005.1_Obru_v1_genomic.gff.gz
+    md5: 7f8c8568c672f60fde243b747255bacb
+    sha256: c0356dab4a90bacbdda5931ee5e0fcb66d329705d837d52663af2fa72643d2e7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/486640/100/GCF_010583005.1_Obru_v1/GCF_010583005.1_Obru_v1_assembly_report.txt
+    md5: 2df1fa2dacf6819c7db2730d259a83bb
+    sha256: 63d49869a7775065c5847843d7cb2280550868b00daec2310b8a6d676251fa0e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/486640/100/GCF_010583005.1_Obru_v1/GCF_010583005.1_Obru_v1_protein.faa.gz
+    md5: 0c5ced5a53e4dc6fd21d1b92b9d5bc38
+    sha256: d1625ae68f06842f3ec5b96f9deb7048608ea0139e3454b957eefccf4b947678
+    retrieved: "2026-12-07"

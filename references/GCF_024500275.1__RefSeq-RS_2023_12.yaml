@@ -1,0 +1,30 @@
+organism: Phycodurus eques
+taxid: 693459
+assembly:
+  accession: GCF_024500275.1
+  name: UOR_Pequ_1.1
+  aliases: [GCA_024500275.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM044855.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/693459/GCF_024500275.1-RS_2023_12/GCF_024500275.1_UOR_Pequ_1.1_genomic.gff.gz
+    md5: 241c972bc9e1fa4a07f8988950006311
+    sha256: 43241767fcccdd5e296ca0fe7ac5b7696a2b0e974919d1e03098ef5b8281d122
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/693459/GCF_024500275.1-RS_2023_12/GCF_024500275.1_UOR_Pequ_1.1_assembly_report.txt
+    md5: 03a0ab0b359a1faf0563929b269c31e2
+    sha256: 778485119ea4b98122d27705f7702f784cc92f21695d9b9862b7d7f5b5a28001
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/693459/GCF_024500275.1-RS_2023_12/GCF_024500275.1_UOR_Pequ_1.1_protein.faa.gz
+    md5: 638290bde229016956353b760d3322b7
+    sha256: b05582ca6ebf5d5e26f7d0bc60c2f5a6dc1699552ffc27e2d3f5958968f17fa0
+    retrieved: "2026-12-07"

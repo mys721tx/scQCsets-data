@@ -1,0 +1,32 @@
+organism: Mizuhopecten yessoensis
+taxid: 6573
+assembly:
+  accession: GCA_002113885.2
+  name: ASM211388v2
+  aliases: [GCF_002113885.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/mizuhopecten_yessoensis_gca002113885v2/Mizuhopecten_yessoensis_gca002113885v2.ASM211388v2.63.gff3.gz
+    sum: 50583 13167
+    sha256: a08f9579601bba0d13ff153c32547e5725f4e7d04342d98a81de18e628936aa0
+    md5: 64bf839cb15f8f01737ad45bb3f236f5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/113/885/GCA_002113885.2_ASM211388v2/GCA_002113885.2_ASM211388v2_assembly_report.txt
+    md5: ee3a3edc1c6532abe1e7da7467f63204
+    sha256: 18ee7ca2080ec25e6b5ca9bea746c98542259872f1304ff86d460dbb900802e5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/mizuhopecten_yessoensis_gca002113885v2/pep/Mizuhopecten_yessoensis_gca002113885v2.ASM211388v2.pep.all.fa.gz
+    sum: 27258 10448
+    sha256: 2216d836afee51589be22479d58b4e38f87138a001694b44e76bb56be5c7cf05
+    md5: b9d7da6c324e36f895068888b9a82c8a
+    retrieved: "2026-12-06"

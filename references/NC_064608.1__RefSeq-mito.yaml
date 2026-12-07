@@ -1,0 +1,21 @@
+organism: Anopheles moucheti
+taxid: 186751
+assembly:
+  accession: NC_064608.1
+  name: NC_064608.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064608.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles moucheti mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064608.1&rettype=gff3&retmode=text
+    file: NC_064608.1.gff3
+    sha256: 953a872b9463c387f3cbe9ed3809ca35eb9415c2c8895e18f0032b6bc677d9b7
+    md5: f01b26f571fa3cdf5cd94c8f7fe81a18
+    retrieved: "2026-12-07"

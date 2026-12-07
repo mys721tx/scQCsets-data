@@ -1,0 +1,21 @@
+organism: Malurus melanocephalus
+taxid: 175006
+assembly:
+  accession: NC_024873.1
+  name: NC_024873.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024873.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Malurus melanocephalus voucher AMNH Lab1109 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024873.1&rettype=gff3&retmode=text
+    file: NC_024873.1.gff3
+    sha256: e40114a1a69ffef85f961341af701bcbfec80e569d1299b20037ae1947fa4859
+    md5: fe1bb0ffd2ab7dabaad435190a22f680
+    retrieved: "2026-12-07"

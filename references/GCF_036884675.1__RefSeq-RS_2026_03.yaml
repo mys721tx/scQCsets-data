@@ -1,0 +1,31 @@
+organism: Scheffersomyces coipomensis
+taxid: 1788519
+assembly:
+  accession: GCF_036884675.1
+  name: Schcoi1
+  aliases: [GCA_036884675.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_036884675.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/884/675/GCF_036884675.1_Schcoi1/GCF_036884675.1_Schcoi1_genomic.gff.gz
+    md5: b90c87d5783f36d5741e806806550605
+    sha256: 04fe0776ad501ef61a36da6086a99d22de06fd189fd83800dbe44a1bcc742b24
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/884/675/GCF_036884675.1_Schcoi1/GCF_036884675.1_Schcoi1_assembly_report.txt
+    md5: c3ddaf0f362cb758e9a540f3b341be58
+    sha256: 9a3de653f977f0d437975e548cef4864b01d53eb1bdd3bb8fb99cd9d187b5b6e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/884/675/GCF_036884675.1_Schcoi1/GCF_036884675.1_Schcoi1_protein.faa.gz
+    md5: 04d412e342bbfeafcd4e72413412e57a
+    sha256: b5f8676ec5075401957752e184a79ab79ec1cb23a834237583d61db6d4454002
+    retrieved: "2026-12-07"

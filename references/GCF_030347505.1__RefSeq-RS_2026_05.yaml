@@ -1,0 +1,30 @@
+organism: Rhynchophorus ferrugineus
+taxid: 354439
+assembly:
+  accession: GCF_030347505.1
+  name: kcgeb_rfMv2
+  aliases: [GCA_030347505.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JASCQM010000721.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/354439/GCF_030347505.1-RS_2026_05/GCF_030347505.1_kcgeb_rfMv2_genomic.gff.gz
+    md5: 654c097336370771d5b8c3a67886115e
+    sha256: cb14ac08ab98b88528294c1a3485a2d078f03b9d359419103661496aa772ef5b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/354439/GCF_030347505.1-RS_2026_05/GCF_030347505.1_kcgeb_rfMv2_assembly_report.txt
+    md5: 26be01723df4639e5de41eb2220c066e
+    sha256: 3428fb3965cf9068204c62458c6942be60a4000876f45355ac21a485c6d113f9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/354439/GCF_030347505.1-RS_2026_05/GCF_030347505.1_kcgeb_rfMv2_protein.faa.gz
+    md5: 3e85e3ea2c06884c5bc4b84e4d3acc86
+    sha256: e7d09510229d844535ae9572aa3edf5c1f832da28414bf45860157a3b2597dad
+    retrieved: "2026-12-07"

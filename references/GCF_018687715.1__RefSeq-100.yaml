@@ -1,0 +1,31 @@
+organism: Carya illinoinensis
+taxid: 32201
+assembly:
+  accession: GCF_018687715.1
+  name: C.illinoinensisPawnee_v1
+  aliases: [GCA_018687715.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_041449.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32201/100/GCF_018687715.1_C.illinoinensisPawnee_v1/GCF_018687715.1_C.illinoinensisPawnee_v1_genomic.gff.gz
+    md5: 7c38ba43f5a6638985c73df95a0f492d
+    sha256: 13729c1a922d5b834832fd7194621a6d01c80e57b9daeecd4599bb969abb1e0c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32201/100/GCF_018687715.1_C.illinoinensisPawnee_v1/GCF_018687715.1_C.illinoinensisPawnee_v1_assembly_report.txt
+    md5: 42f4f519fffe627ca96c2d14e8be2109
+    sha256: fa4ee558081aafab4623d031af46c8e4e920e8a30bc0767348f68f5cd894dffa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32201/100/GCF_018687715.1_C.illinoinensisPawnee_v1/GCF_018687715.1_C.illinoinensisPawnee_v1_protein.faa.gz
+    md5: 501d6dbc7d66dba7f5114f3246720982
+    sha256: 1d21ebe8215f59c326efa3a499987dc68fcb38d571602d21eef0f00c3dae30eb
+    retrieved: "2026-12-06"

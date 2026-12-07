@@ -1,0 +1,31 @@
+organism: Diospyros lotus
+taxid: 55363
+assembly:
+  accession: GCF_014633365.1
+  name: ASM1463336v1
+  aliases: [GCA_014633365.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_030786.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55363/100/GCF_014633365.1_ASM1463336v1/GCF_014633365.1_ASM1463336v1_genomic.gff.gz
+    md5: 95a6626b8a22ff84e67f9a63afe11f78
+    sha256: 0d1a63da5ac0d13a42304c06071f5a2fca6bfa26970b9863510eb01aadd83b51
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55363/100/GCF_014633365.1_ASM1463336v1/GCF_014633365.1_ASM1463336v1_assembly_report.txt
+    md5: 6af530bcd27099e55144568ef8a02bac
+    sha256: 8ccbd9f226be92fad582ea3987f25bbc4be17263e4f0d3ac50150f76c842307f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55363/100/GCF_014633365.1_ASM1463336v1/GCF_014633365.1_ASM1463336v1_protein.faa.gz
+    md5: 6bdebf1481dee5906db74a0319bec13a
+    sha256: b2fbee6a9ca72b3a0ebf3fa91405aa910d12ba165dd20ff46148494573855c4b
+    retrieved: "2026-12-07"

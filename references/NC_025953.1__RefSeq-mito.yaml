@@ -1,0 +1,21 @@
+organism: Chelmon rostratus
+taxid: 109905
+assembly:
+  accession: NC_025953.1
+  name: NC_025953.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025953.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chelmon rostratus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025953.1&rettype=gff3&retmode=text
+    file: NC_025953.1.gff3
+    sha256: fd16ac805e932d38c6d4fa83da364d6205c350e4d4fdde62c725c72c1d26ab8f
+    md5: f4dd84bb688d2e8ec2ff1d5506cc837d
+    retrieved: "2026-12-07"

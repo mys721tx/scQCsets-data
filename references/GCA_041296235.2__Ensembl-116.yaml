@@ -1,0 +1,30 @@
+organism: Equus asinus
+taxid: 9793
+assembly:
+  accession: GCA_041296235.2
+  name: EquAss-T2T_v2
+  aliases: [GCF_041296235.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MT
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/equus_asinus_gca041296235v2/Equus_asinus_gca041296235v2.EquAss-T2T_v2.116.gff3.gz
+    sum: 48709 21742
+    sha256: f88df64dd070f00e420b8077fc4e56759c8c36e2df08a4cd9c5b2758b1bc6bc9
+    md5: 44a71b8392688b7ecf300f820854b58e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/041/296/235/GCA_041296235.2_EquAss-T2T_v2/GCA_041296235.2_EquAss-T2T_v2_assembly_report.txt
+    md5: a5572263a7c8225776969aff014c1719
+    sha256: b7293b890111741c1812951973143a9eef07b4c5dd2aabefe0021082b2b006b3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/equus_asinus_gca041296235v2/pep/Equus_asinus_gca041296235v2.EquAss-T2T_v2.pep.all.fa.gz
+    sum: 32749 10812
+    sha256: 70c97c4666285d64058c51026a74688d64e1a2b5c3f83652139c4697e06f7229
+    md5: c36cc878c1e7b9522f981641c17c6baa
+    retrieved: "2026-12-06"

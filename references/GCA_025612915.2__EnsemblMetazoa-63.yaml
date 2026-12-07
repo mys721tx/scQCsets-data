@@ -1,0 +1,30 @@
+organism: Magallana angulata
+taxid: 2784310
+assembly:
+  accession: GCA_025612915.2
+  name: ASM2561291v2
+  aliases: [GCF_025612915.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/crassostrea_angulata_gca025612915v2rs/Crassostrea_angulata_gca025612915v2rs.ASM2561291v2.63.gff3.gz
+    sum: 48781 14293
+    sha256: 3f8aedce47b8b64d2163599d34884dc6da51e99e839b59f3a68b884ab4bf6fff
+    md5: 801c6c747f6f2152ff53d87d54cc4015
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/612/915/GCA_025612915.2_ASM2561291v2/GCA_025612915.2_ASM2561291v2_assembly_report.txt
+    md5: 130b15e6851b9d92ba888223b346998c
+    sha256: bde826332fdf4ff9b4929548b3b0188c2c655aa629f51d0ee0d23a95b51f2922
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/crassostrea_angulata_gca025612915v2rs/pep/Crassostrea_angulata_gca025612915v2rs.ASM2561291v2.pep.all.fa.gz
+    sum: 58886 12770
+    sha256: 8cab66a400545ec94e546c02297f35ab3022d24b037ac9e7930fb0c5ef14c795
+    md5: aff92919eb8e1f5c99ce315120a1dc75
+    retrieved: "2026-12-07"

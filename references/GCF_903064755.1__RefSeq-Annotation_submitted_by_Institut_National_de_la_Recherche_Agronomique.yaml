@@ -1,0 +1,31 @@
+organism: Maudiozyma barnettii
+taxid: 61262
+assembly:
+  accession: GCF_903064755.1
+  name: KABA2
+  aliases: [GCA_903064755.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Institut_National_de_la_Recherche_Agronomique
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Institut National de la Recherche Agronomique. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/064/755/GCF_903064755.1_KABA2/GCF_903064755.1_KABA2_genomic.gff.gz
+    md5: 0bf54684bd77bae43b046d22c27d1325
+    sha256: 0074d3b5f2a96e4fde59d13ad0bc8e4cd463c9135a2172612cdef6fc374faf10
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/064/755/GCF_903064755.1_KABA2/GCF_903064755.1_KABA2_assembly_report.txt
+    md5: 11bbeae35ffd7a73c01b99b19f7b8a51
+    sha256: 21259f512c03a23dccdc65dca0d680fe6bd8ceb22240813fb5f4f7df7d82e5ba
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/903/064/755/GCF_903064755.1_KABA2/GCF_903064755.1_KABA2_protein.faa.gz
+    md5: d1bfdf09dfc30d88740305df8984e2a5
+    sha256: 79de56c09f29b9b5f920de1355233fbac31b806fc98bc35fa2d95ee2938623ff
+    retrieved: "2026-12-07"

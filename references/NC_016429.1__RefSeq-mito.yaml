@@ -1,0 +1,21 @@
+organism: Leucoraja erinaceus
+taxid: 7782
+assembly:
+  accession: NC_016429.1
+  name: NC_016429.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016429.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Leucoraja erinacea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016429.1&rettype=gff3&retmode=text
+    file: NC_016429.1.gff3
+    sha256: 5e9c3077d4af7e651bbb78aaee33d198be7cb2a963fd2ccb48795b3728b569ac
+    md5: 5bef8bdc6a258f2ec77985f69cb13708
+    retrieved: "2026-12-06"

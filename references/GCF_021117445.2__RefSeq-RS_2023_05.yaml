@@ -1,0 +1,30 @@
+organism: Syzygium oleosum
+taxid: 219896
+assembly:
+  accession: GCF_021117445.2
+  name: Sole_v2.1
+  aliases: [GCA_021117445.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219896/GCF_021117445.2-RS_2023_05/GCF_021117445.2_Sole_v2.1_genomic.gff.gz
+    md5: cdd197139b4abc0c10792b8bd534fd67
+    sha256: d2631f18db2824882208edaed53aa01516ca6e8aae41d219b764c0dae7888f2a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219896/GCF_021117445.2-RS_2023_05/GCF_021117445.2_Sole_v2.1_assembly_report.txt
+    md5: acc7a2ca02e60ccb2f4d6eec2e39b9ed
+    sha256: fea941288cf05a90faa2e073614b190bf82d8d6ea7a264e3ff2e23af1bbb14eb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219896/GCF_021117445.2-RS_2023_05/GCF_021117445.2_Sole_v2.1_protein.faa.gz
+    md5: e05105307e7189d90f18b1180b9f5faa
+    sha256: 911072591d73fac0b678281b15c9123df196074c5b68545592b6701492823c30
+    retrieved: "2026-12-07"

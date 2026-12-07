@@ -1,0 +1,30 @@
+organism: Melanostigma gelatinosum
+taxid: 1091424
+assembly:
+  accession: GCF_949748355.1
+  name: fMelGel1.1
+  aliases: [GCA_949748355.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_027634821.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_949748355.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/748/355/GCF_949748355.1_fMelGel1.1/GCF_949748355.1_fMelGel1.1_genomic.gff.gz
+    md5: 389b468b26a9a768654076ce6b2de6f0
+    sha256: e21f1078a2b35727d56d266c9974b771871f0ac1a50ffb44d13441d8b97e1895
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/748/355/GCF_949748355.1_fMelGel1.1/GCF_949748355.1_fMelGel1.1_assembly_report.txt
+    md5: 219e9a23b891020905c27f85da16dbab
+    sha256: 9ff7d275dd821c2bd5a5b88851cb2bda491ddd54450366ced3932f176e88a084
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/748/355/GCF_949748355.1_fMelGel1.1/GCF_949748355.1_fMelGel1.1_protein.faa.gz
+    md5: e9663ecf3c1a4a6786af173b5acf6865
+    sha256: 72d33b106c6b46f9d704f0c505fe2839ccc6d44b1b1138e7e875111238188847
+    retrieved: "2026-12-07"

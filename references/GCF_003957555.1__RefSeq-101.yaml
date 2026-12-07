@@ -1,0 +1,30 @@
+organism: Calypte anna
+taxid: 9244
+assembly:
+  accession: GCF_003957555.1
+  name: bCalAnn1_v1.p
+  aliases: [GCA_003957555.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM016612.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9244/101/GCF_003957555.1_bCalAnn1_v1.p/GCF_003957555.1_bCalAnn1_v1.p_genomic.gff.gz
+    md5: 829a2643bfbdec7e5bc63d15c7d344e6
+    sha256: f5d35fd007df07fbb695e9d8f27365d69fb2da64b8ffc74c555b3294ac45c00d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9244/101/GCF_003957555.1_bCalAnn1_v1.p/GCF_003957555.1_bCalAnn1_v1.p_assembly_report.txt
+    md5: 8b9433445778fec74578517f1e882f87
+    sha256: 4fe4da65042668eb8562ad90ef2c9d221aba6e1358847035344fee4d9ae34eb1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9244/101/GCF_003957555.1_bCalAnn1_v1.p/GCF_003957555.1_bCalAnn1_v1.p_protein.faa.gz
+    md5: 8f524ddf70492aa012068b8267391431
+    sha256: a9ec0585f2dd98b885644525eaf70b6513889e93211bbda169c35639675331e9
+    retrieved: "2026-12-06"

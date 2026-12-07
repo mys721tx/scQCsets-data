@@ -1,0 +1,21 @@
+organism: Glycine max
+taxid: 3847
+assembly:
+  accession: NC_020455.1
+  name: NC_020455.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020455.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Glycine max mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020455.1&rettype=gff3&retmode=text
+    file: NC_020455.1.gff3
+    sha256: c1b9fb6b2e6461727f14bf9412792aa674372a762f910c130077e628962a1b9a
+    md5: 30beb7b10ab86ab3bce7e73538b8ce2f
+    retrieved: "2026-12-06"

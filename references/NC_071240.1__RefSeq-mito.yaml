@@ -1,0 +1,21 @@
+organism: Drosophila willistoni
+taxid: 7260
+assembly:
+  accession: NC_071240.1
+  name: NC_071240.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_071240.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila willistoni strain APA8 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_071240.1&rettype=gff3&retmode=text
+    file: NC_071240.1.gff3
+    sha256: 44759dd4008a88b0f37d210e76f5e58498e0c77f6cfe6f2286a124805c10b2ad
+    md5: 672bce1c081cd11210d727898be2d5a5
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Penicillium chrysogenum
+taxid: 5076
+assembly:
+  accession: GCF_028827035.1
+  name: ASM2882703v1
+  aliases: [GCA_028827035.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026622751.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827035.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/035/GCF_028827035.1_ASM2882703v1/GCF_028827035.1_ASM2882703v1_genomic.gff.gz
+    md5: d1c1829aa960201aa885dc46cb7a7f68
+    sha256: d617bda5db2f26c87740aa2a9070e3db2bacbd32e459f7acc276e95ee41ab0f3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/035/GCF_028827035.1_ASM2882703v1/GCF_028827035.1_ASM2882703v1_assembly_report.txt
+    md5: 58219bbd77b9e874e24318cfaa386640
+    sha256: 4d8167865beabf30848f7bf80b05a08ab6f6e54ce717559ce494f153b3c43b91
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/035/GCF_028827035.1_ASM2882703v1/GCF_028827035.1_ASM2882703v1_protein.faa.gz
+    md5: 9b6d33f370eb1d4ad24277903f9b4998
+    sha256: 0bc1c75573bd8421ab365c20f0f5a9553f9323a499718f5f6be3f12550b07d8f
+    retrieved: "2026-12-06"

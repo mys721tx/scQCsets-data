@@ -1,0 +1,21 @@
+organism: Lodderomyces orthopsilosis
+taxid: 273371
+assembly:
+  accession: NC_006972.1
+  name: NC_006972.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006972.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida orthopsilosis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006972.1&rettype=gff3&retmode=text
+    file: NC_006972.1.gff3
+    sha256: 85728f595a4149447fa2045b8128814cab6cac69e5805acdc8074ab60ad02972
+    md5: 6f74a19b1229c211d9ed1162b15486a8
+    retrieved: "2026-12-07"

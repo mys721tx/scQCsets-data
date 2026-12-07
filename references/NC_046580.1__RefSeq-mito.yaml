@@ -1,0 +1,21 @@
+organism: Cylas formicarius
+taxid: 197179
+assembly:
+  accession: NC_046580.1
+  name: NC_046580.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_046580.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cylas formicarius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_046580.1&rettype=gff3&retmode=text
+    file: NC_046580.1.gff3
+    sha256: 778e797439d50bd2bc78086e43ed1976b7bc4538613ea4a14c529afb99786c49
+    md5: a814ea47fa829c6a6af33d2c5ec65303
+    retrieved: "2026-12-07"

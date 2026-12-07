@@ -1,0 +1,21 @@
+organism: Orbicella faveolata
+taxid: 48498
+assembly:
+  accession: NC_007226.1
+  name: NC_007226.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007226.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Orbicella faveolata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007226.1&rettype=gff3&retmode=text
+    file: NC_007226.1.gff3
+    sha256: 0e3e9dde21779a558d0460753da14d4f5dd6216329efea153bda61f305d482b4
+    md5: 844d28a5a0bb53ee777f068b1bf52166
+    retrieved: "2026-12-06"

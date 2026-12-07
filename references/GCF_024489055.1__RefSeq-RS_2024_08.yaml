@@ -1,0 +1,28 @@
+organism: Chanodichthys erythropterus
+taxid: 933992
+assembly:
+  accession: GCF_024489055.1
+  name: ASM2448905v1
+  aliases: [GCA_024489055.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: NC_024749.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/933992/GCF_024489055.1-RS_2024_08/GCF_024489055.1_ASM2448905v1_genomic.gff.gz
+    md5: eb88d5a28d7aa5e5bdf871e021bcc4f8
+    sha256: d72ac73ac4376154ab9534228eeb06f7c952f304d29e8fb14868b1c37852eea6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/933992/GCF_024489055.1-RS_2024_08/GCF_024489055.1_ASM2448905v1_assembly_report.txt
+    md5: 22429b30a12898b91dc7271edb2cc34b
+    sha256: bf4c5a7179d563bafad978fe31bb58d2ea11af0a7b4fc66373b287748a3e8ff5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/933992/GCF_024489055.1-RS_2024_08/GCF_024489055.1_ASM2448905v1_protein.faa.gz
+    md5: ac29038f5a8a518a294b99767fb28994
+    sha256: d6301abd15241c0240f4f28b21475e3072d8b4e92b71001b6ddee16636ed8372
+    retrieved: "2026-12-07"

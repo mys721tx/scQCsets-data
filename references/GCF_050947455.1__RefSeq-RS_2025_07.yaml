@@ -1,0 +1,30 @@
+organism: Rhinoderma darwinii
+taxid: 43563
+assembly:
+  accession: GCF_050947455.1
+  name: aRhiDar2.hap1
+  aliases: [GCA_050947455.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM116805.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43563/GCF_050947455.1-RS_2025_07/GCF_050947455.1_aRhiDar2.hap1_genomic.gff.gz
+    md5: 4cd787ecb9b89c26de318b3cb6782649
+    sha256: 458722767cc26cf8a27209e0f88df086342c5efb46d74b95c233f63d1372145a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43563/GCF_050947455.1-RS_2025_07/GCF_050947455.1_aRhiDar2.hap1_assembly_report.txt
+    md5: 2a0b881dfe4ff0b3fc3f5b98cf046497
+    sha256: e0e33f1a2eb9a1ad782603b08bd452007a12d7799b3947cc6b491da6223992e7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43563/GCF_050947455.1-RS_2025_07/GCF_050947455.1_aRhiDar2.hap1_protein.faa.gz
+    md5: 546897383052b549bce0059d5bdc35ab
+    sha256: f76eed1d9067d5a07977168967b351291b4bd6e6a55af9e197036b96622c5359
+    retrieved: "2026-12-06"

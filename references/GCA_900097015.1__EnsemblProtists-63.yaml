@@ -1,0 +1,30 @@
+organism: Plasmodium adleri (nom. inval.)
+taxid: 880535
+assembly:
+  accession: GCA_900097015.1
+  name: PADLG01
+  aliases: [GCF_900097015.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_sp_gorilla_clade_g2_gca_900097015/Plasmodium_sp_gorilla_clade_g2_gca_900097015.PADLG01.63.gff3.gz
+    sum: 6593 43
+    sha256: 563270531b1cd0b606d69ef538153d531895131405be32f0a7675985991d0ea1
+    md5: 0050136ad6a24dbf5819f7eb6b693133
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/097/015/GCA_900097015.1_PADLG01/GCA_900097015.1_PADLG01_assembly_report.txt
+    md5: f3ffd2b99f22c46dcc3185f187b440ea
+    sha256: c76a63032b1a38f1050d0e9e82d9d5545e6a43774b2b2b2f9903d8b2e0264a0f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_sp_gorilla_clade_g2_gca_900097015/pep/Plasmodium_sp_gorilla_clade_g2_gca_900097015.PADLG01.pep.all.fa.gz
+    sum: 6598 129
+    sha256: 054e59ad37c1970ef2bf33bce691129a81f4158a2aabd6d10ad7dc3ad7f157e8
+    md5: eb3120d1e49f9d5da2fa291bc78a93b0
+    retrieved: "2026-12-07"

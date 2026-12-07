@@ -1,0 +1,31 @@
+organism: Colletotrichum higginsianum IMI 349063
+taxid: 759273
+assembly:
+  accession: GCF_001672515.1
+  name: ASM167251v1
+  aliases: [GCA_001672515.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_GATC_Biotech_AG
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by GATC Biotech AG. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/672/515/GCF_001672515.1_ASM167251v1/GCF_001672515.1_ASM167251v1_genomic.gff.gz
+    md5: da5bd9a7bfbd4020ecaaf91b37005048
+    sha256: 4b3947d45df5dcd40fbe8894a672fe07c211f4c94591b2fb3fe77c16c03a49ec
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/672/515/GCF_001672515.1_ASM167251v1/GCF_001672515.1_ASM167251v1_assembly_report.txt
+    md5: b2bc54630f4b0ac2cfd9973e11ce436b
+    sha256: 0117ce71f7c502f57a6d49e67352d6e4281dddef4adcd35d92532e008d76c8dd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/672/515/GCF_001672515.1_ASM167251v1/GCF_001672515.1_ASM167251v1_protein.faa.gz
+    md5: 865bcf564a3596e144a72d3f9e458095
+    sha256: 5018de494c6fa95d0bad75bd1a7f0afd14b06188cb03c582d3ec7ca8edf25625
+    retrieved: "2026-12-07"

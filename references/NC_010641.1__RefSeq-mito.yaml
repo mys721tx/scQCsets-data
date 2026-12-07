@@ -1,0 +1,21 @@
+organism: Panthera pardus
+taxid: 9691
+assembly:
+  accession: NC_010641.1
+  name: NC_010641.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010641.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Panthera pardus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010641.1&rettype=gff3&retmode=text
+    file: NC_010641.1.gff3
+    sha256: 7d4c9e20fdb9b394657a0ba2cabcf700773a9c4c3e4e6dc9ced702162e808393
+    md5: c2bec71084f319709c9f4f78b176fdcc
+    retrieved: "2026-12-06"

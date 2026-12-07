@@ -1,0 +1,30 @@
+organism: Balaenoptera musculus
+taxid: 9771
+assembly:
+  accession: GCF_009873245.2
+  name: mBalMus1.pri.v3
+  aliases: [GCA_009873245.3]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM018075.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9771/100/GCF_009873245.2_mBalMus1.pri.v3/GCF_009873245.2_mBalMus1.pri.v3_genomic.gff.gz
+    md5: 41343aec2a1b6e3c1557d66e8af22d2b
+    sha256: 77fcea2a7d734808130d3a1acd6b3cf9ac9e4e44b054de1f5b45cc2c216f263f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9771/100/GCF_009873245.2_mBalMus1.pri.v3/GCF_009873245.2_mBalMus1.pri.v3_assembly_report.txt
+    md5: ab6e82501560e933ce0c49c6b5e1559f
+    sha256: 2a76464eae94ac7e30f5a605edd8cd432cc3249c28dc1f94da88503617d0c2fa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9771/100/GCF_009873245.2_mBalMus1.pri.v3/GCF_009873245.2_mBalMus1.pri.v3_protein.faa.gz
+    md5: 49e9f12ba32e3d2f49048ab4c99c403f
+    sha256: 314d341eb2a10534bdd03a3470d382b075c66d7291534565966000d4eb58c559
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Hyalella azteca
+taxid: 294128
+assembly:
+  accession: NC_039403.1
+  name: NC_039403.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039403.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hyalella azteca mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039403.1&rettype=gff3&retmode=text
+    file: NC_039403.1.gff3
+    sha256: 2fea2c3cfa81343ca510741aed799d0cb9aecc990345659d8c294fb4f48407e9
+    md5: 74f9fdf087ca766a202b37a7f6049708
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Odontesthes bonariensis
+taxid: 219752
+assembly:
+  accession: GCF_027942865.1
+  name: fOdoBon6.hap1
+  aliases: [GCA_027942865.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219752/GCF_027942865.1-RS_2025_07/GCF_027942865.1_fOdoBon6.hap1_genomic.gff.gz
+    md5: bbf15ec9bfc4cbd6aa448baad7f0f54e
+    sha256: b162ea2548120695069f9c47d8f3258b414da87562afcbd59f69db37794d0564
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219752/GCF_027942865.1-RS_2025_07/GCF_027942865.1_fOdoBon6.hap1_assembly_report.txt
+    md5: 9ab2024a3f2406f4077f3e7e0711d714
+    sha256: acc43355cd5c92bf3cd5cb29a13fca336858bb0663a4a0d50d2a71ee4151d9c7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/219752/GCF_027942865.1-RS_2025_07/GCF_027942865.1_fOdoBon6.hap1_protein.faa.gz
+    md5: 89958090fb26e87f9b9bc642ed762db4
+    sha256: d40f01f35db343f624227e0363d60d42562d9b170282369fe9efbee4c1ba1f2e
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Prionailurus bengalensis
+taxid: 37029
+assembly:
+  accession: GCF_016509475.1
+  name: Fcat_Pben_1.1_paternal_pri
+  aliases: [GCA_016509475.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_028301.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37029/100/GCF_016509475.1_Fcat_Pben_1.1_paternal_pri/GCF_016509475.1_Fcat_Pben_1.1_paternal_pri_genomic.gff.gz
+    md5: eec2d8ae080c133e934134acd9dc551b
+    sha256: 65c01b198ce0ceb6f6f84872c8e51de32b16ce180823b8b4a230a56adec22d5f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37029/100/GCF_016509475.1_Fcat_Pben_1.1_paternal_pri/GCF_016509475.1_Fcat_Pben_1.1_paternal_pri_assembly_report.txt
+    md5: 95c2bbe2a022d822dcc017814970f954
+    sha256: 80608b3e96bebc181330c6b18990e9ed441e2090a6253abc14735047ccc33349
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37029/100/GCF_016509475.1_Fcat_Pben_1.1_paternal_pri/GCF_016509475.1_Fcat_Pben_1.1_paternal_pri_protein.faa.gz
+    md5: 7c9efc3a3e41ef03ba63ec6982f3accd
+    sha256: 3a628f9f200d44381817267c8b3101ae29d8715f9338234eba21b7df42fcfc1a
+    retrieved: "2026-12-06"

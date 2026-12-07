@@ -1,0 +1,21 @@
+organism: Lepus europaeus
+taxid: 9983
+assembly:
+  accession: NC_004028.1
+  name: NC_004028.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004028.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lepus europaeus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004028.1&rettype=gff3&retmode=text
+    file: NC_004028.1.gff3
+    sha256: fc1434f4b15d84daf9de9cb2793f70d5ecf3134f03751d56e72e9c1d6a1bc339
+    md5: 4b8169e5ce2bc6102e267e296ab43c30
+    retrieved: "2026-12-06"

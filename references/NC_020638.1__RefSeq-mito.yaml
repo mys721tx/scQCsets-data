@@ -1,0 +1,21 @@
+organism: Mustela putorius
+taxid: 9668
+assembly:
+  accession: NC_020638.1
+  name: NC_020638.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020638.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mustela putorius voucher ROM117143 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020638.1&rettype=gff3&retmode=text
+    file: NC_020638.1.gff3
+    sha256: 4712586ac4e4c192d1a97f3dda8ae25101d61e23eed6e11dc6aefe2b5da2b17d
+    md5: d93718ab0dfc31dc388576676a1d8f46
+    retrieved: "2026-12-06"

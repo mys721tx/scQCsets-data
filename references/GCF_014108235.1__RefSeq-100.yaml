@@ -1,0 +1,30 @@
+organism: Myotis myotis
+taxid: 51298
+assembly:
+  accession: GCF_014108235.1
+  name: mMyoMyo1.p
+  aliases: [GCA_014108235.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM024383.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51298/100/GCF_014108235.1_mMyoMyo1.p/GCF_014108235.1_mMyoMyo1.p_genomic.gff.gz
+    md5: 23bcaa4c34387ce40b82b58bc1a5a08c
+    sha256: 9bae4eb57388c12dd42e1b36a2085d058cb4de43f00cf4732ee2d7d3cc2350ca
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51298/100/GCF_014108235.1_mMyoMyo1.p/GCF_014108235.1_mMyoMyo1.p_assembly_report.txt
+    md5: 280db6daa8a117fb95fad01b8f94fb5e
+    sha256: 6b97845350e4424cfc7ca8c809c288414b4dc15dc1d861232e5ed9abb5af2231
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51298/100/GCF_014108235.1_mMyoMyo1.p/GCF_014108235.1_mMyoMyo1.p_protein.faa.gz
+    md5: d74a8a41d220e2ada52691a153504981
+    sha256: c13c874bb1e9eb852ac0baada076d14f572ba4d0ae4d28a713211e1e90c4a182
+    retrieved: "2026-12-07"

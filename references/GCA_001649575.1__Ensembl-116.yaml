@@ -1,0 +1,33 @@
+organism: Kryptolebias marmoratus
+taxid: 37003
+assembly:
+  accession: GCA_001649575.1
+  name: ASM164957v1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_001649575.1. The RefSeq assembly pairs with GCA_001649575.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/kryptolebias_marmoratus/Kryptolebias_marmoratus.ASM164957v1.116.gff3.gz
+    sum: 48947 10223
+    sha256: c1216cbeee2c2f7696a40ff892510e17ee522ef58c6b43967f71bf9c15c0b5a2
+    md5: f9e5d99681cb971b1582f433a0f65a80
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/649/575/GCA_001649575.1_ASM164957v1/GCA_001649575.1_ASM164957v1_assembly_report.txt
+    md5: a21992f5af24c00e5acfc2930d606204
+    sha256: 808a5c2081b68b201f8ebcf32075184bc28ab9c702ee39ceb895570e5e1ca352
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/kryptolebias_marmoratus/pep/Kryptolebias_marmoratus.ASM164957v1.pep.all.fa.gz
+    sum: 11856 9262
+    sha256: ed08d96e1450402fae958103369da665c3eaef23b77203acbf04b3cb64b2d9ec
+    md5: 5a3d61d3958eb2a2b1aafb3eef001769
+    retrieved: "2026-12-06"

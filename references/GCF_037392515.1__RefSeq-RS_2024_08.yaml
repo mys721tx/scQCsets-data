@@ -1,0 +1,30 @@
+organism: Haliotis asinina
+taxid: 109174
+assembly:
+  accession: GCF_037392515.1
+  name: JCU_Hal_asi_v2
+  aliases: [GCA_037392515.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM074543.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109174/GCF_037392515.1-RS_2024_08/GCF_037392515.1_JCU_Hal_asi_v2_genomic.gff.gz
+    md5: 57787473ab2ad504ee9291a702d6778b
+    sha256: 1ad28a8335a6a4279dccf8e736b8c1bc6c070d278f06d2035131f1302c72bc42
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109174/GCF_037392515.1-RS_2024_08/GCF_037392515.1_JCU_Hal_asi_v2_assembly_report.txt
+    md5: 7fb6b39e1f2855b8c4f1287b805b7f4c
+    sha256: 1ea58eb36befdc2c8bc1f213d1a6c8a2ffc7a8f1a64b620d79832aa5ce4dde97
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109174/GCF_037392515.1-RS_2024_08/GCF_037392515.1_JCU_Hal_asi_v2_protein.faa.gz
+    md5: 18e35c9734e50ff771c5025d3c1f9c57
+    sha256: dc5a02e547f34743117480aa3a173a09aff4548ea7552097fd0c9ccbd6ba2944
+    retrieved: "2026-12-07"

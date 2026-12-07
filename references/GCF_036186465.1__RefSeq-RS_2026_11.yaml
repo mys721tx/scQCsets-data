@@ -1,0 +1,28 @@
+organism: Nesidiocoris tenuis
+taxid: 355587
+assembly:
+  accession: GCF_036186465.1
+  name: ASM3618646v1
+  aliases: [GCA_036186465.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_022677.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/355587/GCF_036186465.1-RS_2026_11/GCF_036186465.1_ASM3618646v1_genomic.gff.gz
+    md5: dd62415e57221f45db381104a8ea2168
+    sha256: 00aaf4d605d4ddad474b845468271df3edd6f1870c2f91221ee4047033b957d2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/355587/GCF_036186465.1-RS_2026_11/GCF_036186465.1_ASM3618646v1_assembly_report.txt
+    md5: dc52880875243453689509df2647ffdb
+    sha256: 9f8b09129294c25def014c5fd5607f63a07af994fe1bdb9fa516fb6d4da074c0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/355587/GCF_036186465.1-RS_2026_11/GCF_036186465.1_ASM3618646v1_protein.faa.gz
+    md5: 111659669b67c3053eed0917d236d944
+    sha256: 66f534da8195e501dd7bf5ecbc1ea08d78df0982659d2f7218c1e21ab4970c35
+    retrieved: "2026-12-07"

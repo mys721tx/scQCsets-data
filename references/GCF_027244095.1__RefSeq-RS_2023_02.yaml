@@ -1,0 +1,30 @@
+organism: Hemicordylus capensis
+taxid: 884348
+assembly:
+  accession: GCF_027244095.1
+  name: rHemCap1.1.pri
+  aliases: [GCA_027244095.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/884348/GCF_027244095.1-RS_2023_02/GCF_027244095.1_rHemCap1.1.pri_genomic.gff.gz
+    md5: ccd04b426de975a150dcd25069854d0a
+    sha256: d205b710380c3130d3bdb01fba8788a474b2a373b2952fbd1fc81ccfc827dbf4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/884348/GCF_027244095.1-RS_2023_02/GCF_027244095.1_rHemCap1.1.pri_assembly_report.txt
+    md5: d3755b61a99779c41685f2263b25ffe6
+    sha256: e08a3d2f1b974d04f91a11c61c6d587d0565c2b83b21d8770b26cf89fea3f4f1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/884348/GCF_027244095.1-RS_2023_02/GCF_027244095.1_rHemCap1.1.pri_protein.faa.gz
+    md5: 21a241779a60e7a679d1754bae0be0e7
+    sha256: 5b2ccaedd22f52522ce03771e36d24ba6f35c0fcede37154bc3ca2a4c480e12f
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Aspergillus nomiae
+taxid: 41061
+assembly:
+  accession: NC_066205.1
+  name: NC_066205.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_066205.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus nomiae strain 6333-EH-3 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_066205.1&rettype=gff3&retmode=text
+    file: NC_066205.1.gff3
+    sha256: ea9083b78dda70242bc9bb815aa7ef9a461597a0895baa74cfc43d498724c7c8
+    md5: 63330a616f4d9151ef5a71f6d642aaf6
+    retrieved: "2026-12-06"

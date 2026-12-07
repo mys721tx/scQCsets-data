@@ -1,0 +1,30 @@
+organism: Babesia bigemina
+taxid: 5866
+assembly:
+  accession: GCA_000981445.1
+  name: Bbig001
+  aliases: [GCF_000981445.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/babesia_bigemina_gca_000981445/Babesia_bigemina_gca_000981445.Bbig001.63.gff3.gz
+    sum: 33794 530
+    sha256: adb423abe3e59c0ccb482e75d716e20c2bfd35900a55a268ad9c628d196863fd
+    md5: 2f3bca911346b0c17ac92da2a8fb2bd7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/981/445/GCA_000981445.1_Bbig001/GCA_000981445.1_Bbig001_assembly_report.txt
+    md5: dd650c138f47ff3c66bd7c2e54439840
+    sha256: 6396131ba6dba91eb308b02598b5404168eb44b05874a37605237ff30305941b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/babesia_bigemina_gca_000981445/pep/Babesia_bigemina_gca_000981445.Bbig001.pep.all.fa.gz
+    sum: 15227 1861
+    sha256: f604d75e8a438e9077245015575e85e61ae05ed1f43c855e6090ab5807486397
+    md5: 51a19f9a74c581ad01a8f4c8a45b21cd
+    retrieved: "2026-12-06"

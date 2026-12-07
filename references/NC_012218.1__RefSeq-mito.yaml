@@ -1,0 +1,21 @@
+organism: Dermatophagoides pteronyssinus
+taxid: 6956
+assembly:
+  accession: NC_012218.1
+  name: NC_012218.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012218.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dermatophagoides pteronyssinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012218.1&rettype=gff3&retmode=text
+    file: NC_012218.1.gff3
+    sha256: dde15063a8afb62e06d6e8e6cb874f7df3f41e15fe1c9a259e3f2a06d57a0712
+    md5: 56f3727e3615a1c1f2dfcc2b9091844d
+    retrieved: "2026-12-06"

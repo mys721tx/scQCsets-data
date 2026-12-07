@@ -1,0 +1,21 @@
+organism: Carassius gibelio
+taxid: 101364
+assembly:
+  accession: NC_014177.1
+  name: NC_014177.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014177.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Carassius gibelio mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014177.1&rettype=gff3&retmode=text
+    file: NC_014177.1.gff3
+    sha256: a19b11ce5329d267be526b85fb559fd459be3cc0c115e6fb3375d7c24fb4ee07
+    md5: bb3f289d37d6dfaad194a75a109ae319
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Lutzomyia longipalpis
+taxid: 7200
+assembly:
+  accession: GCA_024334085.1
+  name: ASM2433408v1
+  aliases: [GCF_024334085.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/lutzomyia_longipalpis_gca024334085v1rs/Lutzomyia_longipalpis_gca024334085v1rs.ASM2433408v1.63.gff3.gz
+    sum: 23769 4066
+    sha256: 8ceb8a20e82856ae01101c2bccabf76a71af9343fde5e9fd07c5e7e236204ea2
+    md5: e3cf8980607b89abf9f07e8b00bfb705
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/334/085/GCA_024334085.1_ASM2433408v1/GCA_024334085.1_ASM2433408v1_assembly_report.txt
+    md5: 5e526b79f3abc7f10d10bc43ff66ef7d
+    sha256: 81ae5b7277b15488fb3842a39e261f134ce1cfdaae84425c26f9f50d1ca990fd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/lutzomyia_longipalpis_gca024334085v1rs/pep/Lutzomyia_longipalpis_gca024334085v1rs.ASM2433408v1.pep.all.fa.gz
+    sum: 37781 5233
+    sha256: 5320ed6f3eeb8043749e4f0d4bd974e4c211413bccbf2d0f8c4d4c62c4543e34
+    md5: 7575b67662c7a3b9127e351830960dc5
+    retrieved: "2026-12-06"

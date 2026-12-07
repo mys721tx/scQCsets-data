@@ -1,0 +1,30 @@
+organism: Pneumocystis jirovecii RU7
+taxid: 1408657
+assembly:
+  accession: GCA_001477535.1
+  name: Pneu_jiro_RU7_V2
+  aliases: [GCF_001477535.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/pneumocystis_jirovecii_ru7_gca_001477535/Pneumocystis_jirovecii_ru7_gca_001477535.Pneu_jiro_RU7_V2.63.gff3.gz
+    sum: 61901 637
+    sha256: 7a875cdd6597586813112c3280644b5bca40c8553251cb2d03c1167187179deb
+    md5: caee181812116be3d762536007f65b96
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/477/535/GCA_001477535.1_Pneu_jiro_RU7_V2/GCA_001477535.1_Pneu_jiro_RU7_V2_assembly_report.txt
+    md5: 3179c30ae96bffcf3c544611eb6ac74f
+    sha256: 6fc3e437f3e5c8101abd5a96fc9ebfdb8d9ec035bca7c3603865e91e766d4857
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/pneumocystis_jirovecii_ru7_gca_001477535/pep/Pneumocystis_jirovecii_ru7_gca_001477535.Pneu_jiro_RU7_V2.pep.all.fa.gz
+    sum: 62343 1175
+    sha256: 44c7e6f9397e93fab16096fcf34beb1c1ae00944e0c157d6184ea13f5ef50a03
+    md5: 70120f1e6b827174d7ff597359f074d6
+    retrieved: "2026-12-06"

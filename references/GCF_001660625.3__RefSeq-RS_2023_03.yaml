@@ -1,0 +1,28 @@
+organism: Ictalurus punctatus
+taxid: 7998
+assembly:
+  accession: GCF_001660625.3
+  name: Coco_2.0
+  aliases: [GCA_001660625.3]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_003489.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7998/GCF_001660625.3-RS_2023_03/GCF_001660625.3_Coco_2.0_genomic.gff.gz
+    md5: 2ed1b66f1f3c6b14b151caff1a8a51bb
+    sha256: 29c93870824648cb108538cb7d478a720e496691b562e4eb2aeb115efd95346b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7998/GCF_001660625.3-RS_2023_03/GCF_001660625.3_Coco_2.0_assembly_report.txt
+    md5: 4bbf7f5508fe201bae44932aab5df64b
+    sha256: d45ef456817bc187a5ef157be82c6ab1bb0e4061dd4d819e7c61e6dea6c5f694
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7998/GCF_001660625.3-RS_2023_03/GCF_001660625.3_Coco_2.0_protein.faa.gz
+    md5: 1a7b0e9eee76e35e35ff5f3a0400b438
+    sha256: 55178645774d40bc2464faf278019ead0b463e54a5c3c5acdc6eb959ddae04ce
+    retrieved: "2026-12-06"

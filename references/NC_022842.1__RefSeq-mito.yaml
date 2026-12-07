@@ -1,0 +1,21 @@
+organism: Panthera onca
+taxid: 9690
+assembly:
+  accession: NC_022842.1
+  name: NC_022842.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022842.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Panthera onca mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022842.1&rettype=gff3&retmode=text
+    file: NC_022842.1.gff3
+    sha256: 31a074befc37b81eae5646794929fbf3ad8e46b4bd0c6ca2ebcdb089db6e99f3
+    md5: 5d51abf397d84d2624db8d9fa420c36f
+    retrieved: "2026-12-06"

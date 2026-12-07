@@ -1,0 +1,30 @@
+organism: Callorhinus ursinus
+taxid: 34884
+assembly:
+  accession: GCF_003265705.2
+  name: GSC_fseal_2.0
+  aliases: [GCA_003265705.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34884/GCF_003265705.2-RS_2025_05/GCF_003265705.2_GSC_fseal_2.0_genomic.gff.gz
+    md5: bd34f46214a6a9bcc9440a1222f8eb29
+    sha256: 99021f3da7759d2476e0a0154d9637688d6c05827c5d1c72736762f769b277f7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34884/GCF_003265705.2-RS_2025_05/GCF_003265705.2_GSC_fseal_2.0_assembly_report.txt
+    md5: 6ad4d17913bcf5e9b8b2503015528004
+    sha256: 2b3707b091cdf5cf356bd4a186a809896173f8ddf6a153572bfa1e93de021bcd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34884/GCF_003265705.2-RS_2025_05/GCF_003265705.2_GSC_fseal_2.0_protein.faa.gz
+    md5: a3e3010f62611b4da4c191f0e383e3cd
+    sha256: 28a929eee95c5786aa769d93e0a17b4309b4e4a4f7d24c85b0f77e258c185c9f
+    retrieved: "2026-12-06"

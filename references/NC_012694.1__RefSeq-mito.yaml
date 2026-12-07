@@ -1,0 +1,21 @@
+organism: Moschus berezovskii
+taxid: 68408
+assembly:
+  accession: NC_012694.1
+  name: NC_012694.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012694.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Moschus berezovskii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012694.1&rettype=gff3&retmode=text
+    file: NC_012694.1.gff3
+    sha256: 51eff1ebe2b827e1d09d54df9b75d1f64b66d5ee9e35534c8ff003c1c2cb169b
+    md5: 505181a6b5e190a6515f76a8088e779c
+    retrieved: "2026-12-07"

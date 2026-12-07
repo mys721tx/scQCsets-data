@@ -1,0 +1,21 @@
+organism: Aquila chrysaetos
+taxid: 8962
+assembly:
+  accession: NC_024087.1
+  name: NC_024087.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024087.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aquila chrysaetos mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024087.1&rettype=gff3&retmode=text
+    file: NC_024087.1.gff3
+    sha256: 471b9a79abac42dff6de921ceeb52a19354e17bbe38229324838b8cb707918ce
+    md5: 49244e3df4650fcaeb2cd8b2891768d1
+    retrieved: "2026-12-06"

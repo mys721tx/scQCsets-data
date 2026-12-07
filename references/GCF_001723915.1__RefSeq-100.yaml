@@ -1,0 +1,28 @@
+organism: Gavialis gangeticus
+taxid: 94835
+assembly:
+  accession: GCF_001723915.1
+  name: GavGan_comp1
+  aliases: [GCA_001723915.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_008241.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94835/100/GCF_001723915.1_GavGan_comp1/GCF_001723915.1_GavGan_comp1_genomic.gff.gz
+    md5: 76ebe3b8ca01ba4a37670afe649ac024
+    sha256: 5991abbaa9bde1761d622bc1f8b9609635addbbc379e1fd758615a0073031147
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94835/100/GCF_001723915.1_GavGan_comp1/GCF_001723915.1_GavGan_comp1_assembly_report.txt
+    md5: f2a2c67bd92b73f1c8f1769359775e2f
+    sha256: ed5f7b229a0f77d077ae9436bf6e2cc21e70962250d3aab3358931860b2c6497
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94835/100/GCF_001723915.1_GavGan_comp1/GCF_001723915.1_GavGan_comp1_protein.faa.gz
+    md5: 328e9811f2135b9805d7ce180961269e
+    sha256: 3eeed931fd6497952432116f9414e7c766ca2ec9f3639972a0b82038ee1e40bb
+    retrieved: "2026-12-07"

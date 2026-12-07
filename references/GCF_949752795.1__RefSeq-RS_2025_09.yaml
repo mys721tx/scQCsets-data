@@ -1,0 +1,31 @@
+organism: Hyperoodon ampullatus
+taxid: 48744
+assembly:
+  accession: GCF_949752795.1
+  name: mHypAmp2.1
+  aliases: [GCA_949752795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_949752795.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX457076.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/752/795/GCF_949752795.1_mHypAmp2.1/GCF_949752795.1_mHypAmp2.1_genomic.gff.gz
+    md5: afbd68360f008dacd65f6559afae94f8
+    sha256: fb08878607463351058d8fb9f065006d2b80d01035f162599a5359e9d0e257ec
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/752/795/GCF_949752795.1_mHypAmp2.1/GCF_949752795.1_mHypAmp2.1_assembly_report.txt
+    md5: 19ae30de3d637afe1dc68fb65ff9301c
+    sha256: 40294c5ca3152e557ebca2fc4352a24f346b6569a7f0b330608dd178c4f9f8aa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/752/795/GCF_949752795.1_mHypAmp2.1/GCF_949752795.1_mHypAmp2.1_protein.faa.gz
+    md5: bbd77612143b06af6d4723cd4d9fd205
+    sha256: 15c1aab894ab892c761bf9ca094534436829911658f5e723cb92f57048a451b6
+    retrieved: "2026-12-06"

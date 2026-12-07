@@ -1,0 +1,30 @@
+organism: Lepisosteus oculatus
+taxid: 7918
+assembly:
+  accession: GCF_040954835.1
+  name: fLepOcu1.hap2
+  aliases: [GCA_040954835.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM082563.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7918/GCF_040954835.1-RS_2024_09/GCF_040954835.1_fLepOcu1.hap2_genomic.gff.gz
+    md5: 0d0cddfa2f24704f933ff4618c3e2c11
+    sha256: 84bc889c17c91ef5d83f2159ec68d7f6e4e34df5991ef991c0031c77bde8a0d5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7918/GCF_040954835.1-RS_2024_09/GCF_040954835.1_fLepOcu1.hap2_assembly_report.txt
+    md5: 5e84d32e81153d7e5021d53a0f87f800
+    sha256: c4350d2e33ddd7a1e578cee3ef91b624b3f09b5d5550bf87d19ba7f7a12a115a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7918/GCF_040954835.1-RS_2024_09/GCF_040954835.1_fLepOcu1.hap2_protein.faa.gz
+    md5: 50a61e67916eb1a26e5b8380a708cdb4
+    sha256: 879a141e85be48290fa6a0e3297fd1c2f23617570fc526f37e602fc26b436b3b
+    retrieved: "2026-12-06"

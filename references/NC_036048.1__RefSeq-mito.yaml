@@ -1,0 +1,21 @@
+organism: Sebastes fasciatus
+taxid: 394691
+assembly:
+  accession: NC_036048.1
+  name: NC_036048.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036048.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sebastes fasciatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036048.1&rettype=gff3&retmode=text
+    file: NC_036048.1.gff3
+    sha256: 3d21db480fdf4823404cd963400f0b2f18cdbb8b6d6ad45661fb1f1b60d21aa0
+    md5: 47c41a4786f4d58021c0dd8398d2aca9
+    retrieved: "2026-12-07"

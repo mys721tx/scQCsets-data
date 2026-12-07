@@ -1,0 +1,30 @@
+organism: Tribolium madens
+taxid: 41895
+assembly:
+  accession: GCA_015345945.1
+  name: Tmad_KSU_1.1
+  aliases: [GCF_015345945.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/tribolium_madens_gca015345945v1rs/Tribolium_madens_gca015345945v1rs.Tmad_KSU_1.1.63.gff3.gz
+    sum: 55985 4273
+    sha256: c368d03b887fe49da478d73226bef38d2252e16648c33653d61c2cfac4391657
+    md5: 69edf06e6f6b182369c2a603b66ace8b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/345/945/GCA_015345945.1_Tmad_KSU_1.1/GCA_015345945.1_Tmad_KSU_1.1_assembly_report.txt
+    md5: 2cd42019ab627202aa52e2bdb1faba13
+    sha256: ecd572706e07fbd025c5eabd64c6e5a1e0af5875d48ebee5930f1ec7d8c478d9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/tribolium_madens_gca015345945v1rs/pep/Tribolium_madens_gca015345945v1rs.Tmad_KSU_1.1.pep.all.fa.gz
+    sum: 46085 5233
+    sha256: 3b9abb0c2a1ab4dac75e71e04e7e2c26856dc87ed88a06df2a7fee4c3610a447
+    md5: 31bab34f1a537a91b8d4789d65d356a6
+    retrieved: "2026-12-06"

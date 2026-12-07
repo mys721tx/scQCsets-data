@@ -1,0 +1,29 @@
+organism: Sorghum bicolor
+taxid: 4558
+assembly:
+  accession: GCF_000003195.3
+  name: Sorghum_bicolor_NCBIv3
+  aliases: [GCA_000003195.3]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_008360.1
+plastid: NC_008602.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4558/101/GCF_000003195.3_Sorghum_bicolor_NCBIv3/GCF_000003195.3_Sorghum_bicolor_NCBIv3_genomic.gff.gz
+    md5: ebb2700a59644a3cee390882ab696977
+    sha256: e06a83908033bcc3d1f991c3e3a6e09ae85fab3a10aaa1bc1dda9fa2ac327e13
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4558/101/GCF_000003195.3_Sorghum_bicolor_NCBIv3/GCF_000003195.3_Sorghum_bicolor_NCBIv3_assembly_report.txt
+    md5: 5a30c981dfdf65fa585bd0bb487395ea
+    sha256: d92261bbc1bac319f5d251a57990f8a5e8b73f39cc1d4c20818781b600e08e70
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4558/101/GCF_000003195.3_Sorghum_bicolor_NCBIv3/GCF_000003195.3_Sorghum_bicolor_NCBIv3_protein.faa.gz
+    md5: 883c79b515e084c61c32d4a684775d03
+    sha256: 3e9a476aa627946ab6a650b0aaa3cf2ccc6392fb03adaaa6686ad02797f11ec9
+    retrieved: "2026-12-06"

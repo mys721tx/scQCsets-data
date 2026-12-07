@@ -1,0 +1,21 @@
+organism: Colletotrichum acutatum
+taxid: 27357
+assembly:
+  accession: NC_027280.1
+  name: NC_027280.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027280.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Colletotrichum acutatum strain KC05 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027280.1&rettype=gff3&retmode=text
+    file: NC_027280.1.gff3
+    sha256: de13a3fdc10f074a88fbb59457a52a50ef2cab981b4803bde54cdd0dcbb81d2c
+    md5: 4c7e1f21083937173fb398f8f6a9d6b5
+    retrieved: "2026-12-06"

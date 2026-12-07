@@ -1,0 +1,21 @@
+organism: Drosophila pseudoobscura
+taxid: 7237
+assembly:
+  accession: NC_046603.1
+  name: NC_046603.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_046603.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila pseudoobscura strain MV2-25 mitochondrion, complete sequence, whole genome shotgun sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_046603.1&rettype=gff3&retmode=text
+    file: NC_046603.1.gff3
+    sha256: 5267632d09e865b24c02ce80ae1f79f9fb2f0ca3b55ba0927693172bde7f377c
+    md5: 0d7c19d1ff2ac180330fd257128b4624
+    retrieved: "2026-12-06"

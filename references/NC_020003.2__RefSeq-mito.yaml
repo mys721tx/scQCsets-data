@@ -1,0 +1,21 @@
+organism: Cydia pomonella
+taxid: 82600
+assembly:
+  accession: NC_020003.2
+  name: NC_020003.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020003.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cydia pomonella mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020003.2&rettype=gff3&retmode=text
+    file: NC_020003.2.gff3
+    sha256: 6a58d26ace080ea33d3416d001469cef9b947395f96bb7ef95b3a17d02b7884d
+    md5: 11e3b407f7c404b8c0da68f9c3bcdd55
+    retrieved: "2026-12-07"

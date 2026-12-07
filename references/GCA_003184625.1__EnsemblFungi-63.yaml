@@ -1,0 +1,30 @@
+organism: Aspergillus neoniger CBS 115656
+taxid: 1448310
+assembly:
+  accession: GCA_003184625.1
+  name: Aspneo1
+  aliases: [GCF_003184625.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_neoniger_cbs_115656_gca_003184625/Aspergillus_neoniger_cbs_115656_gca_003184625.Aspneo1.63.gff3.gz
+    sum: 53381 1684
+    sha256: f414eaa23b5eda6c07c5c3a31a4d939d1e212b075e620d88f45802ff26fed4ad
+    md5: 5057b6829f973522006c0ee25d2babca
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/184/625/GCA_003184625.1_Aspneo1/GCA_003184625.1_Aspneo1_assembly_report.txt
+    md5: 6a10163e6f82b8bd5465b33907d97348
+    sha256: 0cee3ecf4d984f035243e203e93146647bd0e9119b844d3045a24ad463ab9df1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_neoniger_cbs_115656_gca_003184625/pep/Aspergillus_neoniger_cbs_115656_gca_003184625.Aspneo1.pep.all.fa.gz
+    sum: 65382 3904
+    sha256: 4da80bb87958a74972f72169466867d7aa1b92264bba555fc83cfc5e0bc191df
+    md5: ec3e40567ccf22d47e6bf1561ce14b15
+    retrieved: "2026-12-07"

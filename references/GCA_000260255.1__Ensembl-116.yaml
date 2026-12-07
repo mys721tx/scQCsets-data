@@ -1,0 +1,32 @@
+organism: Octodon degus
+taxid: 10160
+assembly:
+  accession: GCA_000260255.1
+  name: OctDeg1.0
+  aliases: [GCF_000260255.1, octDeg1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/octodon_degus/Octodon_degus.OctDeg1.0.116.gff3.gz
+    sum: 36617 11250
+    sha256: 156041c52231317b742e5e21dd1e10802bb070c3bb0b1c6595c8255bae858b14
+    md5: a81fd4e1a0d357319caee92580fa761b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/260/255/GCA_000260255.1_OctDeg1.0/GCA_000260255.1_OctDeg1.0_assembly_report.txt
+    md5: 7aa2c7182944a3e70c70ff7ff5e520d2
+    sha256: abd52673dbdc514a2e75ba4505c9377816476e52faaf2a62e57d5a40ced81ecf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/octodon_degus/pep/Octodon_degus.OctDeg1.0.pep.all.fa.gz
+    sum: 60992 7418
+    sha256: 44dd91791ed3e673c777d98c607f0502d96195b0141ce1fd4c87881747dfd6a2
+    md5: a56a8a1a0126c57106dd7f6956bdbfa0
+    retrieved: "2026-12-06"

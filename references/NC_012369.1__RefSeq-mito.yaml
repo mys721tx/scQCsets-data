@@ -1,0 +1,21 @@
+organism: Plasmodium fragile
+taxid: 5857
+assembly:
+  accession: NC_012369.1
+  name: NC_012369.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012369.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plasmodium fragile mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012369.1&rettype=gff3&retmode=text
+    file: NC_012369.1.gff3
+    sha256: fa6b96128b38141a5b81fdf4d0501cf4bb87b4c49a2a96f349d15e61bb76e886
+    md5: a46a28bafdf9fc1a36685ab8ea40e83a
+    retrieved: "2026-12-06"

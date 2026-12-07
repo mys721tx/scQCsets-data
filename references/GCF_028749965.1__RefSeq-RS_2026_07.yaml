@@ -1,0 +1,28 @@
+organism: Puma concolor
+taxid: 9696
+assembly:
+  accession: GCF_028749965.1
+  name: mPumCon1.1.hap2
+  aliases: [GCA_028749965.4]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_016470.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9696/GCF_028749965.1-RS_2026_07/GCF_028749965.1_mPumCon1.1.hap2_genomic.gff.gz
+    md5: 99caa9dfed72f3af1665e9e01d3da77a
+    sha256: 381a82dbb5eff29efb1e7b44de84b01e896c6b1eae13e61e0874c0003181ee83
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9696/GCF_028749965.1-RS_2026_07/GCF_028749965.1_mPumCon1.1.hap2_assembly_report.txt
+    md5: 48d152d46844c4bd372a11080ac47a3b
+    sha256: 7e436e242b1ded4b9daafbb67a9cdfad9942c653367ddadea21e6b96216c712f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9696/GCF_028749965.1-RS_2026_07/GCF_028749965.1_mPumCon1.1.hap2_protein.faa.gz
+    md5: 744cba8e086e6de5aa82a0d33f6661bd
+    sha256: fe9d1e5a44aee9f4e8e58dda1e083a52569d7f357a77258581f19d3964e662b8
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Squalius cephalus
+taxid: 8284
+assembly:
+  accession: NC_031540.1
+  name: NC_031540.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031540.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Squalius cephalus mitochondrial DNA, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031540.1&rettype=gff3&retmode=text
+    file: NC_031540.1.gff3
+    sha256: cd969ca27f1d2a20a454cc2400ea464a4c013fa0ae9223cf56a1cd681595a238
+    md5: 66de3fdbbb9017a993b06df3d3e7aee1
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Atta colombica
+taxid: 520822
+assembly:
+  accession: GCF_001594045.1
+  name: Acol1.0
+  aliases: [GCA_001594045.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/520822/100/GCF_001594045.1_Acol1.0/GCF_001594045.1_Acol1.0_genomic.gff.gz
+    md5: bfd0d780796386e8b77f6438dfbcc3aa
+    sha256: b5a08ef075e9ba0aec32e414b9fd969dd6e18261ee91e444402a650466ab91fe
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/520822/100/GCF_001594045.1_Acol1.0/GCF_001594045.1_Acol1.0_assembly_report.txt
+    md5: 1aa8ab8535591b92a25030bf2b346c00
+    sha256: cbc4e20bd3353ad83ce49ea2d1d7dc91ce64bb44cada453cbb2b59c35e456672
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/520822/100/GCF_001594045.1_Acol1.0/GCF_001594045.1_Acol1.0_protein.faa.gz
+    md5: fe55762cc003be042ddcb0586a59f670
+    sha256: ab1160d118bad043db8e6163f13ed2183565aed3475c9793583ae5e358450d0e
+    retrieved: "2026-12-07"

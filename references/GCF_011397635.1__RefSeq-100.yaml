@@ -1,0 +1,28 @@
+organism: Epinephelus fuscoguttatus
+taxid: 293821
+assembly:
+  accession: GCF_011397635.1
+  name: E.fuscoguttatus.final_Chr_v1
+  aliases: [GCA_011397635.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_020046.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/293821/100/GCF_011397635.1_E.fuscoguttatus.final_Chr_v1/GCF_011397635.1_E.fuscoguttatus.final_Chr_v1_genomic.gff.gz
+    md5: 25b5aa270b454a8ee90ff8953236281b
+    sha256: 148eb7c9c116d25a80181762e84f3dc8c98b7a41cd9f904230c3ef2b776c4fe3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/293821/100/GCF_011397635.1_E.fuscoguttatus.final_Chr_v1/GCF_011397635.1_E.fuscoguttatus.final_Chr_v1_assembly_report.txt
+    md5: b9e0cf0444a11aa55c79a2f7897fc17a
+    sha256: da6d2a56e666c36f315293279d444422c530851deb5e0505be2d33cfbf3b3b4c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/293821/100/GCF_011397635.1_E.fuscoguttatus.final_Chr_v1/GCF_011397635.1_E.fuscoguttatus.final_Chr_v1_protein.faa.gz
+    md5: 52c0e555cbbe209ea1e611cf304e0531
+    sha256: a9b2032fae87c193ee9241509671d681b3d9c11e8f217f6b92ab4b899a888018
+    retrieved: "2026-12-07"

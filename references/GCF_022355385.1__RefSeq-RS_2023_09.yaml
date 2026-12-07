@@ -1,0 +1,28 @@
+organism: Mustela nigripes
+taxid: 77151
+assembly:
+  accession: GCF_022355385.1
+  name: MUSNIG.SB6536
+  aliases: [GCA_022355385.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: NC_024942.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77151/GCF_022355385.1-RS_2023_09/GCF_022355385.1_MUSNIG.SB6536_genomic.gff.gz
+    md5: 3542e612992da9b4de89e44c7d3ab76e
+    sha256: ef326502258c8f178b89a8fc7e5022203d028ebc2e1e85f36e04d8d7ea74d4dd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77151/GCF_022355385.1-RS_2023_09/GCF_022355385.1_MUSNIG.SB6536_assembly_report.txt
+    md5: 7a110b176d1b91a12074c13dad253345
+    sha256: fc1a41ba1e66e7ddce77af4be5a991868b609ec7db95ead93b88f47a005d5107
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77151/GCF_022355385.1-RS_2023_09/GCF_022355385.1_MUSNIG.SB6536_protein.faa.gz
+    md5: 3112b8ffced229adc58bfc62ad5a9c2b
+    sha256: af4152eef993aaa3bbc098713be8d3c64e5d145e1f7f609daa68820ae2866460
+    retrieved: "2026-12-07"

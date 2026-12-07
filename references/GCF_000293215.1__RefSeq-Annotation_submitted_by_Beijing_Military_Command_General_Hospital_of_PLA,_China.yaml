@@ -1,0 +1,30 @@
+organism: Trichosporon asahii var. asahii CBS 2479
+taxid: 1186058
+assembly:
+  accession: GCF_000293215.1
+  name: Trichosporon asahii 1
+  aliases: [GCA_000293215.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Beijing_Military_Command_General_Hospital_of_PLA,_China
+mito: NW_014040924.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Beijing Military Command General Hospital of PLA, China. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/293/215/GCF_000293215.1_Trichosporon_asahii_1/GCF_000293215.1_Trichosporon_asahii_1_genomic.gff.gz
+    md5: 1af8f26801d6b64238724ccdf0acffb1
+    sha256: 86bbde3d7a261a1357e5390bb74ca2eec332dea3918a99626ca45cbef1a0c460
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/293/215/GCF_000293215.1_Trichosporon_asahii_1/GCF_000293215.1_Trichosporon_asahii_1_assembly_report.txt
+    md5: fbbde7f3b9fb9889890e391985a3d4bb
+    sha256: 7877d7ec605d03e2f018828a8ce5e26935f4410f9d6823c9ca0a96079ebc0bdf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/293/215/GCF_000293215.1_Trichosporon_asahii_1/GCF_000293215.1_Trichosporon_asahii_1_protein.faa.gz
+    md5: a2e3e1fce1b7286495db8065357b7369
+    sha256: c7454a9cc71a025353f0e1435a74328ee95cd5d48cd2a1307a49fb330b13a2cb
+    retrieved: "2026-12-07"

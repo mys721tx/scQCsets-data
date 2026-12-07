@@ -1,0 +1,21 @@
+organism: Camellia sinensis
+taxid: 4442
+assembly:
+  accession: NC_043914.1
+  name: NC_043914.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_043914.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Camellia sinensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_043914.1&rettype=gff3&retmode=text
+    file: NC_043914.1.gff3
+    sha256: 05100a5b75e9bf819ce57e2a36e5b4fad586a431203754098e8a2c724eef588b
+    md5: 3a1cc54a85b394cb9fb3c57369758cc7
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Podarcis melisellensis
+taxid: 65482
+assembly:
+  accession: GCF_964234715.1
+  name: rPodMel1.hap1.1
+  aliases: [GCA_964234715.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NW_028113160.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964234715.1-RS_2025_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/234/715/GCF_964234715.1_rPodMel1.hap1.1/GCF_964234715.1_rPodMel1.hap1.1_genomic.gff.gz
+    md5: 116e68c82d752b9c466f7adb560eccfb
+    sha256: e86be343750eaa3022bd01154ddbd7100eccf72b27ac4856f6d9e3633afc9644
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/234/715/GCF_964234715.1_rPodMel1.hap1.1/GCF_964234715.1_rPodMel1.hap1.1_assembly_report.txt
+    md5: eadbc42cdc1cc1b1517f9562b9b48b25
+    sha256: e2ed88c64585033f022c5619cfd48ca0ed53173fa5d4a677943c8421e34a88e3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/234/715/GCF_964234715.1_rPodMel1.hap1.1/GCF_964234715.1_rPodMel1.hap1.1_protein.faa.gz
+    md5: 223fd1b6156cac8007eb4f7a307a467a
+    sha256: 2a71a2a4d08543ef0e90902f36751e44418f4c601a611ce2da851aecb41f44a2
+    retrieved: "2026-12-07"

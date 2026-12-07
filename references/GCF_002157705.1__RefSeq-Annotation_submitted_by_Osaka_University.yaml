@@ -1,0 +1,31 @@
+organism: Plasmodium gonderi
+taxid: 77519
+assembly:
+  accession: GCF_002157705.1
+  name: Pgonderi_assembly01
+  aliases: [GCA_002157705.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Osaka_University
+mito: NW_021629667.1
+plastid: NW_021629666.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Osaka University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/157/705/GCF_002157705.1_Pgonderi_assembly01/GCF_002157705.1_Pgonderi_assembly01_genomic.gff.gz
+    md5: fe6a31575323e110b48c2201ec86eba4
+    sha256: 2cda82d63baebc86b1cde62f7491f4e085ff1bdf109ab18f46a9891954f5a01f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/157/705/GCF_002157705.1_Pgonderi_assembly01/GCF_002157705.1_Pgonderi_assembly01_assembly_report.txt
+    md5: b41444f313a3231ee6467d1f85946f6f
+    sha256: 2b322acfc764ca65a775766244f211e57d3b8600f5be5fe65f7c142716b6a035
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/157/705/GCF_002157705.1_Pgonderi_assembly01/GCF_002157705.1_Pgonderi_assembly01_protein.faa.gz
+    md5: f4a40f8706c72a2a286ed3872b66e0a5
+    sha256: 765b613ed8624113121a581fd960c9747b54e0dbef22a33edc14e1a829d8f22e
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Equus przewalskii
+taxid: 9798
+assembly:
+  accession: NC_024030.1
+  name: NC_024030.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024030.1
+members: null
+categories: [mito]
+notes:
+  - 'NCBI titles the record "Equus przewalskii mitochondrial DNA, complete genome, isolate: NOUMA1". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.'
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024030.1&rettype=gff3&retmode=text
+    file: NC_024030.1.gff3
+    sha256: d217b43f7178407bd165fb74d93c7c2462ad6a104cb9ecbd4111410c7b735f42
+    md5: dd3c375dda5903bace1fbe1c0ea3f535
+    retrieved: "2026-12-06"

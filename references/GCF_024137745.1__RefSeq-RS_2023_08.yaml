@@ -1,0 +1,30 @@
+organism: Phymastichus coffea
+taxid: 108790
+assembly:
+  accession: GCF_024137745.1
+  name: Cenicafe_Pcof_1.1
+  aliases: [GCA_024137745.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/108790/GCF_024137745.1-RS_2023_08/GCF_024137745.1_Cenicafe_Pcof_1.1_genomic.gff.gz
+    md5: 5a35bb9287b6f36914093150f6717c62
+    sha256: 296a441c942e87bacd13ef46b68cac857ec98fda85607febccef428022a8fff8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/108790/GCF_024137745.1-RS_2023_08/GCF_024137745.1_Cenicafe_Pcof_1.1_assembly_report.txt
+    md5: e662b293ccb7a661479bd5bebe32f842
+    sha256: b68cc84de5be7a828661b6c62bab4a25d81b0548346551c26b0439395c736b85
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/108790/GCF_024137745.1-RS_2023_08/GCF_024137745.1_Cenicafe_Pcof_1.1_protein.faa.gz
+    md5: 4f2044340f865c8ae2d239880b5377a4
+    sha256: 1c289c1968c0e6841c993581f95037a57c5dfe5ecff05d3aa6bc2a1f5067b2d8
+    retrieved: "2026-12-07"

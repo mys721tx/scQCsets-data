@@ -1,0 +1,30 @@
+organism: Aquila chrysaetos chrysaetos
+taxid: 223781
+assembly:
+  accession: GCF_900496995.4
+  name: bAquChr1.4
+  aliases: [GCA_900496995.4]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LR822062.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/223781/101/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_genomic.gff.gz
+    md5: 183e37e0dcd712dc03ada85e4692388b
+    sha256: f9f5310c460bda0855baed776d02be7f16aeca23db9ae33ce0cdd2ab6d2dfa81
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/223781/101/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_assembly_report.txt
+    md5: 3e5140d20f80ff20a2b0a0793c23b1b0
+    sha256: e2a787ddd86c249d6b7abe02e602193f8e31f492cf425a99114a247141c02c68
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/223781/101/GCF_900496995.4_bAquChr1.4/GCF_900496995.4_bAquChr1.4_protein.faa.gz
+    md5: c03f38f1e7fed2f085406a686429b6b0
+    sha256: 8b2a0961f3947d4069e460093602f58fa48c6afe3562743afc9c6998bb83adb0
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Schizosaccharomyces japonicus yFS275
+taxid: 402676
+assembly:
+  accession: GCF_000149845.2
+  name: SJ5
+  aliases: [GCA_000149845.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/845/GCF_000149845.2_SJ5/GCF_000149845.2_SJ5_genomic.gff.gz
+    md5: 5315f9b507577e4ccf6bc8cb55e71686
+    sha256: 91594f994b941c50025b656dd5843ae3c2d760a641acfe28be69f830e5ea9a03
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/845/GCF_000149845.2_SJ5/GCF_000149845.2_SJ5_assembly_report.txt
+    md5: 7914cff11892e86201a45cd4b19f8e5e
+    sha256: ac1ed3b5fbd7b0cbfe9e4dccecb543a1562dcb36e341308ee8fc582959eee520
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/149/845/GCF_000149845.2_SJ5/GCF_000149845.2_SJ5_protein.faa.gz
+    md5: 5949bdf45af4d29956690bd0e3cc8196
+    sha256: 43a63fb67ce1b2f686ecda1fb312dd3b7fca097516b5c5040c5e340bdfa6279c
+    retrieved: "2026-12-06"

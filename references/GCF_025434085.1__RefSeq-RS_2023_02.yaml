@@ -1,0 +1,28 @@
+organism: Hippocampus zosterae
+taxid: 109293
+assembly:
+  accession: GCF_025434085.1
+  name: ASM2543408v3
+  aliases: [GCA_025434085.3]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_065494.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109293/GCF_025434085.1-RS_2023_02/GCF_025434085.1_ASM2543408v3_genomic.gff.gz
+    md5: d824bb8bd0f59e5119d002759f47cbe7
+    sha256: eb1da180b9125ca3f71ada3553c3de91330874150a97d5fa4f7d30df7f1e3316
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109293/GCF_025434085.1-RS_2023_02/GCF_025434085.1_ASM2543408v3_assembly_report.txt
+    md5: 7d97f56ad1b79de8fa39a4c85ff10905
+    sha256: f715652b75c4b1d1dcd613f3943c373fd6b95ed6c5002e05058673ef9e42ded4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109293/GCF_025434085.1-RS_2023_02/GCF_025434085.1_ASM2543408v3_protein.faa.gz
+    md5: a80f09fc81fbe02ad7a03da31a6a7c20
+    sha256: f0e0dee4594e32007d0b1c672bb3349c342750685c2eacb95228849b99b1c701
+    retrieved: "2026-12-07"

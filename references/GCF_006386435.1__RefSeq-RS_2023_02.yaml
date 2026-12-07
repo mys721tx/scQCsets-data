@@ -1,0 +1,28 @@
+organism: Epinephelus moara
+taxid: 300413
+assembly:
+  accession: GCF_006386435.1
+  name: YSFRI_EMoa_1.0
+  aliases: [GCA_006386435.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_017891.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/300413/GCF_006386435.1-RS_2023_02/GCF_006386435.1_YSFRI_EMoa_1.0_genomic.gff.gz
+    md5: f0aa53f57e21918fb86a9bbdd00285f9
+    sha256: 58deb2c5416b549f4ec12a42e4efcd2d340ed37300bc8daebb10c509ff255c10
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/300413/GCF_006386435.1-RS_2023_02/GCF_006386435.1_YSFRI_EMoa_1.0_assembly_report.txt
+    md5: 1968c6459fa701f1c6e96f25360bd638
+    sha256: 7916df0d77da01a9119880e779c074b4e06ed1f744d3c48081f8d11b3d1f619b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/300413/GCF_006386435.1-RS_2023_02/GCF_006386435.1_YSFRI_EMoa_1.0_protein.faa.gz
+    md5: 87e8f8fc040561ec33a6fc48149258dc
+    sha256: 23afd991db24383d99b4dad24ff556ea2735981161b2926dab353fd611fa2dc9
+    retrieved: "2026-12-07"

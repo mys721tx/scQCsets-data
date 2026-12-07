@@ -1,0 +1,21 @@
+organism: Crocodylus porosus
+taxid: 8502
+assembly:
+  accession: NC_008143.1
+  name: NC_008143.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008143.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Crocodylus porosus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008143.1&rettype=gff3&retmode=text
+    file: NC_008143.1.gff3
+    sha256: 90719146ab2db4e642ecefc40673642f8470d98ad43d35828df4e7b6a7666be7
+    md5: 53b2170aec7b2f3cc22387bb271cfa56
+    retrieved: "2026-12-06"

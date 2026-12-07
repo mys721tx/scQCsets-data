@@ -1,0 +1,30 @@
+organism: Pristis pectinata
+taxid: 685728
+assembly:
+  accession: GCF_009764475.1
+  name: sPriPec2.1.pri
+  aliases: [GCA_009764475.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM019964.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/685728/GCF_009764475.1-RS_2023_02/GCF_009764475.1_sPriPec2.1.pri_genomic.gff.gz
+    md5: d6f76bb2c12e9eb3b47510493cc8c058
+    sha256: 3536b83d74a7aabd77fbf2183dd53686cb8188ecc2220d2899248a7b88b5176a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/685728/GCF_009764475.1-RS_2023_02/GCF_009764475.1_sPriPec2.1.pri_assembly_report.txt
+    md5: f0a514d1c3e38a524a46db297231584f
+    sha256: 2c7d7167ea36585c0fdc0404a18ddcdfa1f14e06155848899f6c485200c87622
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/685728/GCF_009764475.1-RS_2023_02/GCF_009764475.1_sPriPec2.1.pri_protein.faa.gz
+    md5: 38970d8e2d2cfc1968083d465cf1dcbf
+    sha256: a936bb8d92b17186135fbb38484f80b7d180c4ccb578076f8bfcf33ba0a7e858
+    retrieved: "2026-12-07"

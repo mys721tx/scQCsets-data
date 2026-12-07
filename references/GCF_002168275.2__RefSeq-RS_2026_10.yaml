@@ -1,0 +1,30 @@
+organism: Theobroma umbraticum
+taxid: 108875
+assembly:
+  accession: GCF_002168275.2
+  name: ASM216827v3
+  aliases: [GCA_002168275.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome NHTG01000058.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/108875/GCF_002168275.2-RS_2026_10/GCF_002168275.2_ASM216827v3_genomic.gff.gz
+    md5: 5b91886e408447c2234a047b986b210d
+    sha256: b97a92d4af186885fa849c63cb47cfd4cfe5a6aafc475de3d8cdf650bb1a840f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/108875/GCF_002168275.2-RS_2026_10/GCF_002168275.2_ASM216827v3_assembly_report.txt
+    md5: 51344b527463392998a54eea01cb70d3
+    sha256: f1a44f7cca6a31005e29baa69b5a91ee6d2479b8299d21b3b4eb4f9be0e8c4e0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/108875/GCF_002168275.2-RS_2026_10/GCF_002168275.2_ASM216827v3_protein.faa.gz
+    md5: 731dc87268caf54e06c0b00a23363455
+    sha256: de92ff481b7e1a4a1cd9b038ba4c6d8049b0020a1cac413505ac6053e48391a1
+    retrieved: "2026-12-07"

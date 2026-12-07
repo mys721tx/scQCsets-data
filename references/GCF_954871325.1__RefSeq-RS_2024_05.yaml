@@ -1,0 +1,30 @@
+organism: Gordionus sp. m RMFG-2023
+taxid: 3053472
+assembly:
+  accession: GCF_954871325.1
+  name: tfGorSpeb1-WG-v2
+  aliases: [GCA_954871325.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3053472/GCF_954871325.1-RS_2024_05/GCF_954871325.1_tfGorSpeb1-WG-v2_genomic.gff.gz
+    md5: 34cb75d4bad401c1d09bfa542bb39f68
+    sha256: 12407b7e631216b1d82791ae5f94c0f26f30085d8e5aaac4996fdbc3a658ee9a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3053472/GCF_954871325.1-RS_2024_05/GCF_954871325.1_tfGorSpeb1-WG-v2_assembly_report.txt
+    md5: 240ac97580d1bb025c9e962f940a0741
+    sha256: 745a1cd3506b58e1a7a43c1557144a94f53fb57f12a9daa7e171c894c8b1fbb7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3053472/GCF_954871325.1-RS_2024_05/GCF_954871325.1_tfGorSpeb1-WG-v2_protein.faa.gz
+    md5: 969d9fc8f7483bf2f920796a03a8048c
+    sha256: 97861e1ecc18ee45f6112e0e9213deca8814c9e6d962051ae2de337c898130d9
+    retrieved: "2026-12-07"

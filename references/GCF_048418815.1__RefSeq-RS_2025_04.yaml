@@ -1,0 +1,28 @@
+organism: Hemitrygon akajei
+taxid: 2704970
+assembly:
+  accession: GCF_048418815.1
+  name: sHemAka1.3
+  aliases: [GCA_048418815.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_021132.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2704970/GCF_048418815.1-RS_2025_04/GCF_048418815.1_sHemAka1.3_genomic.gff.gz
+    md5: b926ed6f57db8b86c86fa93de4290a05
+    sha256: 46b34163cf7c071032f15e21f0636b04ab35ee2acd0a9ee20db343202834e2e3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2704970/GCF_048418815.1-RS_2025_04/GCF_048418815.1_sHemAka1.3_assembly_report.txt
+    md5: 9064549b0ed6b24f221dc47753349e93
+    sha256: 2ad827507e9eaa77cdd54e03fffad8580bbb1ea778461296f773988f09ca48a5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2704970/GCF_048418815.1-RS_2025_04/GCF_048418815.1_sHemAka1.3_protein.faa.gz
+    md5: fd57f0b2ae3544f7cab57202c26d7dd2
+    sha256: f4f3d5cad913efd6731d70d666c8f8c0fbcc71eae60a799168d3eb2591983bb7
+    retrieved: "2026-12-07"

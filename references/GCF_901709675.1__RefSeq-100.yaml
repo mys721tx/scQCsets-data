@@ -1,0 +1,30 @@
+organism: Syngnathus acus
+taxid: 161584
+assembly:
+  accession: GCF_901709675.1
+  name: fSynAcu1.2
+  aliases: [GCA_901709675.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LR822065.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161584/100/GCF_901709675.1_fSynAcu1.2/GCF_901709675.1_fSynAcu1.2_genomic.gff.gz
+    md5: dd59249177605eed9369af32868339a7
+    sha256: 3719b20edf5e64dd762811025f39110ff05634e3111a446d61fd10b7d3928aa4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161584/100/GCF_901709675.1_fSynAcu1.2/GCF_901709675.1_fSynAcu1.2_assembly_report.txt
+    md5: 3781fff7ff55b540783fea17311bfc6c
+    sha256: 60c58b0b7101fc62bc95ae1d369c4cf0ba8a09e22609ffc660737c751f2eec8a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161584/100/GCF_901709675.1_fSynAcu1.2/GCF_901709675.1_fSynAcu1.2_protein.faa.gz
+    md5: 86af512d66aee0ee445e96554c9f6bb3
+    sha256: efb7325e2daa38efe78ef8125db2334b894581611de19456d8b020d2771dbbc0
+    retrieved: "2026-12-07"

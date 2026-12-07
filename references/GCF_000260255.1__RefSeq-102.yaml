@@ -1,0 +1,28 @@
+organism: Octodon degus
+taxid: 10160
+assembly:
+  accession: GCF_000260255.1
+  name: OctDeg1.0
+  aliases: [GCA_000260255.1, octDeg1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_020661.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10160/102/GCF_000260255.1_OctDeg1.0/GCF_000260255.1_OctDeg1.0_genomic.gff.gz
+    md5: d2b892b40590a930afee2fdd6c64e231
+    sha256: 5b2db910a0b84c9e43551178a4caa3ed8c2fef160102c8e525a238b0eab5ca52
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10160/102/GCF_000260255.1_OctDeg1.0/GCF_000260255.1_OctDeg1.0_assembly_report.txt
+    md5: 805ac7cc4c995149c414fecf112f6812
+    sha256: f0a517d1da7c01afc6933e165cf0768a532bc4c03a0435ed1d422f6c0a392e8e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10160/102/GCF_000260255.1_OctDeg1.0/GCF_000260255.1_OctDeg1.0_protein.faa.gz
+    md5: 3ea10c581e3201c6a5e1fe77ac3078ab
+    sha256: 6b93c61843cff814d90c7f842dc94eb4afcd8ca818f0784bb1b837688ec67f0c
+    retrieved: "2026-12-06"

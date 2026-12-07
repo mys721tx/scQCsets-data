@@ -1,0 +1,21 @@
+organism: Mesoplodon densirostris
+taxid: 48708
+assembly:
+  accession: NC_021974.2
+  name: NC_021974.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021974.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mesoplodon densirostris isolate SWFSC ID z0004010 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021974.2&rettype=gff3&retmode=text
+    file: NC_021974.2.gff3
+    sha256: 4011d7bc35751c6923060485d40255bc39b8b5e2d2bdb0c1aa3b8076a928380e
+    md5: dead930fbdcd185d3f4897a66205ec02
+    retrieved: "2026-12-06"

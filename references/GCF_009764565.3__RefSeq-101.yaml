@@ -1,0 +1,30 @@
+organism: Dermochelys coriacea
+taxid: 27794
+assembly:
+  accession: GCF_009764565.3
+  name: rDerCor1.pri.v4
+  aliases: [GCA_009764565.4]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM019965.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27794/101/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_genomic.gff.gz
+    md5: 3cca503e1b2ed5a553905a40e07fa341
+    sha256: 49c37e766c9ca9a473edc499ee363498a384bc6f0495c839a28d26a0547aac2d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27794/101/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_assembly_report.txt
+    md5: f33f22e33fb85221dd1284c155a18117
+    sha256: a4a019b8cd5f89e553c3fe0cca2179fe48044f97e59a96f3b4a482170342df9b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27794/101/GCF_009764565.3_rDerCor1.pri.v4/GCF_009764565.3_rDerCor1.pri.v4_protein.faa.gz
+    md5: 3bd97fb87c26dbcabac86b3777da659f
+    sha256: 7ee60a14abf854e69e9d3e34a65cf7fcf624a3f8bcbc323fb06895a865a8a225
+    retrieved: "2026-12-06"

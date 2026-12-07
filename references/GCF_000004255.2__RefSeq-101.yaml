@@ -1,0 +1,31 @@
+organism: Arabidopsis lyrata subsp. lyrata
+taxid: 81972
+assembly:
+  accession: GCF_000004255.2
+  name: v.1.0
+  aliases: [GCA_000004255.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+plastid: NC_034379.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81972/101/GCF_000004255.2_v.1.0/GCF_000004255.2_v.1.0_genomic.gff.gz
+    md5: d2b7e07547612837c7000e68b0f3e74c
+    sha256: 1aab0db0d78c0b903c62a7d2a274e1010553ddc1388683439b23fb6e4f74df29
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81972/101/GCF_000004255.2_v.1.0/GCF_000004255.2_v.1.0_assembly_report.txt
+    md5: 99583118d14dca303dc00b0e9e89dea4
+    sha256: 6e9257ef77264816d0b4127475b86365048fb5ac4af47902398a1776f314d180
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81972/101/GCF_000004255.2_v.1.0/GCF_000004255.2_v.1.0_protein.faa.gz
+    md5: a8e19418c682bbabea91e295df4c4766
+    sha256: 6e4e59b1245c3b4242e5d39aaf834aa697de4b4e3684eb353fbe809a4a6a4dfd
+    retrieved: "2026-12-07"

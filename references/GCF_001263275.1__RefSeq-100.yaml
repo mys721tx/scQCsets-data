@@ -1,0 +1,30 @@
+organism: Habropoda laboriosa
+taxid: 597456
+assembly:
+  accession: GCF_001263275.1
+  name: ASM126327v1
+  aliases: [GCA_001263275.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/597456/100/GCF_001263275.1_ASM126327v1/GCF_001263275.1_ASM126327v1_genomic.gff.gz
+    md5: 1cf7b12fdccf68bf5d1620d0adf54a53
+    sha256: 95612fd63bc9ad3556860c451800925ec520203273743b5336641df1427bb769
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/597456/100/GCF_001263275.1_ASM126327v1/GCF_001263275.1_ASM126327v1_assembly_report.txt
+    md5: 04f6fbdf25b77ca673a8fd185bf26cfe
+    sha256: b2ca87ccdbff22c0db06d2482d09b71eb04f6883aef585d19d626b935798343a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/597456/100/GCF_001263275.1_ASM126327v1/GCF_001263275.1_ASM126327v1_protein.faa.gz
+    md5: c5ab5b19704b3c3d519b5e4bf268b45c
+    sha256: 1749cd9ce25a9dd5261128da5b9baf5cee77e41e7144d62df191970e7b557f79
+    retrieved: "2026-12-07"

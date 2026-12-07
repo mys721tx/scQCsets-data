@@ -1,0 +1,21 @@
+organism: Canis aureus
+taxid: 68724
+assembly:
+  accession: NC_067757.1
+  name: NC_067757.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_067757.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Canis aureus isolate 1886-Antalya voucher 1886_CaAu mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_067757.1&rettype=gff3&retmode=text
+    file: NC_067757.1.gff3
+    sha256: a3e788d2b084d8313149a5a5cf99d20342bb8f6878120969b32ea4d1d2759860
+    md5: 81ea2e95c0d43a4a46155d35a6aa8a4c
+    retrieved: "2026-12-07"

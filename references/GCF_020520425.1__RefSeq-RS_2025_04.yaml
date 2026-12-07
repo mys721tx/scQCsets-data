@@ -1,0 +1,29 @@
+organism: Spinacia oleracea
+taxid: 3562
+assembly:
+  accession: GCF_020520425.1
+  name: BTI_SOV_V1
+  aliases: [GCA_020520425.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_035618.1
+plastid: NC_002202.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3562/GCF_020520425.1-RS_2025_04/GCF_020520425.1_BTI_SOV_V1_genomic.gff.gz
+    md5: c129a8b202af0a6c1a23f8cca8a0fd0a
+    sha256: 3869fbcb757f8cfd873334119472364168a04b6e82fc810bde206b5e877b515f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3562/GCF_020520425.1-RS_2025_04/GCF_020520425.1_BTI_SOV_V1_assembly_report.txt
+    md5: acaff1688ff3a79435cedd964bf8f270
+    sha256: a3454c39dda1c38be46d5bd63c5420525296899fa782c2b6610c437f667f5cf2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3562/GCF_020520425.1-RS_2025_04/GCF_020520425.1_BTI_SOV_V1_protein.faa.gz
+    md5: 3fd5e628992ac9f3f10f16536da5b856
+    sha256: 9e737059bcf1263a5ceb862bf0e792ea6aa48a769aa07c4d361930040fa03805
+    retrieved: "2026-12-06"

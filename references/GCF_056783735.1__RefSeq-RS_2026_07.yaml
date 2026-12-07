@@ -1,0 +1,28 @@
+organism: Eptatretus burgeri
+taxid: 7764
+assembly:
+  accession: GCF_056783735.1
+  name: Ebu_testis_v1
+  aliases: [GCA_056783735.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_002807.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7764/GCF_056783735.1-RS_2026_07/GCF_056783735.1_Ebu_testis_v1_genomic.gff.gz
+    md5: 40d282352b6d17a7d3a0130ad35b3538
+    sha256: 34ec6b8c92fd25b84c46e96bd9dd6c10b542bc681c3c73cd1030270d4a7f7332
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7764/GCF_056783735.1-RS_2026_07/GCF_056783735.1_Ebu_testis_v1_assembly_report.txt
+    md5: 30c2f6ee939f5b02e76a84db46998d22
+    sha256: 6d8c8112f4f58bbe6a7d879da585a0da403afd635c42a2f7941783fba06c1a5f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7764/GCF_056783735.1-RS_2026_07/GCF_056783735.1_Ebu_testis_v1_protein.faa.gz
+    md5: fa85b5b014b288937202c41f915a7b49
+    sha256: e804415bccd9a1240a53ec559fe78072c3d0b9f018be47da05b9accefeffb41f
+    retrieved: "2026-12-06"

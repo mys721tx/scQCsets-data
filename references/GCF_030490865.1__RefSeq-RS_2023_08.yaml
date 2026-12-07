@@ -1,0 +1,28 @@
+organism: Poecile atricapillus
+taxid: 48891
+assembly:
+  accession: GCF_030490865.1
+  name: bPoeAtr1.hap1
+  aliases: [GCA_030490865.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: NC_024867.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48891/GCF_030490865.1-RS_2023_08/GCF_030490865.1_bPoeAtr1.hap1_genomic.gff.gz
+    md5: c4765cd879daa891f94734c2199acce6
+    sha256: c6f58947a9d7c6d3d6fc430f8eb4c0b07d4742525a2c103183fbf07c3e6cf35b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48891/GCF_030490865.1-RS_2023_08/GCF_030490865.1_bPoeAtr1.hap1_assembly_report.txt
+    md5: 1d85d6587d87cd6a1b3a1064e08e3e3c
+    sha256: 0c48a7ca2185f4699cb7bced1e12322e6f1d9eb5cdead0c85ae877a6c43b47d0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48891/GCF_030490865.1-RS_2023_08/GCF_030490865.1_bPoeAtr1.hap1_protein.faa.gz
+    md5: 7d3fdd83f38ea42eac9fd084463c9477
+    sha256: d535b8128640b2518a0c1945763bbc1344dc79a122615a04fcfe408dce9ceb24
+    retrieved: "2026-12-07"

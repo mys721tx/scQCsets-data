@@ -1,0 +1,31 @@
+organism: Setaria italica
+taxid: 4555
+assembly:
+  accession: GCF_000263155.2
+  name: Setaria_italica_v2.0
+  aliases: [GCA_000263155.2]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+plastid: NC_022850.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4555/103/GCF_000263155.2_Setaria_italica_v2.0/GCF_000263155.2_Setaria_italica_v2.0_genomic.gff.gz
+    md5: 5f2927965e84c47bbf88e49aeba8cc25
+    sha256: 9d2f0fba06cd9eead6f0a044a568dc5d545e91132db83a088965636bd12e4f30
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4555/103/GCF_000263155.2_Setaria_italica_v2.0/GCF_000263155.2_Setaria_italica_v2.0_assembly_report.txt
+    md5: d4af5bbbbfc6b26ec640eb7c70c5b40a
+    sha256: a5c17ff4b6fdaf5e3f8170d98fed1a85c992a39a051edd78235245586be1d3b9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4555/103/GCF_000263155.2_Setaria_italica_v2.0/GCF_000263155.2_Setaria_italica_v2.0_protein.faa.gz
+    md5: 42f1fe80113f74204ae3a008923e8490
+    sha256: 6b1737ad9de8bcc14c2843596d46b5967445e92b711938d321fc14e2ab20cfdb
+    retrieved: "2026-12-06"

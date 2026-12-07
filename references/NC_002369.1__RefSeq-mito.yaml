@@ -1,0 +1,21 @@
+organism: Sciurus vulgaris
+taxid: 55149
+assembly:
+  accession: NC_002369.1
+  name: NC_002369.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002369.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sciurus vulgaris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002369.1&rettype=gff3&retmode=text
+    file: NC_002369.1.gff3
+    sha256: 47c44aee1e73ab61c9fa1c04f2be3b52285f9a847c912fad50f7d3e8ba9782cd
+    md5: 73af2220db8b2c77b547b0d7c3463601
+    retrieved: "2026-12-07"

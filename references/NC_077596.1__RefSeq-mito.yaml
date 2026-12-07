@@ -1,0 +1,21 @@
+organism: Haliotis asinina
+taxid: 109174
+assembly:
+  accession: NC_077596.1
+  name: NC_077596.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_077596.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Haliotis asinina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_077596.1&rettype=gff3&retmode=text
+    file: NC_077596.1.gff3
+    sha256: 9ffe0436820de575f8e5ffcc7c946e3986f30480e70023cc0b27b404826ec99d
+    md5: 85c3843a6ae8d1e2ad137643d954c462
+    retrieved: "2026-12-07"

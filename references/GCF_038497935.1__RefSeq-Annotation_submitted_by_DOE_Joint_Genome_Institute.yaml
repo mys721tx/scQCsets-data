@@ -1,0 +1,31 @@
+organism: Neoaidaea tothii
+taxid: 44089
+assembly:
+  accession: GCF_038497935.1
+  name: Diptot1
+  aliases: [GCA_038497935.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/935/GCF_038497935.1_Diptot1/GCF_038497935.1_Diptot1_genomic.gff.gz
+    md5: 035597738220c6cb12274cd5caa37686
+    sha256: 9e50909bc857410734c9f2b1a9b9e024b90bb471f3f71a27257fc9cf32ccf732
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/935/GCF_038497935.1_Diptot1/GCF_038497935.1_Diptot1_assembly_report.txt
+    md5: ee66875fc7926f69b5470cb24c30ce77
+    sha256: 9095aea3d03e66e742e81fbcf8596ebec10b12501979924762640924dcc76a61
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/935/GCF_038497935.1_Diptot1/GCF_038497935.1_Diptot1_protein.faa.gz
+    md5: a3936faa5a0ed79fd0810dce366e177a
+    sha256: e299b0ad23150bed8045090773bc203d961b738bd7d11b5ddf6059fd12ee0688
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Aythya ferina
+taxid: 219593
+assembly:
+  accession: GCF_964211825.1
+  name: bAytFer1.hap1.1
+  aliases: [GCA_964211825.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964211825.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ124255.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/211/825/GCF_964211825.1_bAytFer1.hap1.1/GCF_964211825.1_bAytFer1.hap1.1_genomic.gff.gz
+    md5: 2b2c2a48c3e27c63e54c90490c565931
+    sha256: bcba4681f515615ec42fd5500580db5593942b17c98c8f8f22c4a8d8a7beae0d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/211/825/GCF_964211825.1_bAytFer1.hap1.1/GCF_964211825.1_bAytFer1.hap1.1_assembly_report.txt
+    md5: e16f90d3dac420dd594c985a604f5b73
+    sha256: 313cb34849bdd0a481a730e813227f59e7ee671cfd44954389253a1c8422fd1f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/211/825/GCF_964211825.1_bAytFer1.hap1.1/GCF_964211825.1_bAytFer1.hap1.1_protein.faa.gz
+    md5: 9fb29d021359a3a81c81b1d80cdf40db
+    sha256: 5816ee008bd573594736aab9d0f6715ddde5c6fa879288615ac71a6011fc1a29
+    retrieved: "2026-12-07"

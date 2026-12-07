@@ -1,0 +1,30 @@
+organism: Drosophila teissieri
+taxid: 7243
+assembly:
+  accession: GCF_016746235.2
+  name: Prin_Dtei_1.1
+  aliases: [GCA_016746235.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM028610.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7243/100/GCF_016746235.2_Prin_Dtei_1.1/GCF_016746235.2_Prin_Dtei_1.1_genomic.gff.gz
+    md5: 35a27d0c5f94e4ab4b0bb4af59f55013
+    sha256: bec5b04b1da7165185534a7a7fdf05b9f20e275ff05d075b9898f318ed04c936
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7243/100/GCF_016746235.2_Prin_Dtei_1.1/GCF_016746235.2_Prin_Dtei_1.1_assembly_report.txt
+    md5: eb598734331ac6c111ee627e8603051a
+    sha256: 7ee7a4b0137edee219d5be6a247bb171ea94cf58e9f7e2f851ae77bbea732a54
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7243/100/GCF_016746235.2_Prin_Dtei_1.1/GCF_016746235.2_Prin_Dtei_1.1_protein.faa.gz
+    md5: e151fe51943dff229d2a85c2afb155b9
+    sha256: 489c982a35d0a37ee59532ea7743b0dea8b76301a7d3064bfde2e290f4215889
+    retrieved: "2026-12-06"

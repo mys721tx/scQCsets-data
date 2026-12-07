@@ -1,0 +1,28 @@
+organism: Galendromus occidentalis
+taxid: 34638
+assembly:
+  accession: GCF_000255335.2
+  name: Mocc_1.1
+  aliases: [GCA_000255335.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_009093.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34638/GCF_000255335.2-RS_2026_04/GCF_000255335.2_Mocc_1.1_genomic.gff.gz
+    md5: e76413ff8829af4cd8888d5f1a2c9ba2
+    sha256: a6f2f97cadab680a3f2449063d73fce8e7706c1e8924fccbb6a452a81961331b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34638/GCF_000255335.2-RS_2026_04/GCF_000255335.2_Mocc_1.1_assembly_report.txt
+    md5: dda18a86c43a3557d69cf6985048c68e
+    sha256: f7cc3c32228279bbd26c9d96f1a69734910691fada483d71e40d551fcbb181ea
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34638/GCF_000255335.2-RS_2026_04/GCF_000255335.2_Mocc_1.1_protein.faa.gz
+    md5: 7ee7c1dc30a27f4853dc9702648e94d6
+    sha256: 8f41fa62525d3693999b01e4ad0a3b828a10b25e4c8d600421bf1c85820b0adf
+    retrieved: "2026-12-06"

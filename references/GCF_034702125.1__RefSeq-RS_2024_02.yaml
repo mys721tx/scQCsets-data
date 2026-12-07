@@ -1,0 +1,28 @@
+organism: Engraulis encrasicolus
+taxid: 184585
+assembly:
+  accession: GCF_034702125.1
+  name: IST_EnEncr_1.0
+  aliases: [GCA_034702125.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: NC_009581.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/184585/GCF_034702125.1-RS_2024_02/GCF_034702125.1_IST_EnEncr_1.0_genomic.gff.gz
+    md5: 31638b9a42743bafbbccaa09aedb5ea5
+    sha256: 2db5a95601b54c696f025aa402b52e28f9e23b9194aaba1f416f02c28da868d3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/184585/GCF_034702125.1-RS_2024_02/GCF_034702125.1_IST_EnEncr_1.0_assembly_report.txt
+    md5: d3ada0ca5905e5cc54a34112dad78dac
+    sha256: 7a65c3008e760505312fc207dfb28ca57ceb23dfee9686e02e8452b0d8a094bd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/184585/GCF_034702125.1-RS_2024_02/GCF_034702125.1_IST_EnEncr_1.0_protein.faa.gz
+    md5: ebf2a30beef98f934911d1afbbfe4126
+    sha256: 24b1592d25c3d4e861110ca87d346a60b587a0cba7fe04312f0c27b8c5924f52
+    retrieved: "2026-12-07"

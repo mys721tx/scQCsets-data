@@ -1,0 +1,21 @@
+organism: Urocitellus parryii
+taxid: 9999
+assembly:
+  accession: NC_059785.1
+  name: NC_059785.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_059785.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Urocitellus parryii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_059785.1&rettype=gff3&retmode=text
+    file: NC_059785.1.gff3
+    sha256: d4a4557b16f0e4fa5514f212b14f4d4f84fe293b96f7ca827226a333ebfccb92
+    md5: 9c6bf43ee8ca641904fe4d291002d276
+    retrieved: "2026-12-06"

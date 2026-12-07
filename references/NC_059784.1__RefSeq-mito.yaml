@@ -1,0 +1,21 @@
+organism: Spermophilus citellus
+taxid: 9997
+assembly:
+  accession: NC_059784.1
+  name: NC_059784.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_059784.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Spermophilus citellus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_059784.1&rettype=gff3&retmode=text
+    file: NC_059784.1.gff3
+    sha256: 40ff6d418ad48c2bd108d824cfb5951ac0c75a78d7e33fb829d3c04950bfc661
+    md5: 9794e3d2f55c01a6b5415e16b6937130
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Carcharhinus amblyrhynchos
+taxid: 263684
+assembly:
+  accession: NC_047238.1
+  name: NC_047238.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_047238.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Carcharhinus amblyrhynchos voucher ICST:020002085971 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_047238.1&rettype=gff3&retmode=text
+    file: NC_047238.1.gff3
+    sha256: 57668b96c8f8f668b40bc6b48651985f8960354e67a504dd607236dd50c8b5c5
+    md5: 04334bec14b609c748fe49d035c36e98
+    retrieved: "2026-12-07"

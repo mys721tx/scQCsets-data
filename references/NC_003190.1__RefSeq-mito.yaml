@@ -1,0 +1,21 @@
+organism: Zeus faber
+taxid: 64108
+assembly:
+  accession: NC_003190.1
+  name: NC_003190.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003190.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zeus faber mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003190.1&rettype=gff3&retmode=text
+    file: NC_003190.1.gff3
+    sha256: 3b724483807f8f57d10c3bb684d65f2f02977e4aad3fd32cf7118ff4f9f77912
+    md5: ce69132d02a984e305039e8dd26e34f7
+    retrieved: "2026-12-07"

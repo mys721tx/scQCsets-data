@@ -1,0 +1,30 @@
+organism: Cryptococcus gattii WM276
+taxid: 367775
+assembly:
+  accession: GCA_000185945.1
+  name: ASM18594v1
+  aliases: [GCF_000185945.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: M
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/cryptococcus_gattii_wm276_gca_000185945/Cryptococcus_gattii_wm276_gca_000185945.ASM18594v1.63.gff3.gz
+    sum: 50098 1194
+    sha256: dca85c1893a57ac6a4e3c0983c6c8ce13c481bed90d6fbf98e8e1a5b17b44172
+    md5: c0088e399f53bb9d67393a80b19d83a5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/185/945/GCA_000185945.1_ASM18594v1/GCA_000185945.1_ASM18594v1_assembly_report.txt
+    md5: b8a2c2c5bd750ffc625eb0097eab97bc
+    sha256: fcf59631d7553dea7f0b3b6e882947786edade593a7adc8e0e857cbd8eacb603
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/cryptococcus_gattii_wm276_gca_000185945/pep/Cryptococcus_gattii_wm276_gca_000185945.ASM18594v1.pep.all.fa.gz
+    sum: 15801 2296
+    sha256: 26ff1917c2dc4a1f65bba1aa389bbc3ef484c73f18b983946dd4d1c05c6294d6
+    md5: 8c74a3122d469eca7bc0bb95c3f6075e
+    retrieved: "2026-12-06"

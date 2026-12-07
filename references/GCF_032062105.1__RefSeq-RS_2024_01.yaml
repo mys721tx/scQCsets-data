@@ -1,0 +1,28 @@
+organism: Saccostrea cuccullata
+taxid: 36930
+assembly:
+  accession: GCF_032062105.1
+  name: CSIRO_AGI_Scuc_v1
+  aliases: [GCA_032062105.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: NC_027724.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36930/GCF_032062105.1-RS_2024_01/GCF_032062105.1_CSIRO_AGI_Scuc_v1_genomic.gff.gz
+    md5: ca54e537923f032d41b094c388c404aa
+    sha256: bf3c95267bae7f5b59afcfa4cc9e6d8beec20786027a4a4cd3f9f36d85e7bf48
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36930/GCF_032062105.1-RS_2024_01/GCF_032062105.1_CSIRO_AGI_Scuc_v1_assembly_report.txt
+    md5: 390d393bd3abbc8737cd8200710cc3ca
+    sha256: 674a3ef14a1a7eeb4667399c20ae081cffde793944522f0f86a1f9b7d3253cda
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36930/GCF_032062105.1-RS_2024_01/GCF_032062105.1_CSIRO_AGI_Scuc_v1_protein.faa.gz
+    md5: 7e9defa741436e84386ef72eb2acbf17
+    sha256: c4e546fda1962f4e11210f5b98a2fc2b592a0c3948a65dee757712304d877634
+    retrieved: "2026-12-06"

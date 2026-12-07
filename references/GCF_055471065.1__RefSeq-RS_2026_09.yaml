@@ -1,0 +1,30 @@
+organism: Atractosteus spatula
+taxid: 7917
+assembly:
+  accession: GCF_055471065.1
+  name: fAtrSpa1.hap1
+  aliases: [GCA_055471065.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM144472.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7917/GCF_055471065.1-RS_2026_09/GCF_055471065.1_fAtrSpa1.hap1_genomic.gff.gz
+    md5: e1a30a9c7629e572f5027f8201c44518
+    sha256: ed04d2a86e4605882a7d013de807dc2400b831de64662e0af1887fcaef45c476
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7917/GCF_055471065.1-RS_2026_09/GCF_055471065.1_fAtrSpa1.hap1_assembly_report.txt
+    md5: 898ae75dcea7406b6050211c1b91ad6c
+    sha256: 4c0f985c85b3553f442a2790911c091a1703b69262ab479ac4291062ad5a7768
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7917/GCF_055471065.1-RS_2026_09/GCF_055471065.1_fAtrSpa1.hap1_protein.faa.gz
+    md5: 4637fc15d235366547fd61573a24fbac
+    sha256: 253702746c025c22b0d37e91341ae8692b2e79cdacdbd5d4a40a5f711fce1c49
+    retrieved: "2026-12-06"

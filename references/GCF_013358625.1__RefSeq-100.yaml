@@ -1,0 +1,31 @@
+organism: Macadamia integrifolia
+taxid: 60698
+assembly:
+  accession: GCF_013358625.1
+  name: SCU_Mint_v3
+  aliases: [GCA_013358625.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_025288.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/60698/100/GCF_013358625.1_SCU_Mint_v3/GCF_013358625.1_SCU_Mint_v3_genomic.gff.gz
+    md5: cfb19496d932f01c10959a387e4cd98d
+    sha256: 2a4d63814614499d6f2733e2f111c80390390e821578c942055ae43fe0152541
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/60698/100/GCF_013358625.1_SCU_Mint_v3/GCF_013358625.1_SCU_Mint_v3_assembly_report.txt
+    md5: 926a5f48a79585effbdc5e16d9f47cee
+    sha256: 954c7ca2c1977b38d41848d6e27d4d89e7cd87cfff3d4e5978a547a737145722
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/60698/100/GCF_013358625.1_SCU_Mint_v3/GCF_013358625.1_SCU_Mint_v3_protein.faa.gz
+    md5: a35392dc1b785869c65c1e92624b36cb
+    sha256: 7d205f29c215481aa3befb6b095b55f9856df97db0759a7a9f70496233af13c3
+    retrieved: "2026-12-07"

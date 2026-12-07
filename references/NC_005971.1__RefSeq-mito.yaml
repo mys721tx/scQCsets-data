@@ -1,0 +1,21 @@
+organism: Bos indicus
+taxid: 9915
+assembly:
+  accession: NC_005971.1
+  name: NC_005971.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005971.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bos indicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005971.1&rettype=gff3&retmode=text
+    file: NC_005971.1.gff3
+    sha256: 568895d92cdcacf491c8b09a4fe956ae6c830db108c96734653ae62867741ff9
+    md5: 6ebf5964088e641961ca247aa1b43d7d
+    retrieved: "2026-12-06"

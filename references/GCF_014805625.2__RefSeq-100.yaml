@@ -1,0 +1,31 @@
+organism: Glossina fuscipes
+taxid: 7396
+assembly:
+  accession: GCF_014805625.2
+  name: Yale_Gfus_2
+  aliases: [GCA_014805625.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Glossina fuscipes Annotation Release 100. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/805/625/GCF_014805625.2_Yale_Gfus_2/GCF_014805625.2_Yale_Gfus_2_genomic.gff.gz
+    md5: c1e1ac662678d385980fc2c9ed35fb69
+    sha256: 65f00df2e64cc4f028c9118315584f64cbc7e4e6228db5c9f13306334f651881
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/805/625/GCF_014805625.2_Yale_Gfus_2/GCF_014805625.2_Yale_Gfus_2_assembly_report.txt
+    md5: b8d6e64546f7cfd450ba921288b0a753
+    sha256: 31acc5f6d0b611acb4b23253599cf8735afec533bf6e03f2144b6f02efd23609
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/805/625/GCF_014805625.2_Yale_Gfus_2/GCF_014805625.2_Yale_Gfus_2_protein.faa.gz
+    md5: 6694ef419807f72364bc868b26a8e890
+    sha256: 77125191402753ec2266f34b1813028db4758426d81363e5533786cde5424063
+    retrieved: "2026-12-06"

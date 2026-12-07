@@ -1,0 +1,30 @@
+organism: Penicillium waksmanii
+taxid: 69791
+assembly:
+  accession: GCF_028829765.1
+  name: ASM2882976v1
+  aliases: [GCA_028829765.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643258.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028829765.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/765/GCF_028829765.1_ASM2882976v1/GCF_028829765.1_ASM2882976v1_genomic.gff.gz
+    md5: 51f2531652cec7eaaf640d69510b7151
+    sha256: ddd836c2a20e60527d60d50447951a61c9b02598e03aff96fc932a334b8de4dd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/765/GCF_028829765.1_ASM2882976v1/GCF_028829765.1_ASM2882976v1_assembly_report.txt
+    md5: fcbf8af29ce8860afcffc69729e019dd
+    sha256: 88f914145a3e098f0225b222f03cad6e8b9a1c7826757455df30a66e71768b50
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/765/GCF_028829765.1_ASM2882976v1/GCF_028829765.1_ASM2882976v1_protein.faa.gz
+    md5: e8f3380e43718d8e1d8d26b859b21e46
+    sha256: 48446595391ab7a0251f54e53a5752e68de075b6990e80d378ccd06231499229
+    retrieved: "2026-12-07"

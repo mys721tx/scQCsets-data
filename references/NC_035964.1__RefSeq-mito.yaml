@@ -1,0 +1,21 @@
+organism: Solanum pennellii
+taxid: 28526
+assembly:
+  accession: NC_035964.1
+  name: NC_035964.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035964.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Solanum pennellii bio-material TGRC:LA0716 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035964.1&rettype=gff3&retmode=text
+    file: NC_035964.1.gff3
+    sha256: f895e7d7642cedd92887ac70706ba73fa2d63680d4812b9d574ece4779ea6160
+    md5: 9a56cedb53ec6dfb71155e75ee138f38
+    retrieved: "2026-12-06"

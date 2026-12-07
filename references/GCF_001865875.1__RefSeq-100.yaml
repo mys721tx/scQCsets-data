@@ -1,0 +1,30 @@
+organism: Lupinus angustifolius
+taxid: 3871
+assembly:
+  accession: GCF_001865875.1
+  name: LupAngTanjil_v1.0
+  aliases: [GCA_001865875.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3871/100/GCF_001865875.1_LupAngTanjil_v1.0/GCF_001865875.1_LupAngTanjil_v1.0_genomic.gff.gz
+    md5: 3327d2202244d4548cda1174b53ce0e5
+    sha256: fe5a470fe615114eb68b7adb56f64aeeb20e32521db899a2c8c55ee8ece9b21a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3871/100/GCF_001865875.1_LupAngTanjil_v1.0/GCF_001865875.1_LupAngTanjil_v1.0_assembly_report.txt
+    md5: 3c79d74e89de4c9f3ef997feafb4f793
+    sha256: 404d449315c0c3ca3ba19d415f3b80f641ce3862be0218b6c3db848709400946
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3871/100/GCF_001865875.1_LupAngTanjil_v1.0/GCF_001865875.1_LupAngTanjil_v1.0_protein.faa.gz
+    md5: 537d8e045cba7f84a147dbd7918a642e
+    sha256: c1466e84d7d0b9757d5a28a6872e6ad1386ff962024a676aeb9ccebb4b5d87b2
+    retrieved: "2026-12-06"

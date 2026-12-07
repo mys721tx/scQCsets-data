@@ -1,0 +1,31 @@
+organism: Aspergillus japonicus CBS 114.51
+taxid: 1448312
+assembly:
+  accession: GCF_003184785.1
+  name: Aspjap1
+  aliases: [GCA_003184785.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/785/GCF_003184785.1_Aspjap1/GCF_003184785.1_Aspjap1_genomic.gff.gz
+    md5: e846d1761bff51f9d11a963b214c0ee8
+    sha256: 6274871fcfcb66d0e754c318e257d429494eb5ea47aa9feb2fbaaa5bcfdcebd4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/785/GCF_003184785.1_Aspjap1/GCF_003184785.1_Aspjap1_assembly_report.txt
+    md5: a1fd5b727e27f248a80ce5cbca0a3667
+    sha256: 3b7aaf9e32f19a42947fb4538e2818861309a4866383e587c88843e16f15c7bd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/785/GCF_003184785.1_Aspjap1/GCF_003184785.1_Aspjap1_protein.faa.gz
+    md5: 652548cfc1248e2fc85d81ded1700af5
+    sha256: 98b4ad12b3cccd97d7ea4dc0303c514c03f54183c7e976646f6ac75055bc314c
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Cotesia typhae
+taxid: 2053667
+assembly:
+  accession: GCF_013202065.1
+  name: CoteBio_Ctyphae
+  aliases: [GCA_013202065.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2053667/GCF_013202065.1-RS_2025_05/GCF_013202065.1_CoteBio_Ctyphae_genomic.gff.gz
+    md5: 343c450be9529544ce1deae2a6ea2e77
+    sha256: 51120c9bcfcad5f07d9c6a9c28c56aaef94f9b604418d2381f0e1c6e33d97230
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2053667/GCF_013202065.1-RS_2025_05/GCF_013202065.1_CoteBio_Ctyphae_assembly_report.txt
+    md5: 1a8a0dc669fe088073bf62285d663e92
+    sha256: fc5dbd136b9869b9d08411cd936c1f48f3a0d330c510c1ad8a1a47d598e56c10
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2053667/GCF_013202065.1-RS_2025_05/GCF_013202065.1_CoteBio_Ctyphae_protein.faa.gz
+    md5: 77d67ac54c3071ca03aa14cac5be109b
+    sha256: 3a0f7a0894facf1835e5d177ec00b6114913e772206a41d6bcf32db0e61505fc
+    retrieved: "2026-12-07"

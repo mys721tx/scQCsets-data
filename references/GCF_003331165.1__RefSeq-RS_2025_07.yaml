@@ -1,0 +1,28 @@
+organism: Xiphophorus hellerii
+taxid: 8084
+assembly:
+  accession: GCF_003331165.1
+  name: Xiphophorus_hellerii-4.1
+  aliases: [GCA_003331165.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_013089.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8084/GCF_003331165.1-RS_2025_07/GCF_003331165.1_Xiphophorus_hellerii-4.1_genomic.gff.gz
+    md5: ec6d0c3cbfc92475d2321e41239b1aa0
+    sha256: 224aa8d1ed611888ff9b738e4c916d56e994c36dd4191fb1c297f3898bc3551b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8084/GCF_003331165.1-RS_2025_07/GCF_003331165.1_Xiphophorus_hellerii-4.1_assembly_report.txt
+    md5: 08bdd676877474df5c28d1e9cc0d4a96
+    sha256: ec7345424b42afd20abde2656764dbd6242308e0abe05a57387f5e75f0c51c90
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8084/GCF_003331165.1-RS_2025_07/GCF_003331165.1_Xiphophorus_hellerii-4.1_protein.faa.gz
+    md5: 7d0430dc0f68fed4f84cdb4f56fc80ea
+    sha256: bbf9e1e1ce3db7f57f682758063af6a50abc43f302e089e4388a7ce46f9df7eb
+    retrieved: "2026-12-06"

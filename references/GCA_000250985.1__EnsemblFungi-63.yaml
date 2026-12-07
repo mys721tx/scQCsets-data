@@ -1,0 +1,30 @@
+organism: Nematocida parisii ERTm1
+taxid: 881290
+assembly:
+  accession: GCA_000250985.1
+  name: Nema_parisii_ERTm1_V3
+  aliases: [GCF_000250985.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_microsporidia1_collection/nematocida_parisii_ertm1_gca_000250985/Nematocida_parisii_ertm1_gca_000250985.Nema_parisii_ERTm1_V3.63.gff3.gz
+    sum: 47685 180
+    sha256: 0f849ea0b4e9a09f372a6dc150ddc183e67d8fb327959edf1f9d01e52af797c7
+    md5: f7bf842014e6b25e1fc793316acc9d70
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/250/985/GCA_000250985.1_Nema_parisii_ERTm1_V3/GCA_000250985.1_Nema_parisii_ERTm1_V3_assembly_report.txt
+    md5: 676d5f068742072b25ffc99886956d5b
+    sha256: 34bb8fe9e02fe58ca8cac55c932ef2b0e812546edf50da9bd312d00406025d4d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_microsporidia1_collection/nematocida_parisii_ertm1_gca_000250985/pep/Nematocida_parisii_ertm1_gca_000250985.Nema_parisii_ERTm1_V3.pep.all.fa.gz
+    sum: 42814 659
+    sha256: 05664e6b525a5446244e48c74a5b9befe34c2905ae8a8da70d0f61fa9dbb75be
+    md5: df2900e229dad3720230eae8a5f1d6d3
+    retrieved: "2026-12-07"

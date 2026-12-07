@@ -1,0 +1,28 @@
+organism: Hippoglossus stenolepis
+taxid: 195615
+assembly:
+  accession: GCF_022539355.2
+  name: HSTE1.2
+  aliases: [GCA_022539355.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_009710.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/195615/101/GCF_022539355.2_HSTE1.2/GCF_022539355.2_HSTE1.2_genomic.gff.gz
+    md5: ca4a701d360651e1b605ae51c38f2df0
+    sha256: 603c76346787be1ffa44277977d9c9482cbd992a7cfdf89ce69cedc07b074929
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/195615/101/GCF_022539355.2_HSTE1.2/GCF_022539355.2_HSTE1.2_assembly_report.txt
+    md5: 4bd511d0c38f7cc14f7f2b8457b7347e
+    sha256: 6082db4d5443882b7eccb12d4ca29bf45314246eeb9fce855cd96cf234641c73
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/195615/101/GCF_022539355.2_HSTE1.2/GCF_022539355.2_HSTE1.2_protein.faa.gz
+    md5: 3282e13491c6608cfdb0ff5f016ddd61
+    sha256: fb0a9507f7badf8fe5a3e53ada0f49e9590b7f60d1ac00d812c51013ec7f3699
+    retrieved: "2026-12-07"

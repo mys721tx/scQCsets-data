@@ -1,0 +1,30 @@
+organism: Solenopsis invicta
+taxid: 13686
+assembly:
+  accession: GCF_016802725.1
+  name: UNIL_Sinv_3.0
+  aliases: [GCA_016802725.1]
+annotation:
+  source: RefSeq
+  release: "104"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM028748.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13686/104/GCF_016802725.1_UNIL_Sinv_3.0/GCF_016802725.1_UNIL_Sinv_3.0_genomic.gff.gz
+    md5: 156c32c01b5ce255fb1c04158c7b2f35
+    sha256: ee391a7d6756e5986b37de2609dc20713150ddf98870a715759e31919166942f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13686/104/GCF_016802725.1_UNIL_Sinv_3.0/GCF_016802725.1_UNIL_Sinv_3.0_assembly_report.txt
+    md5: 60e36e699522cb34401e7761deebf112
+    sha256: 6efee3282c6a8f38a5ca4e10cc44425092372b72263958d7928813f36a18eb5a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13686/104/GCF_016802725.1_UNIL_Sinv_3.0/GCF_016802725.1_UNIL_Sinv_3.0_protein.faa.gz
+    md5: 4b19f31f071af911fc46789994db314f
+    sha256: 9edf94f19116e5dacec16bb7f0f3c5d4d7e9955a346cd9fa1da3c63fe1e4fe41
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Aethina tumida
+taxid: 116153
+assembly:
+  accession: GCF_024364675.1
+  name: icAetTumi1.1
+  aliases: [GCA_024364675.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_036104.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/116153/101/GCF_024364675.1_icAetTumi1.1/GCF_024364675.1_icAetTumi1.1_genomic.gff.gz
+    md5: a5cbce4adf87c3381584c60ca08325b4
+    sha256: 4d0910d13445b90db2a6915800353cc270e160188375eacc1735562d78c2b958
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/116153/101/GCF_024364675.1_icAetTumi1.1/GCF_024364675.1_icAetTumi1.1_assembly_report.txt
+    md5: 3748afe76a68828057f9ce4493eec0ca
+    sha256: 20c9ab308dd358c94e827b1a2d6b3c5210bbbca54f8a53b9c19cde156756fa01
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/116153/101/GCF_024364675.1_icAetTumi1.1/GCF_024364675.1_icAetTumi1.1_protein.faa.gz
+    md5: a52caaa54d23c7a6ee29a3308b0ee386
+    sha256: 46590388d363435c70543ddec711df2d5f1980581ed74a5a5105f68ecd26e947
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Dinoponera quadriceps
+taxid: 609295
+assembly:
+  accession: GCF_001313825.1
+  name: ASM131382v1
+  aliases: [GCA_001313825.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/609295/100/GCF_001313825.1_ASM131382v1/GCF_001313825.1_ASM131382v1_genomic.gff.gz
+    md5: 7271b9ec4be838bed3a25b99e0993b9d
+    sha256: 7984491228a1ed35bbbab335eb4b12e9faa61df0119ec1696788653df07ac5be
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/609295/100/GCF_001313825.1_ASM131382v1/GCF_001313825.1_ASM131382v1_assembly_report.txt
+    md5: 3d44443981c679f79968c5e4b908ba24
+    sha256: 515b7190367cf60b2d368f31f229a2e414ae92095847b3e8def3694fdde8dddf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/609295/100/GCF_001313825.1_ASM131382v1/GCF_001313825.1_ASM131382v1_protein.faa.gz
+    md5: 3facbd1c2e6580d0b3b732d3a0694776
+    sha256: 37a63187a9f126caefc7109c584f2c919fe9834125d0b5157d477f9a404fc9f5
+    retrieved: "2026-12-07"

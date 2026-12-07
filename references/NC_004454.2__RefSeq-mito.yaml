@@ -1,0 +1,21 @@
+organism: Varroa destructor
+taxid: 109461
+assembly:
+  accession: NC_004454.2
+  name: NC_004454.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004454.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Varroa destructor mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004454.2&rettype=gff3&retmode=text
+    file: NC_004454.2.gff3
+    sha256: 9d3f330503835043b38a97d28fe0c876108123ae0f4ef610a38ab513bca371ba
+    md5: 0e213460f7abe180f5a26ddaf1f3ed6a
+    retrieved: "2026-12-07"

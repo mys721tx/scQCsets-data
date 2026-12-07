@@ -1,0 +1,21 @@
+organism: Rhinolophus ferrumequinum quelpartis
+taxid: 1203030
+assembly:
+  accession: NC_020326.1
+  name: NC_020326.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020326.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhinolophus ferrumequinum quelpartis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020326.1&rettype=gff3&retmode=text
+    file: NC_020326.1.gff3
+    sha256: fff52872061021c003fe3b87002202b7a0fd52e48421f91c503c6ce7aaf1783a
+    md5: f0a9ac3ef36b34bec14c015c6e5e6380
+    retrieved: "2026-12-07"

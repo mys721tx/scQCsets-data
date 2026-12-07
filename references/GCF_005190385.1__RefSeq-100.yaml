@@ -1,0 +1,30 @@
+organism: Monodon monoceros
+taxid: 40151
+assembly:
+  accession: GCF_005190385.1
+  name: NGI_Narwhal_1
+  aliases: [GCA_005190385.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM016494.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40151/100/GCF_005190385.1_NGI_Narwhal_1/GCF_005190385.1_NGI_Narwhal_1_genomic.gff.gz
+    md5: c97793e3e93eb12ddabe2227bf0b7f37
+    sha256: a481ee41f2acaf96172625e0519d22ece2f6eae26b9a1dc9f04ce8b3f0da497a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40151/100/GCF_005190385.1_NGI_Narwhal_1/GCF_005190385.1_NGI_Narwhal_1_assembly_report.txt
+    md5: 2e253f61652b64c43ebea3ea118ba141
+    sha256: ceb46b51bd98283165e4eaa4b018c67926743f3809365910a6d768ce031c97d3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40151/100/GCF_005190385.1_NGI_Narwhal_1/GCF_005190385.1_NGI_Narwhal_1_protein.faa.gz
+    md5: e2c68bdd1b3040f11d129cbce31df057
+    sha256: a3dafcfe74e18a751e56ebffbb101bc9f6593eb61c5fbffdf56b0df53d479da6
+    retrieved: "2026-12-06"

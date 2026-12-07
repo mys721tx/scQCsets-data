@@ -1,0 +1,30 @@
+organism: Drosophila subpulchrella
+taxid: 1486046
+assembly:
+  accession: GCF_014743375.2
+  name: RU_Dsub_v1.1
+  aliases: [GCA_014743375.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1486046/100/GCF_014743375.2_RU_Dsub_v1.1/GCF_014743375.2_RU_Dsub_v1.1_genomic.gff.gz
+    md5: 109b5f8c5c348b0a5e30be901b77e623
+    sha256: 2e7bb82a8f69e120573be89f995aa63b77df91470b3624adbb4e29bb24829ce8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1486046/100/GCF_014743375.2_RU_Dsub_v1.1/GCF_014743375.2_RU_Dsub_v1.1_assembly_report.txt
+    md5: 0b869d28fd81b61ac904492ca6497ada
+    sha256: d18ee913ffac3919e7c97817088edcf1efc1d91740626ab12b06aa36057d6eba
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1486046/100/GCF_014743375.2_RU_Dsub_v1.1/GCF_014743375.2_RU_Dsub_v1.1_protein.faa.gz
+    md5: d478e474dd225e53709dc9efdb832ccf
+    sha256: f81bc82af446377296e54b3f6aeba5c18201a7cfd8bca4e6293cfd41419c3309
+    retrieved: "2026-12-07"

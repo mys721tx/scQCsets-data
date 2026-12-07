@@ -1,0 +1,30 @@
+organism: Nyctibius grandis
+taxid: 48427
+assembly:
+  accession: GCF_013368605.1
+  name: bNycGra1.pri
+  aliases: [GCA_013368605.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM023771.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48427/GCF_013368605.1-RS_2024_09/GCF_013368605.1_bNycGra1.pri_genomic.gff.gz
+    md5: 57464c6f3cda3e3cff259b4f75469920
+    sha256: 5f0ef4b118b8a21b076112c3e0f9dc3e4aaf385d47da06e255d4d28cb53888f1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48427/GCF_013368605.1-RS_2024_09/GCF_013368605.1_bNycGra1.pri_assembly_report.txt
+    md5: 05b7633d6991e652dbf8563be00949bf
+    sha256: f7bee5f2e56bc77c4e2551a56eb116926e274e4ba552ad7773c25b1f65c899b7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48427/GCF_013368605.1-RS_2024_09/GCF_013368605.1_bNycGra1.pri_protein.faa.gz
+    md5: 303abf0ee3fa8803f93e61ee7f9192a8
+    sha256: efa8ffba08fe61c1db7e73ef925bb4b39af385a38a28fd29825b3456f5b53287
+    retrieved: "2026-12-06"

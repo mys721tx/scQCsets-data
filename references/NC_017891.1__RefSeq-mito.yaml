@@ -1,0 +1,21 @@
+organism: Epinephelus moara
+taxid: 300413
+assembly:
+  accession: NC_017891.1
+  name: NC_017891.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_017891.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Epinephelus moara mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_017891.1&rettype=gff3&retmode=text
+    file: NC_017891.1.gff3
+    sha256: 4021a481815118c77be111832802a642867e7db18cef946cd89d341162eee8d5
+    md5: 9cacae2ab919bf0dd350760177d51563
+    retrieved: "2026-12-07"

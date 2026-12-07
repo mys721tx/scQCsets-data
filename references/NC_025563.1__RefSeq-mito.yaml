@@ -1,0 +1,21 @@
+organism: Bos mutus
+taxid: 72004
+assembly:
+  accession: NC_025563.1
+  name: NC_025563.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025563.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bos mutus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025563.1&rettype=gff3&retmode=text
+    file: NC_025563.1.gff3
+    sha256: 7dc403032f127c153de9bbb1911b5187096e7ddc7b7059bc78096596820445e4
+    md5: 6dcb3e7c504ebe60b437b12ecc943474
+    retrieved: "2026-12-07"

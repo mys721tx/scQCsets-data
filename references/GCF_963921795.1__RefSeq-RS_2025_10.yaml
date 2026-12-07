@@ -1,0 +1,30 @@
+organism: Nannobrachium achirus
+taxid: 473322
+assembly:
+  accession: GCF_963921795.1
+  name: fNanAch1.1
+  aliases: [GCA_963921795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_027665168.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963921795.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/921/795/GCF_963921795.1_fNanAch1.1/GCF_963921795.1_fNanAch1.1_genomic.gff.gz
+    md5: c7a8db8d6379021c7c6f3725c8d337dd
+    sha256: 59227171cc8c7c36af3ca0739d0fcf2f66132d0f8ebb6c0bee6198f2397ab84a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/921/795/GCF_963921795.1_fNanAch1.1/GCF_963921795.1_fNanAch1.1_assembly_report.txt
+    md5: 1e60e220f837b45bc1b7156b0145e055
+    sha256: b47789f49bd4b40df2fff51f2d967baa3c0c06f293faded8dd9bf8e04604bae2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/921/795/GCF_963921795.1_fNanAch1.1/GCF_963921795.1_fNanAch1.1_protein.faa.gz
+    md5: 20a463e271721b88d1450a8d92435708
+    sha256: 7587b54910bb6678e7c9f669c784a9ff1e331f2e30233bc07723bf0eab652f8e
+    retrieved: "2026-12-07"

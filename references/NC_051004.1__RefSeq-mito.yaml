@@ -1,0 +1,21 @@
+organism: Acanthisitta chloris
+taxid: 57068
+assembly:
+  accession: NC_051004.1
+  name: NC_051004.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_051004.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Acanthisitta chloris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_051004.1&rettype=gff3&retmode=text
+    file: NC_051004.1.gff3
+    sha256: eb235cad5131a24c5c90673b07c00d9fe14f9a178d6269e4572e910840ba427b
+    md5: 9d2f431584ebcf04d04b2e87bb79fd03
+    retrieved: "2026-12-07"

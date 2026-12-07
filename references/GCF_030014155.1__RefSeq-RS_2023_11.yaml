@@ -1,0 +1,28 @@
+organism: Tachysurus vachellii
+taxid: 175792
+assembly:
+  accession: GCF_030014155.1
+  name: HZAU_Pvac_v1
+  aliases: [GCA_030014155.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: NC_014862.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175792/GCF_030014155.1-RS_2023_11/GCF_030014155.1_HZAU_Pvac_v1_genomic.gff.gz
+    md5: 23f88e3c3a6a25b7c297c9e993f1594a
+    sha256: a2ff18897ff61afa16f56ecccfcda0129ce05f1066837a364ce19bc132687df3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175792/GCF_030014155.1-RS_2023_11/GCF_030014155.1_HZAU_Pvac_v1_assembly_report.txt
+    md5: 4d1c0c61b69ada401a3af7f5d4343b2c
+    sha256: 1eaf5fdc671af13c5eef108071b77d472a89096e9b681718268fd612cb89795c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175792/GCF_030014155.1-RS_2023_11/GCF_030014155.1_HZAU_Pvac_v1_protein.faa.gz
+    md5: 2093e009cb2f4ae3623ccbab58316c4a
+    sha256: 0be93e165e0197c81fc9b380d7cce0f96ed5b4775ec74408a2c0f3fb4de80de9
+    retrieved: "2026-12-07"

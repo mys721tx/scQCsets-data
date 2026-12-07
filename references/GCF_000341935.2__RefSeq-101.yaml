@@ -1,0 +1,30 @@
+organism: Cephus cinctus
+taxid: 211228
+assembly:
+  accession: GCF_000341935.2
+  name: Ccin1v2
+  aliases: [GCA_000341935.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_012688.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Cephus cinctus Annotation Release 101. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/341/935/GCF_000341935.2_Ccin1v2/GCF_000341935.2_Ccin1v2_genomic.gff.gz
+    md5: 8188bd6b4d90dd1da37f4aab38e61860
+    sha256: 13198fd62b60a9273668068ba16f5a9552437f39be9c753ae2a5a41da22eaa14
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/341/935/GCF_000341935.2_Ccin1v2/GCF_000341935.2_Ccin1v2_assembly_report.txt
+    md5: e097424978bcaeddc03c9360fd7df79d
+    sha256: 60234fe817dec5e6be064bc0bdbc5a95affce6ed6b831416849d9377e50fc7fd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/341/935/GCF_000341935.2_Ccin1v2/GCF_000341935.2_Ccin1v2_protein.faa.gz
+    md5: 5fb6555d04676560c0168808ea8dc607
+    sha256: 6ae57909588a8a923dafc0f282bce133e0f1581bb75e8bb0fbba2aaafd4caa85
+    retrieved: "2026-12-07"

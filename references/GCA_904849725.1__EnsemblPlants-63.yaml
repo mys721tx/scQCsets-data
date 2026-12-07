@@ -1,0 +1,30 @@
+organism: Hordeum vulgare subsp. vulgare
+taxid: 112509
+assembly:
+  accession: GCA_904849725.1
+  name: MorexV3_pseudomolecules_assembly
+  aliases: [GCF_904849725.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/hordeum_vulgare/Hordeum_vulgare.MorexV3_pseudomolecules_assembly.63.gff3.gz
+    sum: 47375 5739
+    sha256: 2b25a4091f316e11b04b281f812c81fa200f91126020374c53e8da03ae73d4bb
+    md5: db9d40fc3f2c4a2ad4780e564372bebc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/904/849/725/GCA_904849725.1_MorexV3_pseudomolecules_assembly/GCA_904849725.1_MorexV3_pseudomolecules_assembly_assembly_report.txt
+    md5: fa70323753f6b91ee72e1165c096df3d
+    sha256: a9de299760a540a86b9064ae9ff375c502c7f470b1c5349e09a6dc293612dbb3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/hordeum_vulgare/pep/Hordeum_vulgare.MorexV3_pseudomolecules_assembly.pep.all.fa.gz
+    sum: 13160 9775
+    sha256: af718ca9220ac01043ae24c9d0ad6085512e5573589409d2ac4dae18aea99fdc
+    md5: b3886bac0dc7c025ddeb5513077121e6
+    retrieved: "2026-12-06"

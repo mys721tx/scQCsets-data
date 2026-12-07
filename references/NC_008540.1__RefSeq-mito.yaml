@@ -1,0 +1,21 @@
+organism: Apus apus
+taxid: 8895
+assembly:
+  accession: NC_008540.1
+  name: NC_008540.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008540.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Apus apus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008540.1&rettype=gff3&retmode=text
+    file: NC_008540.1.gff3
+    sha256: 322a880da19b705996e0a4e1ae172822b30b8849172179575b4ce45665e6e3f2
+    md5: 061e3c952f80e177a60e119fa581f180
+    retrieved: "2026-12-06"

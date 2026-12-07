@@ -1,0 +1,28 @@
+organism: Gadus chalcogrammus
+taxid: 1042646
+assembly:
+  accession: GCF_026213295.1
+  name: NIFS_Gcha_1.0
+  aliases: [GCA_026213295.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: NC_004449.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1042646/GCF_026213295.1-RS_2023_05/GCF_026213295.1_NIFS_Gcha_1.0_genomic.gff.gz
+    md5: aa8620fe1c330bf608d38268095b1da5
+    sha256: f9062dcca45a1a38545952d9a81c2b21a94d66054f14432e1da1b81a390f12f6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1042646/GCF_026213295.1-RS_2023_05/GCF_026213295.1_NIFS_Gcha_1.0_assembly_report.txt
+    md5: ee26bbf308ac1be3c7995c697683325d
+    sha256: 892bcc3fb3639e20efeec769969db2e1f89727e00e8d90ae69a940dca9c63b20
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1042646/GCF_026213295.1-RS_2023_05/GCF_026213295.1_NIFS_Gcha_1.0_protein.faa.gz
+    md5: add847559c864d1f75a0ca3e7c901418
+    sha256: e61263ddf78d9a8b51ec4c3ad3aefeb129e6a42ed4fb17ffc52dde426ea87180
+    retrieved: "2026-12-07"

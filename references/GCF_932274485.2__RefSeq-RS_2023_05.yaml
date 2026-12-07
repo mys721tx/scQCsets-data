@@ -1,0 +1,30 @@
+organism: Patella vulgata
+taxid: 6465
+assembly:
+  accession: GCF_932274485.2
+  name: xgPatVulg1.2
+  aliases: [GCA_932274485.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OW026357.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6465/GCF_932274485.2-RS_2023_05/GCF_932274485.2_xgPatVulg1.2_genomic.gff.gz
+    md5: b512425ce973730620628baeab8b137e
+    sha256: 1fa9328fabdfaf33c38ac34f941cf962229a03bd94c0da4bf8c94001a7d3e5de
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6465/GCF_932274485.2-RS_2023_05/GCF_932274485.2_xgPatVulg1.2_assembly_report.txt
+    md5: d875b4f8d5442e3ba87f360481ef4ec5
+    sha256: 5c78987ca82260d33330472e8c9ad0134c77ee147fd72ccd224908d9734c266d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6465/GCF_932274485.2-RS_2023_05/GCF_932274485.2_xgPatVulg1.2_protein.faa.gz
+    md5: e524fc351cb2d5346bd6e331a90630b3
+    sha256: 059777c593d10aa58ce4b898a3b69857ee46503bbfff343a462765a8d5a3ecf9
+    retrieved: "2026-12-06"

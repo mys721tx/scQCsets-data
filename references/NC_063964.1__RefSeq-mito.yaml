@@ -1,0 +1,21 @@
+organism: Notolepis coatsorum
+taxid: 948063
+assembly:
+  accession: NC_063964.1
+  name: NC_063964.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_063964.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Notolepis coatsi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_063964.1&rettype=gff3&retmode=text
+    file: NC_063964.1.gff3
+    sha256: dc7e668263d80b94312f03190d78ee52765b20f0d99fcccdeb090735013489b8
+    md5: 8d5a5cf475ec08a067233a24514e3e33
+    retrieved: "2026-12-07"

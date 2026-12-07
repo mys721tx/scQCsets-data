@@ -1,0 +1,30 @@
+organism: Oncorhynchus kisutch
+taxid: 8019
+assembly:
+  accession: GCF_002021735.2
+  name: Okis_V2
+  aliases: [GCA_002021735.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM018699.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8019/GCF_002021735.2-RS_2025_07/GCF_002021735.2_Okis_V2_genomic.gff.gz
+    md5: 63329cdd688b379fa49ee9481248f6a1
+    sha256: a07ee6169e4b66b35fc8506441c7d6eacac326f31b4852398ff05269a37bc001
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8019/GCF_002021735.2-RS_2025_07/GCF_002021735.2_Okis_V2_assembly_report.txt
+    md5: 2608959ff45c32e3771ee16e293f790f
+    sha256: 5fc60d8f59d29c6998418f7540651a4ab447e50346e4c382d2242c1e929c4fb5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8019/GCF_002021735.2-RS_2025_07/GCF_002021735.2_Okis_V2_protein.faa.gz
+    md5: fe5c944571c2ed5fc089fd97071f86cc
+    sha256: 7ea1228273e25f1829e547020e841e715e0436f379bd02545b44a74edc42cdc4
+    retrieved: "2026-12-06"

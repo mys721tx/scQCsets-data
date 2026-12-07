@@ -1,0 +1,30 @@
+organism: Drosophila willistoni
+taxid: 7260
+assembly:
+  accession: GCA_018902025.2
+  name: UCI_dwil_1.1
+  aliases: [GCF_018902025.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_willistoni_gca018902025v2rs/Drosophila_willistoni_gca018902025v2rs.UCI_dwil_1.1.63.gff3.gz
+    sum: 7668 4030
+    sha256: 665f9e33a96f60d61a1932b39a5750ec17de90bcce26f5765028490f3271b83b
+    md5: cab84500561572502ab71eb5eda9fb62
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/902/025/GCA_018902025.2_UCI_dwil_1.1/GCA_018902025.2_UCI_dwil_1.1_assembly_report.txt
+    md5: 735e0f8ac4ad882866370d41a5338861
+    sha256: e013e2c541ff5577f5c83b6944c18dd1b10254ed4879d973394098281647ef6a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_willistoni_gca018902025v2rs/pep/Drosophila_willistoni_gca018902025v2rs.UCI_dwil_1.1.pep.all.fa.gz
+    sum: 53227 6060
+    sha256: 07391aeaf13ae863572dd3a3e986499a88be2857c1934df9e884c1e17c3aaadf
+    md5: f847e516abcf0791dae20e4cda720c55
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Schizosaccharomyces osmophilus
+taxid: 2545709
+assembly:
+  accession: NC_071386.1
+  name: NC_071386.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_071386.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schizosaccharomyces osmophilus strain CBS 15793 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_071386.1&rettype=gff3&retmode=text
+    file: NC_071386.1.gff3
+    sha256: 83c90aa2f95e653eb23828f6fa82f13451cd25d52ca9a97069004093baf1cef8
+    md5: 7dd83496367b8ae755082cf3ff58b8b4
+    retrieved: "2026-12-07"

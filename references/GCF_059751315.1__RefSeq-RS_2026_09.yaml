@@ -1,0 +1,30 @@
+organism: Micrasema longulum
+taxid: 2566988
+assembly:
+  accession: GCF_059751315.1
+  name: ASM5975131v1
+  aliases: [GCA_059751315.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2566988/GCF_059751315.1-RS_2026_09/GCF_059751315.1_ASM5975131v1_genomic.gff.gz
+    md5: d91961014c3f2a581f6b1a994e9c3028
+    sha256: b368a809d677d2d72d2ec05ab397ffdbdaed7dac5517d3a0d857e5f2b3518514
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2566988/GCF_059751315.1-RS_2026_09/GCF_059751315.1_ASM5975131v1_assembly_report.txt
+    md5: 2896b8d4bb269aa047cabb0a19c4a5ac
+    sha256: c7b0bea1e62ed08bb8452ab849cf12c2709903fbdb865797a31800b3ef90c55c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2566988/GCF_059751315.1-RS_2026_09/GCF_059751315.1_ASM5975131v1_protein.faa.gz
+    md5: e2a974a0a488c48ee04d36b6025a0078
+    sha256: 255d57a97981b079900ef216b7b8c7a6dbe6d9ba21783620c304bce551ac4a48
+    retrieved: "2026-12-07"

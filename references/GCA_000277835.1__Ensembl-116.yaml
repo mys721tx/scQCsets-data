@@ -1,0 +1,30 @@
+organism: Geospiza fortis
+taxid: 48883
+assembly:
+  accession: GCA_000277835.1
+  name: GeoFor_1.0
+  aliases: [GCF_000277835.1, geoFor1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/geospiza_fortis/Geospiza_fortis.GeoFor_1.0.116.gff3.gz
+    sum: 55704 8199
+    sha256: 046ce275d7040f054aa16097e960cbe5482e8ec9cb51b27836a50a377c2e0d7a
+    md5: 152287da6b2a07cb557ce3ec35566c32
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/277/835/GCA_000277835.1_GeoFor_1.0/GCA_000277835.1_GeoFor_1.0_assembly_report.txt
+    md5: 4646a0943b53505b76fe861997e5c75e
+    sha256: e323680519ce64083617bd272e41cc7dd84391e488fd3daef28cfd4bbac84ce5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/geospiza_fortis/pep/Geospiza_fortis.GeoFor_1.0.pep.all.fa.gz
+    sum: 31893 6275
+    sha256: 377e380997bec06dfbd7cd1c9403c1622cf441313fa52cc23f801bca53002f0d
+    md5: de7b322dcafd1fb9776882f975726eb1
+    retrieved: "2026-12-07"

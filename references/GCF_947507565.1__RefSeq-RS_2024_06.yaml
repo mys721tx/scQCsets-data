@@ -1,0 +1,30 @@
+organism: Oscarella lobularis
+taxid: 121494
+assembly:
+  accession: GCF_947507565.1
+  name: ooOscLobu1.1
+  aliases: [GCA_947507565.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX382170.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121494/GCF_947507565.1-RS_2024_06/GCF_947507565.1_ooOscLobu1.1_genomic.gff.gz
+    md5: 32996b1051882a682b48f72127a231dc
+    sha256: 33587fc10adca92b381b51685933cb421461ce02abdded01e01ea92a67efe4c9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121494/GCF_947507565.1-RS_2024_06/GCF_947507565.1_ooOscLobu1.1_assembly_report.txt
+    md5: 9d9995f5c3c57be8f48bf7def49f87d0
+    sha256: 380c95f1615e044e31ebc528f310aef0312c8ad08564cb05c621b41a97cc3e69
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121494/GCF_947507565.1-RS_2024_06/GCF_947507565.1_ooOscLobu1.1_protein.faa.gz
+    md5: 8594f8cf9ca40c2d4af6a250d4298b01
+    sha256: a1ddb64da948e1c5d68265fb7133640fa113f6c36e92e23573573ab50213843a
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Daphnia pulex
+taxid: 6669
+assembly:
+  accession: NC_000844.1
+  name: NC_000844.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000844.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Daphnia pulex mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000844.1&rettype=gff3&retmode=text
+    file: NC_000844.1.gff3
+    sha256: 890e02f1a3f50d5fdfbc66e37b750412237ce87c110ac5bdf2aafc68fc0561ad
+    md5: 5764fe76e8d9a8f267a919bba0a2abeb
+    retrieved: "2026-12-06"

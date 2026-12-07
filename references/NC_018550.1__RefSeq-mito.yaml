@@ -1,0 +1,21 @@
+organism: Natator depressus
+taxid: 27790
+assembly:
+  accession: NC_018550.1
+  name: NC_018550.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018550.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Natator depressa haplogroup Au (X) mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018550.1&rettype=gff3&retmode=text
+    file: NC_018550.1.gff3
+    sha256: 51b28df7cb748d3519af5f1c25984bf120bcac6a92195915bda96be273fbafd0
+    md5: cddec6e6d15359e2f162cd600de2d43e
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Procambarus clarkii
+taxid: 6728
+assembly:
+  accession: NC_016926.1
+  name: NC_016926.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016926.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Procambarus clarkii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016926.1&rettype=gff3&retmode=text
+    file: NC_016926.1.gff3
+    sha256: 227a9fbae14af04c72e8a436040faef4bb9914b16d3fb02a130c881b2d630032
+    md5: 8b27bbc937dba1bf7e42984632231b6a
+    retrieved: "2026-12-06"

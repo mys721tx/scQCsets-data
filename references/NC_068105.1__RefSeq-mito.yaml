@@ -1,0 +1,21 @@
+organism: Medicago sativa
+taxid: 3879
+assembly:
+  accession: NC_068105.1
+  name: NC_068105.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068105.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Medicago sativa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068105.1&rettype=gff3&retmode=text
+    file: NC_068105.1.gff3
+    sha256: 3de9bf7f2065e3cce02a813504674027897947320bad32bd05fb998ff730646c
+    md5: 04632236351f31b94ca5f65713022266
+    retrieved: "2026-12-06"

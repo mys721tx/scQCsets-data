@@ -1,0 +1,30 @@
+organism: Filicampus tigris
+taxid: 1914718
+assembly:
+  accession: GCF_054856515.1
+  name: RoL_Ftig_1.0
+  aliases: [GCA_054856515.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1914718/GCF_054856515.1-RS_2026_07/GCF_054856515.1_RoL_Ftig_1.0_genomic.gff.gz
+    md5: 0d4ea1ba9f470d727b33cba4d7d23d4a
+    sha256: bb89bd09594375b2c633f2851297007317bd18b7d5b9c976263a100e196d8dc4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1914718/GCF_054856515.1-RS_2026_07/GCF_054856515.1_RoL_Ftig_1.0_assembly_report.txt
+    md5: 0b5e1d99e13aff92a80b04bacb0d5ee9
+    sha256: 49855bc70bd13f13fa28851131e533d69a0746a0d297ade3a1a5f21ff4c734b2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1914718/GCF_054856515.1-RS_2026_07/GCF_054856515.1_RoL_Ftig_1.0_protein.faa.gz
+    md5: 4608ea151084041155bfe710105afd96
+    sha256: f97216dc736a38d6e6ce181ead323f4720bcb51be6ce88dab7a75aea6c8075ec
+    retrieved: "2026-12-07"

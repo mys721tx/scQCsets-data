@@ -1,0 +1,32 @@
+organism: Blastomyces gilchristii SLH14081
+taxid: 559298
+assembly:
+  accession: GCA_000003855.2
+  name: BD_SLH14081_V1
+  aliases: [GCF_000003855.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/blastomyces_gilchristii_slh14081_gca_000003855/Blastomyces_gilchristii_slh14081_gca_000003855.BD_SLH14081_V1.63.gff3.gz
+    sum: 45925 1510
+    sha256: 89fdc9924ad8fa443f671a661d67f6ca9df1e3d6a651a7d705f0bb5cc6787243
+    md5: 328a12bd4895290912931e50216a33a8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/003/855/GCA_000003855.2_BD_SLH14081_V1/GCA_000003855.2_BD_SLH14081_V1_assembly_report.txt
+    md5: 954c4ac380b06d398ef3bc190ac31d30
+    sha256: 8db6bea34ddb26cd0ddd53e7ab972b6071444a9ff0cea77b1ac221d9925be35c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/blastomyces_gilchristii_slh14081_gca_000003855/pep/Blastomyces_gilchristii_slh14081_gca_000003855.BD_SLH14081_V1.pep.all.fa.gz
+    sum: 33129 2998
+    sha256: 89cd62547b04f1a5e151e897e76afeb8020b5c8d3aa77ab3984afd8e7a50c285
+    md5: ea110b774e0376352415256c20dbf6d3
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Haematobia irritans
+taxid: 7368
+assembly:
+  accession: GCF_050003625.1
+  name: ASM5000362v1
+  aliases: [GCA_050003625.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_007102.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7368/GCF_050003625.1-RS_2025_07/GCF_050003625.1_ASM5000362v1_genomic.gff.gz
+    md5: e2435ae70ce946d61b8927419a3f075a
+    sha256: c16ff3db8e081be4d1916d6033708273095562bd4c4e61590f1941954b8784e3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7368/GCF_050003625.1-RS_2025_07/GCF_050003625.1_ASM5000362v1_assembly_report.txt
+    md5: 36516bf077db8ee4cd7dbf3c0a7f3007
+    sha256: 954c8f94f675b3256ee267cc2dd22df963898d79631bdf14313cc355174dfa02
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7368/GCF_050003625.1-RS_2025_07/GCF_050003625.1_ASM5000362v1_protein.faa.gz
+    md5: 5bf6d7c62b124505bbb2f6eec7cbee4b
+    sha256: 63c0126cd71e88c10e7605afda5531fbaea6aefc653260cdf00417c2415b4a9a
+    retrieved: "2026-12-06"

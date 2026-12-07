@@ -1,0 +1,30 @@
+organism: Hakea prostrata
+taxid: 1136207
+assembly:
+  accession: GCF_041222555.1
+  name: UWA_Hpros_2
+  aliases: [GCA_041222555.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1136207/GCF_041222555.1-RS_2026_10/GCF_041222555.1_UWA_Hpros_2_genomic.gff.gz
+    md5: 982dc142cfce6d7dd41708c0cb56b3b7
+    sha256: 16deda197e6c9cbbd3bc9144116669c239a3eef6ccb5caa3bbed7099dc285d16
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1136207/GCF_041222555.1-RS_2026_10/GCF_041222555.1_UWA_Hpros_2_assembly_report.txt
+    md5: 1b5a8a0b3b9342ec2e7eda8d221a8516
+    sha256: e6ba9255dbe8f707514b217caf4f0ed9c5b2f3c876d1d97d8e3ebdb3d9b4480c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1136207/GCF_041222555.1-RS_2026_10/GCF_041222555.1_UWA_Hpros_2_protein.faa.gz
+    md5: 73b51cf38e9a3720b3701b763cf31abd
+    sha256: bf706763e6e578b45f6e9c2002871212054787b2dc8c0ae1202a237d82c252fc
+    retrieved: "2026-12-07"

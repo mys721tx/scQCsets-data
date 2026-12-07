@@ -1,0 +1,30 @@
+organism: Peromyscus californicus insignis
+taxid: 564181
+assembly:
+  accession: GCF_007827085.1
+  name: ASM782708v3
+  aliases: [GCA_007827085.3]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/564181/GCF_007827085.1-RS_2023_02/GCF_007827085.1_ASM782708v3_genomic.gff.gz
+    md5: d15852ca38210c5e5328fd160f59b8eb
+    sha256: 7d212a05f96aa7444b6c2b9da20cec6bda43d63f87a357d926218b53cd59af92
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/564181/GCF_007827085.1-RS_2023_02/GCF_007827085.1_ASM782708v3_assembly_report.txt
+    md5: 9d7a507d2fd49d85e3dc9a7111323986
+    sha256: 07a470a51c59a27520ef7ac8eb29e3f84ab2288d281fdc6d56806c90d1e0d80a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/564181/GCF_007827085.1-RS_2023_02/GCF_007827085.1_ASM782708v3_protein.faa.gz
+    md5: 2cbc18959c08a68660ce3aec0c3747d3
+    sha256: 8350be7949de5259f2db239de8f728acc2ba116fb539117dfec9d44a2b604ddb
+    retrieved: "2026-12-06"

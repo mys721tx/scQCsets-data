@@ -1,0 +1,21 @@
+organism: Cyprinodon variegatus
+taxid: 28743
+assembly:
+  accession: NC_028088.1
+  name: NC_028088.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028088.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cyprinodon variegatus isolate N-32 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028088.1&rettype=gff3&retmode=text
+    file: NC_028088.1.gff3
+    sha256: 5bc3414c89ec371b943e2d81524684ac68ac78ecf4b86a2c3e424d01b605727e
+    md5: d14bea736e61b64732728c1fa2bf6dd5
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Coccidioides posadasii
+taxid: 199306
+assembly:
+  accession: NC_058290.1
+  name: NC_058290.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_058290.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Coccidioides posadasii strain Tuc2 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_058290.1&rettype=gff3&retmode=text
+    file: NC_058290.1.gff3
+    sha256: a85efbecbb2e896fc5bf7a6e7afbed0519188b8f1df8e6cba8a3a4dd8e4382dc
+    md5: b7a0cacb85af08391304f0972897fd77
+    retrieved: "2026-12-07"

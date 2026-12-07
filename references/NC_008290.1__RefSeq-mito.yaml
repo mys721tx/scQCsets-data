@@ -1,0 +1,21 @@
+organism: Ostreococcus tauri
+taxid: 70448
+assembly:
+  accession: NC_008290.1
+  name: NC_008290.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008290.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ostreococcus tauri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008290.1&rettype=gff3&retmode=text
+    file: NC_008290.1.gff3
+    sha256: cfdf5d4837ffb1ff93ce266fa1afe0bd4f384f57b44edc185da231fb328dd0a2
+    md5: 05c1740a6bca21e63f05dcd56f3848cb
+    retrieved: "2026-12-07"

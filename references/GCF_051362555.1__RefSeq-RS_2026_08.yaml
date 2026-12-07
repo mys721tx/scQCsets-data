@@ -1,0 +1,28 @@
+organism: Lingula anatina
+taxid: 7574
+assembly:
+  accession: GCF_051362555.1
+  name: LinAna3.0
+  aliases: [GCA_051362555.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_036679.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7574/GCF_051362555.1-RS_2026_08/GCF_051362555.1_LinAna3.0_genomic.gff.gz
+    md5: 3a2fbc23a66317fedc1d4cb27d76447f
+    sha256: 4c4ae1d569120595e14ef1979a9983ec711c2991c31a008c1b22e57380dfe825
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7574/GCF_051362555.1-RS_2026_08/GCF_051362555.1_LinAna3.0_assembly_report.txt
+    md5: 7cd36075acc6b525849234ea7f92f99b
+    sha256: c090b7c6f56485da34143f37f1e61d3197bd2b9c7b1a9e73060971c3dd01d37c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7574/GCF_051362555.1-RS_2026_08/GCF_051362555.1_LinAna3.0_protein.faa.gz
+    md5: d2f8cef8230c109fbf1e35848cce1a24
+    sha256: ef66b0c7bfe4ad1f352e753d041177f7c7e938124495d2bcfd009c3bf832e316
+    retrieved: "2026-12-06"

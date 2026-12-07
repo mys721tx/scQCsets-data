@@ -1,0 +1,28 @@
+organism: Acanthaster planci
+taxid: 133434
+assembly:
+  accession: GCF_054643075.1
+  name: COTS_SCS
+  aliases: [GCA_054643075.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_007788.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/133434/GCF_054643075.1-RS_2026_08/GCF_054643075.1_COTS_SCS_genomic.gff.gz
+    md5: 3d17c77e00fc18df01b4ac3239944a4a
+    sha256: e9510b97854077e3e8302bf0cbb8a3ea00be4c529ba71aa832b97b38837738d9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/133434/GCF_054643075.1-RS_2026_08/GCF_054643075.1_COTS_SCS_assembly_report.txt
+    md5: d959be9d562660538bc7e4d9dbf944b3
+    sha256: a99eaebd38091cca4ad5e035f833982986ecbbe9667d149e14e5fd892506d33e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/133434/GCF_054643075.1-RS_2026_08/GCF_054643075.1_COTS_SCS_protein.faa.gz
+    md5: bd93c27f247695624a85f8d6dbf71a49
+    sha256: f3e827e85ea717023dfef67961d0401bdefabb85ef20ac0e599a208a9e592821
+    retrieved: "2026-12-07"

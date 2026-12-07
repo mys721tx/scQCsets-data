@@ -1,0 +1,29 @@
+organism: Lactuca saligna
+taxid: 75948
+assembly:
+  accession: GCF_052625555.1
+  name: ASM5262555v1
+  aliases: [GCA_052625555.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NC_042406.1
+plastid: NC_066756.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75948/GCF_052625555.1-RS_2026_02/GCF_052625555.1_ASM5262555v1_genomic.gff.gz
+    md5: e92ac8215590f2f4e70f2b624e8ec4f4
+    sha256: 2ca14202783f42f09136b6997350bb3bc9484bd0813208a71d5b693d09632a95
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75948/GCF_052625555.1-RS_2026_02/GCF_052625555.1_ASM5262555v1_assembly_report.txt
+    md5: 4229e7d2874e975de3eccf231c305288
+    sha256: 2fbb0ae31e90d8af7d25ba1253467f30e684a8fe0004b4881746ab277e9f9a6d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75948/GCF_052625555.1-RS_2026_02/GCF_052625555.1_ASM5262555v1_protein.faa.gz
+    md5: dd3b5ab72c7abe33461328e870640753
+    sha256: 7ecb7cc2fd5d49f5f3eba35ac484e60848d408b53aa096539e880d0ffa591cef
+    retrieved: "2026-12-07"

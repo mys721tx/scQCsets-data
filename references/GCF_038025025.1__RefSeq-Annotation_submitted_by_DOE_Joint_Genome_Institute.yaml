@@ -1,0 +1,31 @@
+organism: Phyllosticta citribraziliensis
+taxid: 989973
+assembly:
+  accession: GCF_038025025.1
+  name: Pcit17464
+  aliases: [GCA_038025025.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/025/025/GCF_038025025.1_Pcit17464/GCF_038025025.1_Pcit17464_genomic.gff.gz
+    md5: 01d8aa32e15051f250af14b4438d973e
+    sha256: badb59d72c5d5757dd7bf81641be923bfaeb4a2ca2a7d6bf3c0ee9bbc5c9f775
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/025/025/GCF_038025025.1_Pcit17464/GCF_038025025.1_Pcit17464_assembly_report.txt
+    md5: 3f839f28372d23243ae4b43bf59fb0c8
+    sha256: 2e9dc4385bec349c1bc8b3659236aa57e87b99ac765ecc4e2f700231d57495d0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/025/025/GCF_038025025.1_Pcit17464/GCF_038025025.1_Pcit17464_protein.faa.gz
+    md5: bd21061fc19fdb5193db52306e09598e
+    sha256: cf596805b389ebb8e5cf9c25886db0ec42a9308a1aab8b50ba5f890a6851606d
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Stomoxys calcitrans
+taxid: 35570
+assembly:
+  accession: GCF_963082655.1
+  name: idStoCalc2.1
+  aliases: [GCA_963082655.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY720440.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35570/GCF_963082655.1-RS_2023_08/GCF_963082655.1_idStoCalc2.1_genomic.gff.gz
+    md5: 5a20e14a91ca2937e4137dcc0f05dd7a
+    sha256: c4441029da4df8c3c04a814d0e573a767a53ee9463af49514affc1cec66c354a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35570/GCF_963082655.1-RS_2023_08/GCF_963082655.1_idStoCalc2.1_assembly_report.txt
+    md5: b236a5263aeaf73c7abf9ec74dfd5aee
+    sha256: 62287746678f406aa6873d24ac37c527c5a52944c4c3227743ef578c1657984c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35570/GCF_963082655.1-RS_2023_08/GCF_963082655.1_idStoCalc2.1_protein.faa.gz
+    md5: 47a69100477bafc07c6a10034e9d307b
+    sha256: e48ccea1996d18020396b2f00e1860b7ea5d0e1d44a0eadcd23a1f54edea015e
+    retrieved: "2026-12-06"

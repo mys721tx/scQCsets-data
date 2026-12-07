@@ -1,0 +1,30 @@
+organism: Nannizzia gypsea CBS 118893
+taxid: 535722
+assembly:
+  accession: GCF_000150975.2
+  name: MS_CBS118893
+  aliases: [GCA_000150975.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: NW_003345183.2
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/975/GCF_000150975.2_MS_CBS118893/GCF_000150975.2_MS_CBS118893_genomic.gff.gz
+    md5: 58cc8f01af218b5e2191886e1032218c
+    sha256: 26c278a03c1d10a50ab4d16a571ebcd77ee92c2edc1c7c7cec517c43c6824d28
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/975/GCF_000150975.2_MS_CBS118893/GCF_000150975.2_MS_CBS118893_assembly_report.txt
+    md5: fb620f3032b07e0bc79e26ca90ef7541
+    sha256: 1f377b17f47310865c14ccf4cefa11c49573d3dd221a13c8a313c6181dea1d3b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/975/GCF_000150975.2_MS_CBS118893/GCF_000150975.2_MS_CBS118893_protein.faa.gz
+    md5: 7652b42c982f12cedf0a4bd002607c16
+    sha256: 6a06d160fe0a96541d2f414169c269dbaf46f878422acf9fc96d6b0e177f1de9
+    retrieved: "2026-12-07"

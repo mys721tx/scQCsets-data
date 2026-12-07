@@ -1,0 +1,21 @@
+organism: Dromiciops gliroides
+taxid: 33562
+assembly:
+  accession: NC_005826.1
+  name: NC_005826.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005826.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dromiciops gliroides mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005826.1&rettype=gff3&retmode=text
+    file: NC_005826.1.gff3
+    sha256: 90388886a1665975466e8305afc48d322a567a2ad4133c15e53565b29e0cfc1c
+    md5: 293842c143215dc0e749fa80a30baccb
+    retrieved: "2026-12-06"

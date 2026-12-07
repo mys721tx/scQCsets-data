@@ -1,0 +1,31 @@
+organism: Aspergillus udagawae
+taxid: 91492
+assembly:
+  accession: GCF_001078395.1
+  name: Aud_assembly02
+  aliases: [GCA_001078395.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Medical_Mycology_Research_Center
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Medical Mycology Research Center. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome LC602355.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/078/395/GCF_001078395.1_Aud_assembly02/GCF_001078395.1_Aud_assembly02_genomic.gff.gz
+    md5: 52a50af0479cce8e15fd3ac16ff982ba
+    sha256: 6475731088490a53fc7f6cf3e830f79fcc288f75f8cc14f32fb6f03cf1231990
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/078/395/GCF_001078395.1_Aud_assembly02/GCF_001078395.1_Aud_assembly02_assembly_report.txt
+    md5: 0f12a29742552de2dc7c0574f6965754
+    sha256: 25ff99cf798cdbdc2c12656fff1ad1e7589186c2422ff195c639603aea5a6cbe
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/078/395/GCF_001078395.1_Aud_assembly02/GCF_001078395.1_Aud_assembly02_protein.faa.gz
+    md5: 9a0210609268f55a3728b0b3080cec9e
+    sha256: 72c54928d1c20a60aebfcefd9e93fc9e2ed0640330624bb7e87faeb552a12879
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Magnusiomyces paraingens
+taxid: 2606893
+assembly:
+  accession: NC_058229.1
+  name: NC_058229.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_058229.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saprochaete ingens strain NRRL Y-7930 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_058229.1&rettype=gff3&retmode=text
+    file: NC_058229.1.gff3
+    sha256: a15407e25a3b4b59a481bf51c691b6b0bd05715102a715886de257c2df04578f
+    md5: b4c28b1b2025b0c74ae841ee4f18c195
+    retrieved: "2026-12-07"

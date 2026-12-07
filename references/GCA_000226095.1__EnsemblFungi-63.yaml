@@ -1,0 +1,30 @@
+organism: Thermothelomyces thermophilus ATCC 42464
+taxid: 573729
+assembly:
+  accession: GCA_000226095.1
+  name: ASM22609v1
+  aliases: [GCF_000226095.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/thermothelomyces_thermophilus_atcc_42464_gca_000226095/Thermothelomyces_thermophilus_atcc_42464_gca_000226095.ASM22609v1.63.gff3.gz
+    sum: 46227 1090
+    sha256: 2ee63719ba04c636d6121d07f98fed2ea49db5624546b1e9f30605e7bf6b3ab3
+    md5: 11c72b48555a50e34d835d38b8c95086
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/226/095/GCA_000226095.1_ASM22609v1/GCA_000226095.1_ASM22609v1_assembly_report.txt
+    md5: 206bdece7e0a9ab2cbd5203cb11edee8
+    sha256: ce9835c5e10641ca2af686ed9157ed4cd4a72bb2d8c7b26c4d0f2425278dc697
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/thermothelomyces_thermophilus_atcc_42464_gca_000226095/pep/Thermothelomyces_thermophilus_atcc_42464_gca_000226095.ASM22609v1.pep.all.fa.gz
+    sum: 35394 2850
+    sha256: ab97fd5a9fe48f0d51af20999649bd1b084f2af57b5c5ac5c767e84e6957cdca
+    md5: 1e3fe73ce52a99a2fb1960d060d06be9
+    retrieved: "2026-12-07"

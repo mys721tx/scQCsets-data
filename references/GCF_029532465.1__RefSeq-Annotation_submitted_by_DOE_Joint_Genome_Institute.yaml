@@ -1,0 +1,31 @@
+organism: Lipomyces tetrasporus
+taxid: 54092
+assembly:
+  accession: GCF_029532465.1
+  name: Liptet1
+  aliases: [GCA_029532465.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/532/465/GCF_029532465.1_Liptet1/GCF_029532465.1_Liptet1_genomic.gff.gz
+    md5: 3ef3846a0cca3747ca96839e44c4ec8c
+    sha256: 63e87c72f54a4785b912235dde604b7e73a06be13acabf2615b6dcba903d48d9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/532/465/GCF_029532465.1_Liptet1/GCF_029532465.1_Liptet1_assembly_report.txt
+    md5: 68dd83f8b773cdbd695c1f770ef0799f
+    sha256: 35e49c323f3a69819717fe5cf3d5164663cb5b64f5b46bfa2547c3f1cfcae48e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/532/465/GCF_029532465.1_Liptet1/GCF_029532465.1_Liptet1_protein.faa.gz
+    md5: b9cb1862a3e8f4f207e2703778d1a808
+    sha256: 8fe1b102265e61388a4a46ff91659c6af0d8b2975f9ca3eee4ed6bd859f28e40
+    retrieved: "2026-12-07"

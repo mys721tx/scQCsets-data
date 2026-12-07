@@ -1,0 +1,30 @@
+organism: Giardia duodenalis
+taxid: 5741
+assembly:
+  accession: GCA_000002435.2
+  name: GCA000002435v2
+  aliases: [GCF_000002435.2]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/giardia_intestinalis_gca000002435v2/Giardia_intestinalis_gca000002435v2.GCA000002435v2.63.gff3.gz
+    sum: 2632 380
+    sha256: 410ffcdd5d54817fc60ab521626add38d304602201e232ff58c30a1fd4d55981
+    md5: a0a53e838bfe33c308f22f0abbd678b0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/435/GCA_000002435.2_UU_WB_2.1/GCA_000002435.2_UU_WB_2.1_assembly_report.txt
+    md5: c206600648f2293eb2f44768f96020e7
+    sha256: ef289037a9417e833afd619c77a00c0a273234e73475fcdad4252b15b2a32a03
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/giardia_intestinalis_gca000002435v2/pep/Giardia_intestinalis_gca000002435v2.GCA000002435v2.pep.all.fa.gz
+    sum: 11661 2078
+    sha256: e1646c57e56cebe5026c9737437a2ec2b9bb967e8c74186e88f7a90657ac440e
+    md5: 6fce3d7f1c3e8a9c414eac0018efb1bc
+    retrieved: "2026-12-06"

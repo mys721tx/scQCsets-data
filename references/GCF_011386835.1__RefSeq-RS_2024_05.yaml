@@ -1,0 +1,30 @@
+organism: Chrysemys picta bellii
+taxid: 8478
+assembly:
+  accession: GCF_011386835.1
+  name: ASM1138683v2
+  aliases: [GCA_011386835.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM062378.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8478/GCF_011386835.1-RS_2024_05/GCF_011386835.1_ASM1138683v2_genomic.gff.gz
+    md5: 95f0a7e21de1e45cc666bcb43e91f1f7
+    sha256: bbcb1bccdca3f6e730811dde6bd792934bb1e443e3c3d652ccea96d9920b0c24
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8478/GCF_011386835.1-RS_2024_05/GCF_011386835.1_ASM1138683v2_assembly_report.txt
+    md5: 90e63b6826e96589e5cba8e98b472a4c
+    sha256: 6e4f305a005bb01ffa3344364f72ea18dcc118c25b507016b082f71afb2e521c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8478/GCF_011386835.1-RS_2024_05/GCF_011386835.1_ASM1138683v2_protein.faa.gz
+    md5: d4bfeb73c68e748ff9a3481868f06001
+    sha256: a371c87826129e2d9433b1737df5e75145b11cf01cd74bb87ce1773434b98d7d
+    retrieved: "2026-12-06"

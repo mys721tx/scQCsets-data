@@ -1,0 +1,28 @@
+organism: Scylla paramamosain
+taxid: 85552
+assembly:
+  accession: GCF_035594125.1
+  name: ASM3559412v1
+  aliases: [GCA_035594125.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: NC_012572.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85552/GCF_035594125.1-RS_2024_03/GCF_035594125.1_ASM3559412v1_genomic.gff.gz
+    md5: 9024c8f51fafa300dfd1c42d79cb5e4e
+    sha256: cd4cf139e4dc4b8bf1bd3e90c393084865312e3797111447cc4e2275016aa356
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85552/GCF_035594125.1-RS_2024_03/GCF_035594125.1_ASM3559412v1_assembly_report.txt
+    md5: 37ebaedd24f457278a8bc92ca8e0a727
+    sha256: f811939469494ad706a989cc22bcb6b4f03bb7b0ff91ef50fd49570408b1f17a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85552/GCF_035594125.1-RS_2024_03/GCF_035594125.1_ASM3559412v1_protein.faa.gz
+    md5: 12a581489bf1ac1e7db2b81ad94689ea
+    sha256: e2024da6f8dfe2d38c0219c126892305c04234473180894eb477a76d96593017
+    retrieved: "2026-12-07"

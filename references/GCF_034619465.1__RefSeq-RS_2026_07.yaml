@@ -1,0 +1,30 @@
+organism: Leptosomus discolor
+taxid: 188344
+assembly:
+  accession: GCF_034619465.1
+  name: bLepDis1.hap2
+  aliases: [GCA_034619465.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM067838.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188344/GCF_034619465.1-RS_2026_07/GCF_034619465.1_bLepDis1.hap2_genomic.gff.gz
+    md5: 12f0bee3414af826f5882dc5e1500648
+    sha256: 5fe741cee7be187dc01420a7b2c256d2fc73e6b1c20b6556af740570bb2edfb3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188344/GCF_034619465.1-RS_2026_07/GCF_034619465.1_bLepDis1.hap2_assembly_report.txt
+    md5: 7e43ece6618035a73027aa63d8c85f49
+    sha256: a6777d12a8c024d687545e487b2c61df62f41b2ce4541519933ac406bcf084af
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188344/GCF_034619465.1-RS_2026_07/GCF_034619465.1_bLepDis1.hap2_protein.faa.gz
+    md5: cee0eca269f50598c88839e271910f56
+    sha256: 5442143935536d07f00247c4b64862b1d8211012c9b2a1aa33038f526e041264
+    retrieved: "2026-12-07"

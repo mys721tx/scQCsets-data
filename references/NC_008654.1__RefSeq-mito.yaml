@@ -1,0 +1,21 @@
+organism: Barbus barbus
+taxid: 40830
+assembly:
+  accession: NC_008654.1
+  name: NC_008654.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008654.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Barbus barbus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008654.1&rettype=gff3&retmode=text
+    file: NC_008654.1.gff3
+    sha256: 2b3e656fb648b6200aa5188f17a195b70d265cbc7ba96726baf3bf8f5f7c899c
+    md5: ef4bf0b1484e63ad6d6f4721a0c79097
+    retrieved: "2026-12-06"

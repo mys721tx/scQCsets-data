@@ -1,0 +1,21 @@
+organism: Syngnathus typhle
+taxid: 161592
+assembly:
+  accession: NC_030279.1
+  name: NC_030279.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030279.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Syngnathus typhle mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030279.1&rettype=gff3&retmode=text
+    file: NC_030279.1.gff3
+    sha256: f848f604b0adfd6977b405e933dad7ca6d938b23c6aa7fb7c3069194b1eb41dd
+    md5: 35f74c64a724c7e29c7f2ad2a37a0c64
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Poecilia mexicana
+taxid: 48701
+assembly:
+  accession: GCF_051168715.1
+  name: ASM5116871v1
+  aliases: [GCA_051168715.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM118274.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48701/GCF_051168715.1-RS_2026_08/GCF_051168715.1_ASM5116871v1_genomic.gff.gz
+    md5: fceb5d7e4478308b01f5aa3edb92b0e6
+    sha256: 782eab4c3a97b7e9baa1d90bd593872354409dcabbaf35694b7a55ad42eece90
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48701/GCF_051168715.1-RS_2026_08/GCF_051168715.1_ASM5116871v1_assembly_report.txt
+    md5: b456da02b8862b0b562ef2b66b8b70ea
+    sha256: 2cea9eb7dcb3d0ef4fe88a301822ef58170f633537e8666e45c13f2442288978
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48701/GCF_051168715.1-RS_2026_08/GCF_051168715.1_ASM5116871v1_protein.faa.gz
+    md5: dbe355f9ee66ab33b1b70f40805a0a1e
+    sha256: 0ad2ec312809e4e4fdf2778d1c4f27ed3627bfe26bff7905d18987b60678db51
+    retrieved: "2026-12-06"

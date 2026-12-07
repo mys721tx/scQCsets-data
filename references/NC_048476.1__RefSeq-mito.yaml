@@ -1,0 +1,21 @@
+organism: Furipterus horrens
+taxid: 148082
+assembly:
+  accession: NC_048476.1
+  name: NC_048476.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_048476.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Furipterus horrens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_048476.1&rettype=gff3&retmode=text
+    file: NC_048476.1.gff3
+    sha256: 7e733a4510d6291057280d89f9122152b52072a784a520254c5f80c7ae70e405
+    md5: c52733f0e35dabc8cc2dee23041addd7
+    retrieved: "2026-12-07"

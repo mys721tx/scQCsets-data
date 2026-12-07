@@ -1,0 +1,30 @@
+organism: Convolutriloba macropyga
+taxid: 536237
+assembly:
+  accession: GCF_964194025.1
+  name: txConMacr16.3
+  aliases: [GCA_964194025.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ077314.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/536237/GCF_964194025.1-RS_2025_07/GCF_964194025.1_txConMacr16.3_genomic.gff.gz
+    md5: fd50f2b685600a051b1fa0be7dd8d4d4
+    sha256: fe567a6ffee39e320aeaedfc37afad891534674347a150f6861fc98a48d23728
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/536237/GCF_964194025.1-RS_2025_07/GCF_964194025.1_txConMacr16.3_assembly_report.txt
+    md5: 2a1f5ba74ac4f85f02d3a52d4c0bc218
+    sha256: f36e2cc05b73ca5357cdd9a89d77364fa076697933b602f9831d806328a4bc70
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/536237/GCF_964194025.1-RS_2025_07/GCF_964194025.1_txConMacr16.3_protein.faa.gz
+    md5: a690b9dc187731ba81cde198f3756fd8
+    sha256: 7265aeb35bf8a93d0107e1eda2646234ddbdf33dbaf1106498aacdb0bd4a55dd
+    retrieved: "2026-12-07"

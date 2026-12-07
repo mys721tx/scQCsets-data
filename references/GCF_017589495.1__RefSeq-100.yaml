@@ -1,0 +1,28 @@
+organism: Alosa alosa
+taxid: 278164
+assembly:
+  accession: GCF_017589495.1
+  name: AALO_Geno_1.1
+  aliases: [GCA_017589495.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_009575.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/278164/100/GCF_017589495.1_AALO_Geno_1.1/GCF_017589495.1_AALO_Geno_1.1_genomic.gff.gz
+    md5: 51dce5f76c29a33290b8510339f01359
+    sha256: bf4103ab867ee30536d11762f8934219a6f3a5347f30dc8aabed93e683c5e044
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/278164/100/GCF_017589495.1_AALO_Geno_1.1/GCF_017589495.1_AALO_Geno_1.1_assembly_report.txt
+    md5: 77aad4c9b77235e69cba9e40b28a5924
+    sha256: 533c54c7047dba50f562ff435f8628f46e7eb533e7de114ca0dc610bf1346392
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/278164/100/GCF_017589495.1_AALO_Geno_1.1/GCF_017589495.1_AALO_Geno_1.1_protein.faa.gz
+    md5: 63559d3f04873808b9deede6e74f5f2c
+    sha256: 178a1dc06e2471d9ff494fa629faf1631dfeae6b865afd1aa903034e97568804
+    retrieved: "2026-12-07"

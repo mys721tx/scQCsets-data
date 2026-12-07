@@ -1,0 +1,28 @@
+organism: Clupea harengus
+taxid: 7950
+assembly:
+  accession: GCF_040183275.1
+  name: Ch_v3.1
+  aliases: [GCA_040183275.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_009577.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7950/GCF_040183275.1-RS_2026_11/GCF_040183275.1_Ch_v3.1_genomic.gff.gz
+    md5: afca0c3dd382d55c92e8f540da1747f8
+    sha256: 2b9f79ef5a412b4d4945b49a645c4e77a24928b3127a00fb08220d042220b412
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7950/GCF_040183275.1-RS_2026_11/GCF_040183275.1_Ch_v3.1_assembly_report.txt
+    md5: caba669f7dd2de9defbefc3b1308d47b
+    sha256: 65ef66bf5e83ba148fc1b445dc78c1f4856ef02fe061d574c0a126f2b96f5168
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7950/GCF_040183275.1-RS_2026_11/GCF_040183275.1_Ch_v3.1_protein.faa.gz
+    md5: bd595dacbbd36e983b7d8a8dbceaa73f
+    sha256: 5f863ec4795f01255a992a575921ff29ff26a6f65b00db34c33aa064947174a3
+    retrieved: "2026-12-06"

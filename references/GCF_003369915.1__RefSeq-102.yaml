@@ -1,0 +1,30 @@
+organism: Drosophila miranda
+taxid: 7229
+assembly:
+  accession: GCF_003369915.1
+  name: D.miranda_PacBio2.1
+  aliases: [GCA_003369915.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7229/102/GCF_003369915.1_D.miranda_PacBio2.1/GCF_003369915.1_D.miranda_PacBio2.1_genomic.gff.gz
+    md5: cd49ccdd6b57a29b8bbdf912c029dac9
+    sha256: b9f1688a741051706f0b778af5c3fc1f97dc636baa9423ef45684e2f9876b5b8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7229/102/GCF_003369915.1_D.miranda_PacBio2.1/GCF_003369915.1_D.miranda_PacBio2.1_assembly_report.txt
+    md5: db7a1a5d6fa79f741f7cfc82aef56e19
+    sha256: 99686db024be16279633b5b3bb642af5db0053d7702294a62f2a0232a69fbdf3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7229/102/GCF_003369915.1_D.miranda_PacBio2.1/GCF_003369915.1_D.miranda_PacBio2.1_protein.faa.gz
+    md5: 4e225a4a90bbe6b04f99bbffc53d0485
+    sha256: 8438b2ec55ba34d077f9508311928323fb3f1e9a10cfe5ad131299a11d21b0bc
+    retrieved: "2026-12-06"

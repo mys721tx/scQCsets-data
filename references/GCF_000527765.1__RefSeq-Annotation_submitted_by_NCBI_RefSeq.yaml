@@ -1,0 +1,31 @@
+organism: Bipolaris victoriae FI3
+taxid: 930091
+assembly:
+  accession: GCF_000527765.1
+  name: Cochliobolus victoriae v1.0
+  aliases: [GCA_000527765.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/527/765/GCF_000527765.1_Cochliobolus_victoriae_v1.0/GCF_000527765.1_Cochliobolus_victoriae_v1.0_genomic.gff.gz
+    md5: 7d806d0d58597a6d184f5455df59a36a
+    sha256: 33de33835128446b2d3de5db0d2c9e80361aa76b19666d8a2c323a7957aaae0a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/527/765/GCF_000527765.1_Cochliobolus_victoriae_v1.0/GCF_000527765.1_Cochliobolus_victoriae_v1.0_assembly_report.txt
+    md5: 4e73f8099d6a1cda4f94020d4a403c8f
+    sha256: 755cc67aac1d7c4138ff2f8788489df1fb782aeafb2b45d1b2951f9eac4a0b24
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/527/765/GCF_000527765.1_Cochliobolus_victoriae_v1.0/GCF_000527765.1_Cochliobolus_victoriae_v1.0_protein.faa.gz
+    md5: 7afc1ea497855fcb3466488ac3182983
+    sha256: 9d1d4ae9af04dc190cdba178cf5753a701bd32ddf977cfd04fda315ab39b45d6
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Balaenoptera acutorostrata
+taxid: 9767
+assembly:
+  accession: NC_005271.1
+  name: NC_005271.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005271.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Balaenoptera acutorostrata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005271.1&rettype=gff3&retmode=text
+    file: NC_005271.1.gff3
+    sha256: 8023cde108e0e173f88fc6d84305f01151f548060b4d71f8e36826f2b990535c
+    md5: 206cd8dd1541dffa126c45cb7e86fb9d
+    retrieved: "2026-12-06"

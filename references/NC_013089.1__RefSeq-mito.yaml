@@ -1,0 +1,21 @@
+organism: Xiphophorus hellerii
+taxid: 8084
+assembly:
+  accession: NC_013089.1
+  name: NC_013089.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013089.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Xiphophorus hellerii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013089.1&rettype=gff3&retmode=text
+    file: NC_013089.1.gff3
+    sha256: 6e100481e4ee25d0887875f1ea0064eacb0fc9fd12f4df10423fcfea585c3a48
+    md5: fe7f31183e6b6254dd8201df20ed0109
+    retrieved: "2026-12-06"

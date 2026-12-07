@@ -1,0 +1,31 @@
+organism: Ichthyophthirius multifiliis
+taxid: 5932
+assembly:
+  accession: GCF_000220395.1
+  name: JCVI-IMG1-V.1
+  aliases: [GCA_000220395.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/220/395/GCF_000220395.1_JCVI-IMG1-V.1/GCF_000220395.1_JCVI-IMG1-V.1_genomic.gff.gz
+    md5: 50964fa4eb7a159aef381fd20d0ced62
+    sha256: 212c33139c0893623357794cc9fe316ab4cb7599b6e6611d845a156f79616b9c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/220/395/GCF_000220395.1_JCVI-IMG1-V.1/GCF_000220395.1_JCVI-IMG1-V.1_assembly_report.txt
+    md5: 1f22e718179521fce56232405461ed7f
+    sha256: bc3a15a45c41df646eb960f0b6c399d0e2fd4ff263fb0628a0b65ee9c8ef750a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/220/395/GCF_000220395.1_JCVI-IMG1-V.1/GCF_000220395.1_JCVI-IMG1-V.1_protein.faa.gz
+    md5: 906be0fe02937ec67acb2a1628b124ce
+    sha256: 35d4115ea2192551f01e33cf0ba19564bf812318df5ff17a3c2f111ea2b735dd
+    retrieved: "2026-12-06"

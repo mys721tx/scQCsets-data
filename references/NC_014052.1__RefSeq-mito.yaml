@@ -1,0 +1,21 @@
+organism: Thunnus thynnus
+taxid: 8237
+assembly:
+  accession: NC_014052.1
+  name: NC_014052.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014052.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Thunnus thynnus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014052.1&rettype=gff3&retmode=text
+    file: NC_014052.1.gff3
+    sha256: 687abe89b88b1f7fe9f955fa68491cdf50052439db4d43ee5b49d1ca48143cd9
+    md5: 12b4949be61432e2916388dbb7449cf9
+    retrieved: "2026-12-06"

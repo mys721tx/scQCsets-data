@@ -1,0 +1,32 @@
+organism: Daphnia magna
+taxid: 35525
+assembly:
+  accession: GCA_020631705.2
+  name: ASM2063170v1.1
+  aliases: [GCF_020631705.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/daphnia_magna_gca020631705v2/Daphnia_magna_gca020631705v2.ASM2063170v1.1.63.gff3.gz
+    sum: 20008 8107
+    sha256: f566a936a2c4162f394a2d96db42b619ff0e61128e511a27bdae6cf9db20e62f
+    md5: e7eb9ff6fa8e9617000c588cccbb38ec
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/631/705/GCA_020631705.2_ASM2063170v1.1/GCA_020631705.2_ASM2063170v1.1_assembly_report.txt
+    md5: 34ea2b95a034f81d05ce95f0b7ee8c98
+    sha256: 1fb557b40679a80c0a7b5b528bbc50c544179331c8b8d4d74683a210f01d559e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/daphnia_magna_gca020631705v2/pep/Daphnia_magna_gca020631705v2.ASM2063170v1.1.pep.all.fa.gz
+    sum: 32424 7026
+    sha256: 8a793672aeb0d8fb3c148c8cda931a7f55c89919b33b2e5ee47fe3b41a7a8b60
+    md5: 7e5887e5670538964141a351a58ddd57
+    retrieved: "2026-12-06"

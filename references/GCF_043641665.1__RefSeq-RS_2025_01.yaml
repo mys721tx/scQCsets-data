@@ -1,0 +1,28 @@
+organism: Enoplosus armatus
+taxid: 215367
+assembly:
+  accession: GCF_043641665.1
+  name: fEnoArm2.hap1
+  aliases: [GCA_043641665.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: NC_013181.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/215367/GCF_043641665.1-RS_2025_01/GCF_043641665.1_fEnoArm2.hap1_genomic.gff.gz
+    md5: fb2dce849e26a0e5f7a2fdbc7c9a9407
+    sha256: 1a556aff07ed2d4957fe890d493901438207ec0822867d61672045f2e7d4e653
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/215367/GCF_043641665.1-RS_2025_01/GCF_043641665.1_fEnoArm2.hap1_assembly_report.txt
+    md5: 4c72e82179015fac2d22f70de255379c
+    sha256: 24dfdec586eda982ed9c5692d8338ea5a2659ced634211e85dd8341a6cba8ab0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/215367/GCF_043641665.1-RS_2025_01/GCF_043641665.1_fEnoArm2.hap1_protein.faa.gz
+    md5: 3681941ca52a9529c39e2a974fa4f371
+    sha256: 73f52f874403502464bd1e0b5b4756bf7f13191796f1f789208ccabb0f98a9a7
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Bactrocera tryoni
+taxid: 59916
+assembly:
+  accession: GCF_016617805.1
+  name: CSIRO_BtryS06_freeze2
+  aliases: [GCA_016617805.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_014611.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59916/100/GCF_016617805.1_CSIRO_BtryS06_freeze2/GCF_016617805.1_CSIRO_BtryS06_freeze2_genomic.gff.gz
+    md5: b48efb5765d95198550f1674a03a9999
+    sha256: 59205d7ec994fe13299fb68863c27c0d37af3f8aef76a9446d6b7563ee75b98e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59916/100/GCF_016617805.1_CSIRO_BtryS06_freeze2/GCF_016617805.1_CSIRO_BtryS06_freeze2_assembly_report.txt
+    md5: a2bff251cab843fe8074217dfd83ca80
+    sha256: a4fd416905ce6b95c9123a80b113c422e201b322c3ff71b09a53d23ffdc5108d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59916/100/GCF_016617805.1_CSIRO_BtryS06_freeze2/GCF_016617805.1_CSIRO_BtryS06_freeze2_protein.faa.gz
+    md5: 67fd9d0fbfb07a270766d84b42130020
+    sha256: a7889d35ff804cb4b0209e24fed04c6da0513ec549857f0800215c53a7304619
+    retrieved: "2026-12-07"

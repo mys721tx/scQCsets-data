@@ -1,0 +1,21 @@
+organism: Ictalurus furcatus
+taxid: 66913
+assembly:
+  accession: NC_028151.1
+  name: NC_028151.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028151.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ictalurus furcatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028151.1&rettype=gff3&retmode=text
+    file: NC_028151.1.gff3
+    sha256: d935a8fe96e2cb08624d2a95915f5c4d1d52aac19938b55fc5e16a7fa2e85708
+    md5: 67a42f9d8816bcfc23207e007a3fb399
+    retrieved: "2026-12-07"

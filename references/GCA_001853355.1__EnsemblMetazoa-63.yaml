@@ -1,0 +1,32 @@
+organism: Bactrocera latifrons
+taxid: 174628
+assembly:
+  accession: GCA_001853355.1
+  name: ASM185335v1
+  aliases: [GCF_001853355.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/bactrocera_latifrons_gca001853355v1/Bactrocera_latifrons_gca001853355v1.ASM185335v1.63.gff3.gz
+    sum: 43580 4443
+    sha256: 04fd9b1337d506316f2307dd5e7c2ae73937c8f3b538ffd8e1e5f626022766c3
+    md5: 561e5159c7a7177f99cc352343909434
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/853/355/GCA_001853355.1_ASM185335v1/GCA_001853355.1_ASM185335v1_assembly_report.txt
+    md5: 781c3fedd5fe0b230e9d934c0573d074
+    sha256: d4f6bfba43828cfc21318757b7f22519de836ac5c5b1e9e50c1d9ccd4fab9ae3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/bactrocera_latifrons_gca001853355v1/pep/Bactrocera_latifrons_gca001853355v1.ASM185335v1.pep.all.fa.gz
+    sum: 45454 5763
+    sha256: 849492755a2f7530bdc3bf6b4d873c6fffb388af8aee8e9109963ce352e9af9e
+    md5: 50ba30e506e57189e2958f990cf92f28
+    retrieved: "2026-12-07"

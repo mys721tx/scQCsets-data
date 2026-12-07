@@ -1,0 +1,21 @@
+organism: Populus alba
+taxid: 43335
+assembly:
+  accession: NC_041085.1
+  name: NC_041085.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_041085.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Populus alba mitochondrion, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_041085.1&rettype=gff3&retmode=text
+    file: NC_041085.1.gff3
+    sha256: e55bc0cb73d9fd5d8a620c6a02f04cfbd1ff01868098c851bde5894e54ff98e2
+    md5: af2a1d7ba94ed3c96fc797184f38d260
+    retrieved: "2026-12-06"

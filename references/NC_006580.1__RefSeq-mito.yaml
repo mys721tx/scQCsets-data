@@ -1,0 +1,21 @@
+organism: Carassius auratus auratus
+taxid: 145527
+assembly:
+  accession: NC_006580.1
+  name: NC_006580.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006580.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Carassius auratus auratus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006580.1&rettype=gff3&retmode=text
+    file: NC_006580.1.gff3
+    sha256: ba384da60d5b38e3ee4b2cd314147aee3dd29d5626eb6bfe27a966030a455f4e
+    md5: 08f16c8556df5bc9fe53888fe3734bec
+    retrieved: "2026-12-06"

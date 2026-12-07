@@ -1,0 +1,30 @@
+organism: Sugiyamaella lignohabitans
+taxid: 796027
+assembly:
+  accession: GCA_001640025.2
+  name: ASM164002v2
+  aliases: [GCF_001640025.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/sugiyamaella_lignohabitans_gca_001640025/Sugiyamaella_lignohabitans_gca_001640025.ASM164002v2.63.gff3.gz
+    sum: 53570 373
+    sha256: 12d025890f64498f3936a04ae08179aa7709b1c1895b3bd4268c6971e85e7543
+    md5: 7cf1a1131e7844b32a9369ab89b05b94
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/640/025/GCA_001640025.2_ASM164002v2/GCA_001640025.2_ASM164002v2_assembly_report.txt
+    md5: 871e55e6377010366de99aab7a528427
+    sha256: 546e571554ed2b3bb5d652c7b91cc8db4ebade5ff851276b090b5d0edf7370eb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/sugiyamaella_lignohabitans_gca_001640025/pep/Sugiyamaella_lignohabitans_gca_001640025.ASM164002v2.pep.all.fa.gz
+    sum: 42107 1779
+    sha256: 9e53217dd38cc82ef040d95fc5f38030f47258ddef0b8427ddd98655a1b309ce
+    md5: c31704391cfe789b1666ed4d6247454e
+    retrieved: "2026-12-07"

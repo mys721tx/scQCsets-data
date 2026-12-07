@@ -1,0 +1,21 @@
+organism: Lodderomyces metapsilosis
+taxid: 273372
+assembly:
+  accession: NC_006971.1
+  name: NC_006971.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006971.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida metapsilosis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006971.1&rettype=gff3&retmode=text
+    file: NC_006971.1.gff3
+    sha256: d9007982589b5f9b3073062d849478068c52c96dc1605018d02b2b4105e4ca55
+    md5: abd8dbd6c56bb2954ebd23cc9a5180a4
+    retrieved: "2026-12-07"

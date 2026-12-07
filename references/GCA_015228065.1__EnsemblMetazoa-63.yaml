@@ -1,0 +1,32 @@
+organism: Penaeus monodon
+taxid: 6687
+assembly:
+  accession: GCA_015228065.1
+  name: NSTDA_Pmon_1
+  aliases: [GCF_015228065.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/penaeus_monodon_gca015228065v1/Penaeus_monodon_gca015228065v1.NSTDA_Pmon_1.63.gff3.gz
+    sum: 40772 8922
+    sha256: 82da5539ae8a865110170da2c8d48aa5373921b46c8afb779ab672fc22d11245
+    md5: 94006105f74173714d248963b878e094
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/228/065/GCA_015228065.1_NSTDA_Pmon_1/GCA_015228065.1_NSTDA_Pmon_1_assembly_report.txt
+    md5: 775d5272f8200ba20007f9a266e673c4
+    sha256: 3c22d10977d8dd484783b93052cd8a29a073b95392eb6c36781f7a0034e21f89
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/penaeus_monodon_gca015228065v1/pep/Penaeus_monodon_gca015228065v1.NSTDA_Pmon_1.pep.all.fa.gz
+    sum: 18249 8428
+    sha256: d953cca0b0719f8b1d1b8192708f7f59a3f8cab1eb7286f7ad7f3469cf363273
+    md5: c710f0a56fd855204a4351eb5b7e1b5c
+    retrieved: "2026-12-06"

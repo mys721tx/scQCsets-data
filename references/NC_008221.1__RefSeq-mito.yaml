@@ -1,0 +1,21 @@
+organism: Anoplophora glabripennis
+taxid: 217634
+assembly:
+  accession: NC_008221.1
+  name: NC_008221.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008221.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anoplophora glabripennis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008221.1&rettype=gff3&retmode=text
+    file: NC_008221.1.gff3
+    sha256: 1bbbc6e803bd9f404e90846ff6cd7c37181656d0fedd7158ad007c8dc69df52d
+    md5: 94744be5469d1860ed6d83cec51000da
+    retrieved: "2026-12-07"

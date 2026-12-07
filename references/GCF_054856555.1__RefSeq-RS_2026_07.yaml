@@ -1,0 +1,30 @@
+organism: Leptonotus elevatus
+taxid: 1095086
+assembly:
+  accession: GCF_054856555.1
+  name: RoL_Lele_1.0
+  aliases: [GCA_054856555.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1095086/GCF_054856555.1-RS_2026_07/GCF_054856555.1_RoL_Lele_1.0_genomic.gff.gz
+    md5: f5f7c9a130b4f8a49403dc542e8221e2
+    sha256: 616ae1b60ef732779136d59f513d58134f43c8e4b10b7f10ab5c4a2ece3ed7b5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1095086/GCF_054856555.1-RS_2026_07/GCF_054856555.1_RoL_Lele_1.0_assembly_report.txt
+    md5: 7974b554e157936cfe5369b06e5f507e
+    sha256: 21f021b1804b4f66f0d4c7bd33e406fb5e4739999ba6f551a8c070b299881208
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1095086/GCF_054856555.1-RS_2026_07/GCF_054856555.1_RoL_Lele_1.0_protein.faa.gz
+    md5: 8d2b833f29a78329bea5610f8fb50959
+    sha256: 4874f6984c5b5474d7f34b19a9cf1e2e56b5d250fa9451b7237aeef148912c7c
+    retrieved: "2026-12-07"

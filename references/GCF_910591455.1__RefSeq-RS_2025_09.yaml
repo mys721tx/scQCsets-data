@@ -1,0 +1,31 @@
+organism: Pholis gunnellus
+taxid: 56726
+assembly:
+  accession: GCF_910591455.1
+  name: fPhoGun1.2
+  aliases: [GCA_910591455.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_910591455.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OU342828.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/910/591/455/GCF_910591455.1_fPhoGun1.2/GCF_910591455.1_fPhoGun1.2_genomic.gff.gz
+    md5: 05891840b5797dfef7f5cde493822805
+    sha256: 35ce98eb0cff4565ce34d5bedcff6040cf15891f7c2d5c0b52a80de8f77761a8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/910/591/455/GCF_910591455.1_fPhoGun1.2/GCF_910591455.1_fPhoGun1.2_assembly_report.txt
+    md5: aaadbf143b4a1967c627f855c85ec892
+    sha256: a4633b55179f678d63e39a3568c66fbe50886732ff0c3a51149e6d6927ee5d09
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/910/591/455/GCF_910591455.1_fPhoGun1.2/GCF_910591455.1_fPhoGun1.2_protein.faa.gz
+    md5: b47af5c275b2e6c21390fcc412f25542
+    sha256: 848b8846ebbb04c17b6436e9dd828f6f12dd00a9625f5a990b12e5082c6fbe87
+    retrieved: "2026-12-07"

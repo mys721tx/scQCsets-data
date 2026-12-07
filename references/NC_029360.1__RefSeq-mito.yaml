@@ -1,0 +1,21 @@
+organism: Sturnus vulgaris
+taxid: 9172
+assembly:
+  accession: NC_029360.1
+  name: NC_029360.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029360.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sturnus vulgaris isolate sv009 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029360.1&rettype=gff3&retmode=text
+    file: NC_029360.1.gff3
+    sha256: 6ddafaa00e60ca468e09ba0fcb8a34220cf0947f32ca31329e191daa53676bd0
+    md5: 452257dabf6c03464fbf325852c2ed5b
+    retrieved: "2026-12-06"

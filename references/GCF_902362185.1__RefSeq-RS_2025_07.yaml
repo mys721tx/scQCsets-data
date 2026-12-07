@@ -1,0 +1,28 @@
+organism: Chanos chanos
+taxid: 29144
+assembly:
+  accession: GCF_902362185.1
+  name: fChaCha1.1
+  aliases: [GCA_902362185.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_004693.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29144/GCF_902362185.1-RS_2025_07/GCF_902362185.1_fChaCha1.1_genomic.gff.gz
+    md5: 9a6e0fec8b1a6538e78cbda9325d2b99
+    sha256: 003e9ee84ab77a9ce98d7ff3ceecc205703c4495ca59c66786e892c50ac03256
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29144/GCF_902362185.1-RS_2025_07/GCF_902362185.1_fChaCha1.1_assembly_report.txt
+    md5: 5dbf8f0def733a1a1f855584d97244a7
+    sha256: fa915f3bd8e83e720398443c44cda2029ca09a50cc176a086e0add1db68a9bdd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29144/GCF_902362185.1-RS_2025_07/GCF_902362185.1_fChaCha1.1_protein.faa.gz
+    md5: 6656413f79bb6138cb37dde7e7c76983
+    sha256: 5a29464f108ed30d00844a5dc98efb2656840962ffd9f3977187fd5ca2b745b5
+    retrieved: "2026-12-06"

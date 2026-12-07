@@ -1,0 +1,31 @@
+organism: Rasamsonia byssochlamydoides
+taxid: 89139
+assembly:
+  accession: GCF_041956645.1
+  name: Rasby1
+  aliases: [GCA_041956645.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/645/GCF_041956645.1_Rasby1/GCF_041956645.1_Rasby1_genomic.gff.gz
+    md5: 46477baad4f80763f372098fa5258ae3
+    sha256: 06140728bc1d72b00e8cfa60d50e2e4359496a28d3386351d2970d79312e4d63
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/645/GCF_041956645.1_Rasby1/GCF_041956645.1_Rasby1_assembly_report.txt
+    md5: 0c0e8b40929e5a68290cd15dd497ae98
+    sha256: 21c02849fc1868a61eeeb2b22c4ef99330fc95a9e8d855834714b8f2957efe24
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/041/956/645/GCF_041956645.1_Rasby1/GCF_041956645.1_Rasby1_protein.faa.gz
+    md5: 47734901ab3fbf1fab172c79dd3903c5
+    sha256: 247003a583f98bd86d06804a0eb1a99223b658f3d25b3c2ab72b7f59e59f4376
+    retrieved: "2026-12-07"

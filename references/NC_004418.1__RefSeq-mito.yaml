@@ -1,0 +1,21 @@
+organism: Polypterus senegalus senegalus
+taxid: 178879
+assembly:
+  accession: NC_004418.1
+  name: NC_004418.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004418.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Polypterus senegalus senegalus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004418.1&rettype=gff3&retmode=text
+    file: NC_004418.1.gff3
+    sha256: 75e526b5912928ef2720f671497e69813f647365508c9eb540fc34c55ac57ff0
+    md5: a8939ac6dfae008b6db29f69b38d161e
+    retrieved: "2026-12-07"

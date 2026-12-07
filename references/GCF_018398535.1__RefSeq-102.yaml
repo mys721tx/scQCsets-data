@@ -1,0 +1,28 @@
+organism: Haplochromis burtoni
+taxid: 8153
+assembly:
+  accession: GCF_018398535.1
+  name: NCSU_Asbu1
+  aliases: [GCA_018398535.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_027289.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8153/102/GCF_018398535.1_NCSU_Asbu1/GCF_018398535.1_NCSU_Asbu1_genomic.gff.gz
+    md5: 14cc3330cdfbd34c3ebf08846789b407
+    sha256: 92286657d08488067d33a80cccc6e45621841b9697787db372363ee907e18005
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8153/102/GCF_018398535.1_NCSU_Asbu1/GCF_018398535.1_NCSU_Asbu1_assembly_report.txt
+    md5: eeb64653580976104206a85686b158f8
+    sha256: e11ddc511f2ec0f163ce105acfea4bee99942ad36a0b3025c48123d47a123b92
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8153/102/GCF_018398535.1_NCSU_Asbu1/GCF_018398535.1_NCSU_Asbu1_protein.faa.gz
+    md5: 3e400451996858de6752e44a31e62ce1
+    sha256: 70209435b24c6c9c2d4e6eea31c0c52a645ea33d13ae77d25317c035f3e084dc
+    retrieved: "2026-12-06"

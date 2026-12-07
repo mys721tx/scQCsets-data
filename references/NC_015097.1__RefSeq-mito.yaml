@@ -1,0 +1,21 @@
+organism: Pollachius pollachius
+taxid: 185739
+assembly:
+  accession: NC_015097.1
+  name: NC_015097.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015097.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pollachius pollachius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015097.1&rettype=gff3&retmode=text
+    file: NC_015097.1.gff3
+    sha256: 1c723343cb5e7313fa9dc95382297d87b6621e52bc71784fad5f6df248e748e1
+    md5: e29b95f34f95390d403da8a13618cacc
+    retrieved: "2026-12-07"

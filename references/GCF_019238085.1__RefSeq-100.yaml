@@ -1,0 +1,30 @@
+organism: Lagopus leucura
+taxid: 30410
+assembly:
+  accession: GCF_019238085.1
+  name: USGS_WTPT01
+  aliases: [GCA_019238085.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30410/100/GCF_019238085.1_USGS_WTPT01/GCF_019238085.1_USGS_WTPT01_genomic.gff.gz
+    md5: 1ebd63dc10b56e199497ddf1d50b0df0
+    sha256: 0d16160bbc086a78a69453f13a697410994aacb8b377a3a29cfee7641773aef2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30410/100/GCF_019238085.1_USGS_WTPT01/GCF_019238085.1_USGS_WTPT01_assembly_report.txt
+    md5: 726459735d1b8042c268c33f87abd00d
+    sha256: aabd2f750d551deae3b116a02e85a3ed1b08b402753d42d44c255603ceedd019
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30410/100/GCF_019238085.1_USGS_WTPT01/GCF_019238085.1_USGS_WTPT01_protein.faa.gz
+    md5: 62eb71179dce658afe93d3a4d1e981ca
+    sha256: ef92d5825c5448799c0149c53e36687176d07ea77326606b4052eefbf8aaefd7
+    retrieved: "2026-12-06"

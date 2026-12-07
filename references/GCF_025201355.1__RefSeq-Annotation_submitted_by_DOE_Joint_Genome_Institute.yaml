@@ -1,0 +1,31 @@
+organism: Halteromyces radiatus
+taxid: 101107
+assembly:
+  accession: GCF_025201355.1
+  name: Halrad1
+  aliases: [GCA_025201355.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/201/355/GCF_025201355.1_Halrad1/GCF_025201355.1_Halrad1_genomic.gff.gz
+    md5: 75e6f26ddd09caea8ed04250b48455b8
+    sha256: fa3b7b60e7d0c2eb5fe6074a4fb881efd60786ee58003a547add26aa89577931
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/201/355/GCF_025201355.1_Halrad1/GCF_025201355.1_Halrad1_assembly_report.txt
+    md5: 6073654b06a32718aaef46cdc5953027
+    sha256: 3d530136844410f5a1889e70ebce272660b079556391cf996cb3e760d87745a1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/201/355/GCF_025201355.1_Halrad1/GCF_025201355.1_Halrad1_protein.faa.gz
+    md5: 1f12febbfd57a48bffe444808b562cb7
+    sha256: 86eff1a6e22fe4f4f6203759c9bbbce1e76e36f677f926cec273858f3a2f7f98
+    retrieved: "2026-12-07"

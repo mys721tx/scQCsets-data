@@ -1,0 +1,30 @@
+organism: Mixophyes fleayi
+taxid: 3061075
+assembly:
+  accession: GCF_038048845.1
+  name: aMixFle1.hap1
+  aliases: [GCA_038048845.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3061075/GCF_038048845.1-RS_2025_07/GCF_038048845.1_aMixFle1.hap1_genomic.gff.gz
+    md5: 1f7e2e8c651402d582d181947cc3d670
+    sha256: 3aae30b36c12cf3b108e63e3e569fdbca6b433001976d0000dced9edfda43b09
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3061075/GCF_038048845.1-RS_2025_07/GCF_038048845.1_aMixFle1.hap1_assembly_report.txt
+    md5: 66da4faa42d652b1f3194bf31f7aa8e3
+    sha256: be1476279c3addf10cf3df07f2182beb38a14a0a37d90696fe784774f895ad1f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3061075/GCF_038048845.1-RS_2025_07/GCF_038048845.1_aMixFle1.hap1_protein.faa.gz
+    md5: 19ecd819a8ad6018fa5106996ef28017
+    sha256: bd569072d48f101f8bb483ca9368fda32ad1ae8d64c3a7c912d45e628f97e334
+    retrieved: "2026-12-07"

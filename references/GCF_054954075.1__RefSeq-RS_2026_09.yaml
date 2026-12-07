@@ -1,0 +1,31 @@
+organism: Amborella trichopoda
+taxid: 13333
+assembly:
+  accession: GCF_054954075.1
+  name: AtrichopodaSantaCruz75HAP2 v2.0
+  aliases: [GCA_054954075.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+plastid: NC_005086.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13333/GCF_054954075.1-RS_2026_09/GCF_054954075.1_AtrichopodaSantaCruz75HAP2_v2.0_genomic.gff.gz
+    md5: 9268feb7cc2011bac417b7841c982c59
+    sha256: 456b8fe216937bc435cdd78f1fa78a8a6067ada15e30d7b85abf2e232829bfe0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13333/GCF_054954075.1-RS_2026_09/GCF_054954075.1_AtrichopodaSantaCruz75HAP2_v2.0_assembly_report.txt
+    md5: 450cd1041669d59bbce9e89ace10a5e2
+    sha256: d72af584aaf8d9bf302b47c3f9fb9732318364960a16765bf713f793d1038114
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13333/GCF_054954075.1-RS_2026_09/GCF_054954075.1_AtrichopodaSantaCruz75HAP2_v2.0_protein.faa.gz
+    md5: 7f47fa64dd843aa8c3188ad3a04c07bd
+    sha256: 24afb9852fa012221b282b5dde728ac7c811a065257c699b217ebe1e54011647
+    retrieved: "2026-12-06"

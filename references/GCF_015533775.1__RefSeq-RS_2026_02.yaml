@@ -1,0 +1,30 @@
+organism: Penicillium roqueforti
+taxid: 5082
+assembly:
+  accession: GCF_015533775.1
+  name: ASM1553377v1
+  aliases: [GCA_015533775.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NC_027416.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_015533775.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/533/775/GCF_015533775.1_ASM1553377v1/GCF_015533775.1_ASM1553377v1_genomic.gff.gz
+    md5: eb098fe77ecab74a9408437533c53ee1
+    sha256: 9e94401365caaefddde3b67a7b796c6b9ba89f2f421dfa855a1f3b6fa5ecf225
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/533/775/GCF_015533775.1_ASM1553377v1/GCF_015533775.1_ASM1553377v1_assembly_report.txt
+    md5: bdc3e5746a1c5ff75fd3848208a51edb
+    sha256: cb7131f9269a4d2727bece7d5d29f4bfb5010e6ac209f38f0ce12b9031597d6c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/533/775/GCF_015533775.1_ASM1553377v1/GCF_015533775.1_ASM1553377v1_protein.faa.gz
+    md5: c5de01b219851a67ae15298a836b060f
+    sha256: 2dd3dbc2dd1893c60cecfc2ec6b0779bd38e238a9a5c782890c87950ae74705a
+    retrieved: "2026-12-06"

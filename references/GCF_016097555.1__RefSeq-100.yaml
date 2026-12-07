@@ -1,0 +1,30 @@
+organism: Gigantopelta aegis
+taxid: 1735272
+assembly:
+  accession: GCF_016097555.1
+  name: Gae_host_genome
+  aliases: [GCA_016097555.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1735272/100/GCF_016097555.1_Gae_host_genome/GCF_016097555.1_Gae_host_genome_genomic.gff.gz
+    md5: 1ce3b6f5f569026120cf07089a7e8e25
+    sha256: 40686802d587bed21e439bcf6842643678f1c687dc97a31dc000d667b7310f1e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1735272/100/GCF_016097555.1_Gae_host_genome/GCF_016097555.1_Gae_host_genome_assembly_report.txt
+    md5: f35c1e500a782d203aa6a9e1c03c3495
+    sha256: 7d16c34f2dc0689c608b2c519d2da30541b33cd24abdc2152175e1c43dd7da6f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1735272/100/GCF_016097555.1_Gae_host_genome/GCF_016097555.1_Gae_host_genome_protein.faa.gz
+    md5: 1a238262b0007ce1233566ed11bc0120
+    sha256: 044c55728587b2f34edd47eab3e3ef64dc6bb28aae12b28a0c302c8735a0065b
+    retrieved: "2026-12-07"

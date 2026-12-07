@@ -1,0 +1,30 @@
+organism: Anopheles arabiensis
+taxid: 7173
+assembly:
+  accession: GCF_016920715.1
+  name: AaraD3
+  aliases: [GCA_016920715.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM029355.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7173/100/GCF_016920715.1_AaraD3/GCF_016920715.1_AaraD3_genomic.gff.gz
+    md5: f4153e1dcdbe28a7d3fc9bcd5b002cfd
+    sha256: 616fc5848a0bd7f2b19f1545d1379653c9c5c8496811040f4489dcb36d3d8b78
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7173/100/GCF_016920715.1_AaraD3/GCF_016920715.1_AaraD3_assembly_report.txt
+    md5: 4a96de55eaacd8b2d0cbe7746e57de54
+    sha256: 2fa7c390e61186c2cf26ccb893ab44fa1d1e660e7577ebe4f7d02258364e9403
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7173/100/GCF_016920715.1_AaraD3/GCF_016920715.1_AaraD3_protein.faa.gz
+    md5: 40c7bb6190f24a307df589e2e63d5d8a
+    sha256: 2a2585c82a495563b2f28b21f42a02781072747f04b1ca652386528d8e382885
+    retrieved: "2026-12-06"

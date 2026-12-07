@@ -1,0 +1,30 @@
+organism: Leishmania donovani
+taxid: 5661
+assembly:
+  accession: GCA_000227135.2
+  name: ASM22713v2
+  aliases: [GCF_000227135.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_euglenozoa1_collection/leishmania_donovani_gca_000227135/Leishmania_donovani_gca_000227135.ASM22713v2.63.gff3.gz
+    sum: 40860 538
+    sha256: 06fde8da9f2df4d7d2a05e09e5d2ccf27f28d9e7339ada2acd139cedfe0ca3e9
+    md5: aac0349a72e17e75a6de31bde3093cad
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/227/135/GCA_000227135.2_ASM22713v2/GCA_000227135.2_ASM22713v2_assembly_report.txt
+    md5: b8d30d5a90a226a91ca9585efa2f7ef7
+    sha256: 0a4a84fd3b4e7ba838b1affa6faa4b6aebfc01e5e852249249c9fc542ead99b9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_euglenozoa1_collection/leishmania_donovani_gca_000227135/pep/Leishmania_donovani_gca_000227135.ASM22713v2.pep.all.fa.gz
+    sum: 32046 3185
+    sha256: af04cc23372252df4af08702bc4dbcb9a3b6799feacd38b6064bae55e8167ea6
+    md5: ecadeeb1ecdd7f802217b7e367977fd0
+    retrieved: "2026-12-06"

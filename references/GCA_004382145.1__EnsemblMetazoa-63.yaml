@@ -1,0 +1,30 @@
+organism: Drosophila mauritiana
+taxid: 7226
+assembly:
+  accession: GCA_004382145.1
+  name: ASM438214v1
+  aliases: [GCF_004382145.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_mauritiana_gca004382145v1rs/Drosophila_mauritiana_gca004382145v1rs.ASM438214v1.63.gff3.gz
+    sum: 20867 4308
+    sha256: d2750bc437fb82c09d962dd50f3ef8beb04e6f7ac576a6886a66f5e91d702295
+    md5: a162faebb34626b3b021a1dab6ed6748
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/382/145/GCA_004382145.1_ASM438214v1/GCA_004382145.1_ASM438214v1_assembly_report.txt
+    md5: ffb6aa70ea27099bce3d7b1574610a0f
+    sha256: 0b93fdead415f2bd5f164d70ce5a031504d6b8ba02c283b34317eeb09341c4c9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_mauritiana_gca004382145v1rs/pep/Drosophila_mauritiana_gca004382145v1rs.ASM438214v1.pep.all.fa.gz
+    sum: 53209 5960
+    sha256: 2f376bf4266003425a707bf47d777264150f76927450db8b19fdd60ce212348b
+    md5: 996b26c601508a05d56e3ea4c91f3d11
+    retrieved: "2026-12-06"

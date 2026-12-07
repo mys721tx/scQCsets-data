@@ -1,0 +1,28 @@
+organism: Carettochelys insculpta
+taxid: 44489
+assembly:
+  accession: GCF_033958435.1
+  name: ASM3395843v1
+  aliases: [GCA_033958435.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_014048.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44489/GCF_033958435.1-RS_2025_07/GCF_033958435.1_ASM3395843v1_genomic.gff.gz
+    md5: fe9a829e52a400a85c57ddede1552c7f
+    sha256: f6b7af1961c340594d5f904a153d10e2349bfbe08722fd2d3f9102fa761359ab
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44489/GCF_033958435.1-RS_2025_07/GCF_033958435.1_ASM3395843v1_assembly_report.txt
+    md5: 919f104c2be3e55e2915ad44c581131e
+    sha256: e76816429ac5f922ef89f3c3c4d673a33a5c139709289c4bc97a5f30dc07a167
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44489/GCF_033958435.1-RS_2025_07/GCF_033958435.1_ASM3395843v1_protein.faa.gz
+    md5: 1d35f2cf438626fbdec9e6c43b8dd741
+    sha256: 237a1d329935a4d67ac30ff89b62664545f414f59298cb01588fe4b6388eec3c
+    retrieved: "2026-12-06"

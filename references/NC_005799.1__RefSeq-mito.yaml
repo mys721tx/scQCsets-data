@@ -1,0 +1,21 @@
+organism: Megalops cyprinoides
+taxid: 118141
+assembly:
+  accession: NC_005799.1
+  name: NC_005799.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005799.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Megalops cyprinoides mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005799.1&rettype=gff3&retmode=text
+    file: NC_005799.1.gff3
+    sha256: a15486ed40467c14dfd7083208581a4d5676db0bcf4e8f46e045522d8dfab6e8
+    md5: 8fadf3dffca24c6c4f9f8784c9986ec6
+    retrieved: "2026-12-07"

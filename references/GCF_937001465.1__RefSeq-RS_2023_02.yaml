@@ -1,0 +1,28 @@
+organism: Orcinus orca
+taxid: 9733
+assembly:
+  accession: GCF_937001465.1
+  name: mOrcOrc1.1
+  aliases: [GCA_937001465.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_064558.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9733/GCF_937001465.1-RS_2023_02/GCF_937001465.1_mOrcOrc1.1_genomic.gff.gz
+    md5: ce7a963b868b46aa7acc22f068748536
+    sha256: 1ed9effb4dc917e0b21ba1852debdbae1593fa68b8d502ae49432eb33712c0d2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9733/GCF_937001465.1-RS_2023_02/GCF_937001465.1_mOrcOrc1.1_assembly_report.txt
+    md5: 25e5aaa5d6f2a0309c7e5407945d8932
+    sha256: a79c77d53b66f8fe629aecbd15c2deb68b38a3b30b3e11e492d30e860315b15a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9733/GCF_937001465.1-RS_2023_02/GCF_937001465.1_mOrcOrc1.1_protein.faa.gz
+    md5: 8aa20f8dabd4f6b05b0683bb96a432ad
+    sha256: b080c97a1322b766aa1d96ed7ec78b27300ad7ab960612d9fb9c3f99fed8e01a
+    retrieved: "2026-12-06"

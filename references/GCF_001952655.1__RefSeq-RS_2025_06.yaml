@@ -1,0 +1,28 @@
+organism: Monopterus albus
+taxid: 43700
+assembly:
+  accession: GCF_001952655.1
+  name: M_albus_1.0
+  aliases: [GCA_001952655.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_003192.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43700/GCF_001952655.1-RS_2025_06/GCF_001952655.1_M_albus_1.0_genomic.gff.gz
+    md5: a43061c6725b7c3196c3e4f24c0c937f
+    sha256: 445b7bef5d1253c09222a2f887627f78f60c584e7c3786c3726de50b61ecb5d0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43700/GCF_001952655.1-RS_2025_06/GCF_001952655.1_M_albus_1.0_assembly_report.txt
+    md5: 69cfb3abc50ba9cb5e3414d6a351150c
+    sha256: f99f133ab3c331a3eedc044304fb02d9aac0a38ab04b216986723551ae93c1f6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43700/GCF_001952655.1-RS_2025_06/GCF_001952655.1_M_albus_1.0_protein.faa.gz
+    md5: d276872417b579863ed0621f8c44c6d6
+    sha256: 402644d1c43f133aea2e9d95dc2e6368035251a7a7caafe512c4848a183bc050
+    retrieved: "2026-12-06"

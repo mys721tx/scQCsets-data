@@ -1,0 +1,32 @@
+organism: Zalophus californianus
+taxid: 9704
+assembly:
+  accession: GCA_009762305.1
+  name: mZalCal1.pri
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/zalophus_californianus/Zalophus_californianus.mZalCal1.pri.116.gff3.gz
+    sum: 3101 14677
+    sha256: 8f0bd18dd07a367a9e1c047e3c0404a88383e3ff56c4e96cacc4212eea8a9157
+    md5: a8092381d4f1cbc0bd300091bcabafda
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/762/305/GCA_009762305.1_mZalCal1.pri/GCA_009762305.1_mZalCal1.pri_assembly_report.txt
+    md5: e61ec4602d2e229d88338981f3093f81
+    sha256: f9f7fe9e4461128fdd5e70a2785e038c95e3c08bde7801f502a299aad914d5f7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/zalophus_californianus/pep/Zalophus_californianus.mZalCal1.pri.pep.all.fa.gz
+    sum: 64863 8736
+    sha256: 3fba5008437118d95615770d42375ae9e3c22635366480768774fbab80a9c3f7
+    md5: 9f196f5ff055ff48cc3303a08f8d9e13
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_009762305.1. The RefSeq assembly pairs with GCA_009762305.2. The two hold different sequences. The entries share no aliases.

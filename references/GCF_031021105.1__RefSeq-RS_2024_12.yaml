@@ -1,0 +1,30 @@
+organism: Erythrolamprus reginae
+taxid: 121349
+assembly:
+  accession: GCF_031021105.1
+  name: rEryReg1.hap1
+  aliases: [GCA_031021105.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121349/GCF_031021105.1-RS_2024_12/GCF_031021105.1_rEryReg1.hap1_genomic.gff.gz
+    md5: 0a38e86494329bdfb40a8b9532f79b41
+    sha256: 9fac9a806aa7e2dc731cd16726a10c56bfd8e5856ef62089e1c3a0e3dc4443ba
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121349/GCF_031021105.1-RS_2024_12/GCF_031021105.1_rEryReg1.hap1_assembly_report.txt
+    md5: f406891f21dacab23149a356f96bbb14
+    sha256: f0812ecbba789c9f5ac7d7d1f00480e269afb6bb69cc5945f33edb4aef36a025
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/121349/GCF_031021105.1-RS_2024_12/GCF_031021105.1_rEryReg1.hap1_protein.faa.gz
+    md5: ee1555458857dacbb793ede10e8c56e4
+    sha256: 84f9fa4a54a5069d893a4f09ccf809edcef12b01d05fdb129b9b53d410183dcb
+    retrieved: "2026-12-07"

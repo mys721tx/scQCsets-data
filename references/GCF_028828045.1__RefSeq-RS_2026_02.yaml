@@ -1,0 +1,30 @@
+organism: Penicillium odoratum
+taxid: 1167516
+assembly:
+  accession: GCF_028828045.1
+  name: ASM2882804v1
+  aliases: [GCA_028828045.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643149.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028828045.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/045/GCF_028828045.1_ASM2882804v1/GCF_028828045.1_ASM2882804v1_genomic.gff.gz
+    md5: 514500f0470baacf76d8ab8e78e5872b
+    sha256: ee2edfd28c195dd842c0bb40bd061f372bca421454f4acbe31e22d38d8790b9f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/045/GCF_028828045.1_ASM2882804v1/GCF_028828045.1_ASM2882804v1_assembly_report.txt
+    md5: 1894504e66082d5d9475d00933cb2e3a
+    sha256: 1a8f1bd46a45c3895025293a33b41b4e101c31a8188b91340a7f4ec692a217a0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/045/GCF_028828045.1_ASM2882804v1/GCF_028828045.1_ASM2882804v1_protein.faa.gz
+    md5: b00430bdb7659df5d1604a3b8290d21a
+    sha256: 1ac9d328d2a08a5f6d4d8b13664d30afdc180b6dd9bfb1c2682b1bf4a5f1eb19
+    retrieved: "2026-12-07"

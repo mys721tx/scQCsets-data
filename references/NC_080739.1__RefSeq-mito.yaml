@@ -1,0 +1,21 @@
+organism: Marmota monax
+taxid: 9995
+assembly:
+  accession: NC_080739.1
+  name: NC_080739.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_080739.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Marmota monax isolate L192 mitochondrion, complete sequence, whole genome shotgun sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_080739.1&rettype=gff3&retmode=text
+    file: NC_080739.1.gff3
+    sha256: 601d179a2b73738b3ecacdc87b0eff078ac60685454f4332106d69a9da1da889
+    md5: a7b0806e69f30ef5bb126001e68f3ac4
+    retrieved: "2026-12-06"

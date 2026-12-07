@@ -1,0 +1,21 @@
+organism: Hydra vulgaris
+taxid: 6087
+assembly:
+  accession: NC_011220.1
+  name: NC_011220.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011220.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hydra magnipapillata mitochondrion chromosome 1, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011220.1&rettype=gff3&retmode=text
+    file: NC_011220.1.gff3
+    sha256: 2b1a43ae3ed525f1f6a50b043c3b90b6721dde5b3688208e60075bffb6df9117
+    md5: 319841acfdcea37cd386ea106c93be95
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Melanotaenia boesemani
+taxid: 1250792
+assembly:
+  accession: GCF_017639745.1
+  name: fMelBoe1.pri
+  aliases: [GCA_017639745.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM030249.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1250792/100/GCF_017639745.1_fMelBoe1.pri/GCF_017639745.1_fMelBoe1.pri_genomic.gff.gz
+    md5: fc5d67b6f7c3b39a074f74f3a6e81726
+    sha256: d64e3b942139bc93c78c2e8255f3e685085096586425bb9cdb14e964a087e78b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1250792/100/GCF_017639745.1_fMelBoe1.pri/GCF_017639745.1_fMelBoe1.pri_assembly_report.txt
+    md5: 0cea199d220f5331db027eecd24576fb
+    sha256: 358e6c56c29431ca4e22a25740413ac76120ba83c487b20d5c00421210b524af
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1250792/100/GCF_017639745.1_fMelBoe1.pri/GCF_017639745.1_fMelBoe1.pri_protein.faa.gz
+    md5: 33f69477f5f793a4776bd6041d3cfd71
+    sha256: 40946924a2f364c43473a747f9a6a82eb8084683db416ff86f254bf0c762ab3d
+    retrieved: "2026-12-07"

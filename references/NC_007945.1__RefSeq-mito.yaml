@@ -1,0 +1,21 @@
+organism: Physcomitrium patens
+taxid: 3218
+assembly:
+  accession: NC_007945.1
+  name: NC_007945.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007945.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Physcomitrella patens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007945.1&rettype=gff3&retmode=text
+    file: NC_007945.1.gff3
+    sha256: 4458656cd16ac6a44d9bbb6dca88ae40cc88f086decd2dfdb2e7502685794708
+    md5: 8b2646033d65fcb193320145345a283b
+    retrieved: "2026-12-06"

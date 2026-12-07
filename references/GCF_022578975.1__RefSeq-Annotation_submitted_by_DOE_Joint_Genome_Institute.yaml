@@ -1,0 +1,31 @@
+organism: Hypoxylon trugodes
+taxid: 326681
+assembly:
+  accession: GCF_022578975.1
+  name: Hyptru1
+  aliases: [GCA_022578975.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/578/975/GCF_022578975.1_Hyptru1/GCF_022578975.1_Hyptru1_genomic.gff.gz
+    md5: 71447e5698b6cfad21ca3efa8a447ca6
+    sha256: 58201c201ef5a2faa9a24ec0d8c62e085612672e1ef73891418fac0423a82970
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/578/975/GCF_022578975.1_Hyptru1/GCF_022578975.1_Hyptru1_assembly_report.txt
+    md5: 1973aed972b975143d227f372981ecc8
+    sha256: 963fd3320750c3b2becbf5143610db40c306f65e226f152066e13693eb4341e1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/578/975/GCF_022578975.1_Hyptru1/GCF_022578975.1_Hyptru1_protein.faa.gz
+    md5: 1b6ef2ca82b07047df4b5f731f8e990c
+    sha256: c15bc769c6a04bf63b38140dec2ff06361d1b3b6ee1389ff5735739bd90a0299
+    retrieved: "2026-12-07"

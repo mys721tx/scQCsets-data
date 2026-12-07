@@ -1,0 +1,31 @@
+organism: Dioscorea cayenensis subsp. rotundata
+taxid: 55577
+assembly:
+  accession: GCF_009730915.1
+  name: TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22 25.fasta
+  aliases: [GCA_009730915.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_024170.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55577/100/GCF_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta/GCF_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta_genomic.gff.gz
+    md5: 55f6e7e81a80b22f9c53e8ee8ea9428f
+    sha256: d75b173325c44fc869bb3fb8417710d8d55598d772787316be76f0cbfb315403
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55577/100/GCF_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta/GCF_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta_assembly_report.txt
+    md5: d9032b7066419987b605acff796bc6a8
+    sha256: 7f0cf9799dcb0342e1d95b777404f1bba94177a9bd6b7d7bd043c4b2817f8b34
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55577/100/GCF_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta/GCF_009730915.1_TDr96_F1_v2_PseudoChromosome.rev07_lg8_w22_25.fasta_protein.faa.gz
+    md5: 2bd1a9362ca3f602921f1922b636e6bb
+    sha256: 0170e0b29bf1c09bae797ea86f02cabf28a2907e91054e6d1845babf1cd1b4a2
+    retrieved: "2026-12-06"

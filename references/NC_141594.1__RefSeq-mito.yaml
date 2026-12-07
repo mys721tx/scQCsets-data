@@ -1,0 +1,21 @@
+organism: Apis cerana
+taxid: 7461
+assembly:
+  accession: NC_141594.1
+  name: NC_141594.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_141594.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Apis cerana isolate GH-2021 haplogroup K mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_141594.1&rettype=gff3&retmode=text
+    file: NC_141594.1.gff3
+    sha256: 01ae2afe316fc0cb7a5e91562f167f1b0191b72bd01b446862c908007d2df192
+    md5: 0af56c6254b345431707c38d03077e93
+    retrieved: "2026-12-06"

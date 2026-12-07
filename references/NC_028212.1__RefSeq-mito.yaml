@@ -1,0 +1,21 @@
+organism: Anopheles arabiensis
+taxid: 7173
+assembly:
+  accession: NC_028212.1
+  name: NC_028212.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028212.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles arabiensis voucher AARAB20150811V4 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028212.1&rettype=gff3&retmode=text
+    file: NC_028212.1.gff3
+    sha256: df6163781104438a8a841f978a0695f878cb8782a8f0e8e65cdb0cbdf3658571
+    md5: 2de8d923973544555e035cfb65ec9d33
+    retrieved: "2026-12-06"

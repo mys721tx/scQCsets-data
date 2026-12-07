@@ -1,0 +1,21 @@
+organism: Pneumocystis murina
+taxid: 263815
+assembly:
+  accession: NC_020332.1
+  name: NC_020332.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020332.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pneumocystis murina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020332.1&rettype=gff3&retmode=text
+    file: NC_020332.1.gff3
+    sha256: f87dc34deaa4962e8d7dc7242cdf031ac234dc9dc6b7afdb3fc7733d044c5afb
+    md5: 5fa36f919185f50543027fe31277905d
+    retrieved: "2026-12-07"

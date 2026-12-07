@@ -1,0 +1,28 @@
+organism: Mastomys coucha
+taxid: 35658
+assembly:
+  accession: GCF_008632895.1
+  name: UCSF_Mcou_1
+  aliases: [GCA_008632895.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_036018.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35658/100/GCF_008632895.1_UCSF_Mcou_1/GCF_008632895.1_UCSF_Mcou_1_genomic.gff.gz
+    md5: 9f89d64ec75c38914ea32082ee64762a
+    sha256: db4be55ba0d2ff194ba2a2db7f1cf12bed1dd21e98ec7a246731e47fe0f2adba
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35658/100/GCF_008632895.1_UCSF_Mcou_1/GCF_008632895.1_UCSF_Mcou_1_assembly_report.txt
+    md5: 7987b2de5c3d74beff9469f3da1448cf
+    sha256: b67f59f8ef30f9547035383ae62d5a534b8759c9a01bc7fdc2623007e0da57c1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35658/100/GCF_008632895.1_UCSF_Mcou_1/GCF_008632895.1_UCSF_Mcou_1_protein.faa.gz
+    md5: 887d03393008d3448437b541826294a0
+    sha256: 62612e9e4e356db93e13288ba4f15dfd6387366483c5e9049636ab414124248e
+    retrieved: "2026-12-06"

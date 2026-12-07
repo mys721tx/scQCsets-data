@@ -1,0 +1,21 @@
+organism: Dermacentor silvarum
+taxid: 543639
+assembly:
+  accession: NC_026552.1
+  name: NC_026552.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026552.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dermacentor silvarum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026552.1&rettype=gff3&retmode=text
+    file: NC_026552.1.gff3
+    sha256: 0780681b6ad45c952a5b84497fcc8b81bd78b88c94acec2195d6635a55291439
+    md5: 673153634d5bb373272a7ab577a35745
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Pholis gunnellus
+taxid: 56726
+assembly:
+  accession: NC_052755.1
+  name: NC_052755.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_052755.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pholis gunnellus isolate DM248 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_052755.1&rettype=gff3&retmode=text
+    file: NC_052755.1.gff3
+    sha256: c4ed3dd50b12312b002119e46516a5928708ef1bfb7dae08de4c1350367143dc
+    md5: 405af1577543484a0703b0a9c45e7a35
+    retrieved: "2026-12-07"

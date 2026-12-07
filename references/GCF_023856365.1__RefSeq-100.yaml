@@ -1,0 +1,30 @@
+organism: Brienomyrus brachyistius
+taxid: 42636
+assembly:
+  accession: GCF_023856365.1
+  name: BBRACH_0.4
+  aliases: [GCA_023856365.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM043696.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42636/100/GCF_023856365.1_BBRACH_0.4/GCF_023856365.1_BBRACH_0.4_genomic.gff.gz
+    md5: b9e12f978dbe375a89ebf2a4dd86ded1
+    sha256: 1dbdc1d5559e7e5047e776eeea0931765a5a12a1019368b846a681b520db0336
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42636/100/GCF_023856365.1_BBRACH_0.4/GCF_023856365.1_BBRACH_0.4_assembly_report.txt
+    md5: fe7106fae16d75871df805bb6028a3a9
+    sha256: b5bfc0f17972f128c9828f15946ea89b62765ee3cb9d204ec24657e028a5be7b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42636/100/GCF_023856365.1_BBRACH_0.4/GCF_023856365.1_BBRACH_0.4_protein.faa.gz
+    md5: 68e9f50c80592d6c8f85a6caf21267b5
+    sha256: 53cfcfb295fc82ed0f67d809df2818d2797ed6856992c00aead4cb64241244c2
+    retrieved: "2026-12-06"

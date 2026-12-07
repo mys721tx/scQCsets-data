@@ -1,0 +1,30 @@
+organism: Suhomyces tanzawaensis NRRL Y-17324
+taxid: 984487
+assembly:
+  accession: GCA_001661415.1
+  name: Canta1
+  aliases: [GCF_001661415.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/suhomyces_tanzawaensis_nrrl_y_17324_gca_001661415/Suhomyces_tanzawaensis_nrrl_y_17324_gca_001661415.Canta1.63.gff3.gz
+    sum: 48191 510
+    sha256: 407448efd69328bd920dd1f3c00028b3e8741b90e58509021cb678fb0550ccc6
+    md5: d054734386d238dca2115459667c57fd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/661/415/GCA_001661415.1_Canta1/GCA_001661415.1_Canta1_assembly_report.txt
+    md5: fd0fca1f21ae0469781476dc36a99160
+    sha256: 0262d229b87078f99616ce0a9dd43cd6b6e8cfae1a9c766b1da5659282a44fb5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/suhomyces_tanzawaensis_nrrl_y_17324_gca_001661415/pep/Suhomyces_tanzawaensis_nrrl_y_17324_gca_001661415.Canta1.pep.all.fa.gz
+    sum: 61525 1847
+    sha256: 011be2de4b750b6f8c23f35498addcab650f66459ee4716b743991ea8271f5f0
+    md5: b7a7231478f63ed89c7705029d5cc401
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Macrobrachium nipponense
+taxid: 159736
+assembly:
+  accession: GCA_015104395.2
+  name: ASM1510439v2
+  aliases: [GCF_015104395.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/macrobrachium_nipponense_gca015104395v2rs/Macrobrachium_nipponense_gca015104395v2rs.ASM1510439v2.63.gff3.gz
+    sum: 23127 11133
+    sha256: 41d50a31576ae69d367cf441966ded11cb8dfda0f088b265a7fc915babf75054
+    md5: c80d4202968c7de2cbf79375daebc650
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/104/395/GCA_015104395.2_ASM1510439v2/GCA_015104395.2_ASM1510439v2_assembly_report.txt
+    md5: f8368d9648bcaefa0d370ee147aa851e
+    sha256: 88e4a9bb32dc2692abdb8c2201888b68e480943adba1e6b122753c4ae704eef7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/macrobrachium_nipponense_gca015104395v2rs/pep/Macrobrachium_nipponense_gca015104395v2rs.ASM1510439v2.pep.all.fa.gz
+    sum: 35820 10288
+    sha256: 029ca35acbc6ace1f2b1246ec7b820a6d1e8e4fa9245d8879330c989e41d68b8
+    md5: 450db23548c1139ebdf0bb4ca1c16caa
+    retrieved: "2026-12-07"

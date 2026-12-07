@@ -1,0 +1,30 @@
+organism: Hansenula ciferrii
+taxid: 1041607
+assembly:
+  accession: GCA_000313485.1
+  name: ASM31348v1
+  aliases: [GCF_000313485.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/wickerhamomyces_ciferrii_gca_000313485/Wickerhamomyces_ciferrii_gca_000313485.ASM31348v1.63.gff3.gz
+    sum: 37675 498
+    sha256: b0c714911c8c7aaff4a9c589ad7a6ae90628861743cbd31873201b7a3b8fcf6a
+    md5: 3ea5390d5fc77f30dc2752124802af01
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/313/485/GCA_000313485.1_ASM31348v1/GCA_000313485.1_ASM31348v1_assembly_report.txt
+    md5: c8eaf86e782694150bc0eeff1ac7c361
+    sha256: cb07d07a10c168adc74ac8675cd21bf7c87babba9261125ec28766fc20f58f7f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/wickerhamomyces_ciferrii_gca_000313485/pep/Wickerhamomyces_ciferrii_gca_000313485.ASM31348v1.pep.all.fa.gz
+    sum: 15337 2191
+    sha256: 1b2cc713764aa82927a0934adb18bf4a8bb0ca831ba6695a5d464a0d9f168b98
+    md5: 5cd1db89027e1c73fe7e4628ef0191cf
+    retrieved: "2026-12-07"

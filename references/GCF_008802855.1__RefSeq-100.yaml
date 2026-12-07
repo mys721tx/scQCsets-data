@@ -1,0 +1,30 @@
+organism: Photinus pyralis
+taxid: 7054
+assembly:
+  accession: GCF_008802855.1
+  name: Ppyr1.3
+  aliases: [GCA_008802855.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7054/100/GCF_008802855.1_Ppyr1.3/GCF_008802855.1_Ppyr1.3_genomic.gff.gz
+    md5: 12cb23b3dedf168d6f6cafc76b472ab2
+    sha256: 2558c73a60f001615d6a138c540028f78d220eba6316ccb75630d22f89619637
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7054/100/GCF_008802855.1_Ppyr1.3/GCF_008802855.1_Ppyr1.3_assembly_report.txt
+    md5: 20aeb9971278fa1b6dab2ddc8f1e0613
+    sha256: f519d99cfbfd712f7f302d89056f91cf405d03a18afde703e3fc025db22da6e1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7054/100/GCF_008802855.1_Ppyr1.3/GCF_008802855.1_Ppyr1.3_protein.faa.gz
+    md5: d982bcd22826d4be8222aa382c654540
+    sha256: b3f217b14eb6f3853dd0fe003f21ede40616b3bc7102d8aa7cb87535445d361e
+    retrieved: "2026-12-06"

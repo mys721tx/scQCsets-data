@@ -1,0 +1,30 @@
+organism: Temnothorax americanus
+taxid: 1964332
+assembly:
+  accession: GCF_048541705.1
+  name: ASM4854170v1
+  aliases: [GCA_048541705.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1964332/GCF_048541705.1-RS_2025_09/GCF_048541705.1_ASM4854170v1_genomic.gff.gz
+    md5: 8371d7e610b898ed23a1d0339a5dbd9a
+    sha256: e10d6dc9f9e57fd04c9a2d12beb3dbaf080957547e048142cebd79921a90bb13
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1964332/GCF_048541705.1-RS_2025_09/GCF_048541705.1_ASM4854170v1_assembly_report.txt
+    md5: 15bbbfae1c4535fc2c56bdc2e7e83b85
+    sha256: da9fe6932d11b4a94fa981c6209761479607f6eec986b82bd65fb2ccce61bcca
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1964332/GCF_048541705.1-RS_2025_09/GCF_048541705.1_ASM4854170v1_protein.faa.gz
+    md5: f4bfe02cfb316cea525c3ce0a2fbac6f
+    sha256: ce917e4711d2b3111b8659d39e894d25be00865afbc6fcf94830712ed959ab4b
+    retrieved: "2026-12-07"

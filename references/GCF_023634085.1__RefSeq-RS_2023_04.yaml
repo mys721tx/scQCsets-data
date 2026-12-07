@@ -1,0 +1,28 @@
+organism: Falco cherrug
+taxid: 345164
+assembly:
+  accession: GCF_023634085.1
+  name: bFalChe1.pri
+  aliases: [GCA_023634085.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: NC_026715.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345164/GCF_023634085.1-RS_2023_04/GCF_023634085.1_bFalChe1.pri_genomic.gff.gz
+    md5: 8b879eef655c1bffae2e2ece0fe515c9
+    sha256: e441dd0f8a318f63caba29ffd320a60d7eb0aaf6a61372da0f60047f0c7b3bd6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345164/GCF_023634085.1-RS_2023_04/GCF_023634085.1_bFalChe1.pri_assembly_report.txt
+    md5: 39a6fdecbee52cda1482fd86ce7ef4ae
+    sha256: 1700fa6842b15d0d89e433d1746a50e8d9908153ebba0dacc52490209d38e0a1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345164/GCF_023634085.1-RS_2023_04/GCF_023634085.1_bFalChe1.pri_protein.faa.gz
+    md5: b4eb67de388c7d583a24ffb3c5e00d72
+    sha256: 6e2c97e31b895ab914ea0ab7f82eef23c0e167c445295c6e9d8a927f56764749
+    retrieved: "2026-12-07"

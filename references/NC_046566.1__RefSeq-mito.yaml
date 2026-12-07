@@ -1,0 +1,21 @@
+organism: Fusarium pseudograminearum
+taxid: 101028
+assembly:
+  accession: NC_046566.1
+  name: NC_046566.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_046566.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fusarium pseudograminearum voucher CS3220 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_046566.1&rettype=gff3&retmode=text
+    file: NC_046566.1.gff3
+    sha256: 8a75118c3b6817a16f4b5199cb1bb25130aca710429171eb69aa3744d0968a14
+    md5: f2cfcd09c5faec7fc17fb81f5e14130c
+    retrieved: "2026-12-07"

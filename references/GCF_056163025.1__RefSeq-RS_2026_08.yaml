@@ -1,0 +1,31 @@
+organism: Triticum urartu
+taxid: 4572
+assembly:
+  accession: GCF_056163025.1
+  name: HENAU_Tu73
+  aliases: [GCA_056163025.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+plastid: NC_021762.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4572/GCF_056163025.1-RS_2026_08/GCF_056163025.1_HENAU_Tu73_genomic.gff.gz
+    md5: db252e207d4be2020a34e3a38338de0d
+    sha256: db7722b6295cfdbb5a3465e2441ff1b714bec7f0ae1a993cc801e03423834514
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4572/GCF_056163025.1-RS_2026_08/GCF_056163025.1_HENAU_Tu73_assembly_report.txt
+    md5: 30ce4001ec1f950cfa66e8444d1d501e
+    sha256: 51f913e77f4309e142d26726821f01f860139af200ceeac31e7991c5cf0cfca3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4572/GCF_056163025.1-RS_2026_08/GCF_056163025.1_HENAU_Tu73_protein.faa.gz
+    md5: 4f8eb7da0c3ecbcfd4c303b4ae7273e4
+    sha256: 3b333b426986ab06ad88c46388d4f735db73600c7fae074328b0c750e935beba
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Protobothrops mucrosquamatus
+taxid: 103944
+assembly:
+  accession: GCF_001527695.2
+  name: P.Mucros_1.0
+  aliases: [GCA_001527695.3]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_021412.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103944/101/GCF_001527695.2_P.Mucros_1.0/GCF_001527695.2_P.Mucros_1.0_genomic.gff.gz
+    md5: f34bd7d85f7fbfaae73e50ca2b549866
+    sha256: ec6a17766d08f08a625e2565f8d8b015e93e43c5ea37b76cbd6e0d9f33a98630
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103944/101/GCF_001527695.2_P.Mucros_1.0/GCF_001527695.2_P.Mucros_1.0_assembly_report.txt
+    md5: 75f190cd6c1841db1f7dcda88b434bf4
+    sha256: db3bbadbdb931183ce7d1f50bb178ad108464299ec5eb0cf3577194cefb5a23a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/103944/101/GCF_001527695.2_P.Mucros_1.0/GCF_001527695.2_P.Mucros_1.0_protein.faa.gz
+    md5: bccef3f26934a5a65dcc1c4fd8ac6211
+    sha256: 3416b2f63484bb687cfde6d87fb8d30304dfac7025b6433d09255ff7aaa88a11
+    retrieved: "2026-12-07"

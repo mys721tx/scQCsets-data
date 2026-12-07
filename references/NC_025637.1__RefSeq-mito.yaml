@@ -1,0 +1,21 @@
+organism: Vanellus vanellus
+taxid: 100859
+assembly:
+  accession: NC_025637.1
+  name: NC_025637.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025637.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vanellus vanellus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025637.1&rettype=gff3&retmode=text
+    file: NC_025637.1.gff3
+    sha256: 741b45e132fa55829d9a29620a8ae5cdd762bce9e63548f3ce42800b06ecc201
+    md5: c8f025b5f654037ba45eb84c6ffd06c2
+    retrieved: "2026-12-07"

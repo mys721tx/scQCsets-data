@@ -1,0 +1,21 @@
+organism: Botryllus schlosseri
+taxid: 30301
+assembly:
+  accession: NC_021463.1
+  name: NC_021463.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021463.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Botryllus schlosseri complete mitochondrial genome, isolate sc6a-b". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021463.1&rettype=gff3&retmode=text
+    file: NC_021463.1.gff3
+    sha256: b027eedf8aaddf78bef3cb3e784c7897a250e131298f802c73f2de70b832de80
+    md5: 68b7f56dc93f12822361c554142d482e
+    retrieved: "2026-12-06"

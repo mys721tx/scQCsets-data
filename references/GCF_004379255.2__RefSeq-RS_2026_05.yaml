@@ -1,0 +1,30 @@
+organism: Salvia splendens
+taxid: 180675
+assembly:
+  accession: GCF_004379255.2
+  name: SspV2
+  aliases: [GCA_004379255.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM031494.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180675/GCF_004379255.2-RS_2026_05/GCF_004379255.2_SspV2_genomic.gff.gz
+    md5: 2600c88c3233eedeb547485bfd4ac873
+    sha256: 36f1947015fe955e8ba6aa67692b428d8fde6e40390dfb141ac14f2a780035c3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180675/GCF_004379255.2-RS_2026_05/GCF_004379255.2_SspV2_assembly_report.txt
+    md5: 36098c276f9be523abbf4f26d662ea73
+    sha256: 9512f57442f2913fa54d88504d3bb28d1de43a545467f4f02a5f920b0fe1d902
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/180675/GCF_004379255.2-RS_2026_05/GCF_004379255.2_SspV2_protein.faa.gz
+    md5: 30835f6bdbb00b8a53cf2d15fa6791c8
+    sha256: 93a6e29971ae8397711e6ed4213f698783ddce43e95a6942fab7ec24376c7c70
+    retrieved: "2026-12-07"

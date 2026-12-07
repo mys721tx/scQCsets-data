@@ -1,0 +1,30 @@
+organism: Microplitis mediator
+taxid: 375433
+assembly:
+  accession: GCA_029852145.1
+  name: iyMicMedi2.1
+  aliases: [GCF_029852145.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/microplitis_mediator_gca029852145v1rs/Microplitis_mediator_gca029852145v1rs.iyMicMedi2.1.63.gff3.gz
+    sum: 12619 5012
+    sha256: a997763f18ce4f775455b1d73c585d6aae57be00cf1e31f3799fff78f35205bd
+    md5: 5ce6791b8a12f829f294243d8cde21f6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/029/852/145/GCA_029852145.1_iyMicMedi2.1/GCA_029852145.1_iyMicMedi2.1_assembly_report.txt
+    md5: 5d5c01dfca1996513d1c0a5ee22c6ec4
+    sha256: 67d4e73b3392acbed8c331700a5e0dc5a9b98e93d1977406f71c678799d37ba2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/microplitis_mediator_gca029852145v1rs/pep/Microplitis_mediator_gca029852145v1rs.iyMicMedi2.1.pep.all.fa.gz
+    sum: 55535 6217
+    sha256: 523bd3623351c019ff5c43e8a225c9de1143f20f8950a6d56b022f6e81c3430a
+    md5: 90471ede108a974121c7ab252c107b14
+    retrieved: "2026-12-07"

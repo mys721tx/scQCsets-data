@@ -1,0 +1,28 @@
+organism: Petromyzon marinus
+taxid: 7757
+assembly:
+  accession: GCF_048934315.1
+  name: UKy_Petmar_22M1.pri1.0
+  aliases: [GCA_048934315.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NC_001626.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7757/GCF_048934315.1-RS_2025_08/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_genomic.gff.gz
+    md5: fb37517d8a8485ef7a9c9836cc12dc64
+    sha256: 438c3e0b0ce10220c59dba47c7db2a5c6cfef3f3400ca218b7ca01bb73b4d52f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7757/GCF_048934315.1-RS_2025_08/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_assembly_report.txt
+    md5: 59c9464096492477628ddf840d49d556
+    sha256: 2f5e4ce7e0326d390f272bde51552ae3f29fa1495d8fd2cb3e85222313dddff4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7757/GCF_048934315.1-RS_2025_08/GCF_048934315.1_UKy_Petmar_22M1.pri1.0_protein.faa.gz
+    md5: eaf4f8cb770235fc0a15e61ef1a49c7f
+    sha256: 3b7066b245c1d55d810966e74c697c79a03c88d801a104b3b0bb588f77a81dae
+    retrieved: "2026-12-06"

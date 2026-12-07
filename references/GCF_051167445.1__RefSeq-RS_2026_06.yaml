@@ -1,0 +1,30 @@
+organism: Perissodus microlepis
+taxid: 32509
+assembly:
+  accession: GCF_051167445.1
+  name: ASM5116744v1
+  aliases: [GCA_051167445.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32509/GCF_051167445.1-RS_2026_06/GCF_051167445.1_ASM5116744v1_genomic.gff.gz
+    md5: b74b25f11239e452dbfa5acf2c242605
+    sha256: bc51e967b6ad3f40290a5918e518cb35d6dd2b711cc829e5a8d25146b07a799a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32509/GCF_051167445.1-RS_2026_06/GCF_051167445.1_ASM5116744v1_assembly_report.txt
+    md5: dafe4b1e8789001c24048c97417c6d7a
+    sha256: cb0bce371ee5b7d5a6791ff4f3bc94e67d82fc0352503c4c093d8a0b2d90439c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32509/GCF_051167445.1-RS_2026_06/GCF_051167445.1_ASM5116744v1_protein.faa.gz
+    md5: 71d2f02218aeb01ef02e15bd06a84de8
+    sha256: ee89dc6ca5a871adbb8cfa2d10eaf1ff28374acccfa0ab8bd3d8bcfa86970a76
+    retrieved: "2026-12-06"

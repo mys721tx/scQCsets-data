@@ -1,0 +1,21 @@
+organism: Prionailurus bengalensis
+taxid: 37029
+assembly:
+  accession: NC_028301.1
+  name: NC_028301.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028301.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Prionailurus bengalensis isolate PBE_44 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028301.1&rettype=gff3&retmode=text
+    file: NC_028301.1.gff3
+    sha256: 65f4c867f625e793af4c1ac0602f5daaf93eefd633262aebcd8e340deedb6f89
+    md5: 3a0e8d5f6ed986e785f22d92e45955bf
+    retrieved: "2026-12-06"

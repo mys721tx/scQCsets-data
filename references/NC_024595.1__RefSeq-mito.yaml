@@ -1,0 +1,21 @@
+organism: Aythya fuligula
+taxid: 219594
+assembly:
+  accession: NC_024595.1
+  name: NC_024595.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024595.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aythya fuligula voucher JS04 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024595.1&rettype=gff3&retmode=text
+    file: NC_024595.1.gff3
+    sha256: 485debe0587e8ec93d3fa9073e022e3a529c80299018432eeb52260822c257d7
+    md5: d71b99c1ed762d662546cf5970289f48
+    retrieved: "2026-12-07"

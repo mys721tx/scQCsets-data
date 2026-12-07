@@ -1,0 +1,30 @@
+organism: Colletotrichum jinshuiense
+taxid: 2283408
+assembly:
+  accession: GCF_051148585.1
+  name: ASM5114858v1
+  aliases: [GCA_051148585.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: NC_088548.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_051148585.1-RS_2026_05. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/148/585/GCF_051148585.1_ASM5114858v1/GCF_051148585.1_ASM5114858v1_genomic.gff.gz
+    md5: c0390d76f1ea2fd98c9d35b098c67e7a
+    sha256: 8b5a012f482b2eb41737e6d3d62b3259e3a681613452f7913d465dd17f3f47c6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/148/585/GCF_051148585.1_ASM5114858v1/GCF_051148585.1_ASM5114858v1_assembly_report.txt
+    md5: 2de9eddf0ba0c7a6542fa289035b38fb
+    sha256: a9b6f2946bc8831623c20ca306fecba9147988891917dedf192cf1d6ac959acb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/051/148/585/GCF_051148585.1_ASM5114858v1/GCF_051148585.1_ASM5114858v1_protein.faa.gz
+    md5: 97550361010d77273e9399a90a94bb84
+    sha256: c6d901a5314fbd079429a72bf9eda3a6d66d0c7a082f03498eb2561f5d87c8fb
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Fusarium oxysporum Fo47
+taxid: 660027
+assembly:
+  accession: GCA_013085055.1
+  name: ASM1308505v1
+  aliases: [GCF_013085055.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/fusarium_oxysporum_fo47_gca_013085055/Fusarium_oxysporum_fo47_gca_013085055.ASM1308505v1.63.gff3.gz
+    sum: 42428 1715
+    sha256: 215969a5596b5a76e8485fa976451bb15a3d7f9da065b86f80ae5f1be06a8512
+    md5: edd225c13d8d0ff041b823a868cbb274
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/085/055/GCA_013085055.1_ASM1308505v1/GCA_013085055.1_ASM1308505v1_assembly_report.txt
+    md5: fec596f1a9e7110e650851727ab331b6
+    sha256: db85db71d96418743dd6eb66d18bd5fafa29f8e83b0f44dd20353fac20351e6b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/fusarium_oxysporum_fo47_gca_013085055/pep/Fusarium_oxysporum_fo47_gca_013085055.ASM1308505v1.pep.all.fa.gz
+    sum: 21353 5402
+    sha256: 83845a8dac19a0a4da0c7fccb4df231c341a295c3b0818bd2f2c9b2f5bd6d55d
+    md5: fddbd9eedc23e216a97429c45fef4952
+    retrieved: "2026-12-06"

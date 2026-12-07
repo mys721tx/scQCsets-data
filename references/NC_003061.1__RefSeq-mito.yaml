@@ -1,0 +1,21 @@
+organism: Spizellomyces punctatus
+taxid: 109760
+assembly:
+  accession: NC_003061.1
+  name: NC_003061.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003061.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Spizellomyces punctatus mitochondrion chromosome 2, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003061.1&rettype=gff3&retmode=text
+    file: NC_003061.1.gff3
+    sha256: c12da393ce4f83b174ed0262ca65e7a9f9f97465d42b42b7d499640ddeb1a6fd
+    md5: 7589c598bddfd3e2c669631cec0a3858
+    retrieved: "2026-12-07"

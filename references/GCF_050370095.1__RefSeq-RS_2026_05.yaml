@@ -1,0 +1,31 @@
+organism: Fusarium phalaenopsidis
+taxid: 3417454
+assembly:
+  accession: GCF_050370095.1
+  name: ASM5037009v1
+  aliases: [GCA_050370095.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_050370095.1-RS_2026_05. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/370/095/GCF_050370095.1_ASM5037009v1/GCF_050370095.1_ASM5037009v1_genomic.gff.gz
+    md5: 04d4b909f3e6b7d52cebd3a1f0d2421b
+    sha256: 54f26ea5c58fa7824aea197db9df09725578b35e953f7fe60e26c9acd77852ea
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/370/095/GCF_050370095.1_ASM5037009v1/GCF_050370095.1_ASM5037009v1_assembly_report.txt
+    md5: dad94c4822cd8f8cb7addaa4fc076ea8
+    sha256: 0bab6119c40028ce95bee12c925f126af5d8fbac355caee492b0ff1055024a3f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/370/095/GCF_050370095.1_ASM5037009v1/GCF_050370095.1_ASM5037009v1_protein.faa.gz
+    md5: f90c20e8a04a52ca053e2ce4702da2d9
+    sha256: 9962772d084f9b9038b49a8302673b7b1da5e33600cb00bd0b07ed8ce16ebcb7
+    retrieved: "2026-12-07"

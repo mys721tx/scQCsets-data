@@ -1,0 +1,30 @@
+organism: Formica exsecta
+taxid: 72781
+assembly:
+  accession: GCF_003651465.1
+  name: ASM365146v1
+  aliases: [GCA_003651465.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72781/100/GCF_003651465.1_ASM365146v1/GCF_003651465.1_ASM365146v1_genomic.gff.gz
+    md5: cb73d0f9a51fb44e9465974b45386db9
+    sha256: 70da3c90a0d47c1ae6d6f44e75dfcb1f0dbbad904521a75ee1908a0bda63dafd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72781/100/GCF_003651465.1_ASM365146v1/GCF_003651465.1_ASM365146v1_assembly_report.txt
+    md5: 99d66120849ea14c0bc5f26644c000bf
+    sha256: f65b08d3151c508873235331a864dd30b50c8807f71fdefefa009c6c9aaa945b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72781/100/GCF_003651465.1_ASM365146v1/GCF_003651465.1_ASM365146v1_protein.faa.gz
+    md5: 15b2940b9eed6e5a9fa06cf95df32bd8
+    sha256: 8dd2def8d37a09e33b661bcdebb9064ff446c68a1653933bb22a310493b11fea
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Kogia breviceps
+taxid: 27615
+assembly:
+  accession: NC_005272.1
+  name: NC_005272.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005272.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Kogia breviceps mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005272.1&rettype=gff3&retmode=text
+    file: NC_005272.1.gff3
+    sha256: 39900a32881f0adaac10dc2a9cd72f1583bbc0c01c4ad7d1252170c4281f2bdc
+    md5: ea97ac9ba82f45552abda84c8e46dca3
+    retrieved: "2026-12-06"

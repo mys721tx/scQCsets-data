@@ -1,0 +1,30 @@
+organism: Candidozyma haemuli
+taxid: 45357
+assembly:
+  accession: GCF_002926055.2
+  name: CanHae_1.0
+  aliases: [GCA_002926055.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Centers_for_Disease_Control_and_Prevention
+mito: NW_021316577.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Centers for Disease Control and Prevention. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/926/055/GCF_002926055.2_CanHae_1.0/GCF_002926055.2_CanHae_1.0_genomic.gff.gz
+    md5: 366684ef360b7561da9b363538cb54fa
+    sha256: 6271517cf98c28487d1ef71d6c5e9e737e166cf307bcd45b64a55a03b1c81593
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/926/055/GCF_002926055.2_CanHae_1.0/GCF_002926055.2_CanHae_1.0_assembly_report.txt
+    md5: 58a1d39fad623e4a1c574abb3432f94a
+    sha256: 9defd0dfde615d65dd6c48b8de51bf4c8950b2ce7141dd4bd35825b652738f19
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/926/055/GCF_002926055.2_CanHae_1.0/GCF_002926055.2_CanHae_1.0_protein.faa.gz
+    md5: 8d6683bec4fe634eae46133f61175f83
+    sha256: e173ea598667f149cbb0d6c77198f8d902322c583ae91812328cf745004a14cc
+    retrieved: "2026-12-06"

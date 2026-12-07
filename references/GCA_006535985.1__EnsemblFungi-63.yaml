@@ -1,0 +1,30 @@
+organism: Synchytrium microbalum
+taxid: 1806994
+assembly:
+  accession: GCA_006535985.1
+  name: ASM653598v1
+  aliases: [GCF_006535985.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_chytridiomycota1_collection/synchytrium_microbalum_gca_006535985/Synchytrium_microbalum_gca_006535985.ASM653598v1.63.gff3.gz
+    sum: 24728 1329
+    sha256: db469cc4b01f038b6f23d40c361acb3ffe3b1f256cf33357a38d7bf6ae4ce7fc
+    md5: 12ecb2a90d4009fbc7e60e1254ece3b9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/006/535/985/GCA_006535985.1_ASM653598v1/GCA_006535985.1_ASM653598v1_assembly_report.txt
+    md5: 559a4a7b7964dad6c31aacd1aa994cac
+    sha256: 99b583b4a6fbb64579ef828262a185a40407ae2b21e5b8265b3657bc3b787493
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_chytridiomycota1_collection/synchytrium_microbalum_gca_006535985/pep/Synchytrium_microbalum_gca_006535985.ASM653598v1.pep.all.fa.gz
+    sum: 33992 2351
+    sha256: a7543441da41d1afcf68ebc58f47d3407e685cbcc3d48f66b75f7c45ad45e28c
+    md5: f4c8924b965aa33d6ef1b2f4d2743ad7
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Chironomus tepperi
+taxid: 113505
+assembly:
+  accession: NC_016167.1
+  name: NC_016167.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016167.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chironomus tepperi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016167.1&rettype=gff3&retmode=text
+    file: NC_016167.1.gff3
+    sha256: 0953c3a514ced8a8ce8450c9d416dbc66dfd5b28410895d35e4b11d2a35871c3
+    md5: 26136ccd44cc239a7da47ac88d18e36a
+    retrieved: "2026-12-07"

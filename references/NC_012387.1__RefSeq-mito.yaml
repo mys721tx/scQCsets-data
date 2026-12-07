@@ -1,0 +1,21 @@
+organism: Mus musculus castaneus
+taxid: 10091
+assembly:
+  accession: NC_012387.1
+  name: NC_012387.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012387.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mus musculus castaneus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012387.1&rettype=gff3&retmode=text
+    file: NC_012387.1.gff3
+    sha256: af6bcd27c4c8ad4037e4db218cd01136f8aa2ef2789532605faa141c5de98a18
+    md5: 14f5902aa2e4c32d04c3e3da7dc42bac
+    retrieved: "2026-12-06"

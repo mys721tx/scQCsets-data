@@ -1,0 +1,28 @@
+organism: Eublepharis macularius
+taxid: 481883
+assembly:
+  accession: GCF_028583425.1
+  name: MPM_Emac_v1.0
+  aliases: [GCA_028583425.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_033383.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/481883/GCF_028583425.1-RS_2023_03/GCF_028583425.1_MPM_Emac_v1.0_genomic.gff.gz
+    md5: 738e2ccf10a50fe951f3288fc7f74f66
+    sha256: 8d0f2a1866f822fff4ad62b36e148ccf8f6df0d114da6a95b79ac642d4f012d0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/481883/GCF_028583425.1-RS_2023_03/GCF_028583425.1_MPM_Emac_v1.0_assembly_report.txt
+    md5: 9e26f8b595a6646aa7db743ab8f8d429
+    sha256: 46c2608a300302b01990aa47a9fdd533b58b73d8055be43160f1de9375d6728a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/481883/GCF_028583425.1-RS_2023_03/GCF_028583425.1_MPM_Emac_v1.0_protein.faa.gz
+    md5: 0ecfb9b4ffdbceb8c7e232d53199b05a
+    sha256: 9531afa587c47313e678da49a2f1c3c2e29157e81dbadf265a0d53c7b9befda4
+    retrieved: "2026-12-07"

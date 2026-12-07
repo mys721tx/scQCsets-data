@@ -1,0 +1,29 @@
+organism: Glycine soja
+taxid: 3848
+assembly:
+  accession: GCF_004193775.1
+  name: ASM419377v2
+  aliases: [GCA_004193775.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_039768.1
+plastid: NC_022868.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3848/100/GCF_004193775.1_ASM419377v2/GCF_004193775.1_ASM419377v2_genomic.gff.gz
+    md5: c8dcea93585cb0dbaa3d10f7bb231092
+    sha256: 946c4578efdfc8714a4c9ab978d632cdac4bd9ebec813ab22264949e8f089922
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3848/100/GCF_004193775.1_ASM419377v2/GCF_004193775.1_ASM419377v2_assembly_report.txt
+    md5: 4a3becf71486a9c9f631d66d3f730f61
+    sha256: e873f389d96fe2382696828cc92631db078faef0572a811ed9734779c4c73d90
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3848/100/GCF_004193775.1_ASM419377v2/GCF_004193775.1_ASM419377v2_protein.faa.gz
+    md5: 8fabd3be6e17779b108aa07629dc0edd
+    sha256: e3f775ee27698dc80f0fcf3caafff672b304188c948fc83801deb86b58faf0a4
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Entamoeba histolytica HM-1:IMSS
+taxid: 294381
+assembly:
+  accession: GCF_000208925.1
+  name: JCVI-ESG2-1.0
+  aliases: [GCA_000208925.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_J._Craig_Venter_Institute_(TIGR)
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by J. Craig Venter Institute (TIGR). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/208/925/GCF_000208925.1_JCVI_ESG2_1.0/GCF_000208925.1_JCVI_ESG2_1.0_genomic.gff.gz
+    md5: 01c2487bf898d4639913cdf7a2f22f69
+    sha256: 04863566b02cd769f42b9991de50e77cbfb7a4e6bbc743adf6b0f7459bbfc002
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/208/925/GCF_000208925.1_JCVI_ESG2_1.0/GCF_000208925.1_JCVI_ESG2_1.0_assembly_report.txt
+    md5: 117c4df2fe4f698a069a3d150379cb23
+    sha256: 1c0e8fcf58d3afa10c97dd2ad83a2c0ecc2ac2d6eba8ba2752ae41941f70ba8e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/208/925/GCF_000208925.1_JCVI_ESG2_1.0/GCF_000208925.1_JCVI_ESG2_1.0_protein.faa.gz
+    md5: 590f3cbd562baab67683788406707e11
+    sha256: e4ae8eb60bafd47201e42dd5eb006f6871265323e05c7970de20abfe163bc680
+    retrieved: "2026-12-06"

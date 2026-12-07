@@ -1,0 +1,30 @@
+organism: Argentina anserina
+taxid: 57926
+assembly:
+  accession: GCF_933775445.1
+  name: drPotAnse1.1
+  aliases: [GCA_933775445.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OW176988.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57926/GCF_933775445.1-RS_2024_04/GCF_933775445.1_drPotAnse1.1_genomic.gff.gz
+    md5: 189e2320068686a100ad232744cdb6dd
+    sha256: 37a6b4df0933d3a63f4bded5ad5a7500c34a6b60f01d80cd90ec5791c97a2969
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57926/GCF_933775445.1-RS_2024_04/GCF_933775445.1_drPotAnse1.1_assembly_report.txt
+    md5: 5c5f652f21705d5cf43a9a7a2020b8a5
+    sha256: ce67b9b4399c76f57691f880d64aad7daf546e27210355dae78f06273e835985
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/57926/GCF_933775445.1-RS_2024_04/GCF_933775445.1_drPotAnse1.1_protein.faa.gz
+    md5: fdcf07e6de12d0bb882535d05d2e591d
+    sha256: a851c8da952d2f7ff2328a202dea0ff8850e000f9f3fbbaea07f8d2432a7d7f9
+    retrieved: "2026-12-07"

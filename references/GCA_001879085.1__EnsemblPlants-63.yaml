@@ -1,0 +1,30 @@
+organism: Nicotiana attenuata
+taxid: 49451
+assembly:
+  accession: GCA_001879085.1
+  name: NIATTr2
+  aliases: [GCF_001879085.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/nicotiana_attenuata/Nicotiana_attenuata.NIATTr2.63.gff3.gz
+    sum: 45572 7648
+    sha256: 34c16f51dabb39aa69c66849d91658fc51a430d04e5d2123cdb164fc062ea185
+    md5: e2e7b8ff6363a385847568421840e270
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/879/085/GCA_001879085.1_NIATTr2/GCA_001879085.1_NIATTr2_assembly_report.txt
+    md5: b041a147b448718b20b7fcd82acbe1f8
+    sha256: c835e5711c879998c43e9f4f14b576cb8660bfa0e3e36c000108de4607dd3ee7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/nicotiana_attenuata/pep/Nicotiana_attenuata.NIATTr2.pep.all.fa.gz
+    sum: 20776 8424
+    sha256: 5c79fd7e69f93162ac25cac84ae78932c50b22052fdca2b86948644b012f2e42
+    md5: 4677f10dab937b88abb5985894710074
+    retrieved: "2026-12-07"

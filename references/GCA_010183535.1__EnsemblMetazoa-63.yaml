@@ -1,0 +1,30 @@
+organism: Caenorhabditis remanei
+taxid: 31234
+assembly:
+  accession: GCA_010183535.1
+  name: CRPX506
+  aliases: [GCF_010183535.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/caenorhabditis_remanei_gca010183535v1rs/Caenorhabditis_remanei_gca010183535v1rs.CRPX506.63.gff3.gz
+    sum: 39934 4231
+    sha256: dd9b58290e98d3538c8852a952fdef2f797ffc67a6ad8ceeadb9ad23e37ad0be
+    md5: f6b04491e12b0c920c9632ff18e32899
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/010/183/535/GCA_010183535.1_CRPX506/GCA_010183535.1_CRPX506_assembly_report.txt
+    md5: acadae6dbe851553da7ebd72213240c7
+    sha256: a407ecd3d469cd98d3a30c3398df0e82fdee077c652b31a9194a30eedf55fc03
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/caenorhabditis_remanei_gca010183535v1rs/pep/Caenorhabditis_remanei_gca010183535v1rs.CRPX506.pep.all.fa.gz
+    sum: 25666 6750
+    sha256: 65d52b79e6569b8a559fd25b9bc3301837c57be8a4ef1c6b1c63fd7ddf373e60
+    md5: ddcb4bd8885dfc3d175de44ef87611f0
+    retrieved: "2026-12-06"

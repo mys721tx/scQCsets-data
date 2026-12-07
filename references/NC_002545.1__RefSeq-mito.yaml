@@ -1,0 +1,21 @@
+organism: Schistosoma mansoni
+taxid: 6183
+assembly:
+  accession: NC_002545.1
+  name: NC_002545.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002545.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schistosoma mansoni mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002545.1&rettype=gff3&retmode=text
+    file: NC_002545.1.gff3
+    sha256: bd9c2d1af374fe7ab0855e79e6549798615788048cb0bc4514933ce941c32ffa
+    md5: 0419e562c638745171e6adcd5c93bb69
+    retrieved: "2026-12-06"

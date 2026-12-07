@@ -1,0 +1,30 @@
+organism: Kockovaella imperatae
+taxid: 4999
+assembly:
+  accession: GCA_002102565.1
+  name: Kocim1
+  aliases: [GCF_002102565.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/kockovaella_imperatae_gca_002102565/Kockovaella_imperatae_gca_002102565.Kocim1.63.gff3.gz
+    sum: 62257 1511
+    sha256: 7e1c7ac719914c1284b39835ff7fd87cd6337d6ba1fd3ad261615856d4b8e9c5
+    md5: 901416c1b0591b8a67224f43254b58f6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/102/565/GCA_002102565.1_Kocim1/GCA_002102565.1_Kocim1_assembly_report.txt
+    md5: f97db892cdfc7e8a835c55378758b5df
+    sha256: 0107b0e50a1ecf80d3524b86b0c1d491d998e6c8fa1ff7118ec598b01f84ce6e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/kockovaella_imperatae_gca_002102565/pep/Kockovaella_imperatae_gca_002102565.Kocim1.pep.all.fa.gz
+    sum: 56636 2477
+    sha256: fc1fd827276fdda3041e59f9c8d5698db2fda4ee2003abcd1532d7461cdebd15
+    md5: e8b1347420f9053ded21d1abc6dd7809
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Mus musculus molossinus
+taxid: 57486
+assembly:
+  accession: NC_006915.1
+  name: NC_006915.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006915.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mus musculus molossinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006915.1&rettype=gff3&retmode=text
+    file: NC_006915.1.gff3
+    sha256: 1cf8de5bbd00615bd5c3f96e96a6deb5ad8c4f422a4bb1075656b4d50fab2a20
+    md5: f81a4058b116df5a371e21681a8991bb
+    retrieved: "2026-12-06"

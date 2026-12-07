@@ -1,0 +1,30 @@
+organism: Paroedura picta
+taxid: 143630
+assembly:
+  accession: GCF_049243985.1
+  name: Ppicta_v3.0
+  aliases: [GCA_049243985.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM110994.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143630/GCF_049243985.1-RS_2025_09/GCF_049243985.1_Ppicta_v3.0_genomic.gff.gz
+    md5: b7da1cd5e553d6467efc1c545e3af387
+    sha256: 16ec12e728f3da5315209add336d307c9122b6b15a9529e9c9b5b7e14ed56ba3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143630/GCF_049243985.1-RS_2025_09/GCF_049243985.1_Ppicta_v3.0_assembly_report.txt
+    md5: 88b5fd708a57230a0d7dd3ce7ee548c6
+    sha256: 30d8bd080f9a3c9f9c608ec606407a5623c2de195084b928107131a385eca45b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143630/GCF_049243985.1-RS_2025_09/GCF_049243985.1_Ppicta_v3.0_protein.faa.gz
+    md5: 9dfd2a0ab87708705d8f7c2b1cb0ce66
+    sha256: ddcc78a6242b19653752b74022c008f8320df102b46e71acbbf58c3859629db1
+    retrieved: "2026-12-07"

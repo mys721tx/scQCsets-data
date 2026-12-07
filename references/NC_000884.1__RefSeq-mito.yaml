@@ -1,0 +1,21 @@
+organism: Cavia porcellus
+taxid: 10141
+assembly:
+  accession: NC_000884.1
+  name: NC_000884.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000884.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cavia porcellus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000884.1&rettype=gff3&retmode=text
+    file: NC_000884.1.gff3
+    sha256: e7545e4a0d347963e246e4db95c5d1d4995150043254f26876c215b1551a3482
+    md5: 1f03cd615e4c6eeb136833ba62df4baf
+    retrieved: "2026-12-06"

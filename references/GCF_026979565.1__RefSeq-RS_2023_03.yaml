@@ -1,0 +1,30 @@
+organism: Vidua chalybeata
+taxid: 81927
+assembly:
+  accession: GCF_026979565.1
+  name: bVidCha1 merged haplotype
+  aliases: [GCA_026979565.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM049591.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81927/GCF_026979565.1-RS_2023_03/GCF_026979565.1_bVidCha1_merged_haplotype_genomic.gff.gz
+    md5: e7afefff988e02dbbbb28f105e04e2dc
+    sha256: b782ee663b22afbc15640e43c66ec6d31b299615519956498cbeab09a1db82b8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81927/GCF_026979565.1-RS_2023_03/GCF_026979565.1_bVidCha1_merged_haplotype_assembly_report.txt
+    md5: 6bdc760110f94a942f04c55edcfee907
+    sha256: 7e8d80e6844b2d7bcc1d2f840a55c70a023a5e334eb2234596dd9b10786f948b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/81927/GCF_026979565.1-RS_2023_03/GCF_026979565.1_bVidCha1_merged_haplotype_protein.faa.gz
+    md5: f905752f9408989465487b0f6aabd25e
+    sha256: 54413ec0159d786a41e0b44d5c243d2be83d4529dfb2e0ade74df21dada8aab1
+    retrieved: "2026-12-07"

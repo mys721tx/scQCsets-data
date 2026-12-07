@@ -1,0 +1,21 @@
+organism: Nipponia nippon
+taxid: 128390
+assembly:
+  accession: NC_008132.1
+  name: NC_008132.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008132.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nipponia nippon mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008132.1&rettype=gff3&retmode=text
+    file: NC_008132.1.gff3
+    sha256: 32cd088e19ba1db5b4fce93a02a5c06179bf3675a1d8ce3ed92a1b1c35346690
+    md5: d4ab2fac8e94e4761b56d428f04db500
+    retrieved: "2026-12-07"

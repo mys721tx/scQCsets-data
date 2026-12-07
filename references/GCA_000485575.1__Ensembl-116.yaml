@@ -1,0 +1,30 @@
+organism: Poecilia formosa
+taxid: 48698
+assembly:
+  accession: GCA_000485575.1
+  name: Poecilia_formosa-5.1.2
+  aliases: [GCF_000485575.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/poecilia_formosa/Poecilia_formosa.PoeFor_5.1.2.116.gff3.gz
+    sum: 43289 11948
+    sha256: cf54b2b4e6c823693d46a483eea19f3d8e919d214c3a89e6a426467749e6e675
+    md5: 38679f71b0b0e4ca8a3ed1ba55530fc3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/485/575/GCA_000485575.1_Poecilia_formosa-5.1.2/GCA_000485575.1_Poecilia_formosa-5.1.2_assembly_report.txt
+    md5: 378ecb1ccb69ec53d9f1d73b203f2862
+    sha256: 97e6ebb2579a5985ce414d44b1a875543cb3e4ea0a50f5c75403bb3e7bd5cf6b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/poecilia_formosa/pep/Poecilia_formosa.PoeFor_5.1.2.pep.all.fa.gz
+    sum: 56368 10222
+    sha256: 3c9063b6ff4781cd98d5537a7b0b737666098dec9740420afedf63951c578226
+    md5: 962782619ccb4a898f6fc7b7f8d27fef
+    retrieved: "2026-12-06"

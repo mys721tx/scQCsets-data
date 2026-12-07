@@ -1,0 +1,28 @@
+organism: Ursus arctos
+taxid: 9644
+assembly:
+  accession: GCF_023065955.2
+  name: UrsArc2.0
+  aliases: [GCA_023065955.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: NC_003427.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9644/GCF_023065955.2-RS_2023_06/GCF_023065955.2_UrsArc2.0_genomic.gff.gz
+    md5: dab3dcac092a8af809d473764599bb88
+    sha256: 3e74533af337c1acc8b90dd57dd4e2fee217b1d54d96a93b9baa761210703281
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9644/GCF_023065955.2-RS_2023_06/GCF_023065955.2_UrsArc2.0_assembly_report.txt
+    md5: d1062e8e3e3c28c97654e73306a2c0b3
+    sha256: 3dc59b96e802917cf9887cb7a087fa9bc389ce0c68cac88fbbf40f88fa9524bb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9644/GCF_023065955.2-RS_2023_06/GCF_023065955.2_UrsArc2.0_protein.faa.gz
+    md5: 6101f57cee7ad707482838578937e60f
+    sha256: 14fa1dee8be914f43fa7877660697beffc3b5e3c223d7a49db7558a88a4d8aae
+    retrieved: "2026-12-06"

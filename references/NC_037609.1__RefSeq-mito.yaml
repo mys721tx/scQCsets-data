@@ -1,0 +1,21 @@
+organism: Anarhichas minor
+taxid: 65739
+assembly:
+  accession: NC_037609.1
+  name: NC_037609.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037609.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anarhichas minor isolate LAB01 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037609.1&rettype=gff3&retmode=text
+    file: NC_037609.1.gff3
+    sha256: 4b4ac9f03742ea3e772c1e5989ae09eb571816bd4124fe668366886e4c80008b
+    md5: 6af12c2e181cba67a2b46c5b2e6dda64
+    retrieved: "2026-12-07"

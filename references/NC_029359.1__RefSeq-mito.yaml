@@ -1,0 +1,21 @@
+organism: Falco rusticolus
+taxid: 120794
+assembly:
+  accession: NC_029359.1
+  name: NC_029359.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029359.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Falco rusticolus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029359.1&rettype=gff3&retmode=text
+    file: NC_029359.1.gff3
+    sha256: acaf3c30a2f2e1d24d98a020c076729da3d2e28c45664b7af6d52dbca44fe3c6
+    md5: 93b66fc135496a36cd0ac88b066aad0d
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Pollicipes pollicipes
+taxid: 41117
+assembly:
+  accession: GCA_011947565.3
+  name: Ppol_2.1
+  aliases: [GCF_011947565.3]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/pollicipes_pollicipes_gca011947565v3rs/Pollicipes_pollicipes_gca011947565v3rs.Ppol_2.1.63.gff3.gz
+    sum: 26927 7082
+    sha256: 360b898d5410613911d99a96d1be6ce51a6b11937f937226bde720fc81ac91fa
+    md5: d8cd9097d83de4acf8a3c59873a6361a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/011/947/565/GCA_011947565.3_Ppol_2.1/GCA_011947565.3_Ppol_2.1_assembly_report.txt
+    md5: 7c982f3c489587368e9ec53423143a5f
+    sha256: ce3ac06e5e0ca3219ef07c83c18cf2be4e7cacb74b68ff70a28b7efaeed274f0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/pollicipes_pollicipes_gca011947565v3rs/pep/Pollicipes_pollicipes_gca011947565v3rs.Ppol_2.1.pep.all.fa.gz
+    sum: 40659 6850
+    sha256: 43ec1ff9d7523005d230ff6030b1964420831a1d7ea4be28497d3f7721ff0540
+    md5: af3cbb40575327f61f88d24a42365daf
+    retrieved: "2026-12-06"

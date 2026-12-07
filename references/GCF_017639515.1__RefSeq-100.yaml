@@ -1,0 +1,30 @@
+organism: Carcharodon carcharias
+taxid: 13397
+assembly:
+  accession: GCF_017639515.1
+  name: sCarCar2.pri
+  aliases: [GCA_017639515.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM030070.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13397/100/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_genomic.gff.gz
+    md5: 5c326ce263418adc7cc4a31e04de217a
+    sha256: a453f5ab82f7cfb56fb978c6a1e4bb9c7e4894ea91b7d13467dcf01ab5395632
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13397/100/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_assembly_report.txt
+    md5: 77b8a896338441601a7f6cbf184209f0
+    sha256: b9796c8a586169f720d771b4f809277c7523702d57c4be4fb372c5c5c4a461ff
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13397/100/GCF_017639515.1_sCarCar2.pri/GCF_017639515.1_sCarCar2.pri_protein.faa.gz
+    md5: 942e9c2ee5ab3517392afd9a88debf57
+    sha256: fa647a9bab9a3274714368113f25ea701f6121eb759a8ae23bde1630022d24c0
+    retrieved: "2026-12-06"

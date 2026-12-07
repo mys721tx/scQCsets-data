@@ -1,0 +1,30 @@
+organism: Trichoderma harzianum CBS 226.95
+taxid: 983964
+assembly:
+  accession: GCA_003025095.1
+  name: Triha v1.0
+  aliases: [GCF_003025095.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/trichoderma_harzianum_cbs_226_95_gca_003025095/Trichoderma_harzianum_cbs_226_95_gca_003025095.Triha_v1.0.63.gff3.gz
+    sum: 43950 1556
+    sha256: 94ba03d4262a4b9139ff874674674b92c522fcd806bfe1b5da49fb3b4e314071
+    md5: 13420ec018a76c2e0434b1672565a0cb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/025/095/GCA_003025095.1_Triha_v1.0/GCA_003025095.1_Triha_v1.0_assembly_report.txt
+    md5: a919e7fd56747a6ec4fcf04fb8138ecc
+    sha256: 04c0e020364eb5e5f842e7ad034bcfa1baf32e98352d07ae4faea943432fb1ce
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/trichoderma_harzianum_cbs_226_95_gca_003025095/pep/Trichoderma_harzianum_cbs_226_95_gca_003025095.Triha_v1.0.pep.all.fa.gz
+    sum: 64149 4137
+    sha256: a05c8f7c16105976d13a7cd9326e36aa4f1ba099b228826f1091d69692d72db8
+    md5: 2fb27efcd1e96f40d9b58a9be99a0642
+    retrieved: "2026-12-06"

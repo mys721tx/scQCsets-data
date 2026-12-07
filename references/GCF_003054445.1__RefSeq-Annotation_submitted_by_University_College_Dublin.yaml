@@ -1,0 +1,31 @@
+organism: Pichia kudriavzevii
+taxid: 4909
+assembly:
+  accession: GCF_003054445.1
+  name: ASM305444v1
+  aliases: [GCA_003054445.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_College_Dublin
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University College Dublin. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP028778.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/054/445/GCF_003054445.1_ASM305444v1/GCF_003054445.1_ASM305444v1_genomic.gff.gz
+    md5: f50d239c1ad69f4a50ffa66f26e75f66
+    sha256: 5662a26213ba9865a8796ed1921a496f49136342053f1658256ef579f9e924e2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/054/445/GCF_003054445.1_ASM305444v1/GCF_003054445.1_ASM305444v1_assembly_report.txt
+    md5: 8eb63d74cdbcaa484579ee965b48a492
+    sha256: 62e9bfb4b1139962cd5df7ca400b139984828c0ea75941e3623ecf0dddc8b84b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/054/445/GCF_003054445.1_ASM305444v1/GCF_003054445.1_ASM305444v1_protein.faa.gz
+    md5: 12feb7fdbe3e150af3ef6a7d3cdf7140
+    sha256: 4d28b08e1141a1c069a291a8be407e95c09af6428b81285f16e83fa18b7c5d8e
+    retrieved: "2026-12-06"

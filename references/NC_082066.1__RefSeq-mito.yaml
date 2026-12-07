@@ -1,0 +1,21 @@
+organism: Rissa tridactyla
+taxid: 75485
+assembly:
+  accession: NC_082066.1
+  name: NC_082066.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_082066.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rissa tridactyla mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_082066.1&rettype=gff3&retmode=text
+    file: NC_082066.1.gff3
+    sha256: a9019e021790427a9d4c2d1642a52b6c5d404627b44c77df367f20eae441e155
+    md5: d3c038c10fdfcc1eff2419d52d70732a
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Molossus molossus
+taxid: 27622
+assembly:
+  accession: NC_065689.1
+  name: NC_065689.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065689.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Molossus molossus voucher QCAZ:18284 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065689.1&rettype=gff3&retmode=text
+    file: NC_065689.1.gff3
+    sha256: b2a0514b75c042dfd67c74ae2aa8d6c1c0da45a12a25dfcaca0b1f2675607715
+    md5: 2b3d2c9842d15b7f57608312bce6ac99
+    retrieved: "2026-12-06"

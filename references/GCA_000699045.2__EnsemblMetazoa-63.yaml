@@ -1,0 +1,32 @@
+organism: Agrilus planipennis
+taxid: 224129
+assembly:
+  accession: GCA_000699045.2
+  name: Apla_2.0
+  aliases: [GCF_000699045.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/agrilus_planipennis_gca000699045v2/Agrilus_planipennis_gca000699045v2.Apla_2.0.63.gff3.gz
+    sum: 37950 4961
+    sha256: c12b2fa3cb2b8c5bed20948d999b5f13b07dd124f7f26b836a4f4eb65ae4b5bd
+    md5: 5f6200bd6f54a6e50677a62dbfc40f01
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/699/045/GCA_000699045.2_Apla_2.0/GCA_000699045.2_Apla_2.0_assembly_report.txt
+    md5: fbd101e9d80f0345f075b9475a97ea99
+    sha256: 71ca354d51456c4fc91c009e69a25b464fc778fa29e31e987f911697e0420002
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/agrilus_planipennis_gca000699045v2/pep/Agrilus_planipennis_gca000699045v2.Apla_2.0.pep.all.fa.gz
+    sum: 44728 5486
+    sha256: ea5ad780ec91006f48aa021c39956457d1b1f8a69fc9ec3fbd913164d28ebda7
+    md5: 2272554ad64d1e4a836239af0186a660
+    retrieved: "2026-12-07"

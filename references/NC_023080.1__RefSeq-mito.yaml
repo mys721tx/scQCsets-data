@@ -1,0 +1,21 @@
+organism: Babylonia areolata
+taxid: 304850
+assembly:
+  accession: NC_023080.1
+  name: NC_023080.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023080.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Babylonia areolata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023080.1&rettype=gff3&retmode=text
+    file: NC_023080.1.gff3
+    sha256: fd085aa574b7a6c9477ed1b43bd2c83eb56fbd002a8681722c2988042307595c
+    md5: a3d7422587c809f1746de5069ee1e220
+    retrieved: "2026-12-07"

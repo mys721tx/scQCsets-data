@@ -1,0 +1,30 @@
+organism: Lucilia sericata
+taxid: 13632
+assembly:
+  accession: GCA_015586225.1
+  name: ASM1558622v1
+  aliases: [GCF_015586225.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/lucilia_sericata_gca015586225v1rs/Lucilia_sericata_gca015586225v1rs.ASM1558622v1.63.gff3.gz
+    sum: 15378 4670
+    sha256: 0c370bceb23e1f97915d15a5ebf79e69685dac1a4b78a6fc5515615ea7d0a80a
+    md5: cc9560715856ce8ee7e28a41219b322f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/586/225/GCA_015586225.1_ASM1558622v1/GCA_015586225.1_ASM1558622v1_assembly_report.txt
+    md5: 31960265a77e218dbb952c0e68ef15c0
+    sha256: 073cb73be9efa1177c66a09c484793b2d1c7a835ff1a47085934345c0753532b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/lucilia_sericata_gca015586225v1rs/pep/Lucilia_sericata_gca015586225v1rs.ASM1558622v1.pep.all.fa.gz
+    sum: 61577 6274
+    sha256: 96ad87adf6dfade6e062aa8663d04e0926e9b9347f1b3954e173a4fe46f3706b
+    md5: b8d397644b2bc1aea34cb5d815aefca0
+    retrieved: "2026-12-06"

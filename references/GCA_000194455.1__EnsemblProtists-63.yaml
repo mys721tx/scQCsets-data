@@ -1,0 +1,30 @@
+organism: Cryptomonas paramaecium
+taxid: 2898
+assembly:
+  accession: GCA_000194455.1
+  name: ASM19445v1
+  aliases: [GCF_000194455.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_cryptophyta1_collection/cryptomonas_paramecium_gca_000194455/Cryptomonas_paramecium_gca_000194455.ASM19445v1.63.gff3.gz
+    sum: 33386 34
+    sha256: 6c72d4b5dc0c65bca192b4ba1303867e7025926f0d04bd3d35378b0177a4998d
+    md5: 87381864bba17151d547cd1648665173
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/194/455/GCA_000194455.1_ASM19445v1/GCA_000194455.1_ASM19445v1_assembly_report.txt
+    md5: 458aadbd301548d79436f1dd322671dc
+    sha256: d1df0d4a4087591d74a42a07126941065c2fc1f846f65facc637535d73e90ae5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_cryptophyta1_collection/cryptomonas_paramecium_gca_000194455/pep/Cryptomonas_paramecium_gca_000194455.ASM19445v1.pep.all.fa.gz
+    sum: 14297 98
+    sha256: 0fef899649b6856e826adfec8e8d101a4f5ee0e315e9ab4b861ebec8bf1e7451
+    md5: 428e64cbd5078c05b6f9ae5614986a4f
+    retrieved: "2026-12-06"

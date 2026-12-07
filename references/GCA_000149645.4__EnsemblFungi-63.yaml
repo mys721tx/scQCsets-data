@@ -1,0 +1,30 @@
+organism: Aspergillus fischeri NRRL 181
+taxid: 331117
+assembly:
+  accession: GCA_000149645.4
+  name: GCA000149645v4
+  aliases: [GCF_000149645.3]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/aspergillus_fischeri/Aspergillus_fischeri.GCA000149645v4.63.gff3.gz
+    sum: 47012 1278
+    sha256: 9e300feb2842dbdfb265d928aab990686cb1950c00a0903d8fac573e2594fcb5
+    md5: 78eebcafa53d492a80bbde2c33030c44
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/149/645/GCA_000149645.4_ASM14964v4/GCA_000149645.4_ASM14964v4_assembly_report.txt
+    md5: b1d22c0fc5729245251541f2693f3999
+    sha256: d39e396d05c0925da303a88b60e5e352e9bd204a5bb0a672eb5537a1ce3476cc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/aspergillus_fischeri/pep/Aspergillus_fischeri.GCA000149645v4.pep.all.fa.gz
+    sum: 24178 3544
+    sha256: 377f2026e3ceec293820c81e2307fce6c7be70bcf05023cf7bc07e9d0b80f47c
+    md5: 9fecc9b70c0003edb6c868bcbbae31ac
+    retrieved: "2026-12-06"

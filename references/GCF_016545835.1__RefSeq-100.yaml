@@ -1,0 +1,30 @@
+organism: Crotalus tigris
+taxid: 88082
+assembly:
+  accession: GCF_016545835.1
+  name: ASM1654583v1
+  aliases: [GCA_016545835.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/88082/100/GCF_016545835.1_ASM1654583v1/GCF_016545835.1_ASM1654583v1_genomic.gff.gz
+    md5: 45bb8d6c160e6704eb9a876fc5277283
+    sha256: aa73b4c89a1f6bd0b743a0f79763c48cdc572bf7559c215335c0be0c427f0f9e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/88082/100/GCF_016545835.1_ASM1654583v1/GCF_016545835.1_ASM1654583v1_assembly_report.txt
+    md5: b390575cb9c237795b22bfbb504909a4
+    sha256: 4b9450cbad9a44572fa8776023ed78aebdff9531861f0094d2950565f6ad63f0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/88082/100/GCF_016545835.1_ASM1654583v1/GCF_016545835.1_ASM1654583v1_protein.faa.gz
+    md5: a91d26b9014c1a8981d85f5ab78b253f
+    sha256: 20f8e41273054588ec1fc4b247afdd4ddc50105dfba96b2fd5a005f9b59d5797
+    retrieved: "2026-12-07"

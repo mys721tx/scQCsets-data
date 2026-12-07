@@ -1,0 +1,30 @@
+organism: Coprinopsis cinerea okayama7#130
+taxid: 240176
+assembly:
+  accession: GCA_000182895.1
+  name: CC3
+  aliases: [GCF_000182895.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: Mt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/coprinopsis_cinerea_okayama7_130_gca_000182895/Coprinopsis_cinerea_okayama7_130_gca_000182895.CC3.63.gff3.gz
+    sum: 17360 2288
+    sha256: 086d4ba0b57dbb888ff1a2ec2df5ff827abe4ad384c767a57a7bea872d8a1262
+    md5: ad442801665bd06645abe2e681ce756d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/182/895/GCA_000182895.1_CC3/GCA_000182895.1_CC3_assembly_report.txt
+    md5: fed8de3ed256f830d7bdedd03639d41b
+    sha256: 9d9323ba0e40355b1174ed02ea4c769dda9dfa37a4b2765e33788200a4c6b889
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/coprinopsis_cinerea_okayama7_130_gca_000182895/pep/Coprinopsis_cinerea_okayama7_130_gca_000182895.CC3.pep.all.fa.gz
+    sum: 13165 4150
+    sha256: 994d2d0ee9a49840c67b81b9dfef0b0d445e7bd83d52334fb0b5cc42cb5ef293
+    md5: f2d68af3ec0f4dce205393941f20aa0f
+    retrieved: "2026-12-06"

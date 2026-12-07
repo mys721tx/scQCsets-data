@@ -1,0 +1,30 @@
+organism: Lynx canadensis
+taxid: 61383
+assembly:
+  accession: GCF_007474595.2
+  name: mLynCan4.pri.v2
+  aliases: [GCA_007474595.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM017348.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61383/102/GCF_007474595.2_mLynCan4.pri.v2/GCF_007474595.2_mLynCan4.pri.v2_genomic.gff.gz
+    md5: a290cf2573634d8eda2a867f5cc2b68d
+    sha256: 1aac257cf1dccf346a2b3412e21ced0ca138b0dd248884f1c0b1a728080ef7c4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61383/102/GCF_007474595.2_mLynCan4.pri.v2/GCF_007474595.2_mLynCan4.pri.v2_assembly_report.txt
+    md5: 34c48e14d5e00e1e15e5b79fec96c97a
+    sha256: 8c6a4ac0117a8aa7f5cfccc02bf8405acc12c284fd242fd76dff21833fd3a280
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61383/102/GCF_007474595.2_mLynCan4.pri.v2/GCF_007474595.2_mLynCan4.pri.v2_protein.faa.gz
+    md5: 3c7729f7d87cf36b88503996b0b7f2ac
+    sha256: 6503a9bd5fe8f0ac78e5bed62869782818463bd76e4e06fe9fce88d20321dd06
+    retrieved: "2026-12-07"

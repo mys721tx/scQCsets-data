@@ -1,0 +1,29 @@
+organism: Gossypium raimondii
+taxid: 29730
+assembly:
+  accession: GCF_025698545.1
+  name: ASM2569854v1
+  aliases: [GCA_025698545.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_029998.1
+plastid: NC_016668.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29730/101/GCF_025698545.1_ASM2569854v1/GCF_025698545.1_ASM2569854v1_genomic.gff.gz
+    md5: 5f9920c8662a0812603f43d42e051173
+    sha256: 48c3e47533c7829bcd8937f4502d271bf843bfb0f4103e986881fd43386741b4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29730/101/GCF_025698545.1_ASM2569854v1/GCF_025698545.1_ASM2569854v1_assembly_report.txt
+    md5: 82548a09b33e0dc367f3d80b5031b433
+    sha256: 8efe88f7bd0b7837415dc5984eda0e97fe30125d7a8a1d0ffb99f0aa582bb02a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29730/101/GCF_025698545.1_ASM2569854v1/GCF_025698545.1_ASM2569854v1_protein.faa.gz
+    md5: c164641c817e887582c1077e1c6dab1c
+    sha256: 9d4bd3199308cfa640d1294ff80e4a6f8f31439efceede1776c5fc832d95afdd
+    retrieved: "2026-12-06"

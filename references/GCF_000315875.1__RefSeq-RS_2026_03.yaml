@@ -1,0 +1,31 @@
+organism: Lodderomyces orthopsilosis Co 90-125
+taxid: 1136231
+assembly:
+  accession: GCF_000315875.1
+  name: ASM31587v1
+  aliases: [GCA_000315875.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000315875.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/315/875/GCF_000315875.1_ASM31587v1/GCF_000315875.1_ASM31587v1_genomic.gff.gz
+    md5: bc55c3ba8347bbfb80f6aa950c93c93d
+    sha256: 2b28f0abaddb3b8191b142ad586dfcddc1aab8376caa09c9e8f84e0aa71bb5e7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/315/875/GCF_000315875.1_ASM31587v1/GCF_000315875.1_ASM31587v1_assembly_report.txt
+    md5: 3314da7d3e8e9d8b0bc817e82f3a293f
+    sha256: 92c6bd85f1d7440fb592eb4e63aab5694518841abd157c23b4bf79d106f31165
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/315/875/GCF_000315875.1_ASM31587v1/GCF_000315875.1_ASM31587v1_protein.faa.gz
+    md5: fc18eed634a3ec1bbf62add27ed5b246
+    sha256: 3646d8b4de0f7983429dc7cc2630a6f059be38dfa44d12d4d8c473ebc9fcdc8f
+    retrieved: "2026-12-07"

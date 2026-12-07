@@ -1,0 +1,21 @@
+organism: Seriola lalandi
+taxid: 302047
+assembly:
+  accession: NC_016869.1
+  name: NC_016869.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016869.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Seriola lalandi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016869.1&rettype=gff3&retmode=text
+    file: NC_016869.1.gff3
+    sha256: 3bebdcebcee23944c4fae991f9f3c2e1597ca14a36f18d6f327da602082a6494
+    md5: 77e0b6882da451f76e5848a42e2264b7
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Aureobasidium melanogenum CBS 110374
+taxid: 1043003
+assembly:
+  accession: GCA_000721775.1
+  name: Aureobasidium pullulans var. melanogenum CBS 110374 v1.0
+  aliases: [GCF_000721775.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/aureobasidium_melanogenum_cbs_110374_gca_000721775/Aureobasidium_melanogenum_cbs_110374_gca_000721775.Aureobasidium_pullulans_var._melanogenum_CBS_110374_v1.0.63.gff3.gz
+    sum: 40100 1115
+    sha256: dd7721acb62fd71a6b8bd5f7a3e7aad0be5f51f5b4119d6d62316144d7641732
+    md5: 32ae10388c94f090410c9ce1ea64c76c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/721/775/GCA_000721775.1_Aureobasidium_pullulans_var._melanogenum_CBS_110374_v1.0/GCA_000721775.1_Aureobasidium_pullulans_var._melanogenum_CBS_110374_v1.0_assembly_report.txt
+    md5: b393b0ca56b6407352eba6910370d908
+    sha256: a87fd055b3ee1061cc9351a7d442046007695579e33e598045f70f99530454a1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/aureobasidium_melanogenum_cbs_110374_gca_000721775/pep/Aureobasidium_melanogenum_cbs_110374_gca_000721775.Aureobasidium_pullulans_var._melanogenum_CBS_110374_v1.0.pep.all.fa.gz
+    sum: 43017 3229
+    sha256: d82c1077144d5f1d813a00c98899796808d750b87694eaade15d89eb89512c55
+    md5: 8e1767cc83b2f90a6b3f26f6c55cb834
+    retrieved: "2026-12-06"

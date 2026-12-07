@@ -1,0 +1,30 @@
+organism: Tarenaya hassleriana
+taxid: 28532
+assembly:
+  accession: GCF_000463585.1
+  name: ASM46358v1
+  aliases: [GCA_000463585.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28532/101/GCF_000463585.1_ASM46358v1/GCF_000463585.1_ASM46358v1_genomic.gff.gz
+    md5: 6ed5425f5458da26dd536bad659bf716
+    sha256: e0cc26ea97aa9314c4c55e07954f5c7d85ccaa1dd51b1776e1781e028a3f8720
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28532/101/GCF_000463585.1_ASM46358v1/GCF_000463585.1_ASM46358v1_assembly_report.txt
+    md5: ab7921b21a5d383c79ac165f28da31a0
+    sha256: 5be675bfc234769e931b1d9e597bd52efc649d3180b6787c6f3da0424da10ceb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28532/101/GCF_000463585.1_ASM46358v1/GCF_000463585.1_ASM46358v1_protein.faa.gz
+    md5: b3d28eb61acf40128121f3cf8f370666
+    sha256: 26d9546d204ebf5d444db32033178fe4d847986c527003d6639dce4c2f061673
+    retrieved: "2026-12-06"

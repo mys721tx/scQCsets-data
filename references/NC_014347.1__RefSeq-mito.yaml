@@ -1,0 +1,21 @@
+organism: Panonychus citri
+taxid: 50023
+assembly:
+  accession: NC_014347.1
+  name: NC_014347.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014347.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Panonychus citri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014347.1&rettype=gff3&retmode=text
+    file: NC_014347.1.gff3
+    sha256: 008c1267a933938d0f1ea27c20fa14d1d8154fa05008b80f48c411d1924fa17c
+    md5: 949e2b139f396cf3f18c144fdbb00f34
+    retrieved: "2026-12-07"

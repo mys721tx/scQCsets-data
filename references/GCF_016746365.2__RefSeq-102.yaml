@@ -1,0 +1,30 @@
+organism: Drosophila yakuba
+taxid: 7245
+assembly:
+  accession: GCF_016746365.2
+  name: Prin_Dyak_Tai18E2_2.1
+  aliases: [GCA_016746365.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM028612.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7245/102/GCF_016746365.2_Prin_Dyak_Tai18E2_2.1/GCF_016746365.2_Prin_Dyak_Tai18E2_2.1_genomic.gff.gz
+    md5: 9a8ffca2bcacf9cae9f188f29bee8adc
+    sha256: 8f25c88f994f8fcdf0f20b53584a27b6687f050fa36fde0b0b397602d7fb8dd7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7245/102/GCF_016746365.2_Prin_Dyak_Tai18E2_2.1/GCF_016746365.2_Prin_Dyak_Tai18E2_2.1_assembly_report.txt
+    md5: 0c473750978b75749b0f396fd0e9454a
+    sha256: 7c1fd659dcdc1034d00ebf92b151470726ae3402c654a648b8318a75db11bfd2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7245/102/GCF_016746365.2_Prin_Dyak_Tai18E2_2.1/GCF_016746365.2_Prin_Dyak_Tai18E2_2.1_protein.faa.gz
+    md5: d2b315b657e6699e18a14b455a52b801
+    sha256: 9ee8b5dc6beb6aeb22b552ab1144e918b4f136fed38cd9b45c6b8225499801f0
+    retrieved: "2026-12-06"

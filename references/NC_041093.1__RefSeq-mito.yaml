@@ -1,0 +1,21 @@
+organism: Chenopodium quinoa
+taxid: 63459
+assembly:
+  accession: NC_041093.1
+  name: NC_041093.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_041093.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chenopodium quinoa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_041093.1&rettype=gff3&retmode=text
+    file: NC_041093.1.gff3
+    sha256: 07ce17f61a0a44b7d86e85a0ba48bce92b5d9e5ab233d2da3a0e7d0a7e85ce54
+    md5: 0d0409ab487cab5e2c6b13021e81e9e0
+    retrieved: "2026-12-07"

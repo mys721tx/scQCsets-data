@@ -1,0 +1,28 @@
+organism: Mustela putorius furo
+taxid: 9669
+assembly:
+  accession: GCF_011764305.1
+  name: ASM1176430v1.1
+  aliases: [GCA_011764305.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_020638.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9669/102/GCF_011764305.1_ASM1176430v1.1/GCF_011764305.1_ASM1176430v1.1_genomic.gff.gz
+    md5: 4bfeb0008bdfff0fec33d194d84a06fb
+    sha256: 533ca7ef995aa787abfc001a42027a45c708d6068cc44762cd125008b598070c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9669/102/GCF_011764305.1_ASM1176430v1.1/GCF_011764305.1_ASM1176430v1.1_assembly_report.txt
+    md5: efd3d69c72865aafe780161f8aa8976d
+    sha256: 8c9295d27780e7578251c7361c4a9ee0a86dceea07a7d41e6a79a3c998b12547
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9669/102/GCF_011764305.1_ASM1176430v1.1/GCF_011764305.1_ASM1176430v1.1_protein.faa.gz
+    md5: cd66742dc52bb2c576fb9cc29ffef296
+    sha256: a884b0b6c5a4f7f79989b8aedb2d3c67ad1649ebdf15ab34db99cff97f35251a
+    retrieved: "2026-12-06"

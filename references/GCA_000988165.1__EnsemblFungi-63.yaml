@@ -1,0 +1,30 @@
+organism: Vairimorpha ceranae
+taxid: 40302
+assembly:
+  accession: GCA_000988165.1
+  name: ASM98816v1
+  aliases: [GCF_000988165.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_microsporidia1_collection/nosema_ceranae_gca_000988165/Nosema_ceranae_gca_000988165.ASM98816v1.63.gff3.gz
+    sum: 35082 233
+    sha256: d2e9246ca9bda1197f77f55baa5bd7a1b4797434d8e471bd2d0797ec5a1dc956
+    md5: 4fe361a8db8fa09b658a107b4bdfe7d1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/988/165/GCA_000988165.1_ASM98816v1/GCA_000988165.1_ASM98816v1_assembly_report.txt
+    md5: 63a217f4395c849ecfa187823ba2f5a3
+    sha256: fd124a898635b83890a88d6dbd1c2e58fc66cc8fa97b704a16bff02af78a0e66
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_microsporidia1_collection/nosema_ceranae_gca_000988165/pep/Nosema_ceranae_gca_000988165.ASM98816v1.pep.all.fa.gz
+    sum: 10015 608
+    sha256: 477dfcd8b928f7b1bab9e79e44e03bf25bfe8cdbc0fdf866d6900aea1f0166ee
+    md5: 74da8239da0d3db17676e5c7ff2751a0
+    retrieved: "2026-12-06"

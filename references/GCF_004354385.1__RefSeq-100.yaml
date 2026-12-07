@@ -1,0 +1,30 @@
+organism: Drosophila innubila
+taxid: 198719
+assembly:
+  accession: GCF_004354385.1
+  name: UK_Dinn_1.0
+  aliases: [GCA_004354385.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM015047.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/198719/100/GCF_004354385.1_UK_Dinn_1.0/GCF_004354385.1_UK_Dinn_1.0_genomic.gff.gz
+    md5: 7fe3f2c6cbfd703bbda00349eec8fc80
+    sha256: 1d799576cbea963a6789feed8a9315003148d0bc906fa69f604463b29e9c4a53
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/198719/100/GCF_004354385.1_UK_Dinn_1.0/GCF_004354385.1_UK_Dinn_1.0_assembly_report.txt
+    md5: 370abda5a200f169b744a903fd4b7477
+    sha256: 3e2cce871c9de0172d96ffc2fe3df0e9e101ecd2cf4f7b146e91a1810c8d6cf9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/198719/100/GCF_004354385.1_UK_Dinn_1.0/GCF_004354385.1_UK_Dinn_1.0_protein.faa.gz
+    md5: da3bc14dbf3d0693f34cd688bfd5a0d6
+    sha256: 40466638e519ad834db0f266a57b58718501f9a95b0a8116d21a0e7f04e8d26a
+    retrieved: "2026-12-07"

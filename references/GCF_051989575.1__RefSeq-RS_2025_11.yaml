@@ -1,0 +1,30 @@
+organism: Stigmatopora nigra
+taxid: 161582
+assembly:
+  accession: GCF_051989575.1
+  name: RoL_Snig_1.1
+  aliases: [GCA_051989575.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161582/GCF_051989575.1-RS_2025_11/GCF_051989575.1_RoL_Snig_1.1_genomic.gff.gz
+    md5: 20b228fc0dead0e2854822720ab19d43
+    sha256: e6612b7a28505bc67c0f86a343b8a11d67d36b5b3eb8189c33494a028acb356b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161582/GCF_051989575.1-RS_2025_11/GCF_051989575.1_RoL_Snig_1.1_assembly_report.txt
+    md5: 203d7ec719b774027d62336ebf14d4a6
+    sha256: 56fccb92600d0c9292914666a9808ecb88bab1e289e461a25638213fab07b6e0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161582/GCF_051989575.1-RS_2025_11/GCF_051989575.1_RoL_Snig_1.1_protein.faa.gz
+    md5: 497ae3f64b0bc6f2837f856e4562c776
+    sha256: 72280ffda1465208518060a88228be244374059a2362f8ae4ffc6ef921185942
+    retrieved: "2026-12-07"

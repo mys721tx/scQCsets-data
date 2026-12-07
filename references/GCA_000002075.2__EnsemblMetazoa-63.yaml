@@ -1,0 +1,32 @@
+organism: Aplysia californica
+taxid: 6500
+assembly:
+  accession: GCA_000002075.2
+  name: AplCal3.0
+  aliases: [GCF_000002075.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/aplysia_californica_gca000002075v2/Aplysia_californica_gca000002075v2.AplCal3.0.63.gff3.gz
+    sum: 1563 7403
+    sha256: f3f19c2a0dded38bfa970d43f32f8167592b276f2b4e30a28aa728a16cb4832f
+    md5: 78105f44ca4a042646994c47a793d867
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/075/GCA_000002075.2_AplCal3.0/GCA_000002075.2_AplCal3.0_assembly_report.txt
+    md5: 08438f150e37eea5675c846ccb5e2a9d
+    sha256: a0f87c6f5943002f1d57a09e584d0cde4c32ee7ba1ed5a474cf5bffb1fe49197
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/aplysia_californica_gca000002075v2/pep/Aplysia_californica_gca000002075v2.AplCal3.0.pep.all.fa.gz
+    sum: 33083 8166
+    sha256: 42f52963ce8ca368a3f114d143d4ec9c64476eb9240e3d7b53483fd91d1e99f6
+    md5: 79fd31656894e4d1c50d35630808b3d1
+    retrieved: "2026-12-06"

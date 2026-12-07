@@ -1,0 +1,30 @@
+organism: Ips typographus
+taxid: 55986
+assembly:
+  accession: GCF_016097725.1
+  name: UJ_Ityp_2.0
+  aliases: [GCA_016097725.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55986/GCF_016097725.1-RS_2026_04/GCF_016097725.1_UJ_Ityp_2.0_genomic.gff.gz
+    md5: 86847b472c530f338c8ab9e2721e7a9c
+    sha256: a825292fdfbf26e6700ff94cb3ef02b7660cff9c00f72a6a51c68d4217482101
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55986/GCF_016097725.1-RS_2026_04/GCF_016097725.1_UJ_Ityp_2.0_assembly_report.txt
+    md5: 313f0ea2267c972f1893c32cb75e105a
+    sha256: 126047688b8ccd8d5b5051db920ae9ef0a99f7a072f4bcdfc9971b3fcfcbe013
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/55986/GCF_016097725.1-RS_2026_04/GCF_016097725.1_UJ_Ityp_2.0_protein.faa.gz
+    md5: 00649f8bd0338448dd18c243c2f9ec3d
+    sha256: 3cd868776b0f165adebc63562b375810e030a9a91f2ff51ce7d7ad6e14fcef12
+    retrieved: "2026-12-07"

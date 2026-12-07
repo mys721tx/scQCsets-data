@@ -1,0 +1,21 @@
+organism: Cucumis sativus
+taxid: 3659
+assembly:
+  accession: NC_016004.1
+  name: NC_016004.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016004.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cucumis sativus mitochondrion chromosome 2, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016004.1&rettype=gff3&retmode=text
+    file: NC_016004.1.gff3
+    sha256: e6b9227b871d5dc66b54ab75f80a6320c2561f03be716d5825e81c285b2eca8a
+    md5: 88fb2bb4a1339d2ff96fcd63fa168a13
+    retrieved: "2026-12-06"

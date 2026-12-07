@@ -1,0 +1,31 @@
+organism: Echiichthys vipera
+taxid: 94984
+assembly:
+  accession: GCF_963691815.1
+  name: fEchVip8.1
+  aliases: [GCA_963691815.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963691815.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OY829670.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/691/815/GCF_963691815.1_fEchVip8.1/GCF_963691815.1_fEchVip8.1_genomic.gff.gz
+    md5: 5b2004e5d7c60991bb9a75aaa09b2d19
+    sha256: ff8188afa088b899894327c151ce340f21bd6321de99deaa6e4b3728879eecf9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/691/815/GCF_963691815.1_fEchVip8.1/GCF_963691815.1_fEchVip8.1_assembly_report.txt
+    md5: 2c36b84599ed9742130be8b5d97d13c7
+    sha256: b8d732bb7cb0945801cb8fb13f51faf7dd2254161e39a340a63311bbfadfbeb6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/691/815/GCF_963691815.1_fEchVip8.1/GCF_963691815.1_fEchVip8.1_protein.faa.gz
+    md5: 759ef0cd534b537ef28d68d4ee62a022
+    sha256: a3d919661ba0db37cf27544e706cd0a7f276f7f4615091cbdf781ffc0337488a
+    retrieved: "2026-12-07"

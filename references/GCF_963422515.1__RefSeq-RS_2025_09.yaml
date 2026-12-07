@@ -1,0 +1,30 @@
+organism: Blennius ocellaris
+taxid: 195075
+assembly:
+  accession: GCF_963422515.1
+  name: fBleOce1.1
+  aliases: [GCA_963422515.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_027661816.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963422515.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/422/515/GCF_963422515.1_fBleOce1.1/GCF_963422515.1_fBleOce1.1_genomic.gff.gz
+    md5: cd851fe9c31b2764186d99f54ada9dd4
+    sha256: f71a3200ea37034dcb84a221474fb4da458ad33ac1066fba429a151a97a4dfe6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/422/515/GCF_963422515.1_fBleOce1.1/GCF_963422515.1_fBleOce1.1_assembly_report.txt
+    md5: 7caca65f4f73e2d5d6d66b0ef5050330
+    sha256: 89029630d354404d6f2c7948057dd2df74b62ffb38c9cd63805d7e6080181236
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/422/515/GCF_963422515.1_fBleOce1.1/GCF_963422515.1_fBleOce1.1_protein.faa.gz
+    md5: 8fd4565d1caa09193879b2a695562495
+    sha256: 5485f098c7de5b68c73c9b62bbb50b4d2652be89c589e0e03ae6ecc00018d7ab
+    retrieved: "2026-12-07"

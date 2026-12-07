@@ -1,0 +1,30 @@
+organism: Dipodomys ordii
+taxid: 10020
+assembly:
+  accession: GCF_000151885.1
+  name: Dord_2.0
+  aliases: [GCA_000151885.2, Dord_2.0]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10020/100/GCF_000151885.1_Dord_2.0/GCF_000151885.1_Dord_2.0_genomic.gff.gz
+    md5: 2994076d38560a32465b4856830b5f10
+    sha256: b66cf88a617507f102c6c75065ae4ea48ef23e5572819bea8820a5cd001c169a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10020/100/GCF_000151885.1_Dord_2.0/GCF_000151885.1_Dord_2.0_assembly_report.txt
+    md5: c5c6e309c83d16a518896fefaccfa797
+    sha256: 9ba9ff12b1ead636bdf39889b02ef1aff61cfbfcdcd59850363db45df6295070
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10020/100/GCF_000151885.1_Dord_2.0/GCF_000151885.1_Dord_2.0_protein.faa.gz
+    md5: 3e37cc4e5fd7e7db6b3986e3e36c4590
+    sha256: 36045b6eeda9a056a456fbc0ff8641ebf569117377740c9adf68256dbf837581
+    retrieved: "2026-12-06"

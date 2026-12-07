@@ -1,0 +1,30 @@
+organism: Mchenga conophoros
+taxid: 35575
+assembly:
+  accession: GCF_057382185.1
+  name: M_conophoros_male_GT1.1
+  aliases: [GCA_057382185.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM171460.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35575/GCF_057382185.1-RS_2026_06/GCF_057382185.1_M_conophoros_male_GT1.1_genomic.gff.gz
+    md5: e12b6ea7e8d26086b7bce7b8a4f8b6e2
+    sha256: f154b452fdab28d73e64e86079bd36e1df04c64b32a5436b6b330a54709e33b7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35575/GCF_057382185.1-RS_2026_06/GCF_057382185.1_M_conophoros_male_GT1.1_assembly_report.txt
+    md5: 21fbcfc269079cc77ebbd042b2c7e565
+    sha256: 45fe185f0f3e01efcc34ac0e830f0095fbb20de2c693c809ac68e97f081d08e1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35575/GCF_057382185.1-RS_2026_06/GCF_057382185.1_M_conophoros_male_GT1.1_protein.faa.gz
+    md5: f7fd1d2c68b714e81749f0a458989bfb
+    sha256: 56be353c1b383749d3f00bcae54f13e24e633d64a60a6e666c634e95fb90689d
+    retrieved: "2026-12-06"

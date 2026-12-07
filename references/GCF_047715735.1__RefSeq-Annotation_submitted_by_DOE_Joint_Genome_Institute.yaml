@@ -1,0 +1,31 @@
+organism: Aspergillus multicolor
+taxid: 41759
+assembly:
+  accession: GCF_047715735.1
+  name: Aspmul1_1
+  aliases: [GCA_047715735.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/735/GCF_047715735.1_Aspmul1_1/GCF_047715735.1_Aspmul1_1_genomic.gff.gz
+    md5: 201099ac7b1a54be585927c8d17d9629
+    sha256: fb57c1785edc5d43140e0239dfdf2930d23c74d7b3f08569bfc996470a0e441f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/735/GCF_047715735.1_Aspmul1_1/GCF_047715735.1_Aspmul1_1_assembly_report.txt
+    md5: 7594ab5dc29b9004978ab82a1f104e96
+    sha256: 78f15950f8a5e9faa20f60325433aceaf02c549c69e0558cd3e39515e9680472
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/735/GCF_047715735.1_Aspmul1_1/GCF_047715735.1_Aspmul1_1_protein.faa.gz
+    md5: e3ef77f276474ac363ae817aa5877596
+    sha256: f4a5b61ec7f70641000d6c37fe38171fe712e561079a56b3d10c7979a4a79b79
+    retrieved: "2026-12-06"

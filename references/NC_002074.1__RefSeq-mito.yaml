@@ -1,0 +1,21 @@
+organism: Rhipicephalus sanguineus
+taxid: 34632
+assembly:
+  accession: NC_002074.1
+  name: NC_002074.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002074.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhipicephalus sanguineus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002074.1&rettype=gff3&retmode=text
+    file: NC_002074.1.gff3
+    sha256: eb950c6e8d686982fbc1f7947031ed8091aaed55c5c7e314634def6c91ecbfc5
+    md5: 930097966a7c96425ee90a11ecd94138
+    retrieved: "2026-12-06"

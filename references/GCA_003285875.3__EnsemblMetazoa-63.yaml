@@ -1,0 +1,30 @@
+organism: Drosophila novamexicana
+taxid: 47314
+assembly:
+  accession: GCA_003285875.3
+  name: DnovRS2.1
+  aliases: [GCF_003285875.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_novamexicana_gca003285875v3rs/Drosophila_novamexicana_gca003285875v3rs.DnovRS2.1.63.gff3.gz
+    sum: 29616 3740
+    sha256: 678f6cc9488dfb0932e68462936eb7931f5c8f150aabfa2c1b9090fcd03e1e37
+    md5: 75f269abb2fa2c56df020011f595317c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/285/875/GCA_003285875.3_DnovRS2.1/GCA_003285875.3_DnovRS2.1_assembly_report.txt
+    md5: 152b17c82b323a82ccaddb4e581fcb3a
+    sha256: 266a589d2326fc37b3f13a22be29dc443d0c8b631669495c46fa82b05bb51ab6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_novamexicana_gca003285875v3rs/pep/Drosophila_novamexicana_gca003285875v3rs.DnovRS2.1.pep.all.fa.gz
+    sum: 9645 5588
+    sha256: 94cad82874cc34236d79eec9c812a96eb8e6a61444eae88a85e42077a6f4f34c
+    md5: c7886fd0ff7d5dc377765f0e4c56d74c
+    retrieved: "2026-12-06"

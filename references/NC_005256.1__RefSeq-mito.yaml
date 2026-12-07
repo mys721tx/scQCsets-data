@@ -1,0 +1,21 @@
+organism: Talaromyces marneffei
+taxid: 37727
+assembly:
+  accession: NC_005256.1
+  name: NC_005256.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005256.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Talaromyces marneffei mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005256.1&rettype=gff3&retmode=text
+    file: NC_005256.1.gff3
+    sha256: 2c23a62d50db5b9726cf48714a8f845916c55a285e4a39e030454de802ff0d08
+    md5: e55311fe30721ac99bc6d53a6744bddf
+    retrieved: "2026-12-06"

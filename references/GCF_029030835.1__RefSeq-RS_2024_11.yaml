@@ -1,0 +1,30 @@
+organism: Brachyistius frenatus
+taxid: 100188
+assembly:
+  accession: GCF_029030835.1
+  name: ASM2903083v1
+  aliases: [GCA_029030835.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM054999.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100188/GCF_029030835.1-RS_2024_11/GCF_029030835.1_ASM2903083v1_genomic.gff.gz
+    md5: 798729e29381c2c11cbd09ac7f8d41ad
+    sha256: 43012a9ab6e2a02145e7e6b797a630c74f7fe11d79a93b604f1057a1fd12ee4e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100188/GCF_029030835.1-RS_2024_11/GCF_029030835.1_ASM2903083v1_assembly_report.txt
+    md5: b9080d0eecc722e716c42090085e71d5
+    sha256: 5e8707b74d02a37a2619c533ff80362830beca5144c811673af5ac24e5136ada
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100188/GCF_029030835.1-RS_2024_11/GCF_029030835.1_ASM2903083v1_protein.faa.gz
+    md5: db735f8421faf2460dc78c0ad8f66fa2
+    sha256: 01e7fbf5c581fc961cb58146fc8bba24ec9c740715a35c3527b4262e80d5e10a
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Athene noctua
+taxid: 126797
+assembly:
+  accession: GCF_965140245.1
+  name: bAthNoc1.hap1.1
+  aliases: [GCA_965140245.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ222771.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/126797/GCF_965140245.1-RS_2025_06/GCF_965140245.1_bAthNoc1.hap1.1_genomic.gff.gz
+    md5: 9e92753fd729690be4751208655a0f99
+    sha256: f79350cb94cdf6c86e16b6e6a421b0a3046bb510c4ccef1715c0409c578d1f8b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/126797/GCF_965140245.1-RS_2025_06/GCF_965140245.1_bAthNoc1.hap1.1_assembly_report.txt
+    md5: a3223708bd439cb8e82d34c6d7118988
+    sha256: 1adc0c0c251ad4462e92e5a189598298fd686cc8ae2cd67bbb4068522b4d07b3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/126797/GCF_965140245.1-RS_2025_06/GCF_965140245.1_bAthNoc1.hap1.1_protein.faa.gz
+    md5: 6dbda27eb4fc9d9a93da74a2d9e36c93
+    sha256: 3eb53f4401ebc74bd97b167094ef8599b32557d83965a91a70e71af351c47a0f
+    retrieved: "2026-12-07"

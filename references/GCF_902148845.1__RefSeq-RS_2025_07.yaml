@@ -1,0 +1,28 @@
+organism: Salarias fasciatus
+taxid: 181472
+assembly:
+  accession: GCF_902148845.1
+  name: fSalaFa1.1
+  aliases: [GCA_902148845.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_004412.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/181472/GCF_902148845.1-RS_2025_07/GCF_902148845.1_fSalaFa1.1_genomic.gff.gz
+    md5: cae20241bc497c8154c46839da5440bf
+    sha256: b1fff3af6ef4d9f3069fe6b75c0b54d42c74739eadeb734be244a3e181ef3c69
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/181472/GCF_902148845.1-RS_2025_07/GCF_902148845.1_fSalaFa1.1_assembly_report.txt
+    md5: e7fc849c68178053a9e181b665a7586f
+    sha256: 8ccb9dfe001fdc821b3f7fe0658603512a1855ad342a808d9b15795cfd23f9e6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/181472/GCF_902148845.1-RS_2025_07/GCF_902148845.1_fSalaFa1.1_protein.faa.gz
+    md5: 13042a8f51d6a048f0a35aaaa55cdb1d
+    sha256: d301d3f90b26b47f79aaf7050efbc62e48f0427a65557b4ceb256063e6b49899
+    retrieved: "2026-12-07"

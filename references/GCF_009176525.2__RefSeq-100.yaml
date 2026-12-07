@@ -1,0 +1,30 @@
+organism: Contarinia nasturtii
+taxid: 265458
+assembly:
+  accession: GCF_009176525.2
+  name: AAFC_CNas_1.1
+  aliases: [GCA_009176525.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome VYII01001738.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/265458/100/GCF_009176525.2_AAFC_CNas_1.1/GCF_009176525.2_AAFC_CNas_1.1_genomic.gff.gz
+    md5: f6bdf65f0fe537270c3d8c5806d207d5
+    sha256: bf081129bdf0d938c529dac0ad645ff8d85411a383570eec0c864e4c627bbc82
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/265458/100/GCF_009176525.2_AAFC_CNas_1.1/GCF_009176525.2_AAFC_CNas_1.1_assembly_report.txt
+    md5: ee8988be7a9910d48cd8641a70a4e7d9
+    sha256: 31aaa405cef7024b27d3f072056c9af876a4f68b6b5f45f57297326d459eb396
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/265458/100/GCF_009176525.2_AAFC_CNas_1.1/GCF_009176525.2_AAFC_CNas_1.1_protein.faa.gz
+    md5: e5b646082c936eb4cef19abc2aee0cc0
+    sha256: 887644f1cc3288e1dcb25458fdb25f72ee7362d606d1154d2a4993e46b850a40
+    retrieved: "2026-12-07"

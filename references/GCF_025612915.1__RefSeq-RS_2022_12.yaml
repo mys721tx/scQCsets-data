@@ -1,0 +1,31 @@
+organism: Magallana angulata
+taxid: 2784310
+assembly:
+  accession: GCF_025612915.1
+  name: ASM2561291v2
+  aliases: [GCA_025612915.2]
+annotation:
+  source: RefSeq
+  release: RS_2022_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_025612915.1-RS_2022_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CM046786.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/612/915/GCF_025612915.1_ASM2561291v2/GCF_025612915.1_ASM2561291v2_genomic.gff.gz
+    md5: c72e672552dc3915ab750fa2269c1031
+    sha256: 3aea2d7041c046533fa8efb43b6fc66a92d64239648f68718110e0a0eea1ea81
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/612/915/GCF_025612915.1_ASM2561291v2/GCF_025612915.1_ASM2561291v2_assembly_report.txt
+    md5: 130b15e6851b9d92ba888223b346998c
+    sha256: bde826332fdf4ff9b4929548b3b0188c2c655aa629f51d0ee0d23a95b51f2922
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/612/915/GCF_025612915.1_ASM2561291v2/GCF_025612915.1_ASM2561291v2_protein.faa.gz
+    md5: 4798826866d167bb3f03b376ba0fcad6
+    sha256: c8e8821be6e07a208ce696a387bc9d7e8f6c623f2c765fcd21be52be5870a9f9
+    retrieved: "2026-12-07"

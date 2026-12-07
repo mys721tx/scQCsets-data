@@ -1,0 +1,21 @@
+organism: Passer domesticus
+taxid: 48849
+assembly:
+  accession: NC_025611.1
+  name: NC_025611.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025611.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Passer domesticus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025611.1&rettype=gff3&retmode=text
+    file: NC_025611.1.gff3
+    sha256: 5d6f2681e3b1e20f2b19812cf62d3a683e2fb4c808fc65ce5fc7906a7b9c5745
+    md5: f373e3ffdc9f8d3aa6863dc1957851e8
+    retrieved: "2026-12-06"

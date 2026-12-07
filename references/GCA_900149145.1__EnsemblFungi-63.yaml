@@ -1,0 +1,30 @@
+organism: Malassezia sympodialis ATCC 42132
+taxid: 1230383
+assembly:
+  accession: GCA_900149145.1
+  name: Msy_ATCC_42132_Feb2016
+  aliases: [GCF_900149145.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: M
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/malassezia_sympodialis_atcc_42132_gca_900149145/Malassezia_sympodialis_atcc_42132_gca_900149145.Msy_ATCC_42132_Feb2016.63.gff3.gz
+    sum: 49521 530
+    sha256: bfe85876ee7bd259771e266be80b3c6b32a88e4bb13e476179547023af5fe4d6
+    md5: 4ec3e1467e4f1b6d5a26fb9cc6dcd4dc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/149/145/GCA_900149145.1_Msy_ATCC_42132_Feb2016/GCA_900149145.1_Msy_ATCC_42132_Feb2016_assembly_report.txt
+    md5: 1e4e1037fc72fa1fd9152cc62e7270a7
+    sha256: 5cb54f68a370b06c52fd74a3da883f9efd77d6f0a668e2f479ab60ea389e2fc6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/malassezia_sympodialis_atcc_42132_gca_900149145/pep/Malassezia_sympodialis_atcc_42132_gca_900149145.Msy_ATCC_42132_Feb2016.pep.all.fa.gz
+    sum: 46538 1561
+    sha256: b4e443922aac579d7d8258194495848b36f71cd84748291e59e35ebcdffa5da4
+    md5: 65af4f20d06ed8a86920c95fb87d456f
+    retrieved: "2026-12-07"

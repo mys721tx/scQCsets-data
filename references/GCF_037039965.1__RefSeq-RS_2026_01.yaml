@@ -1,0 +1,30 @@
+organism: Doryrhamphus excisus
+taxid: 161450
+assembly:
+  accession: GCF_037039965.1
+  name: RoL_Dexc_Guam_v1.1
+  aliases: [GCA_037039965.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161450/GCF_037039965.1-RS_2026_01/GCF_037039965.1_RoL_Dexc_Guam_v1.1_genomic.gff.gz
+    md5: c89d104ffd3d16e1db4c4b62ff3a6529
+    sha256: 82f3e74618306842af080d00ce98734219528a25d61c05cdef446b991ba29313
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161450/GCF_037039965.1-RS_2026_01/GCF_037039965.1_RoL_Dexc_Guam_v1.1_assembly_report.txt
+    md5: 22405d6bf0eb756262514133767986f1
+    sha256: 6fcc80c4a146307c5884fcf84db7e3dff47f3d720f0d85354cf7a7d05a2cc693
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/161450/GCF_037039965.1-RS_2026_01/GCF_037039965.1_RoL_Dexc_Guam_v1.1_protein.faa.gz
+    md5: 2e08b53f607dcf6fec016d4cc9011814
+    sha256: b0899752245f73ce53c05844f8f5ce55a8b793e5fcc49888c3a654aad725569e
+    retrieved: "2026-12-07"

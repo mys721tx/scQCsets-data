@@ -1,0 +1,30 @@
+organism: Pelecanus crispus
+taxid: 36300
+assembly:
+  accession: GCF_030463565.1
+  name: bPelCri1.pri
+  aliases: [GCA_030463565.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM060034.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36300/GCF_030463565.1-RS_2025_07/GCF_030463565.1_bPelCri1.pri_genomic.gff.gz
+    md5: 6964cb35374c8b47dfee65518c9dcc96
+    sha256: 7674c9b223d12bb0429c90a1ac3a3194a9f7b757864bd0774b5f8d83209d41e5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36300/GCF_030463565.1-RS_2025_07/GCF_030463565.1_bPelCri1.pri_assembly_report.txt
+    md5: 7587692b8bc2bfdd3875adea689b3ff0
+    sha256: f6c0cb0df2e3dec7da551c9d0bf6344f848ff638380709857f63e1b08805c570
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36300/GCF_030463565.1-RS_2025_07/GCF_030463565.1_bPelCri1.pri_protein.faa.gz
+    md5: a7a84a5e091ab349f2334c904071ae2d
+    sha256: 81b5406a97eeff56eec99dec8d242108c7e8c50a49f616744338c776ce5b9587
+    retrieved: "2026-12-06"

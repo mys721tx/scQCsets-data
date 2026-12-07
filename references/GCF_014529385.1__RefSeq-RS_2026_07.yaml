@@ -1,0 +1,31 @@
+organism: Adiantum capillus-veneris
+taxid: 13818
+assembly:
+  accession: GCF_014529385.1
+  name: ASM1452938v2
+  aliases: [GCA_014529385.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+plastid: NC_004766.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13818/GCF_014529385.1-RS_2026_07/GCF_014529385.1_ASM1452938v2_genomic.gff.gz
+    md5: f95a32c6aedd56ce34a88f3aa9078767
+    sha256: e5d8fe98920817c0cff45aa8f17677c786b92f63ba24af92e9ea3af25d9bba1e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13818/GCF_014529385.1-RS_2026_07/GCF_014529385.1_ASM1452938v2_assembly_report.txt
+    md5: 23e777a9e5047c4ecccda14e2aeafaf6
+    sha256: 8ac163cf5364a9742a3ecb410750157aae6cf060117d4f79f7a63f8048511fcf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13818/GCF_014529385.1-RS_2026_07/GCF_014529385.1_ASM1452938v2_protein.faa.gz
+    md5: 5386767c2fec19472c6e813fc54fc447
+    sha256: 8deeed7532cc3845e15428574c703697c16e11a8f9fd7846e0870515793543da
+    retrieved: "2026-12-06"

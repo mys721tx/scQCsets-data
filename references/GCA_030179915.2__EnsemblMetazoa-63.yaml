@@ -1,0 +1,30 @@
+organism: Drosophila takahashii
+taxid: 29030
+assembly:
+  accession: GCA_030179915.2
+  name: DtakHiC1v2
+  aliases: [GCF_030179915.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_takahashii_gca030179915v2rs/Drosophila_takahashii_gca030179915v2rs.DtakHiC1v2.63.gff3.gz
+    sum: 23160 4817
+    sha256: b4a5caa7e97350ba1a37632f6df82753851d7615c5fe19a5c067a373b4366359
+    md5: 8965dbecbe49b5b53792a05a5d1c9188
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/179/915/GCA_030179915.2_DtakHiC1v2/GCA_030179915.2_DtakHiC1v2_assembly_report.txt
+    md5: d178f25fb6e7f35f110adcf984c08e03
+    sha256: b958fdad2838f55084e5e28a8aed5797a792e9b52ca8a994e62ad1740ec25b7e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_takahashii_gca030179915v2rs/pep/Drosophila_takahashii_gca030179915v2rs.DtakHiC1v2.pep.all.fa.gz
+    sum: 46189 6529
+    sha256: dc22b9c208dbbad98d7cea8bfb4f87d97bc9478d3eb28342b11c95b0acf478a1
+    md5: 590776f4f314ef70a1b1b6681a90232d
+    retrieved: "2026-12-06"

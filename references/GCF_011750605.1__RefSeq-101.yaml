@@ -1,0 +1,30 @@
+organism: Drosophila busckii
+taxid: 30019
+assembly:
+  accession: GCF_011750605.1
+  name: ASM1175060v1
+  aliases: [GCA_011750605.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30019/101/GCF_011750605.1_ASM1175060v1/GCF_011750605.1_ASM1175060v1_genomic.gff.gz
+    md5: 1cf76f0a72703131316ded28f0dafa19
+    sha256: 4a52e7316c8ad7173e9aff0e0f0c18be82f9c2d10466ad3cd87032e1f396f0a4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30019/101/GCF_011750605.1_ASM1175060v1/GCF_011750605.1_ASM1175060v1_assembly_report.txt
+    md5: 38f5f4a4fe0b38cee466b55b8f72499d
+    sha256: 68a74f6cb6c60884a74e2f6b33a8eddf4e6ade6d11bc3a870e4d4ec47bf1ad12
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30019/101/GCF_011750605.1_ASM1175060v1/GCF_011750605.1_ASM1175060v1_protein.faa.gz
+    md5: b70be0883bd0add17c71d260e0da097c
+    sha256: 2fa3397ad16d4bb9a6fe8f8be82bb7422eedfdd16c46b15d3212ec7f1b54f942
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Kluyveromyces lactis
+taxid: 28985
+assembly:
+  accession: NC_006077.1
+  name: NC_006077.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006077.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Kluyveromyces lactis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006077.1&rettype=gff3&retmode=text
+    file: NC_006077.1.gff3
+    sha256: f8ef19daa8256410b749ab8c41b8ce0171a3c1fa474407104de3b5fdda069ff9
+    md5: 1cf347845e621c75676c9e830cae00f0
+    retrieved: "2026-12-06"

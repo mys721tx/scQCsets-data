@@ -1,0 +1,21 @@
+organism: Saccoglossus kowalevskii
+taxid: 10224
+assembly:
+  accession: NC_007438.1
+  name: NC_007438.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007438.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccoglossus kowalevskii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007438.1&rettype=gff3&retmode=text
+    file: NC_007438.1.gff3
+    sha256: 6fe859948e4005de01a3729b35526c2724a779e981b0dbde45d8c050d5cae890
+    md5: 5a63ef0f4416341ce8d01e1bb82acc0a
+    retrieved: "2026-12-06"

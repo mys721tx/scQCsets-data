@@ -1,0 +1,28 @@
+organism: Hippocampus comes
+taxid: 109280
+assembly:
+  accession: GCF_001891065.2
+  name: H_comes_QL1_v1.1
+  aliases: [GCA_001891065.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: NC_020336.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109280/GCF_001891065.2-RS_2025_06/GCF_001891065.2_H_comes_QL1_v1.1_genomic.gff.gz
+    md5: 5d5ff6bb1fe8b3d90773d0c2e9803dfd
+    sha256: 634129234b7f6dc5dcb82ace9eb6674caf88cb8661392a7ecdf24846536ebdd2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109280/GCF_001891065.2-RS_2025_06/GCF_001891065.2_H_comes_QL1_v1.1_assembly_report.txt
+    md5: 6c801fc553ce71151245df68c4f2856c
+    sha256: 2e9995b644a98b6dee5ffccdd4b695ca4b31630541d6cd8f930ea77ee6d79daa
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109280/GCF_001891065.2-RS_2025_06/GCF_001891065.2_H_comes_QL1_v1.1_protein.faa.gz
+    md5: 858d0f59e2adc88e33c2ef1eab7644c3
+    sha256: fe1a085a844956bdf7cfe5172ad78bad1bbfae332e7f4d508bc26d4511cd3f4a
+    retrieved: "2026-12-07"

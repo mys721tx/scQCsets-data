@@ -1,0 +1,21 @@
+organism: Alexandromys fortis fortis
+taxid: 3241091
+assembly:
+  accession: NC_015241.1
+  name: NC_015241.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015241.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Microtus fortis fortis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015241.1&rettype=gff3&retmode=text
+    file: NC_015241.1.gff3
+    sha256: 94abe8de1d8b853cebb97b747085c25468923cf40eb8351a3763eea083dc43b7
+    md5: 1bec69fcc6ffacd696825c28bdef394f
+    retrieved: "2026-12-07"

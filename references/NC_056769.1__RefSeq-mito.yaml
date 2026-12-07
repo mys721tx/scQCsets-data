@@ -1,0 +1,21 @@
+organism: Lepeophtheirus salmonis
+taxid: 72036
+assembly:
+  accession: NC_056769.1
+  name: NC_056769.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_056769.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lepeophtheirus salmonis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_056769.1&rettype=gff3&retmode=text
+    file: NC_056769.1.gff3
+    sha256: 12e5c8584090c70e013496b4efe383d90c17b60121819b0f586e9bb30afe02cd
+    md5: a663e3b00fb8b4e6ce5b7ef3ddd26927
+    retrieved: "2026-12-07"

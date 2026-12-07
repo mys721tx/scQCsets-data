@@ -1,0 +1,31 @@
+organism: Sesamum indicum
+taxid: 4182
+assembly:
+  accession: GCF_026168435.1
+  name: ASM2616843v1
+  aliases: [GCA_026168435.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+plastid: NC_016433.2
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4182/GCF_026168435.1-RS_2026_09/GCF_026168435.1_ASM2616843v1_genomic.gff.gz
+    md5: 19c6675ee65e57508e5819675fb0cecd
+    sha256: b289f6935be4f944f724889f86a76e383de6e7db5cb3f1d5619eaef4c3577a18
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4182/GCF_026168435.1-RS_2026_09/GCF_026168435.1_ASM2616843v1_assembly_report.txt
+    md5: d75ed13d98d0d30de53c6a4159de03ff
+    sha256: ee5fdaed80fd81c46bcb0ee0094075a59ec1af77bb4c2b3e3621bcb57f3e181d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4182/GCF_026168435.1-RS_2026_09/GCF_026168435.1_ASM2616843v1_protein.faa.gz
+    md5: 86f0455518538be2dff8318e6c35c1b3
+    sha256: fdd5f395342fb6799d631691175b1ccc05a43a013be9aaae54a69c5505add3ea
+    retrieved: "2026-12-06"

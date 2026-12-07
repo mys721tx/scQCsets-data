@@ -1,0 +1,31 @@
+organism: Vigna radiata var. radiata
+taxid: 3916
+assembly:
+  accession: GCF_000741045.1
+  name: Vradiata_ver6
+  aliases: [GCA_000741045.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_015121.1
+plastid: NC_013843.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Vigna radiata Annotation Release 101. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/741/045/GCF_000741045.1_Vradiata_ver6/GCF_000741045.1_Vradiata_ver6_genomic.gff.gz
+    md5: bfb22d3898569c99e62195fa322efe57
+    sha256: 3e9ac3c0f1f38578b9405738863071a634b8e0ccf8a854bdd217ac13c57f7c9f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/741/045/GCF_000741045.1_Vradiata_ver6/GCF_000741045.1_Vradiata_ver6_assembly_report.txt
+    md5: ee065ca314eed42a1be546b3013796f5
+    sha256: 7ccd7e0559e721c024673bc5ac7d6857ee35dbbc9b6ca79427eb878e1a7206ef
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/741/045/GCF_000741045.1_Vradiata_ver6/GCF_000741045.1_Vradiata_ver6_protein.faa.gz
+    md5: d2abcef8d29df6c3d0a6f0091cbb7e90
+    sha256: 323cc9445013c290b5af5eaf39b55baaa029f4d2dea5a1f4e8e72dc606bcc99b
+    retrieved: "2026-12-07"

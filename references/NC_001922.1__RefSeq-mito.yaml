@@ -1,0 +1,21 @@
+organism: Alligator mississippiensis
+taxid: 8496
+assembly:
+  accession: NC_001922.1
+  name: NC_001922.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001922.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Alligator mississippiensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001922.1&rettype=gff3&retmode=text
+    file: NC_001922.1.gff3
+    sha256: 2df22d33b0aaad7062af9030c3cb4ae97c9c763bce625dd8f55e7e8b8365653a
+    md5: 805df4075fc0cb860ee9f25ca8beb988
+    retrieved: "2026-12-06"

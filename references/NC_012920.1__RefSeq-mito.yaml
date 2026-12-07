@@ -1,0 +1,21 @@
+organism: Homo sapiens
+taxid: 9606
+assembly:
+  accession: NC_012920.1
+  name: NC_012920.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012920.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Homo sapiens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012920.1&rettype=gff3&retmode=text
+    file: NC_012920.1.gff3
+    sha256: 75530b1d12c5fd11f5fe2af0c493896b46ef253a2bae34589fe8b43ee0f70340
+    md5: 9cfb71309bfec777f13ef5d7cb557cee
+    retrieved: "2026-12-06"

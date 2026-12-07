@@ -1,0 +1,32 @@
+organism: Bison bison bison
+taxid: 43346
+assembly:
+  accession: GCA_000754665.1
+  name: Bison_UMD1.0
+  aliases: [GCF_000754665.1, bisBis1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/bison_bison_bison/Bison_bison_bison.Bison_UMD1.0.116.gff3.gz
+    sum: 56988 20985
+    sha256: 527bd80091b91248188d8280032699f0a3dd66092609e787f2327e515e22d269
+    md5: 36dc95b185a99d2c280b32fa48473e5e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/754/665/GCA_000754665.1_Bison_UMD1.0/GCA_000754665.1_Bison_UMD1.0_assembly_report.txt
+    md5: 8e8214647ce4ab402592fe59617e2602
+    sha256: 263f126bf9472c9ddd2c4823bf8fe547cf59d60cfed79b8ca97637061f893092
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/bison_bison_bison/pep/Bison_bison_bison.Bison_UMD1.0.pep.all.fa.gz
+    sum: 64567 7606
+    sha256: 93609a49fd8f4700aadc4bba7a5c2a3497bae53c8d17b043cff2664f6ca475ba
+    md5: a28472a8a4d90dbb398d0f7bcaf3777c
+    retrieved: "2026-12-06"

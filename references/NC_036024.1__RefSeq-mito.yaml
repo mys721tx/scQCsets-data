@@ -1,0 +1,21 @@
+organism: Triticum aestivum
+taxid: 4565
+assembly:
+  accession: NC_036024.1
+  name: NC_036024.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036024.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Triticum aestivum cultivar Chinese Yumai mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036024.1&rettype=gff3&retmode=text
+    file: NC_036024.1.gff3
+    sha256: 2a3e08103def5bacde299a75cd441775a3e3dd5ac2757eb25cac88b2e40ddbfb
+    md5: 0f2b9e728e18780af7ae767c04f44eb2
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Rhopilema esculentum
+taxid: 499914
+assembly:
+  accession: NC_035741.1
+  name: NC_035741.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_035741.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhopilema esculentum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_035741.1&rettype=gff3&retmode=text
+    file: NC_035741.1.gff3
+    sha256: 7053b6d0a93264f1af510dc0864dff35b4bc32fc3c78beeee867ff7908f1badf
+    md5: c7c9f15ca77fb1de52131f7d12cdcbff
+    retrieved: "2026-12-07"

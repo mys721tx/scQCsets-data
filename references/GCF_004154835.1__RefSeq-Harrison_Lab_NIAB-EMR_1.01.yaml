@@ -1,0 +1,31 @@
+organism: Alternaria arborescens
+taxid: 156630
+assembly:
+  accession: GCF_004154835.1
+  name: ASM415483v1
+  aliases: [GCA_004154835.1]
+annotation:
+  source: RefSeq
+  release: Harrison_Lab_NIAB-EMR_1.01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Harrison Lab NIAB-EMR Release 1.01. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/154/835/GCF_004154835.1_ASM415483v1/GCF_004154835.1_ASM415483v1_genomic.gff.gz
+    md5: 19bbef3f8366f50f05a601ba79e4b0c3
+    sha256: 3f5fc5fd2caea3f2e20630966a899bb494018fa1c45a67eb5cfed435eb98d430
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/154/835/GCF_004154835.1_ASM415483v1/GCF_004154835.1_ASM415483v1_assembly_report.txt
+    md5: a12b2026224d349b878c89315ab65132
+    sha256: 32bda9732fb30316f1d78346b4af60881019ed3d5df3154935ca80c34ea1f176
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/154/835/GCF_004154835.1_ASM415483v1/GCF_004154835.1_ASM415483v1_protein.faa.gz
+    md5: cf77d08fe8fab7c19a8828ca48aa3936
+    sha256: 7ab967e851d06002b954f5829122c7cbc9e9ed9a066dd38b4243a7774d58077b
+    retrieved: "2026-12-07"

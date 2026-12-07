@@ -1,0 +1,30 @@
+organism: Eurosta solidaginis
+taxid: 178769
+assembly:
+  accession: GCF_040869045.1
+  name: ASM4086904v1
+  aliases: [GCA_040869045.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM081797.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/178769/GCF_040869045.1-RS_2024_08/GCF_040869045.1_ASM4086904v1_genomic.gff.gz
+    md5: e803411379fc9ebda195dffa02a57691
+    sha256: 96aa972859ee736468f091911764a04f7d451d85d6d11501af0e0da3c0e6729c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/178769/GCF_040869045.1-RS_2024_08/GCF_040869045.1_ASM4086904v1_assembly_report.txt
+    md5: 185ae5afca8287e8f0bd7dcc336e4b65
+    sha256: a2c34730d08a1a4392ffd93a2b8c8c874e869c9a9eb3eeccb5f9db743309c57f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/178769/GCF_040869045.1-RS_2024_08/GCF_040869045.1_ASM4086904v1_protein.faa.gz
+    md5: 118cdaf2daf3fe8b9abaa876e80fa64d
+    sha256: 5a48008efbc9c773995ca2a17f25a7649a1fb1a9c8b5cd81a9a3a367957f690a
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Numida meleagris
+taxid: 8996
+assembly:
+  accession: GCF_002078875.1
+  name: NumMel1.0
+  aliases: [GCA_002078875.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_034374.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8996/100/GCF_002078875.1_NumMel1.0/GCF_002078875.1_NumMel1.0_genomic.gff.gz
+    md5: 3e25f03cfad1cac75827f063abddd185
+    sha256: f7f0894689bb2ed4e9b012c4d49bc6a69b1072ce1ed8efbb218974b520339a39
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8996/100/GCF_002078875.1_NumMel1.0/GCF_002078875.1_NumMel1.0_assembly_report.txt
+    md5: 2ade6945e33c0ac0c852511557d91095
+    sha256: 02dd5f647828e3d3d2522a275588bb48fab7f1062d81d1d95c1f19f8a871ffa0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8996/100/GCF_002078875.1_NumMel1.0/GCF_002078875.1_NumMel1.0_protein.faa.gz
+    md5: 2cecebeb06960120f557f1c3e999d6fb
+    sha256: a2e5c58842ce6ceb6d06e218b099be0e12476a4bf5cbd810171a8748e639cb70
+    retrieved: "2026-12-06"

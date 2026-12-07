@@ -1,0 +1,28 @@
+organism: Phodopus roborovskii
+taxid: 109678
+assembly:
+  accession: GCF_943737965.1
+  name: PHOROB
+  aliases: [GCA_943737965.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_031809.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109678/GCF_943737965.1-RS_2023_02/GCF_943737965.1_PHOROB_genomic.gff.gz
+    md5: b0dc757db9e7889b4e8a2cebce4f1a65
+    sha256: 7d120ec6ee16f7b6c70ae0703a076fce9283dcc1d8b4afc8efc891796f441462
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109678/GCF_943737965.1-RS_2023_02/GCF_943737965.1_PHOROB_assembly_report.txt
+    md5: 2043dd077077d32541c2e8533b431fbd
+    sha256: 247cf940a6ffdb66628c4424d3b55a94c4d4d0a889b714f8c1861d7d4ffe5a5f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109678/GCF_943737965.1-RS_2023_02/GCF_943737965.1_PHOROB_protein.faa.gz
+    md5: 5ba3f12abf162e656c533c25dc55f0fa
+    sha256: 668fbe72535ac3868b1ff7863692f38fe351a5acae3109125debba88b4428137
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Pygoscelis adeliae
+taxid: 9238
+assembly:
+  accession: NC_021137.1
+  name: NC_021137.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021137.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pygoscelis adeliae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021137.1&rettype=gff3&retmode=text
+    file: NC_021137.1.gff3
+    sha256: ddc94c1e6f41d0a525b529fb54b0045bb800383732f0cf2533bccbbd2db6ba03
+    md5: d2002542fb9042a5e8da5bc48c9d30f3
+    retrieved: "2026-12-06"

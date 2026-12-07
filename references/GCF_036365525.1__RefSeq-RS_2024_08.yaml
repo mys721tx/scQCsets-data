@@ -1,0 +1,30 @@
+organism: Heterodontus francisci
+taxid: 7792
+assembly:
+  accession: GCF_036365525.1
+  name: sHetFra1.hap1
+  aliases: [GCA_036365525.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM071111.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7792/GCF_036365525.1-RS_2024_08/GCF_036365525.1_sHetFra1.hap1_genomic.gff.gz
+    md5: 3ee630d9ee506d8c0b61d7ecc09216a2
+    sha256: a03e4702308e69d1399fdf5dccda6964d61afc1f9fb5a4bc77587a7d25f65e14
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7792/GCF_036365525.1-RS_2024_08/GCF_036365525.1_sHetFra1.hap1_assembly_report.txt
+    md5: b128b28c2cac22e49e586ccc662928ac
+    sha256: 89cc886a2b8dd96ae520c8494385d2d7a5a10baab92bfc90c7f91ed36c0d1063
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7792/GCF_036365525.1-RS_2024_08/GCF_036365525.1_sHetFra1.hap1_protein.faa.gz
+    md5: 11f99484fdd217b21075c0fc20feccc7
+    sha256: fb378d72d2252d07ce40e72dc16481871c333c8c57f87b6cbe6f100987f728f7
+    retrieved: "2026-12-06"

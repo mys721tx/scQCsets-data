@@ -1,0 +1,30 @@
+organism: Talaromyces atroroseus
+taxid: 1441469
+assembly:
+  accession: GCA_001907595.1
+  name: ASM190759v1
+  aliases: [GCF_001907595.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/talaromyces_atroroseus_gca_001907595/Talaromyces_atroroseus_gca_001907595.ASM190759v1.63.gff3.gz
+    sum: 21822 1132
+    sha256: 87e261be59d35e5be4ec960d1aab1c26d19a3f12d56a38648943422f4cdafe28
+    md5: c82da0011c896895571e542e71138362
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/907/595/GCA_001907595.1_ASM190759v1/GCA_001907595.1_ASM190759v1_assembly_report.txt
+    md5: 3898282c431ae6c9846983d1a5cdaf9a
+    sha256: 819fac83147cde254a488b4d52248a90cadcdfd470075537f590e4d87070afc2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/talaromyces_atroroseus_gca_001907595/pep/Talaromyces_atroroseus_gca_001907595.ASM190759v1.pep.all.fa.gz
+    sum: 13305 3329
+    sha256: 3e58d1e66eea30462c1e6833d2a0cc499305d5a3939a4770e622e55f68efbd66
+    md5: e77e125f920addfa4509023b26973c29
+    retrieved: "2026-12-07"

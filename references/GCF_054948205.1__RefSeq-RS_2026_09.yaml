@@ -1,0 +1,30 @@
+organism: Urtica dioica subsp. dioica
+taxid: 1435599
+assembly:
+  accession: GCF_054948205.1
+  name: U.dioica_male_clone48M_v1_H2
+  aliases: [GCA_054948205.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1435599/GCF_054948205.1-RS_2026_09/GCF_054948205.1_U.dioica_male_clone48M_v1_H2_genomic.gff.gz
+    md5: 08130f5ac8eeda8ac5ecdc6ec2f9cbdf
+    sha256: 80cfe663245b3cc1263ddbdc0a73f399c6568f40f71381f3d26c7f2643c03a6f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1435599/GCF_054948205.1-RS_2026_09/GCF_054948205.1_U.dioica_male_clone48M_v1_H2_assembly_report.txt
+    md5: 1516120ecf2bc8939affdb670739ff64
+    sha256: 484cda7dac09368927d61b7a4a7206e69dabb37b54f370f7f633d5bbeecc676c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1435599/GCF_054948205.1-RS_2026_09/GCF_054948205.1_U.dioica_male_clone48M_v1_H2_protein.faa.gz
+    md5: 9007fe5d3ba3e33847e49721aa8416dd
+    sha256: 4f2bb2442dd923cc23994c01c1aca5d72bc62b7b0bc2bec807805ac8d33182b5
+    retrieved: "2026-12-06"

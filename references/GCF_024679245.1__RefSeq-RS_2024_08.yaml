@@ -1,0 +1,28 @@
+organism: Pseudorasbora parva
+taxid: 51549
+assembly:
+  accession: GCF_024679245.1
+  name: ASM2467924v1
+  aliases: [GCA_024679245.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: NC_015614.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51549/GCF_024679245.1-RS_2024_08/GCF_024679245.1_ASM2467924v1_genomic.gff.gz
+    md5: 4cc6706930aab379925834b3b0b9d861
+    sha256: 5f40c746fc7dd21017d73ad2ee55e60204df7b062ff7b301b575d660bfd8520a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51549/GCF_024679245.1-RS_2024_08/GCF_024679245.1_ASM2467924v1_assembly_report.txt
+    md5: 1a59cfeebab27cba95158d794ac37eed
+    sha256: 9ad6a4c049cebb2727a5048cd7bec4d05323641e743cc9d734df9d1e10564c57
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51549/GCF_024679245.1-RS_2024_08/GCF_024679245.1_ASM2467924v1_protein.faa.gz
+    md5: 4dea1a1793061cc0344ac9f027cf3f2c
+    sha256: f6cd190131bf4178e9f850f7189e8a0a3d6e46d8a29793e1e9470184ff4087ca
+    retrieved: "2026-12-07"

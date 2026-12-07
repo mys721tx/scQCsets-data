@@ -1,0 +1,21 @@
+organism: Phoenix dactylifera
+taxid: 42345
+assembly:
+  accession: NC_016740.1
+  name: NC_016740.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016740.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phoenix dactylifera mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016740.1&rettype=gff3&retmode=text
+    file: NC_016740.1.gff3
+    sha256: a3265b8b0025bb003d540516b2972c4e8ad017f1c3c970ff2f5e10edaa64b6f1
+    md5: 9e208a17bcfb6edd3bd7a459eb8f4d98
+    retrieved: "2026-12-06"

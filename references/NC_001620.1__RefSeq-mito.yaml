@@ -1,0 +1,21 @@
+organism: Artemia franciscana
+taxid: 6661
+assembly:
+  accession: NC_001620.1
+  name: NC_001620.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001620.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Artemia franciscana clone pMA-1 & pMA-3 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001620.1&rettype=gff3&retmode=text
+    file: NC_001620.1.gff3
+    sha256: 27feb7336f6ce09dc48edb13e3e0f1152d78b8ee75c8a0f82d10161be2f60600
+    md5: 7f4f7d6517752d83efce105ff742478b
+    retrieved: "2026-12-06"

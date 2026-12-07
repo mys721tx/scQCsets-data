@@ -1,0 +1,21 @@
+organism: Saccharomyces mikatae
+taxid: 114525
+assembly:
+  accession: NC_031185.1
+  name: NC_031185.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031185.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccharomyces mikatae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031185.1&rettype=gff3&retmode=text
+    file: NC_031185.1.gff3
+    sha256: a26cd6ea22d3bdd68f9fc24f99c444b255d5c971850b5a8dbef6d010d8aee9f4
+    md5: def47adedfae02ab6c36c049d89f64b3
+    retrieved: "2026-12-07"

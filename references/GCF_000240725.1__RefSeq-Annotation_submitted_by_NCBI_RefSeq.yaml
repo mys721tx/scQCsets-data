@@ -1,0 +1,31 @@
+organism: Microchloropsis gaditana
+taxid: 72520
+assembly:
+  accession: GCF_000240725.1
+  name: ASM24072v1
+  aliases: [GCA_000240725.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/725/GCF_000240725.1_ASM24072v1/GCF_000240725.1_ASM24072v1_genomic.gff.gz
+    md5: 596c3c192bb74521bd7b65be9954d27b
+    sha256: 08c9f1016f34416e02d80a9b355cdfed481f5b80180281448d8102963a6a3558
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/725/GCF_000240725.1_ASM24072v1/GCF_000240725.1_ASM24072v1_assembly_report.txt
+    md5: 5705ac408f5c54e505a6c75faf0904ce
+    sha256: 3f816bcf5ac90a05d4e0ccbdc370cb9c99d0ec414a7660e5f234529d4f70fc56
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/240/725/GCF_000240725.1_ASM24072v1/GCF_000240725.1_ASM24072v1_protein.faa.gz
+    md5: 405e2a367c6d6fac48a387f18ce49614
+    sha256: 50140c016bfd3b18fb0f592106338ee224836345a3f917644e2d67e8a4baf24b
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Thalia democratica
+taxid: 34761
+assembly:
+  accession: GCF_965202585.1
+  name: ktThaDemo2.hap1.1
+  aliases: [GCA_965202585.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ241835.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34761/GCF_965202585.1-RS_2026_04/GCF_965202585.1_ktThaDemo2.hap1.1_genomic.gff.gz
+    md5: ca2ca4ed6cbbf0797278f86a739fec12
+    sha256: e75ca7c8a492b4d5b3d7e57349e3e6872e9b7470a96048f7b6488475e42aab70
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34761/GCF_965202585.1-RS_2026_04/GCF_965202585.1_ktThaDemo2.hap1.1_assembly_report.txt
+    md5: d2b47be7746adcdc77158f1cb82e8673
+    sha256: 9396e35b053a2c0c6265753b0fdfc9a5ca90389e7f71e483c95640c45428ee15
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34761/GCF_965202585.1-RS_2026_04/GCF_965202585.1_ktThaDemo2.hap1.1_protein.faa.gz
+    md5: 2017211fac1a1f49367307390d7c2b99
+    sha256: f70649f6fe68ceda6dfd1f4af4b5891580c939de730cb1a5409cc26d24ed3441
+    retrieved: "2026-12-06"

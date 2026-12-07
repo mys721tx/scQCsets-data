@@ -1,0 +1,30 @@
+organism: Haliotis cracherodii
+taxid: 6455
+assembly:
+  accession: GCF_022045235.1
+  name: xgHalCrac1.p
+  aliases: [GCA_022045235.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM039063.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6455/GCF_022045235.1-RS_2025_02/GCF_022045235.1_xgHalCrac1.p_genomic.gff.gz
+    md5: 8bfd5ff759fbde37b6ba58f1cb9f258f
+    sha256: 2fa72b75e48952647c5890d6cf31a6b8add7e7e2aa9544b4aa5ac5e5d6115fe1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6455/GCF_022045235.1-RS_2025_02/GCF_022045235.1_xgHalCrac1.p_assembly_report.txt
+    md5: 8263551028c19bbd5032febeb3ea50e8
+    sha256: cd1b19963fb25cb02fc75cebcadba361f1d199b9c1ef7d4843c38b343db63e97
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6455/GCF_022045235.1-RS_2025_02/GCF_022045235.1_xgHalCrac1.p_protein.faa.gz
+    md5: a42d38f7bc64b0c656efb9ad88182a69
+    sha256: 00dad0ad8905da356e3260d20313c0b9f9c65f937e3a325e27113f304e7a409d
+    retrieved: "2026-12-06"

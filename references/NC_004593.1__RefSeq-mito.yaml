@@ -1,0 +1,21 @@
+organism: Esox lucius
+taxid: 8010
+assembly:
+  accession: NC_004593.1
+  name: NC_004593.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004593.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Esox lucius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004593.1&rettype=gff3&retmode=text
+    file: NC_004593.1.gff3
+    sha256: 59b9d1391a5a16a3e62f29dad88e8350b79ba3af40e21f1eb97fbdca3f25c085
+    md5: 691e68b0c27aabc2076536949e99059d
+    retrieved: "2026-12-06"

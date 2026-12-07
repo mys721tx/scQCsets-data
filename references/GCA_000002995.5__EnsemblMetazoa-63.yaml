@@ -1,0 +1,30 @@
+organism: Brugia malayi
+taxid: 6279
+assembly:
+  accession: GCA_000002995.5
+  name: Bmal-4.0
+  aliases: [GCF_000002995.4]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/brugia_malayi/Brugia_malayi.Bmal-4.0.63.gff3.gz
+    sum: 6801 4268
+    sha256: b3ab1dbefecdd87206154ee42b6fb0b06d97d25ce16e462b8603477ad149e78f
+    md5: c0681976803c1766a48fa06079658284
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/995/GCA_000002995.5_B_malayi-4.0/GCA_000002995.5_B_malayi-4.0_assembly_report.txt
+    md5: a33ceee81b8cd9cb13c58e8011f09598
+    sha256: 9832430a1f0f38627a43f760dbe65705ac4c1106cd3f5c0f9275f06c4a68fed7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/brugia_malayi/pep/Brugia_malayi.Bmal-4.0.pep.all.fa.gz
+    sum: 56336 3810
+    sha256: eb44aa31642c64a57fbd0c18e3fc5884d1956b225d2ef09d4b77d132b128bd5a
+    md5: bf4297c7d46347411015a76a07ef24a0
+    retrieved: "2026-12-06"

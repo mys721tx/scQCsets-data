@@ -1,0 +1,30 @@
+organism: Falco biarmicus
+taxid: 345155
+assembly:
+  accession: GCF_023638135.1
+  name: bFalBia1.pri
+  aliases: [GCA_023638135.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345155/GCF_023638135.1-RS_2023_05/GCF_023638135.1_bFalBia1.pri_genomic.gff.gz
+    md5: 7431cfc701f66c8d4f66edbd7aee5d5a
+    sha256: 3b67adce685d3e9c02b37f69fe551dbc9234b8168bd26cabc8e270bc1ee59da3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345155/GCF_023638135.1-RS_2023_05/GCF_023638135.1_bFalBia1.pri_assembly_report.txt
+    md5: 918dd84a3d9f481377ec3f4a000534b2
+    sha256: af569a2c7034f51fa2475fe90dd9892bf5d986d17cbc277c5d124d74ffcd07ea
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/345155/GCF_023638135.1-RS_2023_05/GCF_023638135.1_bFalBia1.pri_protein.faa.gz
+    md5: 1aa076374836d793c0a89af75f4fa263
+    sha256: a87957860389366020efb17cf654a3e9293f94582537099242d8ddb5fa5ea532
+    retrieved: "2026-12-07"

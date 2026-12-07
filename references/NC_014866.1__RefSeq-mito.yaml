@@ -1,0 +1,21 @@
+organism: Silurus meridionalis
+taxid: 175797
+assembly:
+  accession: NC_014866.1
+  name: NC_014866.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014866.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Silurus meridionalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014866.1&rettype=gff3&retmode=text
+    file: NC_014866.1.gff3
+    sha256: d1639d7210eb8dca054bbc208bb451fd68f09d714764d0a8da8df6014fa3d2ff
+    md5: 57958f836dbd0d89ca974d235d1db7dc
+    retrieved: "2026-12-07"

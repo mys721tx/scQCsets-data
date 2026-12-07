@@ -1,0 +1,31 @@
+organism: Tasmannia lanceolata
+taxid: 3420
+assembly:
+  accession: GCF_043159265.1
+  name: GAP_Taslan_0.1
+  aliases: [GCA_043159265.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+plastid: NC_050986.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3420/GCF_043159265.1-RS_2025_09/GCF_043159265.1_GAP_Taslan_0.1_genomic.gff.gz
+    md5: 4e2f34f671618ebe74bfe2a9c898c88e
+    sha256: 96b7569d60fe24bac2bc56a2cb98de232ac7348c6a3a976aa3fb5a6ed818c8c3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3420/GCF_043159265.1-RS_2025_09/GCF_043159265.1_GAP_Taslan_0.1_assembly_report.txt
+    md5: bcd9acfef3fd07c1aaa9712c33809017
+    sha256: 6f567d74d5b4e44ab477f9ffda3be5314e219725ee23286fe6432e86868d2871
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3420/GCF_043159265.1-RS_2025_09/GCF_043159265.1_GAP_Taslan_0.1_protein.faa.gz
+    md5: adc0b749906a00f930212528befda1df
+    sha256: 1820eb736d9c5b6f4dd4684fef6f0950d9c07b51a86621b12f262e938c7e33a4
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Chaetodon auriga
+taxid: 39042
+assembly:
+  accession: GCF_051107435.1
+  name: fChaAug3.hap1
+  aliases: [GCA_051107435.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM117795.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39042/GCF_051107435.1-RS_2025_09/GCF_051107435.1_fChaAug3.hap1_genomic.gff.gz
+    md5: cd98c60b4d94af943f4d7a2bffe50869
+    sha256: 756585df9c9c13f352936c8c6ccbf90557ded44b43a07f0b58e5382ff76f57bc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39042/GCF_051107435.1-RS_2025_09/GCF_051107435.1_fChaAug3.hap1_assembly_report.txt
+    md5: fec0296b45b94cc7f9cd3653aad29476
+    sha256: fe46b5ccde1bbc9af21a2a41f642523bbf929b37b7cd7c9b1643aa4ce1c85fbb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39042/GCF_051107435.1-RS_2025_09/GCF_051107435.1_fChaAug3.hap1_protein.faa.gz
+    md5: b636cf2b49aa44e7027a5084007ce399
+    sha256: b9b5ce66c714f51221278bac25f8b76b5feee3a5e4b202a0d7fabc9a6286d17c
+    retrieved: "2026-12-06"

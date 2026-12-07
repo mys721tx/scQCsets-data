@@ -1,0 +1,30 @@
+organism: Episyrphus balteatus
+taxid: 286459
+assembly:
+  accession: GCF_945859705.1
+  name: idEpiBalt1.1
+  aliases: [GCA_945859705.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX244022.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286459/GCF_945859705.1-RS_2023_05/GCF_945859705.1_idEpiBalt1.1_genomic.gff.gz
+    md5: 6af906b65ff9d5f9a028fa834139ee09
+    sha256: 444753acfcf8908d553ac21744f635fc2ef6599d7a4f9f4a5b7a31e9db69e79c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286459/GCF_945859705.1-RS_2023_05/GCF_945859705.1_idEpiBalt1.1_assembly_report.txt
+    md5: b76ba192f332572f440f87f55620717d
+    sha256: ed6df58c8b288caff8648152c06198eae16d6a7b6f83c5e22023d71e557faf3e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286459/GCF_945859705.1-RS_2023_05/GCF_945859705.1_idEpiBalt1.1_protein.faa.gz
+    md5: a673667801e5dc7643c94aa998e8c1ab
+    sha256: e29c0d0b8bbca945b4c7ec1e33a80b1c7edaf98f582bdca9ab8704048d3491c0
+    retrieved: "2026-12-07"

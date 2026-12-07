@@ -1,0 +1,21 @@
+organism: Sylvia atricapilla
+taxid: 48155
+assembly:
+  accession: NC_010228.1
+  name: NC_010228.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010228.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sylvia atricapilla mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010228.1&rettype=gff3&retmode=text
+    file: NC_010228.1.gff3
+    sha256: 2f318845ec63adb321779f3c57bbb2c0ed99a29f1b31f6da3a4d92bf2de540af
+    md5: 3dc6b5aa7b1dc6a946fef3f198af2143
+    retrieved: "2026-12-06"

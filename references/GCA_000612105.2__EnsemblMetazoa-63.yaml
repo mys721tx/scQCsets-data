@@ -1,0 +1,30 @@
+organism: Orussus abietinus
+taxid: 222816
+assembly:
+  accession: GCA_000612105.2
+  name: Oabi_2.0
+  aliases: [GCF_000612105.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/orussus_abietinus_gca000612105v2/Orussus_abietinus_gca000612105v2.Oabi_2.0.63.gff3.gz
+    sum: 55081 4520
+    sha256: b5c4f2a62e8c3ee652aad47e14267927f41bfb7caad75f08de6174a79e49aa25
+    md5: c9c67414f482ef5eeb0eaed206d90c28
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/612/105/GCA_000612105.2_Oabi_2.0/GCA_000612105.2_Oabi_2.0_assembly_report.txt
+    md5: 8f5afb3da3718f345be4ef316aa84709
+    sha256: 8c6e8b5bc4cfd850d57e391329fd164a1c79fe977fbe4740edd876cb81a52160
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/orussus_abietinus_gca000612105v2/pep/Orussus_abietinus_gca000612105v2.Oabi_2.0.pep.all.fa.gz
+    sum: 46414 4796
+    sha256: f929ea03c66a778b83edcf4af42e92fe3cd96a2b347b70103fd7a3c175db9552
+    md5: 0dda827c1be924ba2f252e1365e3fb39
+    retrieved: "2026-12-07"

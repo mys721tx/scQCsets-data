@@ -1,0 +1,21 @@
+organism: Vidua macroura
+taxid: 187451
+assembly:
+  accession: NC_053065.1
+  name: NC_053065.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053065.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vidua macroura mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053065.1&rettype=gff3&retmode=text
+    file: NC_053065.1.gff3
+    sha256: dc283e4ef860154b3c96ce8a45b62fbdd5588f5b0eec0c2b84986e1fcab4b228
+    md5: 6d16d93910b7dd22c35b376cbb32bd48
+    retrieved: "2026-12-07"

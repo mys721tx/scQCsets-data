@@ -1,0 +1,21 @@
+organism: Plasmodium knowlesi
+taxid: 5850
+assembly:
+  accession: NC_007232.1
+  name: NC_007232.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007232.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Plasmodium knowlesi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007232.1&rettype=gff3&retmode=text
+    file: NC_007232.1.gff3
+    sha256: 713f6aa644b4a3c9082b9e21f2e25c30f0c4f038bacee389a91dcada020d177c
+    md5: 2969e20ffc7d8f5dd6f107c2da713f18
+    retrieved: "2026-12-06"

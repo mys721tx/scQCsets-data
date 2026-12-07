@@ -1,0 +1,30 @@
+organism: Phoenix dactylifera
+taxid: 42345
+assembly:
+  accession: GCF_051530095.1
+  name: Ajwa_hap1_PhDact_Kaust_v1.1
+  aliases: [GCA_051530095.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM121362.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42345/GCF_051530095.1-RS_2026_10/GCF_051530095.1_Ajwa_hap1_PhDact_Kaust_v1.1_genomic.gff.gz
+    md5: 76b044e940569247d89cda82af0a6082
+    sha256: bd8c8f4371cf665a0b66f2211ffe2e91d826dccae74a9a2b95cae9fe00301bd8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42345/GCF_051530095.1-RS_2026_10/GCF_051530095.1_Ajwa_hap1_PhDact_Kaust_v1.1_assembly_report.txt
+    md5: bcf7b7c693e34237023c9b8fb4bfd9db
+    sha256: 89e3b6a37388cf2860b9ef218bb6b4b02c5609d1356e1918a3a0a609004cd734
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42345/GCF_051530095.1-RS_2026_10/GCF_051530095.1_Ajwa_hap1_PhDact_Kaust_v1.1_protein.faa.gz
+    md5: 6bc4f8b732edf81b64e748f8035a11eb
+    sha256: 43a8016e1e7e0b565b3ed9c9d603fa55f00f76550a114fb12a84d50ba8ea0b16
+    retrieved: "2026-12-06"

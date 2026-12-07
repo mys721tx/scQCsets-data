@@ -1,0 +1,30 @@
+organism: Pocillopora damicornis
+taxid: 46731
+assembly:
+  accession: GCF_964200805.1
+  name: jaPocDami1.2
+  aliases: [GCA_964200805.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ123175.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46731/GCF_964200805.1-RS_2026_09/GCF_964200805.1_jaPocDami1.2_genomic.gff.gz
+    md5: 790582eeb0deae137ba166bde72e90c3
+    sha256: a23ebad341c1accc098f9f3f457edb7e404fa27c5441999b7a848667058529ff
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46731/GCF_964200805.1-RS_2026_09/GCF_964200805.1_jaPocDami1.2_assembly_report.txt
+    md5: 31eaceba6ad5bef17eb5dff3e0d3b399
+    sha256: 793ce61c000c14852a393e2ae1377384e035117d6e92cd64e5fc376e11fcd6c3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46731/GCF_964200805.1-RS_2026_09/GCF_964200805.1_jaPocDami1.2_protein.faa.gz
+    md5: 5ccaf424db13fbb3a4dbd263cd448a49
+    sha256: 9393a2cc225abb57a0cc0777ebd2b822e0c114eafdf256358175cd2fdcfec374
+    retrieved: "2026-12-06"

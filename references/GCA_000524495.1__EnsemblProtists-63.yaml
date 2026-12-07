@@ -1,0 +1,30 @@
+organism: Plasmodium inui San Antonio 1
+taxid: 1237626
+assembly:
+  accession: GCA_000524495.1
+  name: Plas_inui_San_Antonio_1_V1
+  aliases: [GCF_000524495.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_inui_san_antonio_1_gca_000524495/Plasmodium_inui_san_antonio_1_gca_000524495.Plas_inui_San_Antonio_1_V1.63.gff3.gz
+    sum: 32574 599
+    sha256: 2685114e0ccbce8594eac2476bd60e929d61f29eb0f0d9db9cea1a80ef1610af
+    md5: 38d425a1edde98044861d47ea0aeefb8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/524/495/GCA_000524495.1_Plas_inui_San_Antonio_1_V1/GCA_000524495.1_Plas_inui_San_Antonio_1_V1_assembly_report.txt
+    md5: 719c622a80c34464230ff53eb8774c53
+    sha256: c315edeb163aafb0bfd81387cde5cf959bc594963d24ea36bdb3b3d297966de9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_inui_san_antonio_1_gca_000524495/pep/Plasmodium_inui_san_antonio_1_gca_000524495.Plas_inui_San_Antonio_1_V1.pep.all.fa.gz
+    sum: 63004 2423
+    sha256: 94af5f58960fcc04775caf10b191746825ca02079f89cbbd34e2789a1a2db2f4
+    md5: 8596d9d1dcb1e29127cf113d2e1d0174
+    retrieved: "2026-12-07"

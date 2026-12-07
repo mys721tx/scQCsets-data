@@ -1,0 +1,32 @@
+organism: Theileria orientalis strain Shintoku
+taxid: 869250
+assembly:
+  accession: GCA_000740895.1
+  name: ASM74089v1
+  aliases: [GCF_000740895.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/theileria_orientalis_strain_shintoku_gca_000740895/Theileria_orientalis_strain_shintoku_gca_000740895.ASM74089v1.63.gff3.gz
+    sum: 30731 535
+    sha256: c208ef63d302a7d156ccc2adf0f5243cd3478136e6272f5cc095321dd4f88c9b
+    md5: 0148ea39c91e75d97aa38f64cbd538d0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/740/895/GCA_000740895.1_ASM74089v1/GCA_000740895.1_ASM74089v1_assembly_report.txt
+    md5: d3c1e7bd08472607f6adf7448f7e681b
+    sha256: f23409c027e3d7eae6c2536d172ed3be566057b2587070790ffe39e4c262d4bb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/theileria_orientalis_strain_shintoku_gca_000740895/pep/Theileria_orientalis_strain_shintoku_gca_000740895.ASM74089v1.pep.all.fa.gz
+    sum: 23462 1369
+    sha256: 870122c2377f6985683ecc7e4f1148adb69df79a7f73609c74f1c3ce92347021
+    md5: 7e6cd6597e52b570ecff2ca2ebcca5fd
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Cavia porcellus
+taxid: 10141
+assembly:
+  accession: GCF_034190915.1
+  name: mCavPor4.1
+  aliases: [GCA_034190915.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM067207.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10141/GCF_034190915.1-RS_2024_02/GCF_034190915.1_mCavPor4.1_genomic.gff.gz
+    md5: 8507509b87006fde869174eb0a8af6e9
+    sha256: ba6d8e916d0cc7068572577f1aafdd5a5783c035f2b74839e33d26e56541074d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10141/GCF_034190915.1-RS_2024_02/GCF_034190915.1_mCavPor4.1_assembly_report.txt
+    md5: 5e343ed9a1c2d332f4e26d8790624f47
+    sha256: a05c9347be8ac59716f71a8a1960df99dbddd685a865db60f062204b9b522c9b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10141/GCF_034190915.1-RS_2024_02/GCF_034190915.1_mCavPor4.1_protein.faa.gz
+    md5: 5e032962c370a0546bb5533952c6338e
+    sha256: a850afe6246a626a6559b1bba941ff6b2296b6a281c76e701a42012e8f4d4d98
+    retrieved: "2026-12-06"

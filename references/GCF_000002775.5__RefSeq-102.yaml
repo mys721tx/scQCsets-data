@@ -1,0 +1,31 @@
+organism: Populus trichocarpa
+taxid: 3694
+assembly:
+  accession: GCF_000002775.5
+  name: P.trichocarpa_v4.1
+  aliases: [GCA_000002775.4]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+plastid: NC_009143.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3694/102/GCF_000002775.5_P.trichocarpa_v4.1/GCF_000002775.5_P.trichocarpa_v4.1_genomic.gff.gz
+    md5: 8de078206927c1bd56f0bbcf755ed7c0
+    sha256: 1fed7b1b0150f2326b600a72e27eadebc71205f491dfd782bb08f7c8584085fc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3694/102/GCF_000002775.5_P.trichocarpa_v4.1/GCF_000002775.5_P.trichocarpa_v4.1_assembly_report.txt
+    md5: 747b3a97ab6031c4f9df3dd3b54099c1
+    sha256: 8d081ba8db437dd0ecef58d3d6d24cd18a4a068120060e3d682344d99665edbe
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3694/102/GCF_000002775.5_P.trichocarpa_v4.1/GCF_000002775.5_P.trichocarpa_v4.1_protein.faa.gz
+    md5: 2f577263da69307e6ab36c832e37242a
+    sha256: 53b96e88ede5ca408fa672098248bdc0a47f905b92df854b82fcaed66ab8c053
+    retrieved: "2026-12-06"

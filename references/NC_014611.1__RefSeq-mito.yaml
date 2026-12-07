@@ -1,0 +1,21 @@
+organism: Bactrocera tryoni
+taxid: 59916
+assembly:
+  accession: NC_014611.1
+  name: NC_014611.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014611.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bactrocera tryoni mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014611.1&rettype=gff3&retmode=text
+    file: NC_014611.1.gff3
+    sha256: 5b91be888b8972ae60f745bce826d8bd589a09874078334a73dc5c2172d4075c
+    md5: 7f36e0754c825c2b7cf69eb6b122ecc8
+    retrieved: "2026-12-07"

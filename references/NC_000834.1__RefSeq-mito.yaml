@@ -1,0 +1,21 @@
+organism: Branchiostoma floridae
+taxid: 7739
+assembly:
+  accession: NC_000834.1
+  name: NC_000834.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000834.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Branchiostoma floridae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000834.1&rettype=gff3&retmode=text
+    file: NC_000834.1.gff3
+    sha256: 97677492813d2d8358af3d53b43bd77927e5c0f17408599a87d6ade6469c6800
+    md5: e89d669a46e2d6c2a153f1bfa217f5e1
+    retrieved: "2026-12-06"

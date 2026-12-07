@@ -1,0 +1,30 @@
+organism: Myotis lucifugus
+taxid: 59463
+assembly:
+  accession: GCF_000147115.1
+  name: Myoluc2.0
+  aliases: [GCA_000147115.1, myoLuc2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59463/102/GCF_000147115.1_Myoluc2.0/GCF_000147115.1_Myoluc2.0_genomic.gff.gz
+    md5: 22145089ee7a01266e3f657a3fb361bc
+    sha256: 02e1048cc2b406c1c6ee4b9a18445d676f784c1364a18674d5708152bc888a7a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59463/102/GCF_000147115.1_Myoluc2.0/GCF_000147115.1_Myoluc2.0_assembly_report.txt
+    md5: a4ad85595248fe676eaa9f7dd23ab7ab
+    sha256: f394d613ac7b03738420496c64935f37cb6fc662e2ad117200d57ce9faf8720a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59463/102/GCF_000147115.1_Myoluc2.0/GCF_000147115.1_Myoluc2.0_protein.faa.gz
+    md5: d13397601534d033cb86333a91527584
+    sha256: 5eb94c3f0eb100664354d11fbb339943e26f011308123a8d3a63cea060e6620d
+    retrieved: "2026-12-07"

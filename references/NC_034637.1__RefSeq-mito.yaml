@@ -1,0 +1,21 @@
+organism: Babesia microti strain RI
+taxid: 1133968
+assembly:
+  accession: NC_034637.1
+  name: NC_034637.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_034637.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Babesia microti strain RI mitochondrion, isoform 3 complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_034637.1&rettype=gff3&retmode=text
+    file: NC_034637.1.gff3
+    sha256: 96f029ddbdc0f26c3f2dd1704b269477ffef2ed71d505f502010ed562eb878ca
+    md5: 443ab1cb4e90ace332a6754f595da95f
+    retrieved: "2026-12-06"

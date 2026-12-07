@@ -1,0 +1,30 @@
+organism: Leiobunum rupestre
+taxid: 3082394
+assembly:
+  accession: GCF_980474605.1
+  name: qqLeiRupe1.1.hap1
+  aliases: [GCA_980474605.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3082394/GCF_980474605.1-RS_2026_10/GCF_980474605.1_qqLeiRupe1.1.hap1_genomic.gff.gz
+    md5: bc86519e08404584c5aae9c5c6362264
+    sha256: b1016f237b24f75a0f4a9a5ba563491e57b3d8b03e58f918c82d3f38b87bb21a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3082394/GCF_980474605.1-RS_2026_10/GCF_980474605.1_qqLeiRupe1.1.hap1_assembly_report.txt
+    md5: c0b9e854c136bf1528e241aefb49742a
+    sha256: 7f3f310cc93cde3a0773b755ccdfab5e7748305a0a1b1dd20d6d2c15a4b3f0ac
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3082394/GCF_980474605.1-RS_2026_10/GCF_980474605.1_qqLeiRupe1.1.hap1_protein.faa.gz
+    md5: 651f2dcd039aa25dd0057dcf391ffa9d
+    sha256: 10972168a194ee174bc74a731a2762d789d8cff7336c2f91aa5b7a762f2ded4d
+    retrieved: "2026-12-07"

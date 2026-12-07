@@ -1,0 +1,28 @@
+organism: Rhea pennata
+taxid: 8795
+assembly:
+  accession: GCF_028389875.1
+  name: bPtePen1.pri
+  aliases: [GCA_028389875.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: NC_002783.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8795/GCF_028389875.1-RS_2023_12/GCF_028389875.1_bPtePen1.pri_genomic.gff.gz
+    md5: f6c574f8f398cf7d44c33b80610bb3a1
+    sha256: a01d5fbc1d1f159a91d05249439dfb3d2d3f4b6dd50b6132ef019f14edf14f25
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8795/GCF_028389875.1-RS_2023_12/GCF_028389875.1_bPtePen1.pri_assembly_report.txt
+    md5: b527a032201bb281dcc13482bfb3919d
+    sha256: 5e726a0b1b67bc5445635a78c0fcd115733b7413abef6584992be88a2240b861
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8795/GCF_028389875.1-RS_2023_12/GCF_028389875.1_bPtePen1.pri_protein.faa.gz
+    md5: 83608f63402e4e250c8bc06ad61d9ed4
+    sha256: 6869cfe0550929f7fbe738aa0145bb0460e5b290cac881499965372700626897
+    retrieved: "2026-12-06"

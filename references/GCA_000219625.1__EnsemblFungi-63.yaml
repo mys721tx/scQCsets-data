@@ -1,0 +1,30 @@
+organism: Zymoseptoria tritici IPO323
+taxid: 336722
+assembly:
+  accession: GCA_000219625.1
+  name: MG2
+  aliases: [GCF_000219625.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/zymoseptoria_tritici/Zymoseptoria_tritici.MG2.63.gff3.gz
+    sum: 28802 1290
+    sha256: 0e0d5903d67a9ed484b28d2d18009a89cfe93009507fd390139cb1a462713c15
+    md5: e6d2d0cc179a08835820ef08de9dedb3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/219/625/GCA_000219625.1_MYCGR_v2.0/GCA_000219625.1_MYCGR_v2.0_assembly_report.txt
+    md5: b9129127eac56ce6cef763476a68b3ad
+    sha256: 7ea283df79be39044a25f916a75b63236b0c5cc503191f167df4f72e890069e2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/zymoseptoria_tritici/pep/Zymoseptoria_tritici.MG2.pep.all.fa.gz
+    sum: 10966 3296
+    sha256: bb2bc40dd9c9b07dc50503e55575858f863fc507801a1f34492c0b285c04d1c2
+    md5: 8074a859b7537afeb87c144cbec3c93c
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Zootermopsis nevadensis
+taxid: 136037
+assembly:
+  accession: NC_024658.1
+  name: NC_024658.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024658.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zootermopsis nevadensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024658.1&rettype=gff3&retmode=text
+    file: NC_024658.1.gff3
+    sha256: 419ee512dfdca2baa5223de69ab44a488d6649b185feda496f51b714c8dbcbea
+    md5: b0835964e975750f32c0b54170e70ac7
+    retrieved: "2026-12-07"

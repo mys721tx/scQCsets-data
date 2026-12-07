@@ -1,0 +1,33 @@
+organism: Ustilaginoidea virens
+taxid: 1159556
+assembly:
+  accession: GCA_000687475.1
+  name: Assembly for version 1 of the Villosiclava virens genome
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_000687475.1. The RefSeq assembly pairs with GCA_000687475.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/ustilaginoidea_virens_gca_000687475/Ustilaginoidea_virens_gca_000687475.Assembly_for_version_1_of_the_Villosiclava_virens_genome.63.gff3.gz
+    sum: 7842 970
+    sha256: f1af6701a0c6c9824b893f9301a01602970a8e83f3ff8d81e065a380e2be235e
+    md5: c4c2d5d6903ce9de2f697fdd3af259c6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/687/475/GCA_000687475.1_Assembly_for_version_1_of_the_Villosiclava_virens_genome/GCA_000687475.1_Assembly_for_version_1_of_the_Villosiclava_virens_genome_assembly_report.txt
+    md5: b2aa66b20124b68152ae789ccf3beeba
+    sha256: 8ecc4814ab3766bcabfc0eddad99b6ce5969476b3d8245c273e1b51b66eb0b2d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/ustilaginoidea_virens_gca_000687475/pep/Ustilaginoidea_virens_gca_000687475.Assembly_for_version_1_of_the_Villosiclava_virens_genome.pep.all.fa.gz
+    sum: 63029 2676
+    sha256: 9789fc1729ebf8dfef4907985c4e4361f98c0c2b91538d51c6d8423e4349e3c2
+    md5: 407786f3e203412d2588ab1ca6daf27e
+    retrieved: "2026-12-07"

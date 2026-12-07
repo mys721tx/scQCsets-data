@@ -1,0 +1,30 @@
+organism: Penicillium hordei
+taxid: 40994
+assembly:
+  accession: GCF_028827395.1
+  name: ASM2882739v1
+  aliases: [GCA_028827395.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026623148.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827395.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/395/GCF_028827395.1_ASM2882739v1/GCF_028827395.1_ASM2882739v1_genomic.gff.gz
+    md5: 340d3bceda2face186a771736e761ad5
+    sha256: 1646101f1a414428894ecfd00eaf33c3b4104dc6ebbd7c6e7d83847b4da1b378
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/395/GCF_028827395.1_ASM2882739v1/GCF_028827395.1_ASM2882739v1_assembly_report.txt
+    md5: d73eb646510b512d8e18bb05304fde23
+    sha256: 9716d99b8a7451e5af43caa605a8201397b351b5925c188c9b8e5096a1bf9000
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/395/GCF_028827395.1_ASM2882739v1/GCF_028827395.1_ASM2882739v1_protein.faa.gz
+    md5: beec131bfe7a59fef6b8850d5bab1e47
+    sha256: d85ed1deef8a985905c7dc5f938af8bda40016cc36e14f1824eaa8064d6a7076
+    retrieved: "2026-12-06"

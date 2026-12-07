@@ -1,0 +1,30 @@
+organism: Calidris pugnax
+taxid: 198806
+assembly:
+  accession: GCF_001431845.1
+  name: ASM143184v1
+  aliases: [GCA_001431845.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/198806/100/GCF_001431845.1_ASM143184v1/GCF_001431845.1_ASM143184v1_genomic.gff.gz
+    md5: e3dbd235c535d0e46f911fc471ed1c8c
+    sha256: 179e7fa04da8f3c08a7d6e1dac578140d4db8b4230941d05f4efe3fc501c6413
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/198806/100/GCF_001431845.1_ASM143184v1/GCF_001431845.1_ASM143184v1_assembly_report.txt
+    md5: 587919774e9077a9bb8866242c32c6a8
+    sha256: 0ae4849919eee7ca339b85c58a4817917d91700abc5a577bab070beba229479c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/198806/100/GCF_001431845.1_ASM143184v1/GCF_001431845.1_ASM143184v1_protein.faa.gz
+    md5: 5768415837f25fafd02b394838e78ede
+    sha256: 686ed21c57fbd3dfaea6d406b3309fe413ff6e1d6096afdb28ce51a62f64df63
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Mesoplodon mirus
+taxid: 52113
+assembly:
+  accession: GCF_964341445.2
+  name: mMesMir1.hap1.2
+  aliases: [GCA_964341445.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964341445.2-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ205435.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/341/445/GCF_964341445.2_mMesMir1.hap1.2/GCF_964341445.2_mMesMir1.hap1.2_genomic.gff.gz
+    md5: 7e1a7ff5dd7778b2b119aedb20c5f392
+    sha256: c1bf370a45a748f311094ea98cc56ac92062b0072426af923e57682ee5b06b37
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/341/445/GCF_964341445.2_mMesMir1.hap1.2/GCF_964341445.2_mMesMir1.hap1.2_assembly_report.txt
+    md5: 02de4af6f07881903d2885522ca0740c
+    sha256: a0d1d6c6d6f99e46ba4fe98291aada3f2fdb88be11907145be146bea632e6ab6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/341/445/GCF_964341445.2_mMesMir1.hap1.2/GCF_964341445.2_mMesMir1.hap1.2_protein.faa.gz
+    md5: 9d86ea8ca7e7151609c9be88f43d11d9
+    sha256: 5176aaf31464d771525484e3538f2f7a42320c3e0721bdba49abca3d3eb7ec0a
+    retrieved: "2026-12-07"

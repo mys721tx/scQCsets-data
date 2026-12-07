@@ -1,0 +1,30 @@
+organism: Penicillium cataractarum
+taxid: 2100454
+assembly:
+  accession: GCF_028827025.1
+  name: ASM2882702v1
+  aliases: [GCA_028827025.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026622739.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827025.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/025/GCF_028827025.1_ASM2882702v1/GCF_028827025.1_ASM2882702v1_genomic.gff.gz
+    md5: d66f1746933313783821276afbd1a585
+    sha256: fe91185e4289c8b380fa318d1efe1fd4d2a39ac29861938b62ecbe028676b686
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/025/GCF_028827025.1_ASM2882702v1/GCF_028827025.1_ASM2882702v1_assembly_report.txt
+    md5: 2a5641c03b7159bd06fc31a117a80c20
+    sha256: 640c8853355c7a997ab7a52d4e1f07e4774b54cfc356cad26349f66d81ad3ab7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/025/GCF_028827025.1_ASM2882702v1/GCF_028827025.1_ASM2882702v1_protein.faa.gz
+    md5: 147b014a21c1d60e030f476c174dc71f
+    sha256: db3850d398783fa53e6f5dc496fe6041c49e2b8b81b6435dac3ac13c8eaa74e0
+    retrieved: "2026-12-07"

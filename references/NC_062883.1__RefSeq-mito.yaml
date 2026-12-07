@@ -1,0 +1,21 @@
+organism: Exserohilum turcicum
+taxid: 93612
+assembly:
+  accession: NC_062883.1
+  name: NC_062883.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_062883.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Exserohilum turcicum isolate ZM10601 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_062883.1&rettype=gff3&retmode=text
+    file: NC_062883.1.gff3
+    sha256: dc9d8a8367e4a2069e6af967ac804d260a1a04736022705233846f15788f0ccc
+    md5: 546da4af3fb91f051ea4971a0b7f0660
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Panonychus citri
+taxid: 50023
+assembly:
+  accession: GCF_014898815.1
+  name: ASM1489881v1
+  aliases: [GCA_014898815.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_01
+mito: NC_014347.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/50023/GCF_014898815.1-RS_2023_01/GCF_014898815.1_ASM1489881v1_genomic.gff.gz
+    md5: 7b7bd5236d740aa056130b72ad750436
+    sha256: 9d3e14b4e2ec74c06861ee52429104540706a518355c0f9eed3685f113e18ef9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/50023/GCF_014898815.1-RS_2023_01/GCF_014898815.1_ASM1489881v1_assembly_report.txt
+    md5: 345135e7aaabe3965a5ecbbb03d76d1e
+    sha256: dd9ad13fcd8f4ad6366e6288de93a80d284d7c861c3db92270f204fa56fcb912
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/50023/GCF_014898815.1-RS_2023_01/GCF_014898815.1_ASM1489881v1_protein.faa.gz
+    md5: b8efcfbd2784cda530135c9d6a5ecad7
+    sha256: f5160b6362f51d563715d1a9df04bf52038cc38e17d8aeb262a4e470b336e4c7
+    retrieved: "2026-12-07"

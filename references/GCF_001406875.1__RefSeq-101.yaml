@@ -1,0 +1,30 @@
+organism: Solanum pennellii
+taxid: 28526
+assembly:
+  accession: GCF_001406875.1
+  name: SPENNV200
+  aliases: [GCA_001406875.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28526/101/GCF_001406875.1_SPENNV200/GCF_001406875.1_SPENNV200_genomic.gff.gz
+    md5: bf76c645d741331c7e8d90012c989bb0
+    sha256: 14686bd2365e9a75ceac0f4c5db5579d756497f0b63d29ca8dd74e661d83d9ec
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28526/101/GCF_001406875.1_SPENNV200/GCF_001406875.1_SPENNV200_assembly_report.txt
+    md5: 846c67f570d19fa58ac1c59c95474302
+    sha256: 8ef5627026f8293ad0db6d51b3d6e52bacb135580819fb5b2e04ace683f059a8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28526/101/GCF_001406875.1_SPENNV200/GCF_001406875.1_SPENNV200_protein.faa.gz
+    md5: 3213976e5efe1c01ce82e4e34eac4f2f
+    sha256: 5f4c9dd5455d10e2aacf570fa5fefd5d2a4590c1348db65dde787d011282f8ea
+    retrieved: "2026-12-06"

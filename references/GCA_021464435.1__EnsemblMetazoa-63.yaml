@@ -1,0 +1,30 @@
+organism: Cataglyphis hispanica
+taxid: 1086592
+assembly:
+  accession: GCA_021464435.1
+  name: ULB_Chis1_1.0
+  aliases: [GCF_021464435.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/cataglyphis_hispanica_gca021464435v1rs/Cataglyphis_hispanica_gca021464435v1rs.ULB_Chis1_1.0.63.gff3.gz
+    sum: 4794 5146
+    sha256: f88b63b6c3f4fdc692a1d8a778a9f3a4450ded35fb60c47a3bbe7e8c6aa31701
+    md5: a26aaffaa51da1ec4f65509e232d5218
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/464/435/GCA_021464435.1_ULB_Chis1_1.0/GCA_021464435.1_ULB_Chis1_1.0_assembly_report.txt
+    md5: 724195e85b51317016dc98283b0b30f5
+    sha256: 2c092839c6f20db08b4ad8a0fbf00df8e93c38839ca82c89de03eb75b2f9085b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/cataglyphis_hispanica_gca021464435v1rs/pep/Cataglyphis_hispanica_gca021464435v1rs.ULB_Chis1_1.0.pep.all.fa.gz
+    sum: 21229 5133
+    sha256: 2ad447ed750ee0e5e6a20393933c2b6aa36e2b5e71fa2054573e8581d0d69ea0
+    md5: e4df5b34ef292f3d5a98e67e234584d3
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Pogonomyrmex barbatus
+taxid: 144034
+assembly:
+  accession: GCF_055798465.1
+  name: ASM5579846v1
+  aliases: [GCA_055798465.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/144034/GCF_055798465.1-RS_2026_09/GCF_055798465.1_ASM5579846v1_genomic.gff.gz
+    md5: 9c16a9c530ae86ba894bc0bc25ca550d
+    sha256: ae01fcde1949b074d514958aeac60c0fbb3c5d0d2b68b746ae24f093b555874e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/144034/GCF_055798465.1-RS_2026_09/GCF_055798465.1_ASM5579846v1_assembly_report.txt
+    md5: da41d1ba2afa7bf040326c3c0055ffc4
+    sha256: 63dfbbb704e809e721c73a33bea25477456744713cda0ec3d6825c397e8799b2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/144034/GCF_055798465.1-RS_2026_09/GCF_055798465.1_ASM5579846v1_protein.faa.gz
+    md5: d51a71b55223eedbf41ffcefb5107a30
+    sha256: aa2077a2eb8bbab44304489637c8f38b3bf11ced44caa28b2d6514d1018628ce
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Astur gentilis
+taxid: 8957
+assembly:
+  accession: GCF_929443795.2
+  name: bAccGen1.2
+  aliases: [GCA_929443795.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OV839400.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8957/GCF_929443795.2-RS_2026_03/GCF_929443795.2_bAccGen1.2_genomic.gff.gz
+    md5: 3fd3691f93da01687c1b8b4f1fe55a80
+    sha256: 5b588792ada972362a0dfa4df5cd0c706a8f91d4f3218599900d2129ed00dbb1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8957/GCF_929443795.2-RS_2026_03/GCF_929443795.2_bAccGen1.2_assembly_report.txt
+    md5: 183559cbeb36c6bfd2ab040d4b5811bc
+    sha256: 44f952cbff3cfcff0b91d57eefd27d3ea267a94fa5895b65278524b2d7b9c8f3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8957/GCF_929443795.2-RS_2026_03/GCF_929443795.2_bAccGen1.2_protein.faa.gz
+    md5: f1edabe1d391f5e65491d1e2bee2ae51
+    sha256: 17bc2ddf1e325109ff58e9c4273caedd910f0aabaaeb12743271c6adcc2ac04f
+    retrieved: "2026-12-06"

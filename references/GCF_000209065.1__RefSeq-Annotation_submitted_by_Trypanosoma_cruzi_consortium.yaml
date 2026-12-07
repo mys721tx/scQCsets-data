@@ -1,0 +1,31 @@
+organism: Trypanosoma cruzi
+taxid: 5693
+assembly:
+  accession: GCF_000209065.1
+  name: ASM20906v1
+  aliases: [GCA_000209065.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Trypanosoma_cruzi_consortium
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Trypanosoma cruzi consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/065/GCF_000209065.1_ASM20906v1/GCF_000209065.1_ASM20906v1_genomic.gff.gz
+    md5: bfec0cdc73b39ed71f2eb03ca432907d
+    sha256: 3cc513fdee5794eb91dff414b7a5e47ea91311622a8184ff1078cd32ab5188c0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/065/GCF_000209065.1_ASM20906v1/GCF_000209065.1_ASM20906v1_assembly_report.txt
+    md5: 6cd06d288fccb4589c32ca25f8479100
+    sha256: edc93ecd6373450a0f1443b7fbf7c4c54f312f963bd471a871d57675cf4da14e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/209/065/GCF_000209065.1_ASM20906v1/GCF_000209065.1_ASM20906v1_protein.faa.gz
+    md5: 4a000140aef1e23c9ce89b4e37da152a
+    sha256: 157c0909a9b74a885de63d51fe56b14fe7ae12dac52037cb7f19da8f23432c17
+    retrieved: "2026-12-06"

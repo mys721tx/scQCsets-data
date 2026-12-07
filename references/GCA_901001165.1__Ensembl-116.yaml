@@ -1,0 +1,32 @@
+organism: Salmo trutta
+taxid: 8032
+assembly:
+  accession: GCA_901001165.1
+  name: fSalTru1.1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/salmo_trutta/Salmo_trutta.fSalTru1.1.116.gff3.gz
+    sum: 47539 36655
+    sha256: ea77e7916a14d0b734b459aeb5ab65fdf1413a0d346cae77d071615ef5706b52
+    md5: c478e5c6743e8ce9c3a51049c7fbf5f3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/901/001/165/GCA_901001165.1_fSalTru1.1/GCA_901001165.1_fSalTru1.1_assembly_report.txt
+    md5: eeb2e70a3fdbd6cea0e607d20c2a7ea1
+    sha256: 720cb406d38f9bb8beb3ac28e1523ef8648fb687af54fe3d4398ec3894b27152
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/salmo_trutta/pep/Salmo_trutta.fSalTru1.1.pep.all.fa.gz
+    sum: 45228 23822
+    sha256: fbb2f09e368dda42bb90ff917f4ad17de21101335500089c0a38c3e510b04321
+    md5: 6f6906f2f7eac5d88788c5f05904a843
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_901001165.1. The RefSeq assembly pairs with GCA_901001165.2. The two hold different sequences. The entries share no aliases.

@@ -1,0 +1,28 @@
+organism: Drosophila tropicalis
+taxid: 46794
+assembly:
+  accession: GCF_018151085.1
+  name: ASM1815108v1
+  aliases: [GCA_018151085.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: NC_071247.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46794/GCF_018151085.1-RS_2024_09/GCF_018151085.1_ASM1815108v1_genomic.gff.gz
+    md5: 35405d81d3b4dc24073b0af1af4a00a9
+    sha256: 6588c1c0c75f5491cde7cc9a0a575f6c604f6ad316e3c280f522c02c7b960aba
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46794/GCF_018151085.1-RS_2024_09/GCF_018151085.1_ASM1815108v1_assembly_report.txt
+    md5: de1ecc0851f9915ad4353d71ca71700e
+    sha256: 89d33dbfd0f5749b0dadfa47ebf3f5e80edc9ede37a4d0bd5760d96fc8e8c4cf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46794/GCF_018151085.1-RS_2024_09/GCF_018151085.1_ASM1815108v1_protein.faa.gz
+    md5: 50bd7da9074ab39c1f565547726eeeba
+    sha256: dcbfb090d54ff520330064b5d60047870ab7c4f615fce72158f0b1a173ac58d0
+    retrieved: "2026-12-06"

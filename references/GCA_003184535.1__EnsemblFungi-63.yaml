@@ -1,0 +1,30 @@
+organism: Aspergillus eucalypticola CBS 122712
+taxid: 1448314
+assembly:
+  accession: GCA_003184535.1
+  name: Aspeuc1
+  aliases: [GCF_003184535.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_eucalypticola_cbs_122712_gca_003184535/Aspergillus_eucalypticola_cbs_122712_gca_003184535.Aspeuc1.63.gff3.gz
+    sum: 43801 1677
+    sha256: a170a93e82eef7695f662455d92e9f47edeb624dc707ea149400dc1877506cae
+    md5: 53e02d85bda50b6712116f041cf239bd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/184/535/GCA_003184535.1_Aspeuc1/GCA_003184535.1_Aspeuc1_assembly_report.txt
+    md5: 40a32c8ce24528c6bd9ef1a9b203b9ec
+    sha256: 89011a83c157b167e218881e74e22b124ab4821988bceb21f443ec0fc6a1f2ac
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_eucalypticola_cbs_122712_gca_003184535/pep/Aspergillus_eucalypticola_cbs_122712_gca_003184535.Aspeuc1.pep.all.fa.gz
+    sum: 49679 3866
+    sha256: 959ab90885cc064249fe53b772938b2edd5ca09f576a31156ecfb07634c26ce3
+    md5: b853aa0dcdf287ef5da771e0ab30c681
+    retrieved: "2026-12-07"

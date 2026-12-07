@@ -1,0 +1,28 @@
+organism: Falco peregrinus
+taxid: 8954
+assembly:
+  accession: GCF_023634155.1
+  name: bFalPer1.pri
+  aliases: [GCA_023634155.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: NC_000878.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8954/GCF_023634155.1-RS_2023_04/GCF_023634155.1_bFalPer1.pri_genomic.gff.gz
+    md5: 8878e1592ee0a9c2fb20385f5a97dce8
+    sha256: 590ff7e9243363cde53346ee45a948b65f3ea1eab4c178cfbdf2ea91b92c7f53
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8954/GCF_023634155.1-RS_2023_04/GCF_023634155.1_bFalPer1.pri_assembly_report.txt
+    md5: 334b5b984dc04e7371c9d0c569908117
+    sha256: 086342855aae7cf1d4abebac40542f9cc20e9d42fc002f5605dfa3003b9341d3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8954/GCF_023634155.1-RS_2023_04/GCF_023634155.1_bFalPer1.pri_protein.faa.gz
+    md5: 19c9ace5079138124eb0a9630f77b399
+    sha256: e0fe8078e6aad9059209d0720e5fc3fc4c18d0edc39b2e1ff5f8d7f6d21568c6
+    retrieved: "2026-12-06"

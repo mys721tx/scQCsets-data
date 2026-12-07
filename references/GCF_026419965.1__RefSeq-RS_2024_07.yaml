@@ -1,0 +1,28 @@
+organism: Kogia breviceps
+taxid: 27615
+assembly:
+  accession: GCF_026419965.1
+  name: mKogBre1 haplotype 1
+  aliases: [GCA_026419965.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: NC_005272.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27615/GCF_026419965.1-RS_2024_07/GCF_026419965.1_mKogBre1_haplotype_1_genomic.gff.gz
+    md5: 5380cc423dbdccd93a1060de8a2d178d
+    sha256: c7a687984c12bfd78d8536a791cca6a06aebe36e1ebbf1d13b8c53ec9a3adb9e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27615/GCF_026419965.1-RS_2024_07/GCF_026419965.1_mKogBre1_haplotype_1_assembly_report.txt
+    md5: 0c90c9f07e94c688f73c0ce424ab86ed
+    sha256: 32232c50644aaf4c8d3a823fe01cac4d79b0dcd343b9ee2eb4ce56c4e49485dc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27615/GCF_026419965.1-RS_2024_07/GCF_026419965.1_mKogBre1_haplotype_1_protein.faa.gz
+    md5: 915f2df7f6629140e2afcd73f0da70fd
+    sha256: 2c8517b5ca1517f27deda5464ac25655483568b47bb460ef8a843c6c783e004c
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Diorhabda carinulata
+taxid: 1163345
+assembly:
+  accession: GCA_026250575.1
+  name: icDioCari1.1
+  aliases: [GCF_026250575.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/diorhabda_carinulata_gca026250575v1rs/Diorhabda_carinulata_gca026250575v1rs.icDioCari1.1.63.gff3.gz
+    sum: 9063 5104
+    sha256: ebd4330c5571a888b6cecc5644dc330394cd1c5608f4cf23815b6618a85dac3b
+    md5: 7c0cd5106368bc9c3c3884b540df87d1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/250/575/GCA_026250575.1_icDioCari1.1/GCA_026250575.1_icDioCari1.1_assembly_report.txt
+    md5: daabaebe564290f1357a8b7e81004eaf
+    sha256: 563a0ea2948397589a2ea74ba996d85b8bd200730f47cb65b385ce1469830295
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/diorhabda_carinulata_gca026250575v1rs/pep/Diorhabda_carinulata_gca026250575v1rs.icDioCari1.1.pep.all.fa.gz
+    sum: 15733 5409
+    sha256: 2cf20773119dd08f912335e7e4db88f040322d734139eb3b1ad88e24a17fbbeb
+    md5: e8ac98df6d70996de9ccac543f311706
+    retrieved: "2026-12-07"

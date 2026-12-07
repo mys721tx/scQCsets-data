@@ -1,0 +1,31 @@
+organism: Cibotium barometz
+taxid: 29588
+assembly:
+  accession: GCF_041138505.1
+  name: ASM4113850v1
+  aliases: [GCA_041138505.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+plastid: NC_037893.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29588/GCF_041138505.1-RS_2026_07/GCF_041138505.1_ASM4113850v1_genomic.gff.gz
+    md5: b54dcdbf2f809070f10e7cc5f866a851
+    sha256: 8cd818c1f1b311b52f866e4eb5a414a029939f27f3ae10e3beacada29254e1f4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29588/GCF_041138505.1-RS_2026_07/GCF_041138505.1_ASM4113850v1_assembly_report.txt
+    md5: 686bceef05f1845dacf5548bb8af51c7
+    sha256: 6ea53f2683a5986eb5494ba2a73f588dd39a3a6dd016611e6ab48fd3ca9792fc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29588/GCF_041138505.1-RS_2026_07/GCF_041138505.1_ASM4113850v1_protein.faa.gz
+    md5: a2f2a720c2e1b5efd514b271c3aecac8
+    sha256: acc48fa65b4171d07f9d65a5c6d48961a464c365318e5c740c31022507c91668
+    retrieved: "2026-12-06"

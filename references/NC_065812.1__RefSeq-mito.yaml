@@ -1,0 +1,21 @@
+organism: Chaetodon auriga
+taxid: 39042
+assembly:
+  accession: NC_065812.1
+  name: NC_065812.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065812.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chaetodon auriga mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065812.1&rettype=gff3&retmode=text
+    file: NC_065812.1.gff3
+    sha256: 7a295556581b6cf18f568aad16e429ac8476e62261db1bff6238bc704602c756
+    md5: 2fb55d7fb5fbf951f4bb08c5cd5b5ddd
+    retrieved: "2026-12-06"

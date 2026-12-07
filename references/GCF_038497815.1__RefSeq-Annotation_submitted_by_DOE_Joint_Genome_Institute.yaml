@@ -1,0 +1,31 @@
+organism: '[Lipomyces] oligophaga'
+taxid: 45792
+assembly:
+  accession: GCF_038497815.1
+  name: Lipoli1
+  aliases: [GCA_038497815.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/815/GCF_038497815.1_Lipoli1/GCF_038497815.1_Lipoli1_genomic.gff.gz
+    md5: 97b04fc2ec7cf14197f52a0a6f5cf878
+    sha256: 41d5bc3a9211759e49deb5755673644e4a996e1ecdda5557981bbf882e119153
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/815/GCF_038497815.1_Lipoli1/GCF_038497815.1_Lipoli1_assembly_report.txt
+    md5: 62bb509aa00687bde178296932b8fb83
+    sha256: da9943480e4feeb75ecd8827d2a7b2be747097667287361ebc42d16cc04277af
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/497/815/GCF_038497815.1_Lipoli1/GCF_038497815.1_Lipoli1_protein.faa.gz
+    md5: a74965ecf7ca878edb8860176a0ff9aa
+    sha256: 52454e194f6ec6bf6f18d6f333b8e8fac0ede5514f9ca738dd805b2a2d70beaa
+    retrieved: "2026-12-06"

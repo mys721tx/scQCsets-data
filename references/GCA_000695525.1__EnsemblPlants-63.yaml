@@ -1,0 +1,32 @@
+organism: Brassica oleracea var. oleracea
+taxid: 109376
+assembly:
+  accession: GCA_000695525.1
+  name: BOL
+  aliases: [GCF_000695525.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/brassica_oleracea/Brassica_oleracea.BOL.63.gff3.gz
+    sum: 6705 8632
+    sha256: ce263bbed01afc236e925864c25adf787a26f51d4fb1f9826c0ee77d6473de47
+    md5: 976c1a228f234def03f1a251fcb5534a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/695/525/GCA_000695525.1_BOL/GCA_000695525.1_BOL_assembly_report.txt
+    md5: bda2c22923f00304325b7693ea5ba744
+    sha256: 37a3813a6f0b6d67ba669ec611bb8724f616cdfdc3d9fcd409a02eb4650aaad0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/brassica_oleracea/pep/Brassica_oleracea.BOL.pep.all.fa.gz
+    sum: 41026 14054
+    sha256: b1b455bfa2702d57529bf3d1f726915c356ba18d914ec6c4430017431b8f6299
+    md5: 1d599b5977872b885e3f94764911dda7
+    retrieved: "2026-12-06"

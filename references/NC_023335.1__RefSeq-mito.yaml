@@ -1,0 +1,21 @@
+organism: Rhipicephalus microplus
+taxid: 6941
+assembly:
+  accession: NC_023335.1
+  name: NC_023335.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023335.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhipicephalus microplus isolate BomiB mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023335.1&rettype=gff3&retmode=text
+    file: NC_023335.1.gff3
+    sha256: e1f6415962919fe14395b3b59069e6eddc84fd52e443659934af2ef165498187
+    md5: 9884708122c303a07bc1d99f51ff5563
+    retrieved: "2026-12-06"

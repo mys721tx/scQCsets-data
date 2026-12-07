@@ -1,0 +1,28 @@
+organism: Oncorhynchus keta
+taxid: 8018
+assembly:
+  accession: GCF_023373465.1
+  name: Oket_V2
+  aliases: [GCA_023373465.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_017838.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8018/GCF_023373465.1-RS_2023_03/GCF_023373465.1_Oket_V2_genomic.gff.gz
+    md5: 256f8f28972ee091bf694636f0d75b0f
+    sha256: 77e083fd03b72a08b911040a09dc6cf7a616aa376be50c331e74f0f922818b99
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8018/GCF_023373465.1-RS_2023_03/GCF_023373465.1_Oket_V2_assembly_report.txt
+    md5: e2bcb62c686c43987fb90decd1819c4b
+    sha256: cb45a450848606d8b959decfd0f1adca072dc5fe6c618237af3c8e44b065becb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8018/GCF_023373465.1-RS_2023_03/GCF_023373465.1_Oket_V2_protein.faa.gz
+    md5: ca1de244f174eb67d2183d918a03d7a2
+    sha256: 9bafda7dee7999bc358ff039cded4ef5baa4f10431a13aa7bf1eb788def88710
+    retrieved: "2026-12-06"

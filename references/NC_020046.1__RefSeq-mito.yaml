@@ -1,0 +1,21 @@
+organism: Epinephelus fuscoguttatus
+taxid: 293821
+assembly:
+  accession: NC_020046.1
+  name: NC_020046.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020046.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Epinephelus fuscoguttatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020046.1&rettype=gff3&retmode=text
+    file: NC_020046.1.gff3
+    sha256: 92d6c0f633a9e20e6b36719237fab780f97a368a0e460fa56292990fb6394764
+    md5: 6034102ee318260e7e5acf8f95d90a48
+    retrieved: "2026-12-07"

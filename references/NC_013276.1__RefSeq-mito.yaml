@@ -1,0 +1,21 @@
+organism: Mesocricetus auratus
+taxid: 10036
+assembly:
+  accession: NC_013276.1
+  name: NC_013276.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013276.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mesocricetus auratus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013276.1&rettype=gff3&retmode=text
+    file: NC_013276.1.gff3
+    sha256: 125f3eaa41e5999c315970fda9554dede6e1f10b840025db74cbc63b1473739c
+    md5: 790fef8698036fd53f14c9418e281770
+    retrieved: "2026-12-06"

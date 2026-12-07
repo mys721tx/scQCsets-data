@@ -1,0 +1,31 @@
+organism: Martes martes
+taxid: 29065
+assembly:
+  accession: GCF_963455335.1
+  name: mMarMar1.1
+  aliases: [GCA_963455335.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963455335.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OY734083.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/455/335/GCF_963455335.1_mMarMar1.1/GCF_963455335.1_mMarMar1.1_genomic.gff.gz
+    md5: 93693e28b3f877ac842dc0b73300b518
+    sha256: c2d4740eb85aa68e6ae398741f38171f81e8e01e79c4576c5f8e0b8525a7f0a0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/455/335/GCF_963455335.1_mMarMar1.1/GCF_963455335.1_mMarMar1.1_assembly_report.txt
+    md5: 41c58d8624e27066bd26fc110ad739b6
+    sha256: b5d8d050d32989336d7f0c4e4965d33204f3e4b1347984190fbdedc3eb6a0ea9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/455/335/GCF_963455335.1_mMarMar1.1/GCF_963455335.1_mMarMar1.1_protein.faa.gz
+    md5: ba4c894fb00dfd4a9ea92868b6cc2a9f
+    sha256: 7e032108d27cd8aee61da943cbae80e2cd97fcb641fd98e40346151f9bbd10ce
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Colias eurytheme
+taxid: 42296
+assembly:
+  accession: GCF_061535395.1
+  name: ilColEury1 Martin Lab GWU primary
+  aliases: [GCA_061535395.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM196791.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42296/GCF_061535395.1-RS_2026_10/GCF_061535395.1_ilColEury1_Martin_Lab_GWU_primary_genomic.gff.gz
+    md5: 7c2a13b49dd6b81d1b909283eb2a5d03
+    sha256: d6fd54920ba1f6b84a651dbac1c9489bca01e7e76a9b55cae3350eb78db4b75c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42296/GCF_061535395.1-RS_2026_10/GCF_061535395.1_ilColEury1_Martin_Lab_GWU_primary_assembly_report.txt
+    md5: 3c983f5d68e3e930a55794bee3dda2aa
+    sha256: ea50e3020bea8b311a6d869a678a2f4a7630e103404087917f6215aa97b32213
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42296/GCF_061535395.1-RS_2026_10/GCF_061535395.1_ilColEury1_Martin_Lab_GWU_primary_protein.faa.gz
+    md5: 67bf9e7c2f1fdf233c07de9823a2d680
+    sha256: d14209eb71283778e47dbaed71d424a2393829ce2acf5e35270ccb94f1610822
+    retrieved: "2026-12-06"

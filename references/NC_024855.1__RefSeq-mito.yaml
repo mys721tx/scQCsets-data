@@ -1,0 +1,21 @@
+organism: Musca domestica
+taxid: 7370
+assembly:
+  accession: NC_024855.1
+  name: NC_024855.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024855.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Musca domestica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024855.1&rettype=gff3&retmode=text
+    file: NC_024855.1.gff3
+    sha256: 5b689cab62cdf0bbf6590f5429d75721404c59078fe765f28d193d4bb4df846a
+    md5: 763b1fb723a1ce2a11627c083ffe6c02
+    retrieved: "2026-12-06"

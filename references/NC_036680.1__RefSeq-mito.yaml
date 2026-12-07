@@ -1,0 +1,21 @@
+organism: Mus pahari
+taxid: 10093
+assembly:
+  accession: NC_036680.1
+  name: NC_036680.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_036680.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mus pahari mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_036680.1&rettype=gff3&retmode=text
+    file: NC_036680.1.gff3
+    sha256: d2151a5737a99bcb799f034668e507ab921bdb5c1551878551789da90c453159
+    md5: a8f2c0cfdefa5531cecc664ab7002524
+    retrieved: "2026-12-06"

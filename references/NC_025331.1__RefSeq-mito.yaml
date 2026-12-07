@@ -1,0 +1,21 @@
+organism: Kluyveromyces marxianus
+taxid: 4911
+assembly:
+  accession: NC_025331.1
+  name: NC_025331.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025331.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Kluyveromyces marxianus strain NBRC 1777 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025331.1&rettype=gff3&retmode=text
+    file: NC_025331.1.gff3
+    sha256: c243559ddbe29f6c82adc251aa05477d73542908e17c764c8c8d085cce6c2a49
+    md5: 3ac96a3f1f365c77d025a7fb9b6ae45c
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Kwoniella shandongensis
+taxid: 1734106
+assembly:
+  accession: GCA_008629635.1
+  name: Kwon_shan_CBS_12478_V1
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_008629635.1. The RefSeq assembly pairs with GCA_008629635.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota2_collection/kwoniella_shandongensis_gca_008629635/Kwoniella_shandongensis_gca_008629635.Kwon_shan_CBS_12478_V1.63.gff3.gz
+    sum: 36177 1409
+    sha256: dd47796392c83d184bf070fbedf5601488ebdba118c978102ad0793613fccd6a
+    md5: c10349d74669c7fd919967f7d0c70e90
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/629/635/GCA_008629635.1_Kwon_shan_CBS_12478_V1/GCA_008629635.1_Kwon_shan_CBS_12478_V1_assembly_report.txt
+    md5: 63d2882940c3a06fcd0b54aee9e123cb
+    sha256: 01173dc3a56706b2d5291a2bbd32826f6da48385412be05eb8a9cdc04f0cf56a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota2_collection/kwoniella_shandongensis_gca_008629635/pep/Kwoniella_shandongensis_gca_008629635.Kwon_shan_CBS_12478_V1.pep.all.fa.gz
+    sum: 3933 2580
+    sha256: 5ca2f0fee480ab22ab4eadcabbddd8a2e01c7f0d7ff9c751a7b5ba354c14da16
+    md5: 5855392817b4da2edd662bc4ce182c90
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Diadema antillarum
+taxid: 105358
+assembly:
+  accession: GCF_040938485.1
+  name: OU_Dant_1.0
+  aliases: [GCA_040938485.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM081903.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105358/GCF_040938485.1-RS_2025_02/GCF_040938485.1_OU_Dant_1.0_genomic.gff.gz
+    md5: e8f1bca52d1d9e70fd1314a0c6525497
+    sha256: 86112a6d3c50360e4389dcf67afc12b0c23d3e9847426c0bd33bf78e6d3ea9de
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105358/GCF_040938485.1-RS_2025_02/GCF_040938485.1_OU_Dant_1.0_assembly_report.txt
+    md5: f518254ef4e619d6fcb2d38c88e488a9
+    sha256: 039bd54101966ad4e5c8ae97967eed2238f6128346441a981404a976a8adacb7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/105358/GCF_040938485.1-RS_2025_02/GCF_040938485.1_OU_Dant_1.0_protein.faa.gz
+    md5: 00b6c2fec62140c8a34abc51927db831
+    sha256: c1ddfb3db706b8cee52f48626b5984ef2b876b641c3d7d3ae541ac03ee96fa2b
+    retrieved: "2026-12-07"

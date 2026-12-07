@@ -1,0 +1,21 @@
+organism: Acropora millepora
+taxid: 45264
+assembly:
+  accession: NC_081453.1
+  name: NC_081453.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_081453.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Acropora millepora mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_081453.1&rettype=gff3&retmode=text
+    file: NC_081453.1.gff3
+    sha256: 0dac336b37594a61c45681281047923c7bb0bc1d07b7801ed7a693534038eb3d
+    md5: 8b6752e476a34487e330e7142a8a6672
+    retrieved: "2026-12-06"

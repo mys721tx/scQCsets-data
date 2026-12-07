@@ -1,0 +1,21 @@
+organism: Malassezia vespertilionis
+taxid: 2020962
+assembly:
+  accession: NC_086483.1
+  name: NC_086483.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_086483.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Malassezia vespertilionis culture CBS:15041 strain CBS15041 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_086483.1&rettype=gff3&retmode=text
+    file: NC_086483.1.gff3
+    sha256: 88c2e88041806616c6769a7c316e44dd84afa77e9da3c9cf12a1af4e51adf299
+    md5: c3345c2335283fd239b40653799549ca
+    retrieved: "2026-12-07"

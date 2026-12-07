@@ -1,0 +1,21 @@
+organism: Schizosaccharomyces cryophilus
+taxid: 866546
+assembly:
+  accession: NC_040930.1
+  name: NC_040930.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_040930.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schizosaccharomyces cryophilus strain OY26 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_040930.1&rettype=gff3&retmode=text
+    file: NC_040930.1.gff3
+    sha256: 5bc8a20519da5dbfb37df3be3536b3ffb60d9a5c0c219001618366bec18e2845
+    md5: b315e1e2ea694e982223e259e5f50cb3
+    retrieved: "2026-12-07"

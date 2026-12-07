@@ -1,0 +1,21 @@
+organism: Haematobia irritans irritans
+taxid: 75445
+assembly:
+  accession: NC_007102.1
+  name: NC_007102.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007102.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Haematobia irritans irritans mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007102.1&rettype=gff3&retmode=text
+    file: NC_007102.1.gff3
+    sha256: 670473c0fc910a7b4e6db58a2f9e7254103c1dd4602625115b201e2c7dd4c5c8
+    md5: 91d3784b7b212d3d7d18daf683b40247
+    retrieved: "2026-12-06"

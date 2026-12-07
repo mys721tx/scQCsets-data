@@ -1,0 +1,30 @@
+organism: Onychomys torridus
+taxid: 38674
+assembly:
+  accession: GCF_903995425.1
+  name: mOncTor1.1
+  aliases: [GCA_903995425.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38674/100/GCF_903995425.1_mOncTor1.1/GCF_903995425.1_mOncTor1.1_genomic.gff.gz
+    md5: 6dcdfd9463599c43a435b4620c78abb3
+    sha256: 2df5097608720fb8574b3f47f4a59a518f15d13b0457d409c89a412d1f131b04
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38674/100/GCF_903995425.1_mOncTor1.1/GCF_903995425.1_mOncTor1.1_assembly_report.txt
+    md5: f1124d4d2a399654057cd9ca8f7d5cac
+    sha256: 8e05a2ef7344163daa2dbfa78cd2eb3055c5876a3e9cc1d15b8a4a966ef9cff5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38674/100/GCF_903995425.1_mOncTor1.1/GCF_903995425.1_mOncTor1.1_protein.faa.gz
+    md5: a35ecae4b4cf24acb27322116b807ccf
+    sha256: 2e763a7e5d986a76f25aac904a57ffc743fc4cbf061071b2666816323b49e164
+    retrieved: "2026-12-06"

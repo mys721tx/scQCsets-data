@@ -1,0 +1,21 @@
+organism: Palaemon carinicauda
+taxid: 392227
+assembly:
+  accession: NC_012566.1
+  name: NC_012566.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012566.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Exopalaemon carinicauda mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012566.1&rettype=gff3&retmode=text
+    file: NC_012566.1.gff3
+    sha256: b7a81884b3e243f7618cf2c95196a21e76b80033923675e68ba9c8db7a87a43f
+    md5: dbea76ac31bda4e3a28540a8692ad42f
+    retrieved: "2026-12-07"

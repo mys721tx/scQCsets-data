@@ -1,0 +1,21 @@
+organism: Hippoglossus stenolepis
+taxid: 195615
+assembly:
+  accession: NC_009710.1
+  name: NC_009710.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009710.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hippoglossus stenolepis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009710.1&rettype=gff3&retmode=text
+    file: NC_009710.1.gff3
+    sha256: 9009d9fbf7cd047a6c0cd70926c3506bcc08808108070f59b3819038de6b81eb
+    md5: 93abe33d8e45a0db9513ae802f19620a
+    retrieved: "2026-12-07"

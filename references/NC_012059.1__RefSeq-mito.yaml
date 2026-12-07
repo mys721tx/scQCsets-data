@@ -1,0 +1,21 @@
+organism: Tursiops truncatus
+taxid: 9739
+assembly:
+  accession: NC_012059.1
+  name: NC_012059.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012059.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tursiops truncatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012059.1&rettype=gff3&retmode=text
+    file: NC_012059.1.gff3
+    sha256: 267a9f8a6aa80b9efba37ac9a77dfd24d6baa6cc7e3381acef2c0015830d3be0
+    md5: 0b8b4332f79e31e61ce480325557fd64
+    retrieved: "2026-12-06"

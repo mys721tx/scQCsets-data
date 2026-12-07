@@ -1,0 +1,30 @@
+organism: Zingiber officinale
+taxid: 94328
+assembly:
+  accession: GCF_018446385.1
+  name: Zo_v1.1
+  aliases: [GCA_018446385.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JACMSC010000023.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94328/100/GCF_018446385.1_Zo_v1.1/GCF_018446385.1_Zo_v1.1_genomic.gff.gz
+    md5: aad5929f0a91a52c07dde428737c8e0b
+    sha256: f9b19962e4afbe9d0c7f6057b2587a41190d8fe4fb8fc6f5019a202ec171f303
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94328/100/GCF_018446385.1_Zo_v1.1/GCF_018446385.1_Zo_v1.1_assembly_report.txt
+    md5: a495f403b1fcd577a120ae778732460b
+    sha256: 27c93689a78b0640d9f81f8cf6035e75b372d38a1610b2d8f81ede3080b75ffb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94328/100/GCF_018446385.1_Zo_v1.1/GCF_018446385.1_Zo_v1.1_protein.faa.gz
+    md5: 80d08ee73c3deeca2747ec28558b5579
+    sha256: 5615fb6b898dd11e422dc8dbaaa7434c578ce33f5eb8b0fc13bc59722593cc32
+    retrieved: "2026-12-07"

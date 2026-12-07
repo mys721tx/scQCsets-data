@@ -1,0 +1,33 @@
+organism: Xiphophorus couchianus
+taxid: 32473
+assembly:
+  accession: GCA_001444195.1
+  name: Xiphophorus_couchianus-4.0.1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_001444195.1. The RefSeq assembly pairs with GCA_001444195.3. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/xiphophorus_couchianus/Xiphophorus_couchianus.Xiphophorus_couchianus-4.0.1.116.gff3.gz
+    sum: 1229 6895
+    sha256: 4f530b862e28d70909cca15f5ffe57d0dbfbb8635c36dbe2c69b06d749a1d667
+    md5: 92f9f2ae88f1918211d622ed09aa1a9b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/444/195/GCA_001444195.1_Xiphophorus_couchianus-4.0.1/GCA_001444195.1_Xiphophorus_couchianus-4.0.1_assembly_report.txt
+    md5: d8fbe3bef2b43f3e82008bb055329680
+    sha256: f90be3f8bd8b8c9b05212e95fbf72e64969598152f54783beb850ea55aab6ae3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/xiphophorus_couchianus/pep/Xiphophorus_couchianus.Xiphophorus_couchianus-4.0.1.pep.all.fa.gz
+    sum: 62397 6954
+    sha256: a02c9b96aa8d1c50e5aaaeb855901f1d50a7c7b9a071747555700177744d5263
+    md5: 4aa64c3f61bb6fb31dd1996af196457b
+    retrieved: "2026-12-06"

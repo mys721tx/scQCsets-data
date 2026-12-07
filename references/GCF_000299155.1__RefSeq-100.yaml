@@ -1,0 +1,30 @@
+organism: Elephantulus edwardii
+taxid: 28737
+assembly:
+  accession: GCF_000299155.1
+  name: EleEdw1.0
+  aliases: [GCA_000299155.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28737/100/GCF_000299155.1_EleEdw1.0/GCF_000299155.1_EleEdw1.0_genomic.gff.gz
+    md5: 2b91103ba36e690b11d14d2f9daa1538
+    sha256: ede3a87928ea5c0ac3a7ec6c0383252abed2d60950a12d5080fbe40cf78384d4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28737/100/GCF_000299155.1_EleEdw1.0/GCF_000299155.1_EleEdw1.0_assembly_report.txt
+    md5: 80c1e5c7926ed7c7cf7810661ac163d8
+    sha256: 618381c9e54029b605f07ef98b7104c96fe4538c82ac97a95aa73e7ab31ba1ba
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28737/100/GCF_000299155.1_EleEdw1.0/GCF_000299155.1_EleEdw1.0_protein.faa.gz
+    md5: 37134679b5faba633bc75d9256739336
+    sha256: 8649dbfc1ab651ec842241a6cdf17526160e7bbf9af9cfaf58163db2d6c2db27
+    retrieved: "2026-12-06"

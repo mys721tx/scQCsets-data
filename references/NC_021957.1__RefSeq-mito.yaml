@@ -1,0 +1,21 @@
+organism: Nomascus leucogenys
+taxid: 61853
+assembly:
+  accession: NC_021957.1
+  name: NC_021957.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021957.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nomascus leucogenys mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021957.1&rettype=gff3&retmode=text
+    file: NC_021957.1.gff3
+    sha256: 58f73781ef18fad9e795fa41a5594f0a3016a058d2a87ca0007294e56ec321fd
+    md5: da6a5d4c0f730426ac10842177935d54
+    retrieved: "2026-12-07"

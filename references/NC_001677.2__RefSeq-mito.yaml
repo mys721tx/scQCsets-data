@@ -1,0 +1,21 @@
+organism: Chondrus crispus
+taxid: 2769
+assembly:
+  accession: NC_001677.2
+  name: NC_001677.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001677.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chondrus crispus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001677.2&rettype=gff3&retmode=text
+    file: NC_001677.2.gff3
+    sha256: 3344c1c560877caf5c2ac949685191f91a6972a3e03dee88908fdd48fd488440
+    md5: b329a7cfdd019ff9772ef1bb78f36a47
+    retrieved: "2026-12-06"

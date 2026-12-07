@@ -1,0 +1,21 @@
+organism: Anopheles marshallii
+taxid: 1521116
+assembly:
+  accession: NC_064607.1
+  name: NC_064607.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064607.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles marshallii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064607.1&rettype=gff3&retmode=text
+    file: NC_064607.1.gff3
+    sha256: fdf0b0894daeb54f0a980a9c81865ffbfb0eeff68bdb73e7424cbe599c3385e6
+    md5: 340613efb19d6ddb908c6d965a23e084
+    retrieved: "2026-12-07"

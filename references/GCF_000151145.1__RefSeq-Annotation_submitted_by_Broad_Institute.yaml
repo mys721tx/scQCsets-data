@@ -1,0 +1,30 @@
+organism: Microsporum canis CBS 113480
+taxid: 554155
+assembly:
+  accession: GCF_000151145.1
+  name: ASM15114v1
+  aliases: [GCA_000151145.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: NW_003299153.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/145/GCF_000151145.1_ASM15114v1/GCF_000151145.1_ASM15114v1_genomic.gff.gz
+    md5: 2c60137e03ae80150a7f45e2ebbe62bd
+    sha256: 036ba48cd17e28b3ff6ac18af3e9aecc809b4cfd29ec3ddb308c3e2dbb522365
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/145/GCF_000151145.1_ASM15114v1/GCF_000151145.1_ASM15114v1_assembly_report.txt
+    md5: 244b6b1b6cccf871bd23e5d682520b86
+    sha256: a39a10bd75df34dcf830c5723094acd6f2f62b6f992b8c87afa8ff097b86a331
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/145/GCF_000151145.1_ASM15114v1/GCF_000151145.1_ASM15114v1_protein.faa.gz
+    md5: 346d0e43d86433a862251c7286c1e02c
+    sha256: 7697826340ed1a57ffac4fb2ee3b26fe0a6dfbaa3ebd70c1d032520640e7d516
+    retrieved: "2026-12-07"

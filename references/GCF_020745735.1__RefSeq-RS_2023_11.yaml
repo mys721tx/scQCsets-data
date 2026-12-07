@@ -1,0 +1,30 @@
+organism: Hemiscyllium ocellatum
+taxid: 170820
+assembly:
+  accession: GCF_020745735.1
+  name: sHemOce1.pat.X.cur.
+  aliases: [GCA_020745735.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM036752.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/170820/GCF_020745735.1-RS_2023_11/GCF_020745735.1_sHemOce1.pat.X.cur._genomic.gff.gz
+    md5: 117cd7f4508b2b6d8b08eb99f75a24cf
+    sha256: 9d67a6d353b7ba18cf8bdd673126684996abc614c2f3e406623aad9a52a88e8a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/170820/GCF_020745735.1-RS_2023_11/GCF_020745735.1_sHemOce1.pat.X.cur._assembly_report.txt
+    md5: 8492754ecabae1af99ade4179dbbead0
+    sha256: 0deb2aca3c420da1ad86ae76f6ddbde6a7486641c26d96ad06be42e58a8387ed
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/170820/GCF_020745735.1-RS_2023_11/GCF_020745735.1_sHemOce1.pat.X.cur._protein.faa.gz
+    md5: 1e7aea8eb8c093b55525690f33ad5c99
+    sha256: 44d6fdc5f8a3c0b97a9c78be398027dc9b5c7e9d48eb32547119cd7c23be42f7
+    retrieved: "2026-12-07"

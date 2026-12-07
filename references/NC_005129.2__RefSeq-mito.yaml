@@ -1,0 +1,21 @@
+organism: Elephas maximus
+taxid: 9783
+assembly:
+  accession: NC_005129.2
+  name: NC_005129.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005129.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Elephas maximus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005129.2&rettype=gff3&retmode=text
+    file: NC_005129.2.gff3
+    sha256: def304699b1a7b08c813f47ff71926df9d682354a0b71b7a84cef202c6ecaefc
+    md5: a9093cd3b47b7001c41e07d95599466e
+    retrieved: "2026-12-06"

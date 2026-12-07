@@ -1,0 +1,30 @@
+organism: Alexandromys fortis
+taxid: 100897
+assembly:
+  accession: GCF_014885135.2
+  name: M_Fortis_MF-2015_v1.1
+  aliases: [GCA_014885135.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100897/GCF_014885135.2-RS_2024_09/GCF_014885135.2_M_Fortis_MF-2015_v1.1_genomic.gff.gz
+    md5: 3926a25e86fbb8569a7b6767a510c74f
+    sha256: acb82b9008909e24d2b9a8a95630a34dbbc5ac993ec4854ade810faa0ee9b45e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100897/GCF_014885135.2-RS_2024_09/GCF_014885135.2_M_Fortis_MF-2015_v1.1_assembly_report.txt
+    md5: d7a670bd64e976238cfbb514f4093115
+    sha256: 5bf94d5d3ef50001eba5a7367c14df91a005c72d241db358b773ed1cce1ce465
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100897/GCF_014885135.2-RS_2024_09/GCF_014885135.2_M_Fortis_MF-2015_v1.1_protein.faa.gz
+    md5: 4e697245c2ef9b6af4f96d9540fce690
+    sha256: 9779679e878b36377e4ee71cee0aa45d4315817fc329e282c3036fe7c5d41520
+    retrieved: "2026-12-07"

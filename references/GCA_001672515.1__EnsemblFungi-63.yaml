@@ -1,0 +1,30 @@
+organism: Colletotrichum higginsianum IMI 349063
+taxid: 759273
+assembly:
+  accession: GCA_001672515.1
+  name: ASM167251v1
+  aliases: [GCF_001672515.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/colletotrichum_higginsianum_imi_349063_gca_001672515/Colletotrichum_higginsianum_imi_349063_gca_001672515.ASM167251v1.63.gff3.gz
+    sum: 12298 1554
+    sha256: 53876e7064cddcb4232cfdcb759f6000ab0f83217250ee987a33aa84d9e924de
+    md5: 053719bb9c42caa15409807d5b6ec66e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/672/515/GCA_001672515.1_ASM167251v1/GCA_001672515.1_ASM167251v1_assembly_report.txt
+    md5: b2bc54630f4b0ac2cfd9973e11ce436b
+    sha256: 0117ce71f7c502f57a6d49e67352d6e4281dddef4adcd35d92532e008d76c8dd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/colletotrichum_higginsianum_imi_349063_gca_001672515/pep/Colletotrichum_higginsianum_imi_349063_gca_001672515.ASM167251v1.pep.all.fa.gz
+    sum: 802 4713
+    sha256: 2b6a80b9573aec56b4c6ea9f41486da0f6785be09f6203e101aa6f9487180156
+    md5: 79d17b4fac64b6559cce4f8da1a19b23
+    retrieved: "2026-12-07"

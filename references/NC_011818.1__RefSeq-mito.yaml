@@ -1,0 +1,21 @@
+organism: Astur gentilis
+taxid: 8957
+assembly:
+  accession: NC_011818.1
+  name: NC_011818.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011818.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Accipiter gentilis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011818.1&rettype=gff3&retmode=text
+    file: NC_011818.1.gff3
+    sha256: 62deb18e0a2d85a37bab066566bf62f4c9f9b55f4e2b8fd9b4e778704a7eca99
+    md5: 8816a2dc10f0f50a5918e70d2d3264c0
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Kluyveromyces marxianus DMKU3-1042
+taxid: 1003335
+assembly:
+  accession: GCA_001417885.1
+  name: Kmar_1.0
+  aliases: [GCF_001417885.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/kluyveromyces_marxianus_dmku3_1042_gca_001417885/Kluyveromyces_marxianus_dmku3_1042_gca_001417885.Kmar_1.0.63.gff3.gz
+    sum: 18411 382
+    sha256: 51cb062236c3b622e57f2563e2cdc9d41b798c17855c0240a3ddb52fdd6a7a55
+    md5: 411c0331024223c5d23c2821effd8ddb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/417/885/GCA_001417885.1_Kmar_1.0/GCA_001417885.1_Kmar_1.0_assembly_report.txt
+    md5: 1c392cdf9d8fcf979df061433f8fd3ec
+    sha256: aca3034b64257177ff4e4194d6b5709ee09c16732cdc728e6b32ddb3595d34c9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/kluyveromyces_marxianus_dmku3_1042_gca_001417885/pep/Kluyveromyces_marxianus_dmku3_1042_gca_001417885.Kmar_1.0.pep.all.fa.gz
+    sum: 60966 1715
+    sha256: 665ecb14caaf45acc93bb777453b62f27413bf1169e8fed517e492f7678b35c9
+    md5: be7b1696aaff91aa6605875f65d03cdc
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Cariama cristata
+taxid: 54380
+assembly:
+  accession: GCF_000690535.1
+  name: ASM69053v1
+  aliases: [GCA_000690535.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54380/100/GCF_000690535.1_ASM69053v1/GCF_000690535.1_ASM69053v1_genomic.gff.gz
+    md5: 6caba2f47681edbd4d577f15d8ddd584
+    sha256: 9f2881bc32848540b7f41a181b95084c80ab563845f3c380e057774b55c1f2ca
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54380/100/GCF_000690535.1_ASM69053v1/GCF_000690535.1_ASM69053v1_assembly_report.txt
+    md5: 31e5336b4c7919ffdc4f8a11e5740804
+    sha256: c3785bd053a897a9b0bf3a31176551e3ac2baeb49efe95db00920f10efac8537
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54380/100/GCF_000690535.1_ASM69053v1/GCF_000690535.1_ASM69053v1_protein.faa.gz
+    md5: 056c2d030c80b8a7f6c1c05313b807c0
+    sha256: f7128088922fff8cd0d6390a7718dbe8db64e2d4d864a395dd3691c3a49c7d5c
+    retrieved: "2026-12-07"

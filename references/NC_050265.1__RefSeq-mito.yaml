@@ -1,0 +1,21 @@
+organism: Leucopleurus acutus
+taxid: 3371109
+assembly:
+  accession: NC_050265.1
+  name: NC_050265.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_050265.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lagenorhynchus acutus isolate DM340 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_050265.1&rettype=gff3&retmode=text
+    file: NC_050265.1.gff3
+    sha256: d83e3b10c82e6f9b6b2c36bcf38317620aef30eb438c5d5ccc3802212d94741d
+    md5: b04e2a2c0d5cd4752a85fd68c46dc21b
+    retrieved: "2026-12-07"

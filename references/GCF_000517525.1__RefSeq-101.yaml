@@ -1,0 +1,28 @@
+organism: Limulus polyphemus
+taxid: 6850
+assembly:
+  accession: GCF_000517525.1
+  name: Limulus_polyphemus-2.1.2
+  aliases: [GCA_000517525.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_003057.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6850/101/GCF_000517525.1_Limulus_polyphemus-2.1.2/GCF_000517525.1_Limulus_polyphemus-2.1.2_genomic.gff.gz
+    md5: 5018dcfaa06a5b7cbc6e99d8ff0b3ffd
+    sha256: 2c8dfce24195264c69d06eec93cc994d403d9b323b69e135692804ef3646090a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6850/101/GCF_000517525.1_Limulus_polyphemus-2.1.2/GCF_000517525.1_Limulus_polyphemus-2.1.2_assembly_report.txt
+    md5: 315eafdc05b94a6292a4bda056039cad
+    sha256: 378de9535137564cb99015562d8fcc26f24099c503235d417877d6a2ac0c90c1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6850/101/GCF_000517525.1_Limulus_polyphemus-2.1.2/GCF_000517525.1_Limulus_polyphemus-2.1.2_protein.faa.gz
+    md5: e9097304a86783a59762ecdc91e7f19e
+    sha256: 38e2421ef5f869a062a2f0579fbe73b0fdf93b4e17e28d41418ad829cf199f2b
+    retrieved: "2026-12-06"

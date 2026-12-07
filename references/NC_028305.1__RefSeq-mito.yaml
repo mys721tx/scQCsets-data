@@ -1,0 +1,21 @@
+organism: Prionailurus viverrinus
+taxid: 61388
+assembly:
+  accession: NC_028305.1
+  name: NC_028305.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028305.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Prionailurus viverrinus isolate PVI mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028305.1&rettype=gff3&retmode=text
+    file: NC_028305.1.gff3
+    sha256: 1bcf1bd3fa0a2d1d4f362fcb44ebe518ed6d7d1ebb3f9f5886a164b8024a4b34
+    md5: 502b0171cb4a85d4b7e70bac84f55be4
+    retrieved: "2026-12-07"

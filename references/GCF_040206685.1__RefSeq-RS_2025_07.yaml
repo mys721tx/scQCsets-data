@@ -1,0 +1,30 @@
+organism: Ascaphus truei
+taxid: 8439
+assembly:
+  accession: GCF_040206685.1
+  name: aAscTru1.hap1
+  aliases: [GCA_040206685.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8439/GCF_040206685.1-RS_2025_07/GCF_040206685.1_aAscTru1.hap1_genomic.gff.gz
+    md5: a5ded2bfe85d0ae61d7de1cb442b6191
+    sha256: 73feb756b42ea544c4491f6e668103be4942ced41d43c4afe5f259c2954c9ff7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8439/GCF_040206685.1-RS_2025_07/GCF_040206685.1_aAscTru1.hap1_assembly_report.txt
+    md5: 1219036d08bc1c426e5a2c126e9b7106
+    sha256: efe7199df4c47d337931e3ebbccc07199205a4855681a8168fda00655bf80f7a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8439/GCF_040206685.1-RS_2025_07/GCF_040206685.1_aAscTru1.hap1_protein.faa.gz
+    md5: 16bfbbcd9b0ff2d52d9eca012f037d0f
+    sha256: ef6f79020876d07dfa87709c2ad88894549a60429f351b90ed38d52c9a8859c5
+    retrieved: "2026-12-06"

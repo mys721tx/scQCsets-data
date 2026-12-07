@@ -1,0 +1,30 @@
+organism: Brachypodium distachyon
+taxid: 15368
+assembly:
+  accession: GCA_000005505.4
+  name: Brachypodium_distachyon_v3.0
+  aliases: [GCF_000005505.3]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/brachypodium_distachyon/Brachypodium_distachyon.Brachypodium_distachyon_v3.0.63.gff3.gz
+    sum: 52449 7642
+    sha256: d4ccebce06aa4872fe3a3e691ad1e9b0c65c119a24d2f42acf8e6822b042282b
+    md5: ef0fb83eebb8c2d3e4b1a32ce4605ae1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/005/505/GCA_000005505.4_Brachypodium_distachyon_v3.0/GCA_000005505.4_Brachypodium_distachyon_v3.0_assembly_report.txt
+    md5: 098e709f4234c56b7cdeeaec5eaa9f5a
+    sha256: 938a121ed4e1f4fa10401c17c81af45a66263dffb61ad9413ba2bf657a9ae7ff
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/brachypodium_distachyon/pep/Brachypodium_distachyon.Brachypodium_distachyon_v3.0.pep.all.fa.gz
+    sum: 3899 9617
+    sha256: c522cab3d860ae39b1f4f7a938bf89e8eb9828cb71e15fa1128573559cd18011
+    md5: a804e9cee7581b6e423dc8a59c65a83d
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Amphimedon queenslandica
+taxid: 400682
+assembly:
+  accession: GCA_000090795.2
+  name: v1.1
+  aliases: [GCF_000090795.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/amphimedon_queenslandica_gca000090795v2rs/Amphimedon_queenslandica_gca000090795v2rs.v1.1.63.gff3.gz
+    sum: 11643 7211
+    sha256: a136a1a8329d3d82dbba251d8cb30eb46930c9ae6dc701e534912e72239f8e82
+    md5: 007e1e66e906668a8272ac2d671ae40f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/090/795/GCA_000090795.2_v1.1/GCA_000090795.2_v1.1_assembly_report.txt
+    md5: 217951d9f92116a72a06278a80d06df9
+    sha256: df756169fa33c5795e4bbdf6045e79295c7ac78a8218ef8f7f9239620a219067
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/amphimedon_queenslandica_gca000090795v2rs/pep/Amphimedon_queenslandica_gca000090795v2rs.v1.1.pep.all.fa.gz
+    sum: 45151 6992
+    sha256: 7de719a8f4943a1739724c130e59c47823ec03fb9720bc6a5aa637443b7742f7
+    md5: d8877a104fbb3cb23f0392d5fc76f15a
+    retrieved: "2026-12-07"

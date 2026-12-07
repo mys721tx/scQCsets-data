@@ -1,0 +1,30 @@
+organism: Coniophora puteana RWD-64-598 SS2
+taxid: 741705
+assembly:
+  accession: GCA_000271625.1
+  name: Conpu1
+  aliases: [GCF_000271625.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/coniophora_puteana_rwd_64_598_ss2_gca_000271625/Coniophora_puteana_rwd_64_598_ss2_gca_000271625.Conpu1.63.gff3.gz
+    sum: 57071 2590
+    sha256: 864cf424e0a64b005864b5e372289029bc3094e30d0ca30c1e0dabba0c6e31f7
+    md5: a6e1e4843fbaa2d69ba640dd7a1618e9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/271/625/GCA_000271625.1_Conpu1/GCA_000271625.1_Conpu1_assembly_report.txt
+    md5: 09dc01b8a3731cc963f9ac2897756f15
+    sha256: 62117a7f3a769da05860876b3269117511e312cf7dc5667628099e7af67360ea
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/coniophora_puteana_rwd_64_598_ss2_gca_000271625/pep/Coniophora_puteana_rwd_64_598_ss2_gca_000271625.Conpu1.pep.all.fa.gz
+    sum: 2368 4078
+    sha256: cf5c5acb90965431143747980e7a3079e10d5fae6e509872d457900500f32b1f
+    md5: 008f9b7ff27a3abb2b19fb5938c8efd2
+    retrieved: "2026-12-07"

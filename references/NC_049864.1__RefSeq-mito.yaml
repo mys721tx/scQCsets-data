@@ -1,0 +1,21 @@
+organism: Somniosus microcephalus
+taxid: 191813
+assembly:
+  accession: NC_049864.1
+  name: NC_049864.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_049864.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Somniosus microcephalus isolate DM359 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_049864.1&rettype=gff3&retmode=text
+    file: NC_049864.1.gff3
+    sha256: 6a07b1a851ab67a4bcd6e884e875d89803b4f9e38e25de84e69526c3f4c3def8
+    md5: 8ddcf310c060698ccb027123863881c7
+    retrieved: "2026-12-07"

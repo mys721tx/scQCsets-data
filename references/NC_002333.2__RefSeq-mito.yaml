@@ -1,0 +1,21 @@
+organism: Danio rerio
+taxid: 7955
+assembly:
+  accession: NC_002333.2
+  name: NC_002333.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002333.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Danio rerio mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002333.2&rettype=gff3&retmode=text
+    file: NC_002333.2.gff3
+    sha256: 8d54f98906e2ff647735d75b46e973c6ae09b2c01402e8df2c96795fdff110e4
+    md5: 1348771f105993ba9d3a3a15d53d861b
+    retrieved: "2026-12-06"

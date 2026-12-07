@@ -1,0 +1,28 @@
+organism: Mus caroli
+taxid: 10089
+assembly:
+  accession: GCF_978045245.1
+  name: Mus_caroli_1
+  aliases: [GCA_978045245.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_025268.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10089/GCF_978045245.1-RS_2026_07/GCF_978045245.1_Mus_caroli_1_genomic.gff.gz
+    md5: 181ea296125b1f6c9690274393db6cd1
+    sha256: fd8df496f0bf551348ac60faf78b94d379c3a1cfb4002db6cba7d83056c8d3e1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10089/GCF_978045245.1-RS_2026_07/GCF_978045245.1_Mus_caroli_1_assembly_report.txt
+    md5: 589280ee7acb62cc90ca35589e3d1816
+    sha256: 4be4bc32d52a652aa2b0270915c3c5afb227ea4ee3f8f3654abfb0e05ee8d7ea
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10089/GCF_978045245.1-RS_2026_07/GCF_978045245.1_Mus_caroli_1_protein.faa.gz
+    md5: d085c04f943936c3de5c594e9d314d36
+    sha256: 5b973fce1e8be77cc0f280099481ba879f09ac4acb91684409323ec06a4bebd6
+    retrieved: "2026-12-06"

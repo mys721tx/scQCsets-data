@@ -1,0 +1,30 @@
+organism: Triticum dicoccoides
+taxid: 85692
+assembly:
+  accession: GCF_002162155.2
+  name: WEW_v2.1
+  aliases: [GCA_002162155.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85692/GCF_002162155.2-RS_2026_05/GCF_002162155.2_WEW_v2.1_genomic.gff.gz
+    md5: f5772d904cfe0497dd252ce59a78b8c9
+    sha256: 3387cb3e947250f176021853c85e80f0fdfd7a266f4c4224365509643166ff36
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85692/GCF_002162155.2-RS_2026_05/GCF_002162155.2_WEW_v2.1_assembly_report.txt
+    md5: c0e34da415262dde754aba5de0cc591f
+    sha256: 0aa11042b2df0e6b2f93e78e5c1d38c4cd95f2ae0726d0d5f358fd0ae0b7b62f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/85692/GCF_002162155.2-RS_2026_05/GCF_002162155.2_WEW_v2.1_protein.faa.gz
+    md5: c60cbb72f26db58c467e0bfe933d1b4d
+    sha256: 075a2b80b40522d25bccbdd57190956d132c2b3911661482fc111848c2c4de3e
+    retrieved: "2026-12-07"

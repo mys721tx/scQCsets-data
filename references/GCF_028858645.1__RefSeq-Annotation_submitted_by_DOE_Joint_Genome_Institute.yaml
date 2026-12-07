@@ -1,0 +1,31 @@
+organism: Bipolaris maydis
+taxid: 5016
+assembly:
+  accession: GCF_028858645.1
+  name: CocheC4_6
+  aliases: [GCA_028858645.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/645/GCF_028858645.1_CocheC4_6/GCF_028858645.1_CocheC4_6_genomic.gff.gz
+    md5: 6acfb6910f53659aaffc087043f22c8c
+    sha256: eb7093dafb8d4826d3a958305b80cf72ffdc006b3b75dc7c1772b79ef7316dbb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/645/GCF_028858645.1_CocheC4_6/GCF_028858645.1_CocheC4_6_assembly_report.txt
+    md5: 86245f41e1773e39199df113451e28b2
+    sha256: 3df8b6ad634dc83210cfed21d4c1533f969df4a97f8bb95f38713333d2bd37bb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/858/645/GCF_028858645.1_CocheC4_6/GCF_028858645.1_CocheC4_6_protein.faa.gz
+    md5: 25af7be8d1c0ed8fbce37238ec350753
+    sha256: 11f27286a2917364a226ab3a9456727841e11572be486d31a1b172f82b8c0cd0
+    retrieved: "2026-12-06"

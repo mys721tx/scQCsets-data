@@ -1,0 +1,21 @@
+organism: Clupea harengus
+taxid: 7950
+assembly:
+  accession: NC_009577.1
+  name: NC_009577.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009577.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Clupea harengus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009577.1&rettype=gff3&retmode=text
+    file: NC_009577.1.gff3
+    sha256: d1712d94e6f347022542f50a2767fc956b520a1881c5efeac238c9782a630626
+    md5: 6007302a39be0baefe38e3caf3789c8b
+    retrieved: "2026-12-06"

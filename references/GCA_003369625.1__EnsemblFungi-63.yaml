@@ -1,0 +1,30 @@
+organism: Aspergillus mulundensis
+taxid: 1810919
+assembly:
+  accession: GCA_003369625.1
+  name: ASM336962v1
+  aliases: [GCF_003369625.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_mulundensis_gca_003369625/Aspergillus_mulundensis_gca_003369625.ASM336962v1.63.gff3.gz
+    sum: 860 1269
+    sha256: f93fbe0e020c0fcb08f2e3286c633d65b18c6e913039935e8928da4595a9e3dd
+    md5: a0e08ca32fe054840e34aef51c9d13eb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/369/625/GCA_003369625.1_ASM336962v1/GCA_003369625.1_ASM336962v1_assembly_report.txt
+    md5: 92f3d24f9ec3c073eb2ab86ac48e4040
+    sha256: 977e6b8c8a996448cfc1433e1d009d5fc7a8416c2bb2e6907dffbfe38985890c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_mulundensis_gca_003369625/pep/Aspergillus_mulundensis_gca_003369625.ASM336962v1.pep.all.fa.gz
+    sum: 38364 3915
+    sha256: de5d37b2440b74514e3c17614933a89f15d8ecdd955f8a5fdfe14be42b86c0d3
+    md5: bfff52b098d11590caaabdf9362c6c04
+    retrieved: "2026-12-07"

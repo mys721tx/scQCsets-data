@@ -1,0 +1,28 @@
+organism: Poecilia reticulata
+taxid: 8081
+assembly:
+  accession: GCF_904066995.2
+  name: P_reticulata-male-v2
+  aliases: [GCA_904066995.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NC_024238.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8081/GCF_904066995.2-RS_2026_03/GCF_904066995.2_P_reticulata-male-v2_genomic.gff.gz
+    md5: de6199dadec44d220a9a936d3a0e40c4
+    sha256: 01fa451d0825b1d68a3453fbae65be25257a649d74b286de87b88ceecc9ae01e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8081/GCF_904066995.2-RS_2026_03/GCF_904066995.2_P_reticulata-male-v2_assembly_report.txt
+    md5: 96ec35b8ddd69ba7341e869bf895dccc
+    sha256: b2c60c0cf41cb853c18a2aa0b1070c7f8f294eb30aed788b24252e39f5294ee1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8081/GCF_904066995.2-RS_2026_03/GCF_904066995.2_P_reticulata-male-v2_protein.faa.gz
+    md5: 9d85314a1c92ca3666aae80c9638c41e
+    sha256: aaa1fd935767f827afc541a444c0816ce9d76fbbbf67b53a4368b7e1d3fce792
+    retrieved: "2026-12-06"

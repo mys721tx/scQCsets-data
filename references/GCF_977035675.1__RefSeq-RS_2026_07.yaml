@@ -1,0 +1,28 @@
+organism: Penaeus japonicus
+taxid: 27405
+assembly:
+  accession: GCF_977035675.1
+  name: GWHDUDI00000001_assembly
+  aliases: [GCA_977035675.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_007010.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27405/GCF_977035675.1-RS_2026_07/GCF_977035675.1_GWHDUDI00000001_assembly_genomic.gff.gz
+    md5: 8671e9de0c41fb31774716d8dcb2467e
+    sha256: 3a38df2f69a60f1b6da5306168f6069405848144cc55a58db11d8410527dca37
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27405/GCF_977035675.1-RS_2026_07/GCF_977035675.1_GWHDUDI00000001_assembly_assembly_report.txt
+    md5: 634981f2b5a1d961fa4ec00e8f456afd
+    sha256: c3b043b6d464e896515a9199e35c11c6f4a715d18200dc270055ed8b5244405e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27405/GCF_977035675.1-RS_2026_07/GCF_977035675.1_GWHDUDI00000001_assembly_protein.faa.gz
+    md5: 9a90e7b90df2913cf28a6a4390b1a60e
+    sha256: a10460dadf344f2761aa87925112fcfb54b27b006f49393bf9f5c93a2a2a878f
+    retrieved: "2026-12-06"

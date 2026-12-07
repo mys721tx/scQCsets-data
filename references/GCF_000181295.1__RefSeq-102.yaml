@@ -1,0 +1,30 @@
+organism: Otolemur garnettii
+taxid: 30611
+assembly:
+  accession: GCF_000181295.1
+  name: OtoGar3
+  aliases: [GCA_000181295.3, otoGar3]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30611/102/GCF_000181295.1_OtoGar3/GCF_000181295.1_OtoGar3_genomic.gff.gz
+    md5: 3d1bff397d72c18115054de7080c2040
+    sha256: 12b2ab70ac1ec9ff3cf51f78231c9c0a2727cd601d54b7534ae36a01bafb2855
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30611/102/GCF_000181295.1_OtoGar3/GCF_000181295.1_OtoGar3_assembly_report.txt
+    md5: 022f58643c9ea823cbaf39c6a3d19aad
+    sha256: 2fe8bc399ff93a9b669d6bf3bca2e0836eea52504310e928ff0791b6639b4f44
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30611/102/GCF_000181295.1_OtoGar3/GCF_000181295.1_OtoGar3_protein.faa.gz
+    md5: 74ef113a174c5fa0345278147cb0d721
+    sha256: 48557ed665d569dfa4f777ee006bd1fbfde302f777e03e99e5141b759566b606
+    retrieved: "2026-12-06"

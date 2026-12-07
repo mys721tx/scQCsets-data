@@ -1,0 +1,32 @@
+organism: Schistocerca gregaria
+taxid: 7010
+assembly:
+  accession: GCA_023897955.2
+  name: iqSchGreg1.2
+  aliases: [GCF_023897955.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/schistocerca_gregaria_gca023897955v2rs/Schistocerca_gregaria_gca023897955v2rs.iqSchGreg1.2.63.gff3.gz
+    sum: 21675 13434
+    sha256: e48d2e85d196ae5351b4bcebdd28c527444cc68cdbf0a600b63d458f7debbbcc
+    md5: d737c9562156dc567a516207af3e9c3b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/897/955/GCA_023897955.2_iqSchGreg1.2/GCA_023897955.2_iqSchGreg1.2_assembly_report.txt
+    md5: fc5edf1bebdcafb458cd06478722300c
+    sha256: f3058856401fbe006031556d9c09c3e2e730615d08e94726f9d791c6562d04a5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/schistocerca_gregaria_gca023897955v2rs/pep/Schistocerca_gregaria_gca023897955v2rs.iqSchGreg1.2.pep.all.fa.gz
+    sum: 29128 8572
+    sha256: 806261a9eca82b897376cfaa754f6d7956b943ca51acd411b609fa2fbaf2f4a4
+    md5: dda9c70a685ad5ccaffb22bb8aae06b6
+    retrieved: "2026-12-06"

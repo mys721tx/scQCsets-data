@@ -1,0 +1,30 @@
+organism: Mytilus galloprovincialis
+taxid: 29158
+assembly:
+  accession: GCF_965363235.1
+  name: xbMytGall1.hap1.1
+  aliases: [GCA_965363235.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ263159.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29158/GCF_965363235.1-RS_2025_08/GCF_965363235.1_xbMytGall1.hap1.1_genomic.gff.gz
+    md5: fafb18dac39c0b1f8f3e603b735f4eee
+    sha256: 71029ded0401e0665c29243362f703f5e0315d31733a3e3a6dfc1da5db394da5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29158/GCF_965363235.1-RS_2025_08/GCF_965363235.1_xbMytGall1.hap1.1_assembly_report.txt
+    md5: bfbe45b93469c91a961988655ecc1bca
+    sha256: 27506e86f4d04f6068321fde00d80b7245eaa9ddadf311c70e2d911a0e1e7c2e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29158/GCF_965363235.1-RS_2025_08/GCF_965363235.1_xbMytGall1.hap1.1_protein.faa.gz
+    md5: 42a908115d23b728f7f3fe513b645ad5
+    sha256: 7274e9ec2dc7a6ae248165c0fd6a3c4e850792663647638f8779a16eed733cd5
+    retrieved: "2026-12-06"

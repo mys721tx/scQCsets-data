@@ -1,0 +1,31 @@
+organism: Botrytis fragariae
+taxid: 1964551
+assembly:
+  accession: GCF_013461495.1
+  name: Bfra_R1V1
+  aliases: [GCA_013461495.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Maryland,_College_Park
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Maryland, College Park. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/461/495/GCF_013461495.1_Bfra_R1V1/GCF_013461495.1_Bfra_R1V1_genomic.gff.gz
+    md5: 937b47ab195e42ef48d374c02e146bab
+    sha256: 3f0f3abeb99811037fcbd99a060be6cac55fe9fe8b11feb7fc21465e8a6f625a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/461/495/GCF_013461495.1_Bfra_R1V1/GCF_013461495.1_Bfra_R1V1_assembly_report.txt
+    md5: f0e0cb57f9d801caad98f421ba3f5cfc
+    sha256: 32b7602f583b245f9252823250fe04476cdb8e38b79b695b5245d3772070439a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/013/461/495/GCF_013461495.1_Bfra_R1V1/GCF_013461495.1_Bfra_R1V1_protein.faa.gz
+    md5: 7bf19de5228543b61d2d1efb713c0c8f
+    sha256: 715489583f9ef26a49550273ea687fc3f3fc038095c45f04c7e18f47f1e6cc9d
+    retrieved: "2026-12-07"

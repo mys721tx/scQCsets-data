@@ -1,0 +1,31 @@
+organism: Kwoniella bestiolae CBS 10118
+taxid: 1296100
+assembly:
+  accession: GCF_000512585.2
+  name: ASM51258v3
+  aliases: [GCA_000512585.3]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/512/585/GCF_000512585.2_ASM51258v3/GCF_000512585.2_ASM51258v3_genomic.gff.gz
+    md5: cb933f29b52200b06b3f4f78be753a07
+    sha256: 4a8c1b542a3e5e4111948a9d1dd8c76e6f91f3d8587e379dc770ef472df908ba
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/512/585/GCF_000512585.2_ASM51258v3/GCF_000512585.2_ASM51258v3_assembly_report.txt
+    md5: 8b1af08326adbac1510e586e049e8e9c
+    sha256: 569ae298419a60f3f13564650c723e3247138f8e3145b66d8f0a52b0e9d36104
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/512/585/GCF_000512585.2_ASM51258v3/GCF_000512585.2_ASM51258v3_protein.faa.gz
+    md5: e7520e91877b1439e203b33016dc5519
+    sha256: 12db7985c0776d284396d214709390d620cdad78f2b464db6a965cf0b4036c2a
+    retrieved: "2026-12-07"

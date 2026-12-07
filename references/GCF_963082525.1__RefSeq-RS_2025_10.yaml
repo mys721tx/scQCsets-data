@@ -1,0 +1,30 @@
+organism: Nesoenas mayeri
+taxid: 187126
+assembly:
+  accession: GCF_963082525.1
+  name: bNesMay2.1
+  aliases: [GCA_963082525.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_027660046.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963082525.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/082/525/GCF_963082525.1_bNesMay2.1/GCF_963082525.1_bNesMay2.1_genomic.gff.gz
+    md5: 46085a283e36ac90e17efb6f5938eca7
+    sha256: 1e48096c71694b2a442221440e955ea5bbb09b5be5c5a3f7084082ab94e17204
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/082/525/GCF_963082525.1_bNesMay2.1/GCF_963082525.1_bNesMay2.1_assembly_report.txt
+    md5: f33dd6b382ca901400fb37b9cf18952b
+    sha256: 7b06c51d669d2c1c133a3127665d1d4bd40c49799e5ba7cf71420bacaaf058d7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/082/525/GCF_963082525.1_bNesMay2.1/GCF_963082525.1_bNesMay2.1_protein.faa.gz
+    md5: 00c5b4fe7a261de494dca3d86ca8b6a0
+    sha256: 689d53bf0dc9e521e7504d1d7750c207a0aecc6cd74276ed507d43a99c101463
+    retrieved: "2026-12-07"

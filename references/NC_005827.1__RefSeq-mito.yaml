@@ -1,0 +1,21 @@
+organism: Aplysia californica
+taxid: 6500
+assembly:
+  accession: NC_005827.1
+  name: NC_005827.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005827.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aplysia californica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005827.1&rettype=gff3&retmode=text
+    file: NC_005827.1.gff3
+    sha256: e3d414ca2b5bfba337fa6bc5a3ceb2c76903d5c344b33d9c6a189c0a49b1938c
+    md5: 55dda87ac493830c6111fd060e236fdc
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Cyclospora cayetanensis
+taxid: 88456
+assembly:
+  accession: NC_038230.1
+  name: NC_038230.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_038230.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cyclospora cayetanensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_038230.1&rettype=gff3&retmode=text
+    file: NC_038230.1.gff3
+    sha256: 8f8a4762d694fe3e37041faa21bf8859c34f6ebb0491ba69d3d8cc6ebba7bb63
+    md5: 17446ae06674d8ef42e6c05ae342cda0
+    retrieved: "2026-12-07"

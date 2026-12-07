@@ -1,0 +1,21 @@
+organism: Homo sapiens neanderthalensis
+taxid: 63221
+assembly:
+  accession: NC_011137.1
+  name: NC_011137.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011137.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Homo sapiens neanderthalensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011137.1&rettype=gff3&retmode=text
+    file: NC_011137.1.gff3
+    sha256: 2effcae2b6e90d6b8ff4a42330dfa2ade4a3c1cfc7ed8bffed23dba83dc4f475
+    md5: 539c802878a792ff4bc82aaee0b4d2f8
+    retrieved: "2026-12-06"

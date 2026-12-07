@@ -1,0 +1,28 @@
+organism: Lutjanus erythropterus
+taxid: 211835
+assembly:
+  accession: GCF_056507025.1
+  name: fLutEry1.hap2
+  aliases: [GCA_056507025.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_031331.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/211835/GCF_056507025.1-RS_2026_06/GCF_056507025.1_fLutEry1.hap2_genomic.gff.gz
+    md5: 8f277c101757cca2f27a9f9371131530
+    sha256: f0fef366ae0a01a1674fc2f3961b7abe6aa283866bacf0993d8d3f0164e4e5f6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/211835/GCF_056507025.1-RS_2026_06/GCF_056507025.1_fLutEry1.hap2_assembly_report.txt
+    md5: b5eb6c86011d6b10c31544ef0d8f3a5b
+    sha256: 0b8e3eda6c2ca2019a329cb1db65df60eb0111934ddfa439fc3f38e1496cd9bd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/211835/GCF_056507025.1-RS_2026_06/GCF_056507025.1_fLutEry1.hap2_protein.faa.gz
+    md5: 66d2af25fa90c2c9b24a3ee4ea9f3416
+    sha256: 857900601ea1942fb2eaa73b1b3a7a56af8638636be7e7b4fed299bb3635595d
+    retrieved: "2026-12-07"

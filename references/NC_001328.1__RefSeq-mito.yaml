@@ -1,0 +1,21 @@
+organism: Caenorhabditis elegans
+taxid: 6239
+assembly:
+  accession: NC_001328.1
+  name: NC_001328.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001328.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Caenorhabditis elegans mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001328.1&rettype=gff3&retmode=text
+    file: NC_001328.1.gff3
+    sha256: 1839a135967f0c4db8af3db071637c3f00b11aea015a11468220508dd7b3d69d
+    md5: d0b33027850a9cb8e75fcc25446ef5f5
+    retrieved: "2026-12-06"

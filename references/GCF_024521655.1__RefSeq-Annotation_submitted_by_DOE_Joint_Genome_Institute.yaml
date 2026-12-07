@@ -1,0 +1,31 @@
+organism: Durotheca rogersii
+taxid: 419775
+assembly:
+  accession: GCF_024521655.1
+  name: Durrog2
+  aliases: [GCA_024521655.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/521/655/GCF_024521655.1_Durrog2/GCF_024521655.1_Durrog2_genomic.gff.gz
+    md5: 0a5cb1abfd436d63838b67e65a6a5bb5
+    sha256: 70f5fab6ffd38d7d73e76cabea8a7d590017ac0a223065514cfc053ca46d559a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/521/655/GCF_024521655.1_Durrog2/GCF_024521655.1_Durrog2_assembly_report.txt
+    md5: c162007076678f87da603bb4a6bce306
+    sha256: 1c8453783f9c395e60864a304cc3c268f47c34e2233417e2daf1a4658ac5c8de
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/521/655/GCF_024521655.1_Durrog2/GCF_024521655.1_Durrog2_protein.faa.gz
+    md5: 4279068f851428ce7225c4d5bb4b0f76
+    sha256: 59e7979c05907f9cb0620a892317c39c8e702f1f7776a34a0555b4efc96e6859
+    retrieved: "2026-12-07"

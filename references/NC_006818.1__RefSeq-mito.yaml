@@ -1,0 +1,21 @@
+organism: Trachurus trachurus
+taxid: 36212
+assembly:
+  accession: NC_006818.1
+  name: NC_006818.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006818.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trachurus trachurus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006818.1&rettype=gff3&retmode=text
+    file: NC_006818.1.gff3
+    sha256: dcaa965e204df628e9864178dba81513096591c7fefcbbe525cb3cfa2d95d16c
+    md5: a4fa9cb16093f7c3bc3f832c8613b656
+    retrieved: "2026-12-06"

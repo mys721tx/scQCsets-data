@@ -1,0 +1,30 @@
+organism: Lottia gigantea
+taxid: 225164
+assembly:
+  accession: GCA_000327385.1
+  name: Lotgi1
+  aliases: [GCF_000327385.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/lottia_gigantea/Lottia_gigantea.Lotgi1.63.gff3.gz
+    sum: 62885 4883
+    sha256: a0c494300ad2760920fd32f4459d3c185a9dfbd24876b939f0f9b90084e3baf7
+    md5: afdf95362e68e70682daafbbbdf64827
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/327/385/GCA_000327385.1_Helro1/GCA_000327385.1_Helro1_assembly_report.txt
+    md5: c90c8fc404896edca6a394eb02fa8dde
+    sha256: b0a5af949f9852fdb1cedf417870781ea2aa0ffe6d3c14f0505e8989177b5b99
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/lottia_gigantea/pep/Lottia_gigantea.Lotgi1.pep.all.fa.gz
+    sum: 47123 5814
+    sha256: 64304c1da9e97958f939405bd46f18f56ea836cfcb4e7c06e1dfab6d0a845373
+    md5: cc0ddf11fe2bdff06dc16d6a24e750f2
+    retrieved: "2026-12-07"

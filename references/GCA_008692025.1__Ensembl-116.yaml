@@ -1,0 +1,30 @@
+organism: Phocoena sinus
+taxid: 42100
+assembly:
+  accession: GCA_008692025.1
+  name: mPhoSin1.pri
+  aliases: [GCF_008692025.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/phocoena_sinus/Phocoena_sinus.mPhoSin1.pri.116.gff3.gz
+    sum: 51003 13685
+    sha256: af359f90444b379ef0dfcca0b7305bf0d8c8719f5ad3bf8a4e58745cf29dcda4
+    md5: 3d182b6a9230b573d009052fd455e4cf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/692/025/GCA_008692025.1_mPhoSin1.pri/GCA_008692025.1_mPhoSin1.pri_assembly_report.txt
+    md5: 55b1f5e9b54e7ea4e2dedac6b608f5bd
+    sha256: 31d20fac1aa9091009e4670db4005d722a4e1929c6af5a9c9093fa8c240b0ad4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/phocoena_sinus/pep/Phocoena_sinus.mPhoSin1.pri.pep.all.fa.gz
+    sum: 52040 8161
+    sha256: f8a93e99f54474d2665384eacad271bcaa067c631a4856a0b8c155b9894e4105
+    md5: 6c74c86c3cd715518cf6d65af68b32dc
+    retrieved: "2026-12-06"

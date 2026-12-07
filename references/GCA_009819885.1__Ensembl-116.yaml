@@ -1,0 +1,32 @@
+organism: Catharus ustulatus
+taxid: 91951
+assembly:
+  accession: GCA_009819885.1
+  name: bCatUst1.pri
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_009819885.1. The RefSeq assembly pairs with GCA_009819885.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/catharus_ustulatus/Catharus_ustulatus.bCatUst1.pri.116.gff3.gz
+    sum: 59650 10789
+    sha256: e4b9537355d901f509e2e6ee2a8a4736977575283b3d3bf6ad697c45df8f492c
+    md5: f934e5c95fe3e6c9634426ca023b5cd1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/819/885/GCA_009819885.1_bCatUst1.pri/GCA_009819885.1_bCatUst1.pri_assembly_report.txt
+    md5: 7701b78ab0336a3d0c3438ae78ff5f01
+    sha256: 1cc9d9adf9d003423720317c6821a9821fd315276d08ed878a6868bb3bb356e4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/catharus_ustulatus/pep/Catharus_ustulatus.bCatUst1.pri.pep.all.fa.gz
+    sum: 25962 7171
+    sha256: ecbf7e89a0be3825af1e90c6df7be67d82a6ca85633d7f8d9704d8ae82bc9ffd
+    md5: 10255f2a2dd769a9654659297ad9e9b7
+    retrieved: "2026-12-07"

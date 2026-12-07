@@ -1,0 +1,21 @@
+organism: Trametes versicolor
+taxid: 5325
+assembly:
+  accession: NC_054271.1
+  name: NC_054271.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_054271.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trametes versicolor mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_054271.1&rettype=gff3&retmode=text
+    file: NC_054271.1.gff3
+    sha256: 65515ddb2bc3bbf18c2ff2a66141295d82c1f1b7de4acfbf74f68c42b2e1aa81
+    md5: 809e30bc649ba12d611cb7cfb5f42a83
+    retrieved: "2026-12-06"

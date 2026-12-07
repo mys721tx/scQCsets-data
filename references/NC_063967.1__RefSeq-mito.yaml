@@ -1,0 +1,21 @@
+organism: Schistocerca nitens
+taxid: 7011
+assembly:
+  accession: NC_063967.1
+  name: NC_063967.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_063967.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schistocerca nitens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_063967.1&rettype=gff3&retmode=text
+    file: NC_063967.1.gff3
+    sha256: 1e19f0aec790f905de77d7f45fa9d607832bf59b4657c036948b2079551811c1
+    md5: 6d82f4fe8b8a52c28028df20b152ae3b
+    retrieved: "2026-12-06"

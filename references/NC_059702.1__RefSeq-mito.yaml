@@ -1,0 +1,21 @@
+organism: Euwallacea fornicatus
+taxid: 995702
+assembly:
+  accession: NC_059702.1
+  name: NC_059702.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_059702.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Euwallacea fornicatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_059702.1&rettype=gff3&retmode=text
+    file: NC_059702.1.gff3
+    sha256: 30c11c4326d3a4bdc82992659983a23fd7e8c3829b85c803bd48a6ea52dcb929
+    md5: 20244e5f92cb43cd1986e132524dece1
+    retrieved: "2026-12-07"

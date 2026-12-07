@@ -1,0 +1,21 @@
+organism: Ischnura elegans
+taxid: 197161
+assembly:
+  accession: NC_031824.1
+  name: NC_031824.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031824.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ischnura elegans mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031824.1&rettype=gff3&retmode=text
+    file: NC_031824.1.gff3
+    sha256: 5fa506ff064ae491599bb70d29db748ff428d0b9f041aa5855c8098ca64818e6
+    md5: 95109d40f0bff5078ae342de002b2b21
+    retrieved: "2026-12-07"

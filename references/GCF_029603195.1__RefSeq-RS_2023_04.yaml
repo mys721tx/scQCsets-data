@@ -1,0 +1,30 @@
+organism: Condylostylus longicornis
+taxid: 2530218
+assembly:
+  accession: GCF_029603195.1
+  name: ASM2960319v2
+  aliases: [GCA_029603195.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM055815.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2530218/GCF_029603195.1-RS_2023_04/GCF_029603195.1_ASM2960319v2_genomic.gff.gz
+    md5: b15cc564a63b9490edfa3982ec8aaca8
+    sha256: 4db5db476a7b5405457fc6b2104902d14ec770617b90a8360935f28cdcc68822
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2530218/GCF_029603195.1-RS_2023_04/GCF_029603195.1_ASM2960319v2_assembly_report.txt
+    md5: 0fb83a8254fdf4f9d9ad50cb9c41064f
+    sha256: fa293f498161c0e698d59f7155240ba4c575f0907d498fdd67da9489997fbe5f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2530218/GCF_029603195.1-RS_2023_04/GCF_029603195.1_ASM2960319v2_protein.faa.gz
+    md5: 29737bfb6540bce7e1852b797021f844
+    sha256: 02a58d37c2ee5e7d4cc224940a955d104b8cb7953456c6dc697d7b71646065e4
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Trichogramma pretiosum
+taxid: 7493
+assembly:
+  accession: NC_069039.1
+  name: NC_069039.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_069039.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trichogramma pretiosum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_069039.1&rettype=gff3&retmode=text
+    file: NC_069039.1.gff3
+    sha256: f16aff87d39509787b3084e52552f76f90d7be851374b47187063de50c39fbfa
+    md5: 30f2659afd62e967bb5dd45970efea85
+    retrieved: "2026-12-06"

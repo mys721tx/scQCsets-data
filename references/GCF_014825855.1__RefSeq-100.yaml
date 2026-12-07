@@ -1,0 +1,30 @@
+organism: Bombus pyrosoma
+taxid: 396416
+assembly:
+  accession: GCF_014825855.1
+  name: ASM1482585v1
+  aliases: [GCA_014825855.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/396416/100/GCF_014825855.1_ASM1482585v1/GCF_014825855.1_ASM1482585v1_genomic.gff.gz
+    md5: a3e3e13295233915914b994a6afaf9fc
+    sha256: dce0d6ee24963f34ab53981ab88e24a44768c36a9c0180d0f92a45901c2e0c02
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/396416/100/GCF_014825855.1_ASM1482585v1/GCF_014825855.1_ASM1482585v1_assembly_report.txt
+    md5: aa6b76f9bf9d8e1735ce3427532b97e0
+    sha256: d0d6f84169bfc3c68a8b7bee3e0dec9fb6ed4e53e587416bf41bff1099a4fd71
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/396416/100/GCF_014825855.1_ASM1482585v1/GCF_014825855.1_ASM1482585v1_protein.faa.gz
+    md5: e4be3f2427d5d00c0b73158cb99c3dae
+    sha256: 1473bdfcec8bcbc822b3a6ff8d90faa167823611fd2a729fba9057aab5a07423
+    retrieved: "2026-12-07"

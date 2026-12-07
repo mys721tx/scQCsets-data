@@ -1,0 +1,28 @@
+organism: Culex pipiens pallens
+taxid: 42434
+assembly:
+  accession: GCF_016801865.2
+  name: TS_CPP_V2
+  aliases: [GCA_016801865.2]
+annotation:
+  source: RefSeq
+  release: RS_2022_12
+mito: NC_015079.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42434/GCF_016801865.2-RS_2022_12/GCF_016801865.2_TS_CPP_V2_genomic.gff.gz
+    md5: 1ae66c66d45201f784e7abe9cf163e4d
+    sha256: d2646ad1097c0534ab715c9a2c3896050a469a3fe2ff0341bf9a7ac7353a01db
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42434/GCF_016801865.2-RS_2022_12/GCF_016801865.2_TS_CPP_V2_assembly_report.txt
+    md5: 27cbdcd82ae772f537a73eea458291bc
+    sha256: d57c8845a97955a891109abc6c5f5695f96e8226a8090037ffa58a52b872d8c3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42434/GCF_016801865.2-RS_2022_12/GCF_016801865.2_TS_CPP_V2_protein.faa.gz
+    md5: d593406dc180606713164a17c1a05d0a
+    sha256: 574c2f87027b10b6fa774d953ca7183a3af477d35b5c970938410c2373b3bdb2
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Aspergillus niger CBS 101883
+taxid: 1450533
+assembly:
+  accession: GCF_003184595.1
+  name: Asplac1
+  aliases: [GCA_003184595.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/595/GCF_003184595.1_Asplac1/GCF_003184595.1_Asplac1_genomic.gff.gz
+    md5: b6137ed0fa350774e5aa072d8884f93b
+    sha256: 45384ec65ffbd84874f56af15b4f24221cc7c4548eb20e5bc6f6faa79824a498
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/595/GCF_003184595.1_Asplac1/GCF_003184595.1_Asplac1_assembly_report.txt
+    md5: 8ecc970ce144456d25aae960288ff006
+    sha256: 6c3aa9b8d1cff19152d3551d50a6e6cd01a6dcba08c6fd2ef89513e50dd21bc5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/184/595/GCF_003184595.1_Asplac1/GCF_003184595.1_Asplac1_protein.faa.gz
+    md5: 2513eb9cb482850d179c72c9196d96fa
+    sha256: 697022f173ff33e435f8dd563f0edb4c6601cbadeb39b9367c58f5d7348cad63
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Capra hircus
+taxid: 9925
+assembly:
+  accession: GCF_001704415.2
+  name: ARS1.2
+  aliases: [GCA_001704415.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_005044.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Capra hircus Annotation Release 102. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/704/415/GCF_001704415.2_ARS1.2/GCF_001704415.2_ARS1.2_genomic.gff.gz
+    md5: 852acf93184b5a12415e1127e4a2ddd7
+    sha256: b702d44f0ebdd638100bc7b93a08163a4e35a61e6651cb398e49d542d5a0b826
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/704/415/GCF_001704415.2_ARS1.2/GCF_001704415.2_ARS1.2_assembly_report.txt
+    md5: 18156e98f84eff9f02f712cb68fa3262
+    sha256: 505f1c175a24b96d3cb588bb1f80437e6199a37036bf083f27b33d3c30c58863
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/704/415/GCF_001704415.2_ARS1.2/GCF_001704415.2_ARS1.2_protein.faa.gz
+    md5: a4984fe5a41b38b9323718f0297b7ff2
+    sha256: 0175e2f2b4d0979c6325493d10b34db58e1ebee82fe9e21ead1c245cc3900404
+    retrieved: "2026-12-06"

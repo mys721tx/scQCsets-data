@@ -1,0 +1,21 @@
+organism: Anguilla anguilla
+taxid: 7936
+assembly:
+  accession: NC_006531.1
+  name: NC_006531.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006531.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anguilla anguilla mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006531.1&rettype=gff3&retmode=text
+    file: NC_006531.1.gff3
+    sha256: 2571df72c7674dc72bdc3c8370b52b8670825e94017f3ddb9460c286f883bfcf
+    md5: 3657a7ad35187cfe96b2bbeb32df12bf
+    retrieved: "2026-12-06"

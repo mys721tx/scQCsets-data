@@ -1,0 +1,30 @@
+organism: Torulaspora globosa
+taxid: 48254
+assembly:
+  accession: GCA_014133895.1
+  name: ASM1413389v1
+  aliases: [GCF_014133895.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/torulaspora_globosa_gca_014133895/Torulaspora_globosa_gca_014133895.ASM1413389v1.63.gff3.gz
+    sum: 33371 277
+    sha256: 5fb25072206b3dfaec77ebee7a514d42026b61e8f034129b76225affc8bcfe96
+    md5: aa523825398371f51ed0fba5da5d25bf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/133/895/GCA_014133895.1_ASM1413389v1/GCA_014133895.1_ASM1413389v1_assembly_report.txt
+    md5: 40b1e0673f97678b289f1059f9f703db
+    sha256: be2aaf9a9f8195549717f4b34b8e09a028165f5f6c7a03578afb697cacf36f1b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/torulaspora_globosa_gca_014133895/pep/Torulaspora_globosa_gca_014133895.ASM1413389v1.pep.all.fa.gz
+    sum: 3737 1571
+    sha256: 5dcc30719674c7eeba6fe7daa8c682badd626ebf0e43c4e98725f105352b7a6c
+    md5: 39d2416c09f06bcad9f580d4f648f52c
+    retrieved: "2026-12-06"

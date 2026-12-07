@@ -1,0 +1,30 @@
+organism: Salmo trutta
+taxid: 8032
+assembly:
+  accession: GCF_901001165.2
+  name: fSalTru1.2
+  aliases: [GCA_901001165.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OD909581.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8032/GCF_901001165.2-RS_2026_01/GCF_901001165.2_fSalTru1.2_genomic.gff.gz
+    md5: 3609ebec14bdbd05d66e6d3d8f61a8b4
+    sha256: 7649991ce9ef63a7a7706c0338de6449ec45d653bce8c6431db87fb74627d721
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8032/GCF_901001165.2-RS_2026_01/GCF_901001165.2_fSalTru1.2_assembly_report.txt
+    md5: fd2d4124c990acda6f65d3534ccda2b6
+    sha256: b277ea4f457283c10af289308e630935e12bbba4924d141cc576b18642dd94dd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8032/GCF_901001165.2-RS_2026_01/GCF_901001165.2_fSalTru1.2_protein.faa.gz
+    md5: 40d55e3d47b19422f53a0bbd184f2d60
+    sha256: 4e99a74da827027d166acbf86469f64e2cc25efb11d9032da800d6ad27793a72
+    retrieved: "2026-12-06"

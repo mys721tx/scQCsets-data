@@ -1,0 +1,21 @@
+organism: Chlorocebus sabaeus
+taxid: 60711
+assembly:
+  accession: NC_008066.1
+  name: NC_008066.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008066.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chlorocebus sabaeus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008066.1&rettype=gff3&retmode=text
+    file: NC_008066.1.gff3
+    sha256: bc7745049bf2a09ca822c1d27bd17c159039c02e053fd78159d32321231eab5c
+    md5: 6f3b2d5dbeb22fd61cb1123cd791d147
+    retrieved: "2026-12-07"

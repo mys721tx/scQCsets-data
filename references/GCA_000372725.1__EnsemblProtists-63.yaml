@@ -1,0 +1,30 @@
+organism: Emiliania huxleyi CCMP1516
+taxid: 280463
+assembly:
+  accession: GCA_000372725.1
+  name: Emiliana huxleyi CCMP1516 main genome assembly v1.0
+  aliases: [GCF_000372725.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/emiliania_huxleyi/Emiliania_huxleyi.Emiliana_huxleyi_CCMP1516_main_genome_assembly_v1.0.63.gff3.gz
+    sum: 32762 5419
+    sha256: c2c2579757b477fbd6d4c4fca8fbd23848fa198cc45ce36375838c21d17ff363
+    md5: 05fbbfcfccf5e8f4c07255c008dd910b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/372/725/GCA_000372725.1_Emiliana_huxleyi_CCMP1516_main_genome_assembly_v1.0/GCA_000372725.1_Emiliana_huxleyi_CCMP1516_main_genome_assembly_v1.0_assembly_report.txt
+    md5: 7613b09c0129de24041b83813a4234e8
+    sha256: 7f1b110b41e6d6665233ff1a11ee3cbf4e81ccc0700577a1c923124061be0f3e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/emiliania_huxleyi/pep/Emiliania_huxleyi.Emiliana_huxleyi_CCMP1516_main_genome_assembly_v1.0.pep.all.fa.gz
+    sum: 32426 8778
+    sha256: 1c1a6ca8e19925f25d08bcbaa65f4e732981bf70f656aeda6bcb8572aef212cc
+    md5: f7ce5392e1ba21f85274a04ab356fa35
+    retrieved: "2026-12-06"

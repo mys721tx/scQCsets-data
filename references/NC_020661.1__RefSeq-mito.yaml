@@ -1,0 +1,21 @@
+organism: Octodon degus
+taxid: 10160
+assembly:
+  accession: NC_020661.1
+  name: NC_020661.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020661.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Octodon degus voucher 109241 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020661.1&rettype=gff3&retmode=text
+    file: NC_020661.1.gff3
+    sha256: ee0a2a9edb6dc4096ab538f860011dae39522ec40ac2f4f7dede541d9ca54135
+    md5: 7b76d85add9f449eb38876a8b33acae2
+    retrieved: "2026-12-06"

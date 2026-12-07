@@ -1,0 +1,30 @@
+organism: Athene cunicularia
+taxid: 194338
+assembly:
+  accession: GCA_003259725.1
+  name: athCun1
+  aliases: [GCF_003259725.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/athene_cunicularia/Athene_cunicularia.athCun1.116.gff3.gz
+    sum: 44975 7582
+    sha256: 1ed72478bec425c18059078d22ad4bde22ac06aefd6ce6c42c417b2e6ecc0fd2
+    md5: c80b67bfe67fe15d3c652e6c062e8a78
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/259/725/GCA_003259725.1_athCun1/GCA_003259725.1_athCun1_assembly_report.txt
+    md5: c7b814fbb0a9122f82ad9e0413eaeffd
+    sha256: a44306c847e8de334185f6c3751f80d76cd385da539ee78c2f01f167f7024dbf
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/athene_cunicularia/pep/Athene_cunicularia.athCun1.pep.all.fa.gz
+    sum: 23540 5976
+    sha256: a1bf50011eb35762a30d470aa2abbb03bc1982a18e98030373bfc419862bcaad
+    md5: 8797211d317b6da14a78c4cd5304ff5f
+    retrieved: "2026-12-07"

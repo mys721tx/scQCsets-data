@@ -1,0 +1,30 @@
+organism: Zygotorulaspora mrakii
+taxid: 42260
+assembly:
+  accession: GCA_013402915.1
+  name: ASM1340291v1
+  aliases: [GCF_013402915.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/zygotorulaspora_mrakii_gca_013402915/Zygotorulaspora_mrakii_gca_013402915.ASM1340291v1.63.gff3.gz
+    sum: 33188 285
+    sha256: 3b27262c0242664c2cdb7bbb43dc7d754379a5d42a7757ca2fc9d22cb0190aa8
+    md5: 766e80e7c26f77ce78440722b735d074
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/402/915/GCA_013402915.1_ASM1340291v1/GCA_013402915.1_ASM1340291v1_assembly_report.txt
+    md5: 29c9351fb37acada61996b074cda05de
+    sha256: 8ff65b773cf0a9852509d4cc350f2692d1780a6d18df1cd1813b133709ed8305
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/zygotorulaspora_mrakii_gca_013402915/pep/Zygotorulaspora_mrakii_gca_013402915.ASM1340291v1.pep.all.fa.gz
+    sum: 45041 1647
+    sha256: eb0a0bb7df9df5cd57a51b9df47488918baa395ba8753033679ccd9cd3663e77
+    md5: 53b2ecd7f6857784f28ed6b3492514ae
+    retrieved: "2026-12-06"

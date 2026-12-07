@@ -1,0 +1,30 @@
+organism: Anastrepha obliqua
+taxid: 95512
+assembly:
+  accession: GCF_027943255.1
+  name: idAnaObli1_1.0
+  aliases: [GCA_027943255.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM051344.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/95512/GCF_027943255.1-RS_2023_03/GCF_027943255.1_idAnaObli1_1.0_genomic.gff.gz
+    md5: 78a4229fd40b83575bb101cf33e45c06
+    sha256: 63e0acae1b6f4a37a5964bbabd3e18ae75e5beec7d68b418177411a84ee19c46
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/95512/GCF_027943255.1-RS_2023_03/GCF_027943255.1_idAnaObli1_1.0_assembly_report.txt
+    md5: 6de78b79b429983fadabe32c138c7e8e
+    sha256: 539f292ad9a54dbd3b3881245ac96904bd3ebab03a57be37cee308c32f8bb93a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/95512/GCF_027943255.1-RS_2023_03/GCF_027943255.1_idAnaObli1_1.0_protein.faa.gz
+    md5: b469c5b33d7bd4a9824cf999365c49b9
+    sha256: 319c3976f168ca6e9b480458879bb579be48d17f9716fe38be89ff7be2f1c325
+    retrieved: "2026-12-07"

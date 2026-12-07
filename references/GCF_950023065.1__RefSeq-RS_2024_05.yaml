@@ -1,0 +1,30 @@
+organism: Planococcus citri
+taxid: 170843
+assembly:
+  accession: GCF_950023065.1
+  name: ihPlaCitr1.1
+  aliases: [GCA_950023065.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX465514.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/170843/GCF_950023065.1-RS_2024_05/GCF_950023065.1_ihPlaCitr1.1_genomic.gff.gz
+    md5: bc22ebee7f5c9ddfdbf7a098f55f6752
+    sha256: efbb354235e62ee11616c9824abecfd0e28654a78108891013cc7c01e3844022
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/170843/GCF_950023065.1-RS_2024_05/GCF_950023065.1_ihPlaCitr1.1_assembly_report.txt
+    md5: 9026efb1143f945501a2471a7079bdfe
+    sha256: e1ccb0663fa48ded94d882684dcc7cdf4a7b35deefbf813db4128b2ddcead34f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/170843/GCF_950023065.1-RS_2024_05/GCF_950023065.1_ihPlaCitr1.1_protein.faa.gz
+    md5: 0bcd8a7e184ff804338f334895b9cc53
+    sha256: 6fa7f6aecab7abfda6df06f56d2a2b9a603d6bea3bc1092f5d580827082ec000
+    retrieved: "2026-12-07"

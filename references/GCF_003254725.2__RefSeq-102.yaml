@@ -1,0 +1,30 @@
+organism: Canis lupus dingo
+taxid: 286419
+assembly:
+  accession: GCF_003254725.2
+  name: ASM325472v2
+  aliases: [GCA_003254725.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286419/102/GCF_003254725.2_ASM325472v2/GCF_003254725.2_ASM325472v2_genomic.gff.gz
+    md5: f526bc3d0ba5cee7dc621ae6638b8001
+    sha256: 2cf54582c3052b4faab6ff8a9fccd83c143f1d5644be96ff2897d060403bbce5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286419/102/GCF_003254725.2_ASM325472v2/GCF_003254725.2_ASM325472v2_assembly_report.txt
+    md5: cde926dc4d4e541b195920d460bdf5a9
+    sha256: f5fe80d7d3a52db2ccceaad1ada8b198affa9b707a918b1899fd028919128c27
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286419/102/GCF_003254725.2_ASM325472v2/GCF_003254725.2_ASM325472v2_protein.faa.gz
+    md5: b73658e1be08431fbe3763988fb3928e
+    sha256: cbdae021cdf3e2dbc84a17ef816c7c44491a7ef81a21164090ece02dc095eed6
+    retrieved: "2026-12-06"

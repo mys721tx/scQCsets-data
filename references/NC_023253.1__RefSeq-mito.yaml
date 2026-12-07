@@ -1,0 +1,21 @@
+organism: Physella acuta
+taxid: 109671
+assembly:
+  accession: NC_023253.1
+  name: NC_023253.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023253.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Physella acuta isolate A mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023253.1&rettype=gff3&retmode=text
+    file: NC_023253.1.gff3
+    sha256: 41c6b3f1096a6b1bad35da6cf8730463c1ccb744d5a6acb660cac1e27442e456
+    md5: bdd4b98fec5bb7af7f42befb6f535199
+    retrieved: "2026-12-07"

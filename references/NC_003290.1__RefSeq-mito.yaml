@@ -1,0 +1,21 @@
+organism: Kryptolebias marmoratus
+taxid: 37003
+assembly:
+  accession: NC_003290.1
+  name: NC_003290.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003290.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Kryptolebias marmoratus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003290.1&rettype=gff3&retmode=text
+    file: NC_003290.1.gff3
+    sha256: 66297159213768119e707cfa94864b4dbdd845ae327d65cf32a8dd69b32d8d32
+    md5: 8b609205656a960863cf9e946b6639c0
+    retrieved: "2026-12-06"

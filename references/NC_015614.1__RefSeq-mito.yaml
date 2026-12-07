@@ -1,0 +1,21 @@
+organism: Pseudorasbora parva
+taxid: 51549
+assembly:
+  accession: NC_015614.1
+  name: NC_015614.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015614.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pseudorasbora parva mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015614.1&rettype=gff3&retmode=text
+    file: NC_015614.1.gff3
+    sha256: 8378d01f3a95415905c79017c296021d395c4c2a08860b91d18896f089f96bf0
+    md5: 179ee86db4583ff670d41249139aa5d9
+    retrieved: "2026-12-07"

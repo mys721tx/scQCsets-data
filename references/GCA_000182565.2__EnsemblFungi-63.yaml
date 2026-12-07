@@ -1,0 +1,30 @@
+organism: Spizellomyces punctatus DAOM BR117
+taxid: 645134
+assembly:
+  accession: GCA_000182565.2
+  name: S_punctatus_V1
+  aliases: [GCF_000182565.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_chytridiomycota1_collection/spizellomyces_punctatus_daom_br117_gca_000182565/Spizellomyces_punctatus_daom_br117_gca_000182565.S_punctatus_V1.63.gff3.gz
+    sum: 54062 1794
+    sha256: f9a26db1b74a1d242e10c562f19c8aae526f62a5ddb8287a158aefa771e729f4
+    md5: 5c85d43ace92fa15858e898962b58437
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/182/565/GCA_000182565.2_S_punctatus_V1/GCA_000182565.2_S_punctatus_V1_assembly_report.txt
+    md5: 5cbc3451853fd8156dbc3bd4b20f8082
+    sha256: fb57efd01dca0ac7566102bc8fc1cb9d2ef99e4e4d78f3d712c8824a04eb0dae
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_chytridiomycota1_collection/spizellomyces_punctatus_daom_br117_gca_000182565/pep/Spizellomyces_punctatus_daom_br117_gca_000182565.S_punctatus_V1.pep.all.fa.gz
+    sum: 44504 3096
+    sha256: 68707dc3879c7a36f8dddc43e518e692b1fd973e8edc74ee4b9257cbd8c44008
+    md5: 7e844f9349bce8a16d3466d4f6067f62
+    retrieved: "2026-12-07"

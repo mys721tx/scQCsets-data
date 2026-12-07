@@ -1,0 +1,30 @@
+organism: Ixodes scapularis
+taxid: 6945
+assembly:
+  accession: GCA_016920785.2
+  name: ASM1692078v2
+  aliases: [GCF_016920785.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/ixodes_scapularis_gca016920785v2/Ixodes_scapularis_gca016920785v2.ASM1692078v2.63.gff3.gz
+    sum: 58445 9070
+    sha256: a2a2f088c0da30e8f1fb27f8266e86baae9ad9701443c32a3acf15da029b2335
+    md5: 01284e5e637c94621b92cc486cd822bc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/920/785/GCA_016920785.2_ASM1692078v2/GCA_016920785.2_ASM1692078v2_assembly_report.txt
+    md5: a2c7e8b8d0ce224601d8eb11f089f6a3
+    sha256: ed4cf2c5ddddeba3fb1d41068042623c808a5dc856abe423150429dcff7aa9ff
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/ixodes_scapularis_gca016920785v2/pep/Ixodes_scapularis_gca016920785v2.ASM1692078v2.pep.all.fa.gz
+    sum: 50015 9144
+    sha256: 56631e771cff2ad2eee9ed9f7f7e1b934eaeefdb93669544b2fd5844b3c79985
+    md5: 85baa3c8c306aab2431ac9e4093c2c53
+    retrieved: "2026-12-06"

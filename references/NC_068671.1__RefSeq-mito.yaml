@@ -1,0 +1,21 @@
+organism: Rutilus rutilus
+taxid: 48668
+assembly:
+  accession: NC_068671.1
+  name: NC_068671.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068671.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rutilus rutilus voucher NEFC_F20-111 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068671.1&rettype=gff3&retmode=text
+    file: NC_068671.1.gff3
+    sha256: 4e96bf7e51af778a70944b577a342ea315c492f7e472bd7b53382acd0faa0701
+    md5: d142e1fd7ccfd8456a1e4d3cc7934017
+    retrieved: "2026-12-06"

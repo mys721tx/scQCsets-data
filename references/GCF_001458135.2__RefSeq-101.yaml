@@ -1,0 +1,30 @@
+organism: Marmota marmota marmota
+taxid: 9994
+assembly:
+  accession: GCF_001458135.2
+  name: marMar
+  aliases: [GCA_001458135.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9994/101/GCF_001458135.2_marMar/GCF_001458135.2_marMar_genomic.gff.gz
+    md5: fed83f69ed2ca7a5a01bb85b11efa3e9
+    sha256: f9924764183ccac40b004b14c004c8fcc9edd4da35cfb35994d38bf99905100c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9994/101/GCF_001458135.2_marMar/GCF_001458135.2_marMar_assembly_report.txt
+    md5: e82e2c5562c25077f8c8d31ca0de7827
+    sha256: c58606bd89237faa18c1841f7644f2d067b1bfb23fdfe553842be4f29e075db7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9994/101/GCF_001458135.2_marMar/GCF_001458135.2_marMar_protein.faa.gz
+    md5: d80114c860cbee1d79078674558cb670
+    sha256: d0ad161faa39a58a008aceb4fa912ca1a0f4cfbbe4151630c5e056573113e000
+    retrieved: "2026-12-06"

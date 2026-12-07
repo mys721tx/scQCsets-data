@@ -1,0 +1,32 @@
+organism: Pectinophora gossypiella
+taxid: 13191
+assembly:
+  accession: GCA_024362695.1
+  name: ilPecGoss1.1
+  aliases: [GCF_024362695.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/pectinophora_gossypiella_gca024362695v1rs/Pectinophora_gossypiella_gca024362695v1rs.ilPecGoss1.1.63.gff3.gz
+    sum: 34802 6116
+    sha256: b7258bcfad8dd3fe9eed35a20d7983bbc148c76b906cacb38e40b5780d9a340c
+    md5: d13c44af5b90809a63b4819b8dc11061
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/362/695/GCA_024362695.1_ilPecGoss1.1/GCA_024362695.1_ilPecGoss1.1_assembly_report.txt
+    md5: 5d6399b545619f0abbb56eebaf7f3e8d
+    sha256: 8151b80010a6c3e6073b7988304b0bf82faa9ad5fb9ae996e8336c40a7e25b90
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/pectinophora_gossypiella_gca024362695v1rs/pep/Pectinophora_gossypiella_gca024362695v1rs.ilPecGoss1.1.pep.all.fa.gz
+    sum: 4282 6250
+    sha256: 703b9f61961208dea170685abced9a3bb1aba548c80999404ffbfb5a2eb97705
+    md5: 8b01c56d8f03c74d45908d441bd06e12
+    retrieved: "2026-12-06"

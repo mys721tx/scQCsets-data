@@ -1,0 +1,30 @@
+organism: Kluyveromyces marxianus DMKU3-1042
+taxid: 1003335
+assembly:
+  accession: GCF_001417885.1
+  name: Kmar_1.0
+  aliases: [GCA_001417885.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Yamaguchi_University
+mito: NC_036023.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Yamaguchi University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/417/885/GCF_001417885.1_Kmar_1.0/GCF_001417885.1_Kmar_1.0_genomic.gff.gz
+    md5: 92f52043f63a72f8bd660c32aa0319fa
+    sha256: ed044b7f74f92ff610ee372e4f2ff2ffcb762e1035ccf70fffeb26bc9ce2af91
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/417/885/GCF_001417885.1_Kmar_1.0/GCF_001417885.1_Kmar_1.0_assembly_report.txt
+    md5: 5b1195c67767e6776f0dfe3997a18b4b
+    sha256: c4dd70962116d28e366088514dcd88fb588f33e4e7e71a9960f711f463630a71
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/417/885/GCF_001417885.1_Kmar_1.0/GCF_001417885.1_Kmar_1.0_protein.faa.gz
+    md5: b229e6e02c4419794a155bc7fad3a872
+    sha256: 407a624b106e7187ed2553c8f9273d108659429c15b0496911ce6da6311ad6aa
+    retrieved: "2026-12-06"

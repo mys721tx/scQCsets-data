@@ -1,0 +1,21 @@
+organism: Pocillopora damicornis
+taxid: 46731
+assembly:
+  accession: NC_009797.1
+  name: NC_009797.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009797.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pocillopora damicornis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009797.1&rettype=gff3&retmode=text
+    file: NC_009797.1.gff3
+    sha256: 962b2d9930909d848c6636bbe1d436132a935762d5be3b4b5318933ee77be1cc
+    md5: e4d24c310ed4443d5694e5c5227807fd
+    retrieved: "2026-12-06"

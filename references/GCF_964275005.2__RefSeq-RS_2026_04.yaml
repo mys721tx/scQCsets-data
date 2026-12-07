@@ -1,0 +1,30 @@
+organism: Diadema setosum
+taxid: 31175
+assembly:
+  accession: GCF_964275005.2
+  name: eeDiaSeto1.2
+  aliases: [GCA_964275005.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ248629.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31175/GCF_964275005.2-RS_2026_04/GCF_964275005.2_eeDiaSeto1.2_genomic.gff.gz
+    md5: b982c2d2e6093bb1b007669ed5326f44
+    sha256: 5a9118e6b6098626824e2f41e4def62188d8fdab27ce96261657d38f6b736cf7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31175/GCF_964275005.2-RS_2026_04/GCF_964275005.2_eeDiaSeto1.2_assembly_report.txt
+    md5: 0e574776bc3cf554569ed3b8b41b695e
+    sha256: f427c53935d63a96b4c5d3e60f1440f0c62781f78c2c700d9d62a523f07e367f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31175/GCF_964275005.2-RS_2026_04/GCF_964275005.2_eeDiaSeto1.2_protein.faa.gz
+    md5: a8ac126930841187fe2a8d5f61cf8ed4
+    sha256: 4a89edfe5243ff3b01a5dc6633850d8a223a7d3a08b62faf986e5fc74a19a7ac
+    retrieved: "2026-12-06"

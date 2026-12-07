@@ -1,0 +1,28 @@
+organism: Polyodon spathula
+taxid: 7913
+assembly:
+  accession: GCF_017654505.1
+  name: ASM1765450v1
+  aliases: [GCA_017654505.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_004419.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7913/100/GCF_017654505.1_ASM1765450v1/GCF_017654505.1_ASM1765450v1_genomic.gff.gz
+    md5: 96b1dbba85e4802598fda9d2cafec5d5
+    sha256: 48cbdec286204661f155e35bdf4beb3c11da23dc14aa9b6ef9ebf2b011d5b8ea
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7913/100/GCF_017654505.1_ASM1765450v1/GCF_017654505.1_ASM1765450v1_assembly_report.txt
+    md5: 25360b3380f424997e2dac738d5ba31d
+    sha256: 4e592f4ea68fb5e33f4e8fb0b5bede8edb70f8968e2e9a15c2f37f527e18f77e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7913/100/GCF_017654505.1_ASM1765450v1/GCF_017654505.1_ASM1765450v1_protein.faa.gz
+    md5: b67ea96aa4009b2dd200486775e623c4
+    sha256: b6afd3fd17be5a5ad7fbd33b1b0826da5e9bee74ab3ab67aa8405e818ab8c0d9
+    retrieved: "2026-12-06"

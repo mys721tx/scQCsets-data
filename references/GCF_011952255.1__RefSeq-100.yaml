@@ -1,0 +1,30 @@
+organism: Bombus vosnesenskii
+taxid: 207650
+assembly:
+  accession: GCF_011952255.1
+  name: Bvos_JDL3184-5_v1.1
+  aliases: [GCA_011952255.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/207650/100/GCF_011952255.1_Bvos_JDL3184-5_v1.1/GCF_011952255.1_Bvos_JDL3184-5_v1.1_genomic.gff.gz
+    md5: 82f80790f84428e388369bf28196b4fd
+    sha256: 5e39b0ca0efdaf0725561a4bf93b27c1de73147b7ed565e5e09799ca92568c9d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/207650/100/GCF_011952255.1_Bvos_JDL3184-5_v1.1/GCF_011952255.1_Bvos_JDL3184-5_v1.1_assembly_report.txt
+    md5: 57a41ea79cd22a0db067f0da4e4db0dc
+    sha256: fe770bf87fd9de04b84d8f4bb4847d68ae732602243228f3bf1be54f057813ff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/207650/100/GCF_011952255.1_Bvos_JDL3184-5_v1.1/GCF_011952255.1_Bvos_JDL3184-5_v1.1_protein.faa.gz
+    md5: f4eb951cea4ef5fa3d8fa6c39e733c8f
+    sha256: f47262cb97542414949be77e1056a32900c17ba05be29c23535e6239d7573859
+    retrieved: "2026-12-07"

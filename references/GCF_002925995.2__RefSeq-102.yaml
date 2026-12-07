@@ -1,0 +1,30 @@
+organism: Terrapene triunguis
+taxid: 2587831
+assembly:
+  accession: GCF_002925995.2
+  name: T_m_triunguis-2.0
+  aliases: [GCA_002925995.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2587831/102/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_genomic.gff.gz
+    md5: 0164beeeb299449357d2a6a19062f0a4
+    sha256: 48e17fc8b323320c30f54d9d4cd3b10d661da03ed6bb9ae7646d7e4e07f27566
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2587831/102/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_assembly_report.txt
+    md5: 8e0e1cf9a6b0b047773b52cbafb970a4
+    sha256: 852ad0d42d6db269a320e43acb4496e936077c8db91fe5e3f8eb2b692dbbf63f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2587831/102/GCF_002925995.2_T_m_triunguis-2.0/GCF_002925995.2_T_m_triunguis-2.0_protein.faa.gz
+    md5: 969e5ea769564e19e4e69120b982d7fa
+    sha256: a3b6ae660faa8de5b389c05af7e2d6d9c441d592ca0cfdfa76b74e7db6625b66
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Ruditapes philippinarum
+taxid: 129788
+assembly:
+  accession: GCF_026571515.1
+  name: ASM2657151v2
+  aliases: [GCA_026571515.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_10
+mito: NC_031332.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129788/GCF_026571515.1-RS_2023_10/GCF_026571515.1_ASM2657151v2_genomic.gff.gz
+    md5: f9b02b546689ee010338d48de370d54f
+    sha256: ac87e09a06577609eb9ae2372fc2ca4fd751419a9ae2de0219b019125fed8ebe
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129788/GCF_026571515.1-RS_2023_10/GCF_026571515.1_ASM2657151v2_assembly_report.txt
+    md5: f7297e0baaf27f9c4262fb27650ec5e0
+    sha256: 116af1878d9f3a41707743ac24555be0ee4cf487e84718c84691acc316231c81
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129788/GCF_026571515.1-RS_2023_10/GCF_026571515.1_ASM2657151v2_protein.faa.gz
+    md5: 90a3cdc8dfd0b7dd193a2bb0ae411744
+    sha256: bb50c2cc28312b42b89bd19671c4377cafa503ce6c53d8872b5fba8657b20e09
+    retrieved: "2026-12-07"

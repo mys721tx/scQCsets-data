@@ -1,0 +1,30 @@
+organism: Bombus vancouverensis nearcticus
+taxid: 2705178
+assembly:
+  accession: GCF_051014615.1
+  name: iyBomVanc1_principal
+  aliases: [GCA_051014615.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2705178/GCF_051014615.1-RS_2025_08/GCF_051014615.1_iyBomVanc1_principal_genomic.gff.gz
+    md5: 369290e9f1cc25a632bbc7dc1353128e
+    sha256: 2f2992ab3087dd81fe2fda9a6fdaaf59b8d2c72f8bd54a47d685c639c3cdc83e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2705178/GCF_051014615.1-RS_2025_08/GCF_051014615.1_iyBomVanc1_principal_assembly_report.txt
+    md5: 91865b72dc7650f0b9cae697e23db245
+    sha256: 7bb300d7d57f78924051d3701836aa98da1d21bd7dc04e06f1ec4d828df888d9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2705178/GCF_051014615.1-RS_2025_08/GCF_051014615.1_iyBomVanc1_principal_protein.faa.gz
+    md5: d5ecd670a3533aa497561271761d1495
+    sha256: 8ff77c62112b7a5d6372ae71875a7db551830424e620f4b800ec0a7daea48642
+    retrieved: "2026-12-07"

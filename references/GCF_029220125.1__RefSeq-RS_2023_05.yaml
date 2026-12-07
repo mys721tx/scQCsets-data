@@ -1,0 +1,28 @@
+organism: Pseudoliparis swirei
+taxid: 2059687
+assembly:
+  accession: GCF_029220125.1
+  name: NWPU_hadal_v1
+  aliases: [GCA_029220125.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: NC_063120.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2059687/GCF_029220125.1-RS_2023_05/GCF_029220125.1_NWPU_hadal_v1_genomic.gff.gz
+    md5: 6da17afa7c6e1c8517c8b6ba0aaa1e86
+    sha256: bd4046454591e085b7d73120de7b25643adbafdcd27ad23470b6bc451e8f2265
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2059687/GCF_029220125.1-RS_2023_05/GCF_029220125.1_NWPU_hadal_v1_assembly_report.txt
+    md5: 3e015abf316d636c6864e0f1a8880280
+    sha256: b5e56e5169e8eda3335549d73d9d01825b35f887b8223443c78f0e716ab554f7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2059687/GCF_029220125.1-RS_2023_05/GCF_029220125.1_NWPU_hadal_v1_protein.faa.gz
+    md5: 669d192ab2b75494a2f98d95455985c7
+    sha256: 410f34635fc391a96b6c2e69c8460741d7e316500b70fb24728dbeadfa6e66d9
+    retrieved: "2026-12-07"

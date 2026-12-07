@@ -1,0 +1,21 @@
+organism: Malania oleifera
+taxid: 397392
+assembly:
+  accession: NC_053625.1
+  name: NC_053625.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053625.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Malania oleifera mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053625.1&rettype=gff3&retmode=text
+    file: NC_053625.1.gff3
+    sha256: d1178289da6b907c3e0069999c41b5acf8d0a80369c6d06689bbd79e8933cb27
+    md5: 85d59f26ac466bef75403646d9a5d911
+    retrieved: "2026-12-07"

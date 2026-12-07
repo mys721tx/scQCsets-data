@@ -1,0 +1,21 @@
+organism: Budorcas taxicolor taxicolor
+taxid: 37183
+assembly:
+  accession: NC_043930.1
+  name: NC_043930.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_043930.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Budorcas taxicolor taxicolor mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_043930.1&rettype=gff3&retmode=text
+    file: NC_043930.1.gff3
+    sha256: 6edcd1c4decb1801b87569e06852d1ec8745b81625c1e08a4410b02a14fdb770
+    md5: 39b590862610d9c2b3891b30192bdb65
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Hesperophylax consimilis
+taxid: 2566765
+assembly:
+  accession: GCF_061612785.1
+  name: BYU_Hcon_1.0
+  aliases: [GCA_061612785.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2566765/GCF_061612785.1-RS_2026_10/GCF_061612785.1_BYU_Hcon_1.0_genomic.gff.gz
+    md5: 646f85e0cb290091b27d4748792bfee9
+    sha256: 416bc1d998112b8d474ca3c22c8c4170fd5aeec63e322e07b73f23a344aa0a5e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2566765/GCF_061612785.1-RS_2026_10/GCF_061612785.1_BYU_Hcon_1.0_assembly_report.txt
+    md5: 5a146f3969f65db9e9fe274ee1ddd747
+    sha256: 7d5057a09a8ca01330cafe8e2f5bb2f3f0849b2477d17c3df5f9a70a85fb07b7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2566765/GCF_061612785.1-RS_2026_10/GCF_061612785.1_BYU_Hcon_1.0_protein.faa.gz
+    md5: 6fff9de1aea83174bfbc24c3df368589
+    sha256: 2c1b0c04559f57c7d242e21f53797b07a667d3e03951cb60e1b59167fbb8876b
+    retrieved: "2026-12-07"

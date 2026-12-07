@@ -1,0 +1,21 @@
+organism: Pangasianodon hypophthalmus
+taxid: 310915
+assembly:
+  accession: NC_021752.1
+  name: NC_021752.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021752.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pangasianodon hypophthalmus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021752.1&rettype=gff3&retmode=text
+    file: NC_021752.1.gff3
+    sha256: 360a0f084c2a9c0d610c950a1590ecd0fe126296d78c7dc2519864da6c1652a1
+    md5: 766f6762eef34c4ec6e203c14ec7ef3f
+    retrieved: "2026-12-07"

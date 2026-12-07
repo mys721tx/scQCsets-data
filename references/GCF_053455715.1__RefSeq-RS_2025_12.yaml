@@ -1,0 +1,30 @@
+organism: Rhinoraja longicauda
+taxid: 667116
+assembly:
+  accession: GCF_053455715.1
+  name: sRhiLon1.1
+  aliases: [GCA_053455715.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/667116/GCF_053455715.1-RS_2025_12/GCF_053455715.1_sRhiLon1.1_genomic.gff.gz
+    md5: cd66f53b2680be3af957fe9d6827eb42
+    sha256: ce8b81e5203bfc2d3ea1263f7f3a3ab6b501b3d3a96a746a88817b1d0d6ec4c8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/667116/GCF_053455715.1-RS_2025_12/GCF_053455715.1_sRhiLon1.1_assembly_report.txt
+    md5: 585f781baab5ed80794f608997325a41
+    sha256: 5f61c2f3d2dda35080d1785d9dba51b1977588ca1611a8029e05435af1804275
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/667116/GCF_053455715.1-RS_2025_12/GCF_053455715.1_sRhiLon1.1_protein.faa.gz
+    md5: d7c3210e2905902ade4fca51db7389eb
+    sha256: 547287235b170bb3ff5df9eca9d6b9b8d8ea3d0c739a0bcd97108ea3213449ab
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Orycteropus afer afer
+taxid: 1230840
+assembly:
+  accession: GCF_000298275.1
+  name: OryAfe1.0
+  aliases: [GCA_000298275.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_002078.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1230840/101/GCF_000298275.1_OryAfe1.0/GCF_000298275.1_OryAfe1.0_genomic.gff.gz
+    md5: b5bc5438a48715b3b1f47c011facf9d1
+    sha256: befb58faff9f63c3d889fa5154c37335b7e132e1e995f7d85cff289f543c4f32
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1230840/101/GCF_000298275.1_OryAfe1.0/GCF_000298275.1_OryAfe1.0_assembly_report.txt
+    md5: 83a18a5ba885e0edb4e9a4313ed2fe98
+    sha256: da56133df412d29c3fc7b59e9830edf231b37c2078d8d645ee3333d06255c3de
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1230840/101/GCF_000298275.1_OryAfe1.0/GCF_000298275.1_OryAfe1.0_protein.faa.gz
+    md5: ba93f228837d377b13655a96a75cf4bf
+    sha256: b712b661127455907aa200c9bf8d941ce15475929396a51d0d6a63052518a682
+    retrieved: "2026-12-06"

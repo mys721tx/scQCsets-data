@@ -1,0 +1,28 @@
+organism: Python bivittatus
+taxid: 176946
+assembly:
+  accession: GCF_059951505.1
+  name: Pbiv_v1
+  aliases: [GCA_059951505.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_021479.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/176946/GCF_059951505.1-RS_2026_09/GCF_059951505.1_Pbiv_v1_genomic.gff.gz
+    md5: 0dd50f743d9a49df8906d594b3af7a02
+    sha256: 1d74aa7f2eb535916f879c9734f9c672ae8965e5c954707b4c9eeba340a2c4e9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/176946/GCF_059951505.1-RS_2026_09/GCF_059951505.1_Pbiv_v1_assembly_report.txt
+    md5: 1f5637491e24bf738aa3db2b7cf4e01e
+    sha256: e677fc1f72827abc75d052ca7725b498e0041be81fc3e4cdc2b1c1bcac36dc22
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/176946/GCF_059951505.1-RS_2026_09/GCF_059951505.1_Pbiv_v1_protein.faa.gz
+    md5: 4b62db1ecb00055895eba6770dc37dd7
+    sha256: 43f4bbbbc23e0ebc9e0f6812f1c3b97d0fd0372b04b650ed322bbf95f65f4690
+    retrieved: "2026-12-07"

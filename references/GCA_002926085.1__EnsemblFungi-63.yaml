@@ -1,0 +1,32 @@
+organism: Candidozyma duobushaemuli
+taxid: 1231522
+assembly:
+  accession: GCA_002926085.1
+  name: GCA002926085v1
+  aliases: [GCF_002926085.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/candida_duobushaemulonis/Candida_duobushaemulonis.GCA002926085v1.63.gff3.gz
+    sum: 36434 415
+    sha256: 016b0eaa14f27eb176bfa489856ef8ccf79f5f9fba1e482b38e8fdfa63274ed7
+    md5: ee38513bc60e75dff2de788734478dd4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/926/085/GCA_002926085.1_CanDuoHae_v1.0/GCA_002926085.1_CanDuoHae_v1.0_assembly_report.txt
+    md5: f55f13789c533b561f9c560f0305cb0d
+    sha256: 6d91f4993f34abf79c35584db781e40b1d38d8ea72d80b8422d8772315ca2108
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/candida_duobushaemulonis/pep/Candida_duobushaemulonis.GCA002926085v1.pep.all.fa.gz
+    sum: 42714 1830
+    sha256: 29f48af60c3a09b86d0c225b059596fcf3a1be53effb47ef7b5e63bcd53053be
+    md5: 04d5879e867a14fa4d8080ca9fda13e7
+    retrieved: "2026-12-07"

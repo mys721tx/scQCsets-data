@@ -1,0 +1,28 @@
+organism: Mya arenaria
+taxid: 6604
+assembly:
+  accession: GCF_026914265.1
+  name: ASM2691426v1
+  aliases: [GCA_026914265.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_01
+mito: NC_024738.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6604/GCF_026914265.1-RS_2023_01/GCF_026914265.1_ASM2691426v1_genomic.gff.gz
+    md5: 40d9509d1e6617955949d18d353d3686
+    sha256: 54c37b1cd8d00581670a6572ad571eeb98b3c303af2a929e8cdbdfde70b0688a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6604/GCF_026914265.1-RS_2023_01/GCF_026914265.1_ASM2691426v1_assembly_report.txt
+    md5: 1c2ead46e17e085197d79b437a104486
+    sha256: c7755ce9deb3f52206aedd6c602aeb1ae5aa5411b17dc2357478a7367ccc1cc4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6604/GCF_026914265.1-RS_2023_01/GCF_026914265.1_ASM2691426v1_protein.faa.gz
+    md5: f826b0654b59515327d12c22b3d97f75
+    sha256: 36a9076bfadf7e0d7a359cebb2ab035a1f41aaf81d5af54a032beb950183ed8d
+    retrieved: "2026-12-06"

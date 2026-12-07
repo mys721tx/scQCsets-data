@@ -1,0 +1,21 @@
+organism: Anopheles cruzii
+taxid: 68878
+assembly:
+  accession: NC_044647.1
+  name: NC_044647.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044647.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles cruzii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044647.1&rettype=gff3&retmode=text
+    file: NC_044647.1.gff3
+    sha256: a75816d184c7ba68195b3929ea0651a67077f4db12462cb6ca60214d2916d680
+    md5: f37eaec7d8c4b3c650ebbca73af92806
+    retrieved: "2026-12-07"

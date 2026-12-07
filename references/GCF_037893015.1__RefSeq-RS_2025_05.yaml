@@ -1,0 +1,30 @@
+organism: Macrotis lagotis
+taxid: 92651
+assembly:
+  accession: GCF_037893015.1
+  name: bilby.v1.9.chrom.fasta
+  aliases: [GCA_037893015.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM075546.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/92651/GCF_037893015.1-RS_2025_05/GCF_037893015.1_bilby.v1.9.chrom.fasta_genomic.gff.gz
+    md5: 78d680c33d0f7e23ad7ec6d2befc4b93
+    sha256: 05ceaf5ad5a124a7e8d516b0a9b74762712d22894fea4193f9e755be4be12223
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/92651/GCF_037893015.1-RS_2025_05/GCF_037893015.1_bilby.v1.9.chrom.fasta_assembly_report.txt
+    md5: 8cf57932e58b2d10e71363a0d05ec485
+    sha256: 559f93d40323dfc8b5eb9505796399fc345efc6fc28350a7138d93fb53e9a539
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/92651/GCF_037893015.1-RS_2025_05/GCF_037893015.1_bilby.v1.9.chrom.fasta_protein.faa.gz
+    md5: 538c207a8963c9c9dd25066f665804a6
+    sha256: 750fa2e3afcbf4f2044a423b08ff9775ea4639c842006856eb4a3df84ebecf1c
+    retrieved: "2026-12-07"

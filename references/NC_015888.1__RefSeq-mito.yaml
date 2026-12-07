@@ -1,0 +1,21 @@
+organism: Tachysurus fulvidraco
+taxid: 1234273
+assembly:
+  accession: NC_015888.1
+  name: NC_015888.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015888.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tachysurus fulvidraco mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015888.1&rettype=gff3&retmode=text
+    file: NC_015888.1.gff3
+    sha256: 84ea73a951d79167f90decaac4bf84634dea5811966d93e75af33586d70c0ff5
+    md5: e92b0ba93f95b6498b83d0dd0d9d5692
+    retrieved: "2026-12-07"

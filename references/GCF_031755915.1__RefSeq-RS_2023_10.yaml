@@ -1,0 +1,29 @@
+organism: Ziziphus jujuba
+taxid: 326968
+assembly:
+  accession: GCF_031755915.1
+  name: ASM3175591v1
+  aliases: [GCA_031755915.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_10
+mito: NC_029809.1
+plastid: NC_030299.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326968/GCF_031755915.1-RS_2023_10/GCF_031755915.1_ASM3175591v1_genomic.gff.gz
+    md5: d993c70a17a36b9f34256eca2148f431
+    sha256: 518e503124adef506c366b620c2df48ca1106f4993d0f9bdbb86da45cca28113
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326968/GCF_031755915.1-RS_2023_10/GCF_031755915.1_ASM3175591v1_assembly_report.txt
+    md5: 9bfbec8d8edfb0826aebdb1677af3aec
+    sha256: 4bcc00ffc5d4a9cae52ca981b16126d321d13bd18a7788c73cb6122424916d80
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/326968/GCF_031755915.1-RS_2023_10/GCF_031755915.1_ASM3175591v1_protein.faa.gz
+    md5: c9e0f8d5d9d862cc5e2978de72ed9565
+    sha256: 6a3efd5ac272b50d6faa36fc14ccc525c62fe8bff4f15db2eb6b4bd5303b0108
+    retrieved: "2026-12-07"

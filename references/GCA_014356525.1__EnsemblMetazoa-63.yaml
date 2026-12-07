@@ -1,0 +1,32 @@
+organism: Nilaparvata lugens
+taxid: 108931
+assembly:
+  accession: GCA_014356525.1
+  name: ASM1435652v1
+  aliases: [GCF_014356525.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/nilaparvata_lugens_gca014356525v1rs/Nilaparvata_lugens_gca014356525v1rs.ASM1435652v1.63.gff3.gz
+    sum: 32142 7877
+    sha256: 99c5572d574a97f248101f2f9e9b3ce81d459b7576d40b51e2c2c59963795241
+    md5: 97cac93a29b0df650ee2f967b9e4d2f5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/356/525/GCA_014356525.1_ASM1435652v1/GCA_014356525.1_ASM1435652v1_assembly_report.txt
+    md5: 341855287286e70dbc54c3663387f26d
+    sha256: 4180ac43abcdc498b8423a0bf2a787b9a097d79854f0a7ce301bdc3df1654279
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/nilaparvata_lugens_gca014356525v1rs/pep/Nilaparvata_lugens_gca014356525v1rs.ASM1435652v1.pep.all.fa.gz
+    sum: 40927 7127
+    sha256: 9a7b45b6d9fe59c0ca18f82cbe7be19063820f18fac1aa84fca57872c0175fcf
+    md5: 1b0fe4eac6a20d94178453be2258f97e
+    retrieved: "2026-12-07"

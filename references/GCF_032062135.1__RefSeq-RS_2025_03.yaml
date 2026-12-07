@@ -1,0 +1,28 @@
+organism: Pyxicephalus adspersus
+taxid: 30357
+assembly:
+  accession: GCF_032062135.1
+  name: UCB_Pads_2.0
+  aliases: [GCA_032062135.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_044480.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30357/GCF_032062135.1-RS_2025_03/GCF_032062135.1_UCB_Pads_2.0_genomic.gff.gz
+    md5: cf1358b28e7937313855824a58d12a62
+    sha256: 4f4bc9281a13b5e3a0075f8afafa6c9b558d5b1ad17ec276be68004146f4f2b8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30357/GCF_032062135.1-RS_2025_03/GCF_032062135.1_UCB_Pads_2.0_assembly_report.txt
+    md5: 516447309a11e45f9f922d2f463a3a42
+    sha256: 4544bcee439bf01f7199c649f2a860c24c9e6558ca6743a5a9327ad2bdd037ab
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30357/GCF_032062135.1-RS_2025_03/GCF_032062135.1_UCB_Pads_2.0_protein.faa.gz
+    md5: 1385dcfa4b96904d568a72a7a693f71b
+    sha256: 39ea9653877d1a7a5b616fa5faf02b989a28029311c31fcb65cb762500aaba57
+    retrieved: "2026-12-06"

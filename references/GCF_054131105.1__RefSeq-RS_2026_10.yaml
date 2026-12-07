@@ -1,0 +1,30 @@
+organism: Drosophila navojoa
+taxid: 7232
+assembly:
+  accession: GCF_054131105.1
+  name: UAZ_NAV_1.0
+  aliases: [GCA_054131105.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM134493.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7232/GCF_054131105.1-RS_2026_10/GCF_054131105.1_UAZ_NAV_1.0_genomic.gff.gz
+    md5: bb8637dae4c0141eaca900b7c6804705
+    sha256: c365fb38e0cfd68cc44679d85da1905870ab31e79f5f1725eced1cc52c4a8851
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7232/GCF_054131105.1-RS_2026_10/GCF_054131105.1_UAZ_NAV_1.0_assembly_report.txt
+    md5: 2d3961dc7ad88ba77473fc14ecc97720
+    sha256: 3f48391025ed9c746cbe7b880ba924a07f233998e0f815d7e59a2c1fef793130
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7232/GCF_054131105.1-RS_2026_10/GCF_054131105.1_UAZ_NAV_1.0_protein.faa.gz
+    md5: 4628f8cf5d726131bc99e05c1833b9b0
+    sha256: e182d6c642076885ee09eaf6c8aaed7f2a3289be79c3212ab94f3b1d3b2157ee
+    retrieved: "2026-12-06"

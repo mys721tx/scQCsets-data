@@ -1,0 +1,31 @@
+organism: Juglans regia
+taxid: 51240
+assembly:
+  accession: GCF_001411555.2
+  name: Walnut 2.0
+  aliases: [GCA_001411555.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+plastid: NC_028617.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LIHL02000095.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51240/101/GCF_001411555.2_Walnut_2.0/GCF_001411555.2_Walnut_2.0_genomic.gff.gz
+    md5: 8c9964577260bd45d26ca9cceedcb561
+    sha256: e1cf1b6d250b197b6cb80dfb63e82fd4f1292e59bfd9eb9b485a15db5085f604
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51240/101/GCF_001411555.2_Walnut_2.0/GCF_001411555.2_Walnut_2.0_assembly_report.txt
+    md5: 1fcf64ba181c400e14850410b80151b0
+    sha256: f1487e41b5aa5e425837cc8e1911070b5096f578bf2e22a77ade485fab1898cb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/51240/101/GCF_001411555.2_Walnut_2.0/GCF_001411555.2_Walnut_2.0_protein.faa.gz
+    md5: 7454304f56e226a4c797d3f74ceccfb9
+    sha256: c13a6c2bacb2cc2556794b2db8e3a1328095191bef4e941e808f4e0d37ccb592
+    retrieved: "2026-12-07"

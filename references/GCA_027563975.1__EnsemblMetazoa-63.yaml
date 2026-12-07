@@ -1,0 +1,33 @@
+organism: Plodia interpunctella
+taxid: 58824
+assembly:
+  accession: GCA_027563975.1
+  name: ilPloInte3.1
+  aliases: []
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_027563975.1. The RefSeq assembly pairs with GCA_027563975.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/plodia_interpunctella_gca027563975v1rs/Plodia_interpunctella_gca027563975v1rs.ilPloInte3.1.63.gff3.gz
+    sum: 21427 6957
+    sha256: d774989407011136d01cfcd66b02203182e846252bc377a4f8ca29c09db4f3c1
+    md5: d8c865734b36c64ec720c29fe5200948
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/027/563/975/GCA_027563975.1_ilPloInte3.1/GCA_027563975.1_ilPloInte3.1_assembly_report.txt
+    md5: 6acd5ae25d306bde4a810a5c2a944ea0
+    sha256: ea021c97334b6090e6b42af114e6fb543f73aebac4b675be167ae906a6886a1b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/plodia_interpunctella_gca027563975v1rs/pep/Plodia_interpunctella_gca027563975v1rs.ilPloInte3.1.pep.all.fa.gz
+    sum: 53808 6253
+    sha256: 6392e75bf111d02d3a845bec43c583346de24e2372aa7c5fae032bb8f96af2e0
+    md5: 7a81f18b49b9de819ec60e7dee631270
+    retrieved: "2026-12-07"

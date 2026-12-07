@@ -1,0 +1,31 @@
+organism: Fusarium fujikuroi IMI 58289
+taxid: 1279085
+assembly:
+  accession: GCF_900079805.1
+  name: Fusarium_fujikuroi_IMI58289_V2
+  aliases: [GCA_900079805.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_HMGU-IBIS
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by HMGU-IBIS. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/079/805/GCF_900079805.1_Fusarium_fujikuroi_IMI58289_V2/GCF_900079805.1_Fusarium_fujikuroi_IMI58289_V2_genomic.gff.gz
+    md5: daf31228aeb42cd0147da1df536d7f88
+    sha256: b65b813f61395b007bc7248a6e9ce41db76f728847ca9ce175f45cfdeba04da5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/079/805/GCF_900079805.1_Fusarium_fujikuroi_IMI58289_V2/GCF_900079805.1_Fusarium_fujikuroi_IMI58289_V2_assembly_report.txt
+    md5: 5f09c683dfbd30bb97356a96c930e131
+    sha256: 178eabe1353a7c81c46e02bb201703c134ef61e28c82b998f91ebdd736439bb5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/900/079/805/GCF_900079805.1_Fusarium_fujikuroi_IMI58289_V2/GCF_900079805.1_Fusarium_fujikuroi_IMI58289_V2_protein.faa.gz
+    md5: 14f88d9757a687c15ade5c959f8f11b6
+    sha256: e74777623e449ff2b18aa69cf2d1a2a98cf62aa8683f5594097a555069b65ccf
+    retrieved: "2026-12-06"

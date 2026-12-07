@@ -1,0 +1,31 @@
+organism: Pseudogymnoascus destructans
+taxid: 655981
+assembly:
+  accession: GCF_001641265.1
+  name: ASM164126v1
+  aliases: [GCA_001641265.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_US_Forest_Service
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by US Forest Service. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/641/265/GCF_001641265.1_ASM164126v1/GCF_001641265.1_ASM164126v1_genomic.gff.gz
+    md5: d1775ed53bce99b08e622301d028f77e
+    sha256: 8bb2e59ab6b68b938779469c698f63c629347c1233abbf612a85a9e22b39aa09
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/641/265/GCF_001641265.1_ASM164126v1/GCF_001641265.1_ASM164126v1_assembly_report.txt
+    md5: 483b1e32f7004a0027c11a0f1cb1876b
+    sha256: 2e0243230f56339b766951d149b8a7dd4cbc903f9d93cce6eeaf02addec3e096
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/641/265/GCF_001641265.1_ASM164126v1/GCF_001641265.1_ASM164126v1_protein.faa.gz
+    md5: 08e2fecac5d33c6096381590a987e7ff
+    sha256: de1a9533f96058702732154307002de9ac4d04354723f29f0c4278d0f5b0a82e
+    retrieved: "2026-12-07"

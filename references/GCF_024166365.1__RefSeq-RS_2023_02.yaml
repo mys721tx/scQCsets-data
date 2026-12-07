@@ -1,0 +1,30 @@
+organism: Elephas maximus indicus
+taxid: 99487
+assembly:
+  accession: GCF_024166365.1
+  name: mEleMax1 primary haplotype
+  aliases: [GCA_024166365.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/99487/GCF_024166365.1-RS_2023_02/GCF_024166365.1_mEleMax1_primary_haplotype_genomic.gff.gz
+    md5: d8c55ecf39c293ca4ef1a60333de5d44
+    sha256: f17a937949db7b147723df1403a23e2ab7657420fd37c3137ccd3ee8521ff925
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/99487/GCF_024166365.1-RS_2023_02/GCF_024166365.1_mEleMax1_primary_haplotype_assembly_report.txt
+    md5: b161e21d0ca9bf8af9d0741a28643110
+    sha256: acd4969e790083790f09448d6bb504942c78fc7a4a1fb12747056acc447ebbf1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/99487/GCF_024166365.1-RS_2023_02/GCF_024166365.1_mEleMax1_primary_haplotype_protein.faa.gz
+    md5: 823a2e0fe3289d071afc22021b7d7377
+    sha256: 0a21870cb1cefd30f506b10006f02c6e27c810599a4ccdde6ca14437a032ece1
+    retrieved: "2026-12-06"

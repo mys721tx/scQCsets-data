@@ -1,0 +1,28 @@
+organism: Musca domestica
+taxid: 7370
+assembly:
+  accession: GCF_030504385.1
+  name: Musca_domestica.polishedcontigs.V.1.1
+  aliases: [GCA_030504385.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: NC_024855.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7370/GCF_030504385.1-RS_2023_08/GCF_030504385.1_Musca_domestica.polishedcontigs.V.1.1_genomic.gff.gz
+    md5: c4b32db57ef6bbcd79e18f35c207df59
+    sha256: b0314cec30fd20f49b656fdcc9906319ccde34fae9dd5c5be7d21bf9a75e9ee9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7370/GCF_030504385.1-RS_2023_08/GCF_030504385.1_Musca_domestica.polishedcontigs.V.1.1_assembly_report.txt
+    md5: 830363e693911279feebc2cbe1c06c88
+    sha256: 7e0da04e1ac7379bc90b181062aa3d918fc73f7703e4fe726df9386f0bac390c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7370/GCF_030504385.1-RS_2023_08/GCF_030504385.1_Musca_domestica.polishedcontigs.V.1.1_protein.faa.gz
+    md5: bf7bac916080365d59d92b4e493bb6a9
+    sha256: 5075056905aea67061138c32665d135acf409a40a9f4afd766bb95ca42ae927a
+    retrieved: "2026-12-06"

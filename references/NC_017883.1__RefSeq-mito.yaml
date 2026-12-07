@@ -1,0 +1,21 @@
+organism: Chelon labrosus
+taxid: 48171
+assembly:
+  accession: NC_017883.1
+  name: NC_017883.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_017883.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chelon labrosus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_017883.1&rettype=gff3&retmode=text
+    file: NC_017883.1.gff3
+    sha256: 5596906d48bd5418679b648469427c178b25a560622e315177ca3d194a60f913
+    md5: b1912133f3ce2f57737a1d1aaba3fdb1
+    retrieved: "2026-12-06"

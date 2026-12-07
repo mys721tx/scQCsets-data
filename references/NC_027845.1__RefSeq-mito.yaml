@@ -1,0 +1,21 @@
+organism: Nestor notabilis
+taxid: 176057
+assembly:
+  accession: NC_027845.1
+  name: NC_027845.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027845.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nestor notabilis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027845.1&rettype=gff3&retmode=text
+    file: NC_027845.1.gff3
+    sha256: d8f71573545631e2b660563e1cc7ebf6543273c9ef3a90db15e018314e15ed60
+    md5: 326c423fe8b2ac9a4d10582b62011e34
+    retrieved: "2026-12-07"

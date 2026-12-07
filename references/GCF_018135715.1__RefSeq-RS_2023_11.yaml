@@ -1,0 +1,30 @@
+organism: Danaus plexippus
+taxid: 13037
+assembly:
+  accession: GCF_018135715.1
+  name: MEX_DaPlex
+  aliases: [GCA_018135715.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13037/GCF_018135715.1-RS_2023_11/GCF_018135715.1_MEX_DaPlex_genomic.gff.gz
+    md5: 2eb3a5311b5c9189fd47a03296e607ae
+    sha256: 5bce73f4a924a795262839a27b062668f529eb086b13f918954bd7a945f4aef9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13037/GCF_018135715.1-RS_2023_11/GCF_018135715.1_MEX_DaPlex_assembly_report.txt
+    md5: 06f0d03461caf41ef4e7e4d40dc2f55a
+    sha256: 65416637bb893a81c877e122575f131da4e2f1f18fe729fcc140f339892c299a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13037/GCF_018135715.1-RS_2023_11/GCF_018135715.1_MEX_DaPlex_protein.faa.gz
+    md5: 821f034e84ca58f6477c2ca35ea19321
+    sha256: ba41c6bfdf1e4cf78a0ec04e23d64e3124be59ab7537e61c61be5395516af68d
+    retrieved: "2026-12-06"

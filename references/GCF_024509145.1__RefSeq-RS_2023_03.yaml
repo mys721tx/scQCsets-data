@@ -1,0 +1,28 @@
+organism: Vidua macroura
+taxid: 187451
+assembly:
+  accession: GCF_024509145.1
+  name: ASM2450914v1
+  aliases: [GCA_024509145.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_053065.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187451/GCF_024509145.1-RS_2023_03/GCF_024509145.1_ASM2450914v1_genomic.gff.gz
+    md5: 223863efd67ee6d33262cb0058603035
+    sha256: 53c2c96bce4ee6d41fb2d3fb6ebbf0ca9cde06a4e184c4b5d63096dad828b1fb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187451/GCF_024509145.1-RS_2023_03/GCF_024509145.1_ASM2450914v1_assembly_report.txt
+    md5: c39d7a58b5a935e59f01a893af2a292e
+    sha256: 054db0430d1b5420c3f7a048f2994f69b5e25941cc3d54ffd1468a80867d1e48
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187451/GCF_024509145.1-RS_2023_03/GCF_024509145.1_ASM2450914v1_protein.faa.gz
+    md5: 16eb845733d5ba071a1b1bd5af7c6cff
+    sha256: 9ce2a2a6bf1ab6763ffbc967ec6f47c4f66ad9545abdc7021de1e6fa0bc2575c
+    retrieved: "2026-12-07"

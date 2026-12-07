@@ -1,0 +1,30 @@
+organism: Antedon bifida
+taxid: 72669
+assembly:
+  accession: GCF_963402885.1
+  name: ecAntBifi1.1
+  aliases: [GCA_963402885.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY727104.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72669/GCF_963402885.1-RS_2026_01/GCF_963402885.1_ecAntBifi1.1_genomic.gff.gz
+    md5: cee6f1714f4a6c3182dcebba568d4755
+    sha256: 19ed7cb528ae6a113125e4555c26077fc9bc3187801e65f67a7826fc0730b746
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72669/GCF_963402885.1-RS_2026_01/GCF_963402885.1_ecAntBifi1.1_assembly_report.txt
+    md5: b4adeff216869e9677a3a751b2854476
+    sha256: 3f3bf631f52ada44978ca6fb2be3f45180e076647fb378e4af1356985bbc3563
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72669/GCF_963402885.1-RS_2026_01/GCF_963402885.1_ecAntBifi1.1_protein.faa.gz
+    md5: e5d428773714815e3596db795f2c65aa
+    sha256: e031188120a72fb541fa3a47619fbc513364f97d1f48b84d308a1beb35a67f2a
+    retrieved: "2026-12-07"

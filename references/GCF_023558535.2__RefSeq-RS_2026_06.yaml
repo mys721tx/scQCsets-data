@@ -1,0 +1,30 @@
+organism: Drosophila nasuta
+taxid: 42062
+assembly:
+  accession: GCF_023558535.2
+  name: ASM2355853v2
+  aliases: [GCA_023558535.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42062/GCF_023558535.2-RS_2026_06/GCF_023558535.2_ASM2355853v2_genomic.gff.gz
+    md5: bf1b1e845c481ef78d9c4707a6e2c501
+    sha256: 4ebb97a4e2d490c85697fcffc3bea17c9ce1cc0afeb1bafe8a8c716588d9e05e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42062/GCF_023558535.2-RS_2026_06/GCF_023558535.2_ASM2355853v2_assembly_report.txt
+    md5: 0909b804894275b0b7cadab72e79058f
+    sha256: edfdfd95865e5cf718d1d4c7ddcc4a4e1fc480307f246adf0d12cf55fdfe0c0e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42062/GCF_023558535.2-RS_2026_06/GCF_023558535.2_ASM2355853v2_protein.faa.gz
+    md5: 010b8cf70af0c50e2331e37b63842bff
+    sha256: 0974906ad27c8f34497fb1e0bdc7c3a6d1a19f8cef57e8fa793313c9b95dc6ac
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Drosophila obscura
+taxid: 7282
+assembly:
+  accession: GCF_018151105.1
+  name: ASM1815110v1
+  aliases: [GCA_018151105.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7282/101/GCF_018151105.1_ASM1815110v1/GCF_018151105.1_ASM1815110v1_genomic.gff.gz
+    md5: 0808facfec965e561509c100543ff081
+    sha256: 1ae170130c73afe904706f2c4e56d833ef716b3286babe09e52509e3532cd05d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7282/101/GCF_018151105.1_ASM1815110v1/GCF_018151105.1_ASM1815110v1_assembly_report.txt
+    md5: 3dbbdca8e4ccf47dc279e686cf8a99f5
+    sha256: dfd19e70f11e49b01480f4c304765a3e0818bf5b74f5b93ef15fb25cf6d9b224
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7282/101/GCF_018151105.1_ASM1815110v1/GCF_018151105.1_ASM1815110v1_protein.faa.gz
+    md5: 2b4cfdfd6c17e51ec57d8262b7f7bd99
+    sha256: 3c92bd1bdee861bd3f1d091cecde6cb0398f00ca11b7bb851a69998976cb6b72
+    retrieved: "2026-12-06"

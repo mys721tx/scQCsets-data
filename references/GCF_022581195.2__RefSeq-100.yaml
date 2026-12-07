@@ -1,0 +1,28 @@
+organism: Helicoverpa zea
+taxid: 7113
+assembly:
+  accession: GCF_022581195.2
+  name: ilHelZeax1.1
+  aliases: [GCA_022581195.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_061507.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7113/100/GCF_022581195.2_ilHelZeax1.1/GCF_022581195.2_ilHelZeax1.1_genomic.gff.gz
+    md5: d3b988dae07b867f9c19c274bdcef80e
+    sha256: 5010b8b4eab9b80e37a5bd4e9e94644c6422748ff5cb8072327c963a50beef3e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7113/100/GCF_022581195.2_ilHelZeax1.1/GCF_022581195.2_ilHelZeax1.1_assembly_report.txt
+    md5: 4606e6f0ad5541c938da08fc76d3cb4d
+    sha256: b3de076c615895112d221478a8be16225144681d503cf1900d0338fec8f706ba
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7113/100/GCF_022581195.2_ilHelZeax1.1/GCF_022581195.2_ilHelZeax1.1_protein.faa.gz
+    md5: 53cc4f809bb76d21a70089730a6aa1e3
+    sha256: fa800c56873d7be590e5bd16f85628966ab54bb129f4a8e03a5f53339a768ee5
+    retrieved: "2026-12-06"

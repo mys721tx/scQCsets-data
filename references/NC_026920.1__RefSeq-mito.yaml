@@ -1,0 +1,21 @@
+organism: Aspergillus flavus
+taxid: 5059
+assembly:
+  accession: NC_026920.1
+  name: NC_026920.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026920.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus flavus strain TCM2014 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026920.1&rettype=gff3&retmode=text
+    file: NC_026920.1.gff3
+    sha256: 2086b771f662ef60f27827ef7c06c314e1b7afcaa8d69aba0e343870b77a12b6
+    md5: 90e3890c9252ddd359a8a0761d25853b
+    retrieved: "2026-12-06"

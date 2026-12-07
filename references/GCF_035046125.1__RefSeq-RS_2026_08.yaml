@@ -1,0 +1,30 @@
+organism: Drosophila serrata
+taxid: 7274
+assembly:
+  accession: GCF_035046125.1
+  name: ASM3504612v1
+  aliases: [GCA_035046125.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7274/GCF_035046125.1-RS_2026_08/GCF_035046125.1_ASM3504612v1_genomic.gff.gz
+    md5: dbdd6dc62b87a9af4ad30148ba711ec8
+    sha256: 62241ba9989b146e4fd32ee1f74e39a90a3a708e7aba803362188a811f20365b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7274/GCF_035046125.1-RS_2026_08/GCF_035046125.1_ASM3504612v1_assembly_report.txt
+    md5: d018a9f2a4c9eb3cc3208f61f1902299
+    sha256: a9f2459ec659697671866fa0ca6cb0e14ce6d7c930580456577624f8ca528469
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7274/GCF_035046125.1-RS_2026_08/GCF_035046125.1_ASM3504612v1_protein.faa.gz
+    md5: 3aeb3c528cb67ee312c077e6806950b9
+    sha256: 905f52cfc88a19dc97f32237b8952463275e4b759dbc91a42cef3292c31a1bfa
+    retrieved: "2026-12-06"

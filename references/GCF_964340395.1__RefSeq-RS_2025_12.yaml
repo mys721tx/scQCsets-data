@@ -1,0 +1,30 @@
+organism: Glandiceps talaboti
+taxid: 1443217
+assembly:
+  accession: GCF_964340395.1
+  name: keGlaTala1.1
+  aliases: [GCA_964340395.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ203288.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1443217/GCF_964340395.1-RS_2025_12/GCF_964340395.1_keGlaTala1.1_genomic.gff.gz
+    md5: 5181f017c200f7d5a9eec5a773e8d787
+    sha256: 8a1747c28e145795cf4ca5ed341e17adbede33823eff6890f5adc5ffb8185e44
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1443217/GCF_964340395.1-RS_2025_12/GCF_964340395.1_keGlaTala1.1_assembly_report.txt
+    md5: 4498ad87308285653619761f54d48392
+    sha256: 7e290ae1c14605dcba5a014b61230e28782efaff4e3cf12dff84965feb4597e2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1443217/GCF_964340395.1-RS_2025_12/GCF_964340395.1_keGlaTala1.1_protein.faa.gz
+    md5: 32e67ad3bdaba43846aa63d8281fd273
+    sha256: 2fc85cd959824e0986e4f5fc6f0f76b480cbb0e233e052af456d9fa00d02fb4c
+    retrieved: "2026-12-07"

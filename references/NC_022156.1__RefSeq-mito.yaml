@@ -1,0 +1,21 @@
+organism: Lodderomyces pseudojiufengensis
+taxid: 497109
+assembly:
+  accession: NC_022156.1
+  name: NC_022156.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022156.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida pseudojiufengensis strain AS2.3693 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022156.1&rettype=gff3&retmode=text
+    file: NC_022156.1.gff3
+    sha256: ba0179d6505502e1442d17f70c32cbbc54ad9f530cd7837fd25afa68ff8ed6e6
+    md5: 41927eec5b5b06aad97fd9485ce09c73
+    retrieved: "2026-12-07"

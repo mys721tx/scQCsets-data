@@ -1,0 +1,30 @@
+organism: Aspergillus caelatus
+taxid: 61420
+assembly:
+  accession: GCA_009193585.1
+  name: Aspcae1
+  aliases: [GCF_009193585.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/aspergillus_caelatus_gca_009193585/Aspergillus_caelatus_gca_009193585.Aspcae1.63.gff3.gz
+    sum: 40796 1922
+    sha256: 838e9789ea285c49b2fefe689edfae01365cf287c887ce15e4b5c8970d9b731c
+    md5: 8b71f6ebbba3f5b24312ac4ceaa6d9ef
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/193/585/GCA_009193585.1_Aspcae1/GCA_009193585.1_Aspcae1_assembly_report.txt
+    md5: 1ced84fd9e25d430b0df5c94d7f2a761
+    sha256: 11b85bbb7e9798052d7ad66f9627405847efd9e33ed2d8f2bd86bea9241271a8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/aspergillus_caelatus_gca_009193585/pep/Aspergillus_caelatus_gca_009193585.Aspcae1.pep.all.fa.gz
+    sum: 24824 4385
+    sha256: f00e4fbc6dfcffed4374e020834ce1ec0d94330945bc3bfa7f55acebf7a0bc36
+    md5: 5402994ab6b1bfffd29b27d2b5512199
+    retrieved: "2026-12-07"

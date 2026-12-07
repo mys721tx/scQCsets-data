@@ -1,0 +1,30 @@
+organism: Varanus komodoensis
+taxid: 61221
+assembly:
+  accession: GCF_004798865.1
+  name: ASM479886v1
+  aliases: [GCA_004798865.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61221/100/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_genomic.gff.gz
+    md5: f64ce2e7d80184e1aaf9b6e088620a97
+    sha256: f5e488b1ec860b381001bb0a0a133aa8caf90b8e39f72dc2d618d8b3a63c5961
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61221/100/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_assembly_report.txt
+    md5: 25d21ecb94840bc6d6008c654c45157e
+    sha256: 3d2fad1af16ae07d44e82bbc25964530d1797327f43b89bc32ee800f9e443467
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61221/100/GCF_004798865.1_ASM479886v1/GCF_004798865.1_ASM479886v1_protein.faa.gz
+    md5: 131a6ff3f74090a15809d6ebe3ee52eb
+    sha256: 5b02c19fd7d0ff023a12373871b4b9da8e625bf6ed9759fe785db46ef2cbf0ec
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Notothenia coriiceps
+taxid: 8208
+assembly:
+  accession: GCF_000735185.1
+  name: NC01
+  aliases: [GCA_000735185.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: NC_015653.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8208/GCF_000735185.1-RS_2025_05/GCF_000735185.1_NC01_genomic.gff.gz
+    md5: 5e4f3ec0876b03dee9cedc635330c88b
+    sha256: 6de5d10d53dfa113d87a7ec6b67810d0018b94f3c90daf717ab7417fa72a9ed3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8208/GCF_000735185.1-RS_2025_05/GCF_000735185.1_NC01_assembly_report.txt
+    md5: eaa443016b5cd9ce0b8baeb8c7f39423
+    sha256: 8d3eb2f4cb8ff94b6f8cf59abdd6098d0a130b9ed7b41cff2f09328b09417cf6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8208/GCF_000735185.1-RS_2025_05/GCF_000735185.1_NC01_protein.faa.gz
+    md5: 91c4c0c5fbadec17ffe7902869b354c4
+    sha256: f33f162e8d38394dbdce19690227914974e5995dbcfef0f59aa41c95a3c6b6af
+    retrieved: "2026-12-06"

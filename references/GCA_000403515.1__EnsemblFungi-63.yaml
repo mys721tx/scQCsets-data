@@ -1,0 +1,30 @@
+organism: Pseudozyma hubeiensis SY62
+taxid: 1305764
+assembly:
+  accession: GCA_000403515.1
+  name: ASM40351v1
+  aliases: [GCF_000403515.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/pseudozyma_hubeiensis_sy62_gca_000403515/Pseudozyma_hubeiensis_sy62_gca_000403515.ASM40351v1.63.gff3.gz
+    sum: 57212 584
+    sha256: 040d197f362f1189cf017e4c342ee11be2f40d07335e05bf368b841ed2486ce6
+    md5: 3a00e585b4a72a891f9f03377a4a4acc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/403/515/GCA_000403515.1_ASM40351v1/GCA_000403515.1_ASM40351v1_assembly_report.txt
+    md5: c3645441c6317013af230a66f9fec055
+    sha256: e18a13a0358855a9d99e686f1461b60c88c53fec817cb5e0df3f52e1ac82e3db
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/pseudozyma_hubeiensis_sy62_gca_000403515/pep/Pseudozyma_hubeiensis_sy62_gca_000403515.ASM40351v1.pep.all.fa.gz
+    sum: 31039 2737
+    sha256: 0146e0176374e7947cc632c7ecd1baa4ea7e85487dfbc40f0ac737db8a9950c7
+    md5: 94331a2ee1c5893dedff72bd398bb8fc
+    retrieved: "2026-12-07"

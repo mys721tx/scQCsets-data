@@ -1,0 +1,21 @@
+organism: Cheilinus undulatus
+taxid: 241271
+assembly:
+  accession: NC_013842.1
+  name: NC_013842.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013842.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cheilinus undulatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013842.1&rettype=gff3&retmode=text
+    file: NC_013842.1.gff3
+    sha256: 7dd6124167a30985c9949ba64304766ce01b4191301957694feb68a3fe7ac706
+    md5: 61d1270482f0cc73c7b79b1074598dc2
+    retrieved: "2026-12-07"

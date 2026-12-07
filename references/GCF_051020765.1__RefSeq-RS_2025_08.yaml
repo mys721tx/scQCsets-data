@@ -1,0 +1,30 @@
+organism: Lasioglossum baleicum
+taxid: 434251
+assembly:
+  accession: GCF_051020765.1
+  name: iyLasBale1
+  aliases: [GCA_051020765.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/434251/GCF_051020765.1-RS_2025_08/GCF_051020765.1_iyLasBale1_genomic.gff.gz
+    md5: c8ab554a5fb03cc7ba428e625a21312d
+    sha256: 87d020d637ab7d520a9a7524cd711f14c9d5173d53b83bd5bc9bf61f27f04bfe
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/434251/GCF_051020765.1-RS_2025_08/GCF_051020765.1_iyLasBale1_assembly_report.txt
+    md5: f912347d278245afb954c453c41128d6
+    sha256: 15e33b59a9337eafa7650ab1ad3cf15e294442e354dd9ea4a31f1507c3f72981
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/434251/GCF_051020765.1-RS_2025_08/GCF_051020765.1_iyLasBale1_protein.faa.gz
+    md5: 711f70bc52ab36d8c35d4454359d4bdb
+    sha256: c749d38ae1ee2e5ddcd54d739660f28adba51769660108b12e9716dbd080d23f
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Drosophila novamexicana
+taxid: 47314
+assembly:
+  accession: GCF_003285875.2
+  name: DnovRS2.1
+  aliases: [GCA_003285875.3]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/47314/100/GCF_003285875.2_DnovRS2.1/GCF_003285875.2_DnovRS2.1_genomic.gff.gz
+    md5: 7032329a93c57f1433df7e93d4c04421
+    sha256: 2f3321fcb6d5e29e8d0b47e811d8bc3c99c8a510f673455274d7055645d234ef
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/47314/100/GCF_003285875.2_DnovRS2.1/GCF_003285875.2_DnovRS2.1_assembly_report.txt
+    md5: 152b17c82b323a82ccaddb4e581fcb3a
+    sha256: 266a589d2326fc37b3f13a22be29dc443d0c8b631669495c46fa82b05bb51ab6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/47314/100/GCF_003285875.2_DnovRS2.1/GCF_003285875.2_DnovRS2.1_protein.faa.gz
+    md5: ea40ecc1220306051ffbd4caae3adca4
+    sha256: 2a09007301224fb06c7f981d340f1e9635739781de8e1b2b8b191b14c4e028ac
+    retrieved: "2026-12-06"

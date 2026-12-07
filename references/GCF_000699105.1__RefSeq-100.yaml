@@ -1,0 +1,28 @@
+organism: Pygoscelis adeliae
+taxid: 9238
+assembly:
+  accession: GCF_000699105.1
+  name: ASM69910v1
+  aliases: [GCA_000699105.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_021137.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9238/100/GCF_000699105.1_ASM69910v1/GCF_000699105.1_ASM69910v1_genomic.gff.gz
+    md5: 710af5fc7c0efda6be9b9ccc13e29d39
+    sha256: 013c526769b7401dd81371e6e7bbd2be4cb5e03a3f2b3e5a150795d6c4a9a9c2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9238/100/GCF_000699105.1_ASM69910v1/GCF_000699105.1_ASM69910v1_assembly_report.txt
+    md5: d8d2368390008844920257cebac8eb42
+    sha256: 9a21bfb5803879155660a96d8a4cffad960ca85acc8fb4a67c29cd3f57118237
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9238/100/GCF_000699105.1_ASM69910v1/GCF_000699105.1_ASM69910v1_protein.faa.gz
+    md5: 68a4f2a70125ed347e7799e1852f7d17
+    sha256: 961b2afa2193db637cef76afd8179b5a9038ff26aae46e72463068abbbff55ec
+    retrieved: "2026-12-06"

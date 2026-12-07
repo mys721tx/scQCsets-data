@@ -1,0 +1,21 @@
+organism: Anopheles stephensi
+taxid: 30069
+assembly:
+  accession: NC_028223.1
+  name: NC_028223.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028223.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles stephensi voucher ASTEP20150811V3 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028223.1&rettype=gff3&retmode=text
+    file: NC_028223.1.gff3
+    sha256: bec2ec0fe7809ee486eb4b10801d890a0a308e9708ba9740a45d9093d8dcfb43
+    md5: 1070a62afbaca1d7a1c26de4a2bcd073
+    retrieved: "2026-12-06"

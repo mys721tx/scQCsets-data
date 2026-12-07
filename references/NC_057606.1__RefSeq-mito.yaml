@@ -1,0 +1,21 @@
+organism: Phanerochaete carnosa
+taxid: 231932
+assembly:
+  accession: NC_057606.1
+  name: NC_057606.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_057606.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phanerochaete carnosa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_057606.1&rettype=gff3&retmode=text
+    file: NC_057606.1.gff3
+    sha256: f7e8e81be5cb295eb1184385fe704357850f1b72416826200c4bc0cacc18eb4f
+    md5: 7d07eb27c2a07e29475ceee972a07a1d
+    retrieved: "2026-12-07"

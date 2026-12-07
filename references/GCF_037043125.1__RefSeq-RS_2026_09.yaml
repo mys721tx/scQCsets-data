@@ -1,0 +1,30 @@
+organism: Eumetopias jubatus
+taxid: 34886
+assembly:
+  accession: GCF_037043125.1
+  name: mEumJub1_p1.0
+  aliases: [GCA_037043125.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM073320.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34886/GCF_037043125.1-RS_2026_09/GCF_037043125.1_mEumJub1_p1.0_genomic.gff.gz
+    md5: 4258a122287fa5a515d98fde530b3cca
+    sha256: 0de7bc519161c3191abf1c06004c51fc38ff9e193eab4d4b6273ca91c121299b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34886/GCF_037043125.1-RS_2026_09/GCF_037043125.1_mEumJub1_p1.0_assembly_report.txt
+    md5: 320d0bd33203c49bd07d5783967d3f28
+    sha256: ddb28df9ea3b8ff1cff7949259ebd7ee176ad5fe6e800a54b9055189258dfa63
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34886/GCF_037043125.1-RS_2026_09/GCF_037043125.1_mEumJub1_p1.0_protein.faa.gz
+    md5: 7627d883917af272b90b386865280559
+    sha256: 0f55bac5076e2c45e7d6d5d83a6f48781f390e541d7c180507e700ca0f59cb2c
+    retrieved: "2026-12-06"

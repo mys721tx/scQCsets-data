@@ -1,0 +1,21 @@
+organism: Saccostrea cuccullata
+taxid: 36930
+assembly:
+  accession: NC_027724.1
+  name: NC_027724.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027724.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccostrea cucullata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027724.1&rettype=gff3&retmode=text
+    file: NC_027724.1.gff3
+    sha256: 8a4673c0be43e98a7f0d8bc7283dbf6e3005885b9038aa629a9b4d05aeb153d3
+    md5: 9feeabafd7efe576ce925f3da3d7bbfb
+    retrieved: "2026-12-06"

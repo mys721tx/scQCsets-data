@@ -1,0 +1,21 @@
+organism: Odobenus rosmarus rosmarus
+taxid: 62698
+assembly:
+  accession: NC_004029.2
+  name: NC_004029.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004029.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Odobenus rosmarus rosmarus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004029.2&rettype=gff3&retmode=text
+    file: NC_004029.2.gff3
+    sha256: 820124247ea8b2619de0c8077faa3e110080450950d04e8ceed0e9064f1a5321
+    md5: 08f8376190cb4d25c6ef2c5fedc36275
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Littorina saxatilis
+taxid: 31220
+assembly:
+  accession: GCF_037325665.1
+  name: US_GU_Lsax_2.0
+  aliases: [GCA_037325665.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_030595.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31220/GCF_037325665.1-RS_2024_12/GCF_037325665.1_US_GU_Lsax_2.0_genomic.gff.gz
+    md5: 59e492b6c9f4224980bf7d3a8d79ff3a
+    sha256: 34e0859bb0d391f013404db1ed6a088d23820f608d399bc5d8e310735c9fe357
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31220/GCF_037325665.1-RS_2024_12/GCF_037325665.1_US_GU_Lsax_2.0_assembly_report.txt
+    md5: cad8d0d2849a43b71f4c7d4e6c4a26ef
+    sha256: 9d80a5ef9b48c13f5a715d0a95cb845938641582f4db2e12c3c5577329bdd352
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31220/GCF_037325665.1-RS_2024_12/GCF_037325665.1_US_GU_Lsax_2.0_protein.faa.gz
+    md5: d6a6b604a2edae90e921750315b9b4a2
+    sha256: a7390added724d91959dbab8e0eba5f505b3808e5c109efe669406ba99cf5ce0
+    retrieved: "2026-12-06"

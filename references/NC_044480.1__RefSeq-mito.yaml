@@ -1,0 +1,21 @@
+organism: Pyxicephalus adspersus
+taxid: 30357
+assembly:
+  accession: NC_044480.1
+  name: NC_044480.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044480.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pyxicephalus adspersus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044480.1&rettype=gff3&retmode=text
+    file: NC_044480.1.gff3
+    sha256: 29b9d672e160dbf50371099205a97bb913bdc7a34bd5341c60012f2d30c81199
+    md5: a0509f41f4e86c73fd9d19d51efc399a
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Acropora millepora
+taxid: 45264
+assembly:
+  accession: GCA_013753865.1
+  name: Amil_v2.1
+  aliases: [GCF_013753865.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/acropora_millepora_gca013753865v1/Acropora_millepora_gca013753865v1.Amil_v2.1.63.gff3.gz
+    sum: 29140 11002
+    sha256: 445d34a80887ca88db730a1f75a32a4b8624306422c28e7e16b1be9e817f1ebb
+    md5: 8c6eda3fc11476ead97cceba6e5a913b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/753/865/GCA_013753865.1_Amil_v2.1/GCA_013753865.1_Amil_v2.1_assembly_report.txt
+    md5: f538c958909a743c87679b0eb49760b4
+    sha256: 5210ed896e28433ffeacb55f2a7347c6b87646df3a24d1deda49b4531258915e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/acropora_millepora_gca013753865v1/pep/Acropora_millepora_gca013753865v1.Amil_v2.1.pep.all.fa.gz
+    sum: 47567 11756
+    sha256: 895aae218f1bb36aaf678f72a756c97ddb8c82ba7bd69dbd2f37afbc860e667c
+    md5: 6b8dfb21765509848515a19d22d2351c
+    retrieved: "2026-12-06"

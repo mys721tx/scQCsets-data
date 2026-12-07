@@ -1,0 +1,30 @@
+organism: Histoplasma capsulatum G186AR
+taxid: 447093
+assembly:
+  accession: GCF_000150115.1
+  name: ASM15011v1
+  aliases: [GCA_000150115.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_WashU
+mito: NW_025544887.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by WashU. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/115/GCF_000150115.1_ASM15011v1/GCF_000150115.1_ASM15011v1_genomic.gff.gz
+    md5: 87638528a0088fa780cb5f82321d357a
+    sha256: e3c13251ad8082e86b0f98d22c931b62a44d144911e03a6fa782574c6ca4eea7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/115/GCF_000150115.1_ASM15011v1/GCF_000150115.1_ASM15011v1_assembly_report.txt
+    md5: aca5d985cb93cb0b8c0600f302faa87b
+    sha256: 88a76b3a41c4e6052f55a5ecc944e76db3ec5a1cebe6ba410909711bac44478b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/150/115/GCF_000150115.1_ASM15011v1/GCF_000150115.1_ASM15011v1_protein.faa.gz
+    md5: 342bdaef7fd7495b0379ec2c9e81b130
+    sha256: 78a5d99e19854a10ac7aec561cbe6c3bc0d052bd106d0c26ee42eb80a025984e
+    retrieved: "2026-12-06"

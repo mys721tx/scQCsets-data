@@ -1,0 +1,30 @@
+organism: Alternaria alternata
+taxid: 5599
+assembly:
+  accession: GCA_001642055.1
+  name: Altal1
+  aliases: [GCF_001642055.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/alternaria_alternata_gca_001642055/Alternaria_alternata_gca_001642055.Altal1.63.gff3.gz
+    sum: 44535 1617
+    sha256: 83a11f7fe8318a697a9c5fe26bcb6f57d05de1ee6e4e494159eccf426192ef7b
+    md5: ebf0579ea49c4f42f8a8969aaa5f41f4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/642/055/GCA_001642055.1_Altal1/GCA_001642055.1_Altal1_assembly_report.txt
+    md5: dcca2701a60cabc3d64ffeb641be4286
+    sha256: dbdcb40056b2c546e58ee86c977b2690969062a6f4efa6fb17b77f447c9af30b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/alternaria_alternata_gca_001642055/pep/Alternaria_alternata_gca_001642055.Altal1.pep.all.fa.gz
+    sum: 7228 4210
+    sha256: bb4faf03192b2bda0fa693d39c5db0fb81afacd63865b45e26b451cfb3b26f49
+    md5: 4f2bc6204145c7f37f5994b26b7e2a4f
+    retrieved: "2026-12-06"

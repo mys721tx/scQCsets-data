@@ -1,0 +1,21 @@
+organism: Channa argus
+taxid: 215402
+assembly:
+  accession: NC_015191.1
+  name: NC_015191.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015191.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Channa argus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015191.1&rettype=gff3&retmode=text
+    file: NC_015191.1.gff3
+    sha256: 0fbfd89b52d6e61b52c64b1ad472e1d08a4a20cd732c74cdae0cd3f56a355e20
+    md5: 10db6db7b664f612acaf4d0a7bf94b07
+    retrieved: "2026-12-07"

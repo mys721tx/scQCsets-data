@@ -1,0 +1,30 @@
+organism: Tenrec ecaudatus
+taxid: 94439
+assembly:
+  accession: GCF_050624435.1
+  name: mTenEca1.hap1
+  aliases: [GCA_050624435.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94439/GCF_050624435.1-RS_2025_07/GCF_050624435.1_mTenEca1.hap1_genomic.gff.gz
+    md5: 1d58b226970d7241f12df5c69eaac968
+    sha256: 086e725bd122526c81beead3cc7824a2b577094aae31dd142fa3cafca5c65f10
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94439/GCF_050624435.1-RS_2025_07/GCF_050624435.1_mTenEca1.hap1_assembly_report.txt
+    md5: 539f07ed8311baaf35b9ac22b5dcf200
+    sha256: 5040f02365bb65b0e608c7df1ee9410518dfab56440eff70fec743f51e625cdb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94439/GCF_050624435.1-RS_2025_07/GCF_050624435.1_mTenEca1.hap1_protein.faa.gz
+    md5: 7c44132213497b0bd6a21a9c04986761
+    sha256: 4b76a5c90df5a4c38695779c9b5f397a39137d4837c45007232426a6bb05e9b1
+    retrieved: "2026-12-07"

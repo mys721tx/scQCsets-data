@@ -1,0 +1,21 @@
+organism: Gymnodraco acuticeps
+taxid: 8218
+assembly:
+  accession: NC_057669.1
+  name: NC_057669.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_057669.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gymnodraco acuticeps mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_057669.1&rettype=gff3&retmode=text
+    file: NC_057669.1.gff3
+    sha256: a72643c1f234725ec1062b2dc60e46e69b69e099c0c93d9e71f80d616e65d5e2
+    md5: f96c6f01c1f0355685aedc5ccf9b338a
+    retrieved: "2026-12-06"

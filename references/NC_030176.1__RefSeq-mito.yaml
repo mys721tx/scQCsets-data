@@ -1,0 +1,21 @@
+organism: Vollenhovia emeryi
+taxid: 411798
+assembly:
+  accession: NC_030176.1
+  name: NC_030176.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030176.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vollenhovia emeryi voucher VMER20160117 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030176.1&rettype=gff3&retmode=text
+    file: NC_030176.1.gff3
+    sha256: accb7d99595bf65e1509e486baedaa54a9fcec27347b74352efe6acdc05c9a5f
+    md5: 6b0e40e6a29e63bf0b4bfd98cb5bda80
+    retrieved: "2026-12-07"

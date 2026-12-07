@@ -1,0 +1,21 @@
+organism: Neomonachus schauinslandi
+taxid: 29088
+assembly:
+  accession: NC_008421.1
+  name: NC_008421.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008421.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Monachus schauinslandi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008421.1&rettype=gff3&retmode=text
+    file: NC_008421.1.gff3
+    sha256: 5e0c2c816f66e584386351d24c281d35ffb50250fdb3d7268831aae744fa3b4c
+    md5: 40f57f1c47fda929a5d9f53fedbf6029
+    retrieved: "2026-12-06"

@@ -1,0 +1,32 @@
+organism: Babesia microti strain RI
+taxid: 1133968
+assembly:
+  accession: GCF_000691945.2
+  name: ASM69194v2
+  aliases: [GCA_000691945.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Centre_National_de_Sequencage_GENOSCOPE
+mito: null
+plastid: NC_034636.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Centre National de Sequencage GENOSCOPE. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome LN871600.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/691/945/GCF_000691945.2_ASM69194v2/GCF_000691945.2_ASM69194v2_genomic.gff.gz
+    md5: 8b79af5e131f9c5b277f8201fd5b9aa8
+    sha256: b7d091e00340fa9ca483d856641a6813297aa58eb1e6f99affa27bb6377bb35c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/691/945/GCF_000691945.2_ASM69194v2/GCF_000691945.2_ASM69194v2_assembly_report.txt
+    md5: 4a6ae684fa829174288ca3763efc0ed5
+    sha256: 7efc5f243b85da522b491e42ad0526a08f14bed313dc274e780415a87d61c1f4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/691/945/GCF_000691945.2_ASM69194v2/GCF_000691945.2_ASM69194v2_protein.faa.gz
+    md5: 5bacec58ba175f7ad5ce016925564f04
+    sha256: cb217946b5e03910a1373f9f17817da03cd02a31b7fa0d25b6bc15136c1e002e
+    retrieved: "2026-12-06"

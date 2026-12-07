@@ -1,0 +1,21 @@
+organism: Pagrus major
+taxid: 143350
+assembly:
+  accession: NC_003196.1
+  name: NC_003196.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003196.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pagrus major mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003196.1&rettype=gff3&retmode=text
+    file: NC_003196.1.gff3
+    sha256: 7cb3e4f2fb98c1838a5eeba3eb3a1529fe693e11f9d062c771572b2b88c5b406
+    md5: 4a9ed805fe78e7f37dcd08c512aaf9dc
+    retrieved: "2026-12-07"

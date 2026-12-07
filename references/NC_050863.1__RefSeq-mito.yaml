@@ -1,0 +1,21 @@
+organism: Cervus canadensis
+taxid: 1574408
+assembly:
+  accession: NC_050863.1
+  name: NC_050863.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_050863.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cervus canadensis isolate 19FC017 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_050863.1&rettype=gff3&retmode=text
+    file: NC_050863.1.gff3
+    sha256: 55143cd11ac1142402f6766a10a86a542e8598adafdea052c0affb673c720138
+    md5: eaa29c4ca58f3f08f9d6f2ee05782c0e
+    retrieved: "2026-12-07"

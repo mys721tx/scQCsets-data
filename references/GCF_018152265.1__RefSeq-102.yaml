@@ -1,0 +1,30 @@
+organism: Drosophila ficusphila
+taxid: 30025
+assembly:
+  accession: GCF_018152265.1
+  name: ASM1815226v1
+  aliases: [GCA_018152265.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30025/102/GCF_018152265.1_ASM1815226v1/GCF_018152265.1_ASM1815226v1_genomic.gff.gz
+    md5: 0dcf78fd47e48a0b7b442f74dbe83f90
+    sha256: dd1d99dbe16cea2e0ef7a05bb170089da1908e359b88368de01a7debae2942ec
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30025/102/GCF_018152265.1_ASM1815226v1/GCF_018152265.1_ASM1815226v1_assembly_report.txt
+    md5: d8f9cb983909d662b6536360f8ccf629
+    sha256: c63ed7857e7892592efc9ecb51c2b3d89ab0bf6bf536ea8e220c1f9252bc0b0b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30025/102/GCF_018152265.1_ASM1815226v1/GCF_018152265.1_ASM1815226v1_protein.faa.gz
+    md5: 8ef44d53c230e44cda7ee233633f7a22
+    sha256: 0f37f65d94076392054c61359a715f7a2b1f17ee53ea4c843dae157fb70fed44
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Zerene cesonia
+taxid: 33412
+assembly:
+  accession: GCF_012273895.1
+  name: Zerene_cesonia_1.1
+  aliases: [GCA_012273895.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM022631.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33412/100/GCF_012273895.1_Zerene_cesonia_1.1/GCF_012273895.1_Zerene_cesonia_1.1_genomic.gff.gz
+    md5: be54212064931a3fe36061d38f3d32b4
+    sha256: 89d513108562f8a648087657136b5f176e065a36919875d5ec2f453e1ecc890c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33412/100/GCF_012273895.1_Zerene_cesonia_1.1/GCF_012273895.1_Zerene_cesonia_1.1_assembly_report.txt
+    md5: 5857f87d17c24293f3e4d373064c95e2
+    sha256: 1bf5eb45cfab519a886149a43ba6e67d93c00de13a62f3e82b1056f5c9c7941a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33412/100/GCF_012273895.1_Zerene_cesonia_1.1/GCF_012273895.1_Zerene_cesonia_1.1_protein.faa.gz
+    md5: 9aa4bdd006d665838b062e1c82e5b563
+    sha256: aeff819e72fdedf27ec0a5afadc17845288d90270bffa76f75a940c74040f5b6
+    retrieved: "2026-12-06"

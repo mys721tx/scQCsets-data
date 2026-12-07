@@ -1,0 +1,31 @@
+organism: Babesia caballi
+taxid: 5871
+assembly:
+  accession: GCF_024862765.1
+  name: Bcaballi_D6B2_v1.0
+  aliases: [GCA_024862765.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Research_Center_for_Zoonosis_Control,_Hokkaido_university
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Research Center for Zoonosis Control, Hokkaido university. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome BPLF01000009.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/862/765/GCF_024862765.1_Bcaballi_D6B2_v1.0/GCF_024862765.1_Bcaballi_D6B2_v1.0_genomic.gff.gz
+    md5: b6621b07187dcd2be8c37db77f2f188d
+    sha256: e33d0bffdd908d5e57513d451546bc8225feffc12abcbab9c2b1eaa0acc77b36
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/862/765/GCF_024862765.1_Bcaballi_D6B2_v1.0/GCF_024862765.1_Bcaballi_D6B2_v1.0_assembly_report.txt
+    md5: 64de047d957e994ad0c3fd8384b6741c
+    sha256: 1dcca88a8172c4568faeb32d93ef3121bf6f62f8ee655f65be1639057881ecec
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/862/765/GCF_024862765.1_Bcaballi_D6B2_v1.0/GCF_024862765.1_Bcaballi_D6B2_v1.0_protein.faa.gz
+    md5: 489999066e4d85b3ffc207026996af15
+    sha256: 0f94e0998bbc764b6daee895ff6f6fa6f10c808d4eb54c5f677f4c7ed80513f5
+    retrieved: "2026-12-06"

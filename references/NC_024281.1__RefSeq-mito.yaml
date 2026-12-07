@@ -1,0 +1,21 @@
+organism: Argiope bruennichi
+taxid: 94029
+assembly:
+  accession: NC_024281.1
+  name: NC_024281.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024281.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Argiope bruennichi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024281.1&rettype=gff3&retmode=text
+    file: NC_024281.1.gff3
+    sha256: 5d3d60239ee0f081927728e6f5d4b105d291d9843425ef3adcf40fdec5a3bc92
+    md5: 78c623620c16cfc876d312ecfd990558
+    retrieved: "2026-12-07"

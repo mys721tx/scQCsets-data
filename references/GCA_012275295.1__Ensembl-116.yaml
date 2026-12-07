@@ -1,0 +1,30 @@
+organism: Melopsittacus undulatus
+taxid: 13146
+assembly:
+  accession: GCA_012275295.1
+  name: bMelUnd1.mat.Z
+  aliases: [GCF_012275295.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/melopsittacus_undulatus/Melopsittacus_undulatus.bMelUnd1.mat.Z.116.gff3.gz
+    sum: 62380 8469
+    sha256: c7519948c99eb4d5689c191d1dbc055d83ebcf95d18b077057a18368149cf4a4
+    md5: f99493c7675931aa1835922336a0cfb3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/275/295/GCA_012275295.1_bMelUnd1.mat.Z/GCA_012275295.1_bMelUnd1.mat.Z_assembly_report.txt
+    md5: fe318a9e481ff25e2532210c9dd76b6e
+    sha256: 7bc57ff2ca30cf1254a8a7869ea75b7eb5529092c830c5f5b996e02002e7b7b6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/melopsittacus_undulatus/pep/Melopsittacus_undulatus.bMelUnd1.mat.Z.pep.all.fa.gz
+    sum: 24996 6792
+    sha256: bd91c370b43c76ef4b41bd9e1339dae10adb73ac781216a1771f3949f00413c6
+    md5: bd115bd08eb79d4b26a7dd23c6ca6aae
+    retrieved: "2026-12-06"

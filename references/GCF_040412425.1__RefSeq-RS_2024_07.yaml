@@ -1,0 +1,28 @@
+organism: Macrobrachium rosenbergii
+taxid: 79674
+assembly:
+  accession: GCF_040412425.1
+  name: ASM4041242v1
+  aliases: [GCA_040412425.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: NC_006880.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79674/GCF_040412425.1-RS_2024_07/GCF_040412425.1_ASM4041242v1_genomic.gff.gz
+    md5: a6207f7ade173c9eda04780758e4324b
+    sha256: cdc679a8a2441551452f880cddfd6fc9e2f3586fd3e327cb1c6e4f8f5eb7e459
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79674/GCF_040412425.1-RS_2024_07/GCF_040412425.1_ASM4041242v1_assembly_report.txt
+    md5: 365e400d6154f692548fd481656dbb61
+    sha256: 846bb6d07068fa6b00cfc8d03a938d10fcf5eb8a338ad9cb7e422f70ef34b2df
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/79674/GCF_040412425.1-RS_2024_07/GCF_040412425.1_ASM4041242v1_protein.faa.gz
+    md5: 5b647aa92bdc506fb6e8ee7451369153
+    sha256: ede75489010245bfdf995e8eea52914f35f8132846332e40a8d993dd996a439c
+    retrieved: "2026-12-07"

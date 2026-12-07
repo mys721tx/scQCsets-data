@@ -1,0 +1,30 @@
+organism: Pseudogymnoascus verrucosus
+taxid: 342668
+assembly:
+  accession: GCA_001662655.1
+  name: ASM166265v1
+  aliases: [GCF_001662655.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/pseudogymnoascus_verrucosus_gca_001662655/Pseudogymnoascus_verrucosus_gca_001662655.ASM166265v1.63.gff3.gz
+    sum: 18640 1385
+    sha256: 58ab88b3aa0b8d16df9e2a1dcb84a7dafe89612320d722c8a71c661ee4b4f9c5
+    md5: da31b7cf17c3d6a70e51091392513fbb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/662/655/GCA_001662655.1_ASM166265v1/GCA_001662655.1_ASM166265v1_assembly_report.txt
+    md5: 1c5b10d38c97e5c2c5b3f016828f9c4a
+    sha256: d772aac82f74d9717738c825c131fc391bad8bc118ecc930a6901bbc11d55f5a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/pseudogymnoascus_verrucosus_gca_001662655/pep/Pseudogymnoascus_verrucosus_gca_001662655.ASM166265v1.pep.all.fa.gz
+    sum: 24952 3519
+    sha256: 7b9d00f69676f36f746990bd8ca5b64aef2eaf6ff8aab272557ba8b83e2d9b89
+    md5: c6c24395a959aac99eba33faae0d2c29
+    retrieved: "2026-12-07"

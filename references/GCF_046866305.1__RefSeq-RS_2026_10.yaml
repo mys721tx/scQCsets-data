@@ -1,0 +1,30 @@
+organism: Octopus bimaculoides
+taxid: 37653
+assembly:
+  accession: GCF_046866305.1
+  name: ASM4686630v1
+  aliases: [GCA_046866305.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM103149.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37653/GCF_046866305.1-RS_2026_10/GCF_046866305.1_ASM4686630v1_genomic.gff.gz
+    md5: 5a75087e44b8814c591f2b71227c4341
+    sha256: 9ad930bc915f31a1cb3d57977a821cadd251107f476ed86906899c253361b682
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37653/GCF_046866305.1-RS_2026_10/GCF_046866305.1_ASM4686630v1_assembly_report.txt
+    md5: 4a767d25ffb7be2c71141f22afd728ac
+    sha256: cb43944a078ccb8cf942a4efde5b7fbfec52e3f6dbad3a1c035fcc5e3ea15bbf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37653/GCF_046866305.1-RS_2026_10/GCF_046866305.1_ASM4686630v1_protein.faa.gz
+    md5: 263a8c5075dfa450ee7b8d9a65f90521
+    sha256: 90df13a5da0b66d954f4c5b57563c1cada7e6e384b228fb5eef301d7bf0fe9ab
+    retrieved: "2026-12-06"

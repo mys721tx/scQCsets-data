@@ -1,0 +1,30 @@
+organism: Aureobasidium namibiae CBS 147.97
+taxid: 1043004
+assembly:
+  accession: GCA_000721765.1
+  name: Aureobasidium pullulans var. namibiae CBS 147.97 v1.0
+  aliases: [GCF_000721765.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/aureobasidium_namibiae_cbs_147_97_gca_000721765/Aureobasidium_namibiae_cbs_147_97_gca_000721765.Aureobasidium_pullulans_var._namibiae_CBS_147.97_v1.0.63.gff3.gz
+    sum: 4633 1090
+    sha256: 39ad7dc921fbfe1e8268df0f74dd9235341b9233bee1d6aa797c175972d69f07
+    md5: 552ea3b1b42588e66577d0f64771bbc6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/721/765/GCA_000721765.1_Aureobasidium_pullulans_var._namibiae_CBS_147.97_v1.0/GCA_000721765.1_Aureobasidium_pullulans_var._namibiae_CBS_147.97_v1.0_assembly_report.txt
+    md5: 7e0453437c11258f35cc1b70545dce11
+    sha256: e095825f4437b186ec5362f9c97043a0b372d00c41d4965f93845d6a5460a4a2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/aureobasidium_namibiae_cbs_147_97_gca_000721765/pep/Aureobasidium_namibiae_cbs_147_97_gca_000721765.Aureobasidium_pullulans_var._namibiae_CBS_147.97_v1.0.pep.all.fa.gz
+    sum: 3666 3185
+    sha256: 9a2ad75a6b4a04d56729f8489666f2bb710ec201fe51eb56105e4b3b1624e169
+    md5: dafb87e36e0cd9b39bd0dbb01bdcfc92
+    retrieved: "2026-12-07"

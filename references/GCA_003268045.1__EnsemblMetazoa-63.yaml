@@ -1,0 +1,30 @@
+organism: Sipha flava
+taxid: 143950
+assembly:
+  accession: GCA_003268045.1
+  name: YSA_version1
+  aliases: [GCF_003268045.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/sipha_flava_gca003268045v1/Sipha_flava_gca003268045v1.YSA_version1.63.gff3.gz
+    sum: 20983 5196
+    sha256: d7a652c2e8dcf44cabf2c3cb4fad15f8420a20ac7f989111497aa3d4bb95f7fb
+    md5: e938e852cb2423247cf2ce6b39f50d56
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/268/045/GCA_003268045.1_YSA_version1/GCA_003268045.1_YSA_version1_assembly_report.txt
+    md5: 5f48fb7374cc89493ff81cce8b6077f2
+    sha256: 8efe92bd5e1a8fa7bb03911d13b4cb85092f9c432efb321ec9c63497eddec0c4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/sipha_flava_gca003268045v1/pep/Sipha_flava_gca003268045v1.YSA_version1.pep.all.fa.gz
+    sum: 23659 5169
+    sha256: f61d80ae13bb5052e2a1e6848736746e87c37c0119864c6d70caed65894c133b
+    md5: 22ca337578bde799864552adaeb0f39c
+    retrieved: "2026-12-07"

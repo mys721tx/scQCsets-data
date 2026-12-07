@@ -1,0 +1,30 @@
+organism: Rhipicephalus sanguineus
+taxid: 34632
+assembly:
+  accession: GCF_013339695.2
+  name: BIME_Rsan_1.4
+  aliases: [GCA_013339695.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM023531.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34632/101/GCF_013339695.2_BIME_Rsan_1.4/GCF_013339695.2_BIME_Rsan_1.4_genomic.gff.gz
+    md5: 5d6125f0d0a47ac799616939647bdac7
+    sha256: 2464714e15505dac650174fcc7b029c7326dd2bc63ba7699208c57b30d97afcf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34632/101/GCF_013339695.2_BIME_Rsan_1.4/GCF_013339695.2_BIME_Rsan_1.4_assembly_report.txt
+    md5: af203d514b69b40d9885cd51bbfc0769
+    sha256: 5b922c3e664b10c3f5ebf00e53db5adc8f53d788751f2c9b63360afe595a8dde
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34632/101/GCF_013339695.2_BIME_Rsan_1.4/GCF_013339695.2_BIME_Rsan_1.4_protein.faa.gz
+    md5: 68ebaa4b9a5400ee00b4d232cb4efafc
+    sha256: cfa2652d784e8342b24adb355cc759ef0029d11a4c2f724da200004e42876c89
+    retrieved: "2026-12-06"

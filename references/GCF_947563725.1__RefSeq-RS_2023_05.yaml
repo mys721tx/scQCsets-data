@@ -1,0 +1,30 @@
+organism: Argiope bruennichi
+taxid: 94029
+assembly:
+  accession: GCF_947563725.1
+  name: qqArgBrue1.1
+  aliases: [GCA_947563725.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX387452.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94029/GCF_947563725.1-RS_2023_05/GCF_947563725.1_qqArgBrue1.1_genomic.gff.gz
+    md5: c5382591bfa75b2f9699ac19423ad76b
+    sha256: 13e2f55e652ebf68649efecac0cc79884b6545dd982cb916995843fbe52ff7b0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94029/GCF_947563725.1-RS_2023_05/GCF_947563725.1_qqArgBrue1.1_assembly_report.txt
+    md5: b64558a912e20360c032f5d0064410a4
+    sha256: 52f7c9e052e05a0fcd5f1b04fc51e07ea4bfff4fc65a35b7dd906adfc03fbd41
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94029/GCF_947563725.1-RS_2023_05/GCF_947563725.1_qqArgBrue1.1_protein.faa.gz
+    md5: 436b6410b00eefef2da151f327fa1103
+    sha256: 9f6dd7eaf3db96a4a446785787021325e75afd088772235eb57a7dbe5a431b8d
+    retrieved: "2026-12-07"

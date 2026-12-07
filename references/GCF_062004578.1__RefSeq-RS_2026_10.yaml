@@ -1,0 +1,30 @@
+organism: Staurois parvus
+taxid: 386267
+assembly:
+  accession: GCF_062004578.1
+  name: SC_StPar_1.0
+  aliases: [GCA_062004578.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/386267/GCF_062004578.1-RS_2026_10/GCF_062004578.1_SC_StPar_1.0_genomic.gff.gz
+    md5: 1d7b8f87bd2e8a197ff9e582f83b6cf8
+    sha256: 454bface31a431fedbe8b0a5db1ac216b836b192604d3b3a8859773b355a5b85
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/386267/GCF_062004578.1-RS_2026_10/GCF_062004578.1_SC_StPar_1.0_assembly_report.txt
+    md5: fdb1033e752051d495c700b9f51b2c99
+    sha256: 5dada3e512f8ece1349ba3091244c6870803c283770760f2dc4cd07f90d8f73c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/386267/GCF_062004578.1-RS_2026_10/GCF_062004578.1_SC_StPar_1.0_protein.faa.gz
+    md5: bc446e4a02a9b53021f95c7919a95349
+    sha256: def83de7456f471e9f539acbbfeeadab9ac79ffee9917cc991d5fc30531de080
+    retrieved: "2026-12-07"

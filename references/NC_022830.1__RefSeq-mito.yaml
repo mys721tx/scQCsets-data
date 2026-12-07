@@ -1,0 +1,21 @@
+organism: Acropora digitifera
+taxid: 70779
+assembly:
+  accession: NC_022830.1
+  name: NC_022830.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022830.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Acropora digitifera mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022830.1&rettype=gff3&retmode=text
+    file: NC_022830.1.gff3
+    sha256: 519b2e4a2f02f70942966e45da62aa634774c6e56f3bec468bd081db4c1f48c9
+    md5: 9280d6517839528d5d1ac80ce55718c1
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Cynoglossus semilaevis
+taxid: 244447
+assembly:
+  accession: GCA_000523025.1
+  name: Cse_v1.0
+  aliases: [GCF_000523025.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/cynoglossus_semilaevis/Cynoglossus_semilaevis.Cse_v1.0.116.gff3.gz
+    sum: 60299 10657
+    sha256: d3c2a76f36610de13c1f23905f9dc54321073b0980a045d0d65764ee53165d92
+    md5: 1447821576017ea9d380063ee6234f0b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/523/025/GCA_000523025.1_Cse_v1.0/GCA_000523025.1_Cse_v1.0_assembly_report.txt
+    md5: 1477be0677392d3ec9e8fc7e4bcc9dde
+    sha256: aa85988322f15698599ad7e411629fa6d6da86967941803c4fdff1403bc417a4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/cynoglossus_semilaevis/pep/Cynoglossus_semilaevis.Cse_v1.0.pep.all.fa.gz
+    sum: 2273 9180
+    sha256: f4c45d236f41928cdd3d807820b71ed0993ee67477fd1193bdb36eca67f91c76
+    md5: 1495e8d58687eb5494b00cc3dbd74063
+    retrieved: "2026-12-07"

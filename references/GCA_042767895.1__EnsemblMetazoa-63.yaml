@@ -1,0 +1,32 @@
+organism: Penaeus vannamei
+taxid: 6689
+assembly:
+  accession: GCA_042767895.1
+  name: ASM4276789v1
+  aliases: [GCF_042767895.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/penaeus_vannamei_gca042767895v1rs/Penaeus_vannamei_gca042767895v1rs.ASM4276789v1.63.gff3.gz
+    sum: 5549 10415
+    sha256: d7050092ef0ba7d36d929b5f0fcb6710b790c4075fdd508eda7cc614f273c2e8
+    md5: f0cce8fea51dd3f887ed06fddfcecbdb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/042/767/895/GCA_042767895.1_ASM4276789v1/GCA_042767895.1_ASM4276789v1_assembly_report.txt
+    md5: 5fa3be56a178c8e3e6f417facae2c6f0
+    sha256: 96cd25262a89e882fe4c59a53007e9831e732d5b527e9dfe59e640acf158a21e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/penaeus_vannamei_gca042767895v1rs/pep/Penaeus_vannamei_gca042767895v1rs.ASM4276789v1.pep.all.fa.gz
+    sum: 47952 9754
+    sha256: 55bc63c2d995de1003a57d7fc9e5938ff8582825ea629529d9476c2d34740acd
+    md5: 329bf5831aa2314f77128fbc79bda5c7
+    retrieved: "2026-12-06"

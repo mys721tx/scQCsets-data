@@ -1,0 +1,28 @@
+organism: Odobenus rosmarus divergens
+taxid: 9708
+assembly:
+  accession: GCF_000321225.1
+  name: Oros_1.0
+  aliases: [GCA_000321225.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_004029.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9708/101/GCF_000321225.1_Oros_1.0/GCF_000321225.1_Oros_1.0_genomic.gff.gz
+    md5: 09fb782845207fb4740b6fe712d8567a
+    sha256: bcee4bba6f4cfa40aeebb8627f72d3870d376426648d1c0463fd0d036a30c294
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9708/101/GCF_000321225.1_Oros_1.0/GCF_000321225.1_Oros_1.0_assembly_report.txt
+    md5: 0a3ad3961057d444365fefd831f36117
+    sha256: 5635df7538d90f452f5e3625f90b8cba84dad1ad1d3e82c735e29b2d9b216542
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9708/101/GCF_000321225.1_Oros_1.0/GCF_000321225.1_Oros_1.0_protein.faa.gz
+    md5: 587b5b4cdfdd33989da974ad49ee24cb
+    sha256: cdd7525bac0bce38979939003d7d087b63f0e2a892d3140029d81b666a4c6b38
+    retrieved: "2026-12-06"

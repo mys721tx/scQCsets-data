@@ -1,0 +1,31 @@
+organism: Galdieria sulphuraria
+taxid: 130081
+assembly:
+  accession: GCF_000341285.1
+  name: ASM34128v1
+  aliases: [GCA_000341285.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Galdieria_sulphuraria_Genome_Project
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Galdieria sulphuraria Genome Project. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/341/285/GCF_000341285.1_ASM34128v1/GCF_000341285.1_ASM34128v1_genomic.gff.gz
+    md5: 220bef6049da14d1d4ee2432632cad99
+    sha256: dcbd39b278997e1c48bc022beb275d70f9d6a7cc824d242d4979f8db79885da3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/341/285/GCF_000341285.1_ASM34128v1/GCF_000341285.1_ASM34128v1_assembly_report.txt
+    md5: 226c8d1f5cf58b133ad15ece1a1824d9
+    sha256: 214e8ebf1a57b8223300d8490a2546f594abcea8cf5b1fca4d2d37d0408c813a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/341/285/GCF_000341285.1_ASM34128v1/GCF_000341285.1_ASM34128v1_protein.faa.gz
+    md5: 0b9c44c4a9ef5603d8c5229121a52f2a
+    sha256: 3e7a6a5e098730e1842c85189d88246a204c6ebdafb3e3ce8d8232784f2de863
+    retrieved: "2026-12-07"

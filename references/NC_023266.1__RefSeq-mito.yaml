@@ -1,0 +1,21 @@
+organism: Cetorhinus maximus
+taxid: 57982
+assembly:
+  accession: NC_023266.1
+  name: NC_023266.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023266.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cetorhinus maximus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023266.1&rettype=gff3&retmode=text
+    file: NC_023266.1.gff3
+    sha256: 569638419209b2fda9e510594c80bb0bc131f4818d52f25f126df04f3f479761
+    md5: 618841f8fa750d9a0148c10c2f0b5858
+    retrieved: "2026-12-07"

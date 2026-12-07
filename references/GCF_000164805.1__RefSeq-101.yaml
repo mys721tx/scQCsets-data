@@ -1,0 +1,28 @@
+organism: Carlito syrichta
+taxid: 1868482
+assembly:
+  accession: GCF_000164805.1
+  name: Tarsius_syrichta-2.0.1
+  aliases: [GCA_000164805.2, tarSyr2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_012774.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1868482/101/GCF_000164805.1_Tarsius_syrichta-2.0.1/GCF_000164805.1_Tarsius_syrichta-2.0.1_genomic.gff.gz
+    md5: 4fd7b98150daf67d16c31ace9fae8933
+    sha256: 33f92f69306b7b992ac4f7269b9e31e4d16b4dfb6117bee5cb6ea06c31941526
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1868482/101/GCF_000164805.1_Tarsius_syrichta-2.0.1/GCF_000164805.1_Tarsius_syrichta-2.0.1_assembly_report.txt
+    md5: b98ec0342a32b3d2e49f61c9c0ebbd1d
+    sha256: 0c4cdb5cea687f66db79761e146390c926927c99f3bb8d3b1a783c4e168a0968
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1868482/101/GCF_000164805.1_Tarsius_syrichta-2.0.1/GCF_000164805.1_Tarsius_syrichta-2.0.1_protein.faa.gz
+    md5: da645642278c8b7ce254654dd1d6a603
+    sha256: 1f8f9b8ba306ff163be1b4905cbbdb8e1649d157afcc79e599e2dd90379247b4
+    retrieved: "2026-12-07"

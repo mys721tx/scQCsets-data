@@ -1,0 +1,31 @@
+organism: Scheffersomyces xylosifermentans
+taxid: 1304137
+assembly:
+  accession: GCF_036884685.1
+  name: Schxyl1
+  aliases: [GCA_036884685.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_036884685.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/884/685/GCF_036884685.1_Schxyl1/GCF_036884685.1_Schxyl1_genomic.gff.gz
+    md5: 4bc8373271717c25ef017b1e9731a9b3
+    sha256: 71db9c33f546e1de30d5e7cd09dc9e85025284ee50211d4bc59a9749ede8798a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/884/685/GCF_036884685.1_Schxyl1/GCF_036884685.1_Schxyl1_assembly_report.txt
+    md5: cbf152a4302edc75f4f4d6606b74b13d
+    sha256: f115f929a64a1d709511cfa803c31a0e22ffa4d9d1a1aa2ff9affb45c03d1f4e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/884/685/GCF_036884685.1_Schxyl1/GCF_036884685.1_Schxyl1_protein.faa.gz
+    md5: 291ce25b48f446925cd6996503694441
+    sha256: 62b7ba6bb7d27890ba446874ede4bf75e9598ae94b9792addd8be6a16932ff58
+    retrieved: "2026-12-07"

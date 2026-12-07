@@ -1,0 +1,30 @@
+organism: Camponotus floridanus
+taxid: 104421
+assembly:
+  accession: GCA_003227725.1
+  name: Cflo_v7.5
+  aliases: [GCF_003227725.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/camponotus_floridanus_gca003227725v1rs/Camponotus_floridanus_gca003227725v1rs.Cflo_v7.5.63.gff3.gz
+    sum: 16978 5735
+    sha256: 107c8a3bce76c990c9f0d1abcf159c1523274e9b3391557238de34757a94701a
+    md5: f92e3977920e2a00a9f8524f1f94a50a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/227/725/GCA_003227725.1_Cflo_v7.5/GCA_003227725.1_Cflo_v7.5_assembly_report.txt
+    md5: e422f1eaf615c95b05947012a4cbbbe3
+    sha256: 7dc6989f80c1c84d3fb7982eeda48a91747f800aaf1f51366a0b6aa1a2fa757c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/camponotus_floridanus_gca003227725v1rs/pep/Camponotus_floridanus_gca003227725v1rs.Cflo_v7.5.pep.all.fa.gz
+    sum: 14159 5863
+    sha256: 2cad140b48264eec88edb2171f4283164f51f8200f1d6626087b3fdc38c4d15f
+    md5: 7c3f4ce1fa57939c02e3a61229faf54c
+    retrieved: "2026-12-07"

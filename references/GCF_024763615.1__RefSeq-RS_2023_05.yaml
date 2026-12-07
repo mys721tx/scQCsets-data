@@ -1,0 +1,28 @@
+organism: Phlebotomus papatasi
+taxid: 29031
+assembly:
+  accession: GCF_024763615.1
+  name: Ppap_2.1
+  aliases: [GCA_024763615.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: NC_028042.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29031/GCF_024763615.1-RS_2023_05/GCF_024763615.1_Ppap_2.1_genomic.gff.gz
+    md5: b86766ebd646ef5e3485818e75ad0760
+    sha256: ff0867beb0ac6b88dfdc0d845f3ac6cc92629265ab568fb47ad2df41ff348435
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29031/GCF_024763615.1-RS_2023_05/GCF_024763615.1_Ppap_2.1_assembly_report.txt
+    md5: 4a1cd79dd4d0ecaafadf7f0367efe8d1
+    sha256: 65d8e86025f7b009d0f53ee6e4fe7b8750ad707a6cb8edb6100e055f5b133759
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29031/GCF_024763615.1-RS_2023_05/GCF_024763615.1_Ppap_2.1_protein.faa.gz
+    md5: 4e016af58da109983299b4dfcd58d858
+    sha256: a7fa8f187a7320c2a138dceadba15962cb635b63da8cf842a175f43b52aa8fd6
+    retrieved: "2026-12-06"

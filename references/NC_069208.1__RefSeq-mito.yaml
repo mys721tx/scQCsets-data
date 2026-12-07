@@ -1,0 +1,21 @@
+organism: Cyclopterus lumpus
+taxid: 8103
+assembly:
+  accession: NC_069208.1
+  name: NC_069208.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_069208.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cyclopterus lumpus isolate 16NCLU341 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_069208.1&rettype=gff3&retmode=text
+    file: NC_069208.1.gff3
+    sha256: b605e6b5e3253a765523b5ff2aefa55a0e62e9c873c5165b2c3ed29ff9737292
+    md5: c143060b3e389d178e7c3d4f9d04073a
+    retrieved: "2026-12-06"

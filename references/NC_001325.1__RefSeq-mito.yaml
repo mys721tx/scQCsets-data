@@ -1,0 +1,21 @@
+organism: Phoca vitulina
+taxid: 9720
+assembly:
+  accession: NC_001325.1
+  name: NC_001325.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001325.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phoca vitulina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001325.1&rettype=gff3&retmode=text
+    file: NC_001325.1.gff3
+    sha256: 5a99e3b1cda7f6254baef59875a0e5b2e93dd8153223cf78455f19983c10271c
+    md5: 69c17a56c619685cbe21a62f69f157b6
+    retrieved: "2026-12-06"

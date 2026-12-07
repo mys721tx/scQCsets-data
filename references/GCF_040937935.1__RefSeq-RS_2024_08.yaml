@@ -1,0 +1,30 @@
+organism: Hyperolius riggenbachi
+taxid: 752182
+assembly:
+  accession: GCF_040937935.1
+  name: aHypRig1.pri
+  aliases: [GCA_040937935.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/752182/GCF_040937935.1-RS_2024_08/GCF_040937935.1_aHypRig1.pri_genomic.gff.gz
+    md5: fa68b1ffbbd85e77e79c11cc63580bde
+    sha256: 5e35372a18bea7712f875ba0020f1dd64c540f93f053d97f221dda4ac8a6355e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/752182/GCF_040937935.1-RS_2024_08/GCF_040937935.1_aHypRig1.pri_assembly_report.txt
+    md5: 0dd2d48f158630e81cb377bc081865dd
+    sha256: 58e5deef54d8e2ae23f56bd250f37d3f5477bf45685350d98bd3170d7b3ea108
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/752182/GCF_040937935.1-RS_2024_08/GCF_040937935.1_aHypRig1.pri_protein.faa.gz
+    md5: cacf801e66bf9f12e160870c4e7a9d3d
+    sha256: b344acae086cf49f641424d55e5ce89e089af768215a224becb94861bd4fffdc
+    retrieved: "2026-12-07"

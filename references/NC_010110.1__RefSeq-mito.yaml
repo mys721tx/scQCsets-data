@@ -1,0 +1,21 @@
+organism: Puntigrus tetrazona
+taxid: 1606681
+assembly:
+  accession: NC_010110.1
+  name: NC_010110.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010110.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Puntius tetrazona mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010110.1&rettype=gff3&retmode=text
+    file: NC_010110.1.gff3
+    sha256: 8cef30124318ee45abf31dcd66e93a2c341ceb1bc2c242408a2c020b73397d9d
+    md5: d2729bd657cc479d4e58f18f0c1c681d
+    retrieved: "2026-12-07"

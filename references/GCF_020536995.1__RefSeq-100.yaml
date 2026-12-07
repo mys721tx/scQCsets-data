@@ -1,0 +1,30 @@
+organism: Dreissena polymorpha
+taxid: 45954
+assembly:
+  accession: GCF_020536995.1
+  name: UMN_Dpol_1.0
+  aliases: [GCA_020536995.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM035931.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45954/100/GCF_020536995.1_UMN_Dpol_1.0/GCF_020536995.1_UMN_Dpol_1.0_genomic.gff.gz
+    md5: 7506d04b38a6fe6a6ec2f3c270ea4cfe
+    sha256: cb9363e90a5280bad3e9f92cf747f41237503e8615c138764c199c0fc9e0ac31
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45954/100/GCF_020536995.1_UMN_Dpol_1.0/GCF_020536995.1_UMN_Dpol_1.0_assembly_report.txt
+    md5: ca97a22bc10572e9c672fae1cce6eb1b
+    sha256: cbcb88fa4d9e90b27a97965d8e0058f5127e1193d19c6dbcd8f3e3840287f491
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/45954/100/GCF_020536995.1_UMN_Dpol_1.0/GCF_020536995.1_UMN_Dpol_1.0_protein.faa.gz
+    md5: ca20094d88bd0827f652671c051cf63d
+    sha256: f0bd731b08a63e43cbadd737acf2e121d8103df06fd9ffa34d44986ca8b1ef18
+    retrieved: "2026-12-06"

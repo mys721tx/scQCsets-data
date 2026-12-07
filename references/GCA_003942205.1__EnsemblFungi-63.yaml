@@ -1,0 +1,30 @@
+organism: Apiotrichum porosum
+taxid: 105984
+assembly:
+  accession: GCA_003942205.1
+  name: ASM394220v1
+  aliases: [GCF_003942205.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/apiotrichum_porosum_gca_003942205/Apiotrichum_porosum_gca_003942205.ASM394220v1.63.gff3.gz
+    sum: 25005 1294
+    sha256: 3ce075707db5d51306a1920440c00fa04d39044699e27570cf05a459c1ef119c
+    md5: 759e4811648af8e54be302ca2c843d4f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/942/205/GCA_003942205.1_ASM394220v1/GCA_003942205.1_ASM394220v1_assembly_report.txt
+    md5: df1d0efe86d4d7dd1a36b87b612a291a
+    sha256: b46e7d8da42eacb39961be3dec93908ec19079203253c1dfb9544d02c11ec00f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/apiotrichum_porosum_gca_003942205/pep/Apiotrichum_porosum_gca_003942205.ASM394220v1.pep.all.fa.gz
+    sum: 22341 3002
+    sha256: c5d3bf4117dfb7ac1f1eb70b94b98678237e6f1ce73ad4c0ae4de55381231f80
+    md5: d23440dc0696808f8dc1cf0e4065181e
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Balaenoptera physalus
+taxid: 9770
+assembly:
+  accession: GCF_965194825.1
+  name: mBalPhy2.hap1.1
+  aliases: [GCA_965194825.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965194825.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ239533.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/194/825/GCF_965194825.1_mBalPhy2.hap1.1/GCF_965194825.1_mBalPhy2.hap1.1_genomic.gff.gz
+    md5: 59d87adac021d15c4f0a10a785e31e1d
+    sha256: 0ca4d061de3d3999b501fe5b5891d120ed1f7edce901c640771b62afd3dc1f3d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/194/825/GCF_965194825.1_mBalPhy2.hap1.1/GCF_965194825.1_mBalPhy2.hap1.1_assembly_report.txt
+    md5: 70762f7ff8b8b45245f67ba32dfd3847
+    sha256: 4942b70315f40b2c5e26b65f996f759bac3491743b950aa7e049bb642ac35f61
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/194/825/GCF_965194825.1_mBalPhy2.hap1.1/GCF_965194825.1_mBalPhy2.hap1.1_protein.faa.gz
+    md5: 95b5f0f27e1901d44113f35fba8a7ea6
+    sha256: f26a08ba08924fc962aca583fa44666e0dc37194b3692dfc828273132bb5084b
+    retrieved: "2026-12-06"

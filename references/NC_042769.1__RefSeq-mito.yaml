@@ -1,0 +1,21 @@
+organism: Desarmillaria tabescens
+taxid: 1929756
+assembly:
+  accession: NC_042769.1
+  name: NC_042769.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042769.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Desarmillaria tabescens isolate A014 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042769.1&rettype=gff3&retmode=text
+    file: NC_042769.1.gff3
+    sha256: 9c72924592173eb3473bc7b23fbf5e87f3d4d1effa3b06fc440d0b472cb4dcf6
+    md5: 9c1b982f30b3770a35ae0c21942cc21b
+    retrieved: "2026-12-07"

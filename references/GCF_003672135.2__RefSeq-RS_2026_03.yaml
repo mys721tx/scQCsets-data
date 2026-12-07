@@ -1,0 +1,28 @@
+organism: Ooceraea biroi
+taxid: 2015173
+assembly:
+  accession: GCF_003672135.2
+  name: Obir_v5.4
+  aliases: [GCA_003672135.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NC_137528.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2015173/GCF_003672135.2-RS_2026_03/GCF_003672135.2_Obir_v5.4_genomic.gff.gz
+    md5: f8c565610ea9dc25baee8d0b17c841ad
+    sha256: 4524650fb4a4bac0657284a125d5db2e2072e1a4139c0c11b923b184fe97b84b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2015173/GCF_003672135.2-RS_2026_03/GCF_003672135.2_Obir_v5.4_assembly_report.txt
+    md5: 67648b117f45c32f6d3ad9dee3269f61
+    sha256: aa4e2dde0256a0d0d32bfcbcd71e53ce0cf91398cecc08a4ac473c41c1c8376b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2015173/GCF_003672135.2-RS_2026_03/GCF_003672135.2_Obir_v5.4_protein.faa.gz
+    md5: 5c5e50ac83e182c31f778a35cf41f574
+    sha256: a3c2ef102f5a05ff924c7fe8cc5e91ebbf35b3eee984b8ede28dd372e0d66113
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Eremothecium cymbalariae DBVPG#7215
+taxid: 931890
+assembly:
+  accession: GCF_000235365.1
+  name: ASM23536v1
+  aliases: [GCA_000235365.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Carlsberg_Laboratory
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Carlsberg Laboratory. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/235/365/GCF_000235365.1_ASM23536v1/GCF_000235365.1_ASM23536v1_genomic.gff.gz
+    md5: 97839f41b9ed56e17339509acbf14ac5
+    sha256: 25a1ff316943fde4e243f479e3a54dcc5f3e52eff528ddb91e713d3648ba4577
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/235/365/GCF_000235365.1_ASM23536v1/GCF_000235365.1_ASM23536v1_assembly_report.txt
+    md5: e66aedb7817509dd14fd5b7dc3b1ff49
+    sha256: 5ba5af31970523e63c0b74a613debc83b6fec0fce950f364da7a352815060682
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/235/365/GCF_000235365.1_ASM23536v1/GCF_000235365.1_ASM23536v1_protein.faa.gz
+    md5: 4f99f55f963c72c7631d0a5a65a78a92
+    sha256: 71234fed931f9accd57829dd8c8eeded921f65de4ee9386d094ea82378dfb00e
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Trichoderma reesei
+taxid: 51453
+assembly:
+  accession: NC_003388.1
+  name: NC_003388.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003388.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trichoderma reesei mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003388.1&rettype=gff3&retmode=text
+    file: NC_003388.1.gff3
+    sha256: db4990aa27a903d577d57470f258baa9a39e712b573ea3ef938ca0b1a3c747f0
+    md5: 06122b6aef96e61a9532665bfb17c9d1
+    retrieved: "2026-12-07"

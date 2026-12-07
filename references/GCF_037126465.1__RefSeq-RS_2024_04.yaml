@@ -1,0 +1,28 @@
+organism: Ornithodoros turicata
+taxid: 34597
+assembly:
+  accession: GCF_037126465.1
+  name: ASM3712646v1
+  aliases: [GCA_037126465.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: NC_039829.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34597/GCF_037126465.1-RS_2024_04/GCF_037126465.1_ASM3712646v1_genomic.gff.gz
+    md5: eea443bd8c305c47c44273a4947113a8
+    sha256: 0fd33a177cdbf33bcc0b9dd62daacbb86472ef2b14adc4accdafecf0da18d15f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34597/GCF_037126465.1-RS_2024_04/GCF_037126465.1_ASM3712646v1_assembly_report.txt
+    md5: 8603e9242b1e253277e150675bbb2506
+    sha256: 9b137c6bc6009e94a72a0de4f3c539bb2765c3c1e813a2c48952bd69436f6685
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34597/GCF_037126465.1-RS_2024_04/GCF_037126465.1_ASM3712646v1_protein.faa.gz
+    md5: 62a8a553fdcf8b211dc9fa934207dc29
+    sha256: 9fbda278b3594b7938cc8aee3d8f33067db7fb6688077fd5c86e77305f05403d
+    retrieved: "2026-12-06"

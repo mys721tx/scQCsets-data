@@ -1,0 +1,28 @@
+organism: Manis javanica
+taxid: 9974
+assembly:
+  accession: GCF_040802235.1
+  name: MJ_LKY
+  aliases: [GCA_040802235.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_026781.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9974/GCF_040802235.1-RS_2025_04/GCF_040802235.1_MJ_LKY_genomic.gff.gz
+    md5: 275745311fa3abe0db20eb1595c663a3
+    sha256: 4b9b6a3e01e01e2bd134e5635cdb9c4a23719854da9be6cbbc78607a5f307aec
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9974/GCF_040802235.1-RS_2025_04/GCF_040802235.1_MJ_LKY_assembly_report.txt
+    md5: 009b400ef16d7b0f326b8ab402265aab
+    sha256: 99c3d47601ba48d5e357f1e2dc08a19409b36f297a0fa7eb3cceea99af988cd8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9974/GCF_040802235.1-RS_2025_04/GCF_040802235.1_MJ_LKY_protein.faa.gz
+    md5: 9a32c01612f753fa884ff2988d360210
+    sha256: b7cfc7d13898d22a21fe5c5cb10ab04342a0e319a9dd17ca9a8fe45a9c2e45dd
+    retrieved: "2026-12-06"

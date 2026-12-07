@@ -1,0 +1,30 @@
+organism: Aspergillus niger
+taxid: 5061
+assembly:
+  accession: GCA_000002855.2
+  name: ASM285v2
+  aliases: [GCF_000002855.4]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/aspergillus_niger/Aspergillus_niger.ASM285v2.63.gff3.gz
+    sum: 4477 3073
+    sha256: 26609fed977b7f23b49c60889ae2cdde2672910cbc39a9f65afe19bb1b3cfd02
+    md5: c3cbfc54174b8d8bff2f5f2a9476fffd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/002/855/GCA_000002855.2_ASM285v2/GCA_000002855.2_ASM285v2_assembly_report.txt
+    md5: ad9cfcd335f174de0a094813490477b5
+    sha256: ffb3a0fc30f8e5976db46893412523d2971fca981e036ab2f4fc11800952ab34
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/aspergillus_niger/pep/Aspergillus_niger.ASM285v2.pep.all.fa.gz
+    sum: 24384 4021
+    sha256: dff244266daa3013d6a1ad10a5eb2278d20714d34292e1e22c9340af3b8fe2c5
+    md5: 2783be22462245c57bc2d3eb3fbe834f
+    retrieved: "2026-12-06"

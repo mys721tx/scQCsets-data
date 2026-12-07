@@ -1,0 +1,21 @@
+organism: Cyprinus carpio carpio
+taxid: 630221
+assembly:
+  accession: NC_018035.1
+  name: NC_018035.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018035.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cyprinus carpio carpio mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018035.1&rettype=gff3&retmode=text
+    file: NC_018035.1.gff3
+    sha256: 56b3a2f3e91a5a93ed71b34f56b5d96ccdb34427d36663b0f37d29076fd1c98e
+    md5: ab6760b48b95ab8807aa96deff222a31
+    retrieved: "2026-12-06"

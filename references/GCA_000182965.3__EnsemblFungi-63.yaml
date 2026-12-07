@@ -1,0 +1,30 @@
+organism: Candida albicans SC5314
+taxid: 237561
+assembly:
+  accession: GCA_000182965.3
+  name: GCA000182965v3
+  aliases: [GCF_000182965.3]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/candida_albicans/Candida_albicans.GCA000182965v3.63.gff3.gz
+    sum: 17361 503
+    sha256: 32e5e21d7c07017244fac3dbdb1b3767767e011b1aa9674549d3d5bd80cadf29
+    md5: 68ccdd1fe7a6a7e83e2ddf1875560868
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/182/965/GCA_000182965.3_ASM18296v3/GCA_000182965.3_ASM18296v3_assembly_report.txt
+    md5: 1f5c2358c32f8496ecc854232ab8e9ef
+    sha256: c16f41fd02604fa4dbce4e0a8eb0ca3de43cb2b358273d22ef1757b0ffc039b4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/candida_albicans/pep/Candida_albicans.GCA000182965v3.pep.all.fa.gz
+    sum: 54266 2125
+    sha256: e239a9ed4dce5f3cf8cb049675c578d0d91105929855597ebabe64cb3debd84e
+    md5: 3e451ebfac6c608170272d295f1cfc71
+    retrieved: "2026-12-06"

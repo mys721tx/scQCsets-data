@@ -1,0 +1,30 @@
+organism: Polyergus mexicanus
+taxid: 615972
+assembly:
+  accession: GCF_030449975.1
+  name: iyPolMexi1.0
+  aliases: [GCA_030449975.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAUDSZ010000365.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/615972/GCF_030449975.1-RS_2024_12/GCF_030449975.1_iyPolMexi1.0_genomic.gff.gz
+    md5: 305623400d1b21f3c7b5b422c8763538
+    sha256: 367dc85c989370352bf08bd9af3dd46d9f75be8eedafed919fb4542d1c6a5b39
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/615972/GCF_030449975.1-RS_2024_12/GCF_030449975.1_iyPolMexi1.0_assembly_report.txt
+    md5: b2d3ef9a92a6b4b6a801da2dcf9a567a
+    sha256: b99d041891971b96cc744ba52c6126ad90e53ca769333d903795b2cbf6b826d2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/615972/GCF_030449975.1-RS_2024_12/GCF_030449975.1_iyPolMexi1.0_protein.faa.gz
+    md5: ed658055b799126328964cd26f1263a1
+    sha256: 75a995f73e2512818e2fd5151dd1af3092ea490efc0a6111508504a5da8f3ce0
+    retrieved: "2026-12-07"

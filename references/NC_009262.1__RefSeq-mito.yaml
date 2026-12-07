@@ -1,0 +1,21 @@
+organism: Oncorhynchus masou rhodurus
+taxid: 41164
+assembly:
+  accession: NC_009262.1
+  name: NC_009262.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009262.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus masou 'Biwa' mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009262.1&rettype=gff3&retmode=text
+    file: NC_009262.1.gff3
+    sha256: 34d87fc2a0b3858befe6ba4cbf83b5bb423590763dcdfac64e70e2468c31729e
+    md5: 5a656e47bfda71d250089d8baad4e066
+    retrieved: "2026-12-06"

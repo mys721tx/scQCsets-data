@@ -1,0 +1,30 @@
+organism: Candidozyma pseudohaemuli
+taxid: 418784
+assembly:
+  accession: GCA_003013735.1
+  name: GCA003013735v1
+  aliases: [GCF_003013735.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/candida_pseudohaemulonis/Candida_pseudohaemulonis.GCA003013735v1.63.gff3.gz
+    sum: 48611 384
+    sha256: 987211964dcb22293cd3fc04d5ec59066334ba5d197b1c2925dd60b5da5a6212
+    md5: 7ed7e7dea969df583ab3eeed7b660980
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/013/735/GCA_003013735.1_Cand_pseudohaemulonii_B12108/GCA_003013735.1_Cand_pseudohaemulonii_B12108_assembly_report.txt
+    md5: 697a597a5383cccdc79059f1e6fb87bf
+    sha256: 4fc0bcae174e3c1cd29fda77eaa0d5a484f3f457f5637ecfa6d7c95f3d4d3252
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/candida_pseudohaemulonis/pep/Candida_pseudohaemulonis.GCA003013735v1.pep.all.fa.gz
+    sum: 1724 1854
+    sha256: 311093a4e8aa4c65f9918b239b9e30df84f1ff8af57a1f903db661c6fc4aa388
+    md5: c2e1b0199599fe156564597e50bfc07c
+    retrieved: "2026-12-07"

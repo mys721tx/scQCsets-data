@@ -1,0 +1,21 @@
+organism: Mustela erminea
+taxid: 36723
+assembly:
+  accession: NC_025516.1
+  name: NC_025516.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025516.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mustela erminea mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025516.1&rettype=gff3&retmode=text
+    file: NC_025516.1.gff3
+    sha256: 8687a898490b775fef6b5cf30146d51f881d4180db2cb4b5e1e4712592edc65d
+    md5: c8ecb33248ce5abdcf13871ef67613e0
+    retrieved: "2026-12-06"

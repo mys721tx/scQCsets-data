@@ -1,0 +1,21 @@
+organism: Xiphias gladius
+taxid: 8245
+assembly:
+  accession: NC_012677.1
+  name: NC_012677.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012677.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Xiphias gladius mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012677.1&rettype=gff3&retmode=text
+    file: NC_012677.1.gff3
+    sha256: 227e83cc17d380d0e1a178d9c51b157410df362f5015f049916c36b3d4b1fff7
+    md5: e1c0c0f29141ad7509179946e34b8ff4
+    retrieved: "2026-12-06"

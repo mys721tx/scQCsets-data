@@ -1,0 +1,32 @@
+organism: Manihot esculenta
+taxid: 3983
+assembly:
+  accession: GCA_001659605.2
+  name: M.esculenta_v8
+  aliases: [GCF_001659605.2]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/manihot_esculenta/Manihot_esculenta.M.esculenta_v8.63.gff3.gz
+    sum: 58381 10402
+    sha256: db96e66d065d8c36bfd681ffaff6e2db9fa381c43a2d1a8077f09d0aecd23aca
+    md5: 710ee6e8c64d787c80e9b28a23d78b1f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/659/605/GCA_001659605.2_M.esculenta_v8/GCA_001659605.2_M.esculenta_v8_assembly_report.txt
+    md5: c5edaae234fb8fdeb09a885e29ec39cf
+    sha256: 103c881d72cbfeb085514b06b50392d12b6d6913f4eea2a7e481e0358234fb1f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/manihot_esculenta/pep/Manihot_esculenta.M.esculenta_v8.pep.all.fa.gz
+    sum: 39648 10450
+    sha256: c1cf251ed682eaa3ab3879352f1a63542117fbfa06602d9191102004e43f50bb
+    md5: 3b91acc0f87eee8b6caf50229f9dd950
+    retrieved: "2026-12-06"

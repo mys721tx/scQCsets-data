@@ -1,0 +1,30 @@
+organism: Thamnophis elegans
+taxid: 35005
+assembly:
+  accession: GCF_009769535.1
+  name: rThaEle1.pri
+  aliases: [GCA_009769535.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35005/100/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_genomic.gff.gz
+    md5: 36fa313616a6280dcfada8d031217b2d
+    sha256: 7557b4a61d2f3edca01aa37c4004ce74e6cc9f09c7d0c27b845fc2440c61a391
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35005/100/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_assembly_report.txt
+    md5: 849e675bb3340d9a75744838a94cbf22
+    sha256: 8526c6b63e15892242f8514e6215d58a7317489a1a4da213530e704f691cc568
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35005/100/GCF_009769535.1_rThaEle1.pri/GCF_009769535.1_rThaEle1.pri_protein.faa.gz
+    md5: 8f8ec00c2291b6c6f53357a5193efae6
+    sha256: dd09d5611963d4bd9e53efa72b6aad9d870b150bcf9f92a4255e420278d0306e
+    retrieved: "2026-12-06"

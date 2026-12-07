@@ -1,0 +1,30 @@
+organism: Drosophila erecta
+taxid: 7220
+assembly:
+  accession: GCF_003286155.1
+  name: DereRS2
+  aliases: [GCA_003286155.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7220/101/GCF_003286155.1_DereRS2/GCF_003286155.1_DereRS2_genomic.gff.gz
+    md5: e18f59d41df49bd02fc70f58180bae02
+    sha256: b6abf2193c5855168547941a383d2c49192acb347f43eb5657a76901d14cfa39
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7220/101/GCF_003286155.1_DereRS2/GCF_003286155.1_DereRS2_assembly_report.txt
+    md5: 39f554fbe508e3625c7881d9add8b958
+    sha256: 0f0f62ba6d31650bee90ced0c6d977a29dc3afcb6bb2e158aee88be21577793f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7220/101/GCF_003286155.1_DereRS2/GCF_003286155.1_DereRS2_protein.faa.gz
+    md5: 0a6dde8c190ee8ddc526e12f29e0e174
+    sha256: eb5e84c15043832b63512818c3ec3118f3cd09a7e588853d35d94b18cadff9dc
+    retrieved: "2026-12-06"

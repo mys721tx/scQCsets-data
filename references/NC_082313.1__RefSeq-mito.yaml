@@ -1,0 +1,21 @@
+organism: Blastomyces gilchristii
+taxid: 1681229
+assembly:
+  accession: NC_082313.1
+  name: NC_082313.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_082313.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Blastomyces gilchristii strain SLH14081 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_082313.1&rettype=gff3&retmode=text
+    file: NC_082313.1.gff3
+    sha256: e5440987c1c058f8904a0c717fe0466223ea6880759002bbae74b962d46b40cc
+    md5: 4a2788584a7b8bfcf205bdbbede237aa
+    retrieved: "2026-12-07"

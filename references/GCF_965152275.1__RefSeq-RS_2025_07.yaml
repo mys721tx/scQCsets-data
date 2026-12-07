@@ -1,0 +1,30 @@
+organism: Natator depressus
+taxid: 27790
+assembly:
+  accession: GCF_965152275.1
+  name: rNatDep2.hap1
+  aliases: [GCA_965152275.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ223967.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27790/GCF_965152275.1-RS_2025_07/GCF_965152275.1_rNatDep2.hap1_genomic.gff.gz
+    md5: aeb97766c7a678bd5d4c44d2a702cd0f
+    sha256: 9222d91cc1af28e4e78daf900194315a565963590f0f544487f3be80cc1fca6e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27790/GCF_965152275.1-RS_2025_07/GCF_965152275.1_rNatDep2.hap1_assembly_report.txt
+    md5: c060e0adff663fc5e50f1223805b8d47
+    sha256: a9e4f0685bcc54930652e096bd318897f73244e5a126befafdb43200a024cf4e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/27790/GCF_965152275.1-RS_2025_07/GCF_965152275.1_rNatDep2.hap1_protein.faa.gz
+    md5: 6e7fa82ecc5cfaef766e48ec75854946
+    sha256: dbb7c1edfae9f0717ade9207c8f9ab236f446bea831038bdad97a5ae22c620b7
+    retrieved: "2026-12-06"
