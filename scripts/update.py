@@ -63,7 +63,7 @@ def pending(target: str, manifest: dict) -> dict[str, list[str]]:
     known = set(manifest["references"])
     found = {}
     for report in reports:
-        label = discover.add.release_label(report["annotation_info"]["name"], labels)
+        label = discover.add.release_label(report["annotation_info"], labels)
         bundles = [
             f"{report['accession']}__RefSeq-{label}",
             discover.ensembl_bundle(report),
