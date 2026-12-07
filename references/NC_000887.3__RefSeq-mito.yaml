@@ -1,0 +1,21 @@
+organism: Cyanidioschyzon merolae
+taxid: 45157
+assembly:
+  accession: NC_000887.3
+  name: NC_000887.3
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000887.3
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cyanidioschyzon merolae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000887.3&rettype=gff3&retmode=text
+    file: NC_000887.3.gff3
+    sha256: 334affd45121883630149f7eca7a8d922798caca84a8d3db64a091cdf15d380c
+    md5: 964cc49972d1af81099d6297ca10162e
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Drosophila takahashii
+taxid: 29030
+assembly:
+  accession: GCF_030179915.1
+  name: DtakHiC1v2
+  aliases: [GCA_030179915.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29030/GCF_030179915.1-RS_2024_12/GCF_030179915.1_DtakHiC1v2_genomic.gff.gz
+    md5: c84b762836dddee17175526a5bc764f7
+    sha256: 9424d1f63289b86dafa91e01892e68144f611d5899fc07beb89d4198d705f176
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29030/GCF_030179915.1-RS_2024_12/GCF_030179915.1_DtakHiC1v2_assembly_report.txt
+    md5: 09c6fdca174991a762c4eadd3015b18b
+    sha256: bc1114905e931db0021ad2d27e6c18ad4617202e58d2496181ea5862bef79df4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29030/GCF_030179915.1-RS_2024_12/GCF_030179915.1_DtakHiC1v2_protein.faa.gz
+    md5: cba933e4d2b3edcb42139aad048aeaa2
+    sha256: 0df3d47ea398c02f17f92af9ed2d352ca4315e37816730fad0a2ce7be614a468
+    retrieved: "2026-12-06"

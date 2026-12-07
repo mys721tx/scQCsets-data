@@ -1,0 +1,30 @@
+organism: Solenopsis invicta
+taxid: 13686
+assembly:
+  accession: GCA_016802725.1
+  name: UNIL_Sinv_3.0
+  aliases: [GCF_016802725.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/solenopsis_invicta/Solenopsis_invicta.UNIL_Sinv_3.0.63.gff3.gz
+    sum: 13860 6892
+    sha256: c3520d46ec31345f74945946607be7521c850cbf6b5267e6406c0e4a526a43d6
+    md5: 9bc60ad8d3b6e7742da6fa1620dc13bc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/802/725/GCA_016802725.1_UNIL_Sinv_3.0/GCA_016802725.1_UNIL_Sinv_3.0_assembly_report.txt
+    md5: 60e36e699522cb34401e7761deebf112
+    sha256: 6efee3282c6a8f38a5ca4e10cc44425092372b72263958d7928813f36a18eb5a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/solenopsis_invicta/pep/Solenopsis_invicta.UNIL_Sinv_3.0.pep.all.fa.gz
+    sum: 43124 6772
+    sha256: c2897447a05d688b184b7524c6cb291e1b2be3c647151a9aac99721b2a66559d
+    md5: 2592b01400bcc07e731959c30a1afaed
+    retrieved: "2026-12-06"

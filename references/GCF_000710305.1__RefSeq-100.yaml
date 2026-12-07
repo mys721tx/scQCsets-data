@@ -1,0 +1,30 @@
+organism: Buceros rhinoceros silvestris
+taxid: 175836
+assembly:
+  accession: GCF_000710305.1
+  name: ASM71030v1
+  aliases: [GCA_000710305.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175836/100/GCF_000710305.1_ASM71030v1/GCF_000710305.1_ASM71030v1_genomic.gff.gz
+    md5: 2571a9fca0c9dc9e0ba36847c1dc0d5e
+    sha256: ef921cf360ebea5ec1de1655b88ea0cd58c4d861f77a585600a7bd3dc75f503e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175836/100/GCF_000710305.1_ASM71030v1/GCF_000710305.1_ASM71030v1_assembly_report.txt
+    md5: 4e3cdee440665027e1ad60af7473da52
+    sha256: b6443cb25c1d35338f13761e4a8104a8ad1f780c19a0eccbb22716ab4a9d1b62
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/175836/100/GCF_000710305.1_ASM71030v1/GCF_000710305.1_ASM71030v1_protein.faa.gz
+    md5: 1e15a8c4691fd4b1001b7c0e778e147f
+    sha256: d346a03ced992e981240b798a472455f5ceb19c704303d61e8df7acdb02af4f1
+    retrieved: "2026-12-07"

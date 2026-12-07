@@ -1,0 +1,30 @@
+organism: Marmota flaviventris
+taxid: 93162
+assembly:
+  accession: GCF_047511675.1
+  name: mMarFla1.hap1
+  aliases: [GCA_047511675.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM105229.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/93162/GCF_047511675.1-RS_2025_02/GCF_047511675.1_mMarFla1.hap1_genomic.gff.gz
+    md5: 47deae0a880a4a4e5d883a1a0abed6be
+    sha256: 5ff6bf495c45bfbce7f9aaa4aa5aa710e32b779879d0a645dd9070e7f6face9b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/93162/GCF_047511675.1-RS_2025_02/GCF_047511675.1_mMarFla1.hap1_assembly_report.txt
+    md5: a60f5e51593282239771177681e3f14c
+    sha256: 1565c031fec532db27b721da9b1936d4bb579e77050054679684d65ff3e3a588
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/93162/GCF_047511675.1-RS_2025_02/GCF_047511675.1_mMarFla1.hap1_protein.faa.gz
+    md5: c3f110f3a93b3717faeea6c76f2e2b6a
+    sha256: 71826466e40bec297aa95520ee5a99fca7f7f5d4cd96de2c3948a69c84ceb3f7
+    retrieved: "2026-12-07"

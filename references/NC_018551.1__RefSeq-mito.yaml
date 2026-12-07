@@ -1,0 +1,21 @@
+organism: Raphanus sativus
+taxid: 3726
+assembly:
+  accession: NC_018551.1
+  name: NC_018551.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018551.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Raphanus sativus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018551.1&rettype=gff3&retmode=text
+    file: NC_018551.1.gff3
+    sha256: 4242cb97d7c370a487fe8e92e588dc1eddd9f48c401379125d59304e4e22f2ef
+    md5: 7f965a8223413a906389622e128bf849
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Prenolepis imparis
+taxid: 262038
+assembly:
+  accession: GCF_030444845.1
+  name: iyPreImpa1.0
+  aliases: [GCA_030444845.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM059830.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/262038/GCF_030444845.1-RS_2026_05/GCF_030444845.1_iyPreImpa1.0_genomic.gff.gz
+    md5: e3bd46a0cbb2884de0c0e7295c0e57da
+    sha256: 90d127845898cea937a8b1412c9b184a43f531fa61c28f4aa83e080deea8f072
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/262038/GCF_030444845.1-RS_2026_05/GCF_030444845.1_iyPreImpa1.0_assembly_report.txt
+    md5: 412bba154aad22ed10e46220218e9382
+    sha256: c502acc8b89c3be09156fef9f99651017b2fa11076208d5a2d2e802bcd582c2d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/262038/GCF_030444845.1-RS_2026_05/GCF_030444845.1_iyPreImpa1.0_protein.faa.gz
+    md5: 53f2afe2beefc91155418bbb68a22486
+    sha256: f97fedb55be8103bb8aa2f7c3b4ba77c089e2b9ba98c9a527ddf86204bc15c21
+    retrieved: "2026-12-07"

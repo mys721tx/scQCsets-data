@@ -1,0 +1,31 @@
+organism: Plasmodium gaboni
+taxid: 647221
+assembly:
+  accession: GCA_001602025.1
+  name: ASM160202v1
+  aliases: [GCF_001602025.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+plastid: Pt
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_gaboni_gca_001602025/Plasmodium_gaboni_gca_001602025.ASM160202v1.63.gff3.gz
+    sum: 3387 610
+    sha256: d543505ddf5b8476b455bfae51209cf57cce012887de2c74a65d7c0a042ca5c4
+    md5: 8c4e8555d4184b22a3dc1cec1125bd4c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/602/025/GCA_001602025.1_ASM160202v1/GCA_001602025.1_ASM160202v1_assembly_report.txt
+    md5: f2044077aeb81baaead4e1def9283256
+    sha256: 49dc27efd253cafd641dec89a36ba6d1f4354e94116d8f1bc08fb221b76f019f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_gaboni_gca_001602025/pep/Plasmodium_gaboni_gca_001602025.ASM160202v1.pep.all.fa.gz
+    sum: 51555 2324
+    sha256: 68902e76aabeff912bfade01e3679f80bf642c625cf491068c8c601b664e7228
+    md5: e82eaf6a425318746f165608e2d59d3a
+    retrieved: "2026-12-07"

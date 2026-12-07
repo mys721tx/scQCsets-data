@@ -1,0 +1,30 @@
+organism: Thyridium curvatum
+taxid: 1093900
+assembly:
+  accession: GCA_004353045.1
+  name: ASM435304v1
+  aliases: [GCF_004353045.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/phialemoniopsis_curvata_gca_004353045/Phialemoniopsis_curvata_gca_004353045.ASM435304v1.63.gff3.gz
+    sum: 4025 1291
+    sha256: 6c913139bb8c771ea1d8f9ba3f901f2eccd0d8a17790ec031985b4307f39e3a9
+    md5: c816c77472bee83c90fe969f38225c94
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/353/045/GCA_004353045.1_ASM435304v1/GCA_004353045.1_ASM435304v1_assembly_report.txt
+    md5: 13a1b6cf0ea76f4fcd0347361520f9b9
+    sha256: 4d3e025665c60b402a680333455f7f6753e1f2232f1f9bc4b855d2a89861c8ff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/phialemoniopsis_curvata_gca_004353045/pep/Phialemoniopsis_curvata_gca_004353045.ASM435304v1.pep.all.fa.gz
+    sum: 64404 4277
+    sha256: 66c6acc59cc24c88ebd78c9a3d497c535610e6d34f46f316107e21aad9b093ba
+    md5: b7aa0b7f1f37a215502850fabd4f3512
+    retrieved: "2026-12-07"

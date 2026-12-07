@@ -1,0 +1,30 @@
+organism: Dromaius novaehollandiae
+taxid: 8790
+assembly:
+  accession: GCF_036370855.1
+  name: bDroNov1.hap1
+  aliases: [GCA_036370855.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM072429.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8790/GCF_036370855.1-RS_2024_04/GCF_036370855.1_bDroNov1.hap1_genomic.gff.gz
+    md5: 0e85fa4227b7b3e45054819ba397f2c4
+    sha256: 34717bb47ef6bcd4305015f06717a8c96b01c6dfd8f64d6ce0e814a3fe17a41c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8790/GCF_036370855.1-RS_2024_04/GCF_036370855.1_bDroNov1.hap1_assembly_report.txt
+    md5: 7b96c3f68bca58e99610d95341fb6670
+    sha256: 2eae69af1ae8b5a34546479d44d835038aead2c7a339d982763db0c36dbaf63c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8790/GCF_036370855.1-RS_2024_04/GCF_036370855.1_bDroNov1.hap1_protein.faa.gz
+    md5: ecde07ec69437ecbdcb16eca5293c6a9
+    sha256: 95f201e9b9084422db7379cdb30319372cbf50ac5be8bd286092cff6e4fd2506
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Callorhinus ursinus
+taxid: 34884
+assembly:
+  accession: NC_008415.3
+  name: NC_008415.3
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008415.3
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Callorhinus ursinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008415.3&rettype=gff3&retmode=text
+    file: NC_008415.3.gff3
+    sha256: 811058622355c57956454744595f13ddd445defffd86f4da314f4cb5a1abc2fb
+    md5: 44a6052cd40c527bc4ef6432e2cfce21
+    retrieved: "2026-12-06"

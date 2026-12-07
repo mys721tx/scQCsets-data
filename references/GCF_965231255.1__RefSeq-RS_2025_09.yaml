@@ -1,0 +1,31 @@
+organism: Vanellus vanellus
+taxid: 100859
+assembly:
+  accession: GCF_965231255.1
+  name: bVanVan1.hap1.1
+  aliases: [GCA_965231255.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965231255.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ246550.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/231/255/GCF_965231255.1_bVanVan1.hap1.1/GCF_965231255.1_bVanVan1.hap1.1_genomic.gff.gz
+    md5: a0828eae0df37139389d0de643c35102
+    sha256: 72cf121994e1ee5647a83c4ae88189fc77dd62fcdbf8296b0d3e8fa68239f2e9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/231/255/GCF_965231255.1_bVanVan1.hap1.1/GCF_965231255.1_bVanVan1.hap1.1_assembly_report.txt
+    md5: b37d7bbc695de12fb9f6e2a28555b2e8
+    sha256: ce413623f8854230e0169776e1bb3468d0249d03f5976d33ccbff6221ca50fc5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/231/255/GCF_965231255.1_bVanVan1.hap1.1/GCF_965231255.1_bVanVan1.hap1.1_protein.faa.gz
+    md5: 848c52ab96059fbc23f2e5b8814ca4c8
+    sha256: 9eb1630cdda0db7e13d541d8aedad592ff1550ab46fc72c1ef88c45579f62111
+    retrieved: "2026-12-07"

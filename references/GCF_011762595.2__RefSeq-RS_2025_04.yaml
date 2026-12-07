@@ -1,0 +1,30 @@
+organism: Tursiops truncatus
+taxid: 9739
+assembly:
+  accession: GCF_011762595.2
+  name: mTurTru1.mat.Y
+  aliases: [GCA_011762595.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM022296.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9739/GCF_011762595.2-RS_2025_04/GCF_011762595.2_mTurTru1.mat.Y_genomic.gff.gz
+    md5: 376366e194ff28191b0313be271b0da2
+    sha256: 9a44c523c9800df34e38c815d1f7918afd464c9b585fc9c67c1dda643ff81244
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9739/GCF_011762595.2-RS_2025_04/GCF_011762595.2_mTurTru1.mat.Y_assembly_report.txt
+    md5: 7b4fbfd802f053f09ef69e963f59edcd
+    sha256: 5c8e8bb94fcfbf33bdb8eaef861781d88a48dfa409aeffa7512bc4540247c4af
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9739/GCF_011762595.2-RS_2025_04/GCF_011762595.2_mTurTru1.mat.Y_protein.faa.gz
+    md5: b91ca701008c551f259ac8abcc45e73e
+    sha256: ce80e7b411b7128a07c139514be0d53fce28e2be1a1996b807881a02ee488714
+    retrieved: "2026-12-06"

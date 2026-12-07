@@ -1,0 +1,21 @@
+organism: Tinamus guttatus
+taxid: 94827
+assembly:
+  accession: NC_027260.1
+  name: NC_027260.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027260.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tinamus guttatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027260.1&rettype=gff3&retmode=text
+    file: NC_027260.1.gff3
+    sha256: 14b20fe2df8e1e99de0ed9b0be22a8b99a084249cb95c9e87a95243cedff38bd
+    md5: 338668c51ceee1bb73af2ec940d873b1
+    retrieved: "2026-12-07"

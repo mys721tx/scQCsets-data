@@ -1,0 +1,30 @@
+organism: Sebastes umbrosus
+taxid: 72105
+assembly:
+  accession: GCF_015220745.1
+  name: fSebUmb1.pri
+  aliases: [GCA_015220745.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM026822.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72105/100/GCF_015220745.1_fSebUmb1.pri/GCF_015220745.1_fSebUmb1.pri_genomic.gff.gz
+    md5: 49c6ff28b4f8ac12704f6f6879d6a24b
+    sha256: fbef91c77d98066c635501ebc5742361362487967d0a6544c6d12cac51cdb515
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72105/100/GCF_015220745.1_fSebUmb1.pri/GCF_015220745.1_fSebUmb1.pri_assembly_report.txt
+    md5: 7543b9ba9edfd80fea64dc1ffcadcc5c
+    sha256: fe5d943d9b5560286e937cae7dfeaa443898b3e9bbd6fac7b0bd3dc3607a79f7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72105/100/GCF_015220745.1_fSebUmb1.pri/GCF_015220745.1_fSebUmb1.pri_protein.faa.gz
+    md5: 2830674039379251240744edc9c64673
+    sha256: 8c7034c497f1252e020a86799a2a9013abe344fb9e99d8ffaef67bc6539ac2f9
+    retrieved: "2026-12-07"

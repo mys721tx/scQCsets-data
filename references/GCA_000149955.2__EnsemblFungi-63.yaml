@@ -1,0 +1,30 @@
+organism: Fusarium oxysporum f. sp. lycopersici 4287
+taxid: 426428
+assembly:
+  accession: GCA_000149955.2
+  name: ASM14995v2
+  aliases: [GCF_000149955.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/fusarium_oxysporum_f_sp_lycopersici_4287_gca_000149955/Fusarium_oxysporum_f_sp_lycopersici_4287_gca_000149955.ASM14995v2.63.gff3.gz
+    sum: 11488 2891
+    sha256: 0d0bed0eb2a8705e6f4c20e70944d5b32587937a9ee8a622c8e709eef9c23057
+    md5: 5786215007b3ab01c19620a347404844
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/149/955/GCA_000149955.2_ASM14995v2/GCA_000149955.2_ASM14995v2_assembly_report.txt
+    md5: 645e364ea13db15f1702f317fc0813b6
+    sha256: f614e1e3097b85ebb3c2b557a23cc633cad2692bb55dfee6a7259700dd53348b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/fusarium_oxysporum_f_sp_lycopersici_4287_gca_000149955/pep/Fusarium_oxysporum_f_sp_lycopersici_4287_gca_000149955.ASM14995v2.pep.all.fa.gz
+    sum: 18369 6212
+    sha256: e7626fd045ed1ebb209821dbaab2d80483b37bb024e05c9cca2d4a8ba5edb4ee
+    md5: 18582699c4bf6998c349163063903b1c
+    retrieved: "2026-12-06"

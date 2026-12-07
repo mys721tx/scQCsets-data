@@ -1,0 +1,31 @@
+organism: Lolium perenne
+taxid: 4522
+assembly:
+  accession: GCF_019359855.2
+  name: Kyuss_2.0
+  aliases: [GCA_019359855.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+plastid: NC_009950.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4522/GCF_019359855.2-RS_2025_02/GCF_019359855.2_Kyuss_2.0_genomic.gff.gz
+    md5: 1bb1fc257f41250523515a61d2d77b7b
+    sha256: b3288a3c4e7614f120ef79c551be3206d5f6a3d90c188686b9cf2b2ee5c933b5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4522/GCF_019359855.2-RS_2025_02/GCF_019359855.2_Kyuss_2.0_assembly_report.txt
+    md5: cf2454e1e18afb1dc34cbfb2e5c676a1
+    sha256: f46ca8a0a34fa321b97247e2fb88c1cd439e3dd680926b061f0341b92473e90b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4522/GCF_019359855.2-RS_2025_02/GCF_019359855.2_Kyuss_2.0_protein.faa.gz
+    md5: 03c056bc542bad9ee2f718f37f4fc9dc
+    sha256: 815e8c62942bbc8d13a5071102a3d678314fcce46a4ec1caf3612a36dd5102eb
+    retrieved: "2026-12-06"

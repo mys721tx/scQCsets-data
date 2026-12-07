@@ -1,0 +1,21 @@
+organism: Anopheles nili
+taxid: 185578
+assembly:
+  accession: NC_064610.1
+  name: NC_064610.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_064610.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles nili mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_064610.1&rettype=gff3&retmode=text
+    file: NC_064610.1.gff3
+    sha256: afc47a7ab7b7b19d864dc563d8d18825a017aae4834ae5da429df768896755a2
+    md5: a5a2d4e30dad052b91a03bd319a278b3
+    retrieved: "2026-12-07"

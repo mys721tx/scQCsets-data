@@ -1,0 +1,32 @@
+organism: Anoplophora glabripennis
+taxid: 217634
+assembly:
+  accession: GCA_000390285.2
+  name: Agla_2.0
+  aliases: [GCF_000390285.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/anoplophora_glabripennis/Anoplophora_glabripennis.Agla_2.0.63.gff3.gz
+    sum: 37418 4748
+    sha256: ff7c969cb2f14a6a8045baa99cdb7050295419065ec1e7a93028d060406272f6
+    md5: 4359835a2a4eae7fc70f1ea6d0312dde
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/390/285/GCA_000390285.2_Agla_2.0/GCA_000390285.2_Agla_2.0_assembly_report.txt
+    md5: dd713905d0e914443e43a6bf4f6235f2
+    sha256: 9102c1446ccb8157015950b5fc9316244e9a186f405b9b7d21f025b88fc1f058
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/anoplophora_glabripennis/pep/Anoplophora_glabripennis.Agla_2.0.pep.all.fa.gz
+    sum: 10076 5729
+    sha256: c4c1ca2ee6593433ebe57746807d8ec8caeb83b6833c5ef2941576989572127a
+    md5: 6b53d2badd887e742ec210633de1117b
+    retrieved: "2026-12-07"

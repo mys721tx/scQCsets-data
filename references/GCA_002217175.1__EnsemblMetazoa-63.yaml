@@ -1,0 +1,30 @@
+organism: Folsomia candida
+taxid: 158441
+assembly:
+  accession: GCA_002217175.1
+  name: ASM221717v1
+  aliases: [GCF_002217175.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/folsomia_candida/Folsomia_candida.ASM221717v1.63.gff3.gz
+    sum: 24491 5697
+    sha256: f8735a1814c1d3caa025408f176d012c401ce224ee93d2edd8be6eb04bbf0c94
+    md5: 56e9ead25e307f4d50306ebe96c2853f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/217/175/GCA_002217175.1_ASM221717v1/GCA_002217175.1_ASM221717v1_assembly_report.txt
+    md5: 0392ffd69a7681818148711450ef75c8
+    sha256: 9954a36eaf517b9986078e2cd2aca9192641fa27040946c86c995236029d4750
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/folsomia_candida/pep/Folsomia_candida.ASM221717v1.pep.all.fa.gz
+    sum: 6661 9641
+    sha256: a0349ea6eb76b2df9aae0b3d617be41926604b1e691c600d47b4b812a5f250c3
+    md5: 6ebe445e935261f6fec9f1d4a1690bf3
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Ranitomeya variabilis
+taxid: 490064
+assembly:
+  accession: GCF_051348905.1
+  name: aRanVar5.hap1
+  aliases: [GCA_051348905.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM120282.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/490064/GCF_051348905.1-RS_2025_09/GCF_051348905.1_aRanVar5.hap1_genomic.gff.gz
+    md5: b76a91b807d3e5ba815582ba914afc33
+    sha256: 19041a3aceb7a48f4ac43dba17de9e3e16b58ea4e7ab68bd5b60f49953a543f5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/490064/GCF_051348905.1-RS_2025_09/GCF_051348905.1_aRanVar5.hap1_assembly_report.txt
+    md5: 40b99d016a46eda1c4f43a8087900aee
+    sha256: 8d51a175967068e4e7013f03c87b95a8d49f3a97b7186400a60c07a829ab5191
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/490064/GCF_051348905.1-RS_2025_09/GCF_051348905.1_aRanVar5.hap1_protein.faa.gz
+    md5: 18b18ffd00fb06977b3b851a6f09aba8
+    sha256: e066e554ddf34bbd025adb200d5ca2d2d4177591df6bc30c981dafa5628746f1
+    retrieved: "2026-12-07"

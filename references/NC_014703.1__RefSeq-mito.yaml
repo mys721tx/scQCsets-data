@@ -1,0 +1,21 @@
+organism: Cervus canadensis songaricus
+taxid: 84701
+assembly:
+  accession: NC_014703.1
+  name: NC_014703.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014703.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cervus elaphus songaricus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014703.1&rettype=gff3&retmode=text
+    file: NC_014703.1.gff3
+    sha256: 5277eee020403fe63e129c1050428cd966c83eb021853e9fc7fd8e1bf18dc1d7
+    md5: 150ee5afc23e02055638a37c9bbf9e56
+    retrieved: "2026-12-07"

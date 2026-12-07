@@ -1,0 +1,32 @@
+organism: Propithecus coquereli
+taxid: 379532
+assembly:
+  accession: GCA_000956105.1
+  name: Pcoq_1.0
+  aliases: [GCF_000956105.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/propithecus_coquereli/Propithecus_coquereli.Pcoq_1.0.116.gff3.gz
+    sum: 9371 11411
+    sha256: 3ffc2715379dd906377a3ea7e3e309c3e763fd10c48185ac0207caebed4ad084
+    md5: c47700dadab968b26894efc1d1594491
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/956/105/GCA_000956105.1_Pcoq_1.0/GCA_000956105.1_Pcoq_1.0_assembly_report.txt
+    md5: 47b4f277b65470a89694e6d8495ac350
+    sha256: 53f5f174abbae4ca9f5410260b562e0189e5ae06065c66f7004d7bea631ad9a4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/propithecus_coquereli/pep/Propithecus_coquereli.Pcoq_1.0.pep.all.fa.gz
+    sum: 1486 8000
+    sha256: cf8c53eb1583881a31921b481798215f7f7bcb906fbfc6c9602255cff8964f69
+    md5: f40c56ca18a02834f6e0867385289503
+    retrieved: "2026-12-07"

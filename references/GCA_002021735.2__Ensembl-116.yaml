@@ -1,0 +1,30 @@
+organism: Oncorhynchus kisutch
+taxid: 8019
+assembly:
+  accession: GCA_002021735.2
+  name: Okis_V2
+  aliases: [GCF_002021735.2]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/oncorhynchus_kisutch/Oncorhynchus_kisutch.Okis_V2.116.gff3.gz
+    sum: 59182 36726
+    sha256: fc0741869d4da5f28d48fcc00fb65d632a0e946afb9e9865e860591011d35862
+    md5: 9495876e4e4dd5c56c8a9fc262973205
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/021/735/GCA_002021735.2_Okis_V2/GCA_002021735.2_Okis_V2_assembly_report.txt
+    md5: 5e86a9ac9f898c8a6d1d4a07a8073d2b
+    sha256: a791a5f56c998131c90f52974ef5398a8709b3955cbd75f0d004896635159cc3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/oncorhynchus_kisutch/pep/Oncorhynchus_kisutch.Okis_V2.pep.all.fa.gz
+    sum: 39405 23988
+    sha256: 3efbe85ae682eecc08a82942e88bfcb0e95e6147abd1b04614daf8dc5f3e84eb
+    md5: 54e9477b579bd83b13c81fa03fb42e65
+    retrieved: "2026-12-06"

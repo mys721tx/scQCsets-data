@@ -1,0 +1,28 @@
+organism: Schistocerca nitens
+taxid: 7011
+assembly:
+  accession: GCF_023898315.1
+  name: iqSchNite1.1
+  aliases: [GCA_023898315.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_063967.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7011/100/GCF_023898315.1_iqSchNite1.1/GCF_023898315.1_iqSchNite1.1_genomic.gff.gz
+    md5: d89b4ab19e4f0d3f2b13ce221f2741c0
+    sha256: 885969e194222c4c7a5dfe4d49e5a4b82ef2ba5f1509d64d90986fb2976d3b22
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7011/100/GCF_023898315.1_iqSchNite1.1/GCF_023898315.1_iqSchNite1.1_assembly_report.txt
+    md5: 4efff5f539d234690dc8720a81118a1a
+    sha256: f7aa454a2003f665bfce94a239452c45965081ff7a99a6e5636ec0b17ca7758b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7011/100/GCF_023898315.1_iqSchNite1.1/GCF_023898315.1_iqSchNite1.1_protein.faa.gz
+    md5: 12b02c410bde5a2cbc34c717c0522905
+    sha256: 101020486298aca96b6f0187b64768bbe22ca05040ac902715eed83d4acfcc97
+    retrieved: "2026-12-06"

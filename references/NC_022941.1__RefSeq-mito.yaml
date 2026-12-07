@@ -1,0 +1,21 @@
+organism: Garra rufa
+taxid: 137080
+assembly:
+  accession: NC_022941.1
+  name: NC_022941.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022941.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Garra rufa mitochondrial DNA, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022941.1&rettype=gff3&retmode=text
+    file: NC_022941.1.gff3
+    sha256: eb459db216773282e858521bb1ec3f59b79d5db63528baec3b0cd2d4152b9124
+    md5: c219fc886789fbd207d6f6d0622d9c6e
+    retrieved: "2026-12-07"

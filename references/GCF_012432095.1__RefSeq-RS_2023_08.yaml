@@ -1,0 +1,28 @@
+organism: Onychostoma macrolepis
+taxid: 369639
+assembly:
+  accession: GCF_012432095.1
+  name: ASM1243209v1
+  aliases: [GCA_012432095.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: NC_023799.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/369639/GCF_012432095.1-RS_2023_08/GCF_012432095.1_ASM1243209v1_genomic.gff.gz
+    md5: 858e4c42004d986e816a762b4e0433fb
+    sha256: e021f7e4f886c48fd85ccc1aa9782467932f250fe522fbc52c08e15456c01066
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/369639/GCF_012432095.1-RS_2023_08/GCF_012432095.1_ASM1243209v1_assembly_report.txt
+    md5: dc9f9ba0c1788d9162e001218ea6af85
+    sha256: 5966a684fe7b456d2d755334fe3db0f7ea98de444aee219ff73c4347d82c833b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/369639/GCF_012432095.1-RS_2023_08/GCF_012432095.1_ASM1243209v1_protein.faa.gz
+    md5: fdbeadb78c0accf61ad2b69aa72d3e57
+    sha256: 64751aeba6538afdffac0f08595955f3ca3bf1f31c651705f15fe92b79444b96
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Pseudogymnoascus verrucosus
+taxid: 342668
+assembly:
+  accession: GCF_001662655.1
+  name: ASM166265v1
+  aliases: [GCA_001662655.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_US_Forest_Service
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by US Forest Service. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/662/655/GCF_001662655.1_ASM166265v1/GCF_001662655.1_ASM166265v1_genomic.gff.gz
+    md5: 89e2a5cbdd3b01367000365204be11f7
+    sha256: e8c5909796c2b9293963b8327bc2a0e1304bdb6f321d663c51693b413e46a735
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/662/655/GCF_001662655.1_ASM166265v1/GCF_001662655.1_ASM166265v1_assembly_report.txt
+    md5: ac48cd4c5f35f1cad03d43529731b8ad
+    sha256: df277bc1e5b4e9552b508a57f9b1f11f205f3f7aa3cf72ca3cc1a3432ac08241
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/662/655/GCF_001662655.1_ASM166265v1/GCF_001662655.1_ASM166265v1_protein.faa.gz
+    md5: d2aea22b5153b9dc896e14baee9907e6
+    sha256: 2bf66f490c398f806f44563367bd43d1ec269447d17615b430a50fe1d2ea534e
+    retrieved: "2026-12-07"

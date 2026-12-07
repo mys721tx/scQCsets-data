@@ -1,0 +1,30 @@
+organism: Muntiacus reevesi
+taxid: 9886
+assembly:
+  accession: GCF_963930625.1
+  name: mMunRee1.1
+  aliases: [GCA_963930625.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ005647.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9886/GCF_963930625.1-RS_2024_06/GCF_963930625.1_mMunRee1.1_genomic.gff.gz
+    md5: fb8e3cd86ffadfe4e84f79ff554feb09
+    sha256: 83dd56de41c859c4dc08e75dddcc461954fd36c28a340ee2184f5dea63bae62c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9886/GCF_963930625.1-RS_2024_06/GCF_963930625.1_mMunRee1.1_assembly_report.txt
+    md5: 3e2a8c13c8aef8a72820f7ac94cfd2a6
+    sha256: 4acd5a991d4598be687c2939f39b49816645b1fc799d8e767102942649999d2d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9886/GCF_963930625.1-RS_2024_06/GCF_963930625.1_mMunRee1.1_protein.faa.gz
+    md5: 5d22800b58d904d325d667f861484121
+    sha256: 1c3776dfe4f3866ed14dea4d4a5bc33079ed8deef65aeb3ff2b9e10c31614c94
+    retrieved: "2026-12-06"

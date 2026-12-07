@@ -1,0 +1,21 @@
+organism: Carassius auratus ssp. 'Pingxiang'
+taxid: 763460
+assembly:
+  accession: NC_015142.1
+  name: NC_015142.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015142.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Carassius auratus ssp. 'Pingxiang' mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015142.1&rettype=gff3&retmode=text
+    file: NC_015142.1.gff3
+    sha256: 7871d513d09e5e2da726a91a81d43649b619dfec8c34586700b1419a9256c630
+    md5: 02b62e21464dc919e67b3d12297d74f0
+    retrieved: "2026-12-06"

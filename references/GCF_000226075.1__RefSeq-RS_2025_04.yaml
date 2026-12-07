@@ -1,0 +1,31 @@
+organism: Solanum tuberosum
+taxid: 4113
+assembly:
+  accession: GCF_000226075.1
+  name: SolTub_3.0
+  aliases: [GCA_000226075.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+plastid: NC_008096.2
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4113/GCF_000226075.1-RS_2025_04/GCF_000226075.1_SolTub_3.0_genomic.gff.gz
+    md5: 57712f475ea247115c77a7aebefe06d7
+    sha256: a3e06dc3bcd73aa1bf908c968b4a60f2936f30e299268a9a7ecf74ef6846bd62
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4113/GCF_000226075.1-RS_2025_04/GCF_000226075.1_SolTub_3.0_assembly_report.txt
+    md5: dd0d48daee60073fd20a848bab7334f4
+    sha256: b2f8d4e8f66a6aebd3179c458fdb84835a53366b778443e88fa9de08beae57d1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4113/GCF_000226075.1-RS_2025_04/GCF_000226075.1_SolTub_3.0_protein.faa.gz
+    md5: b7d4e04b343c7512ede3748bad0f6e97
+    sha256: 5694fb90abd681afb1bcbc245fbdc7a13609968fcba67bb59ff46dcec19c6bb0
+    retrieved: "2026-12-06"

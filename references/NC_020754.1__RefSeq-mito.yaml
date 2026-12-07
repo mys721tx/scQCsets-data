@@ -1,0 +1,21 @@
+organism: Nannospalax galili
+taxid: 1026970
+assembly:
+  accession: NC_020754.1
+  name: NC_020754.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020754.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Nannospalax galili isolate 575 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020754.1&rettype=gff3&retmode=text
+    file: NC_020754.1.gff3
+    sha256: 4a67d1f6de4c148314da686b3181322e43452f20df53d3d536d87499362a3b81
+    md5: ce64d1721ef1a394fb782499077d97a7
+    retrieved: "2026-12-07"

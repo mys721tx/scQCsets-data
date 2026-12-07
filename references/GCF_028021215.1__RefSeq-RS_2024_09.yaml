@@ -1,0 +1,30 @@
+organism: Eschrichtius robustus
+taxid: 9764
+assembly:
+  accession: GCF_028021215.1
+  name: mEscRob2.pri
+  aliases: [GCA_028021215.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM051712.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9764/GCF_028021215.1-RS_2024_09/GCF_028021215.1_mEscRob2.pri_genomic.gff.gz
+    md5: 7a0d0d4d6bd0bbfe2d8b8a830952afe8
+    sha256: e782e3c293f3c357895ed157b0b56e8ca25e0ee36308ffbfab2c72a514f5e98e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9764/GCF_028021215.1-RS_2024_09/GCF_028021215.1_mEscRob2.pri_assembly_report.txt
+    md5: 28f0cf5eb8e6cb965cd11fa34dae59e3
+    sha256: a8292f196c9f0477eb4e12c3fe9c1c204766f39b46350f73c3d9c4a58e313934
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9764/GCF_028021215.1-RS_2024_09/GCF_028021215.1_mEscRob2.pri_protein.faa.gz
+    md5: aac6df5aa3f812f3e8fed92ccdf5d7a7
+    sha256: 9889ac1f06361bbf628905b4b54320a3bd30c2e74cf93186939d7a581d338752
+    retrieved: "2026-12-06"

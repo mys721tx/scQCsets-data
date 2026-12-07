@@ -1,0 +1,21 @@
+organism: Lontra canadensis
+taxid: 76717
+assembly:
+  accession: NC_071788.1
+  name: NC_071788.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_071788.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lontra canadensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_071788.1&rettype=gff3&retmode=text
+    file: NC_071788.1.gff3
+    sha256: 66248e3482067815ce316749a662b2c1c6be7519e5a7f2a26a631fd05d785fa7
+    md5: c66acd1ddbbd8e63afc0ac36ff455c30
+    retrieved: "2026-12-07"

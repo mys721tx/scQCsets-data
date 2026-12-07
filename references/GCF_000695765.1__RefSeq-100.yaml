@@ -1,0 +1,30 @@
+organism: Mesitornis unicolor
+taxid: 54374
+assembly:
+  accession: GCF_000695765.1
+  name: ASM69576v1
+  aliases: [GCA_000695765.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54374/100/GCF_000695765.1_ASM69576v1/GCF_000695765.1_ASM69576v1_genomic.gff.gz
+    md5: 4e6e8eb8a27de62e551dc8b73ccea00c
+    sha256: 40eb5135e72c36570ac2b8010b2e4951df466d386647b7f9d29906c9a09a88ef
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54374/100/GCF_000695765.1_ASM69576v1/GCF_000695765.1_ASM69576v1_assembly_report.txt
+    md5: 9dcd1cd45ad4dfed7dfdd0f553eefefa
+    sha256: 0c7326049bbff5e792e0e70876ccf5e04d3a2248ff622fbf439f71c8b7ed4850
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/54374/100/GCF_000695765.1_ASM69576v1/GCF_000695765.1_ASM69576v1_protein.faa.gz
+    md5: ff82fe6c573c81502c478e0594f21007
+    sha256: f337034c2d6294ff7c008592dbfdfa6707059149a306716ba11c4960ce5ab4e7
+    retrieved: "2026-12-07"

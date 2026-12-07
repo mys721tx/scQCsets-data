@@ -1,0 +1,30 @@
+organism: Musca autumnalis
+taxid: 221902
+assembly:
+  accession: GCF_047663935.1
+  name: ASM4766393v1
+  aliases: [GCA_047663935.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/221902/GCF_047663935.1-RS_2025_05/GCF_047663935.1_ASM4766393v1_genomic.gff.gz
+    md5: e6c9e0b55c539974a5042675340597e3
+    sha256: 29e4f84fec27c40a78ccc4cc2f96b3e6ef06ded1674ac19abeaaed33bbabbee2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/221902/GCF_047663935.1-RS_2025_05/GCF_047663935.1_ASM4766393v1_assembly_report.txt
+    md5: c3f9e8df2c5fcbd63e045ed6c732d49b
+    sha256: 94b6232a9fcc6800d95757c28c2c5e115a6553ec78d0eb2a76b6227f99428e4c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/221902/GCF_047663935.1-RS_2025_05/GCF_047663935.1_ASM4766393v1_protein.faa.gz
+    md5: 1a30139e74af4c71ba1daeece6f160d2
+    sha256: 866dec90e3f474ce744710d490518312ad72728cfca83bcefe2131a4f5053073
+    retrieved: "2026-12-07"

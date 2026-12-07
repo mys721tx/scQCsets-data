@@ -1,0 +1,21 @@
+organism: Oncorhynchus clarkii henshawi
+taxid: 72053
+assembly:
+  accession: NC_006897.1
+  name: NC_006897.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006897.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus clarkii henshawi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006897.1&rettype=gff3&retmode=text
+    file: NC_006897.1.gff3
+    sha256: 80c0db60f9276afca8c2c682286ad4d1a546f7d712c663bb2196dab69c4eaffb
+    md5: 70f6fc5f4cdb6277c00f7f0da2b4d34a
+    retrieved: "2026-12-06"

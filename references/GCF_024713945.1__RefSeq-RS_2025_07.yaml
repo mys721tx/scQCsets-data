@@ -1,0 +1,28 @@
+organism: Dermatophagoides farinae
+taxid: 6954
+assembly:
+  accession: GCF_024713945.1
+  name: ASM2471394v1
+  aliases: [GCA_024713945.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_013184.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6954/GCF_024713945.1-RS_2025_07/GCF_024713945.1_ASM2471394v1_genomic.gff.gz
+    md5: d36811c4013d8af7f18def80abbbefce
+    sha256: dd439cc7f8a81e0652130bbc73389a3522dc5751fa1bf60bd4a2c9e637504988
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6954/GCF_024713945.1-RS_2025_07/GCF_024713945.1_ASM2471394v1_assembly_report.txt
+    md5: cf9f3d09d30c092d4295fb5d1fb76ae4
+    sha256: a3e73a4d6f54d6178db40538778cc45d174b833254d0bd9917d3890741857bcf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6954/GCF_024713945.1-RS_2025_07/GCF_024713945.1_ASM2471394v1_protein.faa.gz
+    md5: 279ecbb904a95789d8d0411dfd3f42a2
+    sha256: 743061dfa6d499bb6aa4469eb44b2c2f2a4b34721faa03829710a4b0b27b27fa
+    retrieved: "2026-12-06"

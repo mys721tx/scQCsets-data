@@ -1,0 +1,30 @@
+organism: Typopeltis vanoorti
+taxid: 3389837
+assembly:
+  accession: GCF_054136105.1
+  name: IOZ_Tvanoo_1.0
+  aliases: [GCA_054136105.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JBLKNK010000418.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3389837/GCF_054136105.1-RS_2026_11/GCF_054136105.1_IOZ_Tvanoo_1.0_genomic.gff.gz
+    md5: 02787c55742cb050a315f50f30b67d5e
+    sha256: bb21e3f15c6cb25ff7c222f1c035350ba6dc3b0b4fdd57507e25e5d4576d2286
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3389837/GCF_054136105.1-RS_2026_11/GCF_054136105.1_IOZ_Tvanoo_1.0_assembly_report.txt
+    md5: 4780e62d63029dc7a287d1df41589ac7
+    sha256: c5a7ea0d9257b39ed49c387a07e222d0bddb0c35edae7ca73e9135e0f16efda8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3389837/GCF_054136105.1-RS_2026_11/GCF_054136105.1_IOZ_Tvanoo_1.0_protein.faa.gz
+    md5: 11f8746c1ed4e547f9b7a37eb8786e55
+    sha256: 16564b346acd467af245de2bbddd1cf79227a8b50ef9078993fbe9e8686495c7
+    retrieved: "2026-12-07"

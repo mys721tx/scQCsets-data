@@ -1,0 +1,32 @@
+organism: Besnoitia besnoiti
+taxid: 94643
+assembly:
+  accession: GCF_002563875.1
+  name: Bbes1.0
+  aliases: [GCA_002563875.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Hernan_Lorenzi
+mito: null
+plastid: NW_021703914.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Hernan Lorenzi. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/563/875/GCF_002563875.1_Bbes1.0/GCF_002563875.1_Bbes1.0_genomic.gff.gz
+    md5: 45fe14d87f4307fe86c7c3df6586b277
+    sha256: 1523bcdf999600081850c25ceb1bb9b453a6a6e860829295585d51931db70b7e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/563/875/GCF_002563875.1_Bbes1.0/GCF_002563875.1_Bbes1.0_assembly_report.txt
+    md5: a8bedca42c10c184ab151cf267e63683
+    sha256: 69035d83bf36b84db4cedbd83ce02c111c4ea7d1cd2c3dcd7deb0b0abd0d960e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/563/875/GCF_002563875.1_Bbes1.0/GCF_002563875.1_Bbes1.0_protein.faa.gz
+    md5: 91e0a6e98404dd2f74d1bf5b98e8cb7c
+    sha256: 747bdca509d33e8f9ef6356df41d1d38523c5ba6042ff594e259774f7522da57
+    retrieved: "2026-12-07"

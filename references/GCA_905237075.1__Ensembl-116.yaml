@@ -1,0 +1,32 @@
+organism: Dicentrarchus labrax
+taxid: 13489
+assembly:
+  accession: GCA_905237075.1
+  name: dlabrax2021
+  aliases: [GCF_905237075.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/dicentrarchus_labrax/Dicentrarchus_labrax.dlabrax2021.116.gff3.gz
+    sum: 5995 23415
+    sha256: d6e54354c4c823cb4e5f94b60defb368ce87741391bd9024693da519077a2165
+    md5: 20cde06dbb0028b071c39edf15bc38ab
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/905/237/075/GCA_905237075.1_dlabrax2021/GCA_905237075.1_dlabrax2021_assembly_report.txt
+    md5: 46fa056f90ccae763aa915b1b07bf227
+    sha256: fc4b1e7414b6d83a40da7cfa077e63a1b46d04e63af3e12865627ea5d334ab9c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/dicentrarchus_labrax/pep/Dicentrarchus_labrax.dlabrax2021.pep.all.fa.gz
+    sum: 41735 13772
+    sha256: bf0c9e41aa0bdb304ea72ddfc582c8acf6897604d89fe7f32b07b79b5fd1a2e3
+    md5: c7895a9de76202b2d77ba89fdd5a9e8d
+    retrieved: "2026-12-06"

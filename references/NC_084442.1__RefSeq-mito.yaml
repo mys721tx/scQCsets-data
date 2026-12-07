@@ -1,0 +1,21 @@
+organism: Rhizopus microsporus
+taxid: 58291
+assembly:
+  accession: NC_084442.1
+  name: NC_084442.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_084442.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhizopus microsporus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_084442.1&rettype=gff3&retmode=text
+    file: NC_084442.1.gff3
+    sha256: 4a92cb86e8963dcdea92fd125a33e9b6c35cae48d2f5c81c0cd1ce19dbd727f8
+    md5: ef8c55a2b9dde60d196e3d85034327a6
+    retrieved: "2026-12-07"

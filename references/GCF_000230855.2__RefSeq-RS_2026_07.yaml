@@ -1,0 +1,31 @@
+organism: Cajanus cajan
+taxid: 3821
+assembly:
+  accession: GCF_000230855.2
+  name: NIPB_CcT2T_4
+  aliases: [GCA_000230855.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+plastid: NC_140640.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3821/GCF_000230855.2-RS_2026_07/GCF_000230855.2_NIPB_CcT2T_4_genomic.gff.gz
+    md5: 1bde9ddd88ed21a7034fe7aa2aeae3d8
+    sha256: fb4e658b7d115182d81bdf8d1fcffe2d835d0c0b0ff6d8205748a36f825ad819
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3821/GCF_000230855.2-RS_2026_07/GCF_000230855.2_NIPB_CcT2T_4_assembly_report.txt
+    md5: 766eb0c238877dcc1540500b6b15e0bc
+    sha256: a6d2be2ce41c62e20661a12b6e5b5c4d306364f563b8b8bfd1f90051ac323c89
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3821/GCF_000230855.2-RS_2026_07/GCF_000230855.2_NIPB_CcT2T_4_protein.faa.gz
+    md5: 06539114d8ca2095f147a36394c18424
+    sha256: afc71ba45dfa612637c4accdfdf7930fb3099af8620a8858c94c009e46b613d8
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Actinia tenebrosa
+taxid: 6105
+assembly:
+  accession: GCF_029948245.1
+  name: QUT_ActTen_1.0
+  aliases: [GCA_029948245.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_044902.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6105/GCF_029948245.1-RS_2026_09/GCF_029948245.1_QUT_ActTen_1.0_genomic.gff.gz
+    md5: a0986518c2c8ee13279892ad4e59b442
+    sha256: 3f63202bc2dabf538203886793ba4c37140de3ec2c0e864c7e86c935be08faf8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6105/GCF_029948245.1-RS_2026_09/GCF_029948245.1_QUT_ActTen_1.0_assembly_report.txt
+    md5: a3e708aa864aecf06d0aa3b4800c707d
+    sha256: de83bede5e7191f1308752e69ca14aadac00a5165bb35c719cc29c3f9644f3c2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6105/GCF_029948245.1-RS_2026_09/GCF_029948245.1_QUT_ActTen_1.0_protein.faa.gz
+    md5: 1774ea2af90714b7aedfd3120b24dfe1
+    sha256: 81d83c02700203eb88b32ab9937a79c5378e8734ee2186b8160d4b24c2a42cac
+    retrieved: "2026-12-06"

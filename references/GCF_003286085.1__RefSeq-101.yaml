@@ -1,0 +1,30 @@
+organism: Drosophila persimilis
+taxid: 7234
+assembly:
+  accession: GCF_003286085.1
+  name: DperRS2
+  aliases: [GCA_003286085.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7234/101/GCF_003286085.1_DperRS2/GCF_003286085.1_DperRS2_genomic.gff.gz
+    md5: 5c743e6102cbdd74b2488a784a9a872f
+    sha256: d22cd5c164d1938956b750a46b5531a9b3b740cdad430b4b9f215b5ef57b698c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7234/101/GCF_003286085.1_DperRS2/GCF_003286085.1_DperRS2_assembly_report.txt
+    md5: 5cee47e936784773c30d0d348c917f6c
+    sha256: 06f38d395295745e808b13fde6479e4bf4a4bd7e8a5bb449661d9fa8cf6238cf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7234/101/GCF_003286085.1_DperRS2/GCF_003286085.1_DperRS2_protein.faa.gz
+    md5: f22f601e8223b04842463b6a4ea4759c
+    sha256: 2c02fe95fdb99321b2186cd68d62a9dfc5e4e624cf039f601b3b19bc6dbcab47
+    retrieved: "2026-12-06"

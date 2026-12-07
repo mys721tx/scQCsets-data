@@ -1,0 +1,28 @@
+organism: Aphelocoma coerulescens
+taxid: 39617
+assembly:
+  accession: GCF_041296385.2
+  name: UR_Acoe_1.0
+  aliases: [GCA_041296385.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_051467.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39617/GCF_041296385.2-RS_2026_04/GCF_041296385.2_UR_Acoe_1.0_genomic.gff.gz
+    md5: 87dbaf4048feec561dda340f67d089fc
+    sha256: 061ad053f4837c38aa31b594ad4557b7b7c7663d8fb0e84766de6f72919c7f29
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39617/GCF_041296385.2-RS_2026_04/GCF_041296385.2_UR_Acoe_1.0_assembly_report.txt
+    md5: d72d7d0c5f844810416b7b1bdc3a340b
+    sha256: 99659354a42d5636a8ba419ae19a20bbb5789921115974eb4a1c1741b6f6f380
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39617/GCF_041296385.2-RS_2026_04/GCF_041296385.2_UR_Acoe_1.0_protein.faa.gz
+    md5: ca3ed06f00f68f35182091b1f46d67c5
+    sha256: 44eaa694aebe9332fda34a9e2eb80b5a37c1f608223fb698bb87438983aab3c6
+    retrieved: "2026-12-06"

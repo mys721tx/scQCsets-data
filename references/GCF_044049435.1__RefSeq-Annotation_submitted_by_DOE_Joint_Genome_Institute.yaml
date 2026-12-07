@@ -1,0 +1,31 @@
+organism: Aspergillus pseudodeflectus
+taxid: 176178
+assembly:
+  accession: GCF_044049435.1
+  name: Asppdef1
+  aliases: [GCA_044049435.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/044/049/435/GCF_044049435.1_Asppdef1/GCF_044049435.1_Asppdef1_genomic.gff.gz
+    md5: f6b4c04bb5585aed24e68ed232fa63b3
+    sha256: 3eb895184dca731768299a88456bec4511a70571e016cc6d46a9c2126a08fc61
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/044/049/435/GCF_044049435.1_Asppdef1/GCF_044049435.1_Asppdef1_assembly_report.txt
+    md5: 786bff1234e542a1dac40038aa90a418
+    sha256: 4cb0f1430cd33273d7c792b9494eabd2c4974af70637791c036a54e777114d22
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/044/049/435/GCF_044049435.1_Asppdef1/GCF_044049435.1_Asppdef1_protein.faa.gz
+    md5: 3ceefba73648f6c38864c6e7eab6d74a
+    sha256: 4ed45817f548891af8c5de32f3f27886aec5bc1918324f2aa9bae03e3836297f
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Lepidothrix coronata
+taxid: 321398
+assembly:
+  accession: NC_053111.1
+  name: NC_053111.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053111.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lepidothrix coronata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053111.1&rettype=gff3&retmode=text
+    file: NC_053111.1.gff3
+    sha256: 8c1ee6f331f4326397ad46c7d90a369a0ea24c364726e8cc8434f3990776dab0
+    md5: ffcda38f1abf6b7e17c1dab538ad4a59
+    retrieved: "2026-12-07"

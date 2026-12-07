@@ -1,0 +1,21 @@
+organism: Maylandia zebra
+taxid: 106582
+assembly:
+  accession: NC_027944.1
+  name: NC_027944.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027944.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Maylandia zebra mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027944.1&rettype=gff3&retmode=text
+    file: NC_027944.1.gff3
+    sha256: 21c1a8be8f8578e8cf64cf270cb99989f610664f5bda921fd8a670cd3b10f8fe
+    md5: ec86a051b1d45bb384afc67308fd451c
+    retrieved: "2026-12-07"

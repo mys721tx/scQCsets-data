@@ -1,0 +1,30 @@
+organism: Corvus moneduloides
+taxid: 1196302
+assembly:
+  accession: GCA_009650955.1
+  name: bCorMon1.pri
+  aliases: [GCF_009650955.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/corvus_moneduloides/Corvus_moneduloides.bCorMon1.pri.116.gff3.gz
+    sum: 1904 10183
+    sha256: ae83acdc1b0f9b52c93d30774ccbea76bcf88190ed4e5ae24f75bf5b3e6d302d
+    md5: 58d46b4a21edd2ba1ac4f5802a7b8dc9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/650/955/GCA_009650955.1_bCorMon1.pri/GCA_009650955.1_bCorMon1.pri_assembly_report.txt
+    md5: e52479968157bf9b50e34363c7426e01
+    sha256: 728cdb2460b88f4d82667d4e564689a8c18055f4133fc91de07f1d15b7467753
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/corvus_moneduloides/pep/Corvus_moneduloides.bCorMon1.pri.pep.all.fa.gz
+    sum: 34310 7446
+    sha256: a45f6906a32bb56ec535798269661356f49c5109ec61ba64bd51fbe3f3137902
+    md5: fe1db6fb805e51cd116cd0ee75d6c2cb
+    retrieved: "2026-12-07"

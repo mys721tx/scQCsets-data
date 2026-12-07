@@ -1,0 +1,21 @@
+organism: Drosophila melanogaster
+taxid: 7227
+assembly:
+  accession: NC_024511.2
+  name: NC_024511.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024511.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila melanogaster mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024511.2&rettype=gff3&retmode=text
+    file: NC_024511.2.gff3
+    sha256: 698ba437aff3d2ecf7f1b80824fa7668b01faa9266ff7ae62050fe231179289d
+    md5: cf7527419709a7a1a4487b23386bddce
+    retrieved: "2026-12-06"

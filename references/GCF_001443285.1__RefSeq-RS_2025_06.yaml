@@ -1,0 +1,30 @@
+organism: Poecilia latipinna
+taxid: 48699
+assembly:
+  accession: GCF_001443285.1
+  name: P_latipinna-1.0
+  aliases: [GCA_001443285.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48699/GCF_001443285.1-RS_2025_06/GCF_001443285.1_P_latipinna-1.0_genomic.gff.gz
+    md5: ba1bf739f2069b63efb880496995a1c8
+    sha256: 04296c2a27896eaba2ee72e7f2bca2ec4664f624de4b80be42d1dfe32a12f5d7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48699/GCF_001443285.1-RS_2025_06/GCF_001443285.1_P_latipinna-1.0_assembly_report.txt
+    md5: bef1801fd37c7c89b658b2c2afccb2a9
+    sha256: 204ef2b79603ad09b5e17f13b89be5baae22cc7bdae939ba65db98f82bbe37bf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48699/GCF_001443285.1-RS_2025_06/GCF_001443285.1_P_latipinna-1.0_protein.faa.gz
+    md5: 5274967c4da600d78c8b4637e61afb8d
+    sha256: 0c0611035ac317928287499f54e61ce125093c89da66dd009c28a45124938ed4
+    retrieved: "2026-12-06"

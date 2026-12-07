@@ -1,0 +1,28 @@
+organism: Siniperca chuatsi
+taxid: 119488
+assembly:
+  accession: GCF_020085105.1
+  name: ASM2008510v1
+  aliases: [GCA_020085105.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_015822.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/119488/100/GCF_020085105.1_ASM2008510v1/GCF_020085105.1_ASM2008510v1_genomic.gff.gz
+    md5: ae12a95f0385a2089610c393624f8563
+    sha256: 9187ec15ed9ef6943104e3272c29a60f37b580a1d5a501c3f37e3bda50f36819
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/119488/100/GCF_020085105.1_ASM2008510v1/GCF_020085105.1_ASM2008510v1_assembly_report.txt
+    md5: 4d6dbbf8d5e1b6efc7e7fcac2e7da4f2
+    sha256: 3714e5e1d28376c65abe03dbb287ac0b91211356b6c5243c96aaae922f11924a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/119488/100/GCF_020085105.1_ASM2008510v1/GCF_020085105.1_ASM2008510v1_protein.faa.gz
+    md5: 49381f62cfe55036840dbd9650279a23
+    sha256: e83028f47f018b921b83cbd1a898dc5ecadbde04ca01b666ed8e5f860d0c0fc7
+    retrieved: "2026-12-07"

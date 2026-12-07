@@ -1,0 +1,21 @@
+organism: Thermochaetoides thermophila DSM 1495
+taxid: 759272
+assembly:
+  accession: NC_015893.1
+  name: NC_015893.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015893.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chaetomium thermophilum var. thermophilum DSM 1495 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015893.1&rettype=gff3&retmode=text
+    file: NC_015893.1.gff3
+    sha256: 9b02f7dfbd0807c70fe0dc490223c2ebcfb005fe39418925ae1ed6de900752c7
+    md5: 34c8d6d534388a2e3a7866503a9acf70
+    retrieved: "2026-12-07"

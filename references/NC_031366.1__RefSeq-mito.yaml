@@ -1,0 +1,21 @@
+organism: Penaeus indicus
+taxid: 29960
+assembly:
+  accession: NC_031366.1
+  name: NC_031366.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031366.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fenneropenaeus indicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031366.1&rettype=gff3&retmode=text
+    file: NC_031366.1.gff3
+    sha256: 3ecafe3449f6aeb42d50714c46978b0d5e65e38df72e43106c132a85a8e09bdd
+    md5: a6fc9dc721abf1d60b182cb60536204b
+    retrieved: "2026-12-06"

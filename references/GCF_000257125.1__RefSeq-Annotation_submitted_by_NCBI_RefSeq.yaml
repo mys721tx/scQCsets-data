@@ -1,0 +1,31 @@
+organism: Entamoeba nuttalli P19
+taxid: 1076696
+assembly:
+  accession: GCF_000257125.1
+  name: ENU1 v1
+  aliases: [GCA_000257125.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/257/125/GCF_000257125.1_ENU1_v1/GCF_000257125.1_ENU1_v1_genomic.gff.gz
+    md5: bf3a713af64ffcef0c052d4fc230abfc
+    sha256: f091c411596120c062853b55b6e36110f24681a84418a700b0c826df7f35c9f8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/257/125/GCF_000257125.1_ENU1_v1/GCF_000257125.1_ENU1_v1_assembly_report.txt
+    md5: 92850aa8462d51595a2018242e07e888
+    sha256: 7b5ceaa189224cb7d425c139fc0a1e727fc26de8acd015ad6ed04e6fac04dd3d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/257/125/GCF_000257125.1_ENU1_v1/GCF_000257125.1_ENU1_v1_protein.faa.gz
+    md5: d12caa5f36bf561ebf23cda4aa816eef
+    sha256: ee04aa358f522e1e5d61eb8cd7f03b870e8d99202ef9ffa50404895d10223be2
+    retrieved: "2026-12-07"

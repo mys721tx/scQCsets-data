@@ -1,0 +1,30 @@
+organism: Bombus huntii
+taxid: 85661
+assembly:
+  accession: GCA_024542735.1
+  name: iyBomHunt1.1
+  aliases: [GCF_024542735.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/bombus_huntii_gca024542735v1rs/Bombus_huntii_gca024542735v1rs.iyBomHunt1.1.63.gff3.gz
+    sum: 61202 6483
+    sha256: d0d12d096131aea3fe79373574536a6f66d0827d78d03fc09e74527d84c87ecd
+    md5: 524bcd361d277a82774a266a32c8d280
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/542/735/GCA_024542735.1_iyBomHunt1.1/GCA_024542735.1_iyBomHunt1.1_assembly_report.txt
+    md5: 94e514ed4d147548dd3f08a20d8a882b
+    sha256: ef17ca02689ee4cc2dbaccaa8d1b2eb24b061477876d453892c32f9ae2611d8a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/bombus_huntii_gca024542735v1rs/pep/Bombus_huntii_gca024542735v1rs.iyBomHunt1.1.pep.all.fa.gz
+    sum: 20556 5538
+    sha256: f571240a14250917a775739d60892d4468c649f42a7ccef53a4cadfc2750d0a0
+    md5: 5e3c9217756bf94aaed8f09f6947b6a7
+    retrieved: "2026-12-07"

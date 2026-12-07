@@ -1,0 +1,21 @@
+organism: Dipodomys merriami
+taxid: 94247
+assembly:
+  accession: NC_068807.1
+  name: NC_068807.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068807.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dipodomys merriami isolate Neon_RodL1_298445 voucher NEON01IHV mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068807.1&rettype=gff3&retmode=text
+    file: NC_068807.1.gff3
+    sha256: 500bf0f3679579f1a5dff9182477f97c464ac716e0dcef3f9e243860ab30363a
+    md5: 8b63d232aaadc3f7462985b7f9e95880
+    retrieved: "2026-12-07"

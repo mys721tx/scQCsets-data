@@ -1,0 +1,32 @@
+organism: Culex quinquefasciatus
+taxid: 7176
+assembly:
+  accession: GCA_015732765.1
+  name: VPISU_Cqui_1.0_pri_paternal
+  aliases: [GCF_015732765.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/culex_quinquefasciatus_gca015732765v1vb/Culex_quinquefasciatus_gca015732765v1vb.VPISU_Cqui_1.0_pri_paternal.63.gff3.gz
+    sum: 38017 4932
+    sha256: ff6f3b514625777cc573caa7dfcbf08bca8c4469daf15d0837de7aa0e04d7ba5
+    md5: 324a4ac9986affb3444089af725ccbd3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/732/765/GCA_015732765.1_VPISU_Cqui_1.0_pri_paternal/GCA_015732765.1_VPISU_Cqui_1.0_pri_paternal_assembly_report.txt
+    md5: f8bc38e3a1686d3ad74123dee143371b
+    sha256: e47b7140e2e0652883a053019f1eb4e2ed088900ace519379c5b1bdc62ede94e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/culex_quinquefasciatus_gca015732765v1vb/pep/Culex_quinquefasciatus_gca015732765v1vb.VPISU_Cqui_1.0_pri_paternal.pep.all.fa.gz
+    sum: 49933 6464
+    sha256: 2f4b7585d952b85fa2cd1bb59271c8fc856bc89ad12d83dca3293a81cd2455b9
+    md5: af6783fa9d1bce765140407b437258c2
+    retrieved: "2026-12-06"

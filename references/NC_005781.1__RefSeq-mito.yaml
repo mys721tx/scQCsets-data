@@ -1,0 +1,21 @@
+organism: Drosophila simulans
+taxid: 7240
+assembly:
+  accession: NC_005781.1
+  name: NC_005781.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005781.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila simulans mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005781.1&rettype=gff3&retmode=text
+    file: NC_005781.1.gff3
+    sha256: 6b48b1fd682b18560a9d18d2312a319bfc95507cc502163b20ce2b7607d47994
+    md5: ed043ec997ea6aad6cf13ae37d0b1aee
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Antechinus flavipes
+taxid: 38775
+assembly:
+  accession: GCF_016432865.1
+  name: AdamAnt_v2
+  aliases: [GCA_016432865.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_056379.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38775/GCF_016432865.1-RS_2023_02/GCF_016432865.1_AdamAnt_v2_genomic.gff.gz
+    md5: 1de5bacfc7f72d38e8b5216de00afade
+    sha256: 7b5507aee940db450e9365ca558d2264b6f270ad89340a517a4cfd5977771e52
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38775/GCF_016432865.1-RS_2023_02/GCF_016432865.1_AdamAnt_v2_assembly_report.txt
+    md5: 60a5597aab0cc2a5cf5a77788dbda909
+    sha256: e0aec7745bc043b94cd661beb1db6db49f827d20e0678009f705b4341037dc54
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38775/GCF_016432865.1-RS_2023_02/GCF_016432865.1_AdamAnt_v2_protein.faa.gz
+    md5: 66e653298d5368458627fb7175680321
+    sha256: 60f9e8b19b26da456912063c3e04c463c7035a766f374a46acd851f333f32f8c
+    retrieved: "2026-12-06"

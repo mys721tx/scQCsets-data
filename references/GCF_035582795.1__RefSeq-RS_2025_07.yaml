@@ -1,0 +1,30 @@
+organism: Mycteria americana
+taxid: 33587
+assembly:
+  accession: GCF_035582795.1
+  name: USCA_MyAme_1.0
+  aliases: [GCA_035582795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM069219.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33587/GCF_035582795.1-RS_2025_07/GCF_035582795.1_USCA_MyAme_1.0_genomic.gff.gz
+    md5: 6cca4c7761670a21a9b1381e054e8c56
+    sha256: b2a5687c0b1ba90450045501502d5d4d7cd46f2942bc7816fe23910bce79c1f0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33587/GCF_035582795.1-RS_2025_07/GCF_035582795.1_USCA_MyAme_1.0_assembly_report.txt
+    md5: ede678eeb711b8e1aaea1d9e3e84b96c
+    sha256: 691019a323f80fa4b151d125f812e0593fb11f553e650b3b90fffa6e4d9f4445
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33587/GCF_035582795.1-RS_2025_07/GCF_035582795.1_USCA_MyAme_1.0_protein.faa.gz
+    md5: 18e093bcfa9ecf8f44f5d4f7e197b1e5
+    sha256: e0cf4824a18dc640a5b92c75fb44e2357d0aceb153a5b1175f525a264f0d780c
+    retrieved: "2026-12-06"

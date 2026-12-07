@@ -1,0 +1,30 @@
+organism: Rasamsonia emersonii CBS 393.64
+taxid: 1408163
+assembly:
+  accession: GCA_000968595.1
+  name: ASM96859v1
+  aliases: [GCF_000968595.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota2_collection/rasamsonia_emersonii_cbs_393_64_gca_000968595/Rasamsonia_emersonii_cbs_393_64_gca_000968595.ASM96859v1.63.gff3.gz
+    sum: 4390 1324
+    sha256: 98707c2b1e83d6c0d99e103be26ed25206e24f01a9df86a21d534db59121824d
+    md5: 34040033388bea97b0aa713d9e3ba798
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/968/595/GCA_000968595.1_ASM96859v1/GCA_000968595.1_ASM96859v1_assembly_report.txt
+    md5: 599ee6e0de2c626111423df66a18b2db
+    sha256: 65aa415976155f4ac27c8e562e5996ad6cea4037dfb363cc5843b1225b8ad982
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota2_collection/rasamsonia_emersonii_cbs_393_64_gca_000968595/pep/Rasamsonia_emersonii_cbs_393_64_gca_000968595.ASM96859v1.pep.all.fa.gz
+    sum: 33880 3248
+    sha256: 69d2c9e9529948a596f8faa276e7c094b028c9ba592896e8f9526d1b5702a3ad
+    md5: 0c2421b0161956b8a84378d398e6c191
+    retrieved: "2026-12-07"

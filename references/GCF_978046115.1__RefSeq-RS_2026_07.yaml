@@ -1,0 +1,30 @@
+organism: Saccoglossus kowalevskii
+taxid: 10224
+assembly:
+  accession: GCF_978046115.1
+  name: keSacKowa6.1
+  aliases: [GCA_978046115.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ405236.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10224/GCF_978046115.1-RS_2026_07/GCF_978046115.1_keSacKowa6.1_genomic.gff.gz
+    md5: 24045aed175ff0e1a741f4c4c161daaf
+    sha256: d4b9c72d45d352e5e0dc0addccdf115d150591f5728b955ff290a48615f3bc51
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10224/GCF_978046115.1-RS_2026_07/GCF_978046115.1_keSacKowa6.1_assembly_report.txt
+    md5: c355b6bbda72b4a6d0d90edce85aaa63
+    sha256: ecec2eca1f584014a663d2cbdd178b9b69bc66bafa88ba0ac758902b80ae1c6f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10224/GCF_978046115.1-RS_2026_07/GCF_978046115.1_keSacKowa6.1_protein.faa.gz
+    md5: 289abcf0b9a9b6e9c2498b96da36bc4b
+    sha256: 016826d7ec20a81733fbe508112e8a5bf95e2f53a4d7ae57711cb928feaeae56
+    retrieved: "2026-12-06"

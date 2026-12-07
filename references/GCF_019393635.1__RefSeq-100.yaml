@@ -1,0 +1,30 @@
+organism: Dromiciops gliroides
+taxid: 33562
+assembly:
+  accession: GCF_019393635.1
+  name: mDroGli1.pri
+  aliases: [GCA_019393635.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM033468.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33562/100/GCF_019393635.1_mDroGli1.pri/GCF_019393635.1_mDroGli1.pri_genomic.gff.gz
+    md5: e558da53b2122d005a7e65b3a67620ff
+    sha256: 9e779d35ba8cec7012781a27eecbb0c40a1e9f56fcc234c49755f9d6914317f6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33562/100/GCF_019393635.1_mDroGli1.pri/GCF_019393635.1_mDroGli1.pri_assembly_report.txt
+    md5: f888a6777bd52b8423a7f0f91bf5ffca
+    sha256: e3cd2fdafd5f8f4b5ddf375eb6444f5703525ea458b3e8a6de7d04f07fd3d3a3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33562/100/GCF_019393635.1_mDroGli1.pri/GCF_019393635.1_mDroGli1.pri_protein.faa.gz
+    md5: 863cbc14b198123032f4a7a7a2207cbf
+    sha256: 164bee24998b0a3e32f5da71470f2653ebcb3b00f55f99f66f6c0f1528990e40
+    retrieved: "2026-12-06"

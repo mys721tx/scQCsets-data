@@ -1,0 +1,30 @@
+organism: Hylaeus volcanicus
+taxid: 313075
+assembly:
+  accession: GCA_026283585.1
+  name: UHH_iyHylVolc1.0_haploid
+  aliases: [GCF_026283585.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/hylaeus_volcanicus_gca026283585v1rs/Hylaeus_volcanicus_gca026283585v1rs.UHH_iyHylVolc1.0_haploid.63.gff3.gz
+    sum: 45234 6037
+    sha256: 39065cbdd678f52367221aef045ffacbc88fa4e4dcb0b5ec526359040f96376b
+    md5: 2ce30983490ff2d25fdbc25d65805606
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/026/283/585/GCA_026283585.1_UHH_iyHylVolc1.0_haploid/GCA_026283585.1_UHH_iyHylVolc1.0_haploid_assembly_report.txt
+    md5: edaa48ae55f0285df7ddc1032a50a28d
+    sha256: a727f7b9b4c231cbf8bffaa0d6d2a2677a1944afbca62b1ee9761ef5e6e8e807
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/hylaeus_volcanicus_gca026283585v1rs/pep/Hylaeus_volcanicus_gca026283585v1rs.UHH_iyHylVolc1.0_haploid.pep.all.fa.gz
+    sum: 51879 5658
+    sha256: ee3c5dd5c764a8a70313ec01f25fe24a771b1949aea9d4aff4ec6e523989b167
+    md5: 4a052bc9bdae12725775d442dbb1742b
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Xenopus tropicalis
+taxid: 8364
+assembly:
+  accession: NC_006839.1
+  name: NC_006839.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006839.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Xenopus tropicalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006839.1&rettype=gff3&retmode=text
+    file: NC_006839.1.gff3
+    sha256: 019f7d1b1fddb166e5eae8e9ffc2105ee4d00d65e55005237a1fe6a0bb8df750
+    md5: 12600556e118a890e087c850c3f93fd0
+    retrieved: "2026-12-06"

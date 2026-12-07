@@ -1,0 +1,21 @@
+organism: Lodderomyces beijingensis
+taxid: 1775926
+assembly:
+  accession: NC_087871.1
+  name: NC_087871.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_087871.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lodderomyces beijingensis culture CBS:14171 strain CBS 14171 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_087871.1&rettype=gff3&retmode=text
+    file: NC_087871.1.gff3
+    sha256: 60a947516d1b36bb4474ebb5ae23dcff48cfb7a28ffaca9a38aae5324f0f711d
+    md5: 91af779b6b005e4cdc61ae791f7d70cb
+    retrieved: "2026-12-07"

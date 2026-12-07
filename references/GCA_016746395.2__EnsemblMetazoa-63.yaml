@@ -1,0 +1,30 @@
+organism: Drosophila simulans
+taxid: 7240
+assembly:
+  accession: GCA_016746395.2
+  name: Prin_Dsim_3.1
+  aliases: [GCF_016746395.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_simulans_gca016746395v2rs/Drosophila_simulans_gca016746395v2rs.Prin_Dsim_3.1.63.gff3.gz
+    sum: 63837 4883
+    sha256: 51a6e0059edc8c56ddc67994f614a2e68581b844b36e8d1631ce6c5294696eac
+    md5: 631d65569ba57a4f08d14fab4ec21ffb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/746/395/GCA_016746395.2_Prin_Dsim_3.1/GCA_016746395.2_Prin_Dsim_3.1_assembly_report.txt
+    md5: e0787f8b021c61253d1d37dce74be8f7
+    sha256: 6e6e3e6b5b0c7420daccc01e5a57ca4c0fd614ccfc748f2abd597182b4d95b54
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_simulans_gca016746395v2rs/pep/Drosophila_simulans_gca016746395v2rs.Prin_Dsim_3.1.pep.all.fa.gz
+    sum: 1578 6274
+    sha256: 6c770eb64de6b8480abd3a15391c50905ff95b28622d01cd08769c937c2f2475
+    md5: 3998d4bcca8e87868f75cccb6980e364
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Ostrinia furnacalis
+taxid: 93504
+assembly:
+  accession: NC_056248.1
+  name: NC_056248.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_056248.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ostrinia furnacalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_056248.1&rettype=gff3&retmode=text
+    file: NC_056248.1.gff3
+    sha256: 089cc6e8e32a2b7f18250e54b74eed8ecad2803132b7e55788983382541b2530
+    md5: a4abb3e892736d701518cb1f5638cb6d
+    retrieved: "2026-12-07"

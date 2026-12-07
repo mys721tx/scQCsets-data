@@ -1,0 +1,30 @@
+organism: Phaethon aethereus
+taxid: 37045
+assembly:
+  accession: GCF_964289735.1
+  name: bPhaAeh10.maternal.1
+  aliases: [GCA_964289735.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_028114356.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964289735.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/289/735/GCF_964289735.1_bPhaAeh10.maternal.1/GCF_964289735.1_bPhaAeh10.maternal.1_genomic.gff.gz
+    md5: 91448ce19e88d9cbcf87fb96aee049ff
+    sha256: 4159f297b20cf28166609890aeddb1956118eaf3ee4c73f02b443fd97f374088
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/289/735/GCF_964289735.1_bPhaAeh10.maternal.1/GCF_964289735.1_bPhaAeh10.maternal.1_assembly_report.txt
+    md5: c07e67cc1e5120a994d69ad1be301a6c
+    sha256: b5ccea4995b695278a61c30588ada3561f7c112b5fdab7cfdb0ec2ac38db3cc3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/289/735/GCF_964289735.1_bPhaAeh10.maternal.1/GCF_964289735.1_bPhaAeh10.maternal.1_protein.faa.gz
+    md5: d04822f686a7d36d74b99cc51a1eae98
+    sha256: 751e5c95568c891e936138d76451aa16fa6d7fc2f5206fb2eae675d965b0f4cb
+    retrieved: "2026-12-06"

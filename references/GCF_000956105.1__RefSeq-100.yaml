@@ -1,0 +1,28 @@
+organism: Propithecus coquereli
+taxid: 379532
+assembly:
+  accession: GCF_000956105.1
+  name: Pcoq_1.0
+  aliases: [GCA_000956105.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_011053.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/379532/100/GCF_000956105.1_Pcoq_1.0/GCF_000956105.1_Pcoq_1.0_genomic.gff.gz
+    md5: bdbaf660b95b76d1ba991afbf01a0967
+    sha256: cd223574453c6690fd97cf9b8dc5fb635f92a7a9bf7d952ffdbb3d3ba61733db
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/379532/100/GCF_000956105.1_Pcoq_1.0/GCF_000956105.1_Pcoq_1.0_assembly_report.txt
+    md5: 6ef1f4277d49b7ea9e27f7530a70958c
+    sha256: c1cffe159975f302b6d1087e67bdafabcc174dc7c71533d974df5c55f59ba4f5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/379532/100/GCF_000956105.1_Pcoq_1.0/GCF_000956105.1_Pcoq_1.0_protein.faa.gz
+    md5: 58778e044e049dd938b033bd0644bdf3
+    sha256: 3a4c9d9c56505d4216e841e7911cb0083f9cd3cb53ef8ecedbdd2b67c5739b21
+    retrieved: "2026-12-07"

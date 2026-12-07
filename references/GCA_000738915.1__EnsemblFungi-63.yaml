@@ -1,0 +1,30 @@
+organism: Nematocida ausubeli
+taxid: 1913371
+assembly:
+  accession: GCA_000738915.1
+  name: Nema_sp_1_ERTm6_V2
+  aliases: [GCF_000738915.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_microsporidia1_collection/nematocida_sp_1_ertm6_gca_000738915/Nematocida_sp_1_ertm6_gca_000738915.Nema_sp_1_ERTm6_V2.63.gff3.gz
+    sum: 41791 139
+    sha256: 569c6f4280e24c3aacf90283f67ba48ba5e213795615dfa4cdb7ac71f85646d3
+    md5: 6b68232014a8d33fb4809d5dcabf93e2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/738/915/GCA_000738915.1_Nema_sp_1_ERTm6_V2/GCA_000738915.1_Nema_sp_1_ERTm6_V2_assembly_report.txt
+    md5: 57f5047bd39f8bed86faf7dc8b6a2aea
+    sha256: 14d00ed84e41efd951464607ea05d6143d4f3e7df415b21e301132ca0be0d404
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_microsporidia1_collection/nematocida_sp_1_ertm6_gca_000738915/pep/Nematocida_sp_1_ertm6_gca_000738915.Nema_sp_1_ERTm6_V2.pep.all.fa.gz
+    sum: 25162 642
+    sha256: 3b7e7c2d75486fd6c285484c435ab9d88f350371d4ddc7cd038229a468a6c9c5
+    md5: e339042733485d6188ab327dfe46777b
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Drosophila simulans
+taxid: 7240
+assembly:
+  accession: GCF_016746395.2
+  name: Prin_Dsim_3.1
+  aliases: [GCA_016746395.2]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM028646.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7240/103/GCF_016746395.2_Prin_Dsim_3.1/GCF_016746395.2_Prin_Dsim_3.1_genomic.gff.gz
+    md5: 0347379d2cc0585a05cc1252d9c7cf97
+    sha256: ebf7ad0352bfd110dd7f5596227246f20ffde3c2b69b2db78197870371636d4e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7240/103/GCF_016746395.2_Prin_Dsim_3.1/GCF_016746395.2_Prin_Dsim_3.1_assembly_report.txt
+    md5: e0787f8b021c61253d1d37dce74be8f7
+    sha256: 6e6e3e6b5b0c7420daccc01e5a57ca4c0fd614ccfc748f2abd597182b4d95b54
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7240/103/GCF_016746395.2_Prin_Dsim_3.1/GCF_016746395.2_Prin_Dsim_3.1_protein.faa.gz
+    md5: 89ae2c33bd8b4a23035e9c543e4e9db4
+    sha256: fae8d12fae00b1f873e02b917cff93ca3d80c4831c8ea24d04f4892870d70372
+    retrieved: "2026-12-06"

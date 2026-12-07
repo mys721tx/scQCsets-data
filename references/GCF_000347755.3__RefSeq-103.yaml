@@ -1,0 +1,28 @@
+organism: Ceratitis capitata
+taxid: 7213
+assembly:
+  accession: GCF_000347755.3
+  name: Ccap_2.1
+  aliases: [GCA_000347755.4]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: NC_000857.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7213/103/GCF_000347755.3_Ccap_2.1/GCF_000347755.3_Ccap_2.1_genomic.gff.gz
+    md5: e5f9fcb4a8e2fac867f79200e7fc47fe
+    sha256: 99506f6eaa76ecff8470f413d047e01f192ffdd88c4bd15bb931ada67d70fd5f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7213/103/GCF_000347755.3_Ccap_2.1/GCF_000347755.3_Ccap_2.1_assembly_report.txt
+    md5: 4993f5c6c90adaf1fa0778ffab016b81
+    sha256: 1f090cbfe3cc0b031572d1883bda527d8bbe422c89a3c7c3215d016740ce2c84
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7213/103/GCF_000347755.3_Ccap_2.1/GCF_000347755.3_Ccap_2.1_protein.faa.gz
+    md5: 35c29bc97cfc8077530d76fafdcfb22c
+    sha256: 437ab13005410070019f0fd8e4acf0ceb7a4a48501aa745aec1436aa4c0d6314
+    retrieved: "2026-12-06"

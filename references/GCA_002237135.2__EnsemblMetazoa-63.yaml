@@ -1,0 +1,30 @@
+organism: Teleopsis dalmanni
+taxid: 139649
+assembly:
+  accession: GCA_002237135.2
+  name: ASM223713v2
+  aliases: [GCF_002237135.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/teleopsis_dalmanni/Teleopsis_dalmanni.ASM223713v2.63.gff3.gz
+    sum: 25448 6519
+    sha256: 09aaf286b259a4095b749dd5a74027102b9dc5cc3ac55957545dfcb06c13d803
+    md5: 651833cc9e4f905071fecb18ec32f190
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/237/135/GCA_002237135.2_ASM223713v2/GCA_002237135.2_ASM223713v2_assembly_report.txt
+    md5: 174d1a08e7bebaf29971de26494a56d8
+    sha256: d48ecaf80886aed63425063b337bcaa87fb5cc7c154c0d94239bee6f729dd946
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/teleopsis_dalmanni/pep/Teleopsis_dalmanni.ASM223713v2.pep.all.fa.gz
+    sum: 49291 9454
+    sha256: f5a28d1d031493097333aadf2893dc161b7b30f987569475f77ec48621280fd1
+    md5: ba2c084f3a94207cfd4f021b0d60d77d
+    retrieved: "2026-12-07"

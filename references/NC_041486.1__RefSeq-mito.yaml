@@ -1,0 +1,21 @@
+organism: Elephantulus edwardii
+taxid: 28737
+assembly:
+  accession: NC_041486.1
+  name: NC_041486.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_041486.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Elephantulus edwardii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_041486.1&rettype=gff3&retmode=text
+    file: NC_041486.1.gff3
+    sha256: 406ce3017fd31a22b967893aa5d362fa00a7d94e199adc175910b860df8d71c5
+    md5: f9db4289cba437407626d3a4ab82b49d
+    retrieved: "2026-12-06"

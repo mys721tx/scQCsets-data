@@ -1,0 +1,30 @@
+organism: Rhodotorula graminis WP1
+taxid: 578459
+assembly:
+  accession: GCA_001329695.1
+  name: Rhoba1_1
+  aliases: [GCF_001329695.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/rhodotorula_graminis_wp1_gca_001329695/Rhodotorula_graminis_wp1_gca_001329695.Rhoba1_1.63.gff3.gz
+    sum: 38821 1365
+    sha256: eb0154dc07b602e44c123d532a942d459bb24b4d5a87a2654d14bb92a78ec30d
+    md5: 250657f5ff9333cda901485b9faf5f7e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/329/695/GCA_001329695.1_Rhoba1_1/GCA_001329695.1_Rhoba1_1_assembly_report.txt
+    md5: 076141478f6a94cb94b05f1bd79ed3fa
+    sha256: 4db7967be6f2128f159ad0b15b624114918695ee051ddd55eb075f0ba499b261
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/rhodotorula_graminis_wp1_gca_001329695/pep/Rhodotorula_graminis_wp1_gca_001329695.Rhoba1_1.pep.all.fa.gz
+    sum: 27184 2338
+    sha256: 15bd6888b0980826f0e6414528f2e735ad3ca8cd8179ad40242c3146122d6eb4
+    md5: 99c3ac6f6c3b3eb40bfde9413154b22e
+    retrieved: "2026-12-06"

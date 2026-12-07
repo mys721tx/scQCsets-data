@@ -1,0 +1,32 @@
+organism: Rhizopus delemar RA 99-880
+taxid: 246409
+assembly:
+  accession: GCA_000149305.1
+  name: RO3
+  aliases: [GCF_000149305.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_mucoromycota1_collection/rhizopus_delemar_ra_99_880_gca_000149305/Rhizopus_delemar_ra_99_880_gca_000149305.RO3.63.gff3.gz
+    sum: 32148 1977
+    sha256: ea69f1b5e5d2dc65e3225ccb720bc1063ee2cd3d3e83d2d7cffc2ba168769f7e
+    md5: 6d75ef4ef13181b574c2e3c234468d9d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/149/305/GCA_000149305.1_RO3/GCA_000149305.1_RO3_assembly_report.txt
+    md5: 18d98cdf211a7e1d440be9bc63b0cffe
+    sha256: 196f71688a2e56d2980dc7e68115c146522f32ba03bff519def70afdd5aaaf00
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_mucoromycota1_collection/rhizopus_delemar_ra_99_880_gca_000149305/pep/Rhizopus_delemar_ra_99_880_gca_000149305.RO3.pep.all.fa.gz
+    sum: 13679 4072
+    sha256: 59beb9899a32d397f99bc3df4e38dfbb1a057fc4c054c79d637156338ee14948
+    md5: 8ed4d9408d859bc8c71e7f18abda0681
+    retrieved: "2026-12-07"

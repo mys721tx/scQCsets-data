@@ -1,0 +1,28 @@
+organism: Asterias amurensis
+taxid: 7602
+assembly:
+  accession: GCF_032118995.1
+  name: ASM3211899v1
+  aliases: [GCA_032118995.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_006665.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7602/GCF_032118995.1-RS_2025_03/GCF_032118995.1_ASM3211899v1_genomic.gff.gz
+    md5: b4940904feee0ec6451a3c6eea83f06e
+    sha256: 7b9395024d7f2713381dba7ade75cad6497d3c07592b0382da5325b2ebac741e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7602/GCF_032118995.1-RS_2025_03/GCF_032118995.1_ASM3211899v1_assembly_report.txt
+    md5: e76fc20e03f4f329425fdc794489b833
+    sha256: 9f38f3ca6723ef7f8ca5b1f4be0e1cd2efd12778af74a9d448d3429cae17259c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7602/GCF_032118995.1-RS_2025_03/GCF_032118995.1_ASM3211899v1_protein.faa.gz
+    md5: fcc447d89f00dd3a4260174aa9e2c665
+    sha256: e5d3b089837cc0205215d466f3362a7019c806974dd0794d23f716a52e18ab59
+    retrieved: "2026-12-06"

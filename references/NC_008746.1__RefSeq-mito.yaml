@@ -1,0 +1,21 @@
+organism: Oncorhynchus masou ishikawae
+taxid: 8021
+assembly:
+  accession: NC_008746.1
+  name: NC_008746.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008746.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus masou ishikawae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008746.1&rettype=gff3&retmode=text
+    file: NC_008746.1.gff3
+    sha256: d160799fa7730d88498e2402e456a0dd02d5efb3f203628b4665788af0b3d8bd
+    md5: cbb096e6802ff64ef567623abd8f1ff8
+    retrieved: "2026-12-06"

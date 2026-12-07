@@ -1,0 +1,30 @@
+organism: Coregonus clupeaformis
+taxid: 59861
+assembly:
+  accession: GCF_020615455.1
+  name: ASM2061545v1
+  aliases: [GCA_020615455.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM036501.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59861/101/GCF_020615455.1_ASM2061545v1/GCF_020615455.1_ASM2061545v1_genomic.gff.gz
+    md5: 722472fd1133c4f3de33c5ba78f34f05
+    sha256: 16cf69bb3ccc583451f51f383212f51274652c31c83bdf8375a5531b6323f8fc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59861/101/GCF_020615455.1_ASM2061545v1/GCF_020615455.1_ASM2061545v1_assembly_report.txt
+    md5: 03b418756615fb6b961f01b53c779a18
+    sha256: ebcefd9345b9a2f30ff9c5f75d63d36e0f37a4e0e664cbe52bee7e1f6340be8d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/59861/101/GCF_020615455.1_ASM2061545v1/GCF_020615455.1_ASM2061545v1_protein.faa.gz
+    md5: 25d5d7e6cde1609697122151c3005ed9
+    sha256: 4a5bc35b9de4f139d0c94a74df40f2878056c7bc2a5585ce40154a02c67efb71
+    retrieved: "2026-12-07"

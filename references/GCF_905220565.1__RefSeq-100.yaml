@@ -1,0 +1,30 @@
+organism: Melitaea cinxia
+taxid: 113334
+assembly:
+  accession: GCF_905220565.1
+  name: ilMelCinx1.1
+  aliases: [GCA_905220565.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome HG992240.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/113334/100/GCF_905220565.1_ilMelCinx1.1/GCF_905220565.1_ilMelCinx1.1_genomic.gff.gz
+    md5: 6e61ce347feeba4685d9834ae99f1dfc
+    sha256: d396ced591f255f61af372d880c452918402131d9a38848355986b8da7704974
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/113334/100/GCF_905220565.1_ilMelCinx1.1/GCF_905220565.1_ilMelCinx1.1_assembly_report.txt
+    md5: b29798ccc04386a13537dcd62fa16bb5
+    sha256: a8abe79c922df3d978036a55de960397a80c799a481449b6f2840231203befc8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/113334/100/GCF_905220565.1_ilMelCinx1.1/GCF_905220565.1_ilMelCinx1.1_protein.faa.gz
+    md5: e2be88bde56e23368c5bd49d749ccea9
+    sha256: 8842f568365afd17d87f2607b66826787b084cf2c47bfee55f20840638483e43
+    retrieved: "2026-12-07"

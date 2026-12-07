@@ -1,0 +1,28 @@
+organism: Rhinopithecus bieti
+taxid: 61621
+assembly:
+  accession: GCF_001698545.2
+  name: ASM169854v2
+  aliases: [GCA_001698545.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: NC_015486.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61621/GCF_001698545.2-RS_2026_05/GCF_001698545.2_ASM169854v2_genomic.gff.gz
+    md5: 5a0fa3e3885453639456e9d3a1376762
+    sha256: f5f396b3948b2238611263c82428eed25bab1c61e923cde0a7073d57db3401be
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61621/GCF_001698545.2-RS_2026_05/GCF_001698545.2_ASM169854v2_assembly_report.txt
+    md5: 6102e87f26911f5dd9fa538384124a39
+    sha256: 01b7164e6ca7da9bd164521eae2f3cb90a90c1282528c804ab2001810c1e17ec
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/61621/GCF_001698545.2-RS_2026_05/GCF_001698545.2_ASM169854v2_protein.faa.gz
+    md5: 12e772ae4aaa0b8f7c28cd698ee8cc56
+    sha256: ffcc6aff680f4a84df2a4f5471803157fb02bcc1d69aa52667f4590ffd785946
+    retrieved: "2026-12-07"

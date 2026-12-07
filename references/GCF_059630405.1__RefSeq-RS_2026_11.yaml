@@ -1,0 +1,30 @@
+organism: Aposthonia ceylonica
+taxid: 1208763
+assembly:
+  accession: GCF_059630405.1
+  name: ASM5963040v1
+  aliases: [GCA_059630405.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1208763/GCF_059630405.1-RS_2026_11/GCF_059630405.1_ASM5963040v1_genomic.gff.gz
+    md5: 778f5c14567ce43ee1828e6899d35b38
+    sha256: ce284d9e4aaa3a93cdaca64fac022a03a11851ecd7a07a86ee05993868c5381f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1208763/GCF_059630405.1-RS_2026_11/GCF_059630405.1_ASM5963040v1_assembly_report.txt
+    md5: 4fb6f278b6ef3919f0a1f247783f3271
+    sha256: b94380d7286948ebd09e79466165e8b7c883293371a4cd5850f102a2af547607
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1208763/GCF_059630405.1-RS_2026_11/GCF_059630405.1_ASM5963040v1_protein.faa.gz
+    md5: 814209eb4e8a752197cd1a225edc654c
+    sha256: b9b9ec0ad379a9420254d7ec2f4bb3106638d043cc3c884f7eccf3374cbd0d50
+    retrieved: "2026-12-07"

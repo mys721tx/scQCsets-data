@@ -1,0 +1,21 @@
+organism: Dama dama
+taxid: 30532
+assembly:
+  accession: NC_020700.1
+  name: NC_020700.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020700.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dama dama isolate CYTO mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020700.1&rettype=gff3&retmode=text
+    file: NC_020700.1.gff3
+    sha256: d689ea1944f4cfea7d2941fe7622a66357d45124789529615e1517da4665757b
+    md5: 31dd44b06847c03968628131173ade39
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Anolis sagrei
+taxid: 38937
+assembly:
+  accession: GCF_037176765.1
+  name: rAnoSag1.mat
+  aliases: [GCA_037176765.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38937/GCF_037176765.1-RS_2024_08/GCF_037176765.1_rAnoSag1.mat_genomic.gff.gz
+    md5: 3b01602aa2fe7da156cfaf9553c98110
+    sha256: d830c426536f7c18ae50a1d5f208a4c0d117819a6f78d5c493063c8ec9f4fed3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38937/GCF_037176765.1-RS_2024_08/GCF_037176765.1_rAnoSag1.mat_assembly_report.txt
+    md5: b12f1d84b467e55c5470e2547a7b898b
+    sha256: 9bae6154480e21f1cadca22efb973377b324e5c14f4c324c7ede8a963dd90249
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38937/GCF_037176765.1-RS_2024_08/GCF_037176765.1_rAnoSag1.mat_protein.faa.gz
+    md5: 5327f069ee6b99ac778abc759807568f
+    sha256: 3298feb3b45db3a75cf60b7ca335d1421625da988e18dfc42bf7a7c73979800e
+    retrieved: "2026-12-06"

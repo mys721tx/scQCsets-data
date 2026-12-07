@@ -1,0 +1,30 @@
+organism: Condylura cristata
+taxid: 143302
+assembly:
+  accession: GCF_000260355.1
+  name: ConCri1.0
+  aliases: [GCA_000260355.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143302/101/GCF_000260355.1_ConCri1.0/GCF_000260355.1_ConCri1.0_genomic.gff.gz
+    md5: 9720b7839c49c55ee7fc36b52545836f
+    sha256: 6fbcc6b587f1fe2a1bb1a3affa275ffedd0cc38f33b533fff13fcb5ffc2c1cef
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143302/101/GCF_000260355.1_ConCri1.0/GCF_000260355.1_ConCri1.0_assembly_report.txt
+    md5: 6b603a27e67443ae6d64ee751850363d
+    sha256: 4dd06fe9f6c516ce4e3f1a1f8340e6bf4ca7f79203359a4f64082b1fc307527a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143302/101/GCF_000260355.1_ConCri1.0/GCF_000260355.1_ConCri1.0_protein.faa.gz
+    md5: 5a68e3bc2192a8684471abcd1e44b7bb
+    sha256: 6d7266097a2a5cb7162e8bd636e3cb1d56dd8d99b8ee48f4171a433939222da0
+    retrieved: "2026-12-07"

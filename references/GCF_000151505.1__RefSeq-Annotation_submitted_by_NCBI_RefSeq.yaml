@@ -1,0 +1,31 @@
+organism: Trichophyton verrucosum HKI 0517
+taxid: 663202
+assembly:
+  accession: GCF_000151505.1
+  name: ASM15150v1
+  aliases: [GCA_000151505.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/505/GCF_000151505.1_ASM15150v1/GCF_000151505.1_ASM15150v1_genomic.gff.gz
+    md5: 8cad775e52d4e961a153ae1099b3979f
+    sha256: 51839c09a7e8ececb08507a55c874e715492e47f0705c365da0056bc94b23b7d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/505/GCF_000151505.1_ASM15150v1/GCF_000151505.1_ASM15150v1_assembly_report.txt
+    md5: bcf1f55ebfc2d8f86b936a1f8eb65dd5
+    sha256: f994ccccbcdcd6ec4e2e9a851496b715430ce3c55c40fc9949c946ba6e2ce9a6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/505/GCF_000151505.1_ASM15150v1/GCF_000151505.1_ASM15150v1_protein.faa.gz
+    md5: 4ae3ac16a8eea96b491c210158385bba
+    sha256: 462b0107f463be7830e84d691ae6c6422f1c9584e7bdc7c0c72c011e1dc8245e
+    retrieved: "2026-12-07"

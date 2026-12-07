@@ -1,0 +1,31 @@
+organism: Micromys minutus
+taxid: 13151
+assembly:
+  accession: GCF_963924665.1
+  name: mMicMin1.1
+  aliases: [GCA_963924665.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963924665.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ004814.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/924/665/GCF_963924665.1_mMicMin1.1/GCF_963924665.1_mMicMin1.1_genomic.gff.gz
+    md5: 78d8775570576a12260aa3e28ecadb8c
+    sha256: 2b3606f87bb874fe01ad80225eb21ea8da05a8c5e6f64b16458e2d1167746367
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/924/665/GCF_963924665.1_mMicMin1.1/GCF_963924665.1_mMicMin1.1_assembly_report.txt
+    md5: f22c83b6180b03c794fab0ac6732ee64
+    sha256: 4529e1931a063ee44638bae2019e6bc024571a1b335904b6c54153644915ed69
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/924/665/GCF_963924665.1_mMicMin1.1/GCF_963924665.1_mMicMin1.1_protein.faa.gz
+    md5: ccfd24fb3268cbfa946559f5ae0ec6f8
+    sha256: 1e6d1f11123c9e3f514a84ce6ed63b634df1c11d1460bbcd8aa214f4b120b807
+    retrieved: "2026-12-06"

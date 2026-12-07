@@ -1,0 +1,31 @@
+organism: Fusarium falciforme
+taxid: 195108
+assembly:
+  accession: GCF_026873545.1
+  name: ASM2687354v1
+  aliases: [GCA_026873545.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Academia_Sinica
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Academia Sinica. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/873/545/GCF_026873545.1_ASM2687354v1/GCF_026873545.1_ASM2687354v1_genomic.gff.gz
+    md5: 1b12678ad0b0d941e318805b4608040d
+    sha256: fb5d88bbb504e2f4794cad16db90e3a36ef83b685b001580b6b45c0fefbc87e9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/873/545/GCF_026873545.1_ASM2687354v1/GCF_026873545.1_ASM2687354v1_assembly_report.txt
+    md5: 47af3d982844a5efc7c1d488e80d9e63
+    sha256: 78e722061ef9ca21d50c8c9c19763a4331053d147339a361a9532f016629f4ef
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/026/873/545/GCF_026873545.1_ASM2687354v1/GCF_026873545.1_ASM2687354v1_protein.faa.gz
+    md5: 8235395f46f753fbef0a3c7f13f3da01
+    sha256: 08a2bf993055e5c7454a51a8530c07ff802812bba044f377c59b0991dd5010fa
+    retrieved: "2026-12-07"

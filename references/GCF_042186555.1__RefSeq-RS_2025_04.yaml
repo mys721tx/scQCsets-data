@@ -1,0 +1,28 @@
+organism: Aquarana catesbeiana
+taxid: 8400
+assembly:
+  accession: GCF_042186555.1
+  name: ASM4218655v1
+  aliases: [GCA_042186555.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_022696.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8400/GCF_042186555.1-RS_2025_04/GCF_042186555.1_ASM4218655v1_genomic.gff.gz
+    md5: c591e6eb67f1eb6daead25af259e16a1
+    sha256: ae81583303e2ce88f05a6dd8b823d3d63936dd0102cf7d6196ddbff30e93a17c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8400/GCF_042186555.1-RS_2025_04/GCF_042186555.1_ASM4218655v1_assembly_report.txt
+    md5: c4ec2b8b8936d3ea3a5c5ccd200db903
+    sha256: 1a49894760828da247b21878566157ae55db433a19e3184d79a14fb3bef02988
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8400/GCF_042186555.1-RS_2025_04/GCF_042186555.1_ASM4218655v1_protein.faa.gz
+    md5: 2b0091eee3c8ad28f0565733c5db60e1
+    sha256: 8a4f2c4c322bef31a5f6e268508a3aa06392e2507e1f58998779c47318c53330
+    retrieved: "2026-12-06"

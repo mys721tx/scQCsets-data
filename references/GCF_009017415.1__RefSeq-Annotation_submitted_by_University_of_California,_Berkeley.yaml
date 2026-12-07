@@ -1,0 +1,31 @@
+organism: Aspergillus flavus
+taxid: 5059
+assembly:
+  accession: GCF_009017415.1
+  name: ASM901741v1
+  aliases: [GCA_009017415.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_California,_Berkeley
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of California, Berkeley. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/017/415/GCF_009017415.1_ASM901741v1/GCF_009017415.1_ASM901741v1_genomic.gff.gz
+    md5: e5045a0a0fcfc675bae2c8ab0c7e907b
+    sha256: 772e2b7073d31c3b4238bd2da8055530ff3d47059ad3e62f85574165164d705d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/017/415/GCF_009017415.1_ASM901741v1/GCF_009017415.1_ASM901741v1_assembly_report.txt
+    md5: c15ea0958122bc5de6c85094c7a0b929
+    sha256: 9ef716a9831bcf41629e2ec19e0dae8f5700a326a7584428322a79884d607717
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/017/415/GCF_009017415.1_ASM901741v1/GCF_009017415.1_ASM901741v1_protein.faa.gz
+    md5: 5a3a9090281e0ce3a308e478f559eb36
+    sha256: f2490d2195f4c3c4fb0738b49b94094bf28923dda2f6088bd140bf681923237c
+    retrieved: "2026-12-06"

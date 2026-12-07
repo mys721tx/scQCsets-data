@@ -1,0 +1,28 @@
+organism: Triplophysa dalaica
+taxid: 1582913
+assembly:
+  accession: GCF_015846415.1
+  name: ASM1584641v1
+  aliases: [GCA_015846415.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: NC_037925.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1582913/GCF_015846415.1-RS_2023_06/GCF_015846415.1_ASM1584641v1_genomic.gff.gz
+    md5: ce270d50f9bd92906450abfcdcafbd64
+    sha256: 0610e5c73bfa81df7c6e8db2dd8fde38f5af4463d08dc205f271ba6920b60636
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1582913/GCF_015846415.1-RS_2023_06/GCF_015846415.1_ASM1584641v1_assembly_report.txt
+    md5: 1eb62e8348e20f07640a3993fb23aa61
+    sha256: cd1d41ae07bf71e64e8308e5a005fe0f5fd4d209b6e611ebc03d7b901255e459
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1582913/GCF_015846415.1-RS_2023_06/GCF_015846415.1_ASM1584641v1_protein.faa.gz
+    md5: 7d3406d6e4a73c019e397ce291bd8f79
+    sha256: 03bb332f47b49ac5327c499c75a78b514eaa4a837d5c58e121e3af250836b43d
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Pteropus vampyrus
+taxid: 132908
+assembly:
+  accession: GCF_000151845.1
+  name: Pvam_2.0
+  aliases: [GCA_000151845.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/132908/101/GCF_000151845.1_Pvam_2.0/GCF_000151845.1_Pvam_2.0_genomic.gff.gz
+    md5: 74abd851b4d59d3f81456934a4cfd0a9
+    sha256: ed327d61fa7ac99d2802d483f83e29e3ddbe9a69d012141f833ac027a3c8479d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/132908/101/GCF_000151845.1_Pvam_2.0/GCF_000151845.1_Pvam_2.0_assembly_report.txt
+    md5: 4d9bb87fe0335f17b67fd69c2e9fb672
+    sha256: 23a73328f9274b5f5be749f415807ba04f2fcd34a30263bb5d4378e7f5f93580
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/132908/101/GCF_000151845.1_Pvam_2.0/GCF_000151845.1_Pvam_2.0_protein.faa.gz
+    md5: b85bcc88bd298deaf8db550b8fd0bd25
+    sha256: 514d316f68481e19b304ee69bb769ca7e0a637e988f0248813c98d8d83603f67
+    retrieved: "2026-12-07"

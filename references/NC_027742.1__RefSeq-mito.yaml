@@ -1,0 +1,21 @@
+organism: Fukomys damarensis
+taxid: 885580
+assembly:
+  accession: NC_027742.1
+  name: NC_027742.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027742.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fukomys damarensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027742.1&rettype=gff3&retmode=text
+    file: NC_027742.1.gff3
+    sha256: aa33109ba1d34785e4a71fa41e6da9e0de0074b0d399ef4cc5a246193e942048
+    md5: 1a4f3eb56a6298a9ede217742bec3e81
+    retrieved: "2026-12-07"

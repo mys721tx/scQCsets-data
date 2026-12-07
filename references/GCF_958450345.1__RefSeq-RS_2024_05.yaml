@@ -1,0 +1,30 @@
+organism: Calliphora vicina
+taxid: 7373
+assembly:
+  accession: GCF_958450345.1
+  name: idCalVici1.1
+  aliases: [GCA_958450345.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY288238.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7373/GCF_958450345.1-RS_2024_05/GCF_958450345.1_idCalVici1.1_genomic.gff.gz
+    md5: c2544aa69fb611eb12a2761866e15aa0
+    sha256: 52cc763b827c519a709b58f9a69259f34d4cadeeae378545b7a9ab192aa25988
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7373/GCF_958450345.1-RS_2024_05/GCF_958450345.1_idCalVici1.1_assembly_report.txt
+    md5: 825880d0f48331135437309b192748a2
+    sha256: 2e37f4ff4a00ee5101acee3ff9b019ae87bb27e11d01c6c222c6130c0b33fe08
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7373/GCF_958450345.1-RS_2024_05/GCF_958450345.1_idCalVici1.1_protein.faa.gz
+    md5: c9c444edb56737cb506608fe567feed0
+    sha256: b98910b301000052fbefb012f23d5c95444f32446fdec03efc9e55e62ddd3ff4
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Calliphora vicina
+taxid: 7373
+assembly:
+  accession: NC_019639.1
+  name: NC_019639.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_019639.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Calliphora vicina mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_019639.1&rettype=gff3&retmode=text
+    file: NC_019639.1.gff3
+    sha256: 129fcce8663e5d44a1554cc8581114f3c870df0637cdba80602791aa4682a5ca
+    md5: 8bd91b7c5d131c5490a3757181827922
+    retrieved: "2026-12-06"

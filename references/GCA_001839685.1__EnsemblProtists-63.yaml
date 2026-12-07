@@ -1,0 +1,32 @@
+organism: Tritrichomonas foetus
+taxid: 1144522
+assembly:
+  accession: GCA_001839685.1
+  name: ASM183968v1
+  aliases: []
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_001839685.1. The RefSeq assembly pairs with GCA_001839685.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_parabasalia1_collection/tritrichomonas_foetus_gca_001839685/Tritrichomonas_foetus_gca_001839685.ASM183968v1.63.gff3.gz
+    sum: 26474 1688
+    sha256: 97bfdcc5c68d1b5dcb18245771b478030c20ebb11d449b98f50a673977b66788
+    md5: 907169764aa15b5f4266169b127987c1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/839/685/GCA_001839685.1_ASM183968v1/GCA_001839685.1_ASM183968v1_assembly_report.txt
+    md5: 9d827aafc3e41e66d50769031df86b0c
+    sha256: c2df89e773eb773948cec091d896d7827fb0137491f4c04da0a75713ca1bbad6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_parabasalia1_collection/tritrichomonas_foetus_gca_001839685/pep/Tritrichomonas_foetus_gca_001839685.ASM183968v1.pep.all.fa.gz
+    sum: 4788 8670
+    sha256: c86ae599816891b1e337fd067e97fa4db2ec397ace0521b3fe077648736be1d5
+    md5: 9f45c511fa05ce6685a435cfe5a9d223
+    retrieved: "2026-12-07"

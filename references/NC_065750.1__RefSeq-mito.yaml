@@ -1,0 +1,21 @@
+organism: Chionomys nivalis
+taxid: 269649
+assembly:
+  accession: NC_065750.1
+  name: NC_065750.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065750.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chionomys nivalis voucher 386 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065750.1&rettype=gff3&retmode=text
+    file: NC_065750.1.gff3
+    sha256: c8ea34a235e15f3608ea136673a597e71f75ad8a3c8ce1bf110d75de6379d640
+    md5: 50a06ed219b432dfac7b47d35a08b1af
+    retrieved: "2026-12-07"

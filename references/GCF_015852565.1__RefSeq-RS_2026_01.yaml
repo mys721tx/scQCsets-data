@@ -1,0 +1,30 @@
+organism: Branchiostoma floridae x Branchiostoma japonicum
+taxid: 2700039
+assembly:
+  accession: GCF_015852565.1
+  name: bf_hap-2
+  aliases: [GCA_015852565.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2700039/GCF_015852565.1-RS_2026_01/GCF_015852565.1_bf_hap-2_genomic.gff.gz
+    md5: e2e88e91521edae42fc4e95fcdf11aaa
+    sha256: 29011ee49b883963b823f8a3d41349b65496704e26e4c0fdcf57d2eb3ab1bbe5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2700039/GCF_015852565.1-RS_2026_01/GCF_015852565.1_bf_hap-2_assembly_report.txt
+    md5: 50792d26108f7a026b4af3cbac39b58d
+    sha256: babf1bde112fba190ed4bfff381905fdf86217dbdce83a17b704c4d092406fd2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2700039/GCF_015852565.1-RS_2026_01/GCF_015852565.1_bf_hap-2_protein.faa.gz
+    md5: bb760adb9a5420ae27ca527a182ab45f
+    sha256: 261bbedda112a9974e0f72e9e6c4ea70aa11819f499362fdc5f402f163fc59e6
+    retrieved: "2026-12-07"

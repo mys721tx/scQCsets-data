@@ -1,0 +1,30 @@
+organism: Drosophila sulfurigaster albostrigata
+taxid: 89887
+assembly:
+  accession: GCF_023558435.1
+  name: ASM2355843v2
+  aliases: [GCA_023558435.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAJOLL010000029.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89887/GCF_023558435.1-RS_2024_01/GCF_023558435.1_ASM2355843v2_genomic.gff.gz
+    md5: 4d0e10787f6aa9b5a94baa335588b207
+    sha256: ba63dbd65b78174f11b6cecaf23aaab60967b532cfe21f618d608f2ea536547f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89887/GCF_023558435.1-RS_2024_01/GCF_023558435.1_ASM2355843v2_assembly_report.txt
+    md5: 349317c4779cdeac7bcae75415d7846a
+    sha256: 588e163dff5e255649b91b4ae26b42fabc22ffc4d8c13df5e5d60f5babae1fb4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89887/GCF_023558435.1-RS_2024_01/GCF_023558435.1_ASM2355843v2_protein.faa.gz
+    md5: 22d1cae826c314433a788a74581a31d7
+    sha256: b9989b989ac77a1239b36e4f52fe92ad52c59bf48a793bc7e17d966e2eb67013
+    retrieved: "2026-12-07"

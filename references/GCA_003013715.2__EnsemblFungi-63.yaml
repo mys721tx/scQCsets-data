@@ -1,0 +1,30 @@
+organism: Candidozyma auris
+taxid: 498019
+assembly:
+  accession: GCA_003013715.2
+  name: ASM301371v2
+  aliases: [GCF_003013715.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/candida_auris_gca_003013715/Candida_auris_gca_003013715.ASM301371v2.63.gff3.gz
+    sum: 1559 329
+    sha256: fde78f6bd26705207329f0f12f2e3e63c92f2a2f110919913f86513d348a24fc
+    md5: d887778a2fd0e496fcfb9d0873e39240
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/013/715/GCA_003013715.2_ASM301371v2/GCA_003013715.2_ASM301371v2_assembly_report.txt
+    md5: dda38d621ec02845cb06e2c7f9936ef0
+    sha256: 8d22198487980030346092d5560946a810431b797ace05982ff650bcee6d8aa5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/candida_auris_gca_003013715/pep/Candida_auris_gca_003013715.ASM301371v2.pep.all.fa.gz
+    sum: 25303 1759
+    sha256: 17e83be969ec06237f7bc7d5d5728763eafac90fe8a6e194b75ea07a4f156135
+    md5: f03ee5c0f3c56b56711a9b2a7745c196
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Seriola dumerili
+taxid: 41447
+assembly:
+  accession: NC_016870.1
+  name: NC_016870.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016870.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Seriola dumerili mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016870.1&rettype=gff3&retmode=text
+    file: NC_016870.1.gff3
+    sha256: a625f7737822886f48c7b042d3966514bf615c2b28f4585495434916cdda31eb
+    md5: b476d9ccacb96cb1d241e6b1583cb378
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Schistosoma haematobium
+taxid: 6185
+assembly:
+  accession: NC_008074.1
+  name: NC_008074.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008074.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schistosoma haematobium mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008074.1&rettype=gff3&retmode=text
+    file: NC_008074.1.gff3
+    sha256: 74ac500a16c835d07d01414d5e4d81583fbe0f10c2f09b77b0bf5e7f7f6d1900
+    md5: 63cec435bdc06837786a746805922d32
+    retrieved: "2026-12-06"

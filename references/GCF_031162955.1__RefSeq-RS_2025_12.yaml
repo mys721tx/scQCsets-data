@@ -1,0 +1,28 @@
+organism: Sander vitreus
+taxid: 283036
+assembly:
+  accession: GCF_031162955.1
+  name: sanVit1
+  aliases: [GCA_031162955.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NC_028285.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/283036/GCF_031162955.1-RS_2025_12/GCF_031162955.1_sanVit1_genomic.gff.gz
+    md5: 19431c2b3ba41eb309c7f52db3d19ade
+    sha256: 9ca99097ec9a5be45a2c3d8bea3387d0b8a3d3fade79025bd86418744fac5644
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/283036/GCF_031162955.1-RS_2025_12/GCF_031162955.1_sanVit1_assembly_report.txt
+    md5: 0d991d84c3bd5709da8376ba1202a409
+    sha256: e0b0313a5b6602939ffcb829b6cdaef4d36ab0f9793bf3cbe59dcd6b2fec731d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/283036/GCF_031162955.1-RS_2025_12/GCF_031162955.1_sanVit1_protein.faa.gz
+    md5: 8d129ae8e166795d5d6f0d9ef2799efe
+    sha256: 0e4c0d2d5047ab80bcc733b96c816f79adc3c14e26aa8a3fcf319c234b8bd76d
+    retrieved: "2026-12-07"

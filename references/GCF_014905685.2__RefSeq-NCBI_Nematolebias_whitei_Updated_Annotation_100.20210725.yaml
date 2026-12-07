@@ -1,0 +1,31 @@
+organism: Nematolebias whitei
+taxid: 451745
+assembly:
+  accession: GCF_014905685.2
+  name: NemWhi1
+  aliases: [GCA_014905685.2]
+annotation:
+  source: RefSeq
+  release: NCBI_Nematolebias_whitei_Updated_Annotation_100.20210725
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Nematolebias whitei Updated Annotation Release 100.20210725. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome JAAMPK010018999.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/905/685/GCF_014905685.2_NemWhi1/GCF_014905685.2_NemWhi1_genomic.gff.gz
+    md5: fa0332ef1ce4929f3c7f19cc90c0e311
+    sha256: b0430ad3113bbf1a79515f05ab3563b500f862c7b6a1b0f61b78514aae13f62c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/905/685/GCF_014905685.2_NemWhi1/GCF_014905685.2_NemWhi1_assembly_report.txt
+    md5: baa4e8945d7b2092e8bfa30245b253f5
+    sha256: 394abcf933bd69b5e773fd2a01d84667b3f33953757c06812b7b2eb498709851
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/905/685/GCF_014905685.2_NemWhi1/GCF_014905685.2_NemWhi1_protein.faa.gz
+    md5: 8d0b34bcdea05f295509b1b27b7a60ea
+    sha256: aaa729abcd4f153d86431347bf3d4988bd8a88f0b16694789492eb69b194fb9a
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Achroia grisella
+taxid: 688607
+assembly:
+  accession: NC_061604.1
+  name: NC_061604.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_061604.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Achroia grisella mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_061604.1&rettype=gff3&retmode=text
+    file: NC_061604.1.gff3
+    sha256: 158c7d7cd22bd8e0d39833abd2ed5d21f3c78dcd4279b68969e4dc2d36e20ffd
+    md5: 266767145a4eb9a470283e9f88d1460b
+    retrieved: "2026-12-07"

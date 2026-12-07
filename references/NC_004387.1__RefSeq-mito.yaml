@@ -1,0 +1,21 @@
+organism: Oryzias latipes
+taxid: 8090
+assembly:
+  accession: NC_004387.1
+  name: NC_004387.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004387.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oryzias latipes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004387.1&rettype=gff3&retmode=text
+    file: NC_004387.1.gff3
+    sha256: 12e88bcaf018a5a4dbc794f6bb4263d2dd91dd985e2ad7edbee7c7e0ab2af388
+    md5: 714e62af866978d3d60d463ba98d7aae
+    retrieved: "2026-12-06"

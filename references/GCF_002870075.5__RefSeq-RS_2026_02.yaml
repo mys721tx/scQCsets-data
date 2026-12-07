@@ -1,0 +1,29 @@
+organism: Lactuca sativa
+taxid: 4236
+assembly:
+  accession: GCF_002870075.5
+  name: Lsat_Salinas_v15
+  aliases: [GCA_002870075.5]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NC_042756.1
+plastid: NC_007578.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4236/GCF_002870075.5-RS_2026_02/GCF_002870075.5_Lsat_Salinas_v15_genomic.gff.gz
+    md5: 34ab1fac9b0544ea5ba1236ced8978b6
+    sha256: e6bc5831c6a4a6c0e9dc99d6caf4acc5441af474deb9a7eebc4c3bfcd064987a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4236/GCF_002870075.5-RS_2026_02/GCF_002870075.5_Lsat_Salinas_v15_assembly_report.txt
+    md5: e28aa5bfda34f0f33d0426eba6043c7a
+    sha256: 19dba152932879cb3b0cd1ca5fd7d944aca7b32b4ab0114329805c39da4c36ad
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4236/GCF_002870075.5-RS_2026_02/GCF_002870075.5_Lsat_Salinas_v15_protein.faa.gz
+    md5: bc455ee18d002f3db3245e452954ce9d
+    sha256: 278bb592d69d6c66de67d338607bd2a14bfdefe81c906e5120145756f8cc408c
+    retrieved: "2026-12-06"

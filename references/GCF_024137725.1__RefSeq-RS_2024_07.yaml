@@ -1,0 +1,30 @@
+organism: Prorops nasuta
+taxid: 863751
+assembly:
+  accession: GCF_024137725.1
+  name: Cenicafe_Pnas_1.2
+  aliases: [GCA_024137725.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_07
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/863751/GCF_024137725.1-RS_2024_07/GCF_024137725.1_Cenicafe_Pnas_1.2_genomic.gff.gz
+    md5: 8a6b978db8316cedfe1a77f90121aee0
+    sha256: 1b7d653c61153ac8cfc490ce470677ccf203cc5538b1bd30771eb4308a6b1206
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/863751/GCF_024137725.1-RS_2024_07/GCF_024137725.1_Cenicafe_Pnas_1.2_assembly_report.txt
+    md5: 88d8a286af7522ed7380801df9e17dc9
+    sha256: ec5fe99de8a9f81541a9374641d9dd3f21993deea6239a9bd2d60bbb19dc97c9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/863751/GCF_024137725.1-RS_2024_07/GCF_024137725.1_Cenicafe_Pnas_1.2_protein.faa.gz
+    md5: 4e2e25c829a4113ab6cb3e875e920d73
+    sha256: 7fb1359bbdc5bba4024a6cf7e510c0cfd8797d8229d990eb64d20b62c41010fc
+    retrieved: "2026-12-07"

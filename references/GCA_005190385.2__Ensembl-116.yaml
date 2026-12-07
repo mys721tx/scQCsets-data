@@ -1,0 +1,30 @@
+organism: Monodon monoceros
+taxid: 40151
+assembly:
+  accession: GCA_005190385.2
+  name: NGI_Narwhal_1
+  aliases: [GCF_005190385.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/monodon_monoceros/Monodon_monoceros.NGI_Narwhal_1.116.gff3.gz
+    sum: 7557 12854
+    sha256: 8823dca1d6178b6ab4056253c412502f6c87e0282da3493dbdf6acda88480288
+    md5: 5fbd3c9eabb1da9238eb12b0d9b5e5a4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/005/190/385/GCA_005190385.2_NGI_Narwhal_1/GCA_005190385.2_NGI_Narwhal_1_assembly_report.txt
+    md5: 65bcd0d999c066d3027a9e1684db766d
+    sha256: 1bd1842b302d719f234ec2e67f9e97fbfce996ad7f199e39ae52ebbcdd862d52
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/monodon_monoceros/pep/Monodon_monoceros.NGI_Narwhal_1.pep.all.fa.gz
+    sum: 9678 8195
+    sha256: 705407c27c2c222f02053c985b25c3eaa0ffebb927fa565359692f6cf49842c9
+    md5: 5c0f354def89f1617a369f240e56b19b
+    retrieved: "2026-12-06"

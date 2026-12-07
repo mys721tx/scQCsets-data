@@ -1,0 +1,30 @@
+organism: Gymnogyps californianus
+taxid: 33616
+assembly:
+  accession: GCF_018139145.2
+  name: ASM1813914v2
+  aliases: [GCA_018139145.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33616/GCF_018139145.2-RS_2023_02/GCF_018139145.2_ASM1813914v2_genomic.gff.gz
+    md5: fb35209cf17e68b61c9970c71d4c7039
+    sha256: 9d0234a32b6f7d12ec01777242efda8231b4a5c68d4b657fc0e46f3a5c5dfd26
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33616/GCF_018139145.2-RS_2023_02/GCF_018139145.2_ASM1813914v2_assembly_report.txt
+    md5: 3f73523f8306db6ac84e33051a33010b
+    sha256: b86350b5a08b39b14eaa19c15279b65b00d0d272c248b5bf66e667339ba3d508
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33616/GCF_018139145.2-RS_2023_02/GCF_018139145.2_ASM1813914v2_protein.faa.gz
+    md5: 9035bcc3f5be1ae00c3d78f9b6542f0f
+    sha256: 5d16f07b73fe6867561ab35fb6bc10f1ef36b1b75e96260e9ffb4a6ed444f5d5
+    retrieved: "2026-12-06"

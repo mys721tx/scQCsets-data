@@ -1,0 +1,30 @@
+organism: Vanacampus margaritifer
+taxid: 642989
+assembly:
+  accession: GCF_051991255.1
+  name: RoL_Vmar_1.0
+  aliases: [GCA_051991255.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/642989/GCF_051991255.1-RS_2025_11/GCF_051991255.1_RoL_Vmar_1.0_genomic.gff.gz
+    md5: a43a48d0c70159367f8d77d55b75f511
+    sha256: 0ab12a3255be86c70d761d8aca4d3b317d411252736785884b69c986b2cd2c8f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/642989/GCF_051991255.1-RS_2025_11/GCF_051991255.1_RoL_Vmar_1.0_assembly_report.txt
+    md5: 9b3d327e8b2940b790438804812d6790
+    sha256: 7d7d4e6b4d67f2bf4c5d9d2ec2aa868ee78ff2625614866f7643b4b4ed6cac24
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/642989/GCF_051991255.1-RS_2025_11/GCF_051991255.1_RoL_Vmar_1.0_protein.faa.gz
+    md5: 5418a80d3fda3daaf38a200385f82747
+    sha256: c666f6cdd3629b1e518e52d76a04eeaeef4cce6b23e666fa6124d67615cca5e4
+    retrieved: "2026-12-07"

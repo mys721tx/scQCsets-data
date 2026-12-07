@@ -1,0 +1,21 @@
+organism: Thunnus albacares
+taxid: 8236
+assembly:
+  accession: NC_014061.1
+  name: NC_014061.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014061.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Thunnus albacares mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014061.1&rettype=gff3&retmode=text
+    file: NC_014061.1.gff3
+    sha256: 5b0da4c3751eb6651a31f52f633710c1c12b8fe8ef812a38ce32fe12cac99360
+    md5: f01371e2e9a4b14866c2c15ebacf8ba9
+    retrieved: "2026-12-06"

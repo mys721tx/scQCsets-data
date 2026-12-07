@@ -1,0 +1,30 @@
+organism: Struthio camelus
+taxid: 8801
+assembly:
+  accession: GCF_040807025.1
+  name: bStrCam1.hap1
+  aliases: [GCA_040807025.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM081627.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8801/GCF_040807025.1-RS_2024_10/GCF_040807025.1_bStrCam1.hap1_genomic.gff.gz
+    md5: 657901f0c1bd238fe953b8c5e8a63f5f
+    sha256: f255bf39fe4ff0f7687a441ed164526f5b346d04f2eab9ac4c755475bc5d8b17
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8801/GCF_040807025.1-RS_2024_10/GCF_040807025.1_bStrCam1.hap1_assembly_report.txt
+    md5: ff1de4a7fc79bc44500da4b13db44233
+    sha256: 17a3cce5bd051f23814bb12372f71b43df18e4f925e5d54da47cad57dcc808ac
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8801/GCF_040807025.1-RS_2024_10/GCF_040807025.1_bStrCam1.hap1_protein.faa.gz
+    md5: 4d8ef0e853d4974585f98f48ca1a7144
+    sha256: 5582eb6ff45e7cf68c527264e88134402c9bc4022b6a637be8fd993b7ae724c7
+    retrieved: "2026-12-06"

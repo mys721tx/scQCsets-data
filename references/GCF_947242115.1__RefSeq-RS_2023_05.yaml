@@ -1,0 +1,30 @@
+organism: Biomphalaria glabrata
+taxid: 6526
+assembly:
+  accession: GCF_947242115.1
+  name: xgBioGlab47.1
+  aliases: [GCA_947242115.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX365791.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6526/GCF_947242115.1-RS_2023_05/GCF_947242115.1_xgBioGlab47.1_genomic.gff.gz
+    md5: dfc353b49e17089b4c83a6324413fdd5
+    sha256: ce2c4fd54de54435360bda8d97d7c7520e75f5c80a163bb0b9414272d528afa9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6526/GCF_947242115.1-RS_2023_05/GCF_947242115.1_xgBioGlab47.1_assembly_report.txt
+    md5: 8bc1b12ed00df767167d6575d632fc79
+    sha256: 7f1b14e836386b75347d8fe7f51211c1756276090422edd3afdc94bd1222f45b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6526/GCF_947242115.1-RS_2023_05/GCF_947242115.1_xgBioGlab47.1_protein.faa.gz
+    md5: c144f47e2ee2f22ef66df60e097fa812
+    sha256: 0a9dc4fcf19685e301af445e7eae8c3a6c0eca189453378a93ff1f7812b6b6b2
+    retrieved: "2026-12-06"

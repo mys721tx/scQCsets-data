@@ -1,0 +1,31 @@
+organism: Hordeum vulgare subsp. vulgare
+taxid: 112509
+assembly:
+  accession: GCF_904849725.1
+  name: MorexV3_pseudomolecules_assembly
+  aliases: [GCA_904849725.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_008590.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112509/100/GCF_904849725.1_MorexV3_pseudomolecules_assembly/GCF_904849725.1_MorexV3_pseudomolecules_assembly_genomic.gff.gz
+    md5: f36efd457c5ad00bc6294bba16f364af
+    sha256: 030fa51752ea41f615ed6d22c93bd45569c78326ea9bb1f853dcdbca6ef66b46
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112509/100/GCF_904849725.1_MorexV3_pseudomolecules_assembly/GCF_904849725.1_MorexV3_pseudomolecules_assembly_assembly_report.txt
+    md5: 895c8b0659adf672b15d79391ece3188
+    sha256: aef82d6599adb06fa2a9c41ffe6f28f48c4a0ce52b3f51971e57b2cbd0ed6897
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/112509/100/GCF_904849725.1_MorexV3_pseudomolecules_assembly/GCF_904849725.1_MorexV3_pseudomolecules_assembly_protein.faa.gz
+    md5: 1d98592e5735ff35bafa5ff5ebe3ebdb
+    sha256: a922f8b34e1d90df4c1b8b87d2614cd92a3aea86a1fb6a631a0d0534e9fdec4d
+    retrieved: "2026-12-06"

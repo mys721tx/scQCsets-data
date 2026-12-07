@@ -1,0 +1,30 @@
+organism: Nicotiana attenuata
+taxid: 49451
+assembly:
+  accession: GCF_001879085.1
+  name: NIATTr2
+  aliases: [GCA_001879085.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/49451/100/GCF_001879085.1_NIATTr2/GCF_001879085.1_NIATTr2_genomic.gff.gz
+    md5: 675cd7ee5ed7d762a69e15a048046458
+    sha256: 9f2a16ea7ec898a1ae98575257b9cfe33893feb5cceeabe2961753adae6a544f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/49451/100/GCF_001879085.1_NIATTr2/GCF_001879085.1_NIATTr2_assembly_report.txt
+    md5: 97f5dbd3b467fc08c97f5546ab045725
+    sha256: a60767b2a4f406d66cb76221cade34e2ac0504dd3741ed10632a9dbc1708b9c7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/49451/100/GCF_001879085.1_NIATTr2/GCF_001879085.1_NIATTr2_protein.faa.gz
+    md5: a9e632dcfc4134fc49f0ef3a90774a7c
+    sha256: 72813fb3160c8665203b726a85b057dc7b538f380ab06613fe42f58b9124141a
+    retrieved: "2026-12-07"

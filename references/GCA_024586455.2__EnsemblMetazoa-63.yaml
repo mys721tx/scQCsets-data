@@ -1,0 +1,32 @@
+organism: Bactrocera neohumeralis
+taxid: 98809
+assembly:
+  accession: GCA_024586455.2
+  name: APGP_CSIRO_Bneo_wtdbg2_racon_allhic_juicebox.fasta_v2
+  aliases: [GCF_024586455.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/bactrocera_neohumeralis_gca024586455v2rs/Bactrocera_neohumeralis_gca024586455v2rs.APGP_CSIRO_Bneo_wtdbg2_racon_allhic_juicebox.fasta_v2.63.gff3.gz
+    sum: 53776 5255
+    sha256: cab18d33852e7c8bbb24dded7d38d849e5099d5471190c594fdb6488f62ba653
+    md5: 2c7aed87d1c166b584887e45ba49ce40
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/586/455/GCA_024586455.2_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2/GCA_024586455.2_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2_assembly_report.txt
+    md5: 4e9f49c3fe9c9cf7d165113c9d462e80
+    sha256: 410363922ecd9d25c845d4f94b29c0ba562ceea6cbe4ef4d2a2136b934a7c623
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/bactrocera_neohumeralis_gca024586455v2rs/pep/Bactrocera_neohumeralis_gca024586455v2rs.APGP_CSIRO_Bneo_wtdbg2_racon_allhic_juicebox.fasta_v2.pep.all.fa.gz
+    sum: 47755 6234
+    sha256: f2ae2d9f27fe362262233ce2077d90b64b4508a8ec2fe1e7529372214e9b560e
+    md5: aca9eb9ba57eda658604a5deaca5d63c
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Brassica napus
+taxid: 3708
+assembly:
+  accession: NC_008285.1
+  name: NC_008285.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008285.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brassica napus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008285.1&rettype=gff3&retmode=text
+    file: NC_008285.1.gff3
+    sha256: 08b3bc77c685a072dbe985efa8a8b282969db54117fba0e330b994f339fe8252
+    md5: d3e5425f618be2288065c6d72ea2d6c8
+    retrieved: "2026-12-06"

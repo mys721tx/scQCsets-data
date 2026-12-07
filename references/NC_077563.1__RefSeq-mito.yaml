@@ -1,0 +1,21 @@
+organism: Momordica charantia
+taxid: 3673
+assembly:
+  accession: NC_077563.1
+  name: NC_077563.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_077563.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Momordica charantia mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_077563.1&rettype=gff3&retmode=text
+    file: NC_077563.1.gff3
+    sha256: 79d8467cf4626624ec533ee188530ed4a2ba9487ae0601492abfef531b6ea327
+    md5: e519a544d33bb843cfda2829f3e4a275
+    retrieved: "2026-12-06"

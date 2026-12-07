@@ -1,0 +1,30 @@
+organism: Penicillium diatomitis
+taxid: 2819901
+assembly:
+  accession: GCF_028827545.1
+  name: ASM2882754v1
+  aliases: [GCA_028827545.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026623192.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827545.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/545/GCF_028827545.1_ASM2882754v1/GCF_028827545.1_ASM2882754v1_genomic.gff.gz
+    md5: f4f5f657b2a2910aa09d05e40ea0e365
+    sha256: 6150298a197dbdf2251dd52a24cf0551d4b4a987a11e03abc7bfdaec95947e06
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/545/GCF_028827545.1_ASM2882754v1/GCF_028827545.1_ASM2882754v1_assembly_report.txt
+    md5: 8a1af41eb06b293e59e1aac51a0c88bb
+    sha256: e12a638bfd2ed94263d4b83f192cfcb0e417b71f45d88e5cbd63ce61f0b9cf73
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/545/GCF_028827545.1_ASM2882754v1/GCF_028827545.1_ASM2882754v1_protein.faa.gz
+    md5: 3afd07ec746fab8a6412c8711c344c8e
+    sha256: effb5fde766eb82cf77a220c73b0e5c1315d5605d5722a447c73646cfd0a91db
+    retrieved: "2026-12-07"

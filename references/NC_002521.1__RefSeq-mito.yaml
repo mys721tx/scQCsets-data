@@ -1,0 +1,21 @@
+organism: Tupaia belangeri
+taxid: 37347
+assembly:
+  accession: NC_002521.1
+  name: NC_002521.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002521.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tupaia belangeri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002521.1&rettype=gff3&retmode=text
+    file: NC_002521.1.gff3
+    sha256: 0a6425e7d0e458e9254b6447ec73bf0acd300c49e923cf2ddbbd8b09a67c2777
+    md5: 8f0b8aca36c15c0e5eabc5bb5e7e5e33
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Egretta garzetta
+taxid: 188379
+assembly:
+  accession: NC_023981.1
+  name: NC_023981.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023981.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Egretta garzetta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023981.1&rettype=gff3&retmode=text
+    file: NC_023981.1.gff3
+    sha256: fc8e14e05295c6a4c619bb56c3b16e6320a71fd050e75571b419c7f78290bb47
+    md5: c56a75c7f6eb6b1be21be09f56a8f637
+    retrieved: "2026-12-07"

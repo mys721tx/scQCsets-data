@@ -1,0 +1,31 @@
+organism: Scheffersomyces amazonensis
+taxid: 1078765
+assembly:
+  accession: GCF_036850825.1
+  name: Schama1
+  aliases: [GCA_036850825.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_036850825.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/850/825/GCF_036850825.1_Schama1/GCF_036850825.1_Schama1_genomic.gff.gz
+    md5: a0a7625fcb8a6b8fee71f0c81e0d2b63
+    sha256: fb52a78d96fb6a9262c17728820414038288dd1ba0026a4004315533792e3cef
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/850/825/GCF_036850825.1_Schama1/GCF_036850825.1_Schama1_assembly_report.txt
+    md5: fb29d1b8f4e5b151b6d2904e805e788b
+    sha256: c90aea25e63adae481602e5686adb75920e22857b35ef47090f37252b3c9d990
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/036/850/825/GCF_036850825.1_Schama1/GCF_036850825.1_Schama1_protein.faa.gz
+    md5: c0e4e26af8059d6283dcf077904e8e64
+    sha256: 3c4067115abac07eed7a8dea3daf7513dcf0941b81cf552b2ed71e2e60eefb5c
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Carlito syrichta
+taxid: 1868482
+assembly:
+  accession: NC_012774.1
+  name: NC_012774.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012774.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Carlito syrichta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012774.1&rettype=gff3&retmode=text
+    file: NC_012774.1.gff3
+    sha256: 7d6c29a40594fa4f041fa62cd6613a66dd07c60cd7ebae749054c8452e116a82
+    md5: fc43b9281e9905597092015731cb41d3
+    retrieved: "2026-12-07"

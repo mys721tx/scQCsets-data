@@ -1,0 +1,30 @@
+organism: Exaiptasia diaphana
+taxid: 2652724
+assembly:
+  accession: GCF_001417965.1
+  name: Aiptasia genome 1.1
+  aliases: [GCA_001417965.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2652724/GCF_001417965.1-RS_2023_11/GCF_001417965.1_Aiptasia_genome_1.1_genomic.gff.gz
+    md5: 5ef4f9682bdd843a1e4cf6a03a9a4eb2
+    sha256: 9955d92c9dfbcd8d2f72a15ceb4d131a593158b75fa0426408b8d75858c1c6d7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2652724/GCF_001417965.1-RS_2023_11/GCF_001417965.1_Aiptasia_genome_1.1_assembly_report.txt
+    md5: 5dee486f7b14549f1c4a0e66914d9c73
+    sha256: 44c2ec5586a6fc33000a965231a23b66c67a344a12f12094c17f07731d6dc23b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2652724/GCF_001417965.1-RS_2023_11/GCF_001417965.1_Aiptasia_genome_1.1_protein.faa.gz
+    md5: a53e1dad9131fbcea44a426353603630
+    sha256: c90ac489f9d6415f44d7fe79bb44ebd13fa9c4a546c4c14b488393dc98e8e08b
+    retrieved: "2026-12-07"

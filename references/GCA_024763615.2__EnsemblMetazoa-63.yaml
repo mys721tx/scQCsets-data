@@ -1,0 +1,32 @@
+organism: Phlebotomus papatasi
+taxid: 29031
+assembly:
+  accession: GCA_024763615.2
+  name: Ppap_2.0
+  aliases: [GCF_024763615.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/phlebotomus_papatasi_gca024763615v2rs/Phlebotomus_papatasi_gca024763615v2rs.Ppap_2.1.63.gff3.gz
+    sum: 10137 4022
+    sha256: 0a004dd2d37ced9e8cc7975b53e4c926af24bdf9eb858af4d17af5d25f087a6b
+    md5: 369dbc11008b4659440ddb0cb7379cd9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/763/615/GCA_024763615.2_Ppap_2.1/GCA_024763615.2_Ppap_2.1_assembly_report.txt
+    md5: 8b90a588601efd13f83e2323d8ade7bb
+    sha256: 4c7155bc3ae1d5f8af3a3c0a09c354e53dc72ed9d38ffc661c11a723e4e1110c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/phlebotomus_papatasi_gca024763615v2rs/pep/Phlebotomus_papatasi_gca024763615v2rs.Ppap_2.1.pep.all.fa.gz
+    sum: 34258 5296
+    sha256: eb70cf04d7ffbf9aac325284dfa9a4e626979ff07381a520b9ac3cbb1dfc0547
+    md5: eab3c1e22c89911ac9757b73c873d7fc
+    retrieved: "2026-12-06"

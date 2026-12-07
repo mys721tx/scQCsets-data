@@ -1,0 +1,30 @@
+organism: Indicator indicator
+taxid: 1002788
+assembly:
+  accession: GCF_027791375.1
+  name: UM_Iind_1.1
+  aliases: [GCA_027791375.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1002788/GCF_027791375.1-RS_2023_03/GCF_027791375.1_UM_Iind_1.1_genomic.gff.gz
+    md5: 6894bdca8bd7baadd1af71ff7ad6e40e
+    sha256: 9a3605bec6926aed676ae402da4064d83539b28087e91f6dc4d8911bf7b33bd6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1002788/GCF_027791375.1-RS_2023_03/GCF_027791375.1_UM_Iind_1.1_assembly_report.txt
+    md5: b97d77d3ff32410c022fc9b1794aac61
+    sha256: 2decee8d74a3e96f3e20f856fcf6ae7ab756da924bd1c9fd9e033688a0902886
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1002788/GCF_027791375.1-RS_2023_03/GCF_027791375.1_UM_Iind_1.1_protein.faa.gz
+    md5: 88ee27fc2b8e8dbb833461576ea72bcb
+    sha256: 876e76223aff1a88c95a63dc19c88016822ac346ee3d24ee71425e379ce38723
+    retrieved: "2026-12-07"

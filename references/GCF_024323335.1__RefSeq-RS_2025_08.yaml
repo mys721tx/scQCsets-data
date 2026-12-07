@@ -1,0 +1,30 @@
+organism: Lathyrus oleraceus
+taxid: 3888
+assembly:
+  accession: GCF_024323335.1
+  name: CAAS_Psat_ZW6_1.0
+  aliases: [GCA_024323335.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM044352.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3888/GCF_024323335.1-RS_2025_08/GCF_024323335.1_CAAS_Psat_ZW6_1.0_genomic.gff.gz
+    md5: 53117ad566a3873e95b4f40cc72ef803
+    sha256: e47ee7cbeb515df33ebe1ab6a4cddc62e199a274691ec957d7a1bfb0ed86f249
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3888/GCF_024323335.1-RS_2025_08/GCF_024323335.1_CAAS_Psat_ZW6_1.0_assembly_report.txt
+    md5: 80f584b7141b51d242f7f19feca88aab
+    sha256: fad48ad30523387cef903ba4554ca036e5384100285dab87f352771871e4db0d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3888/GCF_024323335.1-RS_2025_08/GCF_024323335.1_CAAS_Psat_ZW6_1.0_protein.faa.gz
+    md5: 6d1b5d115c812f0093bb7e44b0aafd7f
+    sha256: 52ac113df90e02570a3117812cf5ea6ea87baf592f9857cb0d5a9831ff1ef58b
+    retrieved: "2026-12-06"

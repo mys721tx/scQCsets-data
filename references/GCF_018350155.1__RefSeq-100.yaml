@@ -1,0 +1,28 @@
+organism: Leopardus geoffroyi
+taxid: 46844
+assembly:
+  accession: GCF_018350155.1
+  name: O.geoffroyi_Oge1_pat1.0
+  aliases: [GCA_018350155.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_028320.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46844/100/GCF_018350155.1_O.geoffroyi_Oge1_pat1.0/GCF_018350155.1_O.geoffroyi_Oge1_pat1.0_genomic.gff.gz
+    md5: 4674e0c17d6b3e1d261702a2dc427f0b
+    sha256: 4daa144d3dcdf46b5c89619cd891c92dcb452578f53089d39b8d63f0aa0ea9f2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46844/100/GCF_018350155.1_O.geoffroyi_Oge1_pat1.0/GCF_018350155.1_O.geoffroyi_Oge1_pat1.0_assembly_report.txt
+    md5: 85e956db68d3154c3b862ebbb3bf0e71
+    sha256: 5efedf493cea17c4455ed5fbc3a4594895ca53a945e31e893c4596b9a3321f9b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/46844/100/GCF_018350155.1_O.geoffroyi_Oge1_pat1.0/GCF_018350155.1_O.geoffroyi_Oge1_pat1.0_protein.faa.gz
+    md5: 7af0ab86f140df6e674816a3d6494438
+    sha256: 6a5dae3d741055455e7f02e626491f2875488b6480390dbf5966a9ddce8ad106
+    retrieved: "2026-12-06"

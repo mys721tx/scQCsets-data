@@ -1,0 +1,28 @@
+organism: Oncorhynchus nerka
+taxid: 8023
+assembly:
+  accession: GCF_034236695.1
+  name: Oner_Uvic_2.0
+  aliases: [GCA_034236695.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: NC_008615.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8023/GCF_034236695.1-RS_2024_05/GCF_034236695.1_Oner_Uvic_2.0_genomic.gff.gz
+    md5: 1435238d75b3b6b41e5cdea86f0d054d
+    sha256: e952a5dbe3fde30d35524a90569176f4f1c1cbe9f7b7bfd0a876f1a66bc064e3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8023/GCF_034236695.1-RS_2024_05/GCF_034236695.1_Oner_Uvic_2.0_assembly_report.txt
+    md5: 6e6ac5c3620518d13bc8e5bad41e5d1e
+    sha256: 05c2806ed4d2bb99e36f426b3d811a361c6e5ff8a60ac0fa2d45a0a155fc16b6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8023/GCF_034236695.1-RS_2024_05/GCF_034236695.1_Oner_Uvic_2.0_protein.faa.gz
+    md5: 2f5df49f3416d90d65efa64fbabf0f9f
+    sha256: 52a3d479939dd8a5043546450f48bae67fabcd742eaa45b270b40384c47d5119
+    retrieved: "2026-12-06"

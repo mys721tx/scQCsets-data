@@ -1,0 +1,30 @@
+organism: Corella eumyota
+taxid: 431183
+assembly:
+  accession: GCF_963082875.1
+  name: kaCorEumy4.1
+  aliases: [GCA_963082875.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY720104.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/431183/GCF_963082875.1-RS_2026_04/GCF_963082875.1_kaCorEumy4.1_genomic.gff.gz
+    md5: db598bc3606722f982f44ac8617a628e
+    sha256: bc58935d6ae9093ad816e6ae2627a2634dd7f7c81ae96a8a537c306708519aac
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/431183/GCF_963082875.1-RS_2026_04/GCF_963082875.1_kaCorEumy4.1_assembly_report.txt
+    md5: 203f021e909c351e330a4d2bda7181a1
+    sha256: 8d9e3574e5339478b43a0e6e8395080f5532f0a211ed62a0d6cd02e0f0cec797
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/431183/GCF_963082875.1-RS_2026_04/GCF_963082875.1_kaCorEumy4.1_protein.faa.gz
+    md5: f0f23a024c980cbee5ac3d0747f272c0
+    sha256: a592504a66f114fade05501ee440d98f9227d363295e30157d24112ffa18401e
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Podarcis liolepis
+taxid: 662736
+assembly:
+  accession: GCF_965112155.1
+  name: rPodLio1.hap1.1
+  aliases: [GCA_965112155.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: NW_028148694.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965112155.1-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/112/155/GCF_965112155.1_rPodLio1.hap1.1/GCF_965112155.1_rPodLio1.hap1.1_genomic.gff.gz
+    md5: 9aa0904f86fd11ae08583d8b54e31dcc
+    sha256: f85d74eb4fb84bc21bc6a12766f2f47b4df0e6bbf3f4a2b97914721347ac2b0a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/112/155/GCF_965112155.1_rPodLio1.hap1.1/GCF_965112155.1_rPodLio1.hap1.1_assembly_report.txt
+    md5: 17d48069e9623a0dcb04884386dd1acd
+    sha256: a0685b27ed53766f9b57d5561f4dea80fef2d6ef81d1a9a18e3b2df90fca37e1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/112/155/GCF_965112155.1_rPodLio1.hap1.1/GCF_965112155.1_rPodLio1.hap1.1_protein.faa.gz
+    md5: 92b7a4265413963be5c51d09530e6aca
+    sha256: 344761ad6b080842f18ea869cea2cc46998e9787247d1d269cdf4550eecbd275
+    retrieved: "2026-12-07"

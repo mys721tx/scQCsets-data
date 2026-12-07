@@ -1,0 +1,28 @@
+organism: Maniola hyperantus
+taxid: 2795564
+assembly:
+  accession: GCF_902806685.2
+  name: iAphHyp1.2
+  aliases: [GCA_902806685.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: NC_088517.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2795564/GCF_902806685.2-RS_2024_10/GCF_902806685.2_iAphHyp1.2_genomic.gff.gz
+    md5: 0b80e41ab1a2571b5dc15ae48bac7951
+    sha256: a3ca9711b5ea2ac02aac445047184ecdfd76bab197e17535818cb6eea937e157
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2795564/GCF_902806685.2-RS_2024_10/GCF_902806685.2_iAphHyp1.2_assembly_report.txt
+    md5: f33213a41791514439e31561fc911822
+    sha256: 542b70fad867499cb65123b4f54e378ba03947cd400e6785229242c87b503637
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2795564/GCF_902806685.2-RS_2024_10/GCF_902806685.2_iAphHyp1.2_protein.faa.gz
+    md5: f7d76435eec657721ace055ff3a74b5a
+    sha256: c2f7abb4a41aff63e0c0274d3e0b6c81e97a5f11b0e7f8e657783e659635a615
+    retrieved: "2026-12-07"

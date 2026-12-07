@@ -1,0 +1,30 @@
+organism: Ascidia mentula
+taxid: 38561
+assembly:
+  accession: GCF_947561715.1
+  name: kaAscMent1.1
+  aliases: [GCA_947561715.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX387206.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38561/GCF_947561715.1-RS_2026_04/GCF_947561715.1_kaAscMent1.1_genomic.gff.gz
+    md5: 761951c34eba5417963767fe6cc721bc
+    sha256: e7b7e2ccee2b5401306132b54cd797c9f953f9ab6c706509c09bb8adf24909bf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38561/GCF_947561715.1-RS_2026_04/GCF_947561715.1_kaAscMent1.1_assembly_report.txt
+    md5: 9fa335961fe5f0611f391668f796dcdc
+    sha256: 64ad79e4b6eb3cbc697a883de114b37d4095726fc194fd5115f36eb1383f17e6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/38561/GCF_947561715.1-RS_2026_04/GCF_947561715.1_kaAscMent1.1_protein.faa.gz
+    md5: a2997c6e8cc6f09af8c6bf08b7cb8a3b
+    sha256: c85953e52baf959fef6f857e16be93f5c140fb51539da625121d06b430a1b644
+    retrieved: "2026-12-06"

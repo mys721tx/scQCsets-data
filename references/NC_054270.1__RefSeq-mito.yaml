@@ -1,0 +1,21 @@
+organism: Ostrinia nubilalis
+taxid: 29057
+assembly:
+  accession: NC_054270.1
+  name: NC_054270.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_054270.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ostrinia nubilalis isolate F1_Family_ID_02 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_054270.1&rettype=gff3&retmode=text
+    file: NC_054270.1.gff3
+    sha256: 0fdffc85c421d095e8cba0d58dcde2dc3c92ba7b29dbadaa27c4a9cce0632d9e
+    md5: 68b234c158da1fea9b5c2d6054fef81e
+    retrieved: "2026-12-06"

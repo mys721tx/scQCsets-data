@@ -1,0 +1,30 @@
+organism: Ctenocephalides felis
+taxid: 7515
+assembly:
+  accession: GCA_003426905.1
+  name: ASM342690v1
+  aliases: [GCF_003426905.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/ctenocephalides_felis_gca003426905v1rs/Ctenocephalides_felis_gca003426905v1rs.ASM342690v1.63.gff3.gz
+    sum: 36722 5889
+    sha256: 11a043c04439fd76e16a7e234c90aabef7db1e4d3aa033d73c14c00a61f00a55
+    md5: 8987e6c2259bccbf56d3a3cb150b870e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/426/905/GCA_003426905.1_ASM342690v1/GCA_003426905.1_ASM342690v1_assembly_report.txt
+    md5: ec5ce5747456e5b7f7be2d3c539fcf06
+    sha256: 2d682aae125483ec1584ce74c0aaa363e6d2b4bf298a39a5b23ff3c36088e2b4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/ctenocephalides_felis_gca003426905v1rs/pep/Ctenocephalides_felis_gca003426905v1rs.ASM342690v1.pep.all.fa.gz
+    sum: 45151 6703
+    sha256: 80453f5a2e89e31201cd438d86306d3970d363bc3c4c19c5957564785e6da5c7
+    md5: 73cca36257b5a0d3678a946675f5a509
+    retrieved: "2026-12-06"

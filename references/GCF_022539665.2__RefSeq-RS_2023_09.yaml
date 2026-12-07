@@ -1,0 +1,28 @@
+organism: Daphnia carinata
+taxid: 120202
+assembly:
+  accession: GCF_022539665.2
+  name: CSIRO_AGI_Dcar_HiC_V3
+  aliases: [GCA_022539665.4]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: NC_028152.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120202/GCF_022539665.2-RS_2023_09/GCF_022539665.2_CSIRO_AGI_Dcar_HiC_V3_genomic.gff.gz
+    md5: eb02894ae0b2ac3551e84629cacf7acf
+    sha256: 1f7ea18d465d6288321131a3d3172bf82cbfa14c11e0bc46602a2cc922162bc4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120202/GCF_022539665.2-RS_2023_09/GCF_022539665.2_CSIRO_AGI_Dcar_HiC_V3_assembly_report.txt
+    md5: 04d336876e93922d2b78525357e435cd
+    sha256: fa45a544cda4602d5434c6eea055ee6ea14f2b4957830bf0b92a40c2708a0252
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120202/GCF_022539665.2-RS_2023_09/GCF_022539665.2_CSIRO_AGI_Dcar_HiC_V3_protein.faa.gz
+    md5: 9251c66a369a4a5bcc24e831cd3be330
+    sha256: 97953e95008a98d571d640be0590a2992fb16968a8c9dce9802bee00bbe89738
+    retrieved: "2026-12-07"

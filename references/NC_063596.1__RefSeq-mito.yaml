@@ -1,0 +1,21 @@
+organism: Lodderomyces margitis
+taxid: 1775924
+assembly:
+  accession: NC_063596.1
+  name: NC_063596.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_063596.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida margitis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_063596.1&rettype=gff3&retmode=text
+    file: NC_063596.1.gff3
+    sha256: ba5195fb0bab200fc9462592aca5a17cf11dccc794d5246627b6a7540c4560e5
+    md5: 78d37fe5b720acb3c073615a906c454e
+    retrieved: "2026-12-07"

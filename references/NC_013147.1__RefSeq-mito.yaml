@@ -1,0 +1,21 @@
+organism: Brettanomyces bruxellensis
+taxid: 5007
+assembly:
+  accession: NC_013147.1
+  name: NC_013147.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013147.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dekkera bruxellensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013147.1&rettype=gff3&retmode=text
+    file: NC_013147.1.gff3
+    sha256: 5248ccb25194b913d97f2f0d2905117a45fee3e59b4bd6d52646f9856c561cc2
+    md5: d6c220ac3475565545bcf3724a6ba391
+    retrieved: "2026-12-06"

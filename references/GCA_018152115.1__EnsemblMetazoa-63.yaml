@@ -1,0 +1,30 @@
+organism: Drosophila rhopaloa
+taxid: 1041015
+assembly:
+  accession: GCA_018152115.1
+  name: ASM1815211v1
+  aliases: [GCF_018152115.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_rhopaloa_gca018152115v1rs/Drosophila_rhopaloa_gca018152115v1rs.ASM1815211v1.63.gff3.gz
+    sum: 33924 4349
+    sha256: 5bcad459f623fba8c2aefd0c50d52a2d3febcb4f2e55cd7835ae24b637ea820c
+    md5: ae4a713a8a899ccff92c65878104b9bb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/152/115/GCA_018152115.1_ASM1815211v1/GCA_018152115.1_ASM1815211v1_assembly_report.txt
+    md5: 8b7749b479802ed074eabd7e74dec2f3
+    sha256: 0f6d2f1586339c65cfbe5d5895c16727fe09f5752aa92e38cc804c82444970e3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_rhopaloa_gca018152115v1rs/pep/Drosophila_rhopaloa_gca018152115v1rs.ASM1815211v1.pep.all.fa.gz
+    sum: 36529 6200
+    sha256: dd429b3c9851b846d77299f39d5c47edb370d69b29b85470d35e1bb49e49eba3
+    md5: fc88b714443f05a5eb6d01a14218ee6a
+    retrieved: "2026-12-07"

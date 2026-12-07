@@ -1,0 +1,30 @@
+organism: Myotis brandtii
+taxid: 109478
+assembly:
+  accession: GCF_000412655.1
+  name: ASM41265v1
+  aliases: [GCA_000412655.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109478/101/GCF_000412655.1_ASM41265v1/GCF_000412655.1_ASM41265v1_genomic.gff.gz
+    md5: 5d66ee36d1ce2d01ae85e6da808f5ce4
+    sha256: cfa51b4e488fc93bd97ba2c50bfd1028598d8a33eb4eed2011b33d685c1514cd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109478/101/GCF_000412655.1_ASM41265v1/GCF_000412655.1_ASM41265v1_assembly_report.txt
+    md5: cabe24a05132199c09b47ca1f6e8f893
+    sha256: 03ec27071cd411c81a38b1cd4620caba281ee6e653862f0822cfc987bffcb059
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109478/101/GCF_000412655.1_ASM41265v1/GCF_000412655.1_ASM41265v1_protein.faa.gz
+    md5: 608bb8767a24c09d0abe59358f7bda37
+    sha256: 0d3beea15f3a8e770315ed63c3f1ea7886b0dad34dfb5bb1facc6dbff1a6cea2
+    retrieved: "2026-12-07"

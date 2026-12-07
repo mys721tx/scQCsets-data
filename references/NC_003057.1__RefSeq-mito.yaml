@@ -1,0 +1,21 @@
+organism: Limulus polyphemus
+taxid: 6850
+assembly:
+  accession: NC_003057.1
+  name: NC_003057.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003057.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Limulus polyphemus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003057.1&rettype=gff3&retmode=text
+    file: NC_003057.1.gff3
+    sha256: d952c8ffa6cfb88e33f7c1fe441e803808be94ba0030578ce77cc898612ed495
+    md5: 6941d01dd4014b31a7ca135ec51e7400
+    retrieved: "2026-12-06"

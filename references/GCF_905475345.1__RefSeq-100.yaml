@@ -1,0 +1,30 @@
+organism: Vespula vulgaris
+taxid: 7454
+assembly:
+  accession: GCF_905475345.1
+  name: iyVesVulg1.1
+  aliases: [GCA_905475345.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome FR997693.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7454/100/GCF_905475345.1_iyVesVulg1.1/GCF_905475345.1_iyVesVulg1.1_genomic.gff.gz
+    md5: def5038d0075f931bff6e5f1f6afc19d
+    sha256: 7ca871cdd214502f9fa36ef86b1d521108056d1d1fe462091151800e3bd33d26
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7454/100/GCF_905475345.1_iyVesVulg1.1/GCF_905475345.1_iyVesVulg1.1_assembly_report.txt
+    md5: e703251e69de8f2f7d14dcb02858a623
+    sha256: ab689ecaee1c9a1c2b095c4b0999b0266320b26128efe665693ffb30177f140f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7454/100/GCF_905475345.1_iyVesVulg1.1/GCF_905475345.1_iyVesVulg1.1_protein.faa.gz
+    md5: 115a5b701e3256d0eaeee6f8637dcb8c
+    sha256: 05433532cb7c125a15c84d15fb52acf49a6fbe050f35d83c82746eba222375fa
+    retrieved: "2026-12-06"

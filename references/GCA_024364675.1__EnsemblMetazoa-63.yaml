@@ -1,0 +1,32 @@
+organism: Aethina tumida
+taxid: 116153
+assembly:
+  accession: GCA_024364675.1
+  name: icAetTumi1.1
+  aliases: [GCF_024364675.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/aethina_tumida_gca024364675v1rs/Aethina_tumida_gca024364675v1rs.icAetTumi1.1.63.gff3.gz
+    sum: 59114 4829
+    sha256: a0996b88d2ddef1e0c39f5228745ce0cd4dbad96df5b803bd47fc4f35a255839
+    md5: ad3a83b7e6ff88419d2100d68a972e8f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/364/675/GCA_024364675.1_icAetTumi1.1/GCA_024364675.1_icAetTumi1.1_assembly_report.txt
+    md5: 7560235061653b0803089ae2fcc2f5a3
+    sha256: 0d8428f201902d4ce103c5df707d4893a12a98fb6c4d0f6c2b76705fb7b9b982
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/aethina_tumida_gca024364675v1rs/pep/Aethina_tumida_gca024364675v1rs.icAetTumi1.1.pep.all.fa.gz
+    sum: 16769 5493
+    sha256: 326f9d2c49cbe3206e6c74268ad33ecaa1dae875737781e2351b48647c4a4afa
+    md5: fd3ac708a356667317132806f34c881d
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Cucurbita moschata
+taxid: 3662
+assembly:
+  accession: GCF_002738365.1
+  name: Cmos_1.0
+  aliases: [GCA_002738365.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3662/100/GCF_002738365.1_Cmos_1.0/GCF_002738365.1_Cmos_1.0_genomic.gff.gz
+    md5: 32f5f626d74b8ab0ad7cf7bfa65ea923
+    sha256: 885d714d2380d2badb590aab8dce6d4dae6e889e6073e81cf98750b70ba8cbc8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3662/100/GCF_002738365.1_Cmos_1.0/GCF_002738365.1_Cmos_1.0_assembly_report.txt
+    md5: a8cd3ec4749bdd4efb05df479f8dde52
+    sha256: c12c859d7bed9d0f2ccfa12810df476f1815803259a98424d312597bd407bb35
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3662/100/GCF_002738365.1_Cmos_1.0/GCF_002738365.1_Cmos_1.0_protein.faa.gz
+    md5: 06732e944fe37fbc6498cbef39232901
+    sha256: 05e29e2c57c218e18a6a0215031cb18fac37f04723cb5700a9ce231aa8b49277
+    retrieved: "2026-12-06"

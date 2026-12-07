@@ -1,0 +1,31 @@
+organism: Penicillium citrinum
+taxid: 5077
+assembly:
+  accession: GCF_028827155.1
+  name: ASM2882715v1
+  aliases: [GCA_028827155.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827155.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/155/GCF_028827155.1_ASM2882715v1/GCF_028827155.1_ASM2882715v1_genomic.gff.gz
+    md5: 99eb10e5da717d5eb2e3f0aa561e193e
+    sha256: 0453192d3ab832db6284c42501986e57f4ca7d92cba6f98e9b5b6f60fbe89afe
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/155/GCF_028827155.1_ASM2882715v1/GCF_028827155.1_ASM2882715v1_assembly_report.txt
+    md5: ba5d80091088494197d50e93e3f0eff5
+    sha256: d38293cf056e168eac059ed31d96392755d00c93bce04043c593567e753f53e1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/155/GCF_028827155.1_ASM2882715v1/GCF_028827155.1_ASM2882715v1_protein.faa.gz
+    md5: 327695c92bf5bad2c12d86914cd3e064
+    sha256: 236175d52f5414ad988c2083d696cc08b8ba7b64607cab4022778df2ca28c3b0
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Crocodylus porosus
+taxid: 8502
+assembly:
+  accession: GCF_001723895.1
+  name: CroPor_comp1
+  aliases: [GCA_001723895.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_008143.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8502/100/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_genomic.gff.gz
+    md5: 39756b5b29016477b6b67494975d5e6b
+    sha256: 808cf8672650a64b94a29db677243dba2d9d15d3ce5e7cb41129dd3de9f0c806
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8502/100/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_assembly_report.txt
+    md5: f9fb948f64e1f7fb76a5f192eb68522b
+    sha256: fdc6c1187cc5b72d90fa8568999cf1a5abc86a3538d1a48d047019af4ff564a4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8502/100/GCF_001723895.1_CroPor_comp1/GCF_001723895.1_CroPor_comp1_protein.faa.gz
+    md5: 10fab5d63f3c7693a5decfe563ef8833
+    sha256: e7fe2f37c3d33d1a31e47da5fd268802ead680a971d561dbf9ea957986d23fdc
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Rhinolophus sinicus
+taxid: 89399
+assembly:
+  accession: GCF_057876585.1
+  name: RSI-T2T
+  aliases: [GCA_057876585.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM174560.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89399/GCF_057876585.1-RS_2026_09/GCF_057876585.1_RSI-T2T_genomic.gff.gz
+    md5: a7be47e2e96953b792d6510aa33d706c
+    sha256: da21044868b85017d98d609f873aff99d611f8566f152fcd254a04cfe587ce6a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89399/GCF_057876585.1-RS_2026_09/GCF_057876585.1_RSI-T2T_assembly_report.txt
+    md5: 8b0055a7c01574da9a8380571d29706c
+    sha256: 2aa2676eee95318bdd4c66c000515f473ed9b9b74929cdc3e770017509d17e7c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89399/GCF_057876585.1-RS_2026_09/GCF_057876585.1_RSI-T2T_protein.faa.gz
+    md5: a502e46e8a78c53d7ec020b27b7bb681
+    sha256: b744acd1b5d68acead817d886e1f598f274b2274d04b3c22205084b59f3613ba
+    retrieved: "2026-12-07"

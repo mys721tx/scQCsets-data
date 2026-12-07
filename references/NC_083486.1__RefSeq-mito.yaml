@@ -1,0 +1,21 @@
+organism: Psittacula echo
+taxid: 232653
+assembly:
+  accession: NC_083486.1
+  name: NC_083486.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_083486.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Psittacula echo mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_083486.1&rettype=gff3&retmode=text
+    file: NC_083486.1.gff3
+    sha256: 587d9e946a2a373a484e2304dfd1c6456fdfb536261aff14c4195c6c791f9915
+    md5: 30db6654993554011ba37ffc87098ba9
+    retrieved: "2026-12-07"

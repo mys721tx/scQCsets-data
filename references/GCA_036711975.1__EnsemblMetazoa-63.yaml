@@ -1,0 +1,30 @@
+organism: Onthophagus taurus
+taxid: 166361
+assembly:
+  accession: GCA_036711975.1
+  name: IU_Otau_3.0
+  aliases: [GCF_036711975.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/onthophagus_taurus_gca036711975v1rs/Onthophagus_taurus_gca036711975v1rs.IU_Otau_3.0.63.gff3.gz
+    sum: 47185 4571
+    sha256: 6d5c894fbb04e29e2a2582e8639541b9f1104914b0874fa75e01a18136d839a4
+    md5: e4c54be65abbb7189fca8412d6d67741
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/036/711/975/GCA_036711975.1_IU_Otau_3.0/GCA_036711975.1_IU_Otau_3.0_assembly_report.txt
+    md5: f1cee9b1ce524a11042a0a63233ea8f2
+    sha256: ad6a69771ef1ed4df2ad3aef1ab4c392ff8ce99b2f9edafb5673d7b9bae8faf6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/onthophagus_taurus_gca036711975v1rs/pep/Onthophagus_taurus_gca036711975v1rs.IU_Otau_3.0.pep.all.fa.gz
+    sum: 14740 6144
+    sha256: 49b84d8a94bf65e0b676b0933e022f06ef564a83aa6f4c6032bbf0a849a685fa
+    md5: 4be022f611766f251b98d9c8be3c3d0d
+    retrieved: "2026-12-07"

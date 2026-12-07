@@ -1,0 +1,21 @@
+organism: Micromonas commoda
+taxid: 296587
+assembly:
+  accession: NC_012643.1
+  name: NC_012643.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012643.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Micromonas sp. RCC299 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012643.1&rettype=gff3&retmode=text
+    file: NC_012643.1.gff3
+    sha256: 0f69761428f8cd8910490a9c26429c99d8203ce21a602a94f06e90c2995b318c
+    md5: 8ce3f08b82c81406172ce55bb9b0a81a
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Coregonus lavaretus
+taxid: 59291
+assembly:
+  accession: GCF_964263955.1
+  name: fCorLav1.hap1.1
+  aliases: [GCA_964263955.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964263955.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ182204.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/263/955/GCF_964263955.1_fCorLav1.hap1.1/GCF_964263955.1_fCorLav1.hap1.1_genomic.gff.gz
+    md5: bc8168ea502d02221b91ff655372a86a
+    sha256: d6f2fd40bf8eaa14eedb2e7c5317df4bfbac94d552a08f46c92152504a0fbf11
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/263/955/GCF_964263955.1_fCorLav1.hap1.1/GCF_964263955.1_fCorLav1.hap1.1_assembly_report.txt
+    md5: 90d56789a654ec2179b487ec2268407e
+    sha256: 70029e7b0e728cc48c3d3325ad5c0e87a98e6741bfe3dad55cb075cdfa494737
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/263/955/GCF_964263955.1_fCorLav1.hap1.1/GCF_964263955.1_fCorLav1.hap1.1_protein.faa.gz
+    md5: a93ec3971b7faf7ea0b4c487283b3802
+    sha256: 7d1a1c454ed5dbe9cf6c6c0279592142e58f71e2b787187d1baae2a6f035f427
+    retrieved: "2026-12-07"

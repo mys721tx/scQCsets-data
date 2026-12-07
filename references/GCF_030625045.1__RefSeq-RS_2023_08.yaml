@@ -1,0 +1,28 @@
+organism: Achroia grisella
+taxid: 688607
+assembly:
+  accession: GCF_030625045.1
+  name: CSIRO_AGI_Agris_v1
+  aliases: [GCA_030625045.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: NC_061604.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/688607/GCF_030625045.1-RS_2023_08/GCF_030625045.1_CSIRO_AGI_Agris_v1_genomic.gff.gz
+    md5: 52b0177a0852ade4c8327a9832e877ff
+    sha256: f09d9477aaa9006864a2711c5cbe28f18cd57b7cf16ae1025e41720d96644d41
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/688607/GCF_030625045.1-RS_2023_08/GCF_030625045.1_CSIRO_AGI_Agris_v1_assembly_report.txt
+    md5: d92c51fd87aa025634d9aca31f44a7d8
+    sha256: 2d6f9cf7455f80b89ecc401ea7b99ae30debd5647f196d53cf561a4ee739b79b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/688607/GCF_030625045.1-RS_2023_08/GCF_030625045.1_CSIRO_AGI_Agris_v1_protein.faa.gz
+    md5: d955e82d40c3871e13371153b997260d
+    sha256: 55df9307a86a4e8bea62ee35eab87719c42e950572847e4343a19af2d06a07e5
+    retrieved: "2026-12-07"

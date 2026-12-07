@@ -1,0 +1,28 @@
+organism: Neolamprologus brichardi
+taxid: 32507
+assembly:
+  accession: GCF_056152115.1
+  name: ASM5615211v1
+  aliases: [GCA_056152115.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_009062.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32507/GCF_056152115.1-RS_2026_08/GCF_056152115.1_ASM5615211v1_genomic.gff.gz
+    md5: 18aadaa4764f2d6e5693334563dab00d
+    sha256: d33ebb11bf3fddd41260ba2168323aae2a4fc4482be448e106a51138f4da88c6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32507/GCF_056152115.1-RS_2026_08/GCF_056152115.1_ASM5615211v1_assembly_report.txt
+    md5: 628ec06ae08e63760b7b7d7007ddecbf
+    sha256: ee9a3182f5b51895a3f5e4840436170d53953f917706888217bf936c97a2317f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32507/GCF_056152115.1-RS_2026_08/GCF_056152115.1_ASM5615211v1_protein.faa.gz
+    md5: 2c05f1b1dada87fe3478cc99e564b9a0
+    sha256: bd4e5ec2613dd8451b410fe9b4778f3e20966292360e738e789bd8696d3505c1
+    retrieved: "2026-12-06"

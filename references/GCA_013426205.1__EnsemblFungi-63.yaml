@@ -1,0 +1,30 @@
+organism: Metarhizium brunneum
+taxid: 500148
+assembly:
+  accession: GCA_013426205.1
+  name: ASM1342620v1
+  aliases: [GCF_013426205.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/metarhizium_brunneum_gca_013426205/Metarhizium_brunneum_gca_013426205.ASM1342620v1.63.gff3.gz
+    sum: 53796 1272
+    sha256: a83dca54b695b61f543a2dc6f9cd567418269702626cf456fccac8ca36640fb2
+    md5: cf4f2dd6bcd6ac7caf345ad0a99f8f8e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/426/205/GCA_013426205.1_ASM1342620v1/GCA_013426205.1_ASM1342620v1_assembly_report.txt
+    md5: 632c50ac633f0fbc5b1bcf3af9759cfa
+    sha256: e2d0c0683db9bebbc356d73e354de7b3913caf640938a54b1d2a7c66109b7b28
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/metarhizium_brunneum_gca_013426205/pep/Metarhizium_brunneum_gca_013426205.ASM1342620v1.pep.all.fa.gz
+    sum: 36760 3783
+    sha256: 12b61571c93cfb1e25c58c38c110312592fc9430f6f61d10628d1610a85d5172
+    md5: 453f9810fb9455e02355ac81094ad46f
+    retrieved: "2026-12-07"

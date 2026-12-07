@@ -1,0 +1,21 @@
+organism: Poecilia formosa
+taxid: 48698
+assembly:
+  accession: NC_027949.1
+  name: NC_027949.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027949.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Poecilia formosa mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027949.1&rettype=gff3&retmode=text
+    file: NC_027949.1.gff3
+    sha256: 57d4061771c966c37960bf5656478693beae7f36302845abbffdffe7226fef73
+    md5: 3b896c4e452edd6d1530f4dd09622518
+    retrieved: "2026-12-06"

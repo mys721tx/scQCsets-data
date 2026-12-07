@@ -1,0 +1,30 @@
+organism: Phaenicophaeus curvirostris
+taxid: 33595
+assembly:
+  accession: GCF_032191515.1
+  name: BPBGC_Pcur_1.0
+  aliases: [GCA_032191515.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33595/GCF_032191515.1-RS_2024_11/GCF_032191515.1_BPBGC_Pcur_1.0_genomic.gff.gz
+    md5: ffbc34c2172cd1602c65b4101aba914d
+    sha256: f4fb5388a667f53a73e70923da28229200373787038e6feb4939cd1e628e45f6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33595/GCF_032191515.1-RS_2024_11/GCF_032191515.1_BPBGC_Pcur_1.0_assembly_report.txt
+    md5: 88f98f1d9537252484a7920d522a62e3
+    sha256: cc5d98be263e3aaf818f3b503f7f78a53940da5047d8715336e398a49e598297
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33595/GCF_032191515.1-RS_2024_11/GCF_032191515.1_BPBGC_Pcur_1.0_protein.faa.gz
+    md5: e76eab5d4c0f03eeb78d393c5b740b81
+    sha256: 83297b326bcfa3d983cbc166b9cfe184808aa9b984e7782136134200aa9bf8e1
+    retrieved: "2026-12-06"

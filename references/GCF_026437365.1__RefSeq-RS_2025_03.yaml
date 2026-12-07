@@ -1,0 +1,28 @@
+organism: Eucyclogobius newberryi
+taxid: 166745
+assembly:
+  accession: GCF_026437365.1
+  name: fEucNew1.0.hap1
+  aliases: [GCA_026437365.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: NC_028288.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166745/GCF_026437365.1-RS_2025_03/GCF_026437365.1_fEucNew1.0.hap1_genomic.gff.gz
+    md5: b41f4cd45a399fede76cd4576ee0681b
+    sha256: b4b69c2fd5e7c10f4a776d67b52f50c80a8682de6564d3d2a48b893e471bc06e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166745/GCF_026437365.1-RS_2025_03/GCF_026437365.1_fEucNew1.0.hap1_assembly_report.txt
+    md5: 54b8a74bab87496fb785eb19a0911c04
+    sha256: 5f57bae031e66277da84483c043579a807fd8f6e7d5d6d9cbcd9f71eb882a0ab
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/166745/GCF_026437365.1-RS_2025_03/GCF_026437365.1_fEucNew1.0.hap1_protein.faa.gz
+    md5: f5c2cf4606cfaea8c01a69e5401bcdeb
+    sha256: 73d72dac3a92b10a7f669b789291f4efb674864380c7ecf94db223ddcaf7eef2
+    retrieved: "2026-12-07"

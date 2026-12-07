@@ -1,0 +1,30 @@
+organism: Rosa chinensis
+taxid: 74649
+assembly:
+  accession: GCF_002994745.2
+  name: RchiOBHm-V2
+  aliases: [GCA_002994745.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM009589.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74649/101/GCF_002994745.2_RchiOBHm-V2/GCF_002994745.2_RchiOBHm-V2_genomic.gff.gz
+    md5: 74b0570602e00e9398f22d70d6c05938
+    sha256: d0ea7179ace8301dfd5c91e394923766ebd1a06c0c2ae98749fa1a64a7e48856
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74649/101/GCF_002994745.2_RchiOBHm-V2/GCF_002994745.2_RchiOBHm-V2_assembly_report.txt
+    md5: adb80d84c9aeac1b558cc899f718b7ef
+    sha256: d357844d5d12e82b5836012cdb734ff9df4b49219be6258fd2b7f9e59b5dd989
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74649/101/GCF_002994745.2_RchiOBHm-V2/GCF_002994745.2_RchiOBHm-V2_protein.faa.gz
+    md5: 0cd4ff3135b87ae9d65c3a622b0b468e
+    sha256: abd3f5d938908518a790a65704ee8d8033d2496dd08f763983fe8e8f59653da3
+    retrieved: "2026-12-07"

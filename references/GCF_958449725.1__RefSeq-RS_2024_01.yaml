@@ -1,0 +1,30 @@
+organism: Rosa rugosa
+taxid: 74645
+assembly:
+  accession: GCF_958449725.1
+  name: drRosRugo1.1
+  aliases: [GCA_958449725.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY288198.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74645/GCF_958449725.1-RS_2024_01/GCF_958449725.1_drRosRugo1.1_genomic.gff.gz
+    md5: 842d83872b69d9569021c729b2f229be
+    sha256: c1149190c03b8c56a2126204cf19b0563549f5370fbfe9b3d21b80626358ddf1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74645/GCF_958449725.1-RS_2024_01/GCF_958449725.1_drRosRugo1.1_assembly_report.txt
+    md5: 4789dfee508b96210be7147384514ce6
+    sha256: 35c967746c468e35b48e3de18be24a7c3d0bf28a2daa39cf65c17df3fab08149
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/74645/GCF_958449725.1-RS_2024_01/GCF_958449725.1_drRosRugo1.1_protein.faa.gz
+    md5: 6d50d311afb3289a7f1d69d3b392d21d
+    sha256: 0bec0d77ffbc691d99087402831aa9972f0539d2bf22930cefee3949a134b7ad
+    retrieved: "2026-12-07"

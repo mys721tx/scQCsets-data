@@ -1,0 +1,21 @@
+organism: Schizosaccharomyces pombe
+taxid: 4896
+assembly:
+  accession: NC_088682.1
+  name: NC_088682.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_088682.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schizosaccharomyces pombe isolate MT1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_088682.1&rettype=gff3&retmode=text
+    file: NC_088682.1.gff3
+    sha256: d20a3f0778b17426fddb45fb4c6e36aa40df1c51c073e3e77f8c18b3fa77e11f
+    md5: 66e4a6e905d6edb00db34c43361b8ab2
+    retrieved: "2026-12-06"

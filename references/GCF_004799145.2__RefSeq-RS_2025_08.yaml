@@ -1,0 +1,30 @@
+organism: Neltuma alba
+taxid: 207710
+assembly:
+  accession: GCF_004799145.2
+  name: ASM479914v2
+  aliases: [GCA_004799145.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/207710/GCF_004799145.2-RS_2025_08/GCF_004799145.2_ASM479914v2_genomic.gff.gz
+    md5: 20edc849a9a73ac328676cc723783542
+    sha256: f0cac5adc693b5c9e8858f8a6b43b357d3d44c9a62a5315af45741dc55237064
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/207710/GCF_004799145.2-RS_2025_08/GCF_004799145.2_ASM479914v2_assembly_report.txt
+    md5: caca4d257844474ef448f626fb0e58d7
+    sha256: 8d3489327a34a95d0b2f7f901d4dd460bb3dc63b42527a83ebab63fad526f9c8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/207710/GCF_004799145.2-RS_2025_08/GCF_004799145.2_ASM479914v2_protein.faa.gz
+    md5: f24e39f1fc1ee873cf59b8d481ab7f52
+    sha256: f63d403c27cd7a8e9edfca21b60ecbd69aa1b3135d793abdb958b00bd24c45f0
+    retrieved: "2026-12-07"

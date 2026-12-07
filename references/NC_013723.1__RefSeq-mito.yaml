@@ -1,0 +1,21 @@
+organism: Scomber japonicus
+taxid: 13676
+assembly:
+  accession: NC_013723.1
+  name: NC_013723.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013723.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Scomber japonicus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013723.1&rettype=gff3&retmode=text
+    file: NC_013723.1.gff3
+    sha256: 652b8bb276e428d243aae92fa36141683659650b7902e1311db0bfa71c36e6f7
+    md5: 65aeaa5efa64317cae518f346c5052e6
+    retrieved: "2026-12-06"

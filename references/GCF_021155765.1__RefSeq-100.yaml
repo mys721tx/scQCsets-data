@@ -1,0 +1,30 @@
+organism: Diprion similis
+taxid: 362088
+assembly:
+  accession: GCF_021155765.1
+  name: iyDipSimi1.1
+  aliases: [GCA_021155765.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome PZ050814.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/362088/100/GCF_021155765.1_iyDipSimi1.1/GCF_021155765.1_iyDipSimi1.1_genomic.gff.gz
+    md5: e43ac6283c3267919e6e02c534780300
+    sha256: d7ba499669936414a960d682f32e6b65a5456a3b7f6b6e6654ecda942353fbfc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/362088/100/GCF_021155765.1_iyDipSimi1.1/GCF_021155765.1_iyDipSimi1.1_assembly_report.txt
+    md5: 51378c49d7f1aa4f2cce7649d9415da3
+    sha256: 98e9d95a8922d6984c7a3d7d530d5aacfa5adf3fa203c5b1920c34fd5b64e375
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/362088/100/GCF_021155765.1_iyDipSimi1.1/GCF_021155765.1_iyDipSimi1.1_protein.faa.gz
+    md5: c0b7e7d7b8bf9e3f7a70c58353a04a24
+    sha256: ce88b5321abaffbd1be49a600d52920989222b0023b60f2d7be52b5b764523de
+    retrieved: "2026-12-07"

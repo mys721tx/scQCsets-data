@@ -1,0 +1,21 @@
+organism: Rhea americana
+taxid: 8797
+assembly:
+  accession: NC_000846.1
+  name: NC_000846.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000846.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhea americana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000846.1&rettype=gff3&retmode=text
+    file: NC_000846.1.gff3
+    sha256: b54f5cd4a1793efc0c709c8fcd3ae8690ba94649c78b61d216d93ae6bc5ac9d8
+    md5: 5892e75a4030d512100d418373d0dbe7
+    retrieved: "2026-12-06"

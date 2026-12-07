@@ -1,0 +1,28 @@
+organism: Labeo rohita
+taxid: 84645
+assembly:
+  accession: GCF_022985175.1
+  name: IGBB_LRoh.1.0
+  aliases: [GCA_022985175.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_017608.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/84645/GCF_022985175.1-RS_2023_02/GCF_022985175.1_IGBB_LRoh.1.0_genomic.gff.gz
+    md5: 544ca44be2b9cf2bcee56496df541a69
+    sha256: c3a78dc64a87bf6067d001b4e6eabe999265fea175d04be72ddf6c6e7bb8a707
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/84645/GCF_022985175.1-RS_2023_02/GCF_022985175.1_IGBB_LRoh.1.0_assembly_report.txt
+    md5: e4d2d4fc653bedf3b8a2b59e47643348
+    sha256: a417ac5e52d95dfe5a3a79b63f13359acf4d47ac2484804c0bbf55295469f4c2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/84645/GCF_022985175.1-RS_2023_02/GCF_022985175.1_IGBB_LRoh.1.0_protein.faa.gz
+    md5: e36def15f2861fc73ea39c527586edbb
+    sha256: 6580908adb96b8a6eddd0d4084f9ab89d4c1d28247c4602920635d580703795b
+    retrieved: "2026-12-07"

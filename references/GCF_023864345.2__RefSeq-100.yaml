@@ -1,0 +1,28 @@
+organism: Schistocerca serialis cubense
+taxid: 2023355
+assembly:
+  accession: GCF_023864345.2
+  name: iqSchSeri2.2
+  aliases: [GCA_023864345.3]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_064613.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2023355/100/GCF_023864345.2_iqSchSeri2.2/GCF_023864345.2_iqSchSeri2.2_genomic.gff.gz
+    md5: f1fb46f54c1ea262c709b27384b18b88
+    sha256: fd025c7ffffc0c62f0d1e36a859e77de158fb99ba07d8cbbc75f197b20d8d5df
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2023355/100/GCF_023864345.2_iqSchSeri2.2/GCF_023864345.2_iqSchSeri2.2_assembly_report.txt
+    md5: 7987ba87506249d931ca5ae1c68d385b
+    sha256: f9ec3c876bf4f777e55b397225176ab0f6d2826696c0c596c4cfc66cc344b3b7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2023355/100/GCF_023864345.2_iqSchSeri2.2/GCF_023864345.2_iqSchSeri2.2_protein.faa.gz
+    md5: b3d50e1648037c032e4d5fa678dac7f1
+    sha256: 8ddb4caa063b112522218f9328b647f64f184defc1db3a26191a84f776886fd7
+    retrieved: "2026-12-07"

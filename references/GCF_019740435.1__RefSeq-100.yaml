@@ -1,0 +1,28 @@
+organism: Gambusia affinis
+taxid: 33528
+assembly:
+  accession: GCF_019740435.1
+  name: SWU_Gaff_1.0
+  aliases: [GCA_019740435.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_004388.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33528/100/GCF_019740435.1_SWU_Gaff_1.0/GCF_019740435.1_SWU_Gaff_1.0_genomic.gff.gz
+    md5: ffba536859519cd6f5b2621534b0bd8c
+    sha256: e0c89d264c132ed3724e9c70d69d12777765d79a18ce9742b987f26540f3f02d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33528/100/GCF_019740435.1_SWU_Gaff_1.0/GCF_019740435.1_SWU_Gaff_1.0_assembly_report.txt
+    md5: fcf58728602c9ead15e43b5fddcab3c3
+    sha256: 846b89679295225911b61062bf8fec69a5cdd885a95e3b44d02f8fd7e3080d50
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/33528/100/GCF_019740435.1_SWU_Gaff_1.0/GCF_019740435.1_SWU_Gaff_1.0_protein.faa.gz
+    md5: b0edfda88cdfdcd6dd119bef1371f9ae
+    sha256: 49c2ff5f7d12cc2d4cfd222dab89fb72b3a1bb61c6288a63138b9fc9cf04c45d
+    retrieved: "2026-12-06"

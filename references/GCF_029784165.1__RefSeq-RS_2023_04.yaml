@@ -1,0 +1,30 @@
+organism: Wyeomyia smithii
+taxid: 174621
+assembly:
+  accession: GCF_029784165.1
+  name: ASM2978416v1
+  aliases: [GCA_029784165.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/174621/GCF_029784165.1-RS_2023_04/GCF_029784165.1_ASM2978416v1_genomic.gff.gz
+    md5: 99980c5fc1ad14920292800f90f9f69c
+    sha256: 83af84f110d2203344ec5f9c8aebe0167237ea80eb0b50241195c58b3511ce32
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/174621/GCF_029784165.1-RS_2023_04/GCF_029784165.1_ASM2978416v1_assembly_report.txt
+    md5: e7917d6c963fee241ee8a96330750152
+    sha256: 6b73d64e994ccc2b7b0e9980ab1c4ec7fe68078e22ea83f2bf7e785e3d96ce03
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/174621/GCF_029784165.1-RS_2023_04/GCF_029784165.1_ASM2978416v1_protein.faa.gz
+    md5: 05d7390c0596b2dc3aa36342ac96bbce
+    sha256: 68d1937bc5d84cfad5694cac5b15627080a7c38fffdf32bbfb96a28fcbc0ca7c
+    retrieved: "2026-12-07"

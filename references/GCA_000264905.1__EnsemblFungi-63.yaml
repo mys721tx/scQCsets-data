@@ -1,0 +1,30 @@
+organism: Stereum hirsutum FP-91666 SS1
+taxid: 721885
+assembly:
+  accession: GCA_000264905.1
+  name: Stehi1
+  aliases: [GCF_000264905.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/stereum_hirsutum_fp_91666_ss1_gca_000264905/Stereum_hirsutum_fp_91666_ss1_gca_000264905.Stehi1.63.gff3.gz
+    sum: 7447 316
+    sha256: d7cfc3bb2569f9a4c8275713d5908d5510a6b01ff733fc1fb3990b0e4648611d
+    md5: 80ec7c95595ab6d501be644e60bd1e89
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/264/905/GCA_000264905.1_Stehi1/GCA_000264905.1_Stehi1_assembly_report.txt
+    md5: 36e5ed77998e838e484a4ff26e54d826
+    sha256: 217d86b4e4af53787b6ff332f23536832689552be0eb9d19b9b83efb7d48edde
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/stereum_hirsutum_fp_91666_ss1_gca_000264905/pep/Stereum_hirsutum_fp_91666_ss1_gca_000264905.Stehi1.pep.all.fa.gz
+    sum: 43191 465
+    sha256: 4a752e08224cd357c4fa9b1fef9681936cabf54b3a12fc9aace64e21ee6b3415
+    md5: 43821bbfe1408b5e51432d55bf3edc5d
+    retrieved: "2026-12-06"

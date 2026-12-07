@@ -1,0 +1,31 @@
+organism: Talaromyces marneffei ATCC 18224
+taxid: 441960
+assembly:
+  accession: GCF_046127475.1
+  name: ASM4612747v1
+  aliases: [GCA_046127475.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_The_Hong_Kong_Polytechnic_University
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by The Hong Kong Polytechnic University. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/127/475/GCF_046127475.1_ASM4612747v1/GCF_046127475.1_ASM4612747v1_genomic.gff.gz
+    md5: 563f35279486cd2d731850ee79880b73
+    sha256: 5e6181476ecd183759506fce5cdb48a977c74ec65ae0cf065098ae658f0705f8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/127/475/GCF_046127475.1_ASM4612747v1/GCF_046127475.1_ASM4612747v1_assembly_report.txt
+    md5: 411026df3ca687068ce5fb623cd6138e
+    sha256: b3714f592ea6f4da8ea7144153c869e8aad336db5a24e0d30c3f0106e9a76882
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/046/127/475/GCF_046127475.1_ASM4612747v1/GCF_046127475.1_ASM4612747v1_protein.faa.gz
+    md5: 4991ade0475204933913165651406540
+    sha256: 0588a6a8c0c49dcaf4310727b5eb6b82776a2c17414e3d4de7b72049e2b5c172
+    retrieved: "2026-12-06"

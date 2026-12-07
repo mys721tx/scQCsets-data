@@ -1,0 +1,21 @@
+organism: Vombatus ursinus
+taxid: 29139
+assembly:
+  accession: NC_003322.1
+  name: NC_003322.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003322.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vombatus ursinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003322.1&rettype=gff3&retmode=text
+    file: NC_003322.1.gff3
+    sha256: 1fc3800b93c2330c2880779dc456367f4bb3fb573c6dd51ae2a145da8b3cb51c
+    md5: c94eadbc80768b9295292262c41e963e
+    retrieved: "2026-12-06"

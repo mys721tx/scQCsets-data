@@ -1,0 +1,31 @@
+organism: Spermophilus citellus
+taxid: 9997
+assembly:
+  accession: GCF_964194105.1
+  name: mSpeCit3.1
+  aliases: [GCA_964194105.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964194105.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ077398.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/194/105/GCF_964194105.1_mSpeCit3.1/GCF_964194105.1_mSpeCit3.1_genomic.gff.gz
+    md5: 049fb08e1a3fd8d73d652623729c481d
+    sha256: a357197e39ef2b4e3109451438b4092ff259c54871e88bb8fb08122237471520
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/194/105/GCF_964194105.1_mSpeCit3.1/GCF_964194105.1_mSpeCit3.1_assembly_report.txt
+    md5: 17965b4ebf9b5466eb4e2590cb25c7c4
+    sha256: f3def98a15677d2c1f23970b02ae8f6ff9e85c3a7d8e762338ead2146c166017
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/194/105/GCF_964194105.1_mSpeCit3.1/GCF_964194105.1_mSpeCit3.1_protein.faa.gz
+    md5: 9e36112515383d2956237250fbb706b6
+    sha256: 831ed3cadaa5cd5366736faebd7f59332a620f3fb1da107a636963126a806e70
+    retrieved: "2026-12-06"

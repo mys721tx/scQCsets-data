@@ -1,0 +1,21 @@
+organism: Phaethon lepturus
+taxid: 97097
+assembly:
+  accession: NC_027275.1
+  name: NC_027275.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027275.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phaethon lepturus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027275.1&rettype=gff3&retmode=text
+    file: NC_027275.1.gff3
+    sha256: dac52fd2e3e1b51554862915ffc359f2c21d4e90d40c1a245bfb776e0999e163
+    md5: fe30b30adbe04eba2af5371d12ff1608
+    retrieved: "2026-12-07"

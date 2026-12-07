@@ -1,0 +1,31 @@
+organism: Thermothelomyces thermophilus ATCC 42464
+taxid: 573729
+assembly:
+  accession: GCF_000226095.1
+  name: ASM22609v1
+  aliases: [GCA_000226095.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/226/095/GCF_000226095.1_ASM22609v1/GCF_000226095.1_ASM22609v1_genomic.gff.gz
+    md5: be52d8395add39789003a7db35d68cc7
+    sha256: 27903c0e07a44c2eee30ad8e4d905d3f96e55863b6dbf943a381189b2c925242
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/226/095/GCF_000226095.1_ASM22609v1/GCF_000226095.1_ASM22609v1_assembly_report.txt
+    md5: 206bdece7e0a9ab2cbd5203cb11edee8
+    sha256: ce9835c5e10641ca2af686ed9157ed4cd4a72bb2d8c7b26c4d0f2425278dc697
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/226/095/GCF_000226095.1_ASM22609v1/GCF_000226095.1_ASM22609v1_protein.faa.gz
+    md5: d82d04901d563f5fcbca012b7aab85a3
+    sha256: 0ff1c249917c425102b4a6b138a0207a4ff7d0e354b92094a2fa4396e7d15a2e
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Cyrtonyx montezumae
+taxid: 9017
+assembly:
+  accession: GCF_038088225.1
+  name: pur_monq_1.0
+  aliases: [GCA_038088225.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9017/GCF_038088225.1-RS_2024_06/GCF_038088225.1_pur_monq_1.0_genomic.gff.gz
+    md5: c4dae0bf5d5ea591a1c829022ba161ce
+    sha256: 0045b2048d2fcaf8c07fba308b5ee221502d1fb338baa69134659134e004709d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9017/GCF_038088225.1-RS_2024_06/GCF_038088225.1_pur_monq_1.0_assembly_report.txt
+    md5: e255fb1e18d2230a3c20b86c5aa18dfd
+    sha256: e21ab3c66be97cd3e7e5e84f51c1f98596fc98e9cd00c9b747bc77d0f5798061
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9017/GCF_038088225.1-RS_2024_06/GCF_038088225.1_pur_monq_1.0_protein.faa.gz
+    md5: 984b047110abd1673f56888ca5dcaa89
+    sha256: 7eae16c826879c446807743f0ee62a1bc907f9eaabd008fdb192ac0cf3da5c41
+    retrieved: "2026-12-06"

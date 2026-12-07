@@ -1,0 +1,21 @@
+organism: Actinidia eriantha
+taxid: 165200
+assembly:
+  accession: NC_086676.1
+  name: NC_086676.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_086676.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Actinidia eriantha mitochondrion, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_086676.1&rettype=gff3&retmode=text
+    file: NC_086676.1.gff3
+    sha256: a0b97864946990cf6f3bf92d8e0d14428ab557fca1a596e65ab8422518ee486c
+    md5: 14624148bd2fe4ac17e3a1346c9a99b8
+    retrieved: "2026-12-07"

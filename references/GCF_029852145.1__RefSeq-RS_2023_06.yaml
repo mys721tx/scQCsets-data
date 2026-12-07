@@ -1,0 +1,30 @@
+organism: Microplitis mediator
+taxid: 375433
+assembly:
+  accession: GCF_029852145.1
+  name: iyMicMedi2.1
+  aliases: [GCA_029852145.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/375433/GCF_029852145.1-RS_2023_06/GCF_029852145.1_iyMicMedi2.1_genomic.gff.gz
+    md5: f07a47b31026c8b1e69261efe9bd1596
+    sha256: f595cc48c4f8725effc720b1d3ffa831ad4e105e39303dcb7377c9f03c6b0b56
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/375433/GCF_029852145.1-RS_2023_06/GCF_029852145.1_iyMicMedi2.1_assembly_report.txt
+    md5: 5d5c01dfca1996513d1c0a5ee22c6ec4
+    sha256: 67d4e73b3392acbed8c331700a5e0dc5a9b98e93d1977406f71c678799d37ba2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/375433/GCF_029852145.1-RS_2023_06/GCF_029852145.1_iyMicMedi2.1_protein.faa.gz
+    md5: ef996773d5f4364cf84f22d57e7b3bc7
+    sha256: 66eeaa25960ca51b9d67a5ce660b77cadfbd74a8ba0402a18c6dec1e3fe47fa2
+    retrieved: "2026-12-07"

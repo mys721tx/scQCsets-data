@@ -1,0 +1,21 @@
+organism: Plasmodium vivax
+taxid: 5855
+assembly:
+  accession: NC_028626.1
+  name: NC_028626.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028626.1
+members: null
+categories: [mito]
+notes:
+  - 'NCBI titles the record "Plasmodium vivax mitochondrial DNA, complete genome, isolate: South Korea A2". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.'
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028626.1&rettype=gff3&retmode=text
+    file: NC_028626.1.gff3
+    sha256: ba17cc9c79f34cd3e655eb4db726f02c988c80c17b297cb68e5b9be13146e774
+    md5: e571f8bfa5266cdba40dc4ccf15d4294
+    retrieved: "2026-12-06"

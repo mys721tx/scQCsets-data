@@ -1,0 +1,31 @@
+organism: Trichoderma asperellum
+taxid: 101201
+assembly:
+  accession: GCF_020647865.1
+  name: ASM2064786v1
+  aliases: [GCA_020647865.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Academia_Sinica
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Academia Sinica. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP084950.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/647/865/GCF_020647865.1_ASM2064786v1/GCF_020647865.1_ASM2064786v1_genomic.gff.gz
+    md5: c008379169035f9fea68595ae5197415
+    sha256: a5a43b518a8b8b15d12417037faf1467cd0ba1fc06f30c5b9d0fea76ba8edc7e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/647/865/GCF_020647865.1_ASM2064786v1/GCF_020647865.1_ASM2064786v1_assembly_report.txt
+    md5: e464bd4683216fddc7070c0074bfa80d
+    sha256: 31bbb7137d10dd55b1843ea82a9cc5457fa0af4f45f2ab1f84861f0013f28595
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/647/865/GCF_020647865.1_ASM2064786v1/GCF_020647865.1_ASM2064786v1_protein.faa.gz
+    md5: ed759d6f90a93b3cc0caa92f6560656f
+    sha256: 791439fc8d0a5d266d4a54b75627f6fa68cf89e07977354bc48fa1971286cad2
+    retrieved: "2026-12-07"

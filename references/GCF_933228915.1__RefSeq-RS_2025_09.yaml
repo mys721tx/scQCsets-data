@@ -1,0 +1,30 @@
+organism: Telmatherina bonti
+taxid: 446457
+assembly:
+  accession: GCF_933228915.1
+  name: fTelBon1.1
+  aliases: [GCA_933228915.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_027634820.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_933228915.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/933/228/915/GCF_933228915.1_fTelBon1.1/GCF_933228915.1_fTelBon1.1_genomic.gff.gz
+    md5: 84f7fcaa3a14d9a7c985ddc7cab8630e
+    sha256: 188e4a7c218a300ba30cf9c012d5b3d707aca813db07ba00897be955e0c3b018
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/933/228/915/GCF_933228915.1_fTelBon1.1/GCF_933228915.1_fTelBon1.1_assembly_report.txt
+    md5: e6a56d1ab4933216b5d98c92f60f986e
+    sha256: ea0058bab3fae8752582e29036f0c00173f59f81b40504af4249b6efda93a5c9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/933/228/915/GCF_933228915.1_fTelBon1.1/GCF_933228915.1_fTelBon1.1_protein.faa.gz
+    md5: 78c1bbc64e5b01f5bc3e116715e8978f
+    sha256: b919b5eef3f9535b18b407e2a376fdcba71fe4bf4c1e2261ad651b8d07661c0d
+    retrieved: "2026-12-07"

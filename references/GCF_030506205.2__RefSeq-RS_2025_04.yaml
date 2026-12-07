@@ -1,0 +1,28 @@
+organism: Paramisgurnus dabryanus
+taxid: 90735
+assembly:
+  accession: GCF_030506205.2
+  name: PD_genome_1.1
+  aliases: [GCA_030506205.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_023803.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90735/GCF_030506205.2-RS_2025_04/GCF_030506205.2_PD_genome_1.1_genomic.gff.gz
+    md5: a192b7de0a69f61f6d4888aa2e7aa4a9
+    sha256: 9bc06c0e659fc267973343241c1f010e3e4b86ea5f606b6aeae1bb7eafd2f399
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90735/GCF_030506205.2-RS_2025_04/GCF_030506205.2_PD_genome_1.1_assembly_report.txt
+    md5: ab15fe04286e827b51c5eee9c2a8cf35
+    sha256: e17a4c2dc26260c834f93fb9cafb432f3250a9b08214fa1864470c2b768dac5d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/90735/GCF_030506205.2-RS_2025_04/GCF_030506205.2_PD_genome_1.1_protein.faa.gz
+    md5: 829053a7c835ae63da6a1bea433aa2a0
+    sha256: f35881342e5db890d8ce8c7366f09fd4bb3764d9f117559dd7383d764cfb5626
+    retrieved: "2026-12-07"

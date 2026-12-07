@@ -1,0 +1,21 @@
+organism: Dipodomys spectabilis
+taxid: 105255
+assembly:
+  accession: NC_068808.1
+  name: NC_068808.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068808.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dipodomys spectabilis isolate CB1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068808.1&rettype=gff3&retmode=text
+    file: NC_068808.1.gff3
+    sha256: 9713b2ec95a08ab5d6549b50d3bfda40d67c4d73490fc09f22c4700f8df6a77e
+    md5: b77d2d3b21f2e0badb3124bcc2414758
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Malus sylvestris
+taxid: 3752
+assembly:
+  accession: GCF_916048215.3
+  name: drMalSylv7.3
+  aliases: [GCA_916048215.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX352768.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3752/GCF_916048215.3-RS_2026_06/GCF_916048215.3_drMalSylv7.3_genomic.gff.gz
+    md5: b929b8f41d78c8baa341d791d13c59fb
+    sha256: 07f80e4a4f3aba229ba36c71b0dd344ef9707fae19ad42dd9a5dad7f44a76cd6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3752/GCF_916048215.3-RS_2026_06/GCF_916048215.3_drMalSylv7.3_assembly_report.txt
+    md5: 3bd961d58ac4dabd3c2cff93b49a6e6a
+    sha256: 186277badee145d97891f080547b39c9fa4bc50d43e42bb7709b2bfc8a3807c1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3752/GCF_916048215.3-RS_2026_06/GCF_916048215.3_drMalSylv7.3_protein.faa.gz
+    md5: 82f4152deb7faf7033dd89c1df235aad
+    sha256: d8c31e67b56d8b3bf99b0732bde514b473359c693fc0abc7620224d6f42d2251
+    retrieved: "2026-12-06"

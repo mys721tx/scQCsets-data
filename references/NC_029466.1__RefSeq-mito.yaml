@@ -1,0 +1,21 @@
+organism: Bactrocera latifrons
+taxid: 174628
+assembly:
+  accession: NC_029466.1
+  name: NC_029466.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029466.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bactrocera latifrons isolate B29 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029466.1&rettype=gff3&retmode=text
+    file: NC_029466.1.gff3
+    sha256: ed47b8f1dd2f61ab1da54647c3e2e5e61c8280b7edbcea00952c64b0eeaa06dd
+    md5: 801898e035bb87b5e40f92813e0cb206
+    retrieved: "2026-12-07"

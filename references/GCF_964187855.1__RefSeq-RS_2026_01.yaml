@@ -1,0 +1,30 @@
+organism: Myxine glutinosa
+taxid: 7769
+assembly:
+  accession: GCF_964187855.1
+  name: kmMyxGlut1.1
+  aliases: [GCA_964187855.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ076437.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7769/GCF_964187855.1-RS_2026_01/GCF_964187855.1_kmMyxGlut1.1_genomic.gff.gz
+    md5: 4cd93e73f4526d245a4b3e6196c0df00
+    sha256: d940c5c08645a9134263f1327d9452feb969e1de5a22d94933040b1c0816453b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7769/GCF_964187855.1-RS_2026_01/GCF_964187855.1_kmMyxGlut1.1_assembly_report.txt
+    md5: 4703d5f6ccb0388a450fcac243afc5ed
+    sha256: ce30dfc354779a2fb46f9be08e0dae1d6d12628a46cb18f4a2250de1238c1b77
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7769/GCF_964187855.1-RS_2026_01/GCF_964187855.1_kmMyxGlut1.1_protein.faa.gz
+    md5: cb296ac6f6df143bc918d250604aac01
+    sha256: bec7ec29c55adf53764a5ea7e3eb271fde7cd2e152b7c24f277cb131e5195004
+    retrieved: "2026-12-06"

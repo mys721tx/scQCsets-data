@@ -1,0 +1,21 @@
+organism: Pygocentrus nattereri
+taxid: 42514
+assembly:
+  accession: NC_015840.1
+  name: NC_015840.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015840.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pygocentrus nattereri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015840.1&rettype=gff3&retmode=text
+    file: NC_015840.1.gff3
+    sha256: 6b3e2dbb0aa2acf9337c5b2e17793c658d0ce16e34e50ad07c4bfec5e9ee3a0a
+    md5: 918ac04166c0dcd85b575fa0b9958f09
+    retrieved: "2026-12-06"

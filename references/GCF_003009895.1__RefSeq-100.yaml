@@ -1,0 +1,28 @@
+organism: Hyaena hyaena
+taxid: 95912
+assembly:
+  accession: GCF_003009895.1
+  name: ASM300989v1
+  aliases: [GCA_003009895.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_020669.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/95912/100/GCF_003009895.1_ASM300989v1/GCF_003009895.1_ASM300989v1_genomic.gff.gz
+    md5: 251d9dc1dba43066d5c7e2fa60d078f9
+    sha256: 5dd76951449cf56153f77343669f0bb58fecf5f9bf05d043e47b6790d329c094
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/95912/100/GCF_003009895.1_ASM300989v1/GCF_003009895.1_ASM300989v1_assembly_report.txt
+    md5: 0c4be2f7ee69c53078d8670904500bd7
+    sha256: b8bc84ad6cf91bcf89a02a502ef79b6a2d0b263dfa21b42547fb7a85ae8a8162
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/95912/100/GCF_003009895.1_ASM300989v1/GCF_003009895.1_ASM300989v1_protein.faa.gz
+    md5: 65aab3441d2fcb4dc70fec9404ab95e3
+    sha256: d080772b7188d8af39c6089bda8a183b7f5d792e5a5ba3ce03d92c82eca1d159
+    retrieved: "2026-12-07"

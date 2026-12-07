@@ -1,0 +1,28 @@
+organism: Rhopilema esculentum
+taxid: 499914
+assembly:
+  accession: GCF_057945365.1
+  name: ASM5794536v1
+  aliases: [GCA_057945365.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_035741.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/499914/GCF_057945365.1-RS_2026_09/GCF_057945365.1_ASM5794536v1_genomic.gff.gz
+    md5: e12dad03f329c4b1f371a48cf0d026ea
+    sha256: 3cb6f9bb5ae2606d72ed1d0c4a974a99249986f42cdffaea9ecc51034cb564e7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/499914/GCF_057945365.1-RS_2026_09/GCF_057945365.1_ASM5794536v1_assembly_report.txt
+    md5: 3316cdee2799ca56ec08b007772d2e58
+    sha256: 3c2fb5d5c3a34d61d21af0e8adfa0dc5154b12cf0fc0fc0ae77996a8e3191cc8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/499914/GCF_057945365.1-RS_2026_09/GCF_057945365.1_ASM5794536v1_protein.faa.gz
+    md5: 776033cd36101e22a97b4bf575132205
+    sha256: fd34686800e0f8e0c7b3cf4071f646a970da72ac1ae875d755befca714f25b78
+    retrieved: "2026-12-07"

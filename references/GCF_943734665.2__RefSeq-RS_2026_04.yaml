@@ -1,0 +1,28 @@
+organism: Anopheles aquasalis
+taxid: 42839
+assembly:
+  accession: GCF_943734665.2
+  name: idAnoAquaMG_Q_19.2
+  aliases: [GCA_943734665.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_064605.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42839/GCF_943734665.2-RS_2026_04/GCF_943734665.2_idAnoAquaMG_Q_19.2_genomic.gff.gz
+    md5: e75a06a8808d5b650cb5a62a333b21f1
+    sha256: d0a768842c718f2f094edeae23def877162a94f6e29658ac94441f7208c456b6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42839/GCF_943734665.2-RS_2026_04/GCF_943734665.2_idAnoAquaMG_Q_19.2_assembly_report.txt
+    md5: 1fe19454ca621e547533e4ba226a535e
+    sha256: 910d902a8859aed346cbbfabc7a4d8e0045cf2498c2a958fb80e5107935fa98d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42839/GCF_943734665.2-RS_2026_04/GCF_943734665.2_idAnoAquaMG_Q_19.2_protein.faa.gz
+    md5: ec64fb32f323ee5569b54a510ab233d2
+    sha256: 7d59b83b234dc6c1f755a94db637c86852b3962ce60fb1dcf5cc972bc4a882e9
+    retrieved: "2026-12-06"

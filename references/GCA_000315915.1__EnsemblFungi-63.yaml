@@ -1,0 +1,30 @@
+organism: Henningerozyma blattae CBS 6284
+taxid: 1071380
+assembly:
+  accession: GCA_000315915.1
+  name: ASM31591v1
+  aliases: [GCF_000315915.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/tetrapisispora_blattae_cbs_6284_gca_000315915/Tetrapisispora_blattae_cbs_6284_gca_000315915.ASM31591v1.63.gff3.gz
+    sum: 46019 340
+    sha256: ddec4fad695d59cbbbac6ce67bb34688a5047e9d1e564e576b36ebbb627f994f
+    md5: 853f26582fd31251ad3982ee2ca2b545
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/315/915/GCA_000315915.1_ASM31591v1/GCA_000315915.1_ASM31591v1_assembly_report.txt
+    md5: 45c296461a1f67259562e1711da82fb2
+    sha256: e341e03d351b33140ebb0f705cb9ba68abe3a3f7045aac18c56a50e4d3085134
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/tetrapisispora_blattae_cbs_6284_gca_000315915/pep/Tetrapisispora_blattae_cbs_6284_gca_000315915.ASM31591v1.pep.all.fa.gz
+    sum: 23510 1875
+    sha256: 86459374c10beffefee78cf7f0c71e57fefe5240dd2c95adbbd85639405cf4ef
+    md5: 353ffcd5c9e4a36272e9d3481d9ae592
+    retrieved: "2026-12-07"

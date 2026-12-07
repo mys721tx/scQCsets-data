@@ -1,0 +1,21 @@
+organism: Alosa sapidissima
+taxid: 34773
+assembly:
+  accession: NC_014690.1
+  name: NC_014690.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014690.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Alosa sapidissima mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014690.1&rettype=gff3&retmode=text
+    file: NC_014690.1.gff3
+    sha256: cbbaa202980c6ba38309a24c628412794c3c6ea57ae5e020f1e7027a6f8182cd
+    md5: 7a8f8f0f75bdd9ed952e02ef17ca09d1
+    retrieved: "2026-12-06"

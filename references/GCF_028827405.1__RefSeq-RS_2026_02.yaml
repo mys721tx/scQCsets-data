@@ -1,0 +1,31 @@
+organism: Penicillium crustosum
+taxid: 36656
+assembly:
+  accession: GCF_028827405.1
+  name: ASM2882740v1
+  aliases: [GCA_028827405.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827405.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/405/GCF_028827405.1_ASM2882740v1/GCF_028827405.1_ASM2882740v1_genomic.gff.gz
+    md5: bb2009c3340791bf14bd7a415feaa0be
+    sha256: e30e25cb4f538aba7777a19321377a344c31d4c34f2769a50a5308236bbc4054
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/405/GCF_028827405.1_ASM2882740v1/GCF_028827405.1_ASM2882740v1_assembly_report.txt
+    md5: 2614971b55f444d51c7c9b0251817004
+    sha256: db695406414b79c5be544187d79fe97c7f5d05567047adcc5fce78af3ad2d762
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/405/GCF_028827405.1_ASM2882740v1/GCF_028827405.1_ASM2882740v1_protein.faa.gz
+    md5: d73770281f106278d5a9f1e8845b2653
+    sha256: 6513ca9daac6b186300868652e1e3e11c9c922e667283537c9e9a5cbea14e697
+    retrieved: "2026-12-06"

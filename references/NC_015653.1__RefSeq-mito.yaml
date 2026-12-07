@@ -1,0 +1,21 @@
+organism: Notothenia coriiceps
+taxid: 8208
+assembly:
+  accession: NC_015653.1
+  name: NC_015653.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015653.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Notothenia coriiceps mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015653.1&rettype=gff3&retmode=text
+    file: NC_015653.1.gff3
+    sha256: b2b31c245fb3faf25893e85aed1df37e0e8765d7068a126ebe3855df24f03334
+    md5: 1feebedbd4191488cf9240e5a39ebae2
+    retrieved: "2026-12-06"

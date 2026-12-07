@@ -1,0 +1,30 @@
+organism: Nilaparvata lugens
+taxid: 108931
+assembly:
+  accession: GCF_014356525.2
+  name: ASM1435652v1
+  aliases: [GCA_014356525.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_021748.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from NCBI Nilaparvata lugens Annotation Release 101. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/356/525/GCF_014356525.2_ASM1435652v1/GCF_014356525.2_ASM1435652v1_genomic.gff.gz
+    md5: 0ba0886622906550335360836fe9fa6e
+    sha256: 83d0e6a751499148ce6367e992f333c4e08c30f33cc7682bb957165d472bdb3f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/356/525/GCF_014356525.2_ASM1435652v1/GCF_014356525.2_ASM1435652v1_assembly_report.txt
+    md5: 36bfd5621e65484d599feae58f278862
+    sha256: 05c5da4d4bf79ebbe4c7606e20c61762090c2082ee811fb2167e74c7eb4239c7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/014/356/525/GCF_014356525.2_ASM1435652v1/GCF_014356525.2_ASM1435652v1_protein.faa.gz
+    md5: b432cf5bc7493d76965df5e42b23e6aa
+    sha256: 26f155df15041934b7d74ecd4cd04bb8f158a1f00169bca817de495d21fba168
+    retrieved: "2026-12-07"

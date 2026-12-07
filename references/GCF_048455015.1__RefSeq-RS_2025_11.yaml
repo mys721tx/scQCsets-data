@@ -1,0 +1,28 @@
+organism: Haemaphysalis longicornis
+taxid: 44386
+assembly:
+  accession: GCF_048455015.1
+  name: Haemaphysalis longicornis Haplotype H1
+  aliases: [GCA_048455015.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: NC_037493.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44386/GCF_048455015.1-RS_2025_11/GCF_048455015.1_Haemaphysalis_longicornis_Haplotype_H1_genomic.gff.gz
+    md5: da71184ce4ef13ccf8c0ecc73fd8a25b
+    sha256: 593a3373e713940a97737d093a721c276df8824cfa6a811922132275fdff8bf4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44386/GCF_048455015.1-RS_2025_11/GCF_048455015.1_Haemaphysalis_longicornis_Haplotype_H1_assembly_report.txt
+    md5: c7050f12b866ac2c76c101b154ec859f
+    sha256: e3082db065d7cf7ffd4d9d28f9a8dadd17fc80affb2370c1f8f841a4187c3d7c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/44386/GCF_048455015.1-RS_2025_11/GCF_048455015.1_Haemaphysalis_longicornis_Haplotype_H1_protein.faa.gz
+    md5: 3adc01a550f7a77ddac757b421035cbe
+    sha256: 3576f8716ce7b9bbbdf0236aee1f3e2b247b31b01b547046579ad8a590fac101
+    retrieved: "2026-12-06"

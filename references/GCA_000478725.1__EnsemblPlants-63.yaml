@@ -1,0 +1,30 @@
+organism: Eutrema salsugineum
+taxid: 72664
+assembly:
+  accession: GCA_000478725.1
+  name: Eutsalg1_0
+  aliases: [GCF_000478725.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/eutrema_salsugineum/Eutrema_salsugineum.Eutsalg1_0.63.gff3.gz
+    sum: 32235 4837
+    sha256: 928469d57d8574dbff392ad6fe7376ba6a3c9fc429693c97bb5ad111e39dc93b
+    md5: 109636a9a1adde2ed75a7d28af8a4f3e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/478/725/GCA_000478725.1_Eutsalg1_0/GCA_000478725.1_Eutsalg1_0_assembly_report.txt
+    md5: f2bffd18c06752d07ac2e76ba434bc2e
+    sha256: 8b7a0d51f4245d0ecebe8ea323ea1df0d37916d8a6fe02fe3b6d0226ade9df24
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/eutrema_salsugineum/pep/Eutrema_salsugineum.Eutsalg1_0.pep.all.fa.gz
+    sum: 10384 7301
+    sha256: 6160cb9d256a76598461aac6ec1a06e252babe763fe61e4f5f625c2056612d32
+    md5: 8820d36b7bcb5a04f4df15cb5533547d
+    retrieved: "2026-12-07"

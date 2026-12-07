@@ -1,0 +1,30 @@
+organism: Hydractinia symbiolongicarpus
+taxid: 13093
+assembly:
+  accession: GCF_029227915.1
+  name: HSymV2.1
+  aliases: [GCA_029227915.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM055251.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13093/GCF_029227915.1-RS_2023_06/GCF_029227915.1_HSymV2.1_genomic.gff.gz
+    md5: 9b1b559c07ca94c01c1d53056efa2da7
+    sha256: 10e2e3aae149508091dbf18324f8112c87ec6fd9d736dfed20c1e31b981f0381
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13093/GCF_029227915.1-RS_2023_06/GCF_029227915.1_HSymV2.1_assembly_report.txt
+    md5: 19287bbd264485a6be76535f0e845b2b
+    sha256: 7b309d7c6f47927f753084b91692c4ac00bddd4565fddcc9969a675213a4c42d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13093/GCF_029227915.1-RS_2023_06/GCF_029227915.1_HSymV2.1_protein.faa.gz
+    md5: df7ccd5aa195e558c46fc9af4a600bef
+    sha256: 0017f47de371ab93a73d196767e14ac8797859ca7177e513f4803c56d62e81ad
+    retrieved: "2026-12-06"

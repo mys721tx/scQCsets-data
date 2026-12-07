@@ -1,0 +1,30 @@
+organism: Cordyceps militaris CM01
+taxid: 983644
+assembly:
+  accession: GCA_000225605.1
+  name: CmilitarisCM01_v01
+  aliases: [GCF_000225605.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/cordyceps_militaris_cm01_gca_000225605/Cordyceps_militaris_cm01_gca_000225605.CmilitarisCM01_v01.63.gff3.gz
+    sum: 46817 1151
+    sha256: c784570673ca09ae58d4bc4ae70d13b423ee6d10ed97804633347fc6da967280
+    md5: 041d51f876c329ee17ff1c581464e0f6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/225/605/GCA_000225605.1_CmilitarisCM01_v01/GCA_000225605.1_CmilitarisCM01_v01_assembly_report.txt
+    md5: b32a0ba8cefd0d329fffff8dd4537a21
+    sha256: 31c4e5d7e9244b5c0b98b8081fce9ad0d4aa98ed70f885de00a1c02984cbf6ce
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/cordyceps_militaris_cm01_gca_000225605/pep/Cordyceps_militaris_cm01_gca_000225605.CmilitarisCM01_v01.pep.all.fa.gz
+    sum: 52305 3343
+    sha256: 4ebba9b6e395cf50eadcf28ef2e03dac3ed490b56a1cc23f5080b30585b8989b
+    md5: a0998a12a72d704253714d47d7c7f227
+    retrieved: "2026-12-07"

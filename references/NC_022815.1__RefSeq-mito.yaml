@@ -1,0 +1,21 @@
+organism: Pyrgilauda ruficollis
+taxid: 221976
+assembly:
+  accession: NC_022815.1
+  name: NC_022815.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_022815.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Montifringilla ruficollis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_022815.1&rettype=gff3&retmode=text
+    file: NC_022815.1.gff3
+    sha256: dd6f2b208d128d85cb83d55ecb563f3ab9ac33c4a6043ce90527f995e9389166
+    md5: fd2ec967e91725d1cec22e4a5e49d0e7
+    retrieved: "2026-12-07"

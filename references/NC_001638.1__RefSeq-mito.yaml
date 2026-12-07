@@ -1,0 +1,21 @@
+organism: Chlamydomonas reinhardtii
+taxid: 3055
+assembly:
+  accession: NC_001638.1
+  name: NC_001638.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001638.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chlamydomonas reinhardtii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001638.1&rettype=gff3&retmode=text
+    file: NC_001638.1.gff3
+    sha256: 4ad0e92e7ea991c6c8140bd86924da04dcd9827b3a6f982378f142eff88b5d40
+    md5: 8f8f0f05f6ad3dbfdee765d3b4ead1d7
+    retrieved: "2026-12-06"

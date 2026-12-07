@@ -1,0 +1,32 @@
+organism: Anopheles darlingi
+taxid: 43151
+assembly:
+  accession: GCA_943734745.1
+  name: GCA943734745v1
+  aliases: [GCF_943734745.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/anopheles_darlingi_gca943734745v1rs/Anopheles_darlingi_gca943734745v1rs.GCA943734745v1.63.gff3.gz
+    sum: 9676 3853
+    sha256: ad168029728c19727c65537001e547d957bf4edf5f1790d19b285cad0fe228a7
+    md5: 103d4ffdec2cc0ef17bd7ca1a7e432f0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/943/734/745/GCA_943734745.1_idAnoDarlMG_H_01/GCA_943734745.1_idAnoDarlMG_H_01_assembly_report.txt
+    md5: dbbbe5a84be6cca59e34a83b6fe907af
+    sha256: 7f7f87ebd3c19e1682ccab850558c9e6e94ead4475a7bd5c126129df397196c4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/anopheles_darlingi_gca943734745v1rs/pep/Anopheles_darlingi_gca943734745v1rs.GCA943734745v1.pep.all.fa.gz
+    sum: 42511 5252
+    sha256: 51e1143ac6418e16c7267c00cac2b17654601be22281b3ac3e8781034ef22a49
+    md5: 8098916ff2048d2cdc503d678e406278
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Penicillium maclennaniae
+taxid: 1343394
+assembly:
+  accession: GCF_028827695.1
+  name: ASM2882769v1
+  aliases: [GCA_028827695.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026623221.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028827695.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/695/GCF_028827695.1_ASM2882769v1/GCF_028827695.1_ASM2882769v1_genomic.gff.gz
+    md5: a4caf2bdc9c5f437c7cbdc66505807b9
+    sha256: cd4264a390172d58c631d55457bf9c90c2258f16d9df81eec6218185f2a0b8ee
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/695/GCF_028827695.1_ASM2882769v1/GCF_028827695.1_ASM2882769v1_assembly_report.txt
+    md5: 2035b13b188f8168a04b6f04741245a7
+    sha256: 72089fca0e4e491e41a20ca9fb4079659bfbdd0ac50589436368a1286eb8d195
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/827/695/GCF_028827695.1_ASM2882769v1/GCF_028827695.1_ASM2882769v1_protein.faa.gz
+    md5: 2545e0ea7f04c0411aaa3067cec29b54
+    sha256: 717d20098310d99ac24c719a29a7e4fe7b673d001a9bced4cdc64d159bda5154
+    retrieved: "2026-12-07"

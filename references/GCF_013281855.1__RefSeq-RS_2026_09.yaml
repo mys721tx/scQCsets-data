@@ -1,0 +1,29 @@
+organism: Momordica charantia
+taxid: 3673
+assembly:
+  accession: GCF_013281855.1
+  name: Mcharantia_2.0
+  aliases: [GCA_013281855.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_077563.1
+plastid: NC_036807.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3673/GCF_013281855.1-RS_2026_09/GCF_013281855.1_Mcharantia_2.0_genomic.gff.gz
+    md5: 28c60f98e584bc18039d9f76709bc842
+    sha256: 3c90ff0f82086b15e7e7234650c4e13209bb63ff4ad6a09af418a469f46b0090
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3673/GCF_013281855.1-RS_2026_09/GCF_013281855.1_Mcharantia_2.0_assembly_report.txt
+    md5: 45fc5d88968d10f4f0d2f5d2e66837e1
+    sha256: 4c041fb133b2ec89309be15a9fed15b923ae88f9093bc8eabd5824084ea434d7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3673/GCF_013281855.1-RS_2026_09/GCF_013281855.1_Mcharantia_2.0_protein.faa.gz
+    md5: 8ee8f1c4aeade584bf3e124a06aa77d1
+    sha256: b7f56bf29e1dacd7fdd53fff7b05eb8ead2cdf1c67b63a29c393e6bf743d7808
+    retrieved: "2026-12-06"

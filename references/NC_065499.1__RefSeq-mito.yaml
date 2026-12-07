@@ -1,0 +1,21 @@
+organism: Syngnathus scovelli
+taxid: 161590
+assembly:
+  accession: NC_065499.1
+  name: NC_065499.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065499.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Syngnathus scovelli mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065499.1&rettype=gff3&retmode=text
+    file: NC_065499.1.gff3
+    sha256: 4d7be8ae2e645f910215ed8c42156028685fb64ec893bed0d78a21419c3bd7c1
+    md5: 33f336db3e4e9237da0be1fdac2e9b80
+    retrieved: "2026-12-07"

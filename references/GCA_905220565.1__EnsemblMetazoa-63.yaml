@@ -1,0 +1,30 @@
+organism: Melitaea cinxia
+taxid: 113334
+assembly:
+  accession: GCA_905220565.1
+  name: ilMelCinx1.1
+  aliases: [GCF_905220565.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/melitaea_cinxia_gca905220565v1/Melitaea_cinxia_gca905220565v1.ilMelCinx1.1.63.gff3.gz
+    sum: 39979 7798
+    sha256: c5185a34093e8dd1a3e89420c9f565d32583e0a684ad6a1ad02c07584b2ecbcc
+    md5: 0c9971447ad08bb69124905337e0f328
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/905/220/565/GCA_905220565.1_ilMelCinx1.1/GCA_905220565.1_ilMelCinx1.1_assembly_report.txt
+    md5: 2ae52489bbd8210c5b2f395f81cb3314
+    sha256: d76413efa25eab4f8967ab591e5e975313b3128ea9e7c39f4e8d1094cc5f84e1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/melitaea_cinxia_gca905220565v1/pep/Melitaea_cinxia_gca905220565v1.ilMelCinx1.1.pep.all.fa.gz
+    sum: 3963 5712
+    sha256: be4fdaf1d723a146d29582fc13d0c6372d63b00b3e25edd216b26e9ee79ace27
+    md5: cb213fecfcac8d13fbd5014ba3a535ce
+    retrieved: "2026-12-07"

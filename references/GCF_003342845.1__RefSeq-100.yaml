@@ -1,0 +1,30 @@
+organism: Nothoprocta perdicaria
+taxid: 30464
+assembly:
+  accession: GCF_003342845.1
+  name: notPer1
+  aliases: [GCA_003342845.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30464/100/GCF_003342845.1_notPer1/GCF_003342845.1_notPer1_genomic.gff.gz
+    md5: b65e14bd4063b76468475bb933794561
+    sha256: ba4e26b686ee561952dab2c08b482268b95ca00bc6c2ca2d7aa3f7ebc93b0a78
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30464/100/GCF_003342845.1_notPer1/GCF_003342845.1_notPer1_assembly_report.txt
+    md5: c705f494f646a459a41ed611a87b198f
+    sha256: baa3ff2f7f0449a15309e1994adababe2e4cd8306426a62722c8a1f340d941c2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30464/100/GCF_003342845.1_notPer1/GCF_003342845.1_notPer1_protein.faa.gz
+    md5: a3d20f1ad1bad597f1a0f307fb5dd547
+    sha256: fc91b4122e904537337e0c1e70ad43db3ddd624ddb2873cb8c70f24a3b3c940e
+    retrieved: "2026-12-06"

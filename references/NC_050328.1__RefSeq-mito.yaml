@@ -1,0 +1,21 @@
+organism: Rhodnius prolixus
+taxid: 13249
+assembly:
+  accession: NC_050328.1
+  name: NC_050328.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_050328.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhodnius prolixus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_050328.1&rettype=gff3&retmode=text
+    file: NC_050328.1.gff3
+    sha256: 16b6efc8e5a430604f94c438c3f76070c2c6beeacf1948ef9cbeda955a5553b3
+    md5: d1895f6ce45b3528a9abd348ba3486a4
+    retrieved: "2026-12-06"

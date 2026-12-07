@@ -1,0 +1,30 @@
+organism: Lodderomyces orthopsilosis Co 90-125
+taxid: 1136231
+assembly:
+  accession: GCA_000315875.1
+  name: ASM31587v1
+  aliases: [GCF_000315875.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/candida_orthopsilosis_co_90_125_gca_000315875/Candida_orthopsilosis_co_90_125_gca_000315875.ASM31587v1.63.gff3.gz
+    sum: 40192 381
+    sha256: 52e97378f232cf9d0b7d031d234b8fbbea6ffe7987cd116e491f8421fc73f785
+    md5: 28c8df551ad2bd7f23aa5ababd39e127
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/315/875/GCA_000315875.1_ASM31587v1/GCA_000315875.1_ASM31587v1_assembly_report.txt
+    md5: 3314da7d3e8e9d8b0bc817e82f3a293f
+    sha256: 92c6bd85f1d7440fb592eb4e63aab5694518841abd157c23b4bf79d106f31165
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/candida_orthopsilosis_co_90_125_gca_000315875/pep/Candida_orthopsilosis_co_90_125_gca_000315875.ASM31587v1.pep.all.fa.gz
+    sum: 29273 1912
+    sha256: 94d5428aa3b5c782e4302370929e64b7365dd2e5cb0ed4a82b7e9a4ebab0d479
+    md5: c3bec3edd5aee8629ef551a83ccf2240
+    retrieved: "2026-12-07"

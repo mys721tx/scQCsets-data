@@ -1,0 +1,30 @@
+organism: Poecilia formosa
+taxid: 48698
+assembly:
+  accession: GCF_000485575.1
+  name: Poecilia_formosa-5.1.2
+  aliases: [GCA_000485575.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48698/GCF_000485575.1-RS_2025_06/GCF_000485575.1_Poecilia_formosa-5.1.2_genomic.gff.gz
+    md5: 672b7ac42e3f91e98a4d1ce78cc02919
+    sha256: f7e953d2c666f2e65113b3fe0aee2aa695d84cc866135118742c9cba0363b61c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48698/GCF_000485575.1-RS_2025_06/GCF_000485575.1_Poecilia_formosa-5.1.2_assembly_report.txt
+    md5: 378ecb1ccb69ec53d9f1d73b203f2862
+    sha256: 97e6ebb2579a5985ce414d44b1a875543cb3e4ea0a50f5c75403bb3e7bd5cf6b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48698/GCF_000485575.1-RS_2025_06/GCF_000485575.1_Poecilia_formosa-5.1.2_protein.faa.gz
+    md5: ccd86ec050370933fc6fbaeae5e1be80
+    sha256: bca4cc439709c64ff046f54cddcdfc9249449ca5bfe15ec2b0fc0c7a1161c33b
+    retrieved: "2026-12-06"

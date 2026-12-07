@@ -1,0 +1,31 @@
+organism: Vairimorpha ceranae
+taxid: 40302
+assembly:
+  accession: GCF_000988165.1
+  name: ASM98816v1
+  aliases: [GCA_000988165.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Ottawa
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Ottawa. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/988/165/GCF_000988165.1_ASM98816v1/GCF_000988165.1_ASM98816v1_genomic.gff.gz
+    md5: 44fc7e023b00b642bd75805e1bcd627d
+    sha256: 516f7aefca0429640c65648773137ba35b67f7183d13b2aac3f4bf4827d5cb44
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/988/165/GCF_000988165.1_ASM98816v1/GCF_000988165.1_ASM98816v1_assembly_report.txt
+    md5: 63a217f4395c849ecfa187823ba2f5a3
+    sha256: fd124a898635b83890a88d6dbd1c2e58fc66cc8fa97b704a16bff02af78a0e66
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/988/165/GCF_000988165.1_ASM98816v1/GCF_000988165.1_ASM98816v1_protein.faa.gz
+    md5: 8dff93734e37b4364071260085c13663
+    sha256: 25d08534096b1162ed6b3a955254a544e758e33e6260b9fdee8bf0c4946a60b8
+    retrieved: "2026-12-06"

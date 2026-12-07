@@ -1,0 +1,30 @@
+organism: Aulonocara sp. 'chitande type north' Nkhata Bay
+taxid: 3705843
+assembly:
+  accession: GCF_057382095.1
+  name: A_spYH_male_GT1.1
+  aliases: [GCA_057382095.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM171391.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3705843/GCF_057382095.1-RS_2026_07/GCF_057382095.1_A_spYH_male_GT1.1_genomic.gff.gz
+    md5: 8a13d2ad9271aec94d3a5f8262447f32
+    sha256: ba9b253b88803e63ecd5fece509177ac3d370b8f39d52f191e4323a5689ddb28
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3705843/GCF_057382095.1-RS_2026_07/GCF_057382095.1_A_spYH_male_GT1.1_assembly_report.txt
+    md5: b663424d154703ef136e64a8d7c56615
+    sha256: d64085fb789051126f18e4ce8e154a2506438efd536634d2ad03ab2a689b6597
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3705843/GCF_057382095.1-RS_2026_07/GCF_057382095.1_A_spYH_male_GT1.1_protein.faa.gz
+    md5: 6d28055f75367c29be2ad2cf77f48ecb
+    sha256: 1263c9698db85dcce0f6419e5335bec05e5343dc31df974d8a919490aea3533a
+    retrieved: "2026-12-07"

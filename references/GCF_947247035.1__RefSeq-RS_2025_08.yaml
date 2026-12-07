@@ -1,0 +1,30 @@
+organism: Vipera ursinii
+taxid: 103942
+assembly:
+  accession: GCF_947247035.1
+  name: rVipUrs1.1
+  aliases: [GCA_947247035.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NW_028148455.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_947247035.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/947/247/035/GCF_947247035.1_rVipUrs1.1/GCF_947247035.1_rVipUrs1.1_genomic.gff.gz
+    md5: be4c35b4c3c00f8d59a118fec7df4ba4
+    sha256: d0545a9c736158224332307f01d0eb88aacdfec4ec7cffe7e66f3d43e159ea16
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/947/247/035/GCF_947247035.1_rVipUrs1.1/GCF_947247035.1_rVipUrs1.1_assembly_report.txt
+    md5: 7a8217738736cc375cf6deacd7783a7d
+    sha256: e0a46ce59cc123dab5ea4713c037bfacfdec5bc5041eae924111b479ef3bbf79
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/947/247/035/GCF_947247035.1_rVipUrs1.1/GCF_947247035.1_rVipUrs1.1_protein.faa.gz
+    md5: d887b50ee73de1a7944db7faa981ef07
+    sha256: 9aa35b0a69cfd240119aa641ee5e5c7c340b07d89c0c18119c8ce3ef4e3495f3
+    retrieved: "2026-12-07"

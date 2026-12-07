@@ -1,0 +1,21 @@
+organism: Cephus cinctus
+taxid: 211228
+assembly:
+  accession: NC_012688.1
+  name: NC_012688.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012688.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cephus cinctus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012688.1&rettype=gff3&retmode=text
+    file: NC_012688.1.gff3
+    sha256: a1e5f3573cf1d72a75c0a07aef1436d2cb011d915916b2bc1fe24b8f76663cc0
+    md5: 4dac2e764389cb212b9c453c386cb7f7
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Myxocyprinus asiaticus
+taxid: 70543
+assembly:
+  accession: GCF_019703515.2
+  name: UBuf_Myxa_2
+  aliases: [GCA_019703515.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_006401.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/70543/GCF_019703515.2-RS_2023_02/GCF_019703515.2_UBuf_Myxa_2_genomic.gff.gz
+    md5: b00f7aaa0b1bf7a906566c603a3a999b
+    sha256: a27009c16ac5db15ddf40897d26b6b4f8ce7b998a4be688a95f3f5e009d9ad20
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/70543/GCF_019703515.2-RS_2023_02/GCF_019703515.2_UBuf_Myxa_2_assembly_report.txt
+    md5: e2cfcf97a5f1d332df0ce5c1413fc2ce
+    sha256: 90ca4905c0451eebc500f51fe2a502767cdaa524853d0103885cfa99330ae31f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/70543/GCF_019703515.2-RS_2023_02/GCF_019703515.2_UBuf_Myxa_2_protein.faa.gz
+    md5: fda9af2aa72daaae87404f3614d50cb3
+    sha256: 86b4d2e12f4f5dd452fee753b903a1daf4683569c296a55144183c145a2d3c9c
+    retrieved: "2026-12-07"

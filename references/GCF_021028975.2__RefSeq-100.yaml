@@ -1,0 +1,30 @@
+organism: Sphaerodactylus townsendi
+taxid: 933632
+assembly:
+  accession: GCF_021028975.2
+  name: MPM_Stown_v2.3
+  aliases: [GCA_021028975.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/933632/100/GCF_021028975.2_MPM_Stown_v2.3/GCF_021028975.2_MPM_Stown_v2.3_genomic.gff.gz
+    md5: 5649a0cfafb35da62bcb94693dda8eb2
+    sha256: cbae18ecb71aa8e6edff64a7507a71d9577d72cadb6bdf14cd50af2f34e1bdf4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/933632/100/GCF_021028975.2_MPM_Stown_v2.3/GCF_021028975.2_MPM_Stown_v2.3_assembly_report.txt
+    md5: 4fadef09a259b486e9691ad87595a060
+    sha256: 6caf478d44aa97e31bc70e20e6e9125caa86ed5339830ece1726ebfc7216c84a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/933632/100/GCF_021028975.2_MPM_Stown_v2.3/GCF_021028975.2_MPM_Stown_v2.3_protein.faa.gz
+    md5: 69745e5dc476a13ffd7552b8f166cc23
+    sha256: f95550fa41b3d8590de1b1f0271feb6dae6fb3732c57b892e14f0c6f8abd53c7
+    retrieved: "2026-12-07"

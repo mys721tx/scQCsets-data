@@ -1,0 +1,30 @@
+organism: Aptenodytes patagonicus
+taxid: 9234
+assembly:
+  accession: GCF_965638725.1
+  name: bAptPat1.pri.cur
+  aliases: [GCA_965638725.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ281905.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9234/GCF_965638725.1-RS_2025_08/GCF_965638725.1_bAptPat1.pri.cur_genomic.gff.gz
+    md5: 9a6cf670c32d65629567d325b20a5f48
+    sha256: 292755df38d0b469dcc85d041ffb08465dadd1d065e30b18f22d77a9c2c695f9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9234/GCF_965638725.1-RS_2025_08/GCF_965638725.1_bAptPat1.pri.cur_assembly_report.txt
+    md5: 351c86f760e497782919cabd00a894a2
+    sha256: 5aa18b83ad799ce7012b68fd31bf80589fb7a6d6fc21cb5ef6d9916e238228bb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9234/GCF_965638725.1-RS_2025_08/GCF_965638725.1_bAptPat1.pri.cur_protein.faa.gz
+    md5: e5c8e66399837cf3c947e99f4b8ecefc
+    sha256: eda87cc658ffcb18dac77065f807cf427d0935104b05b7b7e33650d0405ab8cd
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Cryptococcus neoformans H99
+taxid: 235443
+assembly:
+  accession: NC_018792.1
+  name: NC_018792.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018792.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cryptococcus neoformans var. grubii H99 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018792.1&rettype=gff3&retmode=text
+    file: NC_018792.1.gff3
+    sha256: 6e99eef17298b6ecae598c3bb0eb0db84f7ebf8d28cd6c9f217a87a560b71f1b
+    md5: bb48a668414477773637fbfa79fcf353
+    retrieved: "2026-12-06"

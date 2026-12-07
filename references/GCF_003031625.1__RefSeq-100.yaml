@@ -1,0 +1,30 @@
+organism: Empidonax traillii
+taxid: 164674
+assembly:
+  accession: GCF_003031625.1
+  name: ASM303162v1
+  aliases: [GCA_003031625.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/164674/100/GCF_003031625.1_ASM303162v1/GCF_003031625.1_ASM303162v1_genomic.gff.gz
+    md5: 51aec5a33cbf93f09924cda404b02226
+    sha256: f7e72d3b3129388385299541f4bf116a7e0ddeda023d60b8d6d4333f41f333a5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/164674/100/GCF_003031625.1_ASM303162v1/GCF_003031625.1_ASM303162v1_assembly_report.txt
+    md5: 668b5048279f21841d474c6dbd9fe137
+    sha256: a11d7ebe62766352db43c084650e0d666dd432712ab26bf51ace0a4a58fdb48f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/164674/100/GCF_003031625.1_ASM303162v1/GCF_003031625.1_ASM303162v1_protein.faa.gz
+    md5: 0e71926bbf1da7767cd3cc1f305b5984
+    sha256: 7795e1068551c905b964ba49f8e5df3d3435cd8ca0d9c90c5b8683a55decb98d
+    retrieved: "2026-12-07"

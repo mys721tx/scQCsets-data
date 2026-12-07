@@ -1,0 +1,21 @@
+organism: Meles meles
+taxid: 9662
+assembly:
+  accession: NC_011125.1
+  name: NC_011125.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011125.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Meles meles mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011125.1&rettype=gff3&retmode=text
+    file: NC_011125.1.gff3
+    sha256: 409245626b1bff45b3699d2348b559df81bae3dac9a9a371b67ae901843d3887
+    md5: ae6868392ef68debbe790fc22e7cfbb9
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Lacerta agilis
+taxid: 80427
+assembly:
+  accession: NC_021766.1
+  name: NC_021766.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_021766.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lacerta agilis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_021766.1&rettype=gff3&retmode=text
+    file: NC_021766.1.gff3
+    sha256: 35ed84dc221dee10946e37777b27af296260dfe8a539fbc275aad97ede66f19a
+    md5: f4d325afbc8b24670703c9602755377f
+    retrieved: "2026-12-07"

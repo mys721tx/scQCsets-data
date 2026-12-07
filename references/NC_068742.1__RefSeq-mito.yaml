@@ -1,0 +1,21 @@
+organism: Perkinsus marinus
+taxid: 31276
+assembly:
+  accession: NC_068742.1
+  name: NC_068742.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068742.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Perkinsus marinus strain TXsc mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068742.1&rettype=gff3&retmode=text
+    file: NC_068742.1.gff3
+    sha256: 3d620393961fb325c371849d6b662406c8037d98d501e953e014ffe0d7c2dc19
+    md5: d4c19f33a795d12cb4d368aa26f12f8c
+    retrieved: "2026-12-06"

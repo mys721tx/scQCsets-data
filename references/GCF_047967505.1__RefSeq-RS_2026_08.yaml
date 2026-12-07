@@ -1,0 +1,30 @@
+organism: Dipteris shenzhenensis
+taxid: 2909684
+assembly:
+  accession: GCF_047967505.1
+  name: Dip_SZ_1.0
+  aliases: [GCA_047967505.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2909684/GCF_047967505.1-RS_2026_08/GCF_047967505.1_Dip_SZ_1.0_genomic.gff.gz
+    md5: de8fa9ec5784f45a661aafc8c2e1f919
+    sha256: f91eb21868b768d6b166abebbc9c64ea659e6f282eb9d6af9de881a2cd3bd0c0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2909684/GCF_047967505.1-RS_2026_08/GCF_047967505.1_Dip_SZ_1.0_assembly_report.txt
+    md5: e64c9ee758970af70cfa3f83b9992729
+    sha256: d2404c8cf32caf97f575c83167ec6ea2135681c0cb237e877747aa3c71a51e3d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2909684/GCF_047967505.1-RS_2026_08/GCF_047967505.1_Dip_SZ_1.0_protein.faa.gz
+    md5: cb63e84ac1bf4c550050b4010468c4b0
+    sha256: ee8440e999a2d16840aaec302228ca84edd88ea9cf17774d38c726b8d4b70ee8
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Penaeus vannamei
+taxid: 6689
+assembly:
+  accession: GCF_042767895.1
+  name: ASM4276789v1
+  aliases: [GCA_042767895.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: NC_009626.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6689/GCF_042767895.1-RS_2024_11/GCF_042767895.1_ASM4276789v1_genomic.gff.gz
+    md5: 28d01779e83657d49f010a7612a06791
+    sha256: b2d01e01dfeee22457f4e798a90d758b6f633602ad3b9d6247a4948a6a3b5c87
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6689/GCF_042767895.1-RS_2024_11/GCF_042767895.1_ASM4276789v1_assembly_report.txt
+    md5: 5fa3be56a178c8e3e6f417facae2c6f0
+    sha256: 96cd25262a89e882fe4c59a53007e9831e732d5b527e9dfe59e640acf158a21e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6689/GCF_042767895.1-RS_2024_11/GCF_042767895.1_ASM4276789v1_protein.faa.gz
+    md5: 099e400ea49d6b8c93afe995b07eb9ba
+    sha256: d2fc8d7662fca3bd37e2a7245da15efdfc1c13b58ae60cda5666e4c8af8e25f4
+    retrieved: "2026-12-06"

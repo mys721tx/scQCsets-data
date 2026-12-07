@@ -1,0 +1,30 @@
+organism: Trichophyton benhamiae CBS 112371
+taxid: 663331
+assembly:
+  accession: GCA_000151125.2
+  name: ASM15112v2
+  aliases: [GCF_000151125.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/trichophyton_benhamiae_cbs_112371_gca_000151125/Trichophyton_benhamiae_cbs_112371_gca_000151125.ASM15112v2.63.gff3.gz
+    sum: 36133 806
+    sha256: 092147035973d3f80a6b451c6d4ff4d173f3329444948b063abc5dac340f64ba
+    md5: 7b92b016b05b2ccfac8b6dbd5647ce14
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/151/125/GCA_000151125.2_ASM15112v2/GCA_000151125.2_ASM15112v2_assembly_report.txt
+    md5: 585a19f7b31f705f62205cb5de776604
+    sha256: 71ec5e60c43d8792a89c9616bfdb545ecb0d5e5c5b96ed8cef0726e371b69f15
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/trichophyton_benhamiae_cbs_112371_gca_000151125/pep/Trichophyton_benhamiae_cbs_112371_gca_000151125.ASM15112v2.pep.all.fa.gz
+    sum: 44783 2631
+    sha256: 8eb2184884861e67b12756de9dd3810aec6422becc86d480ab3b538ce7ca74d4
+    md5: 812d29f3b862f9fc4809f664320fd64d
+    retrieved: "2026-12-07"

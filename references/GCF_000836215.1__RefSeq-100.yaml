@@ -1,0 +1,28 @@
+organism: Papilio polytes
+taxid: 76194
+assembly:
+  accession: GCF_000836215.1
+  name: Ppol_1.0
+  aliases: [GCA_000836215.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_024742.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/76194/100/GCF_000836215.1_Ppol_1.0/GCF_000836215.1_Ppol_1.0_genomic.gff.gz
+    md5: 8c2743766738577a3e9b9938e3180e33
+    sha256: a75baf796b69882723757ccc495ca69f05e48609f08e093f52083e8ddff15d3d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/76194/100/GCF_000836215.1_Ppol_1.0/GCF_000836215.1_Ppol_1.0_assembly_report.txt
+    md5: 4e0019b01bb0d2d8b49d7b834284e560
+    sha256: 06b365b5a6e2db135f0512e321ecef17036b967f658cad20e409c07530a0037a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/76194/100/GCF_000836215.1_Ppol_1.0/GCF_000836215.1_Ppol_1.0_protein.faa.gz
+    md5: c33d1cfb60f5465037c5f71230a4f271
+    sha256: bbb159e0c6aacde1476c6ee094b8bdd60394b7a5451d1be6ac2e1bb44c6b5724
+    retrieved: "2026-12-07"

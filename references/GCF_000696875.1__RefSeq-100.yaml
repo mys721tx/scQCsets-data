@@ -1,0 +1,30 @@
+organism: Nestor notabilis
+taxid: 176057
+assembly:
+  accession: GCF_000696875.1
+  name: ASM69687v1
+  aliases: [GCA_000696875.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/176057/100/GCF_000696875.1_ASM69687v1/GCF_000696875.1_ASM69687v1_genomic.gff.gz
+    md5: c63cd8d454cdf5de87fd7f54a2c506cb
+    sha256: ceaaa2663d52f7f58c9d5873c100a65d208074684e34f0983ab635bf38a50ce5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/176057/100/GCF_000696875.1_ASM69687v1/GCF_000696875.1_ASM69687v1_assembly_report.txt
+    md5: 8453ab5110891a1ced49ffff287e18a9
+    sha256: 7039446c05634374d6d6a8912ee2df22e5f27971b2c391398d85403822c90610
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/176057/100/GCF_000696875.1_ASM69687v1/GCF_000696875.1_ASM69687v1_protein.faa.gz
+    md5: 2e7706694664e1999626ff997486a57a
+    sha256: 8dee67c030023f80a751ebeac19f116327131250fc6ab3d6396443438c596812
+    retrieved: "2026-12-07"

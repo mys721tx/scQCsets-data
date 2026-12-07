@@ -1,0 +1,28 @@
+organism: Corvus cornix cornix
+taxid: 932674
+assembly:
+  accession: GCF_000738735.6
+  name: ASM73873v6
+  aliases: [GCA_000738735.6]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: NC_062298.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/932674/GCF_000738735.6-RS_2026_04/GCF_000738735.6_ASM73873v6_genomic.gff.gz
+    md5: 6cff8f54bf283cc48dfc15778987d41a
+    sha256: 50da3870ca016ec1c99b50af7357da4161ddd1040884925a27867add138f0f89
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/932674/GCF_000738735.6-RS_2026_04/GCF_000738735.6_ASM73873v6_assembly_report.txt
+    md5: 2b18bd9a0265f92051feacac555ad93c
+    sha256: 68de271cf58fee8f3fe6776b94d6e5dbbc4c4006ef8797e615eba03cea563509
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/932674/GCF_000738735.6-RS_2026_04/GCF_000738735.6_ASM73873v6_protein.faa.gz
+    md5: 78721c37286172a8093d7fdc6a2f6db7
+    sha256: a4f2229a763a0a753052ee9c326914bf671a46eabfb8fc384e0463f0a4b239b7
+    retrieved: "2026-12-07"

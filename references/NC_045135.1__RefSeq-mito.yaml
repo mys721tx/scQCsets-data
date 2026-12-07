@@ -1,0 +1,21 @@
+organism: Phaseolus vulgaris
+taxid: 3885
+assembly:
+  accession: NC_045135.1
+  name: NC_045135.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_045135.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phaseolus vulgaris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045135.1&rettype=gff3&retmode=text
+    file: NC_045135.1.gff3
+    sha256: 78a2afcd0c73fd19e760298bc911f4fec12e18dbf03585f7a1e09f2649172173
+    md5: b36b0f1813fd10a88465eeb6dace34e9
+    retrieved: "2026-12-06"

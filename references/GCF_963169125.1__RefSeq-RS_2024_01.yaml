@@ -1,0 +1,30 @@
+organism: Humulus lupulus
+taxid: 3486
+assembly:
+  accession: GCF_963169125.1
+  name: drHumLupu1.1
+  aliases: [GCA_963169125.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY720657.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3486/GCF_963169125.1-RS_2024_01/GCF_963169125.1_drHumLupu1.1_genomic.gff.gz
+    md5: 1fa2e24ef2e9d28a73bc695498b7497d
+    sha256: 2bc22e22a96482dce66d2748e8f354bb79ec20bf085dd1c7ab011301595e1476
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3486/GCF_963169125.1-RS_2024_01/GCF_963169125.1_drHumLupu1.1_assembly_report.txt
+    md5: 9c6f5cb00074550bd78d4157c1b921f0
+    sha256: d6a44780e2e4e62b1c1d833e766060b4506d4287ec78b9879c7795da71abf181
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3486/GCF_963169125.1-RS_2024_01/GCF_963169125.1_drHumLupu1.1_protein.faa.gz
+    md5: bd710cde3a8b9dcabeb6a95cb8699814
+    sha256: 1f1959b2861eb3ebb2139c61228f9dfa5da34216fcfdfb1621b382ffc3b63500
+    retrieved: "2026-12-06"

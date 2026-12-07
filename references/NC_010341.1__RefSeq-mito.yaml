@@ -1,0 +1,21 @@
+organism: Megalobrama amblycephala
+taxid: 75352
+assembly:
+  accession: NC_010341.1
+  name: NC_010341.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010341.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Megalobrama amblycephala mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010341.1&rettype=gff3&retmode=text
+    file: NC_010341.1.gff3
+    sha256: 69b5e7aa7f5b140b03b008485a5337366c112e6df8a8a3056c7833a69b1bbddb
+    md5: e1a42e6202be47e0902e7bac2608b7da
+    retrieved: "2026-12-07"

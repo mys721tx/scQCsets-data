@@ -1,0 +1,21 @@
+organism: Calidris pugnax
+taxid: 198806
+assembly:
+  accession: NC_046877.1
+  name: NC_046877.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_046877.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Calidris pugnax mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_046877.1&rettype=gff3&retmode=text
+    file: NC_046877.1.gff3
+    sha256: 9aebb033b21259f94b0fed2e588703481ab2b73270d970e7682a9cb97dc31d64
+    md5: 663f21ddf1bdc9116027f9c203b501c7
+    retrieved: "2026-12-07"

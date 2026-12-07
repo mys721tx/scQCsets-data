@@ -1,0 +1,32 @@
+organism: Oryza brachyantha
+taxid: 4533
+assembly:
+  accession: GCA_000231095.2
+  name: Oryza_brachyantha.v1.4b
+  aliases: []
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/oryza_brachyantha/Oryza_brachyantha.Oryza_brachyantha.v1.4b.63.gff3.gz
+    sum: 56255 5042
+    sha256: c7bd9ab0fda47693aaec406045236d3b8793069bb0a0d4e9f1f40a898663b7a6
+    md5: 0ea64bdf3b5ebc98d185d1430716f5b5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/231/095/GCA_000231095.2_Oryza_brachyantha.v1.4b/GCA_000231095.2_Oryza_brachyantha.v1.4b_assembly_report.txt
+    md5: 7db8b552919c5ec3c48009de47b7a8ac
+    sha256: eafc1d77d9119f6356af43209d0fe9ccb168542cd1760114220bc4b178fd785b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/oryza_brachyantha/pep/Oryza_brachyantha.Oryza_brachyantha.v1.4b.pep.all.fa.gz
+    sum: 63429 7372
+    sha256: b8bd1055e800cdac3917bb3338b75cd18325cbb7303ab8db37a02b50cb90f35d
+    md5: 589b55a5382c50d0093f21d2947c7fc1
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_000231095.2. The RefSeq assembly pairs with GCA_000231095.3. The two hold different sequences. The entries share no aliases.

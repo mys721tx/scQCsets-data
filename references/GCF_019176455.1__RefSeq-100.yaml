@@ -1,0 +1,28 @@
+organism: Solea senegalensis
+taxid: 28829
+assembly:
+  accession: GCF_019176455.1
+  name: IFAPA_SoseM_1
+  aliases: [GCA_019176455.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_008327.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28829/100/GCF_019176455.1_IFAPA_SoseM_1/GCF_019176455.1_IFAPA_SoseM_1_genomic.gff.gz
+    md5: 0237f4e032623c3377ca13981c89a90d
+    sha256: f6b3a7a1916cfb13e0737313079df9db1c2e17e7b30ceffbf3bce237e9b53a27
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28829/100/GCF_019176455.1_IFAPA_SoseM_1/GCF_019176455.1_IFAPA_SoseM_1_assembly_report.txt
+    md5: 7bf4a79ad54b617736d5398bff9eccd2
+    sha256: 46190bb2163ba998d5914c1005bc4f2460339fda2f8ccfef5593ed411b201776
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28829/100/GCF_019176455.1_IFAPA_SoseM_1/GCF_019176455.1_IFAPA_SoseM_1_protein.faa.gz
+    md5: e9f2474ee7ce394ce07d14c2a83b1871
+    sha256: 12a55deb7e462752e8dd62e5f729bb57e012362da432bf85ac2090400162cb09
+    retrieved: "2026-12-06"

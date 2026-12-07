@@ -1,0 +1,30 @@
+organism: Eimeria acervulina
+taxid: 5801
+assembly:
+  accession: GCA_000499425.1
+  name: EAH001
+  aliases: [GCF_000499425.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/eimeria_acervulina_gca_000499425/Eimeria_acervulina_gca_000499425.EAH001.63.gff3.gz
+    sum: 10625 1305
+    sha256: c97aee78bb4e402cccad4d45512c3b93416e3ab5be229cb5d10a076f21200bea
+    md5: 1b63ccc414ff76d8bbcfd2056b417da5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/499/425/GCA_000499425.1_EAH001/GCA_000499425.1_EAH001_assembly_report.txt
+    md5: c35f5e3c987107936eda51326c5b5d3e
+    sha256: edb20ce3f9b47722d822ea287b3513566491255a613eaf6a5be8f86e6ce139a6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/eimeria_acervulina_gca_000499425/pep/Eimeria_acervulina_gca_000499425.EAH001.pep.all.fa.gz
+    sum: 49194 2750
+    sha256: 276df2bec0341362b1c9a285f9212481f75204aac7a02437758edb89f0d969b7
+    md5: fa4e7ca4a2764ce00552d745e25bf292
+    retrieved: "2026-12-06"

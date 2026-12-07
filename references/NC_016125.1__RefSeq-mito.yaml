@@ -1,0 +1,21 @@
+organism: Brassica rapa subsp. oleifera
+taxid: 145471
+assembly:
+  accession: NC_016125.1
+  name: NC_016125.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016125.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Brassica rapa subsp. campestris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016125.1&rettype=gff3&retmode=text
+    file: NC_016125.1.gff3
+    sha256: 94439e61706d7a7565645238121f89ce44524629205696d075e3890f6cb61a35
+    md5: 35619907233f7a846108d55810a29b44
+    retrieved: "2026-12-06"

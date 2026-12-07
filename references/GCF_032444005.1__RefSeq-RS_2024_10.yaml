@@ -1,0 +1,30 @@
+organism: Ranitomeya imitator
+taxid: 111125
+assembly:
+  accession: GCF_032444005.1
+  name: aRanImi1.pri
+  aliases: [GCA_032444005.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM064416.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111125/GCF_032444005.1-RS_2024_10/GCF_032444005.1_aRanImi1.pri_genomic.gff.gz
+    md5: 24bd7af25e475cebab104b796ede8bb3
+    sha256: 2552f451fdb4ddcf45804eff33a4f92e3ca08e22aa58e22b7d27310756cc7ddc
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111125/GCF_032444005.1-RS_2024_10/GCF_032444005.1_aRanImi1.pri_assembly_report.txt
+    md5: f7f6d91cc07910330923fc917d447550
+    sha256: a79fb5364f6a394f22afdddc03c4cd700ebedc41ab708187978e564af157e508
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111125/GCF_032444005.1-RS_2024_10/GCF_032444005.1_aRanImi1.pri_protein.faa.gz
+    md5: 6870b70f8a98bdd71cddd33a34728a2e
+    sha256: 8df033baf5d504ffff16d28445efbbf1844aae1fe11854a6c30d1920eefa215c
+    retrieved: "2026-12-07"

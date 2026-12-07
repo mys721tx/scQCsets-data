@@ -1,0 +1,21 @@
+organism: Diceros bicornis
+taxid: 9805
+assembly:
+  accession: NC_012682.1
+  name: NC_012682.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012682.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Diceros bicornis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012682.1&rettype=gff3&retmode=text
+    file: NC_012682.1.gff3
+    sha256: 455bf0c4b4782dc489a0df906f5de71ae6dcc5840e8abfccd20f185c69737004
+    md5: 6c1b5a57e7af7fc31efd72c864edb7a9
+    retrieved: "2026-12-06"

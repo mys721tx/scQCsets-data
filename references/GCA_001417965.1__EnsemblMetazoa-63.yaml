@@ -1,0 +1,30 @@
+organism: Exaiptasia diaphana
+taxid: 2652724
+assembly:
+  accession: GCA_001417965.1
+  name: Aiptasia_genome_1.1
+  aliases: [GCF_001417965.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/exaiptasia_diaphana_gca001417965v1/Exaiptasia_diaphana_gca001417965v1.Aiptasia_genome_1.1.63.gff3.gz
+    sum: 49579 7291
+    sha256: 81f8820d9d05a84950fbbe1b14e82c9e334cfaad37a1f54962398850ea1679ef
+    md5: 373e18a6ed5978c9404f3aa2e47c4b2c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/417/965/GCA_001417965.1_Aiptasia_genome_1.1/GCA_001417965.1_Aiptasia_genome_1.1_assembly_report.txt
+    md5: 5dee486f7b14549f1c4a0e66914d9c73
+    sha256: 44c2ec5586a6fc33000a965231a23b66c67a344a12f12094c17f07731d6dc23b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/exaiptasia_diaphana_gca001417965v1/pep/Exaiptasia_diaphana_gca001417965v1.Aiptasia_genome_1.1.pep.all.fa.gz
+    sum: 22886 8563
+    sha256: 2f70ddb9ba8f7f88c57df65abe4bad7d69cb39bc67f34108e86068a3a321ac4e
+    md5: 41d0a3101eaddc6c470796b66af1d717
+    retrieved: "2026-12-07"

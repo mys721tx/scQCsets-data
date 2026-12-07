@@ -1,0 +1,21 @@
+organism: Lactuca sativa
+taxid: 4236
+assembly:
+  accession: NC_042756.1
+  name: NC_042756.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042756.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lactuca sativa cultivar Salinas mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042756.1&rettype=gff3&retmode=text
+    file: NC_042756.1.gff3
+    sha256: 67bc600a15e01fb0c683ff95846c0b5ce59aa9004e16c8ad9d67b847cec7e576
+    md5: bffef1945eb7b3f95bb1e8a9ef592a74
+    retrieved: "2026-12-06"

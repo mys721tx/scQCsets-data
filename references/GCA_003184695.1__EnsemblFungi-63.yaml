@@ -1,0 +1,30 @@
+organism: Aspergillus brunneoviolaceus CBS 621.78
+taxid: 1450534
+assembly:
+  accession: GCA_003184695.1
+  name: Aspbru1
+  aliases: [GCF_003184695.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_brunneoviolaceus_cbs_621_78_gca_003184695/Aspergillus_brunneoviolaceus_cbs_621_78_gca_003184695.Aspbru1.63.gff3.gz
+    sum: 56275 1640
+    sha256: b3c3128b07240664a83bcf26595276e37d96a8c1f6a9732eda2aa8c0d100af2f
+    md5: 99731157c02086f3cc3b231adb69237b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/184/695/GCA_003184695.1_Aspbru1/GCA_003184695.1_Aspbru1_assembly_report.txt
+    md5: 61806e3ee843d487248b23f79ac90114
+    sha256: 9793d32c963d9c20835030e4d37f10dbf44f9729393a80b7c3f1b0db3f867dff
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_brunneoviolaceus_cbs_621_78_gca_003184695/pep/Aspergillus_brunneoviolaceus_cbs_621_78_gca_003184695.Aspbru1.pep.all.fa.gz
+    sum: 60377 3849
+    sha256: 3d1b32e4e505993e20e51adf474c2dfedc3fee457f054531eb4e5de66c9a5e0a
+    md5: 5d7b326788c7e4cde288e30e25481be9
+    retrieved: "2026-12-07"

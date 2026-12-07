@@ -1,0 +1,31 @@
+organism: Penicillium expansum
+taxid: 27334
+assembly:
+  accession: GCF_000769745.1
+  name: ASM76974v1
+  aliases: [GCA_000769745.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000769745.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/769/745/GCF_000769745.1_ASM76974v1/GCF_000769745.1_ASM76974v1_genomic.gff.gz
+    md5: 4c5e49f536f7537651bf1c4a00900efd
+    sha256: 57ff603d8f34d9cb869a8c2aeaccfb4b8fb2ab0c58d26f16dc56d5d90c99abda
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/769/745/GCF_000769745.1_ASM76974v1/GCF_000769745.1_ASM76974v1_assembly_report.txt
+    md5: 268b599ed14d5002dbacfa4f0de8eec8
+    sha256: c0e8f5219fae5824ba37c76191aabdf977673543856486804a83daf79e4cffc1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/769/745/GCF_000769745.1_ASM76974v1/GCF_000769745.1_ASM76974v1_protein.faa.gz
+    md5: 224cb608b552a983b65440fd41e1fca1
+    sha256: 17c96796475990016aea89adc8026eea09791a6a361406f2df4e96f2c88f9bca
+    retrieved: "2026-12-06"

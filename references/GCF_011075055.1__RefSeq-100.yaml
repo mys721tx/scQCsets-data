@@ -1,0 +1,30 @@
+organism: Mangifera indica
+taxid: 29780
+assembly:
+  accession: GCF_011075055.1
+  name: CATAS_Mindica_2.1
+  aliases: [GCA_011075055.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM021857.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29780/100/GCF_011075055.1_CATAS_Mindica_2.1/GCF_011075055.1_CATAS_Mindica_2.1_genomic.gff.gz
+    md5: 7e8c7455d592bfe7796c2421dcf333ab
+    sha256: 9e86e3bbc089a005c60c21c0bb3998164693340a0c15551d595f230b0e9590fa
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29780/100/GCF_011075055.1_CATAS_Mindica_2.1/GCF_011075055.1_CATAS_Mindica_2.1_assembly_report.txt
+    md5: e4234afc2d74ae2913fb4a88ec42a1e7
+    sha256: cd83aa48093fec3357f1a613364e37966eccf20495ce7be5c55edde1ef74b241
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29780/100/GCF_011075055.1_CATAS_Mindica_2.1/GCF_011075055.1_CATAS_Mindica_2.1_protein.faa.gz
+    md5: ebcf9eba5e55afda1df828ab6b487548
+    sha256: ba8a86ceaa8385741577d64231f5258193c7c2cd8d5a4dae316c2f1e9bca0679
+    retrieved: "2026-12-06"

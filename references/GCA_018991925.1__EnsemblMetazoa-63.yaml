@@ -1,0 +1,32 @@
+organism: Homarus americanus
+taxid: 6706
+assembly:
+  accession: GCA_018991925.1
+  name: GMGI_Hamer_2.0
+  aliases: [GCF_018991925.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/homarus_americanus_gca018991925v1/Homarus_americanus_gca018991925v1.GMGI_Hamer_2.0.63.gff3.gz
+    sum: 54065 11341
+    sha256: 4f0ae0a9e639d132699b8aa789bd6e3ec61046b1277aaa87b1fa727d675f0327
+    md5: 0a8ab2544298d425e88a7641b297874f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/991/925/GCA_018991925.1_GMGI_Hamer_2.0/GCA_018991925.1_GMGI_Hamer_2.0_assembly_report.txt
+    md5: d8055613a03393e3e2022c35e1192333
+    sha256: 610365462449a37a61130fac30639d547f125886412035a5bf6dd4cd11e56c5d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/homarus_americanus_gca018991925v1/pep/Homarus_americanus_gca018991925v1.GMGI_Hamer_2.0.pep.all.fa.gz
+    sum: 34345 8984
+    sha256: dc40cccfecf62f17c444ec9b0c289d7ab117b59a5d06f884abfd6c72ca83710b
+    md5: 02944d87d36650c173aa343d00dced91
+    retrieved: "2026-12-06"

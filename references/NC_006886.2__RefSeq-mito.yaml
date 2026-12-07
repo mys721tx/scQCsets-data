@@ -1,0 +1,21 @@
+organism: Mytilus galloprovincialis
+taxid: 29158
+assembly:
+  accession: NC_006886.2
+  name: NC_006886.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006886.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mytilus galloprovincialis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006886.2&rettype=gff3&retmode=text
+    file: NC_006886.2.gff3
+    sha256: c527fc45e69babfdf045e9e7f68ac7e3d34d520f3c6d503d01cb0c8544360ae0
+    md5: 476b47051d83d7608406f50e059322ac
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Cokeromyces recurvatus
+taxid: 90255
+assembly:
+  accession: GCF_025118155.1
+  name: Cokrec1
+  aliases: [GCA_025118155.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/118/155/GCF_025118155.1_Cokrec1/GCF_025118155.1_Cokrec1_genomic.gff.gz
+    md5: 79b80886cb6af328fe2c7bbc4f45742e
+    sha256: 84b5eacd873d6567344e50d8396c36a68c5dbb86dabd82fab3f53894db7a0a81
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/118/155/GCF_025118155.1_Cokrec1/GCF_025118155.1_Cokrec1_assembly_report.txt
+    md5: 861a1c71037a92528e0874cccbed61e4
+    sha256: 2f9c6ab9f0fbd94af6e8f478643ceecfb36a21b35f73b71c04dc71f4dc1edd85
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/118/155/GCF_025118155.1_Cokrec1/GCF_025118155.1_Cokrec1_protein.faa.gz
+    md5: ceeb9f0ec0322f6e974fdef0976029b1
+    sha256: 429132033a204110f0a739975bcf50efbff995fbb80cbaf1830a90debbd2fdba
+    retrieved: "2026-12-07"

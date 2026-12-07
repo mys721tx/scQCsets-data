@@ -1,0 +1,28 @@
+organism: Bison bison bison
+taxid: 43346
+assembly:
+  accession: GCF_000754665.1
+  name: Bison_UMD1.0
+  aliases: [GCA_000754665.1, bisBis1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_012346.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43346/100/GCF_000754665.1_Bison_UMD1.0/GCF_000754665.1_Bison_UMD1.0_genomic.gff.gz
+    md5: b0defcc2b2776b43466921fc36f15f59
+    sha256: 60d75071741ca2671bdffbeedcc59c34c4e4b16c39107fbedfd8b8e962afb6e9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43346/100/GCF_000754665.1_Bison_UMD1.0/GCF_000754665.1_Bison_UMD1.0_assembly_report.txt
+    md5: 9ac415ee94079d98e807306dff00f964
+    sha256: 0c50a162abc7adf44b9dbba21aece600b8823c17d3298e314471d496c7ee3642
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43346/100/GCF_000754665.1_Bison_UMD1.0/GCF_000754665.1_Bison_UMD1.0_protein.faa.gz
+    md5: 53af996f06be6fa07408b1e00173e8cc
+    sha256: 4aec3ac05d0e14ff120163c3654fd7b2a7e1a5eaabf6e2b828a778acca7800a4
+    retrieved: "2026-12-06"

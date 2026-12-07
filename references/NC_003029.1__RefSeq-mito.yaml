@@ -1,0 +1,21 @@
+organism: Tetrahymena thermophila
+taxid: 5911
+assembly:
+  accession: NC_003029.1
+  name: NC_003029.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003029.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tetrahymena thermophila mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003029.1&rettype=gff3&retmode=text
+    file: NC_003029.1.gff3
+    sha256: 87300367cdf91ff187fcd4b367844111775aa8912d7f7bd91c5b159489c0b760
+    md5: 46fc412cd64ef883f0264c7a4177bc5b
+    retrieved: "2026-12-06"

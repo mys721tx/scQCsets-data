@@ -1,0 +1,28 @@
+organism: Lytechinus variegatus
+taxid: 7654
+assembly:
+  accession: GCF_018143015.1
+  name: Lvar_3.0
+  aliases: [GCA_018143015.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_037785.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7654/100/GCF_018143015.1_Lvar_3.0/GCF_018143015.1_Lvar_3.0_genomic.gff.gz
+    md5: 0f26e994055ec7eed4e43fa72ef37124
+    sha256: 2731bc8d5d3ac2f575993c29dc23af18bd88aac1710701b95e94815cc26c4c01
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7654/100/GCF_018143015.1_Lvar_3.0/GCF_018143015.1_Lvar_3.0_assembly_report.txt
+    md5: 7a6fcf2ac60460e3280435b9daeaedb4
+    sha256: 902943abf63d449cfef1dff02d427421a9f1bbba8f7760379fc4e8cd8053a984
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7654/100/GCF_018143015.1_Lvar_3.0/GCF_018143015.1_Lvar_3.0_protein.faa.gz
+    md5: 7b6ceb23485c7f49b3c5d70cfb944d8e
+    sha256: 77f5151eb6c7a9875345cf7673f080078f0f8f3b536697adcc703320b53576e5
+    retrieved: "2026-12-06"

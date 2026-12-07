@@ -1,0 +1,21 @@
+organism: Daucus carota subsp. sativus
+taxid: 79200
+assembly:
+  accession: NC_087060.1
+  name: NC_087060.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_087060.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Daucus carota subsp. sativus mitochondrion, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_087060.1&rettype=gff3&retmode=text
+    file: NC_087060.1.gff3
+    sha256: 7b286ccb3d23a27aec0f55ca4f5727ca76b28dc961b15c5653f30f19eccd7ffd
+    md5: bb4fd275341d335380fe81c2a4ed4ac3
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Phlebotomus argentipes
+taxid: 94469
+assembly:
+  accession: GCF_947086385.1
+  name: Phlebotomus argentipes genome assembly
+  aliases: [GCA_947086385.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94469/GCF_947086385.1-RS_2023_09/GCF_947086385.1_Phlebotomus_argentipes_genome_assembly_genomic.gff.gz
+    md5: e08269fb3f3eb8701e18436a31a98c6d
+    sha256: 52be82f2614b55728983b0fb66bbc9a9ef203b6d1e0d7c6f28a16f9e8f94516c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94469/GCF_947086385.1-RS_2023_09/GCF_947086385.1_Phlebotomus_argentipes_genome_assembly_assembly_report.txt
+    md5: 8b4d301c4fd404d482150a23c5781477
+    sha256: 443b1a3c4b2f3d9a6c23fcb2b78280090cf1d482abd4c3eb63e76f309b4800b4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/94469/GCF_947086385.1-RS_2023_09/GCF_947086385.1_Phlebotomus_argentipes_genome_assembly_protein.faa.gz
+    md5: f3fb98034a48f7248bb1a8a3665131f1
+    sha256: 451ea492c203529569dbec99447b4cb250e2e16006f3d96c6e57c3e1cc871b97
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Papilio machaon
+taxid: 76193
+assembly:
+  accession: NC_018047.1
+  name: NC_018047.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018047.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Papilio machaon mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018047.1&rettype=gff3&retmode=text
+    file: NC_018047.1.gff3
+    sha256: 069d074db3f5ae0ccf970ff99ee4b13d5409ab3d9535ba273b529b47a9d200a3
+    md5: f13a4f337b62b8612bf2dac44ff9f0e2
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Pestalotiopsis fici
+taxid: 393283
+assembly:
+  accession: NC_031828.1
+  name: NC_031828.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031828.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pestalotiopsis fici mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031828.1&rettype=gff3&retmode=text
+    file: NC_031828.1.gff3
+    sha256: 8a86d9665dc6215d0f7c6242b76829a9d6ad65a85e278c28ee581bc02b615e61
+    md5: 7ba3a51c15f5714aa9b168d59f7d7ba1
+    retrieved: "2026-12-07"

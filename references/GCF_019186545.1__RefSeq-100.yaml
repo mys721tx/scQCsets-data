@@ -1,0 +1,31 @@
+organism: Solanum stenotomum
+taxid: 172797
+assembly:
+  accession: GCF_019186545.1
+  name: ASM1918654v1
+  aliases: [GCA_019186545.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_041607.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/172797/100/GCF_019186545.1_ASM1918654v1/GCF_019186545.1_ASM1918654v1_genomic.gff.gz
+    md5: 5f929f8966193f8dc3d9f37b1f1f849a
+    sha256: 5a2841e2e13aec1f5a80de32acf05cbf598fc2d985e17342850248a11f48a9fd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/172797/100/GCF_019186545.1_ASM1918654v1/GCF_019186545.1_ASM1918654v1_assembly_report.txt
+    md5: d4f45c34a4f61e739625a33803cad0fb
+    sha256: d480f4ce5370f6b31b5f21e33e545149bfb6004647cefb7db6fdfb8b758b5089
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/172797/100/GCF_019186545.1_ASM1918654v1/GCF_019186545.1_ASM1918654v1_protein.faa.gz
+    md5: 20d565a5c68e756b4246f313e690ef38
+    sha256: 3490968e9f009629bea11dec073c123709166296131bd0a1a2c9bbf89f58f20b
+    retrieved: "2026-12-07"

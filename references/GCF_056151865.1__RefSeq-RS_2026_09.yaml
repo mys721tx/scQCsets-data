@@ -1,0 +1,29 @@
+organism: Erythranthe guttata
+taxid: 4155
+assembly:
+  accession: GCF_056151865.1
+  name: IM_541
+  aliases: [GCA_056151865.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_018041.1
+plastid: NC_068035.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4155/GCF_056151865.1-RS_2026_09/GCF_056151865.1_IM_541_genomic.gff.gz
+    md5: b72cc7b5ef71d19891d672bc2f157792
+    sha256: 229c0e3d2283cf6b87da013d5c08b8589b4abfe753def342b1f3be298433e440
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4155/GCF_056151865.1-RS_2026_09/GCF_056151865.1_IM_541_assembly_report.txt
+    md5: f9c0ccdfae0b47a6850a1160658c8191
+    sha256: 921b8a93f98e5c2e5a80f7388b4bcf1ef1e521894b2d4fd59b15c1e40d1f22a7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4155/GCF_056151865.1-RS_2026_09/GCF_056151865.1_IM_541_protein.faa.gz
+    md5: 9c83f84f448234b12dd092d2db683fe6
+    sha256: 623cc14d9414672cbf5682fe2f86aad901720538cc1d4a115166168407c7857b
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Fomitopsis serialis
+taxid: 139415
+assembly:
+  accession: GCF_022376445.1
+  name: Antser1
+  aliases: [GCA_022376445.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/376/445/GCF_022376445.1_Antser1/GCF_022376445.1_Antser1_genomic.gff.gz
+    md5: df792979fdeea3378115b5100d900d09
+    sha256: e617db8fcbda0884845d4dd8d823f92788f5fe046c00ba45916ffe5447b629b2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/376/445/GCF_022376445.1_Antser1/GCF_022376445.1_Antser1_assembly_report.txt
+    md5: ebb6f8184cff8cdd45030e2fc5855fa1
+    sha256: bfdeec9ac00701446dab3c191a968331ba4972459828cc94e1bfefa3cfec514d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/376/445/GCF_022376445.1_Antser1/GCF_022376445.1_Antser1_protein.faa.gz
+    md5: 43eb490c04438d20a5443425d7bb330c
+    sha256: e3fb60229b3c8a3072667df1b0624bc62399081b91202d36c216b81f1d58395d
+    retrieved: "2026-12-07"

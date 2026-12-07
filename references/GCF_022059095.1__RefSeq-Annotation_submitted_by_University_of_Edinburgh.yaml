@@ -1,0 +1,31 @@
+organism: Trypanosoma melophagium
+taxid: 715481
+assembly:
+  accession: GCF_022059095.1
+  name: T.mel.1
+  aliases: [GCA_022059095.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Edinburgh
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Edinburgh. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/059/095/GCF_022059095.1_T.mel.1/GCF_022059095.1_T.mel.1_genomic.gff.gz
+    md5: 9696d1d00e8b22b78c25158f77ae6214
+    sha256: a6f640aa31811245067abd8dc097017d5ff5817f8b390cb1503ef031ec0018ac
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/059/095/GCF_022059095.1_T.mel.1/GCF_022059095.1_T.mel.1_assembly_report.txt
+    md5: 4b2950432705cad77c695ffb76376497
+    sha256: 6d99360b306ad4d83a6c157bd4fd5a87917c73243b75be777c02d9bcdcda657a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/059/095/GCF_022059095.1_T.mel.1/GCF_022059095.1_T.mel.1_protein.faa.gz
+    md5: dd5c4d684ef6495d5e3bb31da054b829
+    sha256: 9d5c12398d4345f114261ab277ca0e8a4bb6c117cc00ea226867b44c7be37cb2
+    retrieved: "2026-12-07"

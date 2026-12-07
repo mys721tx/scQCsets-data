@@ -1,0 +1,21 @@
+organism: Eschrichtius robustus
+taxid: 9764
+assembly:
+  accession: NC_005270.1
+  name: NC_005270.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005270.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eschrichtius robustus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005270.1&rettype=gff3&retmode=text
+    file: NC_005270.1.gff3
+    sha256: b5c51124d0edd88c851589844b8245c7890e8021ce223bc2d9d7a2c85e24255d
+    md5: 64f51a1bfd891e60859f948e4a8cce1a
+    retrieved: "2026-12-06"

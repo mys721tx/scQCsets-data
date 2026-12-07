@@ -1,0 +1,32 @@
+organism: Plasmodium berghei ANKA
+taxid: 5823
+assembly:
+  accession: GCA_900002375.2
+  name: GCA900002375v2
+  aliases: [GCF_900002375.2]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/plasmodium_berghei/Plasmodium_berghei.GCA900002375v2.63.gff3.gz
+    sum: 55495 605
+    sha256: 8494e7de7955730fba6f73661b16e2d72c8127e2051d89d47ef47a7f33f78a73
+    md5: 26b1f033dc331b331d124275b1910fce
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/002/375/GCA_900002375.2_GCA_900002375/GCA_900002375.2_GCA_900002375_assembly_report.txt
+    md5: dced7e3fb65fb327263b6989fece7259
+    sha256: 2c702d6c488a6dc9d7fdbe63e40db8d0f1fd1316147789e480763b0db759c118
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/plasmodium_berghei/pep/Plasmodium_berghei.GCA900002375v2.pep.all.fa.gz
+    sum: 25509 2226
+    sha256: 41318e9bee02bdafb4a23ecdda0626bc9ed88b45e392ddfacdfabe40dd4412eb
+    md5: 79e99f120f1221323052bc849ebbc3bc
+    retrieved: "2026-12-06"

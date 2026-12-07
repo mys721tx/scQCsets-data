@@ -1,0 +1,21 @@
+organism: Solea senegalensis
+taxid: 28829
+assembly:
+  accession: NC_008327.1
+  name: NC_008327.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008327.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Solea senegalensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008327.1&rettype=gff3&retmode=text
+    file: NC_008327.1.gff3
+    sha256: 89f10b0d23834f6e2c28ba735f35bdfcfb1a508c34b4ca15afc1111ce70f14cd
+    md5: c8765308fc12c2680e233eef04d28330
+    retrieved: "2026-12-06"

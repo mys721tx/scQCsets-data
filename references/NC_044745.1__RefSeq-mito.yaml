@@ -1,0 +1,21 @@
+organism: Hemiscyllium ocellatum
+taxid: 170820
+assembly:
+  accession: NC_044745.1
+  name: NC_044745.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044745.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hemiscyllium ocellatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044745.1&rettype=gff3&retmode=text
+    file: NC_044745.1.gff3
+    sha256: 06403e0b7e45932edbfa3e697eabaafa74c568d069e2b21b6ebe3a6d3a877565
+    md5: f0c4a167ce8591bf23c5cf75d3b9984a
+    retrieved: "2026-12-07"

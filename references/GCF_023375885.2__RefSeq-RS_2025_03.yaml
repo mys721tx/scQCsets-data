@@ -1,0 +1,30 @@
+organism: Dermacentor andersoni
+taxid: 34620
+assembly:
+  accession: GCF_023375885.2
+  name: qqDerAnde1_hic_scaffold
+  aliases: [GCA_023375885.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM095003.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34620/GCF_023375885.2-RS_2025_03/GCF_023375885.2_qqDerAnde1_hic_scaffold_genomic.gff.gz
+    md5: 4bc21afdac6960bc22d455e57580770e
+    sha256: 5ad72bb10b3a02bec960dd265ab4ca17fb8fb48f0877bf26bdab748c65c19d72
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34620/GCF_023375885.2-RS_2025_03/GCF_023375885.2_qqDerAnde1_hic_scaffold_assembly_report.txt
+    md5: ffb22ee76f1dcbd87036e5f9de40734d
+    sha256: 8a50a9a15dfb7f8ac1a5e0c73096c6cc75fc80565bcf6877a3363e1e2f0df887
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34620/GCF_023375885.2-RS_2025_03/GCF_023375885.2_qqDerAnde1_hic_scaffold_protein.faa.gz
+    md5: 80e1ff1cbd31db02ffb46b7135c4740e
+    sha256: de2220b9a19b64eaa35c8b70f63196c935c881cad7fd33ea7997db83e6c4ecf3
+    retrieved: "2026-12-06"

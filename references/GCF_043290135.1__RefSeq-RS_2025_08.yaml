@@ -1,0 +1,30 @@
+organism: Rhipicephalus microplus
+taxid: 6941
+assembly:
+  accession: GCF_043290135.1
+  name: USDA_Rmic
+  aliases: [GCA_043290135.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM091804.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6941/GCF_043290135.1-RS_2025_08/GCF_043290135.1_USDA_Rmic_genomic.gff.gz
+    md5: c27534f9bbcbd246e836f86c238ec907
+    sha256: 9c5d658e9c9e5500e69d0349fc2bd64a5a2cb93f95defb3d6b4d2517cad0c4e0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6941/GCF_043290135.1-RS_2025_08/GCF_043290135.1_USDA_Rmic_assembly_report.txt
+    md5: f15b7f6ead29017d3545872e2c077420
+    sha256: 3bfce65395f07791e3b9804dee0328c513f3da18bfaf772f5025886e211176b0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6941/GCF_043290135.1-RS_2025_08/GCF_043290135.1_USDA_Rmic_protein.faa.gz
+    md5: 14ff9dbfb08f0bccc0126280d275c33a
+    sha256: 83112a66c56b32c5396d27f63062165af23a3029ef0325277d504338a97e4c7f
+    retrieved: "2026-12-06"

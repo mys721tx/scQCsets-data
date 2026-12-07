@@ -1,0 +1,30 @@
+organism: Dalotia coriaria
+taxid: 877792
+assembly:
+  accession: GCF_025399875.1
+  name: Caltech_Dcor_3.1
+  aliases: [GCA_025399875.3]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/877792/GCF_025399875.1-RS_2025_01/GCF_025399875.1_Caltech_Dcor_3.1_genomic.gff.gz
+    md5: d9be1fc513c2f78c0e84b36e14c97763
+    sha256: a9a074747e0be9e5b90d3ea6edb4e6aa55229f24266f619539ccfe05174bb39e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/877792/GCF_025399875.1-RS_2025_01/GCF_025399875.1_Caltech_Dcor_3.1_assembly_report.txt
+    md5: f75db61ab08af04331697a2fe8220410
+    sha256: f861c5cf747ce34cb00b92c96fb03638aab5bca43079dde82250e8d141eae9a1
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/877792/GCF_025399875.1-RS_2025_01/GCF_025399875.1_Caltech_Dcor_3.1_protein.faa.gz
+    md5: d3fd57b41bd92f32d3c36a39c47cdd22
+    sha256: b3692a85153ddb473890158d63f759e118727e872361266ebe73a595eccea99c
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Mustela erminea
+taxid: 36723
+assembly:
+  accession: GCF_009829155.1
+  name: mMusErm1.Pri
+  aliases: [GCA_009829155.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM020617.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36723/100/GCF_009829155.1_mMusErm1.Pri/GCF_009829155.1_mMusErm1.Pri_genomic.gff.gz
+    md5: 57a7b6160acc4717cbdca1c52407b203
+    sha256: 18c81c5ab928c5bcd04f165d8f011728dfefa0df22f30b6c20093165ebd1a9a7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36723/100/GCF_009829155.1_mMusErm1.Pri/GCF_009829155.1_mMusErm1.Pri_assembly_report.txt
+    md5: f9c1911f53a80444ed994ee4cc13be24
+    sha256: 707863e6aed112ecde5ddfcb1332231d80ceac49b2afac5379d4d0d7ed8b2d2f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36723/100/GCF_009829155.1_mMusErm1.Pri/GCF_009829155.1_mMusErm1.Pri_protein.faa.gz
+    md5: 7922edceb8d64066ad6d951e895df537
+    sha256: 73dc7ea0b7cb29ef97d37cb0253a424409233a98d4becbed3b4d1e8651831acd
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Rhinatrema bivittatum
+taxid: 194408
+assembly:
+  accession: NC_006303.1
+  name: NC_006303.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006303.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhinatrema bivittatum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006303.1&rettype=gff3&retmode=text
+    file: NC_006303.1.gff3
+    sha256: 140e1983460bfe8e0ef1c26e8ab270d7f8e20d26b39c1bb8b0a0749d0f8c8853
+    md5: 14f8efc856219b3f6ec60b315c28bcf7
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Ostrinia nubilalis
+taxid: 29057
+assembly:
+  accession: GCF_963855985.1
+  name: ilOstNubi1.1
+  aliases: [GCA_963855985.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY979765.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29057/GCF_963855985.1-RS_2024_03/GCF_963855985.1_ilOstNubi1.1_genomic.gff.gz
+    md5: a6f8caf5d13dc1653be4bb1d15dffa79
+    sha256: b1ef3223ac5383d27ae87f9d2741ed0d251fe49a93528ac7dcb9179dc9695529
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29057/GCF_963855985.1-RS_2024_03/GCF_963855985.1_ilOstNubi1.1_assembly_report.txt
+    md5: 68aed39feeaa08c6e40120436b4d4700
+    sha256: 87d41e75c7f5c8ad38cb951d972d6b4617180bb61c8792e54cedb0239dd865a8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29057/GCF_963855985.1-RS_2024_03/GCF_963855985.1_ilOstNubi1.1_protein.faa.gz
+    md5: a5cec526765f060dc995d292fdfa3753
+    sha256: 5439729751458aa0221f3c08bb3b416cf6a452cfbfb0865b7acdbce2c9e6f333
+    retrieved: "2026-12-06"

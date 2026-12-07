@@ -1,0 +1,30 @@
+organism: Bos indicus x Bos taurus
+taxid: 30522
+assembly:
+  accession: GCF_003369695.1
+  name: UOA_Brahman_1
+  aliases: [GCA_003369695.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM010492.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30522/100/GCF_003369695.1_UOA_Brahman_1/GCF_003369695.1_UOA_Brahman_1_genomic.gff.gz
+    md5: 093296d88aaeb1af7bac4c3b36754ee8
+    sha256: 7f41541392f200546dbc9642204aa82fce9612ea2402e3b8f38da0bf066671c2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30522/100/GCF_003369695.1_UOA_Brahman_1/GCF_003369695.1_UOA_Brahman_1_assembly_report.txt
+    md5: 06c8a11ed9b4e37356b2c0bfaf5d0447
+    sha256: aa550fa77e97fc304c27ae7d7369451d7fea86768932c9fdd3fa51563aad5722
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/30522/100/GCF_003369695.1_UOA_Brahman_1/GCF_003369695.1_UOA_Brahman_1_protein.faa.gz
+    md5: 66cca9d642a568f1876c307c8445a53f
+    sha256: ac408f587102d0dd13cc6b62b36d0756d93a66b9ea427a23adbdaaced6844e5c
+    retrieved: "2026-12-06"

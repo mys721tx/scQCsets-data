@@ -1,0 +1,28 @@
+organism: Parus major
+taxid: 9157
+assembly:
+  accession: GCF_001522545.3
+  name: Parus_major1.1
+  aliases: [GCA_001522545.3]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_040875.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9157/102/GCF_001522545.3_Parus_major1.1/GCF_001522545.3_Parus_major1.1_genomic.gff.gz
+    md5: b649735e069c77e825443d33495e3bab
+    sha256: 2091feb788fbdbcbd4bff8deca4e6130ca28ef04f88df991dfa562734ebb61f5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9157/102/GCF_001522545.3_Parus_major1.1/GCF_001522545.3_Parus_major1.1_assembly_report.txt
+    md5: 3a7d8ac5131a1df596d3c43fb15e21c3
+    sha256: e8d210634deff246a921ef66e43e8f1e3cbf0a06a95e8d271b46943607ea04e4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9157/102/GCF_001522545.3_Parus_major1.1/GCF_001522545.3_Parus_major1.1_protein.faa.gz
+    md5: 7f18a0a1f655289187baa6747312a08c
+    sha256: e423705e40a1fb5af14e927877f55a0a84b9288443c1ee78fc3ac7bb2432b875
+    retrieved: "2026-12-06"

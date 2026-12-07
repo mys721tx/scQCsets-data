@@ -1,0 +1,21 @@
+organism: Canis lupus chanco
+taxid: 246881
+assembly:
+  accession: NC_010340.2
+  name: NC_010340.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010340.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Canis lupus chanco mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010340.2&rettype=gff3&retmode=text
+    file: NC_010340.2.gff3
+    sha256: 857c501026e40a0c7cbf900da894c9e185a8f17b6f82f1e9f654707edae5857a
+    md5: 34ea4f9a35fef6cfb98dae02676eaa56
+    retrieved: "2026-12-06"

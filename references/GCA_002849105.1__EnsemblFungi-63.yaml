@@ -1,0 +1,30 @@
+organism: Aspergillus steynii IBT 23096
+taxid: 1392250
+assembly:
+  accession: GCA_002849105.1
+  name: Aspste1
+  aliases: [GCF_002849105.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_steynii_ibt_23096_gca_002849105/Aspergillus_steynii_ibt_23096_gca_002849105.Aspste1.63.gff3.gz
+    sum: 34447 1778
+    sha256: 3641cb37995cf26c4566b422320da438b4ae2125e269b83bbcc74827de82a889
+    md5: e144f030e22e7ca4ee043fbae8573142
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/849/105/GCA_002849105.1_Aspste1/GCA_002849105.1_Aspste1_assembly_report.txt
+    md5: cec36df2798ce993bb2001b1f6f00ae9
+    sha256: ba937baff9ac44a3619b42a7d7dbf3eabe04dccf48cc45fc0d1d1027ae50d426
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_steynii_ibt_23096_gca_002849105/pep/Aspergillus_steynii_ibt_23096_gca_002849105.Aspste1.pep.all.fa.gz
+    sum: 26048 4195
+    sha256: d77362a011f1dad02abff21820ec026f48d1ef661b2e8e645b2dc3419afa36d6
+    md5: 990cc35c32f327b4847a109b27c3285a
+    retrieved: "2026-12-07"

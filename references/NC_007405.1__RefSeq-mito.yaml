@@ -1,0 +1,21 @@
+organism: Thalassiosira pseudonana
+taxid: 35128
+assembly:
+  accession: NC_007405.1
+  name: NC_007405.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007405.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Thalassiosira pseudonana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007405.1&rettype=gff3&retmode=text
+    file: NC_007405.1.gff3
+    sha256: b700ee95f5ec78cb49d336295c044c23ab6d38e8ff6bfd48bf490316eadc330c
+    md5: e509e04c15076a18c0395dba3041607c
+    retrieved: "2026-12-06"

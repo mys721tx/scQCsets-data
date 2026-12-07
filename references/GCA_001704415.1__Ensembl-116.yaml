@@ -1,0 +1,32 @@
+organism: Capra hircus
+taxid: 9925
+assembly:
+  accession: GCA_001704415.1
+  name: ARS1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: MT
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/capra_hircus/Capra_hircus.ARS1.116.gff3.gz
+    sum: 19142 15934
+    sha256: 13ba70fb205886983897f44c4c1e93d24083e116904e4fae6cf4798a9b24cde1
+    md5: 80ef8cf18776c5b4c47e0876d186b9ac
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/704/415/GCA_001704415.1_ARS1/GCA_001704415.1_ARS1_assembly_report.txt
+    md5: d3ad7ce988319f57b63a2f204624281e
+    sha256: bb8eeee46c9fc51d3e465296ea7b69d5b596fa0eb3c65563410480728b3eda55
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/capra_hircus/pep/Capra_hircus.ARS1.pep.all.fa.gz
+    sum: 8250 8917
+    sha256: 32226c213bebb20b726bdf0591078dfa08fa8eef08ecede16d07624fbd110dcc
+    md5: c8c82276e2b9c7a91d2f011e4e61d6fd
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_001704415.1. The RefSeq assembly pairs with GCA_001704415.2. The two hold different sequences. The entries share no aliases.

@@ -1,0 +1,31 @@
+organism: Theobroma cacao
+taxid: 3641
+assembly:
+  accession: GCF_053813885.1
+  name: ASM5381388v1
+  aliases: [GCA_053813885.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+plastid: NC_014676.2
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3641/GCF_053813885.1-RS_2026_09/GCF_053813885.1_ASM5381388v1_genomic.gff.gz
+    md5: 8e0bbb707b261274a1d81f24c8bbce24
+    sha256: 5cf99c51e65515e41d9ff8b0ca4ea70523cbf8dc57bdb31f7c66c43e7cabcadf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3641/GCF_053813885.1-RS_2026_09/GCF_053813885.1_ASM5381388v1_assembly_report.txt
+    md5: 10b83fba2a21826db5de4a03838408d1
+    sha256: c455e2d0589a354a9c51655c7288953744a9bfe3dd3140b2d65839f708b3e07f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3641/GCF_053813885.1-RS_2026_09/GCF_053813885.1_ASM5381388v1_protein.faa.gz
+    md5: 9021a433f1e1abd4cd81bcab8d249435
+    sha256: 03e85bdc32602c3ab421af4db7bad0a5c29e3999f0791a57507cf5633437cd00
+    retrieved: "2026-12-06"

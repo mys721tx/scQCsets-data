@@ -1,0 +1,30 @@
+organism: Camponotus vicinus
+taxid: 168615
+assembly:
+  accession: GCF_025532165.1
+  name: iyCamVici1.0
+  aliases: [GCA_025532165.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JANXEZ010000038.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/168615/GCF_025532165.1-RS_2026_05/GCF_025532165.1_iyCamVici1.0_genomic.gff.gz
+    md5: da3006e6025b49236f8ed17bc3fe9244
+    sha256: e9f5b71b7bbc0deb7b050bc34ff35e62dc69743fd25f240a32449f82054575ab
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/168615/GCF_025532165.1-RS_2026_05/GCF_025532165.1_iyCamVici1.0_assembly_report.txt
+    md5: 8bafa71b582bb402e9f6177ca2299598
+    sha256: 6f90d730f38bc9f7e04c2c2f102c711689b7f4609c2ec7e4e59400c68b87ac5f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/168615/GCF_025532165.1-RS_2026_05/GCF_025532165.1_iyCamVici1.0_protein.faa.gz
+    md5: bb1ad757198abc48fea37e56f7842ac9
+    sha256: 7efe80728a458d39ffa8aaa37efdc0d2990b8c3ad3e4954ff39d8f730d33355b
+    retrieved: "2026-12-07"

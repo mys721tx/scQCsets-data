@@ -1,0 +1,21 @@
+organism: Peromyscus maniculatus bairdii
+taxid: 230844
+assembly:
+  accession: NC_039921.1
+  name: NC_039921.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039921.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Peromyscus maniculatus bairdii strain BW stock mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039921.1&rettype=gff3&retmode=text
+    file: NC_039921.1.gff3
+    sha256: 2c3beedf2a1ce70394815fc9881bad8dc5b5cb7c323c3bc2083e85d628d10826
+    md5: f1f4bb040195d4c1e42aaa44ca26699f
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Phallusia mammillata
+taxid: 59560
+assembly:
+  accession: NC_009833.1
+  name: NC_009833.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009833.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phallusia mammillata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009833.1&rettype=gff3&retmode=text
+    file: NC_009833.1.gff3
+    sha256: a0dfc31086265a08c45c011ccdfa1874beb608acf3d70db73fcb35dc55b2ab51
+    md5: a247810a9e197d9cb18632642aaa1ff4
+    retrieved: "2026-12-07"

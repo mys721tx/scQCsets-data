@@ -1,0 +1,30 @@
+organism: Musa acuminata AAA Group
+taxid: 214697
+assembly:
+  accession: GCF_036884655.1
+  name: Cavendish_Baxijiao_AAA
+  aliases: [GCA_036884655.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/214697/GCF_036884655.1-RS_2024_05/GCF_036884655.1_Cavendish_Baxijiao_AAA_genomic.gff.gz
+    md5: 2b17af52e5325596291c58515e7cdc7c
+    sha256: 2cf42a855a3bee3fbe4c55e1370f34f3bfa4c2e82c4c3b7b85aad1e559ab2bd3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/214697/GCF_036884655.1-RS_2024_05/GCF_036884655.1_Cavendish_Baxijiao_AAA_assembly_report.txt
+    md5: b89949205648d56c10a29e79bfd75bae
+    sha256: ff6f8244a076d1f020e355722aeed707b15f20085410b01fae071f1b807f8377
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/214697/GCF_036884655.1-RS_2024_05/GCF_036884655.1_Cavendish_Baxijiao_AAA_protein.faa.gz
+    md5: 1e619bf061cc52f44c340da50edd917b
+    sha256: e7525a204f2ac4c79006b228ffe09eff53f29af4c3a793aed846cc1dffabdce5
+    retrieved: "2026-12-06"

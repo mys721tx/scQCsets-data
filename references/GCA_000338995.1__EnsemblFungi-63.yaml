@@ -1,0 +1,30 @@
+organism: Bipolaris sorokiniana ND90Pr
+taxid: 665912
+assembly:
+  accession: GCA_000338995.1
+  name: Cocsa1
+  aliases: [GCF_000338995.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/bipolaris_sorokiniana_nd90pr_gca_000338995/Bipolaris_sorokiniana_nd90pr_gca_000338995.Cocsa1.63.gff3.gz
+    sum: 29027 1401
+    sha256: 5c808a18239bc2d5a28906606e20e71ba4a7a2902021f65030f3c95d35533d57
+    md5: 3ec64cb99bf476eba18e2a49e5454148
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/338/995/GCA_000338995.1_Cocsa1/GCA_000338995.1_Cocsa1_assembly_report.txt
+    md5: b55f424db6455449d7d25d8d3255d30d
+    sha256: f5f5047dd5571384ed9f49df9574ff1b951a68626b8280183dd7ed7fc12525d2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/bipolaris_sorokiniana_nd90pr_gca_000338995/pep/Bipolaris_sorokiniana_nd90pr_gca_000338995.Cocsa1.pep.all.fa.gz
+    sum: 18022 3624
+    sha256: 68bf512920ca018af14f9adb068e42f44217ec8e540d52cc6b5a8af8805cea26
+    md5: c80e4d6be7730f6bd4fed636335e7fcd
+    retrieved: "2026-12-06"

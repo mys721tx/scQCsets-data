@@ -1,0 +1,30 @@
+organism: Dermacentor silvarum
+taxid: 543639
+assembly:
+  accession: GCA_013339745.2
+  name: BIME_Dsil_1.4
+  aliases: [GCF_013339745.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/dermacentor_silvarum_gca013339745v2rs/Dermacentor_silvarum_gca013339745v2rs.BIME_Dsil_1.4.63.gff3.gz
+    sum: 31252 9759
+    sha256: 6c09f90dec5eed9b590da0e165a8c677d62d5a20f5be2e43ead49745a980c990
+    md5: 0e9cb012d20d31215e40ca08645641eb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/013/339/745/GCA_013339745.2_BIME_Dsil_1.4/GCA_013339745.2_BIME_Dsil_1.4_assembly_report.txt
+    md5: 9c5c6065ca485abbe152319dfc44869c
+    sha256: c2391e068be37eb1c4ef16cf823381fd1b662e8ac5cee5d9255826bb23574d01
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/dermacentor_silvarum_gca013339745v2rs/pep/Dermacentor_silvarum_gca013339745v2rs.BIME_Dsil_1.4.pep.all.fa.gz
+    sum: 3648 8492
+    sha256: cd7e57af1a3c48e5df1b08aecea592e452686160eaf667fc50d35d4d5181ef89
+    md5: ea0bd7fbfa663648a0279d1f06438d92
+    retrieved: "2026-12-07"

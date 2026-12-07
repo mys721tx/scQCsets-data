@@ -1,0 +1,21 @@
+organism: Diaphorina citri
+taxid: 121845
+assembly:
+  accession: NC_030214.1
+  name: NC_030214.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030214.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Diaphorina citri mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030214.1&rettype=gff3&retmode=text
+    file: NC_030214.1.gff3
+    sha256: bd5bb21939b65f99760c8120cd834f982064acbd1e2316120b293ea2bec82be3
+    md5: 0f69a3e0f272aa77e3ec211b33a3b8e0
+    retrieved: "2026-12-07"

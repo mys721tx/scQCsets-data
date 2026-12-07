@@ -1,0 +1,21 @@
+organism: Homarus americanus
+taxid: 6706
+assembly:
+  accession: NC_015607.1
+  name: NC_015607.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015607.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Homarus americanus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015607.1&rettype=gff3&retmode=text
+    file: NC_015607.1.gff3
+    sha256: 6d07581e1fe2743ff2c1a133ab521dec4fd567b40ce20008963b137685133b9a
+    md5: 276b2b44c09765ff4579e20f07979699
+    retrieved: "2026-12-06"

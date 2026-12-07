@@ -1,0 +1,31 @@
+organism: Lizanozyma spartinae
+taxid: 45513
+assembly:
+  accession: GCF_019049425.1
+  name: ASM1904942v1
+  aliases: [GCA_019049425.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_019049425.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/049/425/GCF_019049425.1_ASM1904942v1/GCF_019049425.1_ASM1904942v1_genomic.gff.gz
+    md5: c01239a767f87226bcf0bdbbbfde568c
+    sha256: 80510b28eb9f977e33f20162642747f3dcf32a05cb1632210cca3b00aa808d7b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/049/425/GCF_019049425.1_ASM1904942v1/GCF_019049425.1_ASM1904942v1_assembly_report.txt
+    md5: a432985cf0cab46973fb7fb50d9e9303
+    sha256: 2a9e36f4a95691156ee09ad83beb41562a331d7f35da09b91fa91d7f9e83abde
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/049/425/GCF_019049425.1_ASM1904942v1/GCF_019049425.1_ASM1904942v1_protein.faa.gz
+    md5: 3c3b4487fa39166aa2844c7fab32568d
+    sha256: 37db19d373aa00854bd9580f6d6679683ab031a95e57ae193d94492b9aa28bda
+    retrieved: "2026-12-06"

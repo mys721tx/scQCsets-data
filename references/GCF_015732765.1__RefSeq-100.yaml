@@ -1,0 +1,28 @@
+organism: Culex quinquefasciatus
+taxid: 7176
+assembly:
+  accession: GCF_015732765.1
+  name: VPISU_Cqui_1.0_pri_paternal
+  aliases: [GCA_015732765.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_014574.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7176/100/GCF_015732765.1_VPISU_Cqui_1.0_pri_paternal/GCF_015732765.1_VPISU_Cqui_1.0_pri_paternal_genomic.gff.gz
+    md5: e279d1a10f3eadbe2546be182de24478
+    sha256: 750fd69f0541352ca6efc1a3a89b1fb50417cca255420e280c632f46d5ba288b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7176/100/GCF_015732765.1_VPISU_Cqui_1.0_pri_paternal/GCF_015732765.1_VPISU_Cqui_1.0_pri_paternal_assembly_report.txt
+    md5: 855d58465122629241ca2743d5232d3c
+    sha256: b36f21ca20a7a5c96b7e28aae74c35bbe036f9ffc1b87c47089f257d6e2055b2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7176/100/GCF_015732765.1_VPISU_Cqui_1.0_pri_paternal/GCF_015732765.1_VPISU_Cqui_1.0_pri_paternal_protein.faa.gz
+    md5: f8c0fff3aa26207d1768d0a66f4ababd
+    sha256: a939dd1619f8674c41bb870709cd105556e0052c39dd424020be160180240ca8
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Pithys albifrons albifrons
+taxid: 3385563
+assembly:
+  accession: GCF_047495875.1
+  name: PitAlb_v1
+  aliases: [GCA_047495875.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3385563/GCF_047495875.1-RS_2025_02/GCF_047495875.1_PitAlb_v1_genomic.gff.gz
+    md5: 13bd5c4455107a18e7afa97b19ea3fa7
+    sha256: c965a39776b7bf037d6dfd552498f8e301d4dfc8e888f76ecfdd027815abc657
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3385563/GCF_047495875.1-RS_2025_02/GCF_047495875.1_PitAlb_v1_assembly_report.txt
+    md5: 372d50c09ed4387fa5da99672a64351d
+    sha256: ce0ffcc27bb869c79810659f6bc84b76646139c086d00729798f5442ac8143d7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3385563/GCF_047495875.1-RS_2025_02/GCF_047495875.1_PitAlb_v1_protein.faa.gz
+    md5: 4a0aba9e315f52ec20fc1e0c6982c792
+    sha256: 6a452f4f2e4925e8bbe43af47879bedee1240b283d7b392201257c5fede073d2
+    retrieved: "2026-12-07"

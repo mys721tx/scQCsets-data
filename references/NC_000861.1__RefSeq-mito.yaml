@@ -1,0 +1,21 @@
+organism: Salvelinus alpinus
+taxid: 8036
+assembly:
+  accession: NC_000861.1
+  name: NC_000861.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000861.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Salvelinus alpinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000861.1&rettype=gff3&retmode=text
+    file: NC_000861.1.gff3
+    sha256: 341e59cf6437c8d7b866110ace1abdbcfb33ea712a988e4d218d89b3af127397
+    md5: f1326b1054e3233b27c5e5b268ea14fb
+    retrieved: "2026-12-06"

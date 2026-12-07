@@ -1,0 +1,30 @@
+organism: Debaryomyces hansenii CBS767
+taxid: 284592
+assembly:
+  accession: GCF_000006445.2
+  name: ASM644v2
+  aliases: [GCA_000006445.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NC_010166.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000006445.2-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/445/GCF_000006445.2_ASM644v2/GCF_000006445.2_ASM644v2_genomic.gff.gz
+    md5: 03da94c7bf32a005dd4f8effac781633
+    sha256: 8ded5151251c9a3f5eb54a7eccea03b2d6e0e699ea0e1da62aca257af0bf19d7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/445/GCF_000006445.2_ASM644v2/GCF_000006445.2_ASM644v2_assembly_report.txt
+    md5: a883ef1bef392709f52629be0de09d59
+    sha256: 327d4bf52f544c7a6ea988dbef9666af493a55a85cf8ece851cad7dceadbcb62
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/006/445/GCF_000006445.2_ASM644v2/GCF_000006445.2_ASM644v2_protein.faa.gz
+    md5: 4febadf31df49bf03d2ad98d1c54deca
+    sha256: 0d7b96da44504a4a39a54fa51f6e49902db01883898b1f76e63edc4ef359d8c4
+    retrieved: "2026-12-06"

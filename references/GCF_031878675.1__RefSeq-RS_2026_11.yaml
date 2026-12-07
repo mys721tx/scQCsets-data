@@ -1,0 +1,30 @@
+organism: Megascapheus bottae
+taxid: 3774380
+assembly:
+  accession: GCF_031878675.1
+  name: mThoBot2.hap1
+  aliases: [GCA_031878675.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM063115.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3774380/GCF_031878675.1-RS_2026_11/GCF_031878675.1_mThoBot2.hap1_genomic.gff.gz
+    md5: a38359b74e95c01d91970d58b0081360
+    sha256: d1822b9f4cabf0c334c8d6a05fa3febe3538908f651617d6f2593006a4f5a1db
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3774380/GCF_031878675.1-RS_2026_11/GCF_031878675.1_mThoBot2.hap1_assembly_report.txt
+    md5: 8f21e4715b4a1e5803944cd79a76629b
+    sha256: afb9707c680f551060fa05f5ac26239a7cecad9ee03d6409c752f48e8fb0b6e7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3774380/GCF_031878675.1-RS_2026_11/GCF_031878675.1_mThoBot2.hap1_protein.faa.gz
+    md5: e2748a5c6888ca5c3ee43a07994f7365
+    sha256: 40f24f1731891fc41eaa0643084ad317d7352c63d01283b700ca37a0cd69a33f
+    retrieved: "2026-12-07"

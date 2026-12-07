@@ -1,0 +1,30 @@
+organism: Apteryx rowi
+taxid: 308060
+assembly:
+  accession: GCA_003343035.1
+  name: aptRow1
+  aliases: [GCF_003343035.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/apteryx_rowi/Apteryx_rowi.aptRow1.116.gff3.gz
+    sum: 56715 9704
+    sha256: ac651cbdf3870b0c332096ccd9c6163808b72c10d63d813de72722ddd99c563d
+    md5: 08de7452fff6626355273af2de2d4e2a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/343/035/GCA_003343035.1_aptRow1/GCA_003343035.1_aptRow1_assembly_report.txt
+    md5: 68a39a70c312b687c5f9d55d2b86992b
+    sha256: 11c9257e490a4bbba1b9cae80f97402ca57594906510e43bbff156f55c25d619
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/apteryx_rowi/pep/Apteryx_rowi.aptRow1.pep.all.fa.gz
+    sum: 42768 6715
+    sha256: 4955c15fe553ec8ab76717485d65ddf076d598c8ffc489b4dee1ed3931f8401c
+    md5: 2b671ed666ed5d9f694a98d79d914c7d
+    retrieved: "2026-12-07"

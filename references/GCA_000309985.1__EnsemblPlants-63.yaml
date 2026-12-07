@@ -1,0 +1,32 @@
+organism: Brassica rapa
+taxid: 3711
+assembly:
+  accession: GCA_000309985.1
+  name: Brapa_1.0
+  aliases: []
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/brassica_rapa/Brassica_rapa.Brapa_1.0.63.gff3.gz
+    sum: 61222 6578
+    sha256: 30a1b312b43f6f10a84fed6f57e717fed29e2389e77a37576a62d4d29f40121d
+    md5: 4ddd942a3f3af3e43bb3fc6c9e1d0cb1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/309/985/GCA_000309985.1_Brapa_1.0/GCA_000309985.1_Brapa_1.0_assembly_report.txt
+    md5: b193f48f58130f0de71d3e54e40e03b2
+    sha256: 41e9c7c991f18fae4d3c056cbbe3523889ac70d54f0e2c71e10ef666449f7cf9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/brassica_rapa/pep/Brassica_rapa.Brapa_1.0.pep.all.fa.gz
+    sum: 35909 10905
+    sha256: 2883c8e1f6b1dabd0287c688ada05b8b821beb39d3b822aecb91a4e6b6ac581f
+    md5: 8ebb30275f230a6a92528a037f8faadf
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_000309985.1. The RefSeq assembly pairs with GCA_000309985.3. The two hold different sequences. The entries share no aliases.

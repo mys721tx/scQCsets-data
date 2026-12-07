@@ -1,0 +1,21 @@
+organism: Echinococcus granulosus
+taxid: 6210
+assembly:
+  accession: NC_044548.1
+  name: NC_044548.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044548.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Echinococcus granulosus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044548.1&rettype=gff3&retmode=text
+    file: NC_044548.1.gff3
+    sha256: 2340699bcb7ff53ae6d5bd909e94195f457a50a39a4940fc214be791dc78d57d
+    md5: 8090a93f3813e16325b7795f2c2e684b
+    retrieved: "2026-12-06"

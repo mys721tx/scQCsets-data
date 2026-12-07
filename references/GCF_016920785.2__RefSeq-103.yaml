@@ -1,0 +1,30 @@
+organism: Ixodes scapularis
+taxid: 6945
+assembly:
+  accession: GCF_016920785.2
+  name: ASM1692078v2
+  aliases: [GCA_016920785.2]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6945/103/GCF_016920785.2_ASM1692078v2/GCF_016920785.2_ASM1692078v2_genomic.gff.gz
+    md5: ad12662bc816a7afb7d74b7472a477cb
+    sha256: bc35662f385860f1df9dd208181d05ae5c395d8a875c778e0ade53425fcc6cb2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6945/103/GCF_016920785.2_ASM1692078v2/GCF_016920785.2_ASM1692078v2_assembly_report.txt
+    md5: a2c7e8b8d0ce224601d8eb11f089f6a3
+    sha256: ed4cf2c5ddddeba3fb1d41068042623c808a5dc856abe423150429dcff7aa9ff
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6945/103/GCF_016920785.2_ASM1692078v2/GCF_016920785.2_ASM1692078v2_protein.faa.gz
+    md5: 75b9f1a16ae28cfd21ea07761239de4a
+    sha256: 019e0254a0adbbbbad641a6458e4bfa66647b4784efecdcf2d917e9779f059f3
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Drosophila yakuba
+taxid: 7245
+assembly:
+  accession: NC_001322.1
+  name: NC_001322.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001322.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila yakuba mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001322.1&rettype=gff3&retmode=text
+    file: NC_001322.1.gff3
+    sha256: 7efe77057748807bd06369fb5ac07c52d2d056b4c1133ffe254b49263a3685f9
+    md5: 96e60046b9346d6d3c7b3a575bf63607
+    retrieved: "2026-12-06"

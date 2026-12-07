@@ -1,0 +1,30 @@
+organism: Argopecten irradians
+taxid: 31199
+assembly:
+  accession: GCF_041381155.1
+  name: Ai_NY
+  aliases: [GCA_041381155.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM084291.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31199/GCF_041381155.1-RS_2024_10/GCF_041381155.1_Ai_NY_genomic.gff.gz
+    md5: dd679507ccb6208ee1fa9087311299b4
+    sha256: 1a8c4c02c8a333f33283160eef669215232d965c0f405318298c5349c61bd712
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31199/GCF_041381155.1-RS_2024_10/GCF_041381155.1_Ai_NY_assembly_report.txt
+    md5: ade168a44fdc7f91af6041eb81bd79b9
+    sha256: a8b6c9bb73cc30f92a8dd09ce95710604055d3597cd1044aa9f8236a7c9fbdbd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/31199/GCF_041381155.1-RS_2024_10/GCF_041381155.1_Ai_NY_protein.faa.gz
+    md5: 7631e845df018ab32b98fd34b7310fe5
+    sha256: 6792e47263e39b734c6d3b332f492b408274b0b4fa48a5547a6749865f506d69
+    retrieved: "2026-12-06"

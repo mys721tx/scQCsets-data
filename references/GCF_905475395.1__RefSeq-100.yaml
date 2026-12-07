@@ -1,0 +1,30 @@
+organism: Chrysoperla carnea
+taxid: 189513
+assembly:
+  accession: GCF_905475395.1
+  name: inChrCarn1.1
+  aliases: [GCA_905475395.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome FR997760.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/189513/100/GCF_905475395.1_inChrCarn1.1/GCF_905475395.1_inChrCarn1.1_genomic.gff.gz
+    md5: 1b68e6e12490ba725e622a2f3b0dd374
+    sha256: 0240f798e5fd192424a73037ac49aad05baba9a8a895bec9045431dce072ea01
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/189513/100/GCF_905475395.1_inChrCarn1.1/GCF_905475395.1_inChrCarn1.1_assembly_report.txt
+    md5: 8687189da4dea949e778f62c698c185d
+    sha256: c973de4c048d2e153202a595137c1716b991adec388350467d7806cbf7fe6674
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/189513/100/GCF_905475395.1_inChrCarn1.1/GCF_905475395.1_inChrCarn1.1_protein.faa.gz
+    md5: 09f582377bf5c30b947d189400f4060e
+    sha256: b8c402077c5f97daea656016adda269a3447166b938aba861951a970a7adae82
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Panthera onca
+taxid: 9690
+assembly:
+  accession: GCF_046562875.1
+  name: mPanOnc1 haplotype 2
+  aliases: [GCA_046562875.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NC_022842.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9690/GCF_046562875.1-RS_2026_03/GCF_046562875.1_mPanOnc1_haplotype_2_genomic.gff.gz
+    md5: 515fec763cb8bd75d051834ac677b3cc
+    sha256: 7795abd08b4a9613fc5661e54e5d11ad90975ddc11f740e5f436b633ddd085f3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9690/GCF_046562875.1-RS_2026_03/GCF_046562875.1_mPanOnc1_haplotype_2_assembly_report.txt
+    md5: 86f5f502fc9895e2e5e4b2da8530f3e4
+    sha256: c0d7b6f0aa7324f5888aac97edda5562f63575d54a66e1952058ccd06c5f12b9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9690/GCF_046562875.1-RS_2026_03/GCF_046562875.1_mPanOnc1_haplotype_2_protein.faa.gz
+    md5: 634e7de4d26342d423e5eb33e5ca454b
+    sha256: 93c8eb1bd16a8ee7ac6b5057b94f9fd0d47f0e32465e4d9b466e4fc9b801024b
+    retrieved: "2026-12-06"

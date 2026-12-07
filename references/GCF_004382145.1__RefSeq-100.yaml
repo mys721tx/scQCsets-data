@@ -1,0 +1,30 @@
+organism: Drosophila mauritiana
+taxid: 7226
+assembly:
+  accession: GCF_004382145.1
+  name: ASM438214v1
+  aliases: [GCA_004382145.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM016415.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7226/100/GCF_004382145.1_ASM438214v1/GCF_004382145.1_ASM438214v1_genomic.gff.gz
+    md5: df555fcd8c3b1783af5b77df7d51e344
+    sha256: 035e12232369ea6875205610d96a8f513b96349708d8af7d86427385a0486bc0
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7226/100/GCF_004382145.1_ASM438214v1/GCF_004382145.1_ASM438214v1_assembly_report.txt
+    md5: d9cdc684ee5e2ccf037f3eafee1d35db
+    sha256: 85f6d933f6730d5a5a1463fa3bfbc13835472c17e12bc6f6ce9a6b7d2a53c22a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7226/100/GCF_004382145.1_ASM438214v1/GCF_004382145.1_ASM438214v1_protein.faa.gz
+    md5: 6e5fd0981c34cc7df2e4d9f8925be6fc
+    sha256: 2adc7388edeb43abb5b4b92a452ff768ed7a27d4ec4ed41db2e12a8b3cdb9e1e
+    retrieved: "2026-12-06"

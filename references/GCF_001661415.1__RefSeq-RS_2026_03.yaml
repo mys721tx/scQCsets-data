@@ -1,0 +1,31 @@
+organism: Suhomyces tanzawaensis NRRL Y-17324
+taxid: 984487
+assembly:
+  accession: GCF_001661415.1
+  name: Canta1
+  aliases: [GCA_001661415.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_001661415.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/415/GCF_001661415.1_Canta1/GCF_001661415.1_Canta1_genomic.gff.gz
+    md5: 0fe34e58e9eeb3fb72f846797d8e9213
+    sha256: 1bcef54fd7a72998230fb41cc290c4e04a01d7eae8be3ca6d296cad443802b79
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/415/GCF_001661415.1_Canta1/GCF_001661415.1_Canta1_assembly_report.txt
+    md5: 2c208aaeeec86f0b605e6cb33fa74731
+    sha256: ac2cd4e7a1fddf4104925ab7a49c62ff79122dee3e940d5f770686a0118b96ea
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/415/GCF_001661415.1_Canta1/GCF_001661415.1_Canta1_protein.faa.gz
+    md5: 06e9dc618e5588efb61be404fb4e31f3
+    sha256: 10668f331947c1595e21fb01478526c153c28982a43ad32700849603933cec2e
+    retrieved: "2026-12-06"

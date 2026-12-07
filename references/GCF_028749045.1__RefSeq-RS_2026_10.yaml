@@ -1,0 +1,31 @@
+organism: Cupressus sempervirens
+taxid: 13469
+assembly:
+  accession: GCF_028749045.1
+  name: ASM2874904v1
+  aliases: [GCA_028749045.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+plastid: NC_026296.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13469/GCF_028749045.1-RS_2026_10/GCF_028749045.1_ASM2874904v1_genomic.gff.gz
+    md5: e0a064efa88bffbf5a64a0ffc6b8c8cf
+    sha256: 2ec314c264d4000512c4b4076eb273a11b3df0a8482528dec3a42af40e977c4a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13469/GCF_028749045.1-RS_2026_10/GCF_028749045.1_ASM2874904v1_assembly_report.txt
+    md5: 05c96595e8b83d0899f1665026792a08
+    sha256: 5cefd687bd1b5fa64c80c6be2b4755b3dc595aa09b6023e7cedf9f1c1a8b696f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13469/GCF_028749045.1-RS_2026_10/GCF_028749045.1_ASM2874904v1_protein.faa.gz
+    md5: 8ccdd547e880c944765a6b20ec8a1e68
+    sha256: 400afe702e0c9fecf898524c3c5ed51af4274fa52abce05172e6401d96360d8a
+    retrieved: "2026-12-06"

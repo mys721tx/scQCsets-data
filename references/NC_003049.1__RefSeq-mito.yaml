@@ -1,0 +1,21 @@
+organism: Schizophyllum commune
+taxid: 5334
+assembly:
+  accession: NC_003049.1
+  name: NC_003049.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003049.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schizophyllum commune mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003049.1&rettype=gff3&retmode=text
+    file: NC_003049.1.gff3
+    sha256: b5ccfc52ae580e824d844a6c3837973c691f18650894df7b6b60bca96ff0e363
+    md5: ec229e90728cc5d33185ed7cd443d5a6
+    retrieved: "2026-12-06"

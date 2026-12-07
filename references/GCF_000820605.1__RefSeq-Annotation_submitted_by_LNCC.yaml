@@ -1,0 +1,31 @@
+organism: Sporothrix brasiliensis 5110
+taxid: 1398154
+assembly:
+  accession: GCF_000820605.1
+  name: S_brasiliensis_5110_v1
+  aliases: [GCA_000820605.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_LNCC
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by LNCC. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/820/605/GCF_000820605.1_S_brasiliensis_5110_v1/GCF_000820605.1_S_brasiliensis_5110_v1_genomic.gff.gz
+    md5: 7d8a70d86fb05a588a847cd62cc7ae49
+    sha256: 9a8520c15c9dfd74c2328e4a5fb5fad7a978b997232512e5baa9dadb0c1c49d4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/820/605/GCF_000820605.1_S_brasiliensis_5110_v1/GCF_000820605.1_S_brasiliensis_5110_v1_assembly_report.txt
+    md5: dc6a60d3533e5090a6ee6a398e29dfa5
+    sha256: 5f92b324aea0c554fb704830ee2656ce8c57498385ce895b434f0211206f7d23
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/820/605/GCF_000820605.1_S_brasiliensis_5110_v1/GCF_000820605.1_S_brasiliensis_5110_v1_protein.faa.gz
+    md5: 69a247bbb8311d4fd69844695a899dc2
+    sha256: 4a2699fbef0b875f05dde79b5930011d8795de0ac5d81a5126c57fb4bc815b51
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Eriocheir sinensis
+taxid: 95602
+assembly:
+  accession: GCA_024679095.1
+  name: ASM2467909v1
+  aliases: [GCF_024679095.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/eriocheir_sinensis_gca024679095v1rs/Eriocheir_sinensis_gca024679095v1rs.ASM2467909v1.63.gff3.gz
+    sum: 3557 14101
+    sha256: dfbd6274db577703fdba20ad619b69d219abe731c72e4dc192cd274bb4b64e6a
+    md5: 08137e07a15ed61f4308cfe1919c4fec
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/024/679/095/GCA_024679095.1_ASM2467909v1/GCA_024679095.1_ASM2467909v1_assembly_report.txt
+    md5: 4408af7f11849efbe7a801b4c4238516
+    sha256: bc2d02ddd541f147c890240992a4460e3d2342a3c69dc3dc59edf3dc85285e51
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/eriocheir_sinensis_gca024679095v1rs/pep/Eriocheir_sinensis_gca024679095v1rs.ASM2467909v1.pep.all.fa.gz
+    sum: 11917 9389
+    sha256: 9a46b962d836f5d59b367524e5f3b344b172b5be3b93e6891721c4b1d1128781
+    md5: 7bea0357800fb29bf945b93ed19e8ea2
+    retrieved: "2026-12-07"

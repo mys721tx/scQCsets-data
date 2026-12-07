@@ -1,0 +1,21 @@
+organism: Vitis vinifera
+taxid: 29760
+assembly:
+  accession: NC_012119.1
+  name: NC_012119.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012119.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vitis vinifera mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012119.1&rettype=gff3&retmode=text
+    file: NC_012119.1.gff3
+    sha256: 45871b43b33c6e73f5fa3a2d495d4489313b3b5c9d42c9839939dadd3d077799
+    md5: 1da6a1c0f2ad17694cb37372c8e36012
+    retrieved: "2026-12-06"

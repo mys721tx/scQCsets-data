@@ -1,0 +1,31 @@
+organism: Trypanosoma equiperdum
+taxid: 5694
+assembly:
+  accession: GCF_001457755.1
+  name: Trypanosoma equiperdum OVI V2
+  aliases: [GCA_001457755.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_ANSES
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by ANSES. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/457/755/GCF_001457755.1_Trypanosoma_equiperdum_OVI_V2/GCF_001457755.1_Trypanosoma_equiperdum_OVI_V2_genomic.gff.gz
+    md5: 1d35573838cfdee9b51d3bcbdbb3a3d6
+    sha256: 27b32f6b4327b4788bd7bcdf22a6514918ffaf71d9ca15fa0d6062141d2c1ef6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/457/755/GCF_001457755.1_Trypanosoma_equiperdum_OVI_V2/GCF_001457755.1_Trypanosoma_equiperdum_OVI_V2_assembly_report.txt
+    md5: 0a0eb0fe9293a7c3f6f6ccedfe8bf3ed
+    sha256: 0ca734cca328078fc73ecb9aa0606941101f04299387a9db2d02c6add5850078
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/457/755/GCF_001457755.1_Trypanosoma_equiperdum_OVI_V2/GCF_001457755.1_Trypanosoma_equiperdum_OVI_V2_protein.faa.gz
+    md5: a31aa8b2db4ee977c79fc640c04b7451
+    sha256: 040abbd2ca57f5e35f0290600a599e1043d1c6dd0ddeff2807c3d8045f751e6e
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Eumetopias jubatus
+taxid: 34886
+assembly:
+  accession: NC_004030.2
+  name: NC_004030.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004030.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eumetopias jubatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004030.2&rettype=gff3&retmode=text
+    file: NC_004030.2.gff3
+    sha256: eabf56335c12da9ab97ecaa2a47b2a54ca794e46fbd0107f3b468bfc2266b5d4
+    md5: 5dfd1662cbe390500910746116bca711
+    retrieved: "2026-12-06"

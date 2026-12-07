@@ -1,0 +1,21 @@
+organism: Atractosteus spatula
+taxid: 7917
+assembly:
+  accession: NC_008131.1
+  name: NC_008131.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008131.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Atractosteus spatula mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008131.1&rettype=gff3&retmode=text
+    file: NC_008131.1.gff3
+    sha256: 1cc1d89ac4ca27c97dcdcac4f2ea37b529bfa2bfe9f10294d236c357027072f5
+    md5: c560821949a45d9a29d5142f8e68d479
+    retrieved: "2026-12-06"

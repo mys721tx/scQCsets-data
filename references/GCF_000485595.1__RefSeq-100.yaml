@@ -1,0 +1,28 @@
+organism: Priapulus caudatus
+taxid: 37621
+assembly:
+  accession: GCF_000485595.1
+  name: Priapulus_caudatus-5.0.1
+  aliases: [GCA_000485595.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_008557.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37621/100/GCF_000485595.1_Priapulus_caudatus-5.0.1/GCF_000485595.1_Priapulus_caudatus-5.0.1_genomic.gff.gz
+    md5: 4f3ad3e52cd862b8744d66933fe5dea4
+    sha256: dd6abdf3770a3f9ca21f1648b4807b1885ab0f3592208b3fe49d1a8a83d614d2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37621/100/GCF_000485595.1_Priapulus_caudatus-5.0.1/GCF_000485595.1_Priapulus_caudatus-5.0.1_assembly_report.txt
+    md5: 303fff6d2af4444f7da71a3959934167
+    sha256: 3bdebe462c551894501d190a76c3edf7ef4502409d1f549c23e2d8508638f467
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37621/100/GCF_000485595.1_Priapulus_caudatus-5.0.1/GCF_000485595.1_Priapulus_caudatus-5.0.1_protein.faa.gz
+    md5: 84d405eef78016788313e698d87ed9dd
+    sha256: 14a8120728b869286e7394607e4c1c2dcb1e669398b81a44de0aab7a34f91d41
+    retrieved: "2026-12-06"

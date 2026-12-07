@@ -1,0 +1,30 @@
+organism: Encephalitozoon intestinalis ATCC 50506
+taxid: 876142
+assembly:
+  accession: GCA_000146465.1
+  name: ASM14646v1
+  aliases: [GCF_000146465.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_microsporidia1_collection/encephalitozoon_intestinalis_atcc_50506_gca_000146465/Encephalitozoon_intestinalis_atcc_50506_gca_000146465.ASM14646v1.63.gff3.gz
+    sum: 53343 132
+    sha256: ab0190251abdee6b645e61b94e7101d1bc168f18e2c2c373d525aa66a4b07303
+    md5: d1af7bd85fbe9c70dd82241ad177d369
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/146/465/GCA_000146465.1_ASM14646v1/GCA_000146465.1_ASM14646v1_assembly_report.txt
+    md5: 0e9a1e125136958f4905b78ed64f1d76
+    sha256: 785e3b0c0a0a886886d09e70185c9efa5a517ab45c27764c1f8bc0a8eb78b98c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_microsporidia1_collection/encephalitozoon_intestinalis_atcc_50506_gca_000146465/pep/Encephalitozoon_intestinalis_atcc_50506_gca_000146465.ASM14646v1.pep.all.fa.gz
+    sum: 31085 469
+    sha256: d6017d8bf6751bd3efe599ab63b07000bc070a083e368d0541de8f8948415fb4
+    md5: 92fb7d8e5365ab69efec9b4971e5b79e
+    retrieved: "2026-12-07"

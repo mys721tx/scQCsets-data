@@ -1,0 +1,30 @@
+organism: Stomoxys calcitrans
+taxid: 35570
+assembly:
+  accession: GCA_963082655.1
+  name: idStoCalc2.1
+  aliases: [GCF_963082655.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/stomoxys_calcitrans_gca963082655v1rs/Stomoxys_calcitrans_gca963082655v1rs.idStoCalc2.1.63.gff3.gz
+    sum: 61 4963
+    sha256: 0ed5bde00dad46d6acee8fa44a3697070150afefd358c17ea7343a0c50b56a29
+    md5: 664aed91825029b601935f5de9b2d2de
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/963/082/655/GCA_963082655.1_idStoCalc2.1/GCA_963082655.1_idStoCalc2.1_assembly_report.txt
+    md5: b236a5263aeaf73c7abf9ec74dfd5aee
+    sha256: 62287746678f406aa6873d24ac37c527c5a52944c4c3227743ef578c1657984c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/stomoxys_calcitrans_gca963082655v1rs/pep/Stomoxys_calcitrans_gca963082655v1rs.idStoCalc2.1.pep.all.fa.gz
+    sum: 50296 6921
+    sha256: 7d7604885167e0dcb26b4b1bd7481b6a2260483520bea7364d0676ed82d4f0bf
+    md5: 1aa58d1b38a07ae1b5fceed015f29966
+    retrieved: "2026-12-06"

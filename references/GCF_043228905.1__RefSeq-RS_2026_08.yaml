@@ -1,0 +1,30 @@
+organism: Azolla caroliniana
+taxid: 39631
+assembly:
+  accession: GCF_043228905.1
+  name: voAzoCaro1.0.p
+  aliases: [GCA_043228905.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39631/GCF_043228905.1-RS_2026_08/GCF_043228905.1_voAzoCaro1.0.p_genomic.gff.gz
+    md5: c46c3e8e5aed7b7a87d2da0de5d7e580
+    sha256: ac20110ab38f216b030656ab8235fb06cd38db646a1386b5445ede0111256f01
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39631/GCF_043228905.1-RS_2026_08/GCF_043228905.1_voAzoCaro1.0.p_assembly_report.txt
+    md5: 43296b25f511fea6a3f26f3dcc8054a2
+    sha256: ceeb489e25b032a83afc9fc7e07226e3f683f6b171e0f53da59b3bbcddcd758d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/39631/GCF_043228905.1-RS_2026_08/GCF_043228905.1_voAzoCaro1.0.p_protein.faa.gz
+    md5: 3c575140336ff44d561dab2be70ebbe5
+    sha256: 45a6a22cd90cd6f47de318eceb57ef7f308a3b8a8f8e63b10e1bd9a8914c4145
+    retrieved: "2026-12-06"

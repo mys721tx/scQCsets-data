@@ -1,0 +1,21 @@
+organism: Blastocystis sp. subtype 4
+taxid: 944170
+assembly:
+  accession: NC_027962.1
+  name: NC_027962.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027962.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Blastocystis sp. ST4 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027962.1&rettype=gff3&retmode=text
+    file: NC_027962.1.gff3
+    sha256: 734251fa1f501c48d8b0e27d8e4f43b754ef4508fe6544bbe1a4c329ad67748e
+    md5: ddfd32aae12d061b1e6506a1254852e5
+    retrieved: "2026-12-07"

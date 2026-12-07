@@ -1,0 +1,29 @@
+organism: Malus domestica
+taxid: 3750
+assembly:
+  accession: GCF_042453785.1
+  name: GDT2T_hap1
+  aliases: [GCA_042453785.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_018554.1
+plastid: NC_061549.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3750/GCF_042453785.1-RS_2024_12/GCF_042453785.1_GDT2T_hap1_genomic.gff.gz
+    md5: b738c53e4ff5c66f17c01ce1cd3e41eb
+    sha256: 05127a038e2c25bb6e228747ee64aa061d5d6766f560feff4c0c33089e3fff02
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3750/GCF_042453785.1-RS_2024_12/GCF_042453785.1_GDT2T_hap1_assembly_report.txt
+    md5: 0c68338ea39bf047abc609eb546f9915
+    sha256: 81856c919560598e155422294d9d4288c426b02ea76aa5d8b56c9d65c1f57e6f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3750/GCF_042453785.1-RS_2024_12/GCF_042453785.1_GDT2T_hap1_protein.faa.gz
+    md5: e9c7fad18be5666355cc3a0fe74b8610
+    sha256: 80c9a0c8acf636ce3ec99a139e7981f7156ad77f4a4eec4b22e05d494d1a0237
+    retrieved: "2026-12-06"

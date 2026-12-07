@@ -1,0 +1,21 @@
+organism: Mercenaria mercenaria
+taxid: 6596
+assembly:
+  accession: NC_048487.1
+  name: NC_048487.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_048487.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mercenaria mercenaria mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_048487.1&rettype=gff3&retmode=text
+    file: NC_048487.1.gff3
+    sha256: e4661853f7fe25e516683a2dc01244b3ed2ed071e6b5cf9e991f73a75be42a6e
+    md5: a672edb3c3f463bee36c93629bf9fd50
+    retrieved: "2026-12-06"

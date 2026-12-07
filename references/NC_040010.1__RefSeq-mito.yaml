@@ -1,0 +1,21 @@
+organism: Eucalyptus grandis
+taxid: 71139
+assembly:
+  accession: NC_040010.1
+  name: NC_040010.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_040010.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Eucalyptus grandis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_040010.1&rettype=gff3&retmode=text
+    file: NC_040010.1.gff3
+    sha256: 8bc80acc9146383174977127f52caec3f7ea225d5ae054a925096a2f70173c4b
+    md5: 9496b2dccd76178022de5dce0c9b7dff
+    retrieved: "2026-12-07"

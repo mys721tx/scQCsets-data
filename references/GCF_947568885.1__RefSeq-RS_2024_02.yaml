@@ -1,0 +1,30 @@
+organism: Cydia strobilella
+taxid: 1100964
+assembly:
+  accession: GCF_947568885.1
+  name: ilCydStro3.1
+  aliases: [GCA_947568885.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX387703.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1100964/GCF_947568885.1-RS_2024_02/GCF_947568885.1_ilCydStro3.1_genomic.gff.gz
+    md5: 3fc5d96967c5d5447db9da58f143689a
+    sha256: fad4d48a9d445e3454f233fb87e1a0fbb4bc5542f704d4f2aea82af0d6c730ca
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1100964/GCF_947568885.1-RS_2024_02/GCF_947568885.1_ilCydStro3.1_assembly_report.txt
+    md5: d5b14d8cf1985ba745029917f15b980b
+    sha256: ae7fdb9abd26d897e111d4efe45d2ac710d73953a4034860b540f6f4bb15ea3e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1100964/GCF_947568885.1-RS_2024_02/GCF_947568885.1_ilCydStro3.1_protein.faa.gz
+    md5: cdafa8119ccd0a50818d9707fc387d1d
+    sha256: 7e8ad7782463077d8b1d5a4d25a9972c759d66581a3b1a87b29bbdb1e22b427b
+    retrieved: "2026-12-07"

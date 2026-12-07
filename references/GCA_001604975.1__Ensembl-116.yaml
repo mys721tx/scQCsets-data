@@ -1,0 +1,30 @@
+organism: Cebus imitator
+taxid: 2715852
+assembly:
+  accession: GCA_001604975.1
+  name: Cebus_imitator-1.0
+  aliases: [GCF_001604975.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/cebus_imitator/Cebus_imitator.Cebus_imitator-1.0.116.gff3.gz
+    sum: 11824 13140
+    sha256: baed78e2d0164faa469cbee5e3b80ae7b3fed8fdddbbf85d8b3257e6dc0f3e75
+    md5: f5dc2b890b8d7172695c64cd71b1d915
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/604/975/GCA_001604975.1_Cebus_imitator-1.0/GCA_001604975.1_Cebus_imitator-1.0_assembly_report.txt
+    md5: d6e22f22d66afe00bedf31509007edd0
+    sha256: 5c5a98e640281a3173ae31edaaddc073dad8c9f9521056d5ed051d03fbc07adb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/cebus_imitator/pep/Cebus_imitator.Cebus_imitator-1.0.pep.all.fa.gz
+    sum: 32192 9207
+    sha256: 5d6c06caac5fdbcdd5b366cbdcc7ef9178ee94e858b4cceeeb7c03d614a1c6fc
+    md5: cfac261375fa9fdf2f000e7bb608ed6c
+    retrieved: "2026-12-07"

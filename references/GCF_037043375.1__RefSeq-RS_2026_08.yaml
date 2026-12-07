@@ -1,0 +1,28 @@
+organism: Chiloscyllium plagiosum
+taxid: 36176
+assembly:
+  accession: GCF_037043375.1
+  name: Cpla_swu_hap1
+  aliases: [GCA_037043375.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_012570.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36176/GCF_037043375.1-RS_2026_08/GCF_037043375.1_Cpla_swu_hap1_genomic.gff.gz
+    md5: 794e22970d1a18ed790b27e55fb984e2
+    sha256: a2939a6171c3a0e2083b4f89ec51343c0d0f4bf0d3440b9b9d9f375796ac7275
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36176/GCF_037043375.1-RS_2026_08/GCF_037043375.1_Cpla_swu_hap1_assembly_report.txt
+    md5: b947719625a820d8f96fdf1243c1349a
+    sha256: 318d7ed4574a614bdd7c979f51589bb7c2c25d4850ba65f85dc0db8257e02600
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/36176/GCF_037043375.1-RS_2026_08/GCF_037043375.1_Cpla_swu_hap1_protein.faa.gz
+    md5: 21e4df611ccc5e87158c911efe0d39d1
+    sha256: 7f64fe711ec47f5b9f40c006380d13ad57100dfc98b9419aba5582357d2f87ef
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Aotus nancymaae
+taxid: 37293
+assembly:
+  accession: GCF_030222135.1
+  name: 86718_ANA_hifiasm-v0.15.2.pri
+  aliases: [GCA_030222135.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: NC_018116.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37293/GCF_030222135.1-RS_2024_04/GCF_030222135.1_86718_ANA_hifiasm-v0.15.2.pri_genomic.gff.gz
+    md5: 9b67c71938c32ec35cfca6c47d1535fc
+    sha256: cc6f45066f0772cfd8b8ee60c498696415869fec721194e2b6c5f5526b8a21e9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37293/GCF_030222135.1-RS_2024_04/GCF_030222135.1_86718_ANA_hifiasm-v0.15.2.pri_assembly_report.txt
+    md5: 178c80a3f20d0e1fc41713d06389cb41
+    sha256: 4242c175df5523fae47fc68d68cc9b42066e931dc4c703f5dadbeecaa63617a9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37293/GCF_030222135.1-RS_2024_04/GCF_030222135.1_86718_ANA_hifiasm-v0.15.2.pri_protein.faa.gz
+    md5: d0a5c69a5f89ea7152af2491634205ff
+    sha256: 7c7a74d04b0d7543bc7d3b01389e97ca035af64fc4323f2fb967f06b0eb31df8
+    retrieved: "2026-12-06"

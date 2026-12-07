@@ -1,0 +1,30 @@
+organism: Ctenocephalides felis
+taxid: 7515
+assembly:
+  accession: GCF_003426905.1
+  name: ASM342690v1
+  aliases: [GCA_003426905.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7515/100/GCF_003426905.1_ASM342690v1/GCF_003426905.1_ASM342690v1_genomic.gff.gz
+    md5: 2d5d9a5911d4b250e64abcc0a5cb9a04
+    sha256: 4b5ec07b03d782f471bfb6a4a7ad76a4a50818dbb9bde33cacf0be403eaffca3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7515/100/GCF_003426905.1_ASM342690v1/GCF_003426905.1_ASM342690v1_assembly_report.txt
+    md5: ec5ce5747456e5b7f7be2d3c539fcf06
+    sha256: 2d682aae125483ec1584ce74c0aaa363e6d2b4bf298a39a5b23ff3c36088e2b4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7515/100/GCF_003426905.1_ASM342690v1/GCF_003426905.1_ASM342690v1_protein.faa.gz
+    md5: b5b67b8b67736216a28bddbbcbafece3
+    sha256: 7906b6ae0b1d7ca17bb264bb912f35ff6bff62d71480b13c6e963786dd53e01f
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Aspergillus oryzae 3.042
+taxid: 1160506
+assembly:
+  accession: NC_018100.1
+  name: NC_018100.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018100.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus oryzae 3.042 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018100.1&rettype=gff3&retmode=text
+    file: NC_018100.1.gff3
+    sha256: 9e6c2efc9e60f7d8cb08da5e7d2240707ee0cd48cf4122ec59517ef75b9e47c9
+    md5: ce13b75546766af7d38c08bcd83e93ec
+    retrieved: "2026-12-06"

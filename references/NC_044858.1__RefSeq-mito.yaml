@@ -1,0 +1,21 @@
+organism: Equus quagga quagga
+taxid: 555873
+assembly:
+  accession: NC_044858.1
+  name: NC_044858.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044858.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Equus burchellii quagga isolate QUAGGA mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044858.1&rettype=gff3&retmode=text
+    file: NC_044858.1.gff3
+    sha256: 19cb256f22d93774495b3112ea9de530e04fbd3c679a50153c7397fe9d971229
+    md5: 5cdfd9c55fd870ffa06da64ecd9a1df2
+    retrieved: "2026-12-07"

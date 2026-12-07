@@ -1,0 +1,21 @@
+organism: Mesoplodon bidens
+taxid: 48745
+assembly:
+  accession: NC_042218.1
+  name: NC_042218.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042218.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mesoplodon bidens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042218.1&rettype=gff3&retmode=text
+    file: NC_042218.1.gff3
+    sha256: d555a66f9ba344a2c1e5ea543e9582536f22ed121be80876a449e956d14446ea
+    md5: c29e0b03f59c622bb7817718d732132b
+    retrieved: "2026-12-06"

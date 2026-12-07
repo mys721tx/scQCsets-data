@@ -1,0 +1,31 @@
+organism: Trypanosoma brucei gambiense DAL972
+taxid: 679716
+assembly:
+  accession: GCF_000210295.1
+  name: ASM21029v1
+  aliases: [GCA_000210295.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/210/295/GCF_000210295.1_ASM21029v1/GCF_000210295.1_ASM21029v1_genomic.gff.gz
+    md5: 2fa055d1a1d87f9008cffc63a2a14639
+    sha256: 45bbcbf0d2c1c07dc1474e91abd398ac55889d319b0fac8fa87476452e80cfd3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/210/295/GCF_000210295.1_ASM21029v1/GCF_000210295.1_ASM21029v1_assembly_report.txt
+    md5: 9679d616fd378f1a5650a0503e6a444e
+    sha256: 98b2ee427c4d75389afe63639541f66dd2fb97466eb88c5f439ffb78168f48b8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/210/295/GCF_000210295.1_ASM21029v1/GCF_000210295.1_ASM21029v1_protein.faa.gz
+    md5: e8262c928db45d60b6717b261dbf52d8
+    sha256: 75dff6c2bf91a9a06e5083e575a7ec7f49cf87eb00dc62f281ff4114704950df
+    retrieved: "2026-12-06"

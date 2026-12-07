@@ -1,0 +1,21 @@
+organism: Lampris incognitus
+taxid: 2546036
+assembly:
+  accession: NC_081041.1
+  name: NC_081041.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_081041.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lampris incognitus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_081041.1&rettype=gff3&retmode=text
+    file: NC_081041.1.gff3
+    sha256: ba107dba6456b3b0973258f71242abefbfba51fb2274ffd5353f041c128b8288
+    md5: d71daa94bc413ba5b2c4399b811972ed
+    retrieved: "2026-12-07"

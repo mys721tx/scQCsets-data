@@ -1,0 +1,30 @@
+organism: Trichoderma gamsii
+taxid: 398673
+assembly:
+  accession: GCA_001481775.2
+  name: TGAM01v2
+  aliases: [GCF_001481775.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/trichoderma_gamsii_gca_001481775/Trichoderma_gamsii_gca_001481775.TGAM01v2.63.gff3.gz
+    sum: 28247 1166
+    sha256: 22678da00519e0b13ebc097dd5e64a680e69b01fc13c68e9c9d01274dd87d612
+    md5: 61c94cf4dafb02399ce99d08a42a038e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/481/775/GCA_001481775.2_TGAM01v2/GCA_001481775.2_TGAM01v2_assembly_report.txt
+    md5: 2ed85df0e15b1aaf0d654799b7a666ca
+    sha256: 31a3658ff4d17120190cb7f6148bb8c2522fe3a312744001f52d30b90fb7e5ec
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/trichoderma_gamsii_gca_001481775/pep/Trichoderma_gamsii_gca_001481775.TGAM01v2.pep.all.fa.gz
+    sum: 47595 3692
+    sha256: 68fc43884d36baba4ae9c0264e6304d14f28725ad76901c3a1ded41462f1bab2
+    md5: 14c40d6d8f27f3c19e187a476b5ab5c6
+    retrieved: "2026-12-07"

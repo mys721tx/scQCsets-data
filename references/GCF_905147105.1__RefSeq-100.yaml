@@ -1,0 +1,30 @@
+organism: Pieris brassicae
+taxid: 7116
+assembly:
+  accession: GCF_905147105.1
+  name: ilPieBrab1.1
+  aliases: [GCA_905147105.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome LR989948.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7116/100/GCF_905147105.1_ilPieBrab1.1/GCF_905147105.1_ilPieBrab1.1_genomic.gff.gz
+    md5: 5766617bc9b2b8eb01c0c0d0a9e610cc
+    sha256: fee2bcae50769f201576a108b16b2ad6cbca4f9b8e76425ea448da076e1fe8b1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7116/100/GCF_905147105.1_ilPieBrab1.1/GCF_905147105.1_ilPieBrab1.1_assembly_report.txt
+    md5: a485d03c17dbcf3a10908c5620669af8
+    sha256: ee6a0c8b581affb3b2174fc33a2c755f5a1869408c64f52c335bef0a2236ce34
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7116/100/GCF_905147105.1_ilPieBrab1.1/GCF_905147105.1_ilPieBrab1.1_protein.faa.gz
+    md5: a02ffda3e496746fb2e7a07b99d287de
+    sha256: d78246dd024008755931e7080c9474bf0f95603bff9a255ac18de5d73905191c
+    retrieved: "2026-12-06"

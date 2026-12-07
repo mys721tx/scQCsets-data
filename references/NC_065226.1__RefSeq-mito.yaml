@@ -1,0 +1,21 @@
+organism: Malus sylvestris
+taxid: 3752
+assembly:
+  accession: NC_065226.1
+  name: NC_065226.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_065226.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Malus sylvestris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_065226.1&rettype=gff3&retmode=text
+    file: NC_065226.1.gff3
+    sha256: 30ae14fb140b060c332323079015425e3c542a811cd89f7fafc14245dc7f1b65
+    md5: 426beea1ad59c7399fb6715f15c5746a
+    retrieved: "2026-12-06"

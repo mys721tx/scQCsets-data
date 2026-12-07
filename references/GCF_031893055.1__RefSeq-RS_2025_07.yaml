@@ -1,0 +1,30 @@
+organism: Leptodactylus fuscus
+taxid: 238119
+assembly:
+  accession: GCF_031893055.1
+  name: aLepFus1.hap2
+  aliases: [GCA_031893055.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM063215.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/238119/GCF_031893055.1-RS_2025_07/GCF_031893055.1_aLepFus1.hap2_genomic.gff.gz
+    md5: ed73f34742da2d9636157f54641467c8
+    sha256: aa005ec56db21baa03fd12e985e0ff3f71f61c8bb28eb319203d67668e8add86
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/238119/GCF_031893055.1-RS_2025_07/GCF_031893055.1_aLepFus1.hap2_assembly_report.txt
+    md5: 824af06ccc9687784200a06e13d2fe00
+    sha256: 406532d6e887865f75293c9eb365f3001fc5874880b4c073e098efad29430555
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/238119/GCF_031893055.1-RS_2025_07/GCF_031893055.1_aLepFus1.hap2_protein.faa.gz
+    md5: 53aa04d0e8daff3571c7eefb1df20d23
+    sha256: f7c3501633326536a8a835ae93d7c0e9682f60ee6bc9b26442f8bcadc8dd2a17
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Syngnathus leptorhynchus
+taxid: 161587
+assembly:
+  accession: NC_063777.1
+  name: NC_063777.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_063777.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Syngnathus leptorhynchus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_063777.1&rettype=gff3&retmode=text
+    file: NC_063777.1.gff3
+    sha256: 0425db278ceb174e432aede9852295beebfdcd6e2cbe58136a62e3e00a549814
+    md5: 58065fcfbe9af4878ac7ec6a0eeddd2f
+    retrieved: "2026-12-07"

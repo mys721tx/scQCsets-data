@@ -1,0 +1,31 @@
+organism: Zeus faber
+taxid: 64108
+assembly:
+  accession: GCF_960531495.2
+  name: fZeuFab8.2
+  aliases: [GCA_960531495.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_960531495.2-RS_2025_10. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OY482867.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/960/531/495/GCF_960531495.2_fZeuFab8.2/GCF_960531495.2_fZeuFab8.2_genomic.gff.gz
+    md5: 940c1987ab085060bb29347b077548e4
+    sha256: c5f51369265dd0dea92ee6b425cef4c1fa82b22a784c4fde60a7068e54a03e8d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/960/531/495/GCF_960531495.2_fZeuFab8.2/GCF_960531495.2_fZeuFab8.2_assembly_report.txt
+    md5: bf382d927da2b4b8672dcf9cead6dce2
+    sha256: ce79c9367e3f1c520c234c9d8e7d2bb2ff697913cedb0792cfd97052144a34da
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/960/531/495/GCF_960531495.2_fZeuFab8.2/GCF_960531495.2_fZeuFab8.2_protein.faa.gz
+    md5: ed475d13772c465523b1b067b02ebd1a
+    sha256: 1c59618d59cb1d65e46b454eb9527889abc6cfd735bae76cc24b674deb164f9a
+    retrieved: "2026-12-07"

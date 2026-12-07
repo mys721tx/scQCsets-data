@@ -1,0 +1,21 @@
+organism: Eremothecium gossypii FDAG1
+taxid: 1034331
+assembly:
+  accession: NC_016756.1
+  name: NC_016756.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016756.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ashbya gossypii FDAG1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016756.1&rettype=gff3&retmode=text
+    file: NC_016756.1.gff3
+    sha256: c4dbceb0bf5ea5ca8d69e52c23eca433f8ab51b948e096a5e9af526e3e5f36e4
+    md5: 281e7729ca041636066c60060a043eb4
+    retrieved: "2026-12-06"

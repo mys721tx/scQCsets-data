@@ -1,0 +1,21 @@
+organism: Zonotrichia albicollis
+taxid: 44394
+assembly:
+  accession: NC_053110.1
+  name: NC_053110.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053110.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zonotrichia albicollis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053110.1&rettype=gff3&retmode=text
+    file: NC_053110.1.gff3
+    sha256: 91bd8d5a3cedf983307f60c90e698ab1f91ef01c839ed6032c6ba0099615397a
+    md5: a50359474b51b2e31c34f0231a908ff6
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Cololabis saira
+taxid: 129043
+assembly:
+  accession: GCF_033807715.1
+  name: fColSai1.1
+  aliases: [GCA_033807715.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: NC_003183.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129043/GCF_033807715.1-RS_2023_12/GCF_033807715.1_fColSai1.1_genomic.gff.gz
+    md5: bf094f2d294f8dbb347a0e5bcead7f98
+    sha256: 6749c8c0a4b4cb498a4ced33191f6848e9bb79460d6bf0b2d74ede272083ee0e
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129043/GCF_033807715.1-RS_2023_12/GCF_033807715.1_fColSai1.1_assembly_report.txt
+    md5: f7e5ed31dd7f950f1b115ce5ef47f468
+    sha256: 4c8942bfb722249bc6e94b47d2972a5cbc11d30248c3f9a1acbfb49524400963
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129043/GCF_033807715.1-RS_2023_12/GCF_033807715.1_fColSai1.1_protein.faa.gz
+    md5: 0befdfa7be460f59772c2c069ba0a89e
+    sha256: 93abe3252a92d4e730e020d13d4a88998aba6066ce126aa82f5a0419ecd4ea7d
+    retrieved: "2026-12-07"

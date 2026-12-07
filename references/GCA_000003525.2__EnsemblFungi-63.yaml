@@ -1,0 +1,32 @@
+organism: Blastomyces dermatitidis ER-3
+taxid: 559297
+assembly:
+  accession: GCA_000003525.2
+  name: BD_ER3_V1
+  aliases: [GCF_000003525.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/blastomyces_dermatitidis_er_3_gca_000003525/Blastomyces_dermatitidis_er_3_gca_000003525.BD_ER3_V1.63.gff3.gz
+    sum: 13888 1503
+    sha256: 209043c510ad6684d235efe3f47a8d29e3af486b938893131e5605499f532cfa
+    md5: 613c3f3bdd73aa7fa1a4a76f53454bf1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/003/525/GCA_000003525.2_BD_ER3_V1/GCA_000003525.2_BD_ER3_V1_assembly_report.txt
+    md5: 9c062ea125e980f62d92994342f578d9
+    sha256: f6d4498c3a677908a569ba67c30dd422e1dbe33eb3a50c6ea8aeee706031ee08
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/blastomyces_dermatitidis_er_3_gca_000003525/pep/Blastomyces_dermatitidis_er_3_gca_000003525.BD_ER3_V1.pep.all.fa.gz
+    sum: 42697 3022
+    sha256: 4b6007adcbaa17f919fdc7dbef4c2876f8a58185bf5ce28c6f2cc87be678702b
+    md5: aece57ea9c51994b2c29d44b2a729d54
+    retrieved: "2026-12-06"

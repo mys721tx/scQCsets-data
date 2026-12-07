@@ -1,0 +1,21 @@
+organism: Guillardia theta
+taxid: 55529
+assembly:
+  accession: NC_041490.1
+  name: NC_041490.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_041490.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Guillardia theta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_041490.1&rettype=gff3&retmode=text
+    file: NC_041490.1.gff3
+    sha256: 95d6bac3d16e43d8b91cbb828be059bc450203e8da24a37485cd0736bcb30c73
+    md5: aac1360c2ac319380ef0874e0353a470
+    retrieved: "2026-12-07"

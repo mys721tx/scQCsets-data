@@ -1,0 +1,28 @@
+organism: Lonchura striata
+taxid: 40157
+assembly:
+  accession: GCF_050655825.1
+  name: ASM5065582v1
+  aliases: [GCA_050655825.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: NC_029475.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40157/GCF_050655825.1-RS_2026_07/GCF_050655825.1_ASM5065582v1_genomic.gff.gz
+    md5: 022670a3c441d1ccb5e2f4f1c32aedc4
+    sha256: eaaa8d10b40ce64c165f01cc43815f2d9c29882f70a128db3b7ca62d9f05dcda
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40157/GCF_050655825.1-RS_2026_07/GCF_050655825.1_ASM5065582v1_assembly_report.txt
+    md5: 7bcc1a239bd134bcaceecc421a1faae7
+    sha256: acebf633d75cf135e7fe80c03f8710d5712ac04b6849fed3e05ee7aa5f88b959
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40157/GCF_050655825.1-RS_2026_07/GCF_050655825.1_ASM5065582v1_protein.faa.gz
+    md5: c6ebaeb8b3bbfed6d737ca916b4fd4b8
+    sha256: aa88b68e8fb21cdf48e90f42d57e4aa438108127ea7a4420cf84ebbe3254ab37
+    retrieved: "2026-12-06"

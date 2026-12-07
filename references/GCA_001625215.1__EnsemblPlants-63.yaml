@@ -1,0 +1,33 @@
+organism: Daucus carota subsp. sativus
+taxid: 79200
+assembly:
+  accession: GCA_001625215.1
+  name: ASM162521v1
+  aliases: []
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: Mt
+plastid: Pt
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/daucus_carota/Daucus_carota.ASM162521v1.63.gff3.gz
+    sum: 61915 16116
+    sha256: d4676ad5468b2f61641adf8ec1e5a357160b50ae6731b1cfaa10e11784805ec2
+    md5: abb248f61d7e156189db54892d6760fd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/625/215/GCA_001625215.1_ASM162521v1/GCA_001625215.1_ASM162521v1_assembly_report.txt
+    md5: c83a9c1ca9f4239fce6ea9b8c2340632
+    sha256: c0b51422adb3cc054dca4202badb7d531bb2a871ebf1c259f121338fc3e4dbaf
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/daucus_carota/pep/Daucus_carota.ASM162521v1.pep.all.fa.gz
+    sum: 18756 8491
+    sha256: 2211d468786ac6105b1fa019e36bfa2faea5756c7b8b53f62bd2acc5dba8ab94
+    md5: 0eb31559000f0149ccc465b39f6b45e3
+    retrieved: "2026-12-06"
+notes:
+  - Ensembl annotates GCA_001625215.1. The RefSeq assembly pairs with GCA_001625215.2. The two hold different sequences. The entries share no aliases.

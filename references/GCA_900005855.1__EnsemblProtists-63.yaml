@@ -1,0 +1,32 @@
+organism: Plasmodium gallinaceum
+taxid: 5849
+assembly:
+  accession: GCA_900005855.1
+  name: PGAL8A
+  aliases: [GCF_900005855.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_alveolata1_collection/plasmodium_gallinaceum_gca_900005855/Plasmodium_gallinaceum_gca_900005855.PGAL8A.63.gff3.gz
+    sum: 1590 604
+    sha256: 4702bc6e5b136fdcb2e88a0e961ce10730bee99c965ea389ab3d96409538e152
+    md5: 01ea006f6ba4fe41f2b80732e8400afb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/005/855/GCA_900005855.1_PGAL8A/GCA_900005855.1_PGAL8A_assembly_report.txt
+    md5: 0b2eab5486bad26c45ff92127e76c5ee
+    sha256: 526592071b9c20a9d60d3d7101ca9ab974c04d69eae8aae69140145401283118
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_alveolata1_collection/plasmodium_gallinaceum_gca_900005855/pep/Plasmodium_gallinaceum_gca_900005855.PGAL8A.pep.all.fa.gz
+    sum: 42846 2306
+    sha256: 4b683ba7f011c34c1425def097beae1bafc39cdb3ead49ae71035229a7f7c983
+    md5: dbf9f05c8051deae1b7e2cebd83bd61e
+    retrieved: "2026-12-06"

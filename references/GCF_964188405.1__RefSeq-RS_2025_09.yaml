@@ -1,0 +1,30 @@
+organism: Protomyctophum parallelum
+taxid: 1091426
+assembly:
+  accession: GCF_964188405.1
+  name: fProPar1.1
+  aliases: [GCA_964188405.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_028153454.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964188405.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/188/405/GCF_964188405.1_fProPar1.1/GCF_964188405.1_fProPar1.1_genomic.gff.gz
+    md5: 6b4936bd077d0ef846fabe013fc2d6c3
+    sha256: f5b97de8d12ffd5146ce8775073282a83ceb9c29f60ee5da3a0d3850f9eab5ec
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/188/405/GCF_964188405.1_fProPar1.1/GCF_964188405.1_fProPar1.1_assembly_report.txt
+    md5: 21ba8eba171d1561b997fd2653f6280f
+    sha256: c0c584ae337d8e4063a20841fe57590963119c613a6f6140f0178a4bee0d4290
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/188/405/GCF_964188405.1_fProPar1.1/GCF_964188405.1_fProPar1.1_protein.faa.gz
+    md5: 8e2d7b30f6184f4f64221ba7d8a4e5ff
+    sha256: db403c0c86b783545f4b84c988cc828a14fae172b707a180ca8e208617043b47
+    retrieved: "2026-12-07"

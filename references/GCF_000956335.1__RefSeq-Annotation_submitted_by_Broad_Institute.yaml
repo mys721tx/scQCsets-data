@@ -1,0 +1,32 @@
+organism: Plasmodium fragile
+taxid: 5857
+assembly:
+  accession: GCF_000956335.1
+  name: Plas_frag_nilgiri_V1
+  aliases: [GCA_000956335.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: null
+plastid: NW_012192828.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/956/335/GCF_000956335.1_Plas_frag_nilgiri_V1/GCF_000956335.1_Plas_frag_nilgiri_V1_genomic.gff.gz
+    md5: 873f3504d33e6da9753873096e6b5269
+    sha256: 8cd76a7cf61c8ae5952249e19e742d64e747260e70cfb2d81c79ad046c9a830b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/956/335/GCF_000956335.1_Plas_frag_nilgiri_V1/GCF_000956335.1_Plas_frag_nilgiri_V1_assembly_report.txt
+    md5: d2ca5de5b5b93610dbae45f412c8a80b
+    sha256: 9a0935e7b4f4e1de44a5d2a67b51c6f1e0909d6e5b2a498b6b681bd597674407
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/956/335/GCF_000956335.1_Plas_frag_nilgiri_V1/GCF_000956335.1_Plas_frag_nilgiri_V1_protein.faa.gz
+    md5: 76a9913841fd976a831c2eb7814a211f
+    sha256: 6a88961238d5b33678abfadb54abcb1479872661a38603af490991b99b50c183
+    retrieved: "2026-12-06"

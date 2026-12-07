@@ -1,0 +1,30 @@
+organism: Drosophila bipectinata
+taxid: 42026
+assembly:
+  accession: GCF_030179905.1
+  name: DbipHiC1v2
+  aliases: [GCA_030179905.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42026/GCF_030179905.1-RS_2024_12/GCF_030179905.1_DbipHiC1v2_genomic.gff.gz
+    md5: f90b982531e58ce01dffe2beab1f9255
+    sha256: 1836388e7d3046b342ee2a68fee403082a1250c3c63e0db51beb7e84f363659c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42026/GCF_030179905.1-RS_2024_12/GCF_030179905.1_DbipHiC1v2_assembly_report.txt
+    md5: 9acbcc8f0005000546fe707420393782
+    sha256: 2e70fbcc25c415abc30b863e6ca8491ec75465fcd43e548c17c7bc63ce74f47f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42026/GCF_030179905.1-RS_2024_12/GCF_030179905.1_DbipHiC1v2_protein.faa.gz
+    md5: c7006437c328e1a5420f091ece73558f
+    sha256: 0c4317934ca45d59cd2a2ffa6ca24fd9a306c4c6879b15f42ea3be8a350ae0b8
+    retrieved: "2026-12-06"

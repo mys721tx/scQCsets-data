@@ -1,0 +1,21 @@
+organism: Lichenostomus cassidix
+taxid: 1497555
+assembly:
+  accession: NC_062733.1
+  name: NC_062733.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_062733.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lichenostomus cassidix isolate B80296 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_062733.1&rettype=gff3&retmode=text
+    file: NC_062733.1.gff3
+    sha256: 8106d2bff30b31fb63c25141324f68a50c4cfcb7a387bdba9276744af7128646
+    md5: 7ff57b6f626dbf7b077df91efcaf20aa
+    retrieved: "2026-12-07"

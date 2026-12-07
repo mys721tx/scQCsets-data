@@ -1,0 +1,31 @@
+organism: Oryza glaberrima
+taxid: 4538
+assembly:
+  accession: GCF_000147395.1
+  name: OglaRS2
+  aliases: [GCA_000147395.3]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_024175.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4538/100/GCF_000147395.1_OglaRS2/GCF_000147395.1_OglaRS2_genomic.gff.gz
+    md5: 4e486ca3617f6edd2eb8850d7eff17ef
+    sha256: 2d7710da70f8e818fd50c53fd49251e12de6c024479e3dbd04ecb1a2e8fb83b1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4538/100/GCF_000147395.1_OglaRS2/GCF_000147395.1_OglaRS2_assembly_report.txt
+    md5: da1d45f2e99d7985214d5d155741e029
+    sha256: 974aa0724e20dddd71597421b7e9555e94aa2a106b8403a0fca27c699ce85aff
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4538/100/GCF_000147395.1_OglaRS2/GCF_000147395.1_OglaRS2_protein.faa.gz
+    md5: 15bebe32ef350ed44f1d08ac840389fc
+    sha256: 13bf0d760ba4b5924424f2967b7b029d2b69b2b244bc133b6fe8c1330af1b000
+    retrieved: "2026-12-06"

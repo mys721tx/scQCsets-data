@@ -1,0 +1,30 @@
+organism: Emys orbicularis
+taxid: 82168
+assembly:
+  accession: GCF_028017835.1
+  name: rEmyOrb1.hap1
+  aliases: [GCA_028017835.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82168/GCF_028017835.1-RS_2024_05/GCF_028017835.1_rEmyOrb1.hap1_genomic.gff.gz
+    md5: 7e23438bc1b2f5c6fd27f083a02aee8e
+    sha256: f89d0e54b98aa33303701ad714c28659a2b369f6e9d36e0d391a7a40b43a8c2d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82168/GCF_028017835.1-RS_2024_05/GCF_028017835.1_rEmyOrb1.hap1_assembly_report.txt
+    md5: 0ae0c2f6e2d8cb65e4d8e02f6cffef0d
+    sha256: 56a9ad42b51cab8a21cb39d1fe6581e61984e8c46460e5cda84d6232b2ea961e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/82168/GCF_028017835.1-RS_2024_05/GCF_028017835.1_rEmyOrb1.hap1_protein.faa.gz
+    md5: c490ea0f563cf4d8d394ed8911db1769
+    sha256: 5a556d301d45f065cef41577387de14de4df2c194932854c383bcf4dbf7a50c0
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Abramis brama
+taxid: 38527
+assembly:
+  accession: GCF_963993115.1
+  name: fAbrBra2.1
+  aliases: [GCA_963993115.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963993115.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ023101.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/993/115/GCF_963993115.1_fAbrBra2.1/GCF_963993115.1_fAbrBra2.1_genomic.gff.gz
+    md5: 41d437c0e3a8ae4952ffdcdb2c9d4c43
+    sha256: c794d92346488041329c4b17d4aab4f8cca5e25fc4b7d56489a4f9220a29e96d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/993/115/GCF_963993115.1_fAbrBra2.1/GCF_963993115.1_fAbrBra2.1_assembly_report.txt
+    md5: b9b871cb3bf3e0bc9a5195d909c38dea
+    sha256: 9389e7aa1868f49b3ad55d6036fbc34fad370fa972aa2ad90e6be26d7120a8f5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/993/115/GCF_963993115.1_fAbrBra2.1/GCF_963993115.1_fAbrBra2.1_protein.faa.gz
+    md5: 0b4bb4a6839d32e084d44698e33b0656
+    sha256: f55bb059726db87c1c79fdda89932b13994526146086190248ab9e058532f075
+    retrieved: "2026-12-06"

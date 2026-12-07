@@ -1,0 +1,21 @@
+organism: Sus scrofa domesticus
+taxid: 9825
+assembly:
+  accession: NC_012095.1
+  name: NC_012095.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012095.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sus scrofa domesticus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012095.1&rettype=gff3&retmode=text
+    file: NC_012095.1.gff3
+    sha256: fa7e1bedba831b1c003502647c526f5fa60574393cc32fad9018c6a685e6b13e
+    md5: 4e4667fd853d4cc10c63988c3fe28db4
+    retrieved: "2026-12-06"

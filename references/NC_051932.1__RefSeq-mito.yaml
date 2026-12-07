@@ -1,0 +1,21 @@
+organism: Apis mellifera
+taxid: 7460
+assembly:
+  accession: NC_051932.1
+  name: NC_051932.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_051932.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Apis mellifera haplotype Arabia-mK-Z-111 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_051932.1&rettype=gff3&retmode=text
+    file: NC_051932.1.gff3
+    sha256: 06363d6de058b5ee811ecd84a80a42395562543e7dd4275b7dc629d07ab9f408
+    md5: 355c406b3b2635217a9842ecb161d4e7
+    retrieved: "2026-12-06"

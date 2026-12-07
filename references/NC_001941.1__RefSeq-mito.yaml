@@ -1,0 +1,21 @@
+organism: Ovis aries
+taxid: 9940
+assembly:
+  accession: NC_001941.1
+  name: NC_001941.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001941.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ovis aries mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001941.1&rettype=gff3&retmode=text
+    file: NC_001941.1.gff3
+    sha256: 386579667c7e9d4e5d16da0dc89e04b0a48aca1caa05e73279b60d7108e5d12a
+    md5: 74b11573f6dd01d5a14d6a72eb0b95aa
+    retrieved: "2026-12-06"

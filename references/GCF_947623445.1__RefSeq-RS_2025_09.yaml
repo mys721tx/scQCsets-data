@@ -1,0 +1,30 @@
+organism: Clavelina lepadiformis
+taxid: 159417
+assembly:
+  accession: GCF_947623445.1
+  name: kaClaLepa1.1
+  aliases: [GCA_947623445.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX392448.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159417/GCF_947623445.1-RS_2025_09/GCF_947623445.1_kaClaLepa1.1_genomic.gff.gz
+    md5: f59b036e55ca4336e231519496bd07c8
+    sha256: 121ebb843a6778fb2ceb6cd1c0296a7e4b35fd339b7661fb34da22114c34466c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159417/GCF_947623445.1-RS_2025_09/GCF_947623445.1_kaClaLepa1.1_assembly_report.txt
+    md5: 560d4ce42c6e81942f567b60a42d1334
+    sha256: c6caf878ed6e6b1838e3f8288f2966da14a21af2a5d724f66d37ca067892b003
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/159417/GCF_947623445.1-RS_2025_09/GCF_947623445.1_kaClaLepa1.1_protein.faa.gz
+    md5: 64a7f2582f987715d8a33c8785b0d04c
+    sha256: bcdb815911a4731c1c6bbcad56dd6f8c70c93e3f25c419ab1790b9dd88828097
+    retrieved: "2026-12-07"

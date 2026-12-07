@@ -1,0 +1,30 @@
+organism: Athalia rosae
+taxid: 37344
+assembly:
+  accession: GCF_917208135.1
+  name: iyAthRosa1.1
+  aliases: [GCA_917208135.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OU795008.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37344/103/GCF_917208135.1_iyAthRosa1.1/GCF_917208135.1_iyAthRosa1.1_genomic.gff.gz
+    md5: 1b8670e5ec3497d512f00a387a56e511
+    sha256: 7fb68e39d02e296535448daf4a67d67bed1305c021e4dbc46bc60012fc342d96
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37344/103/GCF_917208135.1_iyAthRosa1.1/GCF_917208135.1_iyAthRosa1.1_assembly_report.txt
+    md5: 894f0c86ef8d4bfc8ed014e9e6fae303
+    sha256: 4e3b0840cb8b2be943c4d0c71ffdc51fd04f1f15da4715cf2620a113be9f82c1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37344/103/GCF_917208135.1_iyAthRosa1.1/GCF_917208135.1_iyAthRosa1.1_protein.faa.gz
+    md5: 64234525ed4188fcf652dccf5a879162
+    sha256: af0915552b130ef38d6fc7fab9f8fc48450c1af72d2b1f12842ce95336202546
+    retrieved: "2026-12-06"

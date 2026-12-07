@@ -1,0 +1,29 @@
+organism: Cucurbita pepo subsp. pepo
+taxid: 3664
+assembly:
+  accession: GCF_057944985.1
+  name: ASM5794498v1
+  aliases: [GCA_057944985.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_014050.1
+plastid: NC_038229.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3664/GCF_057944985.1-RS_2026_08/GCF_057944985.1_ASM5794498v1_genomic.gff.gz
+    md5: 49d553f4e65862f67d081a3ffa02f3f9
+    sha256: be10ec5e2e8a7085e8a5b4a8ad56c2cdb983e4967ab47e56e39729f221b57c2c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3664/GCF_057944985.1-RS_2026_08/GCF_057944985.1_ASM5794498v1_assembly_report.txt
+    md5: 1edc025b24a0a9f5a4bb9c5dc9123dc8
+    sha256: 07d8c63a3e63e674bf35fd7b1c4058ce1514faba2aaf0144bf0c16b6048c2d93
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3664/GCF_057944985.1-RS_2026_08/GCF_057944985.1_ASM5794498v1_protein.faa.gz
+    md5: d9cc6f895eae5adeb893f305d7a33db4
+    sha256: 85766aaa0ad55cd449616fab3792dbd039a6ff7b8d0a64dc95277c9c2e9a5138
+    retrieved: "2026-12-06"

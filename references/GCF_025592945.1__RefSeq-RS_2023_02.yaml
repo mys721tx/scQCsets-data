@@ -1,0 +1,30 @@
+organism: Manacus candei
+taxid: 415023
+assembly:
+  accession: GCF_025592945.1
+  name: ASM2559294v1
+  aliases: [GCA_025592945.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/415023/GCF_025592945.1-RS_2023_02/GCF_025592945.1_ASM2559294v1_genomic.gff.gz
+    md5: a0e2edca8bc42d8c0f43ca72ea425f20
+    sha256: fd48aa50cbe6d7caf78ecd6cb41656833cce9294c20a8083406cd1f84e96766f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/415023/GCF_025592945.1-RS_2023_02/GCF_025592945.1_ASM2559294v1_assembly_report.txt
+    md5: 0764ddf3349e58122510b94f2f59e486
+    sha256: 7f0511cbd33094cfe28d824db0113681bc57002f079d977b5fdb7747c9fab641
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/415023/GCF_025592945.1-RS_2023_02/GCF_025592945.1_ASM2559294v1_protein.faa.gz
+    md5: d6f30b7ad3bec00a97a7b843a8e7d814
+    sha256: a2aa82ad7dcff3ab269d98babc15f151b3a957641f33368baf5d9770c4218903
+    retrieved: "2026-12-07"

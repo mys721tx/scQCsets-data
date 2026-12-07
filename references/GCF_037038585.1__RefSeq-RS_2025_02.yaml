@@ -1,0 +1,30 @@
+organism: Patagioenas fasciata
+taxid: 372321
+assembly:
+  accession: GCF_037038585.1
+  name: bPatFas1.hap1
+  aliases: [GCA_037038585.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM104798.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/372321/GCF_037038585.1-RS_2025_02/GCF_037038585.1_bPatFas1.hap1_genomic.gff.gz
+    md5: 1d1014ceafb8e2830cb3c87978f65d65
+    sha256: fb46b5707170fe879af496fbae97805ee602ecf906d3c2c623f2f4e975e57812
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/372321/GCF_037038585.1-RS_2025_02/GCF_037038585.1_bPatFas1.hap1_assembly_report.txt
+    md5: d2005b85c73fd4e4f357d25bc17b4650
+    sha256: ab83cbbce71f739f85346f9da323b27227c2a09ba0b67e54328e244fe1bf10f2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/372321/GCF_037038585.1-RS_2025_02/GCF_037038585.1_bPatFas1.hap1_protein.faa.gz
+    md5: b0cfbc2bebc162c5b173e83b64255f48
+    sha256: ffdfca7d2f44d51aed76fd7de6d0a6db699cd2e80ab66ab86709b6a3aaa11945
+    retrieved: "2026-12-07"

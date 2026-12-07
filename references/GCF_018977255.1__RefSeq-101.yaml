@@ -1,0 +1,28 @@
+organism: Callorhinchus milii
+taxid: 7868
+assembly:
+  accession: GCF_018977255.1
+  name: IMCB_Cmil_1.0
+  aliases: [GCA_018977255.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_014285.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7868/101/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_genomic.gff.gz
+    md5: 8c530dc183882f2976f785ab5224126d
+    sha256: 4872f1cfc6f1e2415fcfb6b99a617fe8d8b499f4dce9ec73c49c97d7f180af87
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7868/101/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_assembly_report.txt
+    md5: 926741d6b275ad3154b574ff04a9ca48
+    sha256: b01f4df8f948f242ce6a03a9bb5bc8e4f65a0e30a9abc7d36581997f5f94ed71
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7868/101/GCF_018977255.1_IMCB_Cmil_1.0/GCF_018977255.1_IMCB_Cmil_1.0_protein.faa.gz
+    md5: 5bccf55355581cbf07e558e1fc135ca1
+    sha256: b54f35c0952cb3e45034a3005a73db7e742d23aed91036495bd8d90f7a4cdeb6
+    retrieved: "2026-12-06"

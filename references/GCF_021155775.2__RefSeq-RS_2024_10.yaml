@@ -1,0 +1,30 @@
+organism: Neodiprion pinetum
+taxid: 441929
+assembly:
+  accession: GCF_021155775.2
+  name: iyNeoPine1.2
+  aliases: [GCA_021155775.3]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome PZ033115.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/441929/GCF_021155775.2-RS_2024_10/GCF_021155775.2_iyNeoPine1.2_genomic.gff.gz
+    md5: 400c537b76c8964fe6dd3e4b6c009d3b
+    sha256: 867699743ea7dd56774e56b080e75c1e91231e562303754f16ce5859afe10186
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/441929/GCF_021155775.2-RS_2024_10/GCF_021155775.2_iyNeoPine1.2_assembly_report.txt
+    md5: 18a7c43d58bd625f272b0ccacb8f9440
+    sha256: 9f7577e96a9002ec762c28ac25689ab8388b63adb11cae2832bbf4f9af0cc631
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/441929/GCF_021155775.2-RS_2024_10/GCF_021155775.2_iyNeoPine1.2_protein.faa.gz
+    md5: 06f3e4a4a61bfb06121a88a30374a4a1
+    sha256: 39773fe54e76c791a7f6f2df96c404bf7fb8fcd8830c35a60606b46556402fb7
+    retrieved: "2026-12-07"

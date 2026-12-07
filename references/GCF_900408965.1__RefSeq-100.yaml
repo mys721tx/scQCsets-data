@@ -1,0 +1,30 @@
+organism: Simochromis diagramma
+taxid: 43689
+assembly:
+  accession: GCF_900408965.1
+  name: fSimDia1.1
+  aliases: [GCA_900408965.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43689/100/GCF_900408965.1_fSimDia1.1/GCF_900408965.1_fSimDia1.1_genomic.gff.gz
+    md5: 18ddd0b756e43b702438773cbba3587c
+    sha256: 58d8cb5e48cf4f87335224cd9c1997b6bbd240f2101d9a43295e1c80049efb4d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43689/100/GCF_900408965.1_fSimDia1.1/GCF_900408965.1_fSimDia1.1_assembly_report.txt
+    md5: baeaaac8fe5e81786584648541e89a71
+    sha256: c7fc836008adda4b95e7f07910693cf4ccbef1bc7fab92a58f644464858e2052
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/43689/100/GCF_900408965.1_fSimDia1.1/GCF_900408965.1_fSimDia1.1_protein.faa.gz
+    md5: 4a8cef75dc92cbd34be86b4c288d934d
+    sha256: 3679eaed01092ef021f695a3159067a822f4d22c2b05857739087afd6b2c87da
+    retrieved: "2026-12-06"

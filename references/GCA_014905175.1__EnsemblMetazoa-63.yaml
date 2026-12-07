@@ -1,0 +1,32 @@
+organism: Aphidius gifuensis
+taxid: 684658
+assembly:
+  accession: GCA_014905175.1
+  name: ASM1490517v1
+  aliases: [GCF_014905175.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/aphidius_gifuensis_gca014905175v1/Aphidius_gifuensis_gca014905175v1.ASM1490517v1.63.gff3.gz
+    sum: 48842 4127
+    sha256: e2e86ec9c2b76e2dcfbf394314a46c7cfd568770081238464c9dd7c605e34dba
+    md5: 0a4a0fbffa4964cbad4065c7cc54cac4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/905/175/GCA_014905175.1_ASM1490517v1/GCA_014905175.1_ASM1490517v1_assembly_report.txt
+    md5: e882a91f6bb8c71122930819b5761707
+    sha256: c91d61cf11ff4dae4ebf271aebd67d9e7cf3e245895baf854e68366fe77d862a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/aphidius_gifuensis_gca014905175v1/pep/Aphidius_gifuensis_gca014905175v1.ASM1490517v1.pep.all.fa.gz
+    sum: 61528 5498
+    sha256: 1968dbd1d9c781b7077e0a4b9c6913e610cfe04c3f66ebf355d6522daf3ae743
+    md5: 4f4dec260b5c0289c0f621f6b9b6a6ee
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Penicillium vulpinum
+taxid: 29845
+assembly:
+  accession: GCF_028829585.1
+  name: ASM2882958v1
+  aliases: [GCA_028829585.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026643247.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028829585.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/585/GCF_028829585.1_ASM2882958v1/GCF_028829585.1_ASM2882958v1_genomic.gff.gz
+    md5: f4bfe7d10a1f83c8c831761a1b9e711d
+    sha256: 8fe9d2f030b5891216b98c127aed2a6b54d0e0afc70d40381702cb144fcd2e2c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/585/GCF_028829585.1_ASM2882958v1/GCF_028829585.1_ASM2882958v1_assembly_report.txt
+    md5: a8aa1a2c17401a2ca0013a21a0f36642
+    sha256: 15d7099034a13beb8cbdbc1b0eb56fc50c938103ddaaa619e611874bebdcf74a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/585/GCF_028829585.1_ASM2882958v1/GCF_028829585.1_ASM2882958v1_protein.faa.gz
+    md5: 088a223d4ce50a206b33f2e0f8b6f632
+    sha256: 5bf3a9b1bbb01f83ac53e1b15ac88ad514dc38247d19963ff25545e86c1dfc04
+    retrieved: "2026-12-06"

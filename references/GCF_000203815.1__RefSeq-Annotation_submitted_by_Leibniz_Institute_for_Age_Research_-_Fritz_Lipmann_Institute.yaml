@@ -1,0 +1,31 @@
+organism: Cavenderia fasciculata
+taxid: 261658
+assembly:
+  accession: GCF_000203815.1
+  name: DFas_2.0
+  aliases: [GCA_000203815.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Leibniz_Institute_for_Age_Research_-_Fritz_Lipmann_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Leibniz Institute for Age Research - Fritz Lipmann Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/815/GCF_000203815.1_DFas_2.0/GCF_000203815.1_DFas_2.0_genomic.gff.gz
+    md5: c8f2861f2ee1efe3a85b8fabcab13188
+    sha256: a502ac7ca2fc1cde028aa1e07126182c6015b081b6c18abfe17cc0f3c8994a1b
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/815/GCF_000203815.1_DFas_2.0/GCF_000203815.1_DFas_2.0_assembly_report.txt
+    md5: 6877a580bfee687845944704d6de2d54
+    sha256: 10719330870cbae572d6fa2c54bb0a94111d9e92f864a4d4ba96483e3755c056
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/203/815/GCF_000203815.1_DFas_2.0/GCF_000203815.1_DFas_2.0_protein.faa.gz
+    md5: 532dc78d34af3e708c13fbae71a371ca
+    sha256: b2bef2c57dad3516f5ef02e540c8c99e8e0de66584cde622832537ddb214c86d
+    retrieved: "2026-12-07"

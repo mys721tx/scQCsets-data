@@ -1,0 +1,30 @@
+organism: Aspergillus welwitschiae
+taxid: 1341132
+assembly:
+  accession: GCA_003344945.1
+  name: Aspwel1
+  aliases: [GCF_003344945.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_welwitschiae_gca_003344945/Aspergillus_welwitschiae_gca_003344945.Aspwel1.63.gff3.gz
+    sum: 57568 1831
+    sha256: 8d6944eac625dcc39c7ffd7602d63d816fc92d580c0d2d9b3bdec5e197416443
+    md5: 9facaa7023c4275fd62e45ea4519a4a8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/344/945/GCA_003344945.1_Aspwel1/GCA_003344945.1_Aspwel1_assembly_report.txt
+    md5: e3ab548a76cf70a594716630f20f6d20
+    sha256: 9e56dbe80d9680ea3a8099216a218364c218156a3062da409d256bc1bf5e3463
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_welwitschiae_gca_003344945/pep/Aspergillus_welwitschiae_gca_003344945.Aspwel1.pep.all.fa.gz
+    sum: 5315 4189
+    sha256: ce98d552ec10789cbbd85cc07f5faa64c0b278155700f998c1a41fff22aa04da
+    md5: 9ba1e606ee33a4525a4bb78b51b9f47c
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Amphibalanus amphitrite
+taxid: 1232801
+assembly:
+  accession: GCF_019059575.1
+  name: NRLGWU_Aamphi_draft
+  aliases: [GCA_019059575.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_024525.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1232801/100/GCF_019059575.1_NRLGWU_Aamphi_draft/GCF_019059575.1_NRLGWU_Aamphi_draft_genomic.gff.gz
+    md5: 41c7aeaf175aab1ab5a74c6f8e55978c
+    sha256: 450260d0baeae1cd6ffaf084456bafaa440fcfa8eec3c88ca48aae7af199a297
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1232801/100/GCF_019059575.1_NRLGWU_Aamphi_draft/GCF_019059575.1_NRLGWU_Aamphi_draft_assembly_report.txt
+    md5: b69e61d290cf03ee93ad24dc405a1e73
+    sha256: f4d996bc3dde6868c2eb5a372afb3e9901b587c204f759ac74a9994263c2fb85
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1232801/100/GCF_019059575.1_NRLGWU_Aamphi_draft/GCF_019059575.1_NRLGWU_Aamphi_draft_protein.faa.gz
+    md5: df69e7dc408d785c3e0006f9ee8b71ec
+    sha256: 88232e68d41bcc5353b4088ef994bf2ef4b904de8bd187f0224d7d8cc7911b3b
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Phaeodactylum tricornutum
+taxid: 2850
+assembly:
+  accession: NC_016739.1
+  name: NC_016739.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_016739.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phaeodactylum tricornutum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_016739.1&rettype=gff3&retmode=text
+    file: NC_016739.1.gff3
+    sha256: 099ea5bbdb634b5cc3151d09bea3b9f2a6266df1d8e3eeadfeda0ecd9176ff0e
+    md5: 63d6735c551273c4b6b672e112ee9d2f
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Muscardinus avellanarius
+taxid: 39082
+assembly:
+  accession: GCF_963383645.1
+  name: mMusAve1.1
+  aliases: [GCA_963383645.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963383645.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OY726581.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/383/645/GCF_963383645.1_mMusAve1.1/GCF_963383645.1_mMusAve1.1_genomic.gff.gz
+    md5: 709ae4bc149e867dd5ad7e6d99fe9dfb
+    sha256: cde8beddf1036d05b005b0303ab17b0e28761d878cbb446f58e05b262328b29c
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/383/645/GCF_963383645.1_mMusAve1.1/GCF_963383645.1_mMusAve1.1_assembly_report.txt
+    md5: 82aebb0a618d6372655d674f80857a64
+    sha256: d73c9cf6740c5a5fe465d4af8e902d034eed4656d176aa21f81413ea21ae17f4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/383/645/GCF_963383645.1_mMusAve1.1/GCF_963383645.1_mMusAve1.1_protein.faa.gz
+    md5: 1fefccdae67b13ec765838c01c9788ce
+    sha256: 38efb43de07d4ca6f45b7c65d0b6efeed23c7fe88dfdd2d50e25634222eace4c
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Schizosaccharomyces octosporus
+taxid: 4899
+assembly:
+  accession: NC_004312.1
+  name: NC_004312.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004312.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Schizosaccharomyces octosporus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004312.1&rettype=gff3&retmode=text
+    file: NC_004312.1.gff3
+    sha256: ce5a1e6da56c2c2c2d0f61dab27dbf81bad323fc849e4f7ed089709ab11d817c
+    md5: c04640c6a13b20745f953de7e4ceebd2
+    retrieved: "2026-12-06"

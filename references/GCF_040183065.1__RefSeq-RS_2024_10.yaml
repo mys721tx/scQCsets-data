@@ -1,0 +1,30 @@
+organism: Periplaneta americana
+taxid: 6978
+assembly:
+  accession: GCF_040183065.1
+  name: P.americana_PAMFEO1_priV1
+  aliases: [GCA_040183065.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM079527.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6978/GCF_040183065.1-RS_2024_10/GCF_040183065.1_P.americana_PAMFEO1_priV1_genomic.gff.gz
+    md5: b1aad8301dd7c08237b29b056b47cceb
+    sha256: 403c2497c118908603918e226ef46354a4ecbd80174b8cde2f6c55e64fc8c407
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6978/GCF_040183065.1-RS_2024_10/GCF_040183065.1_P.americana_PAMFEO1_priV1_assembly_report.txt
+    md5: b9b865ad197239c1df063ee928e1b3cc
+    sha256: b5d9aba134f36ca5c779584c54dc2557c123ffb0c5ec7e76f3cd732ac0f89407
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6978/GCF_040183065.1-RS_2024_10/GCF_040183065.1_P.americana_PAMFEO1_priV1_protein.faa.gz
+    md5: 2dc767ea17d56ff49179400b5ef0ba1c
+    sha256: a43716021fac758c54285a052168964dd957f9648ec0ba43b3539803ba2536e2
+    retrieved: "2026-12-06"

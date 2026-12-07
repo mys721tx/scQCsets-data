@@ -1,0 +1,31 @@
+organism: Prunus dulcis
+taxid: 3755
+assembly:
+  accession: GCF_902201215.1
+  name: ALMONDv2
+  aliases: [GCA_902201215.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_034696.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3755/100/GCF_902201215.1_ALMONDv2/GCF_902201215.1_ALMONDv2_genomic.gff.gz
+    md5: c7d9d3fb0b58274a4c26bf4026df7a18
+    sha256: 897850abae59b717ff62c18b2b2f4f7d56cf5272463c8b311be585caf77a7164
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3755/100/GCF_902201215.1_ALMONDv2/GCF_902201215.1_ALMONDv2_assembly_report.txt
+    md5: 8aa3b895f1f1b8b8aa9b7609046f33a5
+    sha256: e529a230f7429f057d6a77791bfed46ddc50cad3f554efa34b1e4a4bdffa5f2a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3755/100/GCF_902201215.1_ALMONDv2/GCF_902201215.1_ALMONDv2_protein.faa.gz
+    md5: f41e510eebd86280f1300e3433141af7
+    sha256: 141bf5cd4f657109d20cd58a06906ed6d185a76d9686ff5bd9544dd523b3acda
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Drosophila mojavensis
+taxid: 7230
+assembly:
+  accession: GCA_018153725.1
+  name: ASM1815372v1
+  aliases: [GCF_018153725.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_mojavensis_gca018153725v1rs/Drosophila_mojavensis_gca018153725v1rs.ASM1815372v1.63.gff3.gz
+    sum: 23926 4456
+    sha256: decc98ffda6eb0f341650beb42a5490bd4c47393515c109bf9c7c2f77651df5c
+    md5: 1e80c807286a84e7c0d58466e6041f38
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/018/153/725/GCA_018153725.1_ASM1815372v1/GCA_018153725.1_ASM1815372v1_assembly_report.txt
+    md5: 05bb980cf9b25da2ecd2b7decf0f3e6f
+    sha256: e62b22ad5d0400f8e2ddde09a75cebb91766babafd15b5105ebd00f483d13764
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_mojavensis_gca018153725v1rs/pep/Drosophila_mojavensis_gca018153725v1rs.ASM1815372v1.pep.all.fa.gz
+    sum: 37597 5982
+    sha256: e61418f4667b5bf13d1b0670a3a23102bcbc855b752b660388dab6814efb2aaf
+    md5: 5430d8e28b2147519deb7eba5b92bb2b
+    retrieved: "2026-12-06"

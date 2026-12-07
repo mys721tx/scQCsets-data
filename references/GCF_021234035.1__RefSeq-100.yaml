@@ -1,0 +1,30 @@
+organism: Daphnia pulicaria
+taxid: 35523
+assembly:
+  accession: GCF_021234035.1
+  name: SC_F0-13Bv2
+  aliases: [GCA_021234035.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35523/100/GCF_021234035.1_SC_F0-13Bv2/GCF_021234035.1_SC_F0-13Bv2_genomic.gff.gz
+    md5: 0a66f6013e5f0c7f319ad8bd715081db
+    sha256: 3afba4a92ac1bac43d489f51f7076c70ea801ba9282e2b9ad320f9a94d2876ab
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35523/100/GCF_021234035.1_SC_F0-13Bv2/GCF_021234035.1_SC_F0-13Bv2_assembly_report.txt
+    md5: 71a65c30c8d4d91adc771253c294848b
+    sha256: ab92a8b18c466d31e06596a5ed97b5983460efb72ec8a423b685a0251e821fcc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/35523/100/GCF_021234035.1_SC_F0-13Bv2/GCF_021234035.1_SC_F0-13Bv2_protein.faa.gz
+    md5: aad50a6b788058d864ea74c7cf2119e3
+    sha256: 19b6b55bf7f4abd3b1fb62f5984be58a9696cdf8a9d7bbdc686b33d8846ff672
+    retrieved: "2026-12-06"

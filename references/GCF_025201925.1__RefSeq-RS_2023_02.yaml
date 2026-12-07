@@ -1,0 +1,30 @@
+organism: Gopherus flavomarginatus
+taxid: 286002
+assembly:
+  accession: GCF_025201925.1
+  name: rGopFla2.mat.asm
+  aliases: [GCA_025201925.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM045985.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286002/GCF_025201925.1-RS_2023_02/GCF_025201925.1_rGopFla2.mat.asm_genomic.gff.gz
+    md5: 7132926892c1bbd2ecec84b02caadc18
+    sha256: 2216084bd7fa11ad91580fe01aff220f58cb767f0d0969ca9820db508453723c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286002/GCF_025201925.1-RS_2023_02/GCF_025201925.1_rGopFla2.mat.asm_assembly_report.txt
+    md5: c83008295b23da308437c2d4a3b6a8a9
+    sha256: 1ac0142694b988b93cf1487239d9a483648f19439f0fe1f0ab9043d565f20610
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/286002/GCF_025201925.1-RS_2023_02/GCF_025201925.1_rGopFla2.mat.asm_protein.faa.gz
+    md5: 6e59aa24ca4305a8a340da854499ec4c
+    sha256: 8428013a0b1d88ebf0196c127d96f0da5ea00a5ff229eb78e1ba1400bec515ac
+    retrieved: "2026-12-07"

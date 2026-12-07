@@ -1,0 +1,30 @@
+organism: Rhopalosiphum padi
+taxid: 40932
+assembly:
+  accession: GCF_020882245.1
+  name: ASM2088224v1
+  aliases: [GCA_020882245.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_11
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40932/GCF_020882245.1-RS_2023_11/GCF_020882245.1_ASM2088224v1_genomic.gff.gz
+    md5: 7cbd31a61d191301782a188c6399b5d7
+    sha256: 58c7a493a9fa07c694d330e487125a753f5b60457ed06c91b775d1debb3c1cbb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40932/GCF_020882245.1-RS_2023_11/GCF_020882245.1_ASM2088224v1_assembly_report.txt
+    md5: 77d23dd550f3d388f892295a334e59c7
+    sha256: 44dd6c6c6150be416b1c039eff2d16edeb9a68c329edab32e821bfc184da0c83
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/40932/GCF_020882245.1-RS_2023_11/GCF_020882245.1_ASM2088224v1_protein.faa.gz
+    md5: 810bf4b705ba9348fef02a59d7a74364
+    sha256: 5cd71571b536e6c60cff3c5a339eaada688f9485c01e2551e23cce15c6a05542
+    retrieved: "2026-12-06"

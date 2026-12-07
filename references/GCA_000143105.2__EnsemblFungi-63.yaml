@@ -1,0 +1,30 @@
+organism: Grosmannia clavigera kw1407
+taxid: 655863
+assembly:
+  accession: GCA_000143105.2
+  name: Sanger-454-IlluminaPA_2.0
+  aliases: [GCF_000143105.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/grosmannia_clavigera_kw1407_gca_000143105/Grosmannia_clavigera_kw1407_gca_000143105.Sanger-454-IlluminaPA_2.0.63.gff3.gz
+    sum: 29565 998
+    sha256: 394990167638cf9c7f961cddc47897c6a2887ffbb95bc0f3913467b1a3db95ae
+    md5: 30ce02602c7552d6c65c48627b840da2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/143/105/GCA_000143105.2_Sanger-454-IlluminaPA_2.0/GCA_000143105.2_Sanger-454-IlluminaPA_2.0_assembly_report.txt
+    md5: 8f0133ffa85bec2e77d49a13c61ba6f0
+    sha256: 04aa27f08a96c5f6adb4e14c588e78551a717518eed633925568f9b15df03df7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/grosmannia_clavigera_kw1407_gca_000143105/pep/Grosmannia_clavigera_kw1407_gca_000143105.Sanger-454-IlluminaPA_2.0.pep.all.fa.gz
+    sum: 24764 3051
+    sha256: 97b7b9f097faa9da2ba509faa8ae28adfce49a34615bcda99fc8e0608cce186f
+    md5: 8456d90fb2604d0849a26fd243590243
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Bison bison
+taxid: 9901
+assembly:
+  accession: NC_012346.1
+  name: NC_012346.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012346.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bison bison mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012346.1&rettype=gff3&retmode=text
+    file: NC_012346.1.gff3
+    sha256: 092bd68e8cbc786c19abc5fee8d77ab775b6f04f9bceb76ef9a1c8d33c766708
+    md5: 64a2777e90c28dcbbba7641cc39d0ef8
+    retrieved: "2026-12-06"

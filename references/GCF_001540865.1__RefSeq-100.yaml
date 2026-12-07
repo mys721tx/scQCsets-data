@@ -1,0 +1,31 @@
+organism: Ananas comosus
+taxid: 4615
+assembly:
+  accession: GCF_001540865.1
+  name: ASM154086v1
+  aliases: [GCA_001540865.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_026220.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4615/100/GCF_001540865.1_ASM154086v1/GCF_001540865.1_ASM154086v1_genomic.gff.gz
+    md5: b6950b0e13eef628367350df9abac202
+    sha256: 4562e660259262a868d3dc6d36192cce78c2f0d1b8ae230569e38020c90669e2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4615/100/GCF_001540865.1_ASM154086v1/GCF_001540865.1_ASM154086v1_assembly_report.txt
+    md5: 45b74ff737a6164710d37e0ede0aef66
+    sha256: 156c2da17c01a09d347abd6c8e1e4a8b39ab76b88bd8797917dda0548997c01b
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4615/100/GCF_001540865.1_ASM154086v1/GCF_001540865.1_ASM154086v1_protein.faa.gz
+    md5: 6f1a52870c53d5c989f83796f2143d9f
+    sha256: 6fdeda5af7dc83e0f90516104b383ec57fe80b9d02307125503c84acaf1835b4
+    retrieved: "2026-12-06"

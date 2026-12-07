@@ -1,0 +1,30 @@
+organism: Pelobates fuscus
+taxid: 191477
+assembly:
+  accession: GCF_036172605.1
+  name: aPelFus1.pri
+  aliases: [GCA_036172605.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM069895.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/191477/GCF_036172605.1-RS_2024_02/GCF_036172605.1_aPelFus1.pri_genomic.gff.gz
+    md5: ec5e2e169b77cfa9ef6aaf9adb29421c
+    sha256: 0d843f5c48b321c44456a2c00ece1cb549b073e1ac0700a16fa21b625d732198
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/191477/GCF_036172605.1-RS_2024_02/GCF_036172605.1_aPelFus1.pri_assembly_report.txt
+    md5: b0392edf7390914ab5ff89c23425dded
+    sha256: 2f360b5bafd7ba88d76fd69423b0d6e8e5c7a4a0c8ee7b706a2bfd7ae8fee388
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/191477/GCF_036172605.1-RS_2024_02/GCF_036172605.1_aPelFus1.pri_protein.faa.gz
+    md5: 9897502c41c19d4fdc043911f70af3b2
+    sha256: e27a6923772a96f74e0cb9760f71a899e72e181eefbea83fba6d1ba4e56b2652
+    retrieved: "2026-12-07"

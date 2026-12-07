@@ -1,0 +1,30 @@
+organism: Bolinopsis microptera
+taxid: 2820187
+assembly:
+  accession: GCF_026151205.1
+  name: MBARI_Bmic_1.0
+  aliases: [GCA_026151205.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM047416.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2820187/GCF_026151205.1-RS_2024_03/GCF_026151205.1_MBARI_Bmic_1.0_genomic.gff.gz
+    md5: 42e980e0f21e986844f9118925a78e52
+    sha256: 78b22469740c99b044f2cc754f8d3dafa23f6e96bf3046a898ebc4c76d719160
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2820187/GCF_026151205.1-RS_2024_03/GCF_026151205.1_MBARI_Bmic_1.0_assembly_report.txt
+    md5: beafe10393a5a41e965fbcb843af65e1
+    sha256: c5dea2c975479ce9f845d5708f743e364deaf35ddf33918670df955e9ddab93e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2820187/GCF_026151205.1-RS_2024_03/GCF_026151205.1_MBARI_Bmic_1.0_protein.faa.gz
+    md5: 550d4ae37f76ef90855424fff04e04bd
+    sha256: 003723b1ad3a175a6c99f6da9bb9ef5df84deec410ea5e006385853ca1db1948
+    retrieved: "2026-12-07"

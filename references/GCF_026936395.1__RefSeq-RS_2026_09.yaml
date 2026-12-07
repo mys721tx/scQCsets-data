@@ -1,0 +1,28 @@
+organism: Plectropomus leopardus
+taxid: 160734
+assembly:
+  accession: GCF_026936395.1
+  name: ASM2693639v1
+  aliases: [GCA_026936395.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: NC_008449.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/160734/GCF_026936395.1-RS_2026_09/GCF_026936395.1_ASM2693639v1_genomic.gff.gz
+    md5: c18c435b435cb0bba00cf7ad4f03bdd8
+    sha256: 3a5aedadc9b544455efcd0ba465e94514781a4c081dd4eb271dd1eaab6bd544f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/160734/GCF_026936395.1-RS_2026_09/GCF_026936395.1_ASM2693639v1_assembly_report.txt
+    md5: 6d304de400dbdc28d817ef822e5b962e
+    sha256: 008aa463a1be25bd6244c3c2aa496e7c38e4d8a1115a126214634290c3cd8759
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/160734/GCF_026936395.1-RS_2026_09/GCF_026936395.1_ASM2693639v1_protein.faa.gz
+    md5: 4f5bf8419f95fb517c37d988f159aeca
+    sha256: f6c323ebb70d8d110b3f448e024af9c636d08eccee4870a2980f90c396c54730
+    retrieved: "2026-12-07"

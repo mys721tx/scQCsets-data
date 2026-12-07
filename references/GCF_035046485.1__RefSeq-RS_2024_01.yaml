@@ -1,0 +1,28 @@
+organism: Aedes albopictus
+taxid: 7160
+assembly:
+  accession: GCF_035046485.1
+  name: AalbF5
+  aliases: [GCA_035046485.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: NC_006817.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7160/GCF_035046485.1-RS_2024_01/GCF_035046485.1_AalbF5_genomic.gff.gz
+    md5: e816873ec4d44e49cfcecfbed43989df
+    sha256: d7852f75ce7173422aadcef3defc59486a1c6af20fb7841cd6ddcf9f7641df5e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7160/GCF_035046485.1-RS_2024_01/GCF_035046485.1_AalbF5_assembly_report.txt
+    md5: 45d03512c7fcdbcb48f984fb4920ddbd
+    sha256: d7704a238bad21e408ddb6e5d46fc22e8a9a40f8d93167b6d2dcf91f5577eb62
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7160/GCF_035046485.1-RS_2024_01/GCF_035046485.1_AalbF5_protein.faa.gz
+    md5: f4efc8afc7330682c2df6b74ad5ff957
+    sha256: 4fc4c13f97a828d58821b92ca0869514633a477f28dc119580182580f298610b
+    retrieved: "2026-12-06"

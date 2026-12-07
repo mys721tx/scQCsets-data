@@ -1,0 +1,30 @@
+organism: Anabas testudineus
+taxid: 64144
+assembly:
+  accession: GCF_900324465.3
+  name: fAnaTes1.3
+  aliases: [GCA_900324465.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OD909575.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64144/GCF_900324465.3-RS_2026_02/GCF_900324465.3_fAnaTes1.3_genomic.gff.gz
+    md5: 49f25f313085de2ebd3ff119ed16c79e
+    sha256: 1c4803d3065b54d30c7aab5950a0912feb5f91a01408bfb84ba6d4b1de90ac89
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64144/GCF_900324465.3-RS_2026_02/GCF_900324465.3_fAnaTes1.3_assembly_report.txt
+    md5: c18850218cc067cfa458a43931f5b677
+    sha256: b1f5cd9275847f12ec0a9104dc1d0fe4b059e7ba59a48b8d09f2b8eed47d1514
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/64144/GCF_900324465.3-RS_2026_02/GCF_900324465.3_fAnaTes1.3_protein.faa.gz
+    md5: 56c181db3ecc37d811b532d37892214d
+    sha256: 6b7dec0827c61d6937dfe025e5f1f32c38c3683d3ac9cbd543e39e35df661a6f
+    retrieved: "2026-12-07"

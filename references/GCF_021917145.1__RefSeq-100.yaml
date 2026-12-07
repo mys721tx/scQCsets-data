@@ -1,0 +1,30 @@
+organism: Hypomesus transpacificus
+taxid: 137520
+assembly:
+  accession: GCF_021917145.1
+  name: fHypTra1
+  aliases: [GCA_021917145.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137520/100/GCF_021917145.1_fHypTra1/GCF_021917145.1_fHypTra1_genomic.gff.gz
+    md5: 828fc27fd88184d59252561aae59ccae
+    sha256: 9c1a0ed4cba2224a80441544b97beb43e76005c12efa8f70c6f915d6c374a4f9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137520/100/GCF_021917145.1_fHypTra1/GCF_021917145.1_fHypTra1_assembly_report.txt
+    md5: 0f191d7275fca5be35bfe2137142667f
+    sha256: 9eea1b3d4a646b19e870f55ccdddeb6e03e409073c4734c659b5b830963cfa2e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137520/100/GCF_021917145.1_fHypTra1/GCF_021917145.1_fHypTra1_protein.faa.gz
+    md5: 362015ccfa5b3df397164b19d89a9f4c
+    sha256: 4c88b69434ed58c2b4dd38935422cc48c3b50f15d71425a67e79e27712e57d98
+    retrieved: "2026-12-07"

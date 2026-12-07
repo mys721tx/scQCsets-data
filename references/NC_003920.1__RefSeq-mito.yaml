@@ -1,0 +1,21 @@
+organism: Naumovozyma castellii
+taxid: 27288
+assembly:
+  accession: NC_003920.1
+  name: NC_003920.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003920.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccharomyces castellii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003920.1&rettype=gff3&retmode=text
+    file: NC_003920.1.gff3
+    sha256: 2f0a5e24851f4dfd6710d5f528c3d1b5afaf36b3f94e03bf0d03653505a45477
+    md5: 626c07bd6e6cf0dfb8c6bdaa593d5472
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Caloenas nicobarica
+taxid: 187106
+assembly:
+  accession: GCF_036013445.1
+  name: bCalNic1.hap1
+  aliases: [GCA_036013445.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM069764.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187106/GCF_036013445.1-RS_2024_06/GCF_036013445.1_bCalNic1.hap1_genomic.gff.gz
+    md5: bb80dba1234f32bf56c57eef26c4b431
+    sha256: 1fe6cfa1a7f72dce0af219eb5416b2b8233aa57a6e67484e488c89ad907e16ee
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187106/GCF_036013445.1-RS_2024_06/GCF_036013445.1_bCalNic1.hap1_assembly_report.txt
+    md5: 4180e686ea1d17c44941245a808b366a
+    sha256: c8360a1b4f9e966fe7148ebc7b42329c9d565477c15c2910f133aae9a2d0a6dc
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/187106/GCF_036013445.1-RS_2024_06/GCF_036013445.1_bCalNic1.hap1_protein.faa.gz
+    md5: 2be0c46f7cda82c2e222fc631f5ee11a
+    sha256: fbacfb606cfb5e651f6edde42eaee2736d0f397c09ca355a39051a1bd89f1d0a
+    retrieved: "2026-12-07"

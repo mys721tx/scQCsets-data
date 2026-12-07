@@ -1,0 +1,33 @@
+organism: Quercus lobata
+taxid: 97700
+assembly:
+  accession: GCA_001633185.2
+  name: ValleyOak3.0
+  aliases: []
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+plastid: Pltd
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_001633185.2. The RefSeq assembly pairs with GCA_001633185.5. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/quercus_lobata/Quercus_lobata.ValleyOak3.0.63.gff3.gz
+    sum: 49125 7691
+    sha256: c268ad7f8c312389678df3d62d10b1995d2e42d76b9a06853499fb952cd3cf5b
+    md5: 0f109a2bf2b21f48c69d20ed21f96dca
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/633/185/GCA_001633185.2_ValleyOak3.0/GCA_001633185.2_ValleyOak3.0_assembly_report.txt
+    md5: a9e965956da2ee991cee9120fbc46968
+    sha256: d061bf6846717e2650d16449fbb32e670a26c4bfb41930348f0be629cfb8183b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/quercus_lobata/pep/Quercus_lobata.ValleyOak3.0.pep.all.fa.gz
+    sum: 58424 11302
+    sha256: c9ee9bb01a97f2226d2916baffc5ad97091d93f975e36ab6ccb4fa4ca3df837e
+    md5: b4abf5abb7485996564b51c745cabe96
+    retrieved: "2026-12-07"

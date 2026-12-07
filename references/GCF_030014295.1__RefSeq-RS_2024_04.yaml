@@ -1,0 +1,30 @@
+organism: Loxodonta africana
+taxid: 9785
+assembly:
+  accession: GCF_030014295.1
+  name: mLoxAfr1.hap2
+  aliases: [GCA_030014295.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM057448.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9785/GCF_030014295.1-RS_2024_04/GCF_030014295.1_mLoxAfr1.hap2_genomic.gff.gz
+    md5: e68d191e32f043841acc1cd27608465c
+    sha256: 08e210cbbc82c894b6619f0c177c1503876e662381d8931a94cf707b438a5553
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9785/GCF_030014295.1-RS_2024_04/GCF_030014295.1_mLoxAfr1.hap2_assembly_report.txt
+    md5: dfcc3667e919ad3ca675bdf1b4f8213c
+    sha256: df505b18b26548671e799fa029c430a052a2c6dbc3aafd69dcf49b8bd1a0e1e8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9785/GCF_030014295.1-RS_2024_04/GCF_030014295.1_mLoxAfr1.hap2_protein.faa.gz
+    md5: 6d7d871c41f87aea5dbc903afcf48da2
+    sha256: 5b14a11ee4afa626fb62927407520495cb2907bace3e4f78d7806b2b73d64be8
+    retrieved: "2026-12-06"

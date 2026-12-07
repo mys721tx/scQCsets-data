@@ -1,0 +1,29 @@
+organism: Nicotiana tabacum
+taxid: 4097
+assembly:
+  accession: GCF_000715075.1
+  name: ASM71507v2
+  aliases: [GCA_000715075.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_006581.1
+plastid: NC_001879.2
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4097/GCF_000715075.1-RS_2025_07/GCF_000715075.1_ASM71507v2_genomic.gff.gz
+    md5: 93d55c4538a94f8753cf038f3f848798
+    sha256: e1318a860fccfb669c345113fd10eb5cc15671d4a0c57ec7fd89c903d186588f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4097/GCF_000715075.1-RS_2025_07/GCF_000715075.1_ASM71507v2_assembly_report.txt
+    md5: 32f8fb0e2bf9d1633223d9a7d977b3b2
+    sha256: 52eb6c1bba5020363ed05a658a8981ebbbe5120014fbea038eeafa5263d92196
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4097/GCF_000715075.1-RS_2025_07/GCF_000715075.1_ASM71507v2_protein.faa.gz
+    md5: 30f71bf93ef63733a42bc5a0afd46695
+    sha256: 85ab3a5bde949e1d34a3e0e7d442a66079dd54345c27135aa6f52916a4737d40
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Blastobotrys vanleenenianus
+taxid: 2268995
+assembly:
+  accession: GCF_965637985.1
+  name: TRVA0
+  aliases: [GCA_965637985.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_INRAE
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by INRAE. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/637/985/GCF_965637985.1_TRVA0/GCF_965637985.1_TRVA0_genomic.gff.gz
+    md5: 71c600e3ae3a98d94ebe110af542ec53
+    sha256: d8bb476cdb12d287deae51d21421ee94ba43c3fe529202927be6dbdcf4071400
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/637/985/GCF_965637985.1_TRVA0/GCF_965637985.1_TRVA0_assembly_report.txt
+    md5: 737e74a6edaef4d2480fb1215255b19e
+    sha256: c521891880f6796d62787e0c84570f61af4be6f9fda5a413927b1245d6e4358a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/637/985/GCF_965637985.1_TRVA0/GCF_965637985.1_TRVA0_protein.faa.gz
+    md5: 6cca6d405b0b5924a372daeb2baa42f8
+    sha256: 6544854254a6f66d3f883ac8f2917d98ec7aad41882566eae126bb4fd97e6ca2
+    retrieved: "2026-12-07"

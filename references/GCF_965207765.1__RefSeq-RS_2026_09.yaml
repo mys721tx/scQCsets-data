@@ -1,0 +1,30 @@
+organism: Zootoca vivipara
+taxid: 8524
+assembly:
+  accession: GCF_965207765.1
+  name: rZooViv2.hap1.1
+  aliases: [GCA_965207765.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ242433.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8524/GCF_965207765.1-RS_2026_09/GCF_965207765.1_rZooViv2.hap1.1_genomic.gff.gz
+    md5: 6161ff45c06d1bbc536d106fdeb41e93
+    sha256: aee254195e66584cc319eabdeaccac7f28b4a6d6f9326b80e2e57fa00f362b4e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8524/GCF_965207765.1-RS_2026_09/GCF_965207765.1_rZooViv2.hap1.1_assembly_report.txt
+    md5: a178b1afb5b91dfc23648c4c2226b071
+    sha256: 8d82a9a75c7d7003d7a2e4d78070093dbdb912f35a58fff221c2708cb7a8e0b9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8524/GCF_965207765.1-RS_2026_09/GCF_965207765.1_rZooViv2.hap1.1_protein.faa.gz
+    md5: 927b8eff64c8dfd8889b8b904ac25c89
+    sha256: f5c6a434d0b320e2b8e4a4ddd8c4402756e5c3620e36bea7e38e328a96f0e5f6
+    retrieved: "2026-12-06"

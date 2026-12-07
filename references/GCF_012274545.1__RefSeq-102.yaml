@@ -1,0 +1,28 @@
+organism: Fukomys damarensis
+taxid: 885580
+assembly:
+  accession: GCF_012274545.1
+  name: DMR_v1.0_HiC
+  aliases: [GCA_012274545.1]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_027742.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/885580/102/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_genomic.gff.gz
+    md5: 3d83a2609558d77c944b44e3265c5854
+    sha256: bf7f1d8bb32336e2ee4d88473ec8529b3b3fb62b562009cd1fa3bf4c7278f192
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/885580/102/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_assembly_report.txt
+    md5: 0624cff246f2dcda9936a6cd45a10a6c
+    sha256: 181978983ffcaea880dff770c1c7d045ee003fff78b23d82082b742ed0882ede
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/885580/102/GCF_012274545.1_DMR_v1.0_HiC/GCF_012274545.1_DMR_v1.0_HiC_protein.faa.gz
+    md5: 0a106bc633a353543922ba09839350e3
+    sha256: 701d7e0c81d1b1c779bb38a286a639d07a532ee7ffe6108e82e65ab96ed18a0b
+    retrieved: "2026-12-07"

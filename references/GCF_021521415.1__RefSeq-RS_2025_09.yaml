@@ -1,0 +1,29 @@
+organism: Bidens hawaiensis
+taxid: 980011
+assembly:
+  accession: GCF_021521415.1
+  name: B.hawaiensis_p1.1
+  aliases: [GCA_021521415.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NC_086732.1
+plastid: NC_047259.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/980011/GCF_021521415.1-RS_2025_09/GCF_021521415.1_B.hawaiensis_p1.1_genomic.gff.gz
+    md5: 5270a0e5230b4c4542bb777f37376568
+    sha256: aef0e88985d98684032eb28b936fb4c6e933d574706c313381f5dd50b43b0807
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/980011/GCF_021521415.1-RS_2025_09/GCF_021521415.1_B.hawaiensis_p1.1_assembly_report.txt
+    md5: f2c056c69cfd6359ff71eb9d9cf32521
+    sha256: 663cbc8bbb680c256d62e5e2ff8a719956763b3f6a682ece1d894b01d8d58e60
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/980011/GCF_021521415.1-RS_2025_09/GCF_021521415.1_B.hawaiensis_p1.1_protein.faa.gz
+    md5: 62aaacfdab7a546ac97af43ecf5429ec
+    sha256: fd101691c2085e144bc77d43a42fefdffe52106ce97e1ce527bf1399cc08ef34
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Cryptococcus depauperatus CBS 7841
+taxid: 1295531
+assembly:
+  accession: GCA_001720195.1
+  name: Filo_depa_CBS7841_V1
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_001720195.1. The RefSeq assembly pairs with GCA_001720195.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/cryptococcus_depauperatus_cbs_7841_gca_001720195/Cryptococcus_depauperatus_cbs_7841_gca_001720195.Filo_depa_CBS7841_V1.63.gff3.gz
+    sum: 58885 1120
+    sha256: 2d06b0c7804432d7f5c411f8164180206ee0e5f3b2dbd9290b9496a930708627
+    md5: 39d3ed999902acf6c0eda944eae0eb67
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/720/195/GCA_001720195.1_Filo_depa_CBS7841_V1/GCA_001720195.1_Filo_depa_CBS7841_V1_assembly_report.txt
+    md5: 26065e53446b43ce8b48372267e7d43d
+    sha256: 7aecc5d0bd88a146d3eef49da768873e440433738e1eea1926a8395a09ee8c3f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/cryptococcus_depauperatus_cbs_7841_gca_001720195/pep/Cryptococcus_depauperatus_cbs_7841_gca_001720195.Filo_depa_CBS7841_V1.pep.all.fa.gz
+    sum: 43890 2184
+    sha256: 3f5d01062ae84f890166a610c4748e2fed4340d737291dede5abef8f9246ad2c
+    md5: 3b473343131a8775e3ecff789e172c0b
+    retrieved: "2026-12-06"

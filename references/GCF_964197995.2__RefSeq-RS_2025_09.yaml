@@ -1,0 +1,31 @@
+organism: Scardinius erythrophthalmus
+taxid: 58319
+assembly:
+  accession: GCF_964197995.2
+  name: fScaEry2.hap1.2
+  aliases: [GCA_964197995.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964197995.2-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ078859.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/197/995/GCF_964197995.2_fScaEry2.hap1.2/GCF_964197995.2_fScaEry2.hap1.2_genomic.gff.gz
+    md5: 6ad0da8383b49328beaae771dad690f6
+    sha256: a597b75b8c5fb94d1c7425490832fee5fe9959a0015156459a948ce7e88d12fd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/197/995/GCF_964197995.2_fScaEry2.hap1.2/GCF_964197995.2_fScaEry2.hap1.2_assembly_report.txt
+    md5: 506ec5d59c6f6b0bc16c03333d87decd
+    sha256: 7e1d855c131a2eedb40257b2d82e883b991f1e5b0ce946d1e6ffe242a8faaff7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/197/995/GCF_964197995.2_fScaEry2.hap1.2/GCF_964197995.2_fScaEry2.hap1.2_protein.faa.gz
+    md5: 52966e7d861dd826335adf8c28371022
+    sha256: 392c31cf8fee92c8ca1b4915787dbd4a612df70a2274245dd7982c26af955d06
+    retrieved: "2026-12-07"

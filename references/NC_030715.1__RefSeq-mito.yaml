@@ -1,0 +1,21 @@
+organism: Anopheles oryzalimnetes
+taxid: 58237
+assembly:
+  accession: NC_030715.1
+  name: NC_030715.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030715.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles oryzalimnetes mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030715.1&rettype=gff3&retmode=text
+    file: NC_030715.1.gff3
+    sha256: 3e5951ff014e89dd05f2392b8977e6c383e27a35a59b58d586798e552dbc1a5a
+    md5: a5ec0f3218f6468ec6c792964afd9cc6
+    retrieved: "2026-12-07"

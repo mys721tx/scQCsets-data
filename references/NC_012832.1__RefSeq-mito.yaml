@@ -1,0 +1,21 @@
+organism: Microsporum canis
+taxid: 63405
+assembly:
+  accession: NC_012832.1
+  name: NC_012832.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012832.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Microsporum canis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012832.1&rettype=gff3&retmode=text
+    file: NC_012832.1.gff3
+    sha256: 8681af8b758ee1a19cd81bb7d572cf76c4bcf0261a1508ac84dc94e83aa09cb8
+    md5: f19ac1601324f4a9e25624626a15c3cf
+    retrieved: "2026-12-07"

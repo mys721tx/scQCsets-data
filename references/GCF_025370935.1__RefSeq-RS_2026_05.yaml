@@ -1,0 +1,28 @@
+organism: Choristoneura fumiferana
+taxid: 7141
+assembly:
+  accession: GCF_025370935.1
+  name: NRCan_CFum_1
+  aliases: [GCA_025370935.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: NC_037395.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7141/GCF_025370935.1-RS_2026_05/GCF_025370935.1_NRCan_CFum_1_genomic.gff.gz
+    md5: 1c682411e69f05404dd5d9be8057afae
+    sha256: 99a4e1680085f7a74fd1193137c60280bdd5a0d39895a12282893d5a27e27e32
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7141/GCF_025370935.1-RS_2026_05/GCF_025370935.1_NRCan_CFum_1_assembly_report.txt
+    md5: 939af3ab4137d3dd1d2a3bb1ff8ff36c
+    sha256: 59af713b37024a3352c78cb32e34cf5d85bb61091e5a51f759355f12fa9baf2d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7141/GCF_025370935.1-RS_2026_05/GCF_025370935.1_NRCan_CFum_1_protein.faa.gz
+    md5: ef7f886c788a1ea83a4f958202fa1ff6
+    sha256: 55c1dced00e75daadda7b03e16639bfcf000d022fd3d5b69bd2d9c5a62fd7191
+    retrieved: "2026-12-06"

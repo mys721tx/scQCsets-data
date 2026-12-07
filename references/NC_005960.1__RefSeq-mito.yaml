@@ -1,0 +1,21 @@
+organism: Sceloporus occidentalis
+taxid: 8519
+assembly:
+  accession: NC_005960.1
+  name: NC_005960.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005960.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sceloporus occidentalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005960.1&rettype=gff3&retmode=text
+    file: NC_005960.1.gff3
+    sha256: 533fa6018325d548169d475965610c7202d7eb3799b39ef9099931c3b390c1e3
+    md5: 2ca27f3d30235490fda712cb0e64bf49
+    retrieved: "2026-12-06"

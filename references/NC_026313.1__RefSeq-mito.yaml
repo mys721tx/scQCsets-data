@@ -1,0 +1,21 @@
+organism: Perca fluviatilis
+taxid: 8168
+assembly:
+  accession: NC_026313.1
+  name: NC_026313.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026313.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Perca fluviatilis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026313.1&rettype=gff3&retmode=text
+    file: NC_026313.1.gff3
+    sha256: 77442cc4b941d1318cbdc7ca55e5758ba44138f92c0e0851c0c1a3d65ebf13b1
+    md5: a8a817a845978b53bfd50fb981214464
+    retrieved: "2026-12-06"

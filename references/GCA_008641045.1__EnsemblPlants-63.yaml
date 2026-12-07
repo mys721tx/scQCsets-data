@@ -1,0 +1,30 @@
+organism: Pistacia vera
+taxid: 55513
+assembly:
+  accession: GCA_008641045.1
+  name: PisVer_v2
+  aliases: [GCF_008641045.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/pistacia_vera/Pistacia_vera.PisVer_v2.63.gff3.gz
+    sum: 50051 5319
+    sha256: ff07edc1380b62e308e197cddb632e1402fb9cfa3092ec2ddeecee9f9f5eafcf
+    md5: 6575d76bb64391a8c3507b497f6e70c4
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/008/641/045/GCA_008641045.1_PisVer_v2/GCA_008641045.1_PisVer_v2_assembly_report.txt
+    md5: ae0fd33ebe3cd75b1b9bb0f7111ab04e
+    sha256: 009af80e544b246548b192510de3cbfee95fd1d2926bd4a609812f1bbd2d7a4a
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/pistacia_vera/pep/Pistacia_vera.PisVer_v2.pep.all.fa.gz
+    sum: 48763 8631
+    sha256: 67dda1560667ce20bd361a624c9809143095bfc186efd92458242bce1e4b09cd
+    md5: 58081deed0d7c76c08a6629b1cacb4ca
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Aspergillus saccharolyticus JOP 1030-1
+taxid: 1450539
+assembly:
+  accession: GCA_003184585.1
+  name: Aspsac1
+  aliases: [GCF_003184585.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_saccharolyticus_jop_1030_1_gca_003184585/Aspergillus_saccharolyticus_jop_1030_1_gca_003184585.Aspsac1.63.gff3.gz
+    sum: 62607 1394
+    sha256: 6d29275cd836d3674c2b8ff716601fab1edc45ee03229dd888c97071da140b96
+    md5: 313190805821e2d0a191ce99fc715898
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/184/585/GCA_003184585.1_Aspsac1/GCA_003184585.1_Aspsac1_assembly_report.txt
+    md5: 4ced2175d4d7704708087d155f0c6c8a
+    sha256: 0bc192fa57afa9db6182a1d420a10b103e77ab54ca66ae2d3696d03d06b06246
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_saccharolyticus_jop_1030_1_gca_003184585/pep/Aspergillus_saccharolyticus_jop_1030_1_gca_003184585.Aspsac1.pep.all.fa.gz
+    sum: 42097 3274
+    sha256: 1aad0406e1a6e8aad315eee4304d83ccb2756d8ec1077f78d318c0eca3bb12cf
+    md5: 8740b329e801e14201b3fd9aaca6fe4a
+    retrieved: "2026-12-07"

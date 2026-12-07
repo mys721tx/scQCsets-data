@@ -1,0 +1,30 @@
+organism: Bubalus kerabau
+taxid: 3119969
+assembly:
+  accession: GCF_029407905.1
+  name: PCC_UOA_SB_1v2
+  aliases: [GCA_029407905.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM055814.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3119969/GCF_029407905.1-RS_2024_02/GCF_029407905.1_PCC_UOA_SB_1v2_genomic.gff.gz
+    md5: b5e3b573ce688ae3c75a09a1f8c8d1e0
+    sha256: 6af22f79264ba6e2d48b9f3a3f6c60a63287423a1ae482b3ee85962e07b1c512
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3119969/GCF_029407905.1-RS_2024_02/GCF_029407905.1_PCC_UOA_SB_1v2_assembly_report.txt
+    md5: abf67b0489f797f2734ae503c4dc47b5
+    sha256: 7170f78eabcc937dca3e31effcb10d41f134a59aa846f4708485e2071cdb0b63
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3119969/GCF_029407905.1-RS_2024_02/GCF_029407905.1_PCC_UOA_SB_1v2_protein.faa.gz
+    md5: e3fbe8bddb5cb730b826b44298536042
+    sha256: cc3834c6e77ef42a3fec40a854e187a0d136d41d1f82b7147f9df01a5637050c
+    retrieved: "2026-12-07"

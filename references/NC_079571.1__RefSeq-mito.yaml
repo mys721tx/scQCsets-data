@@ -1,0 +1,21 @@
+organism: Aspergillus affinis
+taxid: 1070780
+assembly:
+  accession: NC_079571.1
+  name: NC_079571.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_079571.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aspergillus affinis culture ATCC:MYA-4773T strain ATCC MYA-4773T mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_079571.1&rettype=gff3&retmode=text
+    file: NC_079571.1.gff3
+    sha256: e063091f39a64af12ca767b1b0fe0c5ede56047c59711237aa2383b440d7d7eb
+    md5: 20a7b922809b3948afddded9d7eec517
+    retrieved: "2026-12-07"

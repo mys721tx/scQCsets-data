@@ -1,0 +1,21 @@
+organism: Sinocyclocheilus grahami
+taxid: 75366
+assembly:
+  accession: NC_013189.1
+  name: NC_013189.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_013189.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sinocyclocheilus grahami mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_013189.1&rettype=gff3&retmode=text
+    file: NC_013189.1.gff3
+    sha256: c084efd098a8115a0100904d84c0caca3e5b73b2b3b148c8341322852ec0cc30
+    md5: bec52e55dfb2a232bacfeb24bc0e49c2
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Psammomys obesus
+taxid: 48139
+assembly:
+  accession: NC_037509.1
+  name: NC_037509.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_037509.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Psammomys obesus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_037509.1&rettype=gff3&retmode=text
+    file: NC_037509.1.gff3
+    sha256: 622a1266a9ccbb5c3d6c65241a0d26d322386f56252ce160aaa95b39d75a32aa
+    md5: 669df0110b5b197724b5f6097f449dd5
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Platalea leucorodia
+taxid: 257867
+assembly:
+  accession: GCF_965183815.1
+  name: bPlaLeu2.hap1.1
+  aliases: [GCA_965183815.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965183815.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ238968.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/183/815/GCF_965183815.1_bPlaLeu2.hap1.1/GCF_965183815.1_bPlaLeu2.hap1.1_genomic.gff.gz
+    md5: 50a0fb16ef26d8316daec11b9d530160
+    sha256: 493e3a48a7837453cce26a403c3c7273f3aff29621f76945ab8a9285edefc78c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/183/815/GCF_965183815.1_bPlaLeu2.hap1.1/GCF_965183815.1_bPlaLeu2.hap1.1_assembly_report.txt
+    md5: fab40e33ec5a96dcff55fc9338fb3049
+    sha256: a3d8c32b227fa66c6502afb3c72c2e71f8b94d1868efb3cd928c43bb8de1522b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/183/815/GCF_965183815.1_bPlaLeu2.hap1.1/GCF_965183815.1_bPlaLeu2.hap1.1_protein.faa.gz
+    md5: 0398a1c4a423f7ff3c20004291ecc777
+    sha256: b0342f034e2ec3257e15be8ca6c917c48b7e97297cab922d3db70eae8c6e879f
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Wallemia ichthyophaga EXF-994
+taxid: 1299270
+assembly:
+  accession: GCA_000400465.1
+  name: Wallemia ichthyophaga version 1.0
+  aliases: [GCF_000400465.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/wallemia_ichthyophaga_exf_994_gca_000400465/Wallemia_ichthyophaga_exf_994_gca_000400465.Wallemia_ichthyophaga_version_1.0.63.gff3.gz
+    sum: 60421 632
+    sha256: b7de7d53ceb73bc78bab225be208554b03b0829ef9a06145e81a72d39b3ebe35
+    md5: d6c5e50d6db2c51235622cda400c6053
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/400/465/GCA_000400465.1_Wallemia_ichthyophaga_version_1.0/GCA_000400465.1_Wallemia_ichthyophaga_version_1.0_assembly_report.txt
+    md5: 2dc21a14ad4468baa7e2a458ea71f260
+    sha256: a747c433cf25eac47cd958a931d721091e43e2102c0577c142ec898db571cf5c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/wallemia_ichthyophaga_exf_994_gca_000400465/pep/Wallemia_ichthyophaga_exf_994_gca_000400465.Wallemia_ichthyophaga_version_1.0.pep.all.fa.gz
+    sum: 31600 1607
+    sha256: b930752779361cb4bd89f152957accbb34cab3092c116f8bd139214f732074b6
+    md5: b0e9ed812b80d38e4ab47129a4946a19
+    retrieved: "2026-12-07"

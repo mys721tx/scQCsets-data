@@ -1,0 +1,21 @@
+organism: Anabrus simplex
+taxid: 316456
+assembly:
+  accession: NC_009967.1
+  name: NC_009967.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009967.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anabrus simplex mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009967.1&rettype=gff3&retmode=text
+    file: NC_009967.1.gff3
+    sha256: db70fca2a2ed83750a233032cac920d2b3db7093b8791065eaee27c8bbe234ed
+    md5: aa7c836848d782af7155396b2f16eec3
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Trematomus bernacchii
+taxid: 40690
+assembly:
+  accession: NC_053364.1
+  name: NC_053364.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053364.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trematomus bernacchii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053364.1&rettype=gff3&retmode=text
+    file: NC_053364.1.gff3
+    sha256: ddca267fca398012f33ced44e951cd0fa711d640fe68e8a870d0235d53024de7
+    md5: 051972b9bf8d045712da846a7ae2f74b
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Zalophus californianus
+taxid: 9704
+assembly:
+  accession: NC_008416.1
+  name: NC_008416.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008416.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Zalophus californianus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008416.1&rettype=gff3&retmode=text
+    file: NC_008416.1.gff3
+    sha256: 3c311279d024a7b59dc08934a9ab79955c353438e254531534716b266ecde83c
+    md5: 90f4f971cf735bc50c2cffa75c550436
+    retrieved: "2026-12-06"

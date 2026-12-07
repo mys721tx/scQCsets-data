@@ -1,0 +1,31 @@
+organism: Phytophthora cinnamomi
+taxid: 4785
+assembly:
+  accession: GCF_018691715.1
+  name: ASM1869171v1
+  aliases: [GCA_018691715.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Pretoria
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Pretoria. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/691/715/GCF_018691715.1_ASM1869171v1/GCF_018691715.1_ASM1869171v1_genomic.gff.gz
+    md5: e462aafc645c9fc7dec3bca12eb2bd48
+    sha256: 1b75f9d88efa5a7c16c28f5e10a4a73267d025bcedaffed7b55809af79ef5a94
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/691/715/GCF_018691715.1_ASM1869171v1/GCF_018691715.1_ASM1869171v1_assembly_report.txt
+    md5: 998c1fc926cea9cb38510a03d240e77b
+    sha256: f7ae94e3d545a3680da313432877ca71e8c553e165c400ad45be741e59cd1845
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/018/691/715/GCF_018691715.1_ASM1869171v1/GCF_018691715.1_ASM1869171v1_protein.faa.gz
+    md5: 214d7c7b73eb0529acb9ae823325dc3c
+    sha256: de1b61b4ac00f5713f7d15af4004ca20769639c6c73cabb4a835d79462f98bc6
+    retrieved: "2026-12-06"

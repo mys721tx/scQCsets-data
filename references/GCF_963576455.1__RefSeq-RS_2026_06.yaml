@@ -1,0 +1,30 @@
+organism: Neolamprologus multifasciatus
+taxid: 420107
+assembly:
+  accession: GCF_963576455.1
+  name: fNeoMul1.2
+  aliases: [GCA_963576455.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/420107/GCF_963576455.1-RS_2026_06/GCF_963576455.1_fNeoMul1.2_genomic.gff.gz
+    md5: a4d4fec6c98921f9f7417fed8a6e8b34
+    sha256: bab805dc27b57c7b1e60f4e0132c52cb44c88fa19a08002185327ac9b85afa08
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/420107/GCF_963576455.1-RS_2026_06/GCF_963576455.1_fNeoMul1.2_assembly_report.txt
+    md5: a1c184fcf4b81c43849363fdecd77e8e
+    sha256: e73da364ba2e97fd0a8174c50a258161c28bc9a818fdffc11f31799fd1c8bdb8
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/420107/GCF_963576455.1-RS_2026_06/GCF_963576455.1_fNeoMul1.2_protein.faa.gz
+    md5: 0dc3fc277d04d6c4998b8fbb80c6ba5b
+    sha256: a08385ad19d9dcb00c55372c8ec951e8710c21ad1b6d4f2f5971ba446af7912f
+    retrieved: "2026-12-07"

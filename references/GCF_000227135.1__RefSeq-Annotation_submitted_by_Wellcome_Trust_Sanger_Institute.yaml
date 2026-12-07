@@ -1,0 +1,31 @@
+organism: Leishmania donovani
+taxid: 5661
+assembly:
+  accession: GCF_000227135.1
+  name: ASM22713v2
+  aliases: [GCA_000227135.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Wellcome_Trust_Sanger_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Wellcome Trust Sanger Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/227/135/GCF_000227135.1_ASM22713v2/GCF_000227135.1_ASM22713v2_genomic.gff.gz
+    md5: d0cc5494ad01d30293ed940e87dafc95
+    sha256: bb3e19ecaa7c5acd9b6b47613ffdedb6c05f36afc60269160d06313d3cc7aaa7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/227/135/GCF_000227135.1_ASM22713v2/GCF_000227135.1_ASM22713v2_assembly_report.txt
+    md5: b8d30d5a90a226a91ca9585efa2f7ef7
+    sha256: 0a4a84fd3b4e7ba838b1affa6faa4b6aebfc01e5e852249249c9fc542ead99b9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/227/135/GCF_000227135.1_ASM22713v2/GCF_000227135.1_ASM22713v2_protein.faa.gz
+    md5: aa1448a33014d62cac51d8fd71a3c938
+    sha256: 65ef8dd828c862d85dfb64e9816dc4d9c0ad1d0c863593730761bd8afbfd5054
+    retrieved: "2026-12-06"

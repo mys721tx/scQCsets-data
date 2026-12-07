@@ -1,0 +1,21 @@
+organism: Drosophila montana
+taxid: 40370
+assembly:
+  accession: NC_088211.1
+  name: NC_088211.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_088211.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Drosophila montana voucher DMONT20180902 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_088211.1&rettype=gff3&retmode=text
+    file: NC_088211.1.gff3
+    sha256: 3f7d6699bfd11c3e10330fb16754161ba21113ff6e4c54c2c3c0004994cc9fbe
+    md5: e865368016b90d100374f56358373150
+    retrieved: "2026-12-06"

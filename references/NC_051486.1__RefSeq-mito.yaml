@@ -1,0 +1,21 @@
+organism: Monomorium pharaonis
+taxid: 307658
+assembly:
+  accession: NC_051486.1
+  name: NC_051486.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_051486.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Monomorium pharaonis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_051486.1&rettype=gff3&retmode=text
+    file: NC_051486.1.gff3
+    sha256: ea41ede6ff6a44558ac508a56eabe07afaf47dc8e2908f4139300ed275822c27
+    md5: 2c5b8d7bc000cff0dfcb0a8ad3111de1
+    retrieved: "2026-12-07"

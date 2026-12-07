@@ -1,0 +1,21 @@
+organism: Struthio camelus
+taxid: 8801
+assembly:
+  accession: NC_002785.1
+  name: NC_002785.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002785.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Struthio camelus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002785.1&rettype=gff3&retmode=text
+    file: NC_002785.1.gff3
+    sha256: ca2678a8c499e2b8ca77b0383e54c8b60baf718eb965f92b9dc6dfb722eec651
+    md5: a8b21e7c6a13f73276e8f8d94a680873
+    retrieved: "2026-12-06"

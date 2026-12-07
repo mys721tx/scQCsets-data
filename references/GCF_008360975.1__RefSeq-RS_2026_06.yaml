@@ -1,0 +1,28 @@
+organism: Lichenostomus cassidix
+taxid: 1497555
+assembly:
+  accession: GCF_008360975.1
+  name: HeHo_3.0
+  aliases: [GCA_008360975.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: NC_062733.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1497555/GCF_008360975.1-RS_2026_06/GCF_008360975.1_HeHo_3.0_genomic.gff.gz
+    md5: b9f828e20b78df2df10039e91e1561b1
+    sha256: 6c47676f3d3f5e3920d2f8ce96511f8171d849819e8098efb0c6f9219aa385aa
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1497555/GCF_008360975.1-RS_2026_06/GCF_008360975.1_HeHo_3.0_assembly_report.txt
+    md5: 60d64e5d3837838802db1adcf943b293
+    sha256: 597b97f765e4124d7a6301422ef41a1a69265881b72b71d8e5f3e63d119f0502
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1497555/GCF_008360975.1-RS_2026_06/GCF_008360975.1_HeHo_3.0_protein.faa.gz
+    md5: 74df855c458cb2898066936d0c5dcf49
+    sha256: 0f7692d46379d6127b872e1c4788037471fb3111b7e80e5c367f3267abe472ec
+    retrieved: "2026-12-07"

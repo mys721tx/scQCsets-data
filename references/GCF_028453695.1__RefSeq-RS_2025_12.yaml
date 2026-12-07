@@ -1,0 +1,30 @@
+organism: Augochlora pura
+taxid: 115077
+assembly:
+  accession: GCF_028453695.1
+  name: APUR_v2.2.1
+  aliases: [GCA_028453695.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/115077/GCF_028453695.1-RS_2025_12/GCF_028453695.1_APUR_v2.2.1_genomic.gff.gz
+    md5: 11b6c3dae01a18c24da774b0513605c7
+    sha256: 7e3e82b28f3d04ed99196dea7441df2b4b48b13601409471cec9102ab3f6c861
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/115077/GCF_028453695.1-RS_2025_12/GCF_028453695.1_APUR_v2.2.1_assembly_report.txt
+    md5: b53bc9e03b9694f1d59636641e2a169e
+    sha256: d63a16802e152ff4545fe1631cf4379edbc04fcc92841a7045048dd533289cd2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/115077/GCF_028453695.1-RS_2025_12/GCF_028453695.1_APUR_v2.2.1_protein.faa.gz
+    md5: bbb2d568f30b1c8de1e9955d831e9a61
+    sha256: 5b15a7fc7984ad8e15a85b215afef7f378adcdb2101d59638b89d0e1546daa8d
+    retrieved: "2026-12-07"

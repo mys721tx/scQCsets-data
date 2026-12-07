@@ -1,0 +1,29 @@
+organism: Lactuca serriola
+taxid: 75943
+assembly:
+  accession: GCF_051521515.1
+  name: Lser_US96UC23_V15
+  aliases: [GCA_051521515.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NC_042378.1
+plastid: NC_066758.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75943/GCF_051521515.1-RS_2026_02/GCF_051521515.1_Lser_US96UC23_V15_genomic.gff.gz
+    md5: fdea48c094487f65aa3f44bfcd294c3f
+    sha256: efe5ee9cfd452820dabfeac9f94a703ef19b67fc18b733068da6850cbace1703
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75943/GCF_051521515.1-RS_2026_02/GCF_051521515.1_Lser_US96UC23_V15_assembly_report.txt
+    md5: 59087e1241bc19feb93827363eeaff5f
+    sha256: 63bdd5a873dfc3c9c8675cf9eafc58e8ca69415781abd5480a8623928f59a5a3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75943/GCF_051521515.1-RS_2026_02/GCF_051521515.1_Lser_US96UC23_V15_protein.faa.gz
+    md5: ccf0d60da5beb7bc010ce5302e585cce
+    sha256: cb42afc1b4fc6475c0cd30156c0350695eb5ffde18f8c15c309303eb916e333c
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Physeter macrocephalus
+taxid: 9755
+assembly:
+  accession: NC_002503.2
+  name: NC_002503.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002503.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Physeter catodon mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002503.2&rettype=gff3&retmode=text
+    file: NC_002503.2.gff3
+    sha256: 5f6942a185469e28aa71da08dfd51dc191985a9714eb50e0de8800bc43600a6e
+    md5: 1836f387f3f6ae8c8732364bae0bd35b
+    retrieved: "2026-12-06"

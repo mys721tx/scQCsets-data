@@ -1,0 +1,30 @@
+organism: Copidosoma floridanum
+taxid: 29053
+assembly:
+  accession: GCF_036245765.1
+  name: Cflo_Japanese_pri
+  aliases: [GCA_036245765.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29053/GCF_036245765.1-RS_2026_10/GCF_036245765.1_Cflo_Japanese_pri_genomic.gff.gz
+    md5: dacd4a275d4bf89b0a1a38173d6128f6
+    sha256: 93a9d7353840854ad5903beef38dc8fe9967e294706ba07f9c7e516a4ec8ef45
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29053/GCF_036245765.1-RS_2026_10/GCF_036245765.1_Cflo_Japanese_pri_assembly_report.txt
+    md5: e579f2d0359db9c192da08da54cb1156
+    sha256: 9f91aac8f2db21858b6f3d5ad1775453f456298a888b979a555983987338970f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29053/GCF_036245765.1-RS_2026_10/GCF_036245765.1_Cflo_Japanese_pri_protein.faa.gz
+    md5: 95c2d6072e1190479c7cdd3c57d44d41
+    sha256: cb1ca79815f891bd7d40483ffdd43536761c9dcf90e0bb412cbd14fd1e34d13c
+    retrieved: "2026-12-06"

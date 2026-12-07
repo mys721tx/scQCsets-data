@@ -1,0 +1,21 @@
+organism: Glarea lozoyensis
+taxid: 101852
+assembly:
+  accession: NC_031375.1
+  name: NC_031375.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031375.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Glarea lozoyensis strain ATCC 20868 culture-collection ATCC:20868 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031375.1&rettype=gff3&retmode=text
+    file: NC_031375.1.gff3
+    sha256: 1a8e31e1ced5695b6d495bd05b57ec4e6d809ea58045e08fdeac8ecbf2137350
+    md5: 781706f2166c30c11f8ffad03a754c00
+    retrieved: "2026-12-07"

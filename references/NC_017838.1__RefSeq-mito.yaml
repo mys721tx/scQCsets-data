@@ -1,0 +1,21 @@
+organism: Oncorhynchus keta
+taxid: 8018
+assembly:
+  accession: NC_017838.1
+  name: NC_017838.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_017838.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oncorhynchus keta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_017838.1&rettype=gff3&retmode=text
+    file: NC_017838.1.gff3
+    sha256: 05e23694b0d255e677fbd309cd831879243481f2f90fee1be22140012f26e1c1
+    md5: b55ae15fd56ec2afdcd7ea76f253dba5
+    retrieved: "2026-12-06"

@@ -1,0 +1,31 @@
+organism: Aspergillus nomiae NRRL 13137
+taxid: 1509407
+assembly:
+  accession: GCF_001204775.2
+  name: ASM120477v2
+  aliases: [GCA_001204775.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_USDA-ARS-SRRC
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by USDA-ARS-SRRC. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/204/775/GCF_001204775.2_ASM120477v2/GCF_001204775.2_ASM120477v2_genomic.gff.gz
+    md5: dd871d7440265020ce4e1e7a4b78ed4c
+    sha256: f2b69a1b41468bfe5dd48d221f5b1fef635dbda0f1fdb0fe5cf2c5418cf9190b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/204/775/GCF_001204775.2_ASM120477v2/GCF_001204775.2_ASM120477v2_assembly_report.txt
+    md5: dd2e8f7a3b2bd529717bfa8cf6859577
+    sha256: 55fba133264eea993a24567ef5b319eba07e45f37a3e93b6b1874a8c05de0ca2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/204/775/GCF_001204775.2_ASM120477v2/GCF_001204775.2_ASM120477v2_protein.faa.gz
+    md5: 355e2af906e572a56f64349d8c299b9b
+    sha256: 9a49f6876badc560d5a8b9acad3fd845bf8b50cbea32b2e10f1f910d56f366af
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Scomber japonicus
+taxid: 13676
+assembly:
+  accession: GCF_027409825.1
+  name: fScoJap1.pri
+  aliases: [GCA_027409825.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM050089.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13676/GCF_027409825.1-RS_2023_02/GCF_027409825.1_fScoJap1.pri_genomic.gff.gz
+    md5: 08be4cb0f7afcfdf2582e4107bdf2320
+    sha256: 4f686548e984fd23b369e58a002b44fc39684ed603e637852c613795058f93cc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13676/GCF_027409825.1-RS_2023_02/GCF_027409825.1_fScoJap1.pri_assembly_report.txt
+    md5: 66eb5262ea3a2a61f2c156b17c1f245e
+    sha256: 100bc68e49ff0b063b64638ab9c51540915061bac8cebdebc11a62bc9476db9c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13676/GCF_027409825.1-RS_2023_02/GCF_027409825.1_fScoJap1.pri_protein.faa.gz
+    md5: 65280a6bc73e5fb7a0aade2eb41403f6
+    sha256: bd97cb57b19252579396a3cafba2b711172953cf1cd0d02ab445442fb5bc668b
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Lithobates pipiens
+taxid: 8404
+assembly:
+  accession: GCF_037356315.1
+  name: aLitPip1_a1.2
+  aliases: [GCA_037356315.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8404/GCF_037356315.1-RS_2025_09/GCF_037356315.1_aLitPip1_a1.2_genomic.gff.gz
+    md5: 5c8b97f4e8bf8845ded7f57e70069713
+    sha256: 5883fb256f8fa25e2130fa790b7d90206b67bde4dcc0e112740ff6f39f19e9c7
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8404/GCF_037356315.1-RS_2025_09/GCF_037356315.1_aLitPip1_a1.2_assembly_report.txt
+    md5: b07446e414557921d4fb23fa20358361
+    sha256: 3c96fe730de4b835716ae1b0d1d4fe42ca1f8596a8f63e8d05a35a80b15e7341
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8404/GCF_037356315.1-RS_2025_09/GCF_037356315.1_aLitPip1_a1.2_protein.faa.gz
+    md5: ba44c065b354d607ff46e6a42b853fcd
+    sha256: 9d021d5fc6dbac278df2a320244080f340b660bae6b43bcb88f9832583f64a44
+    retrieved: "2026-12-06"

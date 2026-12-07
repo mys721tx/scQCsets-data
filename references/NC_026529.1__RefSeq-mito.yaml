@@ -1,0 +1,21 @@
+organism: Vulpes lagopus
+taxid: 494514
+assembly:
+  accession: NC_026529.1
+  name: NC_026529.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026529.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vulpes lagopus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026529.1&rettype=gff3&retmode=text
+    file: NC_026529.1.gff3
+    sha256: 3c070b9c5cf5bb059e6352c720178775df8f4cf4f9f5504a9c92f2674debdbaf
+    md5: 76b0c1f822b2e089cc95b8e529e60a96
+    retrieved: "2026-12-07"

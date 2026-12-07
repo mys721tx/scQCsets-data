@@ -1,0 +1,28 @@
+organism: Odocoileus virginianus
+taxid: 9874
+assembly:
+  accession: GCF_023699985.2
+  name: Ovbor_1.2
+  aliases: [GCA_023699985.4]
+annotation:
+  source: RefSeq
+  release: RS_2024_12
+mito: NC_015247.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9874/GCF_023699985.2-RS_2024_12/GCF_023699985.2_Ovbor_1.2_genomic.gff.gz
+    md5: c8e00730a002d849c1aec4888026d9a0
+    sha256: 210091793ad7155d2d42baa2e107d8e886c7de147410ea75bf1f363970c5707f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9874/GCF_023699985.2-RS_2024_12/GCF_023699985.2_Ovbor_1.2_assembly_report.txt
+    md5: 1073431124ac9015696cca8396a5c1d3
+    sha256: 10f49d074d97f63312fbf77e9cae0cc8cadfa55ec55357bcefedfe879f2f30d5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9874/GCF_023699985.2-RS_2024_12/GCF_023699985.2_Ovbor_1.2_protein.faa.gz
+    md5: 248a31ab960835db652e55ff609d8b20
+    sha256: 1e7f078f0a3582eec9e607e2fa0e50700793a5633650c3fa57bcda7bbac0fbf7
+    retrieved: "2026-12-06"

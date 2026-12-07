@@ -1,0 +1,28 @@
+organism: Nyctereutes procyonoides
+taxid: 34880
+assembly:
+  accession: GCF_905146905.1
+  name: NYPRO_anot_genome
+  aliases: [GCA_905146905.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: NC_013700.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34880/GCF_905146905.1-RS_2023_04/GCF_905146905.1_NYPRO_anot_genome_genomic.gff.gz
+    md5: 339aa62a03d8d42cb2e0b79b9fec62ab
+    sha256: 2f8b23a0944ed6e93ea0035a99c1fb542685b8c9e1135c37dec9f160d534af86
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34880/GCF_905146905.1-RS_2023_04/GCF_905146905.1_NYPRO_anot_genome_assembly_report.txt
+    md5: 9516a3d3eee2f768abd621a38b52390a
+    sha256: b7cae96086bd8ec1c8fed5405bdfeaf4a857d98f24c4545415646da7c9af2d31
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/34880/GCF_905146905.1-RS_2023_04/GCF_905146905.1_NYPRO_anot_genome_protein.faa.gz
+    md5: d860ac3e65edc71ecb2d44b34cd399b2
+    sha256: 6d167126b427434a0da70b862044d4a55a75e43954d4ac28736d0da76d30428b
+    retrieved: "2026-12-06"

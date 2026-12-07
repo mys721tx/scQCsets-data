@@ -1,0 +1,21 @@
+organism: Delphinapterus leucas
+taxid: 9749
+assembly:
+  accession: NC_034236.1
+  name: NC_034236.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_034236.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Delphinapterus leucas voucher NIBRMM0000113608 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_034236.1&rettype=gff3&retmode=text
+    file: NC_034236.1.gff3
+    sha256: f7337e74b9ac32312297f4fcc9bdb22b7528610c6f78877e51fa688c6e3b3d87
+    md5: 82d0655de754d1ddbcfe481a282d5ddb
+    retrieved: "2026-12-06"

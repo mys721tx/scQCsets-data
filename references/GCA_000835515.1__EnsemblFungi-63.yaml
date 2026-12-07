@@ -1,0 +1,30 @@
+organism: Exophiala oligosperma
+taxid: 215243
+assembly:
+  accession: GCA_000835515.1
+  name: Exop_olig_CBS72588_V1
+  aliases: [GCF_000835515.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota2_collection/exophiala_oligosperma_gca_000835515/Exophiala_oligosperma_gca_000835515.Exop_olig_CBS72588_V1.63.gff3.gz
+    sum: 64752 1416
+    sha256: c2deca6a471cba504464c1e56c2509c8e386d5b51cb93ce6455d1635176e9c52
+    md5: 89fde7fe07e692e110dd9bd7e7b72458
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/835/515/GCA_000835515.1_Exop_olig_CBS72588_V1/GCA_000835515.1_Exop_olig_CBS72588_V1_assembly_report.txt
+    md5: f7b4b6971f997f53cd3ca4e31d586659
+    sha256: bbc35d5ff6793f8aecd3ab944f70049aa24389ae7202d0735d024e8677459a68
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota2_collection/exophiala_oligosperma_gca_000835515/pep/Exophiala_oligosperma_gca_000835515.Exop_olig_CBS72588_V1.pep.all.fa.gz
+    sum: 55333 3923
+    sha256: d7a92b3d028bed59d8492eff429b7c5452d104fb7db2323a2802b8b0700ebe07
+    md5: 8d85b3f60ecad2c1c23246622ec6c2f1
+    retrieved: "2026-12-07"

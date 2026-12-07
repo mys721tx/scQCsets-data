@@ -1,0 +1,30 @@
+organism: Aplidium turbinatum
+taxid: 2771288
+assembly:
+  accession: GCF_918807975.1
+  name: kaAplTurb1.1
+  aliases: [GCA_918807975.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_04
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OU964936.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2771288/GCF_918807975.1-RS_2026_04/GCF_918807975.1_kaAplTurb1.1_genomic.gff.gz
+    md5: a26db01a6b3d061a00cda0689b8a655f
+    sha256: cf80cac73b05f3ee912b38cb6c420c323fc72d6823407762397e9d2cc07f1dde
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2771288/GCF_918807975.1-RS_2026_04/GCF_918807975.1_kaAplTurb1.1_assembly_report.txt
+    md5: 1e55bffe9228c95aba694d1a5da57d33
+    sha256: 2f52d0349cc7e1863f08fbe9fc759255ba64d87b44980c32f3e182b12043a736
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2771288/GCF_918807975.1-RS_2026_04/GCF_918807975.1_kaAplTurb1.1_protein.faa.gz
+    md5: 9491b4aeaef92c318f5bc287771e549d
+    sha256: 8ecf0e998aeec77864b23a00875f37a109749cbae9c4c7b136747bf3e9b9b421
+    retrieved: "2026-12-07"

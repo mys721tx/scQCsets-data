@@ -1,0 +1,21 @@
+organism: '[Pisum sativum] subsp. abyssinicum'
+taxid: 198035
+assembly:
+  accession: NC_059791.1
+  name: NC_059791.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_059791.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pisum abyssinicum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_059791.1&rettype=gff3&retmode=text
+    file: NC_059791.1.gff3
+    sha256: f66b18c394b40d53bdab27697ac4a4c27174f493483356a0fee1409e54b04474
+    md5: b5729fd8fd7d511fc15a5d144f82eab2
+    retrieved: "2026-12-06"

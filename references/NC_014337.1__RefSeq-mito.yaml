@@ -1,0 +1,21 @@
+organism: Hemisphaericaspora subhashii
+taxid: 561895
+assembly:
+  accession: NC_014337.1
+  name: NC_014337.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014337.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida subhashii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014337.1&rettype=gff3&retmode=text
+    file: NC_014337.1.gff3
+    sha256: 330bb5f2b08b6f51b7a995a2b651d29e97d212498d65c41788837bf78153ec88
+    md5: 5d9d62db4907d6c87c78c59f6c8b574f
+    retrieved: "2026-12-07"

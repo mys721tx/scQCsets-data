@@ -1,0 +1,32 @@
+organism: Nannizzia gypsea CBS 118893
+taxid: 535722
+assembly:
+  accession: GCA_000150975.2
+  name: MS_CBS118893
+  aliases: [GCF_000150975.2]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/nannizzia_gypsea_cbs_118893_gca_000150975/Nannizzia_gypsea_cbs_118893_gca_000150975.MS_CBS118893.63.gff3.gz
+    sum: 31966 1065
+    sha256: a4e8546f1dd1e617a560e9228f0352c75349d5cadfeb1b1b8bf051f938274584
+    md5: 2bba25dfcf20e19423d71c638d7db0b6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/150/975/GCA_000150975.2_MS_CBS118893/GCA_000150975.2_MS_CBS118893_assembly_report.txt
+    md5: fb620f3032b07e0bc79e26ca90ef7541
+    sha256: 1f377b17f47310865c14ccf4cefa11c49573d3dd221a13c8a313c6181dea1d3b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/nannizzia_gypsea_cbs_118893_gca_000150975/pep/Nannizzia_gypsea_cbs_118893_gca_000150975.MS_CBS118893.pep.all.fa.gz
+    sum: 8617 2907
+    sha256: 0ed3b5dd4e18eebe236da797ac0c9bed7ee3a3d525e7aa926282a814cf736d20
+    md5: 7df065c0ae10c31dea6415805a85082b
+    retrieved: "2026-12-07"

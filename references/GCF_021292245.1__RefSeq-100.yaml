@@ -1,0 +1,28 @@
+organism: Micropterus dolomieu
+taxid: 147949
+assembly:
+  accession: GCF_021292245.1
+  name: ASM2129224v1
+  aliases: [GCA_021292245.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_011361.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/147949/100/GCF_021292245.1_ASM2129224v1/GCF_021292245.1_ASM2129224v1_genomic.gff.gz
+    md5: 79e665acfb7b9a6e02cc97e560ef5eb2
+    sha256: faab6d0d65dae2079e4b54b7e8e7713aa9667b37af0a134492ee03a34296fff6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/147949/100/GCF_021292245.1_ASM2129224v1/GCF_021292245.1_ASM2129224v1_assembly_report.txt
+    md5: cd6f50984ab531c4bbbc1a2502a7e8c3
+    sha256: fa2ea6d500e472b61913fca63a2f3c22dcd73f921dc3e05a4268e779a73a0a87
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/147949/100/GCF_021292245.1_ASM2129224v1/GCF_021292245.1_ASM2129224v1_protein.faa.gz
+    md5: f0c600ec397a94f8d2f4638267bf390f
+    sha256: 2d318558466a1f2c2bc5f73860f5c768597199c1e16b482e848590e9a1021a34
+    retrieved: "2026-12-07"

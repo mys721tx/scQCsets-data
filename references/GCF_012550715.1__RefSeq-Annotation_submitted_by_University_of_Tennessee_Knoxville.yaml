@@ -1,0 +1,31 @@
+organism: Geosmithia morbida
+taxid: 1094350
+assembly:
+  accession: GCF_012550715.1
+  name: ASM1255071v1
+  aliases: [GCA_012550715.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Tennessee_Knoxville
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Tennessee Knoxville. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/550/715/GCF_012550715.1_ASM1255071v1/GCF_012550715.1_ASM1255071v1_genomic.gff.gz
+    md5: aa470bb4d3e7f2166555c500005f936f
+    sha256: 810ba5314dcef292c1aeb18113ab746e98fac7be2d5394188a376b8ee1997139
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/550/715/GCF_012550715.1_ASM1255071v1/GCF_012550715.1_ASM1255071v1_assembly_report.txt
+    md5: 3c0d073f11f9674acdbb9ebbfa7f9f65
+    sha256: 89bda72fddf079f6c2f61af2077f423cc59ea1d0b02ebd9d5128b09844390695
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/012/550/715/GCF_012550715.1_ASM1255071v1/GCF_012550715.1_ASM1255071v1_protein.faa.gz
+    md5: a39fd7b5d4ae21cbdbd32f84b371f760
+    sha256: c462f3cd32b280b68772c7f84b84bdfe238c0180c8b5927f0d077d2609bf94d7
+    retrieved: "2026-12-07"

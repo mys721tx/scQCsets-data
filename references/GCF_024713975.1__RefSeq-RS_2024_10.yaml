@@ -1,0 +1,28 @@
+organism: Paralichthys olivaceus
+taxid: 8255
+assembly:
+  accession: GCF_024713975.1
+  name: ASM2471397v2
+  aliases: [GCA_024713975.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: NC_002386.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8255/GCF_024713975.1-RS_2024_10/GCF_024713975.1_ASM2471397v2_genomic.gff.gz
+    md5: 023a487dacef6695fd012aad9c40d2c9
+    sha256: 9b7e4ce9419e7003f66d44f4a9ee238da14641a0e1cdf509afd9991eb81000e9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8255/GCF_024713975.1-RS_2024_10/GCF_024713975.1_ASM2471397v2_assembly_report.txt
+    md5: c12aa0af93f38be9001055603ada77b5
+    sha256: 29f9600330873bef6296a07915d596e8d98f29b228edcea2e5831052caa8eb00
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8255/GCF_024713975.1-RS_2024_10/GCF_024713975.1_ASM2471397v2_protein.faa.gz
+    md5: b9799b18e6e26b3f5be27a873aa9b416
+    sha256: 79e21b57b698313b171196ca29601e0084cb6bfcfec939dc268c833c1c5dc0d8
+    retrieved: "2026-12-06"

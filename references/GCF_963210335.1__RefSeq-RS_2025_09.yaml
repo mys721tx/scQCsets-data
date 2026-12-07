@@ -1,0 +1,30 @@
+organism: Falco punctatus
+taxid: 148596
+assembly:
+  accession: GCF_963210335.1
+  name: bFalPun1.1
+  aliases: [GCA_963210335.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: NW_027660339.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963210335.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/210/335/GCF_963210335.1_bFalPun1.1/GCF_963210335.1_bFalPun1.1_genomic.gff.gz
+    md5: b8d033f1140f9000702e60b520143810
+    sha256: 6817e1c1a265264251a1397bef10943be3b64054b4dc62c18cdf70fdaf8424d3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/210/335/GCF_963210335.1_bFalPun1.1/GCF_963210335.1_bFalPun1.1_assembly_report.txt
+    md5: 0b504b286d81eba25dbbaedd8b9c7903
+    sha256: 3acbbd0fbbc1ba10d2aa49165415ee9c01a36982ad89ae4df5e4fa48ed674e20
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/210/335/GCF_963210335.1_bFalPun1.1/GCF_963210335.1_bFalPun1.1_protein.faa.gz
+    md5: 315996dcd2f961d81e13a1bcf7389af2
+    sha256: 87e67b65609ade50bd71b5bf9389677f3f1a5e123c33fe04dc2a57f1f62c6808
+    retrieved: "2026-12-07"

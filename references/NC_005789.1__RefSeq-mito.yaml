@@ -1,0 +1,21 @@
+organism: Eremothecium gossypii ATCC 10895
+taxid: 284811
+assembly:
+  accession: NC_005789.1
+  name: NC_005789.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005789.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ashbya gossypii ATCC 10895 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005789.1&rettype=gff3&retmode=text
+    file: NC_005789.1.gff3
+    sha256: dcd6f3ed1b0e54daf87eed5f12b384e83df81768901163d18e9c426cfb09972c
+    md5: 50f1fc5f91dd6cb7b700819275b3a0ed
+    retrieved: "2026-12-06"

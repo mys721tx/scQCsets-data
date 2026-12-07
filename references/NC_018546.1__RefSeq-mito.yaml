@@ -1,0 +1,21 @@
+organism: Oryzias melastigma
+taxid: 30732
+assembly:
+  accession: NC_018546.1
+  name: NC_018546.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018546.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oryzias melastigma mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018546.1&rettype=gff3&retmode=text
+    file: NC_018546.1.gff3
+    sha256: 34047fe8616ba192b988b64c35112d48ce7ff521b807a1404a254d33b8aa3ee1
+    md5: 3a0aecbde64365ac2e4b1541d3e5c5b5
+    retrieved: "2026-12-06"

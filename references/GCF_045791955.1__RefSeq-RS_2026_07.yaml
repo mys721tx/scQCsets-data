@@ -1,0 +1,30 @@
+organism: Oncorhynchus clarkii lewisi
+taxid: 490388
+assembly:
+  accession: GCF_045791955.1
+  name: UVic_Ocla_1.0
+  aliases: [GCA_045791955.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/490388/GCF_045791955.1-RS_2026_07/GCF_045791955.1_UVic_Ocla_1.0_genomic.gff.gz
+    md5: 8a8e3119ac8fa8b6a09b9dc849981645
+    sha256: 936df01bda28a3ffc19e0417123e136341cb4b7e873eac8047ff97266db44159
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/490388/GCF_045791955.1-RS_2026_07/GCF_045791955.1_UVic_Ocla_1.0_assembly_report.txt
+    md5: 3809a9b8590a57cf2ab120ec0c93e165
+    sha256: 891e106940d5c6ca5349bdacaa0d32716c66ce21a7be710ca401e6088ce062fd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/490388/GCF_045791955.1-RS_2026_07/GCF_045791955.1_UVic_Ocla_1.0_protein.faa.gz
+    md5: ae0266c0a6706de03ea1d9af40778cf0
+    sha256: ccb709013c335d1bb8fabc19b9e42bb3b17cf306223862cf4f1295a765b3b80e
+    retrieved: "2026-12-06"

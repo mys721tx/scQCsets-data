@@ -1,0 +1,30 @@
+organism: Colobus angolensis palliatus
+taxid: 336983
+assembly:
+  accession: GCF_000951035.1
+  name: Cang.pa_1.0
+  aliases: [GCA_000951035.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/336983/100/GCF_000951035.1_Cang.pa_1.0/GCF_000951035.1_Cang.pa_1.0_genomic.gff.gz
+    md5: 344986ed9245e917981cbdb514bdc9d3
+    sha256: 57e1ad8f068d0289314acf8e71fed558d4ca3d18fa9b5eb979f81705d949e608
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/336983/100/GCF_000951035.1_Cang.pa_1.0/GCF_000951035.1_Cang.pa_1.0_assembly_report.txt
+    md5: 189a193e4bb80e8333c3a5372ac5e4f8
+    sha256: 6f171178ac7c9c71e9ef7de24f9edbc161b620700fa25578f6ae86a12fc84abe
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/336983/100/GCF_000951035.1_Cang.pa_1.0/GCF_000951035.1_Cang.pa_1.0_protein.faa.gz
+    md5: bc2e06b5d33aa6224af3c5a6452fe4d7
+    sha256: 8d38419f2ca687aecd67b2ccb74096e4150512f95f05d7f30fb35e7fe4ec6ad9
+    retrieved: "2026-12-07"

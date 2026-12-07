@@ -1,0 +1,21 @@
+organism: Canis lupus familiaris
+taxid: 9615
+assembly:
+  accession: NC_002008.4
+  name: NC_002008.4
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002008.4
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Canis lupus familiaris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002008.4&rettype=gff3&retmode=text
+    file: NC_002008.4.gff3
+    sha256: bb6c9d2c4cf65858e9e3f0609fa380e9dd41182dbeef8c26eff2b0b41fba2e11
+    md5: 8097046b12d6ab4f60e319188b2ce481
+    retrieved: "2026-12-06"

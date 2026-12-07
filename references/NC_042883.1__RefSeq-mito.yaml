@@ -1,0 +1,21 @@
+organism: Capsella rubella
+taxid: 81985
+assembly:
+  accession: NC_042883.1
+  name: NC_042883.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042883.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Capsella rubella mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042883.1&rettype=gff3&retmode=text
+    file: NC_042883.1.gff3
+    sha256: f7f4a22ed5e6bd7049685dbf441b3efc5e28eb6dfa899d2570646f0aff375d32
+    md5: 9e8d05e2b10b9d80f9b7c4fb66f32999
+    retrieved: "2026-12-07"

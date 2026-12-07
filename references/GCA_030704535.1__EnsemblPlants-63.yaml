@@ -1,0 +1,32 @@
+organism: Vitis vinifera
+taxid: 29760
+assembly:
+  accession: GCA_030704535.1
+  name: ASM3070453v1
+  aliases: [GCF_030704535.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/vitis_vinifera/Vitis_vinifera.ASM3070453v1.63.gff3.gz
+    sum: 63442 6152
+    sha256: d4e4065c51a1a6cae981f0908fb7757dafcc488e116f2331d50826a2c76d24cb
+    md5: f8658057758f7f20db002e59386226ad
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/704/535/GCA_030704535.1_ASM3070453v1/GCA_030704535.1_ASM3070453v1_assembly_report.txt
+    md5: 21d641f6b21c625f1fdb3f53d985cd63
+    sha256: d8686c7faf32229fbb4c5294622e19926cdd5eeba973f15e061e4d509a0905fa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/vitis_vinifera/pep/Vitis_vinifera.ASM3070453v1.pep.all.fa.gz
+    sum: 49169 10700
+    sha256: 02383f54b30f2a4173a7e72249e787fc72420b92a1cb9c750379226074c53fa2
+    md5: 6b6c14c7b529fbdb6e2d162711a9f570
+    retrieved: "2026-12-06"

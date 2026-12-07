@@ -1,0 +1,30 @@
+organism: Nakaseomyces glabratus
+taxid: 5478
+assembly:
+  accession: GCA_010111755.1
+  name: ASM1011175v1
+  aliases: [GCF_010111755.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: M
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/candida_glabrata_gca_010111755/Candida_glabrata_gca_010111755.ASM1011175v1.63.gff3.gz
+    sum: 39116 314
+    sha256: 7e3b2fe04c177923775348a50b7bf2e051ab7fb867ee09194f978fb930bcb46e
+    md5: 9d32e61eee83c2adc07f453b0b8be282
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/010/111/755/GCA_010111755.1_ASM1011175v1/GCA_010111755.1_ASM1011175v1_assembly_report.txt
+    md5: 020d1f11f0d7ef08445772fe49451b7b
+    sha256: 21042255154485dbc1f0058db7b88cd7079ab1bbbe0a9f9fb33d3da9c2fa4369
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/candida_glabrata_gca_010111755/pep/Candida_glabrata_gca_010111755.ASM1011175v1.pep.all.fa.gz
+    sum: 26771 1736
+    sha256: af69d36e26f7de6bcecb37e24624b128bcf6cb04ea8005878e1f2e368c52edb2
+    md5: abed2b697873d961b401e4993855ad1a
+    retrieved: "2026-12-06"

@@ -1,0 +1,28 @@
+organism: Equus quagga
+taxid: 89248
+assembly:
+  accession: GCF_021613505.1
+  name: UCLA_HA_Equagga_1.0
+  aliases: [GCA_021613505.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_044858.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89248/GCF_021613505.1-RS_2023_03/GCF_021613505.1_UCLA_HA_Equagga_1.0_genomic.gff.gz
+    md5: 87c39fdf04d65e166b98a235e03af73d
+    sha256: 0cc0395059a97f599ccbef313c567e7c2c6b8e1ee83866f5822ecd96e12e13aa
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89248/GCF_021613505.1-RS_2023_03/GCF_021613505.1_UCLA_HA_Equagga_1.0_assembly_report.txt
+    md5: eeaab899f9ab47f8969580416c68273e
+    sha256: e64cae7542c07caf164b47d5b6222f47c99b65e02a0b00ea15700053cacb8def
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/89248/GCF_021613505.1-RS_2023_03/GCF_021613505.1_UCLA_HA_Equagga_1.0_protein.faa.gz
+    md5: 2ffac154a9391d6aaabe2989b8490880
+    sha256: 132937cb725a5b46b78d3b39f559c4248e1f5c33e4dee9221ce0d61465637fc0
+    retrieved: "2026-12-07"

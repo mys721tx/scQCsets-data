@@ -1,0 +1,21 @@
+organism: Macrobrachium nipponense
+taxid: 159736
+assembly:
+  accession: NC_015073.1
+  name: NC_015073.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015073.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macrobrachium nipponense mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015073.1&rettype=gff3&retmode=text
+    file: NC_015073.1.gff3
+    sha256: 00771f13315fcb43c40acbf8c82be04713c41c5613a3c677948eb64d669440d4
+    md5: 889a938ccd0e19ce8205e096dc05cd51
+    retrieved: "2026-12-07"

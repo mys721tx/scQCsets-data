@@ -1,0 +1,31 @@
+organism: Micromesistius poutassou
+taxid: 81636
+assembly:
+  accession: GCF_964030765.1
+  name: fMicPou1.1
+  aliases: [GCA_964030765.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964030765.1-RS_2026_05. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ034961.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/030/765/GCF_964030765.1_fMicPou1.1/GCF_964030765.1_fMicPou1.1_genomic.gff.gz
+    md5: 728c61c3ab886c06213c251657e8725c
+    sha256: 70072cd13937e8d7cad52ee90bacd0ee6bee2c84e77a1fc67ac15134590b0186
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/030/765/GCF_964030765.1_fMicPou1.1/GCF_964030765.1_fMicPou1.1_assembly_report.txt
+    md5: 2034becfd43e250223611079a929f1c5
+    sha256: ff083ab2d3bbdbd12748e2c17ba94e77c7e2718d562d7b812dda2943e2d436b2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/030/765/GCF_964030765.1_fMicPou1.1/GCF_964030765.1_fMicPou1.1_protein.faa.gz
+    md5: a7f43e19a5fdb18097e0fb57793e1b4a
+    sha256: faef433633def5596b1a52861d829702db6f5e333141c83e59b1ef12038a34c1
+    retrieved: "2026-12-07"

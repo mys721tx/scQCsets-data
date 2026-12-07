@@ -1,0 +1,21 @@
+organism: Malaclemys terrapin terrapin
+taxid: 391341
+assembly:
+  accession: NC_031300.1
+  name: NC_031300.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031300.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Malaclemys terrapin terrapin mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031300.1&rettype=gff3&retmode=text
+    file: NC_031300.1.gff3
+    sha256: 0105d98d223bad3cefd2036e14d18fd18b2b46b835e0df9b4a223137c336eca0
+    md5: 1d7cf2130f442c48420e6e0b09047f7d
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Cygnus olor
+taxid: 8869
+assembly:
+  accession: GCF_009769625.2
+  name: bCygOlo1.pri.v2
+  aliases: [GCA_009769625.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM020139.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8869/100/GCF_009769625.2_bCygOlo1.pri.v2/GCF_009769625.2_bCygOlo1.pri.v2_genomic.gff.gz
+    md5: d18c3d7522fb2dafaf51215eff681107
+    sha256: 97d78ea4ca33a03eea3996bbf37e8a9c68c517f5cebd44702e634b2a788c8ba4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8869/100/GCF_009769625.2_bCygOlo1.pri.v2/GCF_009769625.2_bCygOlo1.pri.v2_assembly_report.txt
+    md5: 68bccaf16132b66ea7d9844cbfad0965
+    sha256: 392c980ccd4bb4d89f4c78e46d55a8c80706d1cdd2912c12e9e1b4e18b362f31
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8869/100/GCF_009769625.2_bCygOlo1.pri.v2/GCF_009769625.2_bCygOlo1.pri.v2_protein.faa.gz
+    md5: 71b32b7c30763dc95ebf29736ec2b44c
+    sha256: d4d06cf44388c30ca5714f5167ae14c517eae9eac593649863fcbbdf63c3191c
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Bicyclus anynana
+taxid: 110368
+assembly:
+  accession: GCF_947172395.1
+  name: ilBicAnyn1.1
+  aliases: [GCA_947172395.1]
+annotation:
+  source: RefSeq
+  release: RS_2022_12
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX359232.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110368/GCF_947172395.1-RS_2022_12/GCF_947172395.1_ilBicAnyn1.1_genomic.gff.gz
+    md5: 6872e8ea2ae2c8d8180caf361e6c1ecf
+    sha256: 465a5c80351910bb3f1577f5af4b154f64f5de5d5813120b30118c95cfa6fa7a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110368/GCF_947172395.1-RS_2022_12/GCF_947172395.1_ilBicAnyn1.1_assembly_report.txt
+    md5: 98109dbf3b69194508900cf765c5f903
+    sha256: 8e72b52e9a5d0065e515340ff5e7a85249baede22016dce50a3ee658b0248fe6
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/110368/GCF_947172395.1-RS_2022_12/GCF_947172395.1_ilBicAnyn1.1_protein.faa.gz
+    md5: bfe0cd35b978a42afbea48d14a6be437
+    sha256: bd198263a4d58f0a960b19b551278325b6ddb16b4899e0310a4362abbd4d81d3
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Theileria parva
+taxid: 5875
+assembly:
+  accession: NC_011005.1
+  name: NC_011005.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011005.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Theileria parva mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011005.1&rettype=gff3&retmode=text
+    file: NC_011005.1.gff3
+    sha256: 011e1ce7dbe473c4313f9c89f35b4315480db2f6e167628c655f38f8381d9ac3
+    md5: 50900da5a0ba14d16171a4d8496bffd2
+    retrieved: "2026-12-06"

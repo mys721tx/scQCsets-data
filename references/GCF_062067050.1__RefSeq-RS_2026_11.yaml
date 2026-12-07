@@ -1,0 +1,28 @@
+organism: Crocodylus siamensis
+taxid: 68455
+assembly:
+  accession: GCF_062067050.1
+  name: Csi_T2T_1.0
+  aliases: [GCA_062067050.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: NC_008795.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/68455/GCF_062067050.1-RS_2026_11/GCF_062067050.1_Csi_T2T_1.0_genomic.gff.gz
+    md5: 936073a747782bd897df5fd415aaaa7f
+    sha256: 53c547ec0a1e1f8aa9b4e9514129c441e7c876d59a8f2f9d8087deff41bcbbe0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/68455/GCF_062067050.1-RS_2026_11/GCF_062067050.1_Csi_T2T_1.0_assembly_report.txt
+    md5: b3e3212aac9f6199f7f7014aea24e6cc
+    sha256: b7517ed14ac4e6ff75cde416b9947c5e1b5d2a0e566ae5a70c6fb567862381a2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/68455/GCF_062067050.1-RS_2026_11/GCF_062067050.1_Csi_T2T_1.0_protein.faa.gz
+    md5: e0e32e5c9c6a7a1d00410315749e6bd8
+    sha256: 723a7d34b8ae7c4df481cfd63f5fdfcf920fc74ae7335f2f5bb4a714279ceb8d
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Abrus precatorius
+taxid: 3816
+assembly:
+  accession: GCF_003935025.1
+  name: Abrus_2018
+  aliases: [GCA_003935025.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3816/100/GCF_003935025.1_Abrus_2018/GCF_003935025.1_Abrus_2018_genomic.gff.gz
+    md5: 1a330ffaa7e368ac248af3bc50ad16b7
+    sha256: 8b38373fc721e735e38178e9c46cc4efc4c2061521a6aabc89d61ca6313d6328
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3816/100/GCF_003935025.1_Abrus_2018/GCF_003935025.1_Abrus_2018_assembly_report.txt
+    md5: 870dced758dbaa4db953f79d32b9af6d
+    sha256: ed6ca8c9e319f5334cee7d3cc2a8fab87f6a77611fae3d52f052587a521316c6
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3816/100/GCF_003935025.1_Abrus_2018/GCF_003935025.1_Abrus_2018_protein.faa.gz
+    md5: ea7d647ab6deb401104af320504b0c9b
+    sha256: 0c2dbcbfaf76906e0a0417d7c34efb129d2f6c0ba8a1c1b24d7e564166413da8
+    retrieved: "2026-12-06"

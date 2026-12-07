@@ -1,0 +1,30 @@
+organism: Pollicipes pollicipes
+taxid: 41117
+assembly:
+  accession: GCF_011947565.3
+  name: Ppol_2.1
+  aliases: [GCA_011947565.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM029732.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41117/GCF_011947565.3-RS_2026_06/GCF_011947565.3_Ppol_2.1_genomic.gff.gz
+    md5: 6160deaed7b1379058afe9afeef19961
+    sha256: 5bc8b0f217d36334983eaee44f8414b4a78c0fca30f6be9b0180859eaffa75c8
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41117/GCF_011947565.3-RS_2026_06/GCF_011947565.3_Ppol_2.1_assembly_report.txt
+    md5: d8bb99fdf834777ddf64b5ad07c2ce99
+    sha256: 647580f09fb99ccbd7394222d2d1da56230205e8d40bd9e245d5df3f48b84eef
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41117/GCF_011947565.3-RS_2026_06/GCF_011947565.3_Ppol_2.1_protein.faa.gz
+    md5: 156a345ae1221916be25a458ac9ffd4a
+    sha256: 7707f0380cc05afff86a93bfdb4b8df9ed8d60234fcdb106d8065e0bf8d3894e
+    retrieved: "2026-12-06"

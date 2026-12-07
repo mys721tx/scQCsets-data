@@ -1,0 +1,31 @@
+organism: Kwoniella newhampshirensis
+taxid: 1651941
+assembly:
+  accession: GCF_039105145.1
+  name: ASM3910514v1
+  aliases: [GCA_039105145.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Broad_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Broad Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/039/105/145/GCF_039105145.1_ASM3910514v1/GCF_039105145.1_ASM3910514v1_genomic.gff.gz
+    md5: ccc5ddec0074beefafebc46ff267cf9e
+    sha256: 73fc6f065c6b2c8a8e5f82640e41e2a4dea38418948a8c391430023e3ae5b4a5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/039/105/145/GCF_039105145.1_ASM3910514v1/GCF_039105145.1_ASM3910514v1_assembly_report.txt
+    md5: cee9398d4c77547bb3acdea0e0aaa752
+    sha256: e8ece9ccf49522d865322671d1925f7f66d7307b664069d9b2830cfb8290ac99
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/039/105/145/GCF_039105145.1_ASM3910514v1/GCF_039105145.1_ASM3910514v1_protein.faa.gz
+    md5: fe1d2eaa6a9aca5dfa87caf8ab39d639
+    sha256: 44293dcf3336509e8661507ace823f7da79fb4e53d5f60a380e86756fafc3e7c
+    retrieved: "2026-12-07"

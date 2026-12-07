@@ -1,0 +1,21 @@
+organism: Orbilia oligospora
+taxid: 2813651
+assembly:
+  accession: NC_041246.1
+  name: NC_041246.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_041246.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Arthrobotrys oligospora mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_041246.1&rettype=gff3&retmode=text
+    file: NC_041246.1.gff3
+    sha256: c59e0373bdd7d63db3affb87f54c0f13d785d8ea7c77fc7b55f9122b2f374d62
+    md5: 1b36aa81687a89bbdd290077041597c1
+    retrieved: "2026-12-07"

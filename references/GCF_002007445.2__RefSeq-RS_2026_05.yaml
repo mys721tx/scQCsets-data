@@ -1,0 +1,28 @@
+organism: Ailuropoda melanoleuca
+taxid: 9646
+assembly:
+  accession: GCF_002007445.2
+  name: ASM200744v3
+  aliases: [GCA_002007445.3]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: NC_009492.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9646/GCF_002007445.2-RS_2026_05/GCF_002007445.2_ASM200744v3_genomic.gff.gz
+    md5: 9ad56570bd0a8b2d290b78d50eb23c7c
+    sha256: 2e9aec779cf841b316edf51cad5a543a1ff83246de3d9c5e87e97a88974ca7e9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9646/GCF_002007445.2-RS_2026_05/GCF_002007445.2_ASM200744v3_assembly_report.txt
+    md5: 10ad16db68851b3fda7cfecd62a22886
+    sha256: 2b0afbbc43c61987f8f6b8e4ced0a2fe19655c4de2790d1a564c59dca5388d41
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9646/GCF_002007445.2-RS_2026_05/GCF_002007445.2_ASM200744v3_protein.faa.gz
+    md5: 667533d85184776efd5e7024c44361b4
+    sha256: 4eccd3d8f059445716cb5d8f5045ca80fb8afd97c81e839d60ba8253894c2ebe
+    retrieved: "2026-12-06"

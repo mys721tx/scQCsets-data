@@ -1,0 +1,30 @@
+organism: Oppia nitens
+taxid: 1686743
+assembly:
+  accession: GCF_028296485.1
+  name: nextdenovo-longstitch-racon4-pilon3
+  aliases: [GCA_028296485.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1686743/GCF_028296485.1-RS_2023_03/GCF_028296485.1_nextdenovo-longstitch-racon4-pilon3_genomic.gff.gz
+    md5: affd33c26878c5540089e2cacc3e8493
+    sha256: 4c7ddb2fe9e3779095809e7bfd7c7e794ad0a0135c6ba41e025f36af3485cc4d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1686743/GCF_028296485.1-RS_2023_03/GCF_028296485.1_nextdenovo-longstitch-racon4-pilon3_assembly_report.txt
+    md5: 14f875217f3ad7973cf4439b60a5d09b
+    sha256: 8607213e8de429c745c9c19644c327030ec438f383242a2f870bae3f0212f53f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1686743/GCF_028296485.1-RS_2023_03/GCF_028296485.1_nextdenovo-longstitch-racon4-pilon3_protein.faa.gz
+    md5: 2ece53e21bc64b806250602736525038
+    sha256: 42c7a6606b15424e2cb8c0a1af6098e4a09f0c231b552df5aeb90428a2e2ae29
+    retrieved: "2026-12-07"

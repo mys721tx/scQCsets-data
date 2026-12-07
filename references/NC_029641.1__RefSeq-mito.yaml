@@ -1,0 +1,21 @@
+organism: Medicago truncatula
+taxid: 3880
+assembly:
+  accession: NC_029641.1
+  name: NC_029641.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_029641.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Medicago truncatula mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_029641.1&rettype=gff3&retmode=text
+    file: NC_029641.1.gff3
+    sha256: 31d22dd78ba9f6ef24102d72de149b6a0a0df9763368d91a917ac6b260bf9d9f
+    md5: 3a7190287628bc2853c051655f5f37b6
+    retrieved: "2026-12-06"

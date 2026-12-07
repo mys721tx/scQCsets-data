@@ -1,0 +1,30 @@
+organism: Pygocentrus nattereri
+taxid: 42514
+assembly:
+  accession: GCF_015220715.1
+  name: fPygNat1.pri
+  aliases: [GCA_015220715.1]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM026751.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42514/101/GCF_015220715.1_fPygNat1.pri/GCF_015220715.1_fPygNat1.pri_genomic.gff.gz
+    md5: 4be38e9f89920bf6ec0054d4ad7bb4f0
+    sha256: 92f5e48f2c58b77367408092d333c067b2da0086966b440185ff0e4d6e850cf6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42514/101/GCF_015220715.1_fPygNat1.pri/GCF_015220715.1_fPygNat1.pri_assembly_report.txt
+    md5: 1548f114010caea761502830b5d156ab
+    sha256: fe431266d31af837d384ba566a418c64e016ae3bed834edd8c5a7ac82468223f
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42514/101/GCF_015220715.1_fPygNat1.pri/GCF_015220715.1_fPygNat1.pri_protein.faa.gz
+    md5: 0d968a5786c25191c2b9ad5ab015c1be
+    sha256: bbc47fc50bc8fc4a4100addcd617103b8ce389b427918ce5b30f9377a51b5321
+    retrieved: "2026-12-06"

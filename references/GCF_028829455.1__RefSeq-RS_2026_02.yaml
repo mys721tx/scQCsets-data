@@ -1,0 +1,31 @@
+organism: Penicillium robsamsonii
+taxid: 1792511
+assembly:
+  accession: GCF_028829455.1
+  name: ASM2882945v1
+  aliases: [GCA_028829455.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028829455.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/455/GCF_028829455.1_ASM2882945v1/GCF_028829455.1_ASM2882945v1_genomic.gff.gz
+    md5: ee8ec5653299f3d35a449bb4185229ec
+    sha256: aa04229a4653f03850072a7c62e9c17d3a431f76ec5c9e9b12a5b7ff55699f48
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/455/GCF_028829455.1_ASM2882945v1/GCF_028829455.1_ASM2882945v1_assembly_report.txt
+    md5: e2f1621f7dfd07bb56e1b4bee2066aeb
+    sha256: a911e23a8db5d6a9b74e953b50ae6c0f50f026dd76786ec3e9d513b26643a8f9
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/829/455/GCF_028829455.1_ASM2882945v1/GCF_028829455.1_ASM2882945v1_protein.faa.gz
+    md5: 3e4445932adc0171cf3f7271c6ea05c5
+    sha256: 63171cf5f8119c292c1e313c850b6c1e2fb74bab20e244ccbafaafdfd3ceb53b
+    retrieved: "2026-12-07"

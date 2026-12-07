@@ -1,0 +1,21 @@
+organism: Monodelphis domestica
+taxid: 13616
+assembly:
+  accession: NC_006299.1
+  name: NC_006299.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006299.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Monodelphis domestica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006299.1&rettype=gff3&retmode=text
+    file: NC_006299.1.gff3
+    sha256: 728624d39555138c0b9a94da79c87318ad9cc498b930390013f3016e94a261da
+    md5: 752be51a080474e54e0a56f730bbdb7d
+    retrieved: "2026-12-06"

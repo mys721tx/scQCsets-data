@@ -1,0 +1,30 @@
+organism: Phocoena sinus
+taxid: 42100
+assembly:
+  accession: GCF_008692025.1
+  name: mPhoSin1.pri
+  aliases: [GCA_008692025.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM018178.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42100/100/GCF_008692025.1_mPhoSin1.pri/GCF_008692025.1_mPhoSin1.pri_genomic.gff.gz
+    md5: c83b9a524505a5dfae60f871dc50ba46
+    sha256: 137a9b4e67f45333bf6692f71df4d165ef35b441c657f81b9058fd080b0f6ff9
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42100/100/GCF_008692025.1_mPhoSin1.pri/GCF_008692025.1_mPhoSin1.pri_assembly_report.txt
+    md5: 9299b1e94809ccce4416391535a90303
+    sha256: d9b360d3f40712178fb111e936fd74e8d4f4fa67e842ab13b578da80c6e5b535
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42100/100/GCF_008692025.1_mPhoSin1.pri/GCF_008692025.1_mPhoSin1.pri_protein.faa.gz
+    md5: c6f4dad14c72934f890f050b49186e5d
+    sha256: 14892a881ff965c54abe3efe22bb7dd5eb9986842bb1a947b8c2b7bbf804e3a3
+    retrieved: "2026-12-06"

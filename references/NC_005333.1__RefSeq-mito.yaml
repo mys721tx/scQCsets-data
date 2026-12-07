@@ -1,0 +1,21 @@
+organism: Bactrocera oleae
+taxid: 104688
+assembly:
+  accession: NC_005333.1
+  name: NC_005333.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005333.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bactrocera oleae mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005333.1&rettype=gff3&retmode=text
+    file: NC_005333.1.gff3
+    sha256: f51456e1a94ae6d2d260aade7be5e1c1d3164d92e6f63f4fefc5c35b00bc3e11
+    md5: 1cbad47f66ee889b818df60daaa9f4d8
+    retrieved: "2026-12-07"

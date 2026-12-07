@@ -1,0 +1,29 @@
+organism: Nymphaea colorata
+taxid: 210225
+assembly:
+  accession: GCF_008831285.2
+  name: ASM883128v2
+  aliases: [GCA_008831285.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: NC_037468.1
+plastid: NC_057562.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/210225/101/GCF_008831285.2_ASM883128v2/GCF_008831285.2_ASM883128v2_genomic.gff.gz
+    md5: 7b9d10bba3c5436387053e2441b3b63a
+    sha256: 2d239c56f8507d3ea8da62b09e643d8b607b5af028a2d3a47175f7fc011e540d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/210225/101/GCF_008831285.2_ASM883128v2/GCF_008831285.2_ASM883128v2_assembly_report.txt
+    md5: 652cd4f9bbcb6e44f94cc70ef2b2378f
+    sha256: ef7b707b56fd70dc9a4710e2908e5de2cf38df8e899a4b829d205fe885ff1c7b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/210225/101/GCF_008831285.2_ASM883128v2/GCF_008831285.2_ASM883128v2_protein.faa.gz
+    md5: db8a4095938c4297a046d768b28b9e02
+    sha256: 2c470d5d2ca506f2bf26c9308b052b961d5fbbbb67a91ef10cb722b7195f3269
+    retrieved: "2026-12-07"

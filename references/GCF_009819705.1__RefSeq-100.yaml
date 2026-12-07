@@ -1,0 +1,30 @@
+organism: Hippoglossus hippoglossus
+taxid: 8267
+assembly:
+  accession: GCF_009819705.1
+  name: fHipHip1.pri
+  aliases: [GCA_009819705.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM020214.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8267/100/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_genomic.gff.gz
+    md5: 5d8eb3a13302d4153934430560d6bc55
+    sha256: 7a6c737abe5fc8e6013d68e7c244bc80ecf97895b92a0c4854040723f962a824
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8267/100/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_assembly_report.txt
+    md5: ebc90f74f6d14d8804159b95457e552b
+    sha256: d4b06a7a8d5815180ebd6c4ac6df5d5073bbf4b5af058b42166bf80cdee8c87e
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8267/100/GCF_009819705.1_fHipHip1.pri/GCF_009819705.1_fHipHip1.pri_protein.faa.gz
+    md5: 975ff1c3568f9f12da04de63c8b94237
+    sha256: 21f3598f7ba70446bf7a0406ef0106d22d1b247c768424d0579c722922534776
+    retrieved: "2026-12-06"

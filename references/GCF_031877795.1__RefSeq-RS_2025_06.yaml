@@ -1,0 +1,30 @@
+organism: Strix aluco
+taxid: 111821
+assembly:
+  accession: GCF_031877795.1
+  name: bStrAlu1.hap1
+  aliases: [GCA_031877795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM063008.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111821/GCF_031877795.1-RS_2025_06/GCF_031877795.1_bStrAlu1.hap1_genomic.gff.gz
+    md5: eda2b8df3e88b085998493ae822d6712
+    sha256: 1046c764081ad8f4a622ce785edb9aa41a9c0ae403bc1a110bb99add1e723c97
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111821/GCF_031877795.1-RS_2025_06/GCF_031877795.1_bStrAlu1.hap1_assembly_report.txt
+    md5: e05c43fb73970984af2cb946f80f78c7
+    sha256: 560bb742a55510acd09d5da6cd56907083f7d830413dcc9f6472fdc6d06a2ed3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/111821/GCF_031877795.1-RS_2025_06/GCF_031877795.1_bStrAlu1.hap1_protein.faa.gz
+    md5: 42fb80f315875c788bb5d0748b81f175
+    sha256: b96f60a1757cff4dafa31e86e9324c1556d7c9e96cb05409854aa385d880bc27
+    retrieved: "2026-12-07"

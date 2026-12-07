@@ -1,0 +1,21 @@
+organism: Amblyomma maculatum
+taxid: 34609
+assembly:
+  accession: NC_067898.1
+  name: NC_067898.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_067898.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Amblyomma maculatum isolate 1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_067898.1&rettype=gff3&retmode=text
+    file: NC_067898.1.gff3
+    sha256: 06f1d00631d707d812226400f72ad9399a964a48b6ea89714207db8e3ead9b68
+    md5: 10217d0a8944adc504c71d56c3045f99
+    retrieved: "2026-12-06"

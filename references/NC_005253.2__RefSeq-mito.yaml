@@ -1,0 +1,21 @@
+organism: Lodderomyces parapsilosis
+taxid: 5480
+assembly:
+  accession: NC_005253.2
+  name: NC_005253.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_005253.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida parapsilosis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_005253.2&rettype=gff3&retmode=text
+    file: NC_005253.2.gff3
+    sha256: 57d7ad862a7b4b77abb4bed5a0315319ab38347add997c3a657d7cdbf935e654
+    md5: 53958f83a159d059c6a6eaecff08bb34
+    retrieved: "2026-12-06"

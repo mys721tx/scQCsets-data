@@ -1,0 +1,21 @@
+organism: Mastacembelus armatus
+taxid: 205130
+assembly:
+  accession: NC_023977.1
+  name: NC_023977.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023977.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mastacembelus armatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023977.1&rettype=gff3&retmode=text
+    file: NC_023977.1.gff3
+    sha256: 7ce5a2b08e3318f16059fb2eb96c512d841b432287287019d73833a4b252b691
+    md5: 0614603109f47cc7de3e4353957d62b0
+    retrieved: "2026-12-07"

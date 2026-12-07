@@ -1,0 +1,21 @@
+organism: Rhincodon typus
+taxid: 259920
+assembly:
+  accession: NC_023455.1
+  name: NC_023455.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023455.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Rhincodon typus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023455.1&rettype=gff3&retmode=text
+    file: NC_023455.1.gff3
+    sha256: 26e0ad7f51b40f45bdcfce7bb994508c744fd3b6f5a483d3201aeafb63055bae
+    md5: 52e3f3e2c715654e8ed27eebf2fdce9c
+    retrieved: "2026-12-07"

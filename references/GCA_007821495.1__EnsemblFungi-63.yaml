@@ -1,0 +1,30 @@
+organism: Lachnellula hyalina
+taxid: 1316788
+assembly:
+  accession: GCA_007821495.1
+  name: CFIA_Lhya_EG2017
+  aliases: [GCF_007821495.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/lachnellula_hyalina_gca_007821495/Lachnellula_hyalina_gca_007821495.CFIA_Lhya_EG2017.63.gff3.gz
+    sum: 21862 1170
+    sha256: 231302061f0f40c261b6997d9d9214eadea5f677fc8772c43e5b334a78274de8
+    md5: 33a71377dccf175bb9833b8d2c01f5cb
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/007/821/495/GCA_007821495.1_CFIA_Lhya_EG2017/GCA_007821495.1_CFIA_Lhya_EG2017_assembly_report.txt
+    md5: 93c669fe79b5b78f944fa74800cbe3fb
+    sha256: 44e4925d8a5ac79711322ec4af02da498d34b9094b5f11a9aaafbabf908bf678
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/lachnellula_hyalina_gca_007821495/pep/Lachnellula_hyalina_gca_007821495.CFIA_Lhya_EG2017.pep.all.fa.gz
+    sum: 2515 3152
+    sha256: 1bd2589b83d2cbed574ab7ced8c21247693693458b654a04962eb46666d3c63e
+    md5: 3178fab0edbf3c9a1274db3af7b07dec
+    retrieved: "2026-12-07"

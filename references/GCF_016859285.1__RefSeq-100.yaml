@@ -1,0 +1,28 @@
+organism: Xiphias gladius
+taxid: 8245
+assembly:
+  accession: GCF_016859285.1
+  name: ASM1685928v1
+  aliases: [GCA_016859285.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_012677.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8245/100/GCF_016859285.1_ASM1685928v1/GCF_016859285.1_ASM1685928v1_genomic.gff.gz
+    md5: 43fb439d02c54d55887485072bd9d3b0
+    sha256: efdf9749c387d4bf9033902a2b040d017ce2911ac686b661c67caf89d810825b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8245/100/GCF_016859285.1_ASM1685928v1/GCF_016859285.1_ASM1685928v1_assembly_report.txt
+    md5: b9b0c52bc52f6c30afb1264ae350b3fe
+    sha256: 8257248680fb2408f81e8aff0203afbbe4c1c18221af93600207763d39200c09
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8245/100/GCF_016859285.1_ASM1685928v1/GCF_016859285.1_ASM1685928v1_protein.faa.gz
+    md5: 22d347591d66a79820bc4b9533114f47
+    sha256: 1101324a6e74289f9fbfc7f0e161d0a7ea60104231c1db3982a5abd04df15c54
+    retrieved: "2026-12-06"

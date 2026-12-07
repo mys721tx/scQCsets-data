@@ -1,0 +1,30 @@
+organism: Drosophila subpulchrella
+taxid: 1486046
+assembly:
+  accession: GCA_014743375.2
+  name: RU_Dsub_v1.1
+  aliases: [GCF_014743375.2]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_subpulchrella_gca014743375v2rs/Drosophila_subpulchrella_gca014743375v2rs.RU_Dsub_v1.1.63.gff3.gz
+    sum: 37722 4903
+    sha256: e791b51e695ee95ad5afb8a2d43257f5dc05b7dcf483a393df956c62bc824df4
+    md5: 7e252f380c99ec29889c83e5c9114db1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/743/375/GCA_014743375.2_RU_Dsub_v1.1/GCA_014743375.2_RU_Dsub_v1.1_assembly_report.txt
+    md5: 0b869d28fd81b61ac904492ca6497ada
+    sha256: d18ee913ffac3919e7c97817088edcf1efc1d91740626ab12b06aa36057d6eba
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_subpulchrella_gca014743375v2rs/pep/Drosophila_subpulchrella_gca014743375v2rs.RU_Dsub_v1.1.pep.all.fa.gz
+    sum: 51315 6412
+    sha256: 51ec69e6168523ec14a6e676b43af04b4aff923318ca25e9719aabe9c3d4159c
+    md5: b8a54f123d57ceda3118122b4e4bfa82
+    retrieved: "2026-12-07"

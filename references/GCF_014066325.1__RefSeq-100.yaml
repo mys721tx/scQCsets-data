@@ -1,0 +1,28 @@
+organism: Apis laboriosa
+taxid: 183418
+assembly:
+  accession: GCF_014066325.1
+  name: ASM1406632v1
+  aliases: [GCA_014066325.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_036155.2
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/183418/100/GCF_014066325.1_ASM1406632v1/GCF_014066325.1_ASM1406632v1_genomic.gff.gz
+    md5: fabad849b558105a536f0080946be75b
+    sha256: 1e9b87bf66e4b123f1243c9f3132c3785815a22799547725fe33db3f1d3a005c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/183418/100/GCF_014066325.1_ASM1406632v1/GCF_014066325.1_ASM1406632v1_assembly_report.txt
+    md5: cd1701b79f60afaadde5e3f098d17077
+    sha256: 8bcde13df2206e41b32ddf52d3975d09c35632f6a3b25ba84c315755d4d7c66f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/183418/100/GCF_014066325.1_ASM1406632v1/GCF_014066325.1_ASM1406632v1_protein.faa.gz
+    md5: 5f572a30720b2d50b0240399171ab7d1
+    sha256: 80706f78c0c02fb857b6c1f73100feb36e16942ab72cca07f031d8f4c50e2fce
+    retrieved: "2026-12-07"

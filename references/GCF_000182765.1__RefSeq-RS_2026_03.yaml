@@ -1,0 +1,30 @@
+organism: Lodderomyces parapsilosis
+taxid: 5480
+assembly:
+  accession: GCF_000182765.1
+  name: ASM18276v2
+  aliases: [GCA_000182765.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NC_005253.2
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_000182765.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/765/GCF_000182765.1_ASM18276v2/GCF_000182765.1_ASM18276v2_genomic.gff.gz
+    md5: 068c52e4974f3de8065ba0f162c52d7b
+    sha256: 1c2e86d0a00ac2b6f7293316735529c54b4c04e43036f7f6e3bf04084d35dc15
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/765/GCF_000182765.1_ASM18276v2/GCF_000182765.1_ASM18276v2_assembly_report.txt
+    md5: 18e92a11e72608c01459c944fe67f1ac
+    sha256: ee1473ca3b20ae57e159844b03087eee09b8786e6117141d9a44a471342e5859
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/182/765/GCF_000182765.1_ASM18276v2/GCF_000182765.1_ASM18276v2_protein.faa.gz
+    md5: ea494990cb713be7efa14a44701cfab1
+    sha256: 23da8ae861396be767551dc76efd1b84f5fbff63f14b71b8f523e85d4494bb32
+    retrieved: "2026-12-06"

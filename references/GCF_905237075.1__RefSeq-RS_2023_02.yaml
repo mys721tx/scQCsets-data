@@ -1,0 +1,28 @@
+organism: Dicentrarchus labrax
+taxid: 13489
+assembly:
+  accession: GCF_905237075.1
+  name: dlabrax2021
+  aliases: [GCA_905237075.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: NC_026074.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13489/GCF_905237075.1-RS_2023_02/GCF_905237075.1_dlabrax2021_genomic.gff.gz
+    md5: bd81b4c13e28cc639da6cdedc5cd7ffe
+    sha256: ff2ee5ccfaa0dfa4cf832d7320501350de50798ff870591a350a589332e6a31d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13489/GCF_905237075.1-RS_2023_02/GCF_905237075.1_dlabrax2021_assembly_report.txt
+    md5: 46fa056f90ccae763aa915b1b07bf227
+    sha256: fc4b1e7414b6d83a40da7cfa077e63a1b46d04e63af3e12865627ea5d334ab9c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13489/GCF_905237075.1-RS_2023_02/GCF_905237075.1_dlabrax2021_protein.faa.gz
+    md5: 0f5a574e62806822ee2d956b244f92ee
+    sha256: 0fc51dd7c127836bd1088d6efcdf0712a61b2e4b6e7893b5a3b6e4671c23e89c
+    retrieved: "2026-12-06"

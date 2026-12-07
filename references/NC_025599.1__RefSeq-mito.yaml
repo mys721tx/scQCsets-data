@@ -1,0 +1,21 @@
+organism: Fringilla coelebs
+taxid: 37598
+assembly:
+  accession: NC_025599.1
+  name: NC_025599.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025599.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Fringilla coelebs mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025599.1&rettype=gff3&retmode=text
+    file: NC_025599.1.gff3
+    sha256: c95ee14a8dd2409e3a6072d7420a18b0779a2c46fd9a0084b81842564f492fde
+    md5: c65eec7890f91ac14eb75051b2c8aad9
+    retrieved: "2026-12-06"

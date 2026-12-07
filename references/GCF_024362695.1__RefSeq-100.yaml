@@ -1,0 +1,28 @@
+organism: Pectinophora gossypiella
+taxid: 13191
+assembly:
+  accession: GCF_024362695.1
+  name: ilPecGoss1.1
+  aliases: [GCA_024362695.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_065403.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13191/100/GCF_024362695.1_ilPecGoss1.1/GCF_024362695.1_ilPecGoss1.1_genomic.gff.gz
+    md5: daf59231d50fd5b4a0568e3c79d2501d
+    sha256: c5896c007340c761c18d62cdb03d8fb5e3edc1fba5d3e1726ae80b6c7c28e41e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13191/100/GCF_024362695.1_ilPecGoss1.1/GCF_024362695.1_ilPecGoss1.1_assembly_report.txt
+    md5: 5d6399b545619f0abbb56eebaf7f3e8d
+    sha256: 8151b80010a6c3e6073b7988304b0bf82faa9ad5fb9ae996e8336c40a7e25b90
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13191/100/GCF_024362695.1_ilPecGoss1.1/GCF_024362695.1_ilPecGoss1.1_protein.faa.gz
+    md5: 778b21328e835b8c22eacf24fda380bb
+    sha256: b1acb0c4aeb2111354407a8c2bbd8701f42b781a994c3bd06b8846d683cd4f51
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Pseudopodoces humilis
+taxid: 181119
+assembly:
+  accession: NC_014341.1
+  name: NC_014341.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014341.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pseudopodoces humilis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014341.1&rettype=gff3&retmode=text
+    file: NC_014341.1.gff3
+    sha256: eec56c4fa2b05c9bb26d3c46f9e29e719704d32e3d8f05121b68fe7f21e622df
+    md5: 2e461eea0458e8e198d0c8e82948b6da
+    retrieved: "2026-12-07"

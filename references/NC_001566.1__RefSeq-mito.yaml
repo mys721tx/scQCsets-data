@@ -1,0 +1,21 @@
+organism: Apis mellifera ligustica
+taxid: 7469
+assembly:
+  accession: NC_001566.1
+  name: NC_001566.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001566.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Apis mellifera ligustica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001566.1&rettype=gff3&retmode=text
+    file: NC_001566.1.gff3
+    sha256: e6080e66f96ea393c2d7026118f8fd9f9e7581224e19199669cbc6472bd0b396
+    md5: 1532e6b7c3bed21d1d6f863413182457
+    retrieved: "2026-12-06"

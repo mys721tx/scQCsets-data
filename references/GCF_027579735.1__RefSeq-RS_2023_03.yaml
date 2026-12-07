@@ -1,0 +1,30 @@
+organism: Bombina bombina
+taxid: 8345
+assembly:
+  accession: GCF_027579735.1
+  name: aBomBom1.pri
+  aliases: [GCA_027579735.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM050691.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8345/GCF_027579735.1-RS_2023_03/GCF_027579735.1_aBomBom1.pri_genomic.gff.gz
+    md5: 966a38c98ed9b5f8a3d7aedf5043afc0
+    sha256: 0975b7c6bb2c149b8a15189956872d9e7a74ec31a4a5c1dbeaeed45368c914d2
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8345/GCF_027579735.1-RS_2023_03/GCF_027579735.1_aBomBom1.pri_assembly_report.txt
+    md5: da3e6c6eb03ebaab68a8f0c8f318fc17
+    sha256: 9dce321d0a5b6646a1e4013750e085d1446df84fd379d57dc4d1669c4f54d8fe
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8345/GCF_027579735.1-RS_2023_03/GCF_027579735.1_aBomBom1.pri_protein.faa.gz
+    md5: e3400bad0c6e134b33841e4366eecedc
+    sha256: 397f80d97c5c78ba995b4dcfc1cb825e848c8df0c53414a50431e2fee154456a
+    retrieved: "2026-12-06"

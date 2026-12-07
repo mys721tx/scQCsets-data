@@ -1,0 +1,21 @@
+organism: Amphiprion ocellaris
+taxid: 80972
+assembly:
+  accession: NC_009065.1
+  name: NC_009065.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009065.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Amphiprion ocellaris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009065.1&rettype=gff3&retmode=text
+    file: NC_009065.1.gff3
+    sha256: 4d1eaf7f7de46f54133562c655250baa32921299eafde3fe3cc61ae4dc14f804
+    md5: 60e46946b1077919a8b1fac4bef08849
+    retrieved: "2026-12-07"

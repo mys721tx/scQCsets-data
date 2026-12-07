@@ -1,0 +1,30 @@
+organism: Globicephala melas
+taxid: 9731
+assembly:
+  accession: GCF_963455315.2
+  name: mGloMel1.2
+  aliases: [GCA_963455315.2]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY734062.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9731/GCF_963455315.2-RS_2024_11/GCF_963455315.2_mGloMel1.2_genomic.gff.gz
+    md5: 455847bc4cafde7205a4c7e57013eea3
+    sha256: eb4f9957c32e0e0471dfef3e9c6f727cec5655505251756031821995518a25d3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9731/GCF_963455315.2-RS_2024_11/GCF_963455315.2_mGloMel1.2_assembly_report.txt
+    md5: c6010b7f2cd824af26817806cba9ae03
+    sha256: 1b77701eda3842b812587f736638a52c9c655e01a0681821ad6df9971f1cbdf8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9731/GCF_963455315.2-RS_2024_11/GCF_963455315.2_mGloMel1.2_protein.faa.gz
+    md5: 0928edcb83d92d9b190bc1f98840cbf8
+    sha256: 539f5de23d9c9e23602365e86a0ef7b6976087b58d56eb2e9a46acb8fc755c8c
+    retrieved: "2026-12-06"

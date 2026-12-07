@@ -1,0 +1,21 @@
+organism: Ornithodoros turicata
+taxid: 34597
+assembly:
+  accession: NC_039829.1
+  name: NC_039829.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039829.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ornithodoros turicata strain Kansas mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039829.1&rettype=gff3&retmode=text
+    file: NC_039829.1.gff3
+    sha256: 330a19d0ebd3395d4bc44e295e689f08739bbe0fb9625a9081ca0ea5661542b7
+    md5: 3a891ebc59e939af06690c9b0e40de70
+    retrieved: "2026-12-06"

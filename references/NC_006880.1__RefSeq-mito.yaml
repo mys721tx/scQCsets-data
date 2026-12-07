@@ -1,0 +1,21 @@
+organism: Macrobrachium rosenbergii
+taxid: 79674
+assembly:
+  accession: NC_006880.1
+  name: NC_006880.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_006880.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Macrobrachium rosenbergii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_006880.1&rettype=gff3&retmode=text
+    file: NC_006880.1.gff3
+    sha256: ee8f73f8dd1c9a2cac2d6d054065164b1c5d168d389d59156159e30a5383faee
+    md5: 988e66b5d898575efced90a85a9c5fba
+    retrieved: "2026-12-07"

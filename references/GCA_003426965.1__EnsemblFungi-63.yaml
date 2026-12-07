@@ -1,0 +1,30 @@
+organism: Aspergillus tanneri
+taxid: 1220188
+assembly:
+  accession: GCA_003426965.1
+  name: ASM342696v1
+  aliases: [GCF_003426965.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/aspergillus_tanneri_gca_003426965/Aspergillus_tanneri_gca_003426965.ASM342696v1.63.gff3.gz
+    sum: 55373 1334
+    sha256: 1f8312284a3ca08511ca524cb70c31456c56e06f39d9b376459069b2e1849121
+    md5: 7d86200fba2de30d92ea8358ca571696
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/426/965/GCA_003426965.1_ASM342696v1/GCA_003426965.1_ASM342696v1_assembly_report.txt
+    md5: 9642eb049e7952dad65282f0faac8a17
+    sha256: 59896e57b9f462c4a8a066adaf2eadf3ab17cd30f4a509c94696faae4bb6c9ef
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/aspergillus_tanneri_gca_003426965/pep/Aspergillus_tanneri_gca_003426965.ASM342696v1.pep.all.fa.gz
+    sum: 50036 3707
+    sha256: ed2efa51276c08e231b43b2a0152a1cffb2607ce324fe21ba4607ed35d00f615
+    md5: 9cda5a64be0ad314fb5185216fbb0d29
+    retrieved: "2026-12-07"

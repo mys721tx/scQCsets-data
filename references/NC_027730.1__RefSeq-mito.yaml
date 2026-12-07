@@ -1,0 +1,21 @@
+organism: Phycomyces blakesleeanus
+taxid: 4837
+assembly:
+  accession: NC_027730.1
+  name: NC_027730.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027730.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Phycomyces blakesleeanus strain NRRL 1555 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027730.1&rettype=gff3&retmode=text
+    file: NC_027730.1.gff3
+    sha256: d2f44fdd1b0cfd27066c0796435984c2115f0caa4d06f636cdff857d7f75e47a
+    md5: 243872eaca0fb760962d2ec2bb4ef491
+    retrieved: "2026-12-06"

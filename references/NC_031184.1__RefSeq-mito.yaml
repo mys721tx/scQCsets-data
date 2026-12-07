@@ -1,0 +1,21 @@
+organism: Saccharomyces kudriavzevii
+taxid: 114524
+assembly:
+  accession: NC_031184.1
+  name: NC_031184.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031184.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccharomyces kudriavzevii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031184.1&rettype=gff3&retmode=text
+    file: NC_031184.1.gff3
+    sha256: 805fe81f5c4826f6ecd9835b46dfa308f4c6341a65bdd8d0d05dae605a3d4d2d
+    md5: 6413051e4c5527ad179f1119c45e3720
+    retrieved: "2026-12-07"

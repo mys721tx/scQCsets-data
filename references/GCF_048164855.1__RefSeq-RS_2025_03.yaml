@@ -1,0 +1,30 @@
+organism: Canis lupus baileyi
+taxid: 143281
+assembly:
+  accession: GCF_048164855.1
+  name: mCanLup2.hap1
+  aliases: [GCA_048164855.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM107089.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143281/GCF_048164855.1-RS_2025_03/GCF_048164855.1_mCanLup2.hap1_genomic.gff.gz
+    md5: 46b2e29b9a9d287f3d630864cd46b3df
+    sha256: e5830e8ef82dbfa0f9675b9773708a69f1b13229e6db21495dc97055ee5a4d47
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143281/GCF_048164855.1-RS_2025_03/GCF_048164855.1_mCanLup2.hap1_assembly_report.txt
+    md5: 4aa590e8353b673f096a6e7858ef5ca8
+    sha256: 9e3b1577796bc81719cc22c5b10cf5c5128517e4d0ffa88ca8f27efa511e2495
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/143281/GCF_048164855.1-RS_2025_03/GCF_048164855.1_mCanLup2.hap1_protein.faa.gz
+    md5: 61600d70ebe046d15bcfbca531ec6df4
+    sha256: 1393dd3733713168a8505ceebff43379522d069ca9152b321dab88187c1fbb38
+    retrieved: "2026-12-06"

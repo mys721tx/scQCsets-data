@@ -1,0 +1,21 @@
+organism: Anoplolepis gracilipes
+taxid: 354296
+assembly:
+  accession: NC_039576.1
+  name: NC_039576.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039576.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anoplolepis gracilipes voucher Ano062 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039576.1&rettype=gff3&retmode=text
+    file: NC_039576.1.gff3
+    sha256: 912da7233622310aeb911090556c9a72c915823bb59c34e0f7e12c3717e36e4e
+    md5: 9a04e0d9da6dfa8e41a83a1b0198ada1
+    retrieved: "2026-12-07"

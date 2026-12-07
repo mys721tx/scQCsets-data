@@ -1,0 +1,28 @@
+organism: Dendronephthya gigantea
+taxid: 151771
+assembly:
+  accession: GCF_004324835.1
+  name: DenGig_1.0
+  aliases: [GCA_004324835.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_013573.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/151771/100/GCF_004324835.1_DenGig_1.0/GCF_004324835.1_DenGig_1.0_genomic.gff.gz
+    md5: dcd6f76ae98384beb052dc8130a5ce75
+    sha256: 6433a0c442876d515030182578b30eae7d5fb150c6ab48a55f5440e847e55fae
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/151771/100/GCF_004324835.1_DenGig_1.0/GCF_004324835.1_DenGig_1.0_assembly_report.txt
+    md5: 05a1bae7a96a130543fceab1b026b930
+    sha256: ed39d367df8b6e3db4c4bbfd503bfbf78e09fc27605847a87f40d47a7e26c1df
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/151771/100/GCF_004324835.1_DenGig_1.0/GCF_004324835.1_DenGig_1.0_protein.faa.gz
+    md5: 7f7c9f7f41429a9fb2d6721ebddeb3b8
+    sha256: aa32a2e54b057fc20b26590481803eb8a7a82498ec449e641d12b9b5014ca713
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Scyliorhinus torazame
+taxid: 75743
+assembly:
+  accession: GCF_047496885.1
+  name: sScyTor2.1
+  aliases: [GCA_047496885.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75743/GCF_047496885.1-RS_2025_03/GCF_047496885.1_sScyTor2.1_genomic.gff.gz
+    md5: 873542aef6ee5196430e68b1550835bb
+    sha256: 7122241b743829556abb458a91308fbeead003e37ddff5701a85b2c69f3a95d0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75743/GCF_047496885.1-RS_2025_03/GCF_047496885.1_sScyTor2.1_assembly_report.txt
+    md5: 48eef4d990434338f1f5daba69e84859
+    sha256: 302bcc6a5bf4f1458e1198b22d426290d4e42e1dbbeaf2b0c2e6ec22db12f759
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/75743/GCF_047496885.1-RS_2025_03/GCF_047496885.1_sScyTor2.1_protein.faa.gz
+    md5: 62c0f9fe96a6fc8f65cfea1fdf9b4888
+    sha256: 03c23f844d053e4109397527d9fa16bf9cee708e98ef3d40101210289e578836
+    retrieved: "2026-12-07"

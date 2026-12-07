@@ -1,0 +1,21 @@
+organism: Epinephelus lanceolatus
+taxid: 310571
+assembly:
+  accession: NC_011715.1
+  name: NC_011715.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_011715.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Epinephelus lanceolatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_011715.1&rettype=gff3&retmode=text
+    file: NC_011715.1.gff3
+    sha256: 11e3c10becf80440593c73350aea7f343eedf2d0db9d4377f646445ea9c165cf
+    md5: 2c6878bd50167c023080dd2aff6f5b86
+    retrieved: "2026-12-07"

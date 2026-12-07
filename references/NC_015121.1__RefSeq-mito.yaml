@@ -1,0 +1,21 @@
+organism: Vigna radiata
+taxid: 157791
+assembly:
+  accession: NC_015121.1
+  name: NC_015121.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015121.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vigna radiata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015121.1&rettype=gff3&retmode=text
+    file: NC_015121.1.gff3
+    sha256: 56e33960a7f79a2c1b53825b6b8e3f3a8cc34f4ad83fcaa80ebe4c042b35ce84
+    md5: 1c5cd50f0483479867c6ecb83211ede7
+    retrieved: "2026-12-07"

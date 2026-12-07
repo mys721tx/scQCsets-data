@@ -1,0 +1,28 @@
+organism: Anomaloglossus baeobatrachus
+taxid: 238106
+assembly:
+  accession: GCF_048569485.1
+  name: aAnoBae1.hap1
+  aliases: [GCA_048569485.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: NC_030054.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/238106/GCF_048569485.1-RS_2025_07/GCF_048569485.1_aAnoBae1.hap1_genomic.gff.gz
+    md5: 21d989dded156c9cff4c30ab5503e54e
+    sha256: d612058ee02650ed802a7be323f491239825a1ac8f83736d96d6d0a278b3db20
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/238106/GCF_048569485.1-RS_2025_07/GCF_048569485.1_aAnoBae1.hap1_assembly_report.txt
+    md5: 85f29c76a6f1c8d9863e863cfb35c593
+    sha256: 56661dcf2eda826767b41b6e8008a242d766241908a286da4bd519482f45828e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/238106/GCF_048569485.1-RS_2025_07/GCF_048569485.1_aAnoBae1.hap1_protein.faa.gz
+    md5: 9e5b8cb649b47781500a8ac90c3b2422
+    sha256: f50b5f04897578e29280b806ea490d6d6a8812fa4881e5baec8a5b4683868881
+    retrieved: "2026-12-07"

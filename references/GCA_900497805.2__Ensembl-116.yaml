@@ -1,0 +1,32 @@
+organism: Vombatus ursinus
+taxid: 29139
+assembly:
+  accession: GCA_900497805.2
+  name: bare-nosed_wombat_genome_assembly
+  aliases: [GCF_900497805.2]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/vombatus_ursinus/Vombatus_ursinus.bare-nosed_wombat_genome_assembly.116.gff3.gz
+    sum: 36522 11304
+    sha256: d5646d4774c156013cf36a77fee0c2629f82fb7e05c4dd2cf2e82ebb8f2baf92
+    md5: cd88ad79c4066208e16924584feca348
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/900/497/805/GCA_900497805.2_bare-nosed_wombat_genome_assembly/GCA_900497805.2_bare-nosed_wombat_genome_assembly_assembly_report.txt
+    md5: fba4d54c4865ca5d091c685d7f43d4fd
+    sha256: 7220c5546e73f3b4a9644f59fb0c82224fa91ffc4153040069e8fbc0046e0394
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/vombatus_ursinus/pep/Vombatus_ursinus.bare-nosed_wombat_genome_assembly.pep.all.fa.gz
+    sum: 57068 8671
+    sha256: 9781370d8138f8bc9b2be6bf604251cd538eebabd263e44baca9f2cd8dc5b2cf
+    md5: 50b8979b87559614756a5c472fcf467e
+    retrieved: "2026-12-06"

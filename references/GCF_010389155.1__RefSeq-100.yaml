@@ -1,0 +1,31 @@
+organism: Erigeron canadensis
+taxid: 72917
+assembly:
+  accession: GCF_010389155.1
+  name: C_canadensis_v1
+  aliases: [GCA_010389155.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+plastid: NC_046789.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72917/100/GCF_010389155.1_C_canadensis_v1/GCF_010389155.1_C_canadensis_v1_genomic.gff.gz
+    md5: 7d34ea13db944e706c05c0f0b2cd0241
+    sha256: 5960083e0e2676871cfa2026376006ef9956bc7de72088721e46ec2a81eb4db1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72917/100/GCF_010389155.1_C_canadensis_v1/GCF_010389155.1_C_canadensis_v1_assembly_report.txt
+    md5: fea3752bc1ead035403680d2085d2b3b
+    sha256: 39298ea631ccdfbc3ad9ff45a5105b87c2b66a64147fb71a80dcc8f9dd14b21b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/72917/100/GCF_010389155.1_C_canadensis_v1/GCF_010389155.1_C_canadensis_v1_protein.faa.gz
+    md5: 7251ade4728ce8e649b8fc655ffb153a
+    sha256: 3fdbd0ab20522938cc87b8ab591da6eef04b5854869c36876ddb33306478411d
+    retrieved: "2026-12-07"

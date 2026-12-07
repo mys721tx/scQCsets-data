@@ -1,0 +1,30 @@
+organism: Astatotilapia calliptera
+taxid: 8154
+assembly:
+  accession: GCF_964374335.1
+  name: fAstCal68.1
+  aliases: [GCA_964374335.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ206514.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8154/GCF_964374335.1-RS_2026_02/GCF_964374335.1_fAstCal68.1_genomic.gff.gz
+    md5: 95e10694b813741f5c4d57e4a51d504c
+    sha256: e7961a86e295c7081ef9c9e66fee9fa328146b488ca728c740217a47c267b1e4
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8154/GCF_964374335.1-RS_2026_02/GCF_964374335.1_fAstCal68.1_assembly_report.txt
+    md5: 5dc61cdd4d0f7b8f841f8cf233aafe93
+    sha256: b2db5d2a7fb3a2ccc38282cc70ef71632b425c995de7e8306439aefbeb4cca97
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8154/GCF_964374335.1-RS_2026_02/GCF_964374335.1_fAstCal68.1_protein.faa.gz
+    md5: d8cd5b961d0371c291de665104866226
+    sha256: 2c19a0c6d99d6ac685008be6d3ce81d65754f2f21031ebd3d7aafc2127f4d05f
+    retrieved: "2026-12-06"

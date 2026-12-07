@@ -1,0 +1,30 @@
+organism: Dendrobates tinctorius
+taxid: 92724
+assembly:
+  accession: GCF_039654945.1
+  name: ASM3965494v1
+  aliases: [GCA_039654945.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/92724/GCF_039654945.1-RS_2025_04/GCF_039654945.1_ASM3965494v1_genomic.gff.gz
+    md5: 847e90b303ccb4af34126fadf626e3e3
+    sha256: 2e6b38c8c953c9ff6a597976dd94d3abd90e6c4173f86f3aa034a690009c69fd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/92724/GCF_039654945.1-RS_2025_04/GCF_039654945.1_ASM3965494v1_assembly_report.txt
+    md5: e8003c3c42cd4713c8992d53a96e8929
+    sha256: f1460a79a501d5f360f5bcfb609cf17345df794e21c3352f2a7359ac45515fa5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/92724/GCF_039654945.1-RS_2025_04/GCF_039654945.1_ASM3965494v1_protein.faa.gz
+    md5: d4833d2271a2d35c02791a4d3d7124c2
+    sha256: 801099ee0101e3f9157dc7e472f0dfaf2220d83bcf33fd6d37f8340eb5119ca1
+    retrieved: "2026-12-07"

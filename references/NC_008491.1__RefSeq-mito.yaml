@@ -1,0 +1,21 @@
+organism: Muntiacus reevesi micrurus
+taxid: 256803
+assembly:
+  accession: NC_008491.1
+  name: NC_008491.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008491.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Muntiacus reevesi micrurus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008491.1&rettype=gff3&retmode=text
+    file: NC_008491.1.gff3
+    sha256: f7393d33edbaa3c5b0ec2f0366ccb24d1e14bfe3e2c5fd9d44c2297432d38cb7
+    md5: 16d073cd11a9bd3d202dd1d3ff78798d
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Culex pipiens pipiens
+taxid: 38569
+assembly:
+  accession: NC_015079.1
+  name: NC_015079.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015079.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Culex pipiens pipiens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015079.1&rettype=gff3&retmode=text
+    file: NC_015079.1.gff3
+    sha256: c1f79e234bdc65d14dafcf8f4053fda527565e3c7d06f5390b608e3a50bf87a9
+    md5: af389ec4e26fa7820f27258a1ae3ef0f
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Sorex araneus
+taxid: 42254
+assembly:
+  accession: GCF_027595985.1
+  name: mSorAra2.pri
+  aliases: [GCA_027595985.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM050753.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42254/GCF_027595985.1-RS_2023_04/GCF_027595985.1_mSorAra2.pri_genomic.gff.gz
+    md5: 32993153a5fb7af563f1b4fbe4350a51
+    sha256: 2977b27c1deec5764fd4081200e759e5bf8de2c79e6548afb234611cfe68be00
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42254/GCF_027595985.1-RS_2023_04/GCF_027595985.1_mSorAra2.pri_assembly_report.txt
+    md5: 59ce31a633d6e4ba266e8e63716f0487
+    sha256: e0ad73fcb1a2db840ca3c96804131010b48f5872d4b8572bc251b740be995d6c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/42254/GCF_027595985.1-RS_2023_04/GCF_027595985.1_mSorAra2.pri_protein.faa.gz
+    md5: 7001b14afe4ce8d086a250fb5bb5b42e
+    sha256: 92a6ced5a1be6dd164c933c79e5d78297d06db64e0ba757d0656a39a0b77e6e2
+    retrieved: "2026-12-06"

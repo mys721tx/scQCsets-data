@@ -1,0 +1,30 @@
+organism: Lodderomyces oxycetoniae
+taxid: 497107
+assembly:
+  accession: GCF_023343755.2
+  name: ASM2334375v2
+  aliases: [GCA_023343755.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NC_022162.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_023343755.2-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/343/755/GCF_023343755.2_ASM2334375v2/GCF_023343755.2_ASM2334375v2_genomic.gff.gz
+    md5: 3bc16b82735f4f45a4d21a21e54a1b15
+    sha256: 21b0389afafb530b24fb158a8dcbfb45f7af2b16112a1dc9280a3fb13cb6eee9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/343/755/GCF_023343755.2_ASM2334375v2/GCF_023343755.2_ASM2334375v2_assembly_report.txt
+    md5: fb8bc4f2b87ebc20133f9f14567ddced
+    sha256: 78e131e134b06d1a76e57e65356a29bc6d31dd7c17f8bb9d0112a7f280668dd5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/343/755/GCF_023343755.2_ASM2334375v2/GCF_023343755.2_ASM2334375v2_protein.faa.gz
+    md5: a72d2e62eca6dc835c211bd5cf1957bd
+    sha256: 8baa7de858dcdab05e856e59ca11351f1469fe097ee7ca1ed0531f98171de876
+    retrieved: "2026-12-07"

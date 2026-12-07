@@ -1,0 +1,30 @@
+organism: Aspergillus sclerotioniger CBS 115572
+taxid: 1450535
+assembly:
+  accession: GCA_003184525.1
+  name: Aspscl1
+  aliases: [GCF_003184525.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_sclerotioniger_cbs_115572_gca_003184525/Aspergillus_sclerotioniger_cbs_115572_gca_003184525.Aspscl1.63.gff3.gz
+    sum: 54531 1696
+    sha256: b5f051147bf8eed005afa89b29aabb9e096fd768ff6fcf75b766ab9b47e5b028
+    md5: cfcd7d84142a8effbfc9e76033ca8165
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/184/525/GCA_003184525.1_Aspscl1/GCA_003184525.1_Aspscl1_assembly_report.txt
+    md5: fa076f0b4d1924a19d5ebc2ea2e41caf
+    sha256: 2dd3b10a057b002f3798bcf320d9889b4ae55cbef6b0ccac902de081f2a84cd7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_sclerotioniger_cbs_115572_gca_003184525/pep/Aspergillus_sclerotioniger_cbs_115572_gca_003184525.Aspscl1.pep.all.fa.gz
+    sum: 5310 3937
+    sha256: d29cb142c13762fed9e5313e5216715be4864e7516ce5dfe250c4d65fa9f37d8
+    md5: 122d9f6d2d96d8ba661ab886b478ca93
+    retrieved: "2026-12-07"

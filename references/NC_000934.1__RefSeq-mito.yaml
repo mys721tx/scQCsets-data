@@ -1,0 +1,21 @@
+organism: Loxodonta africana
+taxid: 9785
+assembly:
+  accession: NC_000934.1
+  name: NC_000934.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000934.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Loxodonta africana mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000934.1&rettype=gff3&retmode=text
+    file: NC_000934.1.gff3
+    sha256: 33e40e44494279b3e320fd91824dd7e5633002ae8c717602444909b5c16fb21d
+    md5: 91b0c5c0cc699bad8ccc8e72a5d04839
+    retrieved: "2026-12-06"

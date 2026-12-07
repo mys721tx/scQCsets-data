@@ -1,0 +1,32 @@
+organism: Panonychus citri
+taxid: 50023
+assembly:
+  accession: GCA_014898815.1
+  name: ASM1489881v1
+  aliases: [GCF_014898815.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/panonychus_citri_gca014898815v1rs/Panonychus_citri_gca014898815v1rs.ASM1489881v1.63.gff3.gz
+    sum: 37726 2842
+    sha256: f8a4f1836c0ba630c73769b996c06b89accbf2b5a8d0b104635c5aa4919a66a6
+    md5: 103b135801dbe29cdefc1c19db1f6a8d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/014/898/815/GCA_014898815.1_ASM1489881v1/GCA_014898815.1_ASM1489881v1_assembly_report.txt
+    md5: 345135e7aaabe3965a5ecbbb03d76d1e
+    sha256: dd9ad13fcd8f4ad6366e6288de93a80d284d7c861c3db92270f204fa56fcb912
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/panonychus_citri_gca014898815v1rs/pep/Panonychus_citri_gca014898815v1rs.ASM1489881v1.pep.all.fa.gz
+    sum: 13727 4454
+    sha256: 82c52b9d292989d1f67a31456184a4237f49d54af0926a00ea22053e3d6d222e
+    md5: dec6e5d75b0c09ceea9bba2c89d50101
+    retrieved: "2026-12-07"

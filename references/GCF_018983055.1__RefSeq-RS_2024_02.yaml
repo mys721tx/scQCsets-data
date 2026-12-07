@@ -1,0 +1,30 @@
+organism: Penaeus indicus
+taxid: 29960
+assembly:
+  accession: GCF_018983055.1
+  name: CIBA_Pind_1.3
+  aliases: [GCA_018983055.3]
+annotation:
+  source: RefSeq
+  release: RS_2024_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAGYIC010007856.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29960/GCF_018983055.1-RS_2024_02/GCF_018983055.1_CIBA_Pind_1.3_genomic.gff.gz
+    md5: bd2747f72b364999f25ad588818e6e6f
+    sha256: c1934afcb257ace27ea4cec025061b1c6f13aaebceb421297ea5a8b7b380c259
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29960/GCF_018983055.1-RS_2024_02/GCF_018983055.1_CIBA_Pind_1.3_assembly_report.txt
+    md5: 74ff296bde0465711e8d1c13a607f4ec
+    sha256: 1f605a9bfed5a0f16cf4e5799ea5b9ab408ad096e065fac3335d528ce3019db9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/29960/GCF_018983055.1-RS_2024_02/GCF_018983055.1_CIBA_Pind_1.3_protein.faa.gz
+    md5: fff0d5e10e33c3c298b752f9d8cc9c7f
+    sha256: a1e2257e205481c39a55daf7fb7f314e1e8ba3e72a4611462d0a85008afbfe95
+    retrieved: "2026-12-06"

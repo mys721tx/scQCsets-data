@@ -1,0 +1,21 @@
+organism: Trichoderma gamsii
+taxid: 398673
+assembly:
+  accession: NC_030218.1
+  name: NC_030218.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030218.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trichoderma gamsii strain KUC1747 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030218.1&rettype=gff3&retmode=text
+    file: NC_030218.1.gff3
+    sha256: 2d60e536af88191c3204b8175c601df640cc3a982ee03b292c75efd4b07e0071
+    md5: b20c36fb43e551a1cfc8f0e3840d27b9
+    retrieved: "2026-12-07"

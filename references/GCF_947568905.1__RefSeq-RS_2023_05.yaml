@@ -1,0 +1,30 @@
+organism: Ostrea edulis
+taxid: 37623
+assembly:
+  accession: GCF_947568905.1
+  name: xbOstEdul1.1
+  aliases: [GCA_947568905.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX387714.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37623/GCF_947568905.1-RS_2023_05/GCF_947568905.1_xbOstEdul1.1_genomic.gff.gz
+    md5: a93b7116b982e9aee1d055c863aaabab
+    sha256: cdae990ed71425dedd6f42a6d07b6b3319fe53a8493360eca5ff01878333cedb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37623/GCF_947568905.1-RS_2023_05/GCF_947568905.1_xbOstEdul1.1_assembly_report.txt
+    md5: 396cf7f4905ffeb2f95d1baffcd39652
+    sha256: 0f3744e43dacfab32e194b81f31e4da5a6b336503736ca9043ee2668d5bdf9b0
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/37623/GCF_947568905.1-RS_2023_05/GCF_947568905.1_xbOstEdul1.1_protein.faa.gz
+    md5: c282582c14019431d77e62c1a2de0243
+    sha256: 3516f0f1a2e581daa68b241f900b5cd9326c1c1b2af876ec498f4d3db9cde6a8
+    retrieved: "2026-12-06"

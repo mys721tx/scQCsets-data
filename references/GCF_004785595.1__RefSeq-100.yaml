@@ -1,0 +1,30 @@
+organism: Juglans microcarpa x Juglans regia
+taxid: 2249226
+assembly:
+  accession: GCF_004785595.1
+  name: Jm3101_v1.0
+  aliases: [GCA_004785595.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2249226/100/GCF_004785595.1_Jm3101_v1.0/GCF_004785595.1_Jm3101_v1.0_genomic.gff.gz
+    md5: 197fcf36c24e310ad322bd6b7a9d9501
+    sha256: 71346bdc5df3a7ce816339a1cfe62e6e58c8a9e531d091332d89e8f77e35634a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2249226/100/GCF_004785595.1_Jm3101_v1.0/GCF_004785595.1_Jm3101_v1.0_assembly_report.txt
+    md5: 440d5092dd5319451d0080df61f1d90a
+    sha256: bec840b7101936a23829f516bb8fb5ebcb3e4aea600100ebf39a13554bd4c813
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/2249226/100/GCF_004785595.1_Jm3101_v1.0/GCF_004785595.1_Jm3101_v1.0_protein.faa.gz
+    md5: ea79b3585c82a1c162307d4f019c2390
+    sha256: 7ee9361f55e4852e23a92d24913c9238c832e8c33a6fc967d3fde07178bbbbf9
+    retrieved: "2026-12-07"

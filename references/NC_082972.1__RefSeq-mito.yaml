@@ -1,0 +1,21 @@
+organism: Tripterygium wilfordii
+taxid: 458696
+assembly:
+  accession: NC_082972.1
+  name: NC_082972.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_082972.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Tripterygium wilfordii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_082972.1&rettype=gff3&retmode=text
+    file: NC_082972.1.gff3
+    sha256: 7dc74522d55009bc706cd21d90f206c6ec28727a3bccc3aa61d4aef014c59b06
+    md5: 8d4a4d15200251494c51c72291c1cfac
+    retrieved: "2026-12-07"

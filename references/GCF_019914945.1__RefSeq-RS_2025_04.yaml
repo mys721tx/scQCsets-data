@@ -1,0 +1,31 @@
+organism: Typha latifolia
+taxid: 4733
+assembly:
+  accession: GCF_019914945.1
+  name: TyphaL0001v2
+  aliases: [GCA_019914945.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: null
+plastid: NC_013823.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome JAAWWQ010000024.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4733/GCF_019914945.1-RS_2025_04/GCF_019914945.1_TyphaL0001v2_genomic.gff.gz
+    md5: cea8bbdb7f8537a2955938a44e0db9a2
+    sha256: 3ce4dcfde47a1aaaacfcc59effe5a83a90a7e93b0c51352530c82d0236afde52
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4733/GCF_019914945.1-RS_2025_04/GCF_019914945.1_TyphaL0001v2_assembly_report.txt
+    md5: bea4ba587b5b8be09d30bda6a2b363a5
+    sha256: 78b01e38a735ba1ba651df9a58c213849e9fc1327940e600a31f436645dfd8bb
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4733/GCF_019914945.1-RS_2025_04/GCF_019914945.1_TyphaL0001v2_protein.faa.gz
+    md5: 3409ba27770114602061cb003bde4f8d
+    sha256: dc7e6a95e6d42bb6a9b3ce22677e6860bba52256e3591e2e44b17cd29d8e336e
+    retrieved: "2026-12-06"

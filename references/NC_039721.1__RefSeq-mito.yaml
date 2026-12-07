@@ -1,0 +1,21 @@
+organism: Babesia duncani
+taxid: 323732
+assembly:
+  accession: NC_039721.1
+  name: NC_039721.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039721.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Babesia duncani isolate WA-1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039721.1&rettype=gff3&retmode=text
+    file: NC_039721.1.gff3
+    sha256: 6b6d9ff22fef781952373490602690dd471b76e6168d08f85553cd9511204507
+    md5: 126e525dd6df9b48d39e3406ab2689fe
+    retrieved: "2026-12-07"

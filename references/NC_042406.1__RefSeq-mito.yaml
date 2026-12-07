@@ -1,0 +1,21 @@
+organism: Lactuca saligna
+taxid: 75948
+assembly:
+  accession: NC_042406.1
+  name: NC_042406.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042406.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lactuca saligna strain CGN5271 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042406.1&rettype=gff3&retmode=text
+    file: NC_042406.1.gff3
+    sha256: 6eb170002c657ef96fc9efed82f2a12f0bf87e8812ac65e88d3b9bd430dc2d78
+    md5: 3c628ff9a724cd3527a661bad1e1be15
+    retrieved: "2026-12-07"

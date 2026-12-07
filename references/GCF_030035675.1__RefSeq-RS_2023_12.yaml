@@ -1,0 +1,30 @@
+organism: Rhineura floridana
+taxid: 261503
+assembly:
+  accession: GCF_030035675.1
+  name: rRhiFlo1.hap2
+  aliases: [GCA_030035675.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM057627.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/261503/GCF_030035675.1-RS_2023_12/GCF_030035675.1_rRhiFlo1.hap2_genomic.gff.gz
+    md5: d1f54846c43aa15371a80f2cd81c8e38
+    sha256: eec5ccccf4e95ca9d1afc86902002cd1583d09c4f7ad537835859a03b94ccc42
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/261503/GCF_030035675.1-RS_2023_12/GCF_030035675.1_rRhiFlo1.hap2_assembly_report.txt
+    md5: 8fa89f3fc01a118a008edecee9452c29
+    sha256: 5a0857e84a6ac4672fc4cfa5617de70918e339e02451f515910d34f8e4b5a1ad
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/261503/GCF_030035675.1-RS_2023_12/GCF_030035675.1_rRhiFlo1.hap2_protein.faa.gz
+    md5: 742041352394cde46e2d621b5461f04e
+    sha256: b981b4bce7b8bcc978c1e72dd0d61ca80c4139d8f844ac12e02ce0b0de2ccc26
+    retrieved: "2026-12-07"

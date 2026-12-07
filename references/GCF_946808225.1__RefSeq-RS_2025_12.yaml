@@ -1,0 +1,30 @@
+organism: Silurus aristotelis
+taxid: 933932
+assembly:
+  accession: GCF_946808225.1
+  name: fSilAri3.1
+  aliases: [GCA_946808225.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: NW_028148964.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_946808225.1-RS_2025_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/946/808/225/GCF_946808225.1_fSilAri3.1/GCF_946808225.1_fSilAri3.1_genomic.gff.gz
+    md5: d70fe7d7cd04c1efdfefd2ade3a51823
+    sha256: d6bf0608aaf40e58086e0b56b03e1a37a59edafd8e4e622c9e4e0275764cd5a9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/946/808/225/GCF_946808225.1_fSilAri3.1/GCF_946808225.1_fSilAri3.1_assembly_report.txt
+    md5: f89fdabed1deb2f8c5ae0485efc96671
+    sha256: 4b7ab7ffc6715be362773f770d535205e0f61384161f5312352755a2e4e996f4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/946/808/225/GCF_946808225.1_fSilAri3.1/GCF_946808225.1_fSilAri3.1_protein.faa.gz
+    md5: 7cb93b173df2aca111f2dd09e530edd7
+    sha256: ff05a1d702757e65f3dbf33ea567f96f7a664d61a1ff55addd4a7018d6bbe8d0
+    retrieved: "2026-12-07"

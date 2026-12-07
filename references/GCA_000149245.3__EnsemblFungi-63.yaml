@@ -1,0 +1,30 @@
+organism: Cryptococcus neoformans H99
+taxid: 235443
+assembly:
+  accession: GCA_000149245.3
+  name: CNA3
+  aliases: [GCF_000149245.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: MT
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/cryptococcus_neoformans_var_grubii_h99_gca_000149245/Cryptococcus_neoformans_var_grubii_h99_gca_000149245.CNA3.63.gff3.gz
+    sum: 14143 1766
+    sha256: 6de0e2129346df0e5fe54dc926133abc50f34c681c87c696180004876d1034db
+    md5: 57f6279d491d3fe1d95f026461d2b0bb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/149/245/GCA_000149245.3_CNA3/GCA_000149245.3_CNA3_assembly_report.txt
+    md5: e6a4c32a6159ebe33ebfff28105afa09
+    sha256: fd7136860a9e8767eb058f93cc657ee456270d817d4dd21a91c604d296d826e1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/cryptococcus_neoformans_var_grubii_h99_gca_000149245/pep/Cryptococcus_neoformans_var_grubii_h99_gca_000149245.CNA3.pep.all.fa.gz
+    sum: 48439 2507
+    sha256: 67fc83bd73c3996c06d9086c34f60f98c6cd0d94dfbf3b736bd4db83f05173de
+    md5: ef957815e7d2c61c7689742c4970b3ed
+    retrieved: "2026-12-06"

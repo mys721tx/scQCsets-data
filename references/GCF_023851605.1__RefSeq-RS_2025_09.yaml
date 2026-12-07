@@ -1,0 +1,30 @@
+organism: Tamandua tetradactyla
+taxid: 48850
+assembly:
+  accession: GCF_023851605.1
+  name: mTamTet1.pri
+  aliases: [GCA_023851605.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM043432.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48850/GCF_023851605.1-RS_2025_09/GCF_023851605.1_mTamTet1.pri_genomic.gff.gz
+    md5: 15a33288c79ccefee2c0c62359b0726f
+    sha256: 21ec1c6c2e1c8052b0991ea3fc1df78a07e2c5614ce91c18a1eafa00e52b40a5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48850/GCF_023851605.1-RS_2025_09/GCF_023851605.1_mTamTet1.pri_assembly_report.txt
+    md5: 16efdcfaf8849634b051262f8878c814
+    sha256: 27bf8351e540d7586512123ca36b33f7aefc7d4075ab31fcceb5f8e95cd8ccd1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48850/GCF_023851605.1-RS_2025_09/GCF_023851605.1_mTamTet1.pri_protein.faa.gz
+    md5: 0c3da58b0411bf960a233b8aa25b40ae
+    sha256: 716424ea17b31a33017a20ffcfd4dd93631ce4ab33d8251a747e588955923c73
+    retrieved: "2026-12-07"

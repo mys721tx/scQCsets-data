@@ -1,0 +1,21 @@
+organism: Camelus bactrianus
+taxid: 9837
+assembly:
+  accession: NC_009628.2
+  name: NC_009628.2
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009628.2
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Camelus bactrianus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009628.2&rettype=gff3&retmode=text
+    file: NC_009628.2.gff3
+    sha256: 06a3075a4e90741eafcdd92eb1ed243fcb5df6ef399f68889665278e3709dac5
+    md5: ab0d4dc7b7bc702d7ea9948215437859
+    retrieved: "2026-12-06"

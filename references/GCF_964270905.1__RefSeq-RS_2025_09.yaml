@@ -1,0 +1,31 @@
+organism: Leucopleurus acutus
+taxid: 3371109
+assembly:
+  accession: GCF_964270905.1
+  name: mLagAcu1.hap1.1
+  aliases: [GCA_964270905.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_964270905.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ185479.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/270/905/GCF_964270905.1_mLagAcu1.hap1.1/GCF_964270905.1_mLagAcu1.hap1.1_genomic.gff.gz
+    md5: 337203a24af30468fa00711961c47611
+    sha256: 4555932d901fde5d61279f0b57ff7f2a0b69ebb01746b183d981e557f308241a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/270/905/GCF_964270905.1_mLagAcu1.hap1.1/GCF_964270905.1_mLagAcu1.hap1.1_assembly_report.txt
+    md5: 249184ce13a86ce0fea35fbfd64eadda
+    sha256: bdbce2aab43a1cd082366d3bcc3a2c0ac701e3229c47ddc1a047e6f0a766ba51
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/964/270/905/GCF_964270905.1_mLagAcu1.hap1.1/GCF_964270905.1_mLagAcu1.hap1.1_protein.faa.gz
+    md5: 9d29ab0b04da0181adfc33ad86b8146e
+    sha256: 4b932e99e6f17cd5e9bad9660a5c9484991146fb3fe64c61264c3b1db73ce053
+    retrieved: "2026-12-07"

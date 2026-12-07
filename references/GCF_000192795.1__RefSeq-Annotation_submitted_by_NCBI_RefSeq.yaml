@@ -1,0 +1,31 @@
+organism: Vavraia culicis subsp. floridensis
+taxid: 948595
+assembly:
+  accession: GCF_000192795.1
+  name: Vavr_culi_floridensis_V1
+  aliases: [GCA_000192795.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/192/795/GCF_000192795.1_Vavr_culi_floridensis_V1/GCF_000192795.1_Vavr_culi_floridensis_V1_genomic.gff.gz
+    md5: 83226e018fab76c119eabf374274a871
+    sha256: 00fb35dc435f86ec42b5a2045bc25f017a5e7fc41fbbac51fd0a83f958afd3c7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/192/795/GCF_000192795.1_Vavr_culi_floridensis_V1/GCF_000192795.1_Vavr_culi_floridensis_V1_assembly_report.txt
+    md5: e730a1a91d2371cff27815a1be520b90
+    sha256: 952e3021e539da2b1d78dc821e15dbb726ba21647c17b8bbfaac88188c7d56de
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/192/795/GCF_000192795.1_Vavr_culi_floridensis_V1/GCF_000192795.1_Vavr_culi_floridensis_V1_protein.faa.gz
+    md5: 27a3cd1caea0e9eecd119d01f1d5d2db
+    sha256: efbc5700e4b86a46d8ea2832af6fdafca6ea7b70150a66ac2ec48f988d48dd11
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Pneumocystis jirovecii
+taxid: 42068
+assembly:
+  accession: NC_020331.1
+  name: NC_020331.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020331.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pneumocystis jirovecii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020331.1&rettype=gff3&retmode=text
+    file: NC_020331.1.gff3
+    sha256: 32b5f18a0abc11d35ca936aa1ee43f2f9f2928de4731cf424cdee19648851cf3
+    md5: d8d0eb9fc8654f903ea7e09d681cf2d3
+    retrieved: "2026-12-06"

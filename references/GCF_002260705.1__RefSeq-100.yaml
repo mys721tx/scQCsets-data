@@ -1,0 +1,28 @@
+organism: Seriola dumerili
+taxid: 41447
+assembly:
+  accession: GCF_002260705.1
+  name: Sdu_1.0
+  aliases: [GCA_002260705.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_016870.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41447/100/GCF_002260705.1_Sdu_1.0/GCF_002260705.1_Sdu_1.0_genomic.gff.gz
+    md5: ea190b28d9d393f6d131d1102ad2d151
+    sha256: 833a97941f2de697c30d0ed416a582d3db0e717f30551192e461504ed418f72a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41447/100/GCF_002260705.1_Sdu_1.0/GCF_002260705.1_Sdu_1.0_assembly_report.txt
+    md5: c2dedc36c51def0c243c1ec5398499fe
+    sha256: c4f4ee1215efd8963d7b9a17004490a99d687466bb0713009ecf1a574a52d394
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/41447/100/GCF_002260705.1_Sdu_1.0/GCF_002260705.1_Sdu_1.0_protein.faa.gz
+    md5: bf4f872ffa97c5ff359ca422c32423c8
+    sha256: 46bae9388c13c331565001d264cea57912bfd27434931b318c4161923459f797
+    retrieved: "2026-12-06"

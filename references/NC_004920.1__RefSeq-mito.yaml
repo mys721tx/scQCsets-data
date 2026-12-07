@@ -1,0 +1,21 @@
+organism: Chrysochloris asiatica
+taxid: 185453
+assembly:
+  accession: NC_004920.1
+  name: NC_004920.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_004920.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chrysochloris asiatica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_004920.1&rettype=gff3&retmode=text
+    file: NC_004920.1.gff3
+    sha256: 57146ccb89fd08d0c0e180508c55977d5da3ffe202c4610458674264141c6fbe
+    md5: 31e31e40d720631620482d2e629b89e6
+    retrieved: "2026-12-07"

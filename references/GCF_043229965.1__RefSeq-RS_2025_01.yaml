@@ -1,0 +1,28 @@
+organism: Drosophila suzukii
+taxid: 28584
+assembly:
+  accession: GCF_043229965.1
+  name: CBGP_Dsuzu_IsoJpt1.0
+  aliases: [GCA_043229965.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_01
+mito: NC_060762.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28584/GCF_043229965.1-RS_2025_01/GCF_043229965.1_CBGP_Dsuzu_IsoJpt1.0_genomic.gff.gz
+    md5: d9add87f8c8a7a33a842cbe3325c97e0
+    sha256: f3104b3ad274ec705b9831463a1c36136544822f29360637c9ac1b3c9c703185
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28584/GCF_043229965.1-RS_2025_01/GCF_043229965.1_CBGP_Dsuzu_IsoJpt1.0_assembly_report.txt
+    md5: 45b8ccafc4432ed73d5b7b8f0ddd657f
+    sha256: c82de853864cfaf5b11b7c89d2f76f4d1edcdac406815ef4a905a0b9e052bb47
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/28584/GCF_043229965.1-RS_2025_01/GCF_043229965.1_CBGP_Dsuzu_IsoJpt1.0_protein.faa.gz
+    md5: f4a861943bff6dd09c8f7d520cdb5ea2
+    sha256: 9af06946b53db5c5f792eaae23c74036c4fbaca6cc3c0c55d50d77a91f7c8205
+    retrieved: "2026-12-06"

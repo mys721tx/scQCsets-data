@@ -1,0 +1,30 @@
+organism: Crocuta crocuta
+taxid: 9678
+assembly:
+  accession: GCF_008692635.1
+  name: BGI_CrCroc_1.0
+  aliases: [GCA_008692635.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM018432.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9678/GCF_008692635.1-RS_2025_11/GCF_008692635.1_BGI_CrCroc_1.0_genomic.gff.gz
+    md5: f132906fb9699acae893080f149d1da4
+    sha256: 8526db602299e84e7900c8c0a5f2c82746503fc2dc6c986985e1e491bdddfc29
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9678/GCF_008692635.1-RS_2025_11/GCF_008692635.1_BGI_CrCroc_1.0_assembly_report.txt
+    md5: 63974fc478c1f4917baa3120fe81685a
+    sha256: e02c0ad8785cb2bbbd71617e4e43b46512d2b729da46ad61932a47a3bc580d39
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9678/GCF_008692635.1-RS_2025_11/GCF_008692635.1_BGI_CrCroc_1.0_protein.faa.gz
+    md5: c51ca8a7014ca918064d178dd3050a18
+    sha256: 10e993c49f754b7ba3cf988b76046a3ae07aa59de3d2c759173fa3acdbeeb35d
+    retrieved: "2026-12-06"

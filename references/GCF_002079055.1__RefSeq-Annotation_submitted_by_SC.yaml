@@ -1,0 +1,31 @@
+organism: Saccharomyces paradoxus
+taxid: 27291
+assembly:
+  accession: GCF_002079055.1
+  name: ASM207905v1
+  aliases: [GCA_002079055.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_SC
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by SC. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome CP020258.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/055/GCF_002079055.1_ASM207905v1/GCF_002079055.1_ASM207905v1_genomic.gff.gz
+    md5: ba318e8cd304f3a8693c41407a774c5a
+    sha256: a406137ddc4252c9fe999906b4be127c1c1036dbeba64e9ded97be763cd6b38f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/055/GCF_002079055.1_ASM207905v1/GCF_002079055.1_ASM207905v1_assembly_report.txt
+    md5: 9a5af7488b2761638a6e6aecfa1bef8b
+    sha256: 8ad59f9fb2106346cfc4b99da5a663937f0faeed93987f6b0e7fa7ff60a6e3e1
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/055/GCF_002079055.1_ASM207905v1/GCF_002079055.1_ASM207905v1_protein.faa.gz
+    md5: 65d3b9bacd3438f7740e9448420404d8
+    sha256: 8972c5d7ab6ba47a88bfb2e5063ebf7a668620a1ad0190d811bf1ed0c5f37399
+    retrieved: "2026-12-06"

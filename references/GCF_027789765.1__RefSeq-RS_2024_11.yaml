@@ -1,0 +1,30 @@
+organism: Dendropsophus ebraccatus
+taxid: 150705
+assembly:
+  accession: GCF_027789765.1
+  name: aDenEbr1.pat
+  aliases: [GCA_027789765.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150705/GCF_027789765.1-RS_2024_11/GCF_027789765.1_aDenEbr1.pat_genomic.gff.gz
+    md5: ba0ef76706aa6b61305bedf6650a075d
+    sha256: 3cfe1725b21edbfb10cd2a33affa7499ee7f7054f175c0bf64339e6367b70b60
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150705/GCF_027789765.1-RS_2024_11/GCF_027789765.1_aDenEbr1.pat_assembly_report.txt
+    md5: d0a22e63d34dae0f49caf74eb1a2f8c7
+    sha256: 97fffbaa52c72bfbad5b156af32641ebd6c6fbe2b9d548b775813437ef69842d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/150705/GCF_027789765.1-RS_2024_11/GCF_027789765.1_aDenEbr1.pat_protein.faa.gz
+    md5: f17e3e967674a534e513882d79620402
+    sha256: 4fe9ec70e45c6a403642c9aa0f8c55f15a7b6e7cc69a26c64dad4dd284f84e79
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Peromyscus maniculatus bairdii
+taxid: 230844
+assembly:
+  accession: GCF_049852395.1
+  name: HU_Pman_BW_mat_3.1
+  aliases: [GCA_049852395.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NC_039921.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/230844/GCF_049852395.1-RS_2025_08/GCF_049852395.1_HU_Pman_BW_mat_3.1_genomic.gff.gz
+    md5: c9879ba7f55ad0eb5c595d81a489299e
+    sha256: d9e41e3418b77ad858ea031edd1075182b3e55e4d41259e70bcc3be659fab019
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/230844/GCF_049852395.1-RS_2025_08/GCF_049852395.1_HU_Pman_BW_mat_3.1_assembly_report.txt
+    md5: 4100d0cf5b2cb9150a8add69e2b04124
+    sha256: 110e9588f3b6fec85749016096ae69b81bdbc3dc59d67187b4d5a7cf10deaaae
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/230844/GCF_049852395.1-RS_2025_08/GCF_049852395.1_HU_Pman_BW_mat_3.1_protein.faa.gz
+    md5: 287eee7bd807beb5ff451f66bcf7a341
+    sha256: 5d3914c4f551dac133530334d18d34289cb1460853457fb09917813b26f0a96d
+    retrieved: "2026-12-06"

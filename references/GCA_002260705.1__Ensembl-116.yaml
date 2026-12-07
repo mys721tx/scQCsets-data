@@ -1,0 +1,32 @@
+organism: Seriola dumerili
+taxid: 41447
+assembly:
+  accession: GCA_002260705.1
+  name: Sdu_1.0
+  aliases: [GCF_002260705.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/seriola_dumerili/Seriola_dumerili.Sdu_1.0.116.gff3.gz
+    sum: 14369 11170
+    sha256: e1a3aeb998166b6f9462c2849b351b412bf2b2c36d1af71d48c24211cee478ed
+    md5: 6349ede9fae8b2bb5603e11402eaba91
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/260/705/GCA_002260705.1_Sdu_1.0/GCA_002260705.1_Sdu_1.0_assembly_report.txt
+    md5: c2dedc36c51def0c243c1ec5398499fe
+    sha256: c4f4ee1215efd8963d7b9a17004490a99d687466bb0713009ecf1a574a52d394
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/seriola_dumerili/pep/Seriola_dumerili.Sdu_1.0.pep.all.fa.gz
+    sum: 59841 9852
+    sha256: e9af34273b0260cabdf8d4f4e8111bb51020dbdc6e3597b31b8d3f9692143f73
+    md5: 2e998dda00d0252d28e8941a0541e739
+    retrieved: "2026-12-06"

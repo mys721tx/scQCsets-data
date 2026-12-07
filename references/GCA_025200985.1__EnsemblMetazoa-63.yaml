@@ -1,0 +1,30 @@
+organism: Drosophila gunungcola
+taxid: 103775
+assembly:
+  accession: GCA_025200985.1
+  name: Dgunungcola_SK_2
+  aliases: [GCF_025200985.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/drosophila_gunungcola_gca025200985v1rs/Drosophila_gunungcola_gca025200985v1rs.Dgunungcola_SK_2.63.gff3.gz
+    sum: 43998 4597
+    sha256: 171e5c019450c78bba5cda0a73bd65f9e8ee13b92e2e89908efa85bd4d3b42e9
+    md5: 3e07e2dce3ffcdd98c7c2d17582b96e7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/025/200/985/GCA_025200985.1_Dgunungcola_SK_2/GCA_025200985.1_Dgunungcola_SK_2_assembly_report.txt
+    md5: 009c89beb4cf859986d9e64b68fdad5e
+    sha256: 4dc2480ba631211ff8736a99a48edace44c1cb8df7355a3aed97440e80715a68
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/drosophila_gunungcola_gca025200985v1rs/pep/Drosophila_gunungcola_gca025200985v1rs.Dgunungcola_SK_2.pep.all.fa.gz
+    sum: 58772 6078
+    sha256: ea3292228a27393b80b55388ad3470ee5f700b5bdf0a851773d6906cc5c25ef6
+    md5: b1156ed2d9889b476d96b713dea8684c
+    retrieved: "2026-12-07"

@@ -1,0 +1,33 @@
+organism: Rhinopithecus bieti
+taxid: 61621
+assembly:
+  accession: GCA_001698545.1
+  name: ASM169854v1
+  aliases: []
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+  - Ensembl annotates GCA_001698545.1. The RefSeq assembly pairs with GCA_001698545.2. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/rhinopithecus_bieti/Rhinopithecus_bieti.ASM169854v1.116.gff3.gz
+    sum: 28324 15323
+    sha256: 4b6ed80fe12f21ea7b55aada533a97281b39f153be98563b693c319410c75183
+    md5: a01daf75043a257e477d2d27f92166af
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/698/545/GCA_001698545.1_ASM169854v1/GCA_001698545.1_ASM169854v1_assembly_report.txt
+    md5: 097f0db79757dc06443ae347dad4c6e8
+    sha256: 189f4dc016e77e80cf7ee1d48900a80c7da7973e2cb1448abbac120e8304fa50
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/rhinopithecus_bieti/pep/Rhinopithecus_bieti.ASM169854v1.pep.all.fa.gz
+    sum: 33815 9255
+    sha256: 7a12593de599dd173e8b8cd93d5931b59242aadceca7f8f506340aca8f041fd9
+    md5: b970963d9fcc7b1cf03b580c2e850ec1
+    retrieved: "2026-12-07"

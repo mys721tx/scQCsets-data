@@ -1,0 +1,30 @@
+organism: Leuciscus leuciscus
+taxid: 58325
+assembly:
+  accession: GCF_965113295.1
+  name: fLeuLeu2.hap1.1
+  aliases: [GCA_965113295.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: NW_028117713.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965113295.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/113/295/GCF_965113295.1_fLeuLeu2.hap1.1/GCF_965113295.1_fLeuLeu2.hap1.1_genomic.gff.gz
+    md5: dec5ed34776719fc70c2dd7086ccfdbc
+    sha256: 239313480cf8424620e2c298df9fa990440b11d0fb469129ff66ca3aed45e5c6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/113/295/GCF_965113295.1_fLeuLeu2.hap1.1/GCF_965113295.1_fLeuLeu2.hap1.1_assembly_report.txt
+    md5: 1311bdb3bd1ecc6b67d669a88d5bb85c
+    sha256: d57e4653ea049db1c53e3cdd27cecff7d58cb1a49c70937d39cac30924d604ac
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/113/295/GCF_965113295.1_fLeuLeu2.hap1.1/GCF_965113295.1_fLeuLeu2.hap1.1_protein.faa.gz
+    md5: aa19f7fdcb4e6eeda048b30cd9fa419d
+    sha256: a03ceabebe0a08146e4794b34c6b35a0b3eadddb03135ad9cbb597e6dc61e6a2
+    retrieved: "2026-12-07"

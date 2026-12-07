@@ -1,0 +1,21 @@
+organism: Hypomesus nipponensis
+taxid: 182223
+assembly:
+  accession: NC_015242.1
+  name: NC_015242.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015242.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Hypomesus nipponensis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015242.1&rettype=gff3&retmode=text
+    file: NC_015242.1.gff3
+    sha256: b1101c515d6a2a49910ac9b13b77a3bbe431062032cf9c626911b92656ab4a97
+    md5: e57dd33c692d7f620308f98b5b916fb1
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Penicillium rubens
+taxid: 1108849
+assembly:
+  accession: GCF_028828025.1
+  name: ASM2882802v1
+  aliases: [GCA_028828025.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: NW_026890603.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_028828025.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/025/GCF_028828025.1_ASM2882802v1/GCF_028828025.1_ASM2882802v1_genomic.gff.gz
+    md5: df59c15a320688b1b9c1d00be074853f
+    sha256: 9f43d384faddfbe8db38e699544370b171b8c5503fd8343f6eb34a1923278fbf
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/025/GCF_028828025.1_ASM2882802v1/GCF_028828025.1_ASM2882802v1_assembly_report.txt
+    md5: 46b42fedebeb7afa17e2f4c3a27366c5
+    sha256: b074f890d5a912a4f4ea92d61fb15c880acf6d64ff2a89d65a1bf11a62868811
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/028/828/025/GCF_028828025.1_ASM2882802v1/GCF_028828025.1_ASM2882802v1_protein.faa.gz
+    md5: 48af31c10bcd8ce47fc67cff5eeee104
+    sha256: 834f8973ef7603f5466e1411496c422691c58b235aa0ad4983ac5230ce1ef021
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Ochotona princeps
+taxid: 9978
+assembly:
+  accession: GCF_030435755.1
+  name: mOchPri1.hap1
+  aliases: [GCA_030435755.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM059820.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9978/GCF_030435755.1-RS_2023_07/GCF_030435755.1_mOchPri1.hap1_genomic.gff.gz
+    md5: abaae509bc805ca0747a7dbffb45d49d
+    sha256: e3eac3203acb21d7fdb40859a5268afed2e770dacabde024ad9710a9bac52440
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9978/GCF_030435755.1-RS_2023_07/GCF_030435755.1_mOchPri1.hap1_assembly_report.txt
+    md5: ab9aa4eafe54963b360557ce1b58731c
+    sha256: a0e36718dad897d7ae271223b42108307c704334feda94ace853585c44309b63
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9978/GCF_030435755.1-RS_2023_07/GCF_030435755.1_mOchPri1.hap1_protein.faa.gz
+    md5: 34e8e901f6a913818a179cc23bc66188
+    sha256: 1255a8f0cedb46b64f19daf171401bde06743fcf8c8eaa515feef8313e8e1521
+    retrieved: "2026-12-06"

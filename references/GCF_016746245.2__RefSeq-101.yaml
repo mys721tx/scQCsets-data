@@ -1,0 +1,30 @@
+organism: Drosophila santomea
+taxid: 129105
+assembly:
+  accession: GCF_016746245.2
+  name: Prin_Dsan_1.1
+  aliases: [GCA_016746245.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM028611.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129105/101/GCF_016746245.2_Prin_Dsan_1.1/GCF_016746245.2_Prin_Dsan_1.1_genomic.gff.gz
+    md5: 0ec04442783ae33062ee273e0435ad0b
+    sha256: 1c3cd290ad2f1bc054f353e73192a7fea00c31834bc17e1f801c1936367472a3
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129105/101/GCF_016746245.2_Prin_Dsan_1.1/GCF_016746245.2_Prin_Dsan_1.1_assembly_report.txt
+    md5: 6fec9673a0ca5d238291bb67a647ce8a
+    sha256: f49bc00a1c1a99a0c759b300b90e59ed7bf95bee7d6e9400c3ee65b9b6f80f22
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/129105/101/GCF_016746245.2_Prin_Dsan_1.1/GCF_016746245.2_Prin_Dsan_1.1_protein.faa.gz
+    md5: f165da08501ef5c474477caa23d2eaa7
+    sha256: ba42304b3adb19c794ab0d947347ebc4624afee948c979cfa6d71991e6aa641d
+    retrieved: "2026-12-07"

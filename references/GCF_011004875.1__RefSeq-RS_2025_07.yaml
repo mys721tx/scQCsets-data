@@ -1,0 +1,30 @@
+organism: Balearica regulorum gibbericeps
+taxid: 100784
+assembly:
+  accession: GCF_011004875.1
+  name: bBalReg1.pri
+  aliases: [GCA_011004875.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM021656.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100784/GCF_011004875.1-RS_2025_07/GCF_011004875.1_bBalReg1.pri_genomic.gff.gz
+    md5: 4fe96f3cfc573eb0fe338073867c2870
+    sha256: 97dcb426a5afbeee3f0c9f4d75979a76585e5638a9854fd0d6337d48303b4f8f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100784/GCF_011004875.1-RS_2025_07/GCF_011004875.1_bBalReg1.pri_assembly_report.txt
+    md5: 7f800ac4abf6d83744cd68bfb757fde6
+    sha256: 2230b4da8b1a2092c6c192a29f0658cce9a8bf6b5f7cd0a85e94b760a1b0ad09
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/100784/GCF_011004875.1-RS_2025_07/GCF_011004875.1_bBalReg1.pri_protein.faa.gz
+    md5: 58a991adc478f4e1fb210a9275248b93
+    sha256: 847c30ff3b3f683f66e230be391bf2352545ebe7b272ce9136d53c627e816f8e
+    retrieved: "2026-12-07"

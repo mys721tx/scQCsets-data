@@ -1,0 +1,21 @@
+organism: Oratosquilla oratoria
+taxid: 337810
+assembly:
+  accession: NC_014342.1
+  name: NC_014342.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_014342.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oratosquilla oratoria mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_014342.1&rettype=gff3&retmode=text
+    file: NC_014342.1.gff3
+    sha256: 1020b5559f519936ff3d761bd2139aa4439554987cc4ad1ab98ae00ce715bbc8
+    md5: 0d09bcf9130fc966e2d72ca6aa9a6924
+    retrieved: "2026-12-07"

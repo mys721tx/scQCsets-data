@@ -1,0 +1,21 @@
+organism: Ursus americanus
+taxid: 9643
+assembly:
+  accession: NC_003426.1
+  name: NC_003426.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003426.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ursus americanus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003426.1&rettype=gff3&retmode=text
+    file: NC_003426.1.gff3
+    sha256: 6278fc16b2df020e0a44e8ef43ee5d9d8830727a5d5b705aceed53f0c735f5cb
+    md5: 27af28fac560186b27759e3e7e184025
+    retrieved: "2026-12-06"

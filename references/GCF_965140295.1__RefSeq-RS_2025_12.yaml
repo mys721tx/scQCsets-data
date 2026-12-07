@@ -1,0 +1,31 @@
+organism: Lepidochelys olivacea
+taxid: 27788
+assembly:
+  accession: GCF_965140295.1
+  name: rLepOli2.hap1
+  aliases: [GCA_965140295.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_965140295.1-RS_2025_12. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OZ223140.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/140/295/GCF_965140295.1_rLepOli2.hap1/GCF_965140295.1_rLepOli2.hap1_genomic.gff.gz
+    md5: e1d77082547a50ccb5d571e8b33ca7f3
+    sha256: 53983ee5c0eab9f5b67684a08bbb4778de38f8d7b1ff9fd3e6f729db3c8fd850
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/140/295/GCF_965140295.1_rLepOli2.hap1/GCF_965140295.1_rLepOli2.hap1_assembly_report.txt
+    md5: e7f91826bbb5674dcd6b0c3697432430
+    sha256: abb2777ac1048ac02a8c190b19a15c10533882fff690120fcae92978f0790c23
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/965/140/295/GCF_965140295.1_rLepOli2.hap1/GCF_965140295.1_rLepOli2.hap1_protein.faa.gz
+    md5: 76843b379eaa6947d1d700a221c0de97
+    sha256: 6fa4fd9d5126fefe93ac60724948b620a1d0e54f0f11ab801aad33b99ba2a2fe
+    retrieved: "2026-12-06"

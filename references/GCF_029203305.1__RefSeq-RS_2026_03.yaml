@@ -1,0 +1,30 @@
+organism: Yamadazyma tenuis
+taxid: 2315449
+assembly:
+  accession: GCF_029203305.1
+  name: ASM2920330v1
+  aliases: [GCA_029203305.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_03
+mito: NW_027094085.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_029203305.1-RS_2026_03. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/203/305/GCF_029203305.1_ASM2920330v1/GCF_029203305.1_ASM2920330v1_genomic.gff.gz
+    md5: 9f382ff8c2b87a4cb488c586de9cbc0b
+    sha256: 538630a52faaafdc54ae4983a4aa794a6d231fbac9b6721cceeee99c574819a0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/203/305/GCF_029203305.1_ASM2920330v1/GCF_029203305.1_ASM2920330v1_assembly_report.txt
+    md5: 5f8be957fbade3221aae7359ed9d6c46
+    sha256: 957e0935f8013946c3707e81c8132ceaf1ca33c1c2ae553aedaafec41aa98609
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/029/203/305/GCF_029203305.1_ASM2920330v1/GCF_029203305.1_ASM2920330v1_protein.faa.gz
+    md5: 11201b4c38fbce98751bd11d21f8d2fb
+    sha256: 12c730a894661033f1a1fbc42af4312b63b7fc1f1e2f6535a2f5207c326635c3
+    retrieved: "2026-12-07"

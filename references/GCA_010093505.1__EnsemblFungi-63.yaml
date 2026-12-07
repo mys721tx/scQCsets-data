@@ -1,0 +1,30 @@
+organism: Neohortaea acidophila
+taxid: 245834
+assembly:
+  accession: GCA_010093505.1
+  name: Horac1
+  aliases: [GCF_010093505.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota5_collection/neohortaea_acidophila_gca_010093505/Neohortaea_acidophila_gca_010093505.Horac1.63.gff3.gz
+    sum: 49230 1110
+    sha256: dc5a201da6173516a6f4e5d801e9a22dc951c295b43c78c40e97e93cbb724b57
+    md5: 233c37bda97685b2469e06ca07d8d5c7
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/010/093/505/GCA_010093505.1_Horac1/GCA_010093505.1_Horac1_assembly_report.txt
+    md5: b2eac6bce6e6c2e35589f945c74522ce
+    sha256: fb261f6def0fb6141feeef8a6d845aa681569069a950b395caa72c0472da7c00
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota5_collection/neohortaea_acidophila_gca_010093505/pep/Neohortaea_acidophila_gca_010093505.Horac1.pep.all.fa.gz
+    sum: 42196 3080
+    sha256: 5dbdf76a838ec017ea29c343263e6b920a348e9f7643e72f7bf9c948942ac114
+    md5: 654414b81a9e83020e0d038039b054de
+    retrieved: "2026-12-07"

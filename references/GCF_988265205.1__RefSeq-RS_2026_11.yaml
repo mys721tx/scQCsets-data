@@ -1,0 +1,30 @@
+organism: Phoca vitulina
+taxid: 9720
+assembly:
+  accession: GCF_988265205.1
+  name: mPhoVit2.hap1.1
+  aliases: [GCA_988265205.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_11
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ555641.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9720/GCF_988265205.1-RS_2026_11/GCF_988265205.1_mPhoVit2.hap1.1_genomic.gff.gz
+    md5: be0b59bdebb4dc05393fd04626f71bfe
+    sha256: cf75aaa92aef34c513fb1cbbdccc07d7e5a23231ef1091abff65952d812994dc
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9720/GCF_988265205.1-RS_2026_11/GCF_988265205.1_mPhoVit2.hap1.1_assembly_report.txt
+    md5: a180556134b5245797cff88ff6d39874
+    sha256: 692ff9a6129bc7282de783b02260bf3305a8a6af8d41eb0cb02d3ea6e3847e26
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9720/GCF_988265205.1-RS_2026_11/GCF_988265205.1_mPhoVit2.hap1.1_protein.faa.gz
+    md5: 72f9058bed6475afc41cf6f01cb6e5f0
+    sha256: 272ac54e86b629592171d3419898b9446ec6df77f5ab23e7228c3a2367f24572
+    retrieved: "2026-12-06"

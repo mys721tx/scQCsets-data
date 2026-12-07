@@ -1,0 +1,30 @@
+organism: Cinclus cinclus
+taxid: 127875
+assembly:
+  accession: GCF_963662255.1
+  name: bCinCin1.1
+  aliases: [GCA_963662255.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY759716.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/127875/GCF_963662255.1-RS_2024_01/GCF_963662255.1_bCinCin1.1_genomic.gff.gz
+    md5: 80bdff1e1d8bb4656f5d49bc44f93367
+    sha256: 4da9aa4561d49d51dc211e0a9e684cbc85b6f0af6d11dc312f0668ac66744a23
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/127875/GCF_963662255.1-RS_2024_01/GCF_963662255.1_bCinCin1.1_assembly_report.txt
+    md5: 8d205a9eb11b3cc0cfdd0297978f144c
+    sha256: 9ecaacab656e1a3d7726f9d99b8c5fff61658f957ab41d24dd3229c67fdfa4cd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/127875/GCF_963662255.1-RS_2024_01/GCF_963662255.1_bCinCin1.1_protein.faa.gz
+    md5: 7f92c59e635750efdbdf46f807f94d6c
+    sha256: fe0de235f34f96bf87c35d444adc94ad53cedf993cc2b4160d8f7f21a9555f15
+    retrieved: "2026-12-07"

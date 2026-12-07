@@ -1,0 +1,30 @@
+organism: Lacerta agilis
+taxid: 80427
+assembly:
+  accession: GCF_009819535.1
+  name: rLacAgi1.pri
+  aliases: [GCA_009819535.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM020436.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80427/100/GCF_009819535.1_rLacAgi1.pri/GCF_009819535.1_rLacAgi1.pri_genomic.gff.gz
+    md5: c1c6d640d7da0ffcf7cb0043194bcec3
+    sha256: 043feae0510e1c60c1cf968bc29b92a6657fcdefaf079000bb0454c422c29c78
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80427/100/GCF_009819535.1_rLacAgi1.pri/GCF_009819535.1_rLacAgi1.pri_assembly_report.txt
+    md5: 81c3bae54f1de2243f5ee7400ac1623c
+    sha256: 1e1f40e5bb5221885194e3ec1c3f880f9eb7aca7ad3ba0ca666f2cc21db0d381
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80427/100/GCF_009819535.1_rLacAgi1.pri/GCF_009819535.1_rLacAgi1.pri_protein.faa.gz
+    md5: 96dad85a3019688f16d2abd6a26634a2
+    sha256: 02583a41c1f660e3c02a12a1d58cfed3db725045ebef38887e0d4d5e7030ef80
+    retrieved: "2026-12-07"

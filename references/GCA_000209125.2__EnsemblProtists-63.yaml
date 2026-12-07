@@ -1,0 +1,30 @@
+organism: Entamoeba dispar SAW760
+taxid: 370354
+assembly:
+  accession: GCA_000209125.2
+  name: JCVI_EDISG_1.0
+  aliases: [GCF_000209125.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_amoebozoa1_collection/entamoeba_dispar_saw760_gca_000209125/Entamoeba_dispar_saw760_gca_000209125.JCVI_EDISG_1.0.63.gff3.gz
+    sum: 63977 1177
+    sha256: a3c369cf295a3e87943b215ca59fad2c3c7916df26da3f21c21dd5e74b43a733
+    md5: 04d3365e8f185e4e48527ce2116b2e2d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/209/125/GCA_000209125.2_JCVI_EDISG_1.0/GCA_000209125.2_JCVI_EDISG_1.0_assembly_report.txt
+    md5: 65f1e798a33fe076376d20f6d1df4b34
+    sha256: 24bd9c4268441b71a2890a8f87ea8006f268b5345206133d7c45aa44ce64c518
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_amoebozoa1_collection/entamoeba_dispar_saw760_gca_000209125/pep/Entamoeba_dispar_saw760_gca_000209125.JCVI_EDISG_1.0.pep.all.fa.gz
+    sum: 52357 2416
+    sha256: 4a17ee9cd110cbde457b86954a29615fd3bb019593089cdd98034d1abf7b5668
+    md5: 297a0e6ab15d296ef558dc87fd20eb2f
+    retrieved: "2026-12-06"

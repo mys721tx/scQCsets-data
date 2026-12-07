@@ -1,0 +1,21 @@
+organism: Bombus terrestris terrestris
+taxid: 1255232
+assembly:
+  accession: NC_045179.1
+  name: NC_045179.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_045179.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bombus terrestris terrestris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_045179.1&rettype=gff3&retmode=text
+    file: NC_045179.1.gff3
+    sha256: ef95d9944a338153390b074cbf313a598e1bd68b5643276f38d582a33dbddd80
+    md5: 491cd7c7f1d301881a92bd1007a54080
+    retrieved: "2026-12-06"

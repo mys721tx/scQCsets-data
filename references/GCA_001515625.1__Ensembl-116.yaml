@@ -1,0 +1,32 @@
+organism: Sinocyclocheilus rhinocerous
+taxid: 307959
+assembly:
+  accession: GCA_001515625.1
+  name: SAMN03320098_v1.1
+  aliases: [GCF_001515625.1]
+annotation:
+  source: Ensembl
+  release: "116"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ensembl.org/pub/release-116/gff3/sinocyclocheilus_rhinocerous/Sinocyclocheilus_rhinocerous.SAMN03320098_v1.1.116.gff3.gz
+    sum: 51351 30310
+    sha256: 285218d62a6b1203c91ee5c7b48066724d74dfcb4349e8eac925a405fee5cac2
+    md5: 0889c1c8f3f5fb3e425e8d9c918a6101
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/515/625/GCA_001515625.1_SAMN03320098_v1.1/GCA_001515625.1_SAMN03320098_v1.1_assembly_report.txt
+    md5: 7c6050fc5d5d5bee4e0121c719b5a07d
+    sha256: 0a22b5609b1a7db161bb4f18facc5ef0708d5376efc03e4f8dce4e93de8b1a0f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/sinocyclocheilus_rhinocerous/pep/Sinocyclocheilus_rhinocerous.SAMN03320098_v1.1.pep.all.fa.gz
+    sum: 37184 19276
+    sha256: 3ae9566c7084b4d6f2b54bcbfe9a31c4e20e32eaf7ee5f9c017dc9d1a5034ddb
+    md5: 31267c76139dad0ac48e3c0850ce9cf6
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Cornus florida
+taxid: 4283
+assembly:
+  accession: GCF_030987335.1
+  name: ASM3098733v1
+  aliases: [GCA_030987335.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_09
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4283/GCF_030987335.1-RS_2023_09/GCF_030987335.1_ASM3098733v1_genomic.gff.gz
+    md5: 3cdecd7a57725f11b702f4f7da2a2ac5
+    sha256: f72c8f5483b4cfe803b7392ef4a965cd6725ae3da19f3a39cd723b5b54eb2892
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4283/GCF_030987335.1-RS_2023_09/GCF_030987335.1_ASM3098733v1_assembly_report.txt
+    md5: 57d2912073dfb82d569703be493b432a
+    sha256: 15dabdb8910e8618f9bc6682d2685f81c8000e7d5d3f4a2af178b425bc6a8bc9
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/4283/GCF_030987335.1-RS_2023_09/GCF_030987335.1_ASM3098733v1_protein.faa.gz
+    md5: fd9ba639d9c9af50407366a155de3e94
+    sha256: d7fd35295bc74d8ddc9201e1c94b3e69ad2037f2ba2bebd9df36c10eacbd73c9
+    retrieved: "2026-12-06"

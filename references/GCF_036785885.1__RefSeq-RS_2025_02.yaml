@@ -1,0 +1,31 @@
+organism: Coffea arabica
+taxid: 13443
+assembly:
+  accession: GCF_036785885.1
+  name: Coffea Arabica ET-39 HiFi
+  aliases: [GCA_036785885.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+plastid: NC_008535.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13443/GCF_036785885.1-RS_2025_02/GCF_036785885.1_Coffea_Arabica_ET-39_HiFi_genomic.gff.gz
+    md5: f3c005ca7f309dab110220274d3b1521
+    sha256: 0bdec902ec13bea13e58fef35d9bdec20a6202c74c4a07fff904038b38924ef1
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13443/GCF_036785885.1-RS_2025_02/GCF_036785885.1_Coffea_Arabica_ET-39_HiFi_assembly_report.txt
+    md5: cd48d1fa02909f0f4af444a5b8b30c2f
+    sha256: 77aa89e800c545365df711fa673bbcd4713bd6ccf6aa1ab319e54dbf5c96d9d8
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13443/GCF_036785885.1-RS_2025_02/GCF_036785885.1_Coffea_Arabica_ET-39_HiFi_protein.faa.gz
+    md5: a008580fbf6ab21dd6a07ef50d097670
+    sha256: 51aa69d9e8b323924d9cd326d589e33c293b4ed0b65623d78d7883b4e14778c1
+    retrieved: "2026-12-06"

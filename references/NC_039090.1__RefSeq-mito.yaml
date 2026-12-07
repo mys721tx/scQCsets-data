@@ -1,0 +1,21 @@
+organism: Sus scrofa cristatus
+taxid: 309913
+assembly:
+  accession: NC_039090.1
+  name: NC_039090.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039090.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Sus scrofa cristatus isolate ABT/SWFH/1 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039090.1&rettype=gff3&retmode=text
+    file: NC_039090.1.gff3
+    sha256: 9353f91296d8fc63f956405d87aa3cd320243d99e8e79d0c9109811a760023a7
+    md5: 9a264d26208555fbe1c53a9386ad6704
+    retrieved: "2026-12-06"

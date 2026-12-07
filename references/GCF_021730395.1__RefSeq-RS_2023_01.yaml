@@ -1,0 +1,28 @@
+organism: Mercenaria mercenaria
+taxid: 6596
+assembly:
+  accession: GCF_021730395.1
+  name: MADL_Memer_1
+  aliases: [GCA_021730395.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_01
+mito: NC_048487.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6596/GCF_021730395.1-RS_2023_01/GCF_021730395.1_MADL_Memer_1_genomic.gff.gz
+    md5: 0f08311b02247ef6198be111f7117447
+    sha256: 9460cd39af5fa835df4b3939994579108c752bda6fae3d5acf69394812c48478
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6596/GCF_021730395.1-RS_2023_01/GCF_021730395.1_MADL_Memer_1_assembly_report.txt
+    md5: 59ca5d15a184f12aecd04519fbbfe4c1
+    sha256: b7705bc0f5ca73fb8c55ec563a1f81be022eaf12442d7c21193e0eb68b55ef94
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6596/GCF_021730395.1-RS_2023_01/GCF_021730395.1_MADL_Memer_1_protein.faa.gz
+    md5: 94daad57b48527fd9f141efdbb1078f5
+    sha256: c9e507ce75af8a3554d4757be6060096c8ece6a8fef9ada8cdd4b577d8c32c9a
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Acipenser ruthenus
+taxid: 7906
+assembly:
+  accession: NC_081187.1
+  name: NC_081187.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_081187.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Acipenser ruthenus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_081187.1&rettype=gff3&retmode=text
+    file: NC_081187.1.gff3
+    sha256: eeb6bb9b7039832ba46d4d42e0f30ec2b65bc2c7790cd862e7e427ec88aa3eee
+    md5: 8c54e54bf0120aaf115d3d58b4315604
+    retrieved: "2026-12-06"

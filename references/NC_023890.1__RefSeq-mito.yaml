@@ -1,0 +1,21 @@
+organism: Chrysemys picta bellii
+taxid: 8478
+assembly:
+  accession: NC_023890.1
+  name: NC_023890.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_023890.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chrysemys picta bellii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_023890.1&rettype=gff3&retmode=text
+    file: NC_023890.1.gff3
+    sha256: cee70116c0e8a53972011d0cefbf033811d528453a249444c74e0f1c42658420
+    md5: 98c5bc2cd617923dabb2f45c009dafb4
+    retrieved: "2026-12-06"

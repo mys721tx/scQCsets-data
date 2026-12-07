@@ -1,0 +1,30 @@
+organism: Fusarium sambucinum
+taxid: 5128
+assembly:
+  accession: GCF_050947815.1
+  name: OSU_Fsam_2.1
+  aliases: [GCA_050947815.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_05
+mito: NW_028145370.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_050947815.1-RS_2026_05. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/947/815/GCF_050947815.1_OSU_Fsam_2.1/GCF_050947815.1_OSU_Fsam_2.1_genomic.gff.gz
+    md5: fd2b752d2487df6f73b5d011e22c2550
+    sha256: 8d3396626ff963a659a96e366e713dd311582a9d8bac17557494b4727921bb5d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/947/815/GCF_050947815.1_OSU_Fsam_2.1/GCF_050947815.1_OSU_Fsam_2.1_assembly_report.txt
+    md5: 22a79a87e21e60166a703322858a76db
+    sha256: c5913c04ee6698ce6b5c065babc2e3fdb7fa68cb2f4ae650917c6b226c204c9d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/050/947/815/GCF_050947815.1_OSU_Fsam_2.1/GCF_050947815.1_OSU_Fsam_2.1_protein.faa.gz
+    md5: a1289f47979d6eca90416c463ad028af
+    sha256: e66dae8653a57ebc22c99a98a22e5021af903a1c0a8997a45508dc3a6cdb97fa
+    retrieved: "2026-12-06"

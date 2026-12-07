@@ -1,0 +1,21 @@
+organism: Melitaea cinxia
+taxid: 113334
+assembly:
+  accession: NC_018029.1
+  name: NC_018029.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018029.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Melitaea cinxia mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018029.1&rettype=gff3&retmode=text
+    file: NC_018029.1.gff3
+    sha256: 5da2b1c04aa7f646c04699c200915fd6baab882bd9619711bb543f08862e9f64
+    md5: 67235ed2a2f71cf7f2073f6b08a914a6
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Neophocaena asiaeorientalis
+taxid: 189058
+assembly:
+  accession: NC_026456.1
+  name: NC_026456.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026456.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Neophocaena asiaeorientalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026456.1&rettype=gff3&retmode=text
+    file: NC_026456.1.gff3
+    sha256: a002698a3327dd980c8ac3421b15314cbacfabdab6ea51c2554f447a305e0b54
+    md5: c88d73da0359400ec06e6098bb1cf2a6
+    retrieved: "2026-12-07"

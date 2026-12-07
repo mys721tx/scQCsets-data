@@ -1,0 +1,30 @@
+organism: Arabidopsis lyrata subsp. lyrata
+taxid: 81972
+assembly:
+  accession: GCA_000004255.1
+  name: v.1.0
+  aliases: [GCF_000004255.2]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/arabidopsis_lyrata/Arabidopsis_lyrata.v.1.0.63.gff3.gz
+    sum: 43240 6218
+    sha256: 1d563a641016705117406376416553e58b25d950ddfccc038cd85afd0017dc0e
+    md5: 75360b4fff4b27054c7c3a586e3feead
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/004/255/GCA_000004255.1_v.1.0/GCA_000004255.1_v.1.0_assembly_report.txt
+    md5: 52542217ecb1bbea5fd3805891141d98
+    sha256: ae8a6de8f6da78cfc79d37b13a096e62cc674c97d6ad6e67d742670d4b328d06
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/arabidopsis_lyrata/pep/Arabidopsis_lyrata.v.1.0.pep.all.fa.gz
+    sum: 17383 7934
+    sha256: e5b5a2bc068931207ed9ad315da478fa231beb9148274fae0f3055044ac107c5
+    md5: 0b16f61d91901dc2c8864c674ca885d8
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Fusarium keratoplasticum
+taxid: 1328300
+assembly:
+  accession: GCF_025433545.1
+  name: ASM2543354v1
+  aliases: [GCA_025433545.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Academia_Sinica
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Academia Sinica. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/433/545/GCF_025433545.1_ASM2543354v1/GCF_025433545.1_ASM2543354v1_genomic.gff.gz
+    md5: 53d6858f8000611e84aec5d8d4ae6d46
+    sha256: 28e807424acd5b27e9cece069d4bdf32c29b64de1c80251c15376c04c4921b05
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/433/545/GCF_025433545.1_ASM2543354v1/GCF_025433545.1_ASM2543354v1_assembly_report.txt
+    md5: 4cf864ab21d547cae5bc37c5bc6d9a8a
+    sha256: 5b096782e7985e697e5109525f00ea27b106a44ccf061667d6aa6953ee8d67ce
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/025/433/545/GCF_025433545.1_ASM2543354v1/GCF_025433545.1_ASM2543354v1_protein.faa.gz
+    md5: b9cd1b61792c46edbb4838fe40d063ba
+    sha256: a322cf54fb51468d80ace60198539dbd74a715b40c04fbd1c10d296ba50019a9
+    retrieved: "2026-12-07"

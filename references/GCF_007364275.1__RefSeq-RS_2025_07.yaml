@@ -1,0 +1,30 @@
+organism: Archocentrus centrarchus
+taxid: 63155
+assembly:
+  accession: GCF_007364275.1
+  name: fArcCen1
+  aliases: [GCA_007364275.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM017295.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63155/GCF_007364275.1-RS_2025_07/GCF_007364275.1_fArcCen1_genomic.gff.gz
+    md5: ce059cd690b5cb8b9444ef5aff4064a1
+    sha256: 88f2f92424182100a3b155eb631e1211a44cdebb5860fe40034507ee7cc953da
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63155/GCF_007364275.1-RS_2025_07/GCF_007364275.1_fArcCen1_assembly_report.txt
+    md5: ea6760049565237336c6857ec9435549
+    sha256: f7a4dbdb1b8b0467b2596407543dd15d1ebe863cd04bf95db6bf2c11030ef8be
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/63155/GCF_007364275.1-RS_2025_07/GCF_007364275.1_fArcCen1_protein.faa.gz
+    md5: d5cdec9b67233bc8caead53e624f66aa
+    sha256: 5dcfb27c8794f4e23b737557775fdc6ae5c7865b6a5aa63f829370770f817e1a
+    retrieved: "2026-12-07"

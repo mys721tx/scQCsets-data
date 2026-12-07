@@ -1,0 +1,21 @@
+organism: Leguminivora glycinivorella
+taxid: 1035111
+assembly:
+  accession: NC_081590.1
+  name: NC_081590.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_081590.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Leguminivora glycinivorella isolate AHFY1M mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_081590.1&rettype=gff3&retmode=text
+    file: NC_081590.1.gff3
+    sha256: 57af468b8611efd8abdf0c44df1a0cd4e7c197f1ffd81ade15711e9924b8d3ec
+    md5: 2146333f20f6ed92fd1fd62318f5a4e8
+    retrieved: "2026-12-07"

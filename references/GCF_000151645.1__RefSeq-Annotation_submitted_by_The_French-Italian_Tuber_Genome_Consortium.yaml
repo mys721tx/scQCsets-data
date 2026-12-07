@@ -1,0 +1,31 @@
+organism: Tuber melanosporum
+taxid: 39416
+assembly:
+  accession: GCF_000151645.1
+  name: ASM15164v1
+  aliases: [GCA_000151645.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_The_French-Italian_Tuber_Genome_Consortium
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by The French-Italian Tuber Genome Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/645/GCF_000151645.1_ASM15164v1/GCF_000151645.1_ASM15164v1_genomic.gff.gz
+    md5: 9317020f3d6cc54c6006cd22089967f3
+    sha256: 41112b38ccec372b206d8eb30613202cb5b54430b49ab8ca4aa81b75108f0c09
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/645/GCF_000151645.1_ASM15164v1/GCF_000151645.1_ASM15164v1_assembly_report.txt
+    md5: e6a5450cf482cef80ebfb5bc1188ae93
+    sha256: 2e5e32842873737803c74cc9e88f55f9e7f051cf948255fbb16eac306818205a
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/151/645/GCF_000151645.1_ASM15164v1/GCF_000151645.1_ASM15164v1_protein.faa.gz
+    md5: 64c0e83fbb9fa21dc8c3b49207db14f7
+    sha256: e44b4c2fce151eb6661186f17f3249745aac243d39e1ab1d6f2a105380cc8ead
+    retrieved: "2026-12-06"

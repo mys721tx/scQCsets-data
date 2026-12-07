@@ -1,0 +1,31 @@
+organism: Chelon labrosus
+taxid: 48171
+assembly:
+  accession: GCF_963514085.1
+  name: fCheLab1.1
+  aliases: [GCA_963514085.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_963514085.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OY741313.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/514/085/GCF_963514085.1_fCheLab1.1/GCF_963514085.1_fCheLab1.1_genomic.gff.gz
+    md5: c661c6260e562e51cd30dd28800e6519
+    sha256: 21c848c8fca3e99a7c6efb3f3bb2f5ac1f2a1a09266e948775b9ad9c069d2c3e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/514/085/GCF_963514085.1_fCheLab1.1/GCF_963514085.1_fCheLab1.1_assembly_report.txt
+    md5: 5e1a1294d6e9e7b56291c202339508f9
+    sha256: 4d28fc24ce7224b83904c6817e970a544f2923f497465ed14759cfb2ff5cf0f5
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/963/514/085/GCF_963514085.1_fCheLab1.1/GCF_963514085.1_fCheLab1.1_protein.faa.gz
+    md5: ccf429202603ae95c643723539f4b6ca
+    sha256: 023511fee429f2ca27b4b69d7edece735cef5e673bc3f1732262db0c7bb493ac
+    retrieved: "2026-12-06"

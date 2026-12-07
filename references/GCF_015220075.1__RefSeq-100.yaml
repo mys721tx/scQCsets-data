@@ -1,0 +1,30 @@
+organism: Falco rusticolus
+taxid: 120794
+assembly:
+  accession: GCF_015220075.1
+  name: bFalRus1.pri
+  aliases: [GCA_015220075.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM026719.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120794/100/GCF_015220075.1_bFalRus1.pri/GCF_015220075.1_bFalRus1.pri_genomic.gff.gz
+    md5: 4fa5e1e7fa425d5fd4e07a7461df9b4a
+    sha256: 22d46b806a2b8956f24fe6383e75105ed27a2a3a11a95677de740af707fcb32d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120794/100/GCF_015220075.1_bFalRus1.pri/GCF_015220075.1_bFalRus1.pri_assembly_report.txt
+    md5: af0913c0b495c094e327877565c27366
+    sha256: 1177a1fc6205837915f40d47dc3e59ef7ed2586f1f50248a38a1b34bb2ebe7c5
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/120794/100/GCF_015220075.1_bFalRus1.pri/GCF_015220075.1_bFalRus1.pri_protein.faa.gz
+    md5: fe6e61123cfeb9e05b5e520b44d4d463
+    sha256: d72f7a7ca8fce75293bcc4c7f762eb9697e89f7a01cdf93ca92f021f748b027c
+    retrieved: "2026-12-07"

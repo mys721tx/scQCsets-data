@@ -1,0 +1,30 @@
+organism: Cataglyphis hispanica
+taxid: 1086592
+assembly:
+  accession: GCF_021464435.1
+  name: ULB_Chis1_1.0
+  aliases: [GCA_021464435.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1086592/100/GCF_021464435.1_ULB_Chis1_1.0/GCF_021464435.1_ULB_Chis1_1.0_genomic.gff.gz
+    md5: 20bb22af504bd19854ae463e7acba4d4
+    sha256: 850b6cf2ced547ec16ba30d38c13d28d168b1594443737bf55e7e4d4b720f3c6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1086592/100/GCF_021464435.1_ULB_Chis1_1.0/GCF_021464435.1_ULB_Chis1_1.0_assembly_report.txt
+    md5: 724195e85b51317016dc98283b0b30f5
+    sha256: 2c092839c6f20db08b4ad8a0fbf00df8e93c38839ca82c89de03eb75b2f9085b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1086592/100/GCF_021464435.1_ULB_Chis1_1.0/GCF_021464435.1_ULB_Chis1_1.0_protein.faa.gz
+    md5: 59cb0dc5fc2481515511746511ae707c
+    sha256: 93733f09bd820f00e418703a549dcb4ccbfee7af693cb330afa0482c744abe55
+    retrieved: "2026-12-07"

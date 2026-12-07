@@ -1,0 +1,30 @@
+organism: Halichoerus grypus
+taxid: 9711
+assembly:
+  accession: GCF_964656455.1
+  name: mHalGry1.hap1.1
+  aliases: [GCA_964656455.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_12
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ210076.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9711/GCF_964656455.1-RS_2025_12/GCF_964656455.1_mHalGry1.hap1.1_genomic.gff.gz
+    md5: 9cfe5d4ff597180fb513cae5c8982dbd
+    sha256: e7c89364945ddd5d4b06cc82a81fb803971140b79da686f88d542dcc7888d07f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9711/GCF_964656455.1-RS_2025_12/GCF_964656455.1_mHalGry1.hap1.1_assembly_report.txt
+    md5: 7ae8f0d5d4baeaee41fe6d8ca52967f5
+    sha256: caa007ddfc985f4522149ab0c48d110c3d7bcd456fad35d50cc2040354a197e3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9711/GCF_964656455.1-RS_2025_12/GCF_964656455.1_mHalGry1.hap1.1_protein.faa.gz
+    md5: 6ded2ed67f5f1f5ef2f0fb936265d8a0
+    sha256: 4adda11f3af5760d8458b98d929b826439e0fdfad65047c8afcdaf49a79c8ef2
+    retrieved: "2026-12-06"

@@ -1,0 +1,21 @@
+organism: Strongyloides ratti
+taxid: 34506
+assembly:
+  accession: NC_028623.1
+  name: NC_028623.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028623.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Strongyloides ratti isolate ED321 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028623.1&rettype=gff3&retmode=text
+    file: NC_028623.1.gff3
+    sha256: 788e669f18e62cad3a67f7731e5e4a499fb402761af0a7ea0c09e02f61e33179
+    md5: 4b586955bd866ad35ef18c2bd9159f4b
+    retrieved: "2026-12-06"

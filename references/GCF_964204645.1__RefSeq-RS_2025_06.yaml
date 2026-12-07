@@ -1,0 +1,30 @@
+organism: Tubulanus polymorphus
+taxid: 672921
+assembly:
+  accession: GCF_964204645.1
+  name: tnTubPoly1.2
+  aliases: [GCA_964204645.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ123238.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/672921/GCF_964204645.1-RS_2025_06/GCF_964204645.1_tnTubPoly1.2_genomic.gff.gz
+    md5: 11ac9210f3283e51036f321f8e5c90cb
+    sha256: 3f301522ba3bb8ddaab16a310e6008e236fb4148eede4a37eaf7456931eddde6
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/672921/GCF_964204645.1-RS_2025_06/GCF_964204645.1_tnTubPoly1.2_assembly_report.txt
+    md5: aa9027c544a29ca1c9f930fd861345f8
+    sha256: b7df3d4294cbfb9a54db86ed3dd178792e6e542964299e904d04e9df2ec6ef2d
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/672921/GCF_964204645.1-RS_2025_06/GCF_964204645.1_tnTubPoly1.2_protein.faa.gz
+    md5: 7ab7f173967dc7dfd215389d62651c00
+    sha256: cb2396c78b489591e4f5baf0b7ab63a713066f78e6a4accd8aef0402a8781970
+    retrieved: "2026-12-07"

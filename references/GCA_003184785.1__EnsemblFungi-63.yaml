@@ -1,0 +1,30 @@
+organism: Aspergillus japonicus CBS 114.51
+taxid: 1448312
+assembly:
+  accession: GCA_003184785.1
+  name: Aspjap1
+  aliases: [GCF_003184785.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/aspergillus_japonicus_cbs_114_51_gca_003184785/Aspergillus_japonicus_cbs_114_51_gca_003184785.Aspjap1.63.gff3.gz
+    sum: 20783 1647
+    sha256: 40a0bc29b3854670c15a249ad96175ff99debc585c277979f9c089046fd48356
+    md5: 7f12ca078cec1b62cc1716d0f07aa1bd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/184/785/GCA_003184785.1_Aspjap1/GCA_003184785.1_Aspjap1_assembly_report.txt
+    md5: a1fd5b727e27f248a80ce5cbca0a3667
+    sha256: 3b7aaf9e32f19a42947fb4538e2818861309a4866383e587c88843e16f15c7bd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/aspergillus_japonicus_cbs_114_51_gca_003184785/pep/Aspergillus_japonicus_cbs_114_51_gca_003184785.Aspjap1.pep.all.fa.gz
+    sum: 10843 3874
+    sha256: 872c219d2a85f5326e61ecd79d1d116daf402fcba8da254c91b98f7f34f90def
+    md5: db93cdf16f7c2987370139e5fa23a57d
+    retrieved: "2026-12-06"

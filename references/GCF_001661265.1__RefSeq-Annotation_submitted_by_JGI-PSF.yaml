@@ -1,0 +1,31 @@
+organism: Saitoella complicata NRRL Y-17804
+taxid: 698492
+assembly:
+  accession: GCF_001661265.1
+  name: Saico1
+  aliases: [GCA_001661265.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_JGI-PSF
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by JGI-PSF. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/265/GCF_001661265.1_Saico1/GCF_001661265.1_Saico1_genomic.gff.gz
+    md5: 95e74b02f7ca9db88e2ec3ce8e51da63
+    sha256: d117dbcd9b75e348573824f1465f05ccfb5237db7af81e9eaee8255473971c1d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/265/GCF_001661265.1_Saico1/GCF_001661265.1_Saico1_assembly_report.txt
+    md5: 5a87bcf55de70e8415edca7dd50a9952
+    sha256: 4837fa66db3258fcf9b5e19a40fe3566fdb998b0498def4a2781b5a326460b8c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/661/265/GCF_001661265.1_Saico1/GCF_001661265.1_Saico1_protein.faa.gz
+    md5: 1674721c439bd38889c0356c54212b15
+    sha256: 8ccf3db78813efcfac925eafb9041cd0a14d571fb7fcc43f4d74361024731f60
+    retrieved: "2026-12-06"

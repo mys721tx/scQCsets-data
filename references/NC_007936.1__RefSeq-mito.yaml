@@ -1,0 +1,21 @@
+organism: Cricetulus griseus
+taxid: 10029
+assembly:
+  accession: NC_007936.1
+  name: NC_007936.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007936.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Cricetulus griseus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007936.1&rettype=gff3&retmode=text
+    file: NC_007936.1.gff3
+    sha256: 5bbfcc5d8446b3baa92f81e60a385d5b8b9b226cca2266d969d60996d25171db
+    md5: bf708c54e9938796e059e38a803c5ac4
+    retrieved: "2026-12-06"

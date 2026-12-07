@@ -1,0 +1,28 @@
+organism: Lepus europaeus
+taxid: 9983
+assembly:
+  accession: GCF_033115175.1
+  name: mLepTim1.pri
+  aliases: [GCA_033115175.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: NC_004028.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9983/GCF_033115175.1-RS_2024_01/GCF_033115175.1_mLepTim1.pri_genomic.gff.gz
+    md5: 43b4bc6a0cc414c7017b0c5139fdaf51
+    sha256: dd712c86653a86b77340c2f846799a9660308d4a07d7f0e2fe02ad1d698b666a
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9983/GCF_033115175.1-RS_2024_01/GCF_033115175.1_mLepTim1.pri_assembly_report.txt
+    md5: ee86d6caa73dd9f24bc2c1ff524e166c
+    sha256: 8151758176ee19a60c8e729c75eb9a8ef9b23d93a9161119ff7e648fd8b1add3
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9983/GCF_033115175.1-RS_2024_01/GCF_033115175.1_mLepTim1.pri_protein.faa.gz
+    md5: c68160e6dc4b4e48cc4ce76a56b9def6
+    sha256: df356dfb97c5f146b4485d26c41d40885749fba21667c9e63b32bd69516ccea2
+    retrieved: "2026-12-06"

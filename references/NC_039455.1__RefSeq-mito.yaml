@@ -1,0 +1,21 @@
+organism: Malassezia restricta
+taxid: 76775
+assembly:
+  accession: NC_039455.1
+  name: NC_039455.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039455.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Malassezia restricta mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039455.1&rettype=gff3&retmode=text
+    file: NC_039455.1.gff3
+    sha256: ad993e6abb6aac9883631d8b204cd07a8641cd1ef33ae30b042d3fbd65db0fe3
+    md5: 6a162fd141aeb0fde12d7e4dcb849636
+    retrieved: "2026-12-07"

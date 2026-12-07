@@ -1,0 +1,21 @@
+organism: Candida albicans
+taxid: 5476
+assembly:
+  accession: NC_018046.1
+  name: NC_018046.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018046.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Candida albicans strain L757 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018046.1&rettype=gff3&retmode=text
+    file: NC_018046.1.gff3
+    sha256: 647b8fbcf19895a5732e4d48101f506cba33b1538a05466b6214c1ccb4e3a65f
+    md5: 3d884872571dae9de6f7b223771e6d7e
+    retrieved: "2026-12-06"

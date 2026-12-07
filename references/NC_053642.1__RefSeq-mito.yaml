@@ -1,0 +1,21 @@
+organism: Asparagus officinalis
+taxid: 4686
+assembly:
+  accession: NC_053642.1
+  name: NC_053642.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053642.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Asparagus officinalis cultivar Atlas mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053642.1&rettype=gff3&retmode=text
+    file: NC_053642.1.gff3
+    sha256: 95149fc5e4420eb628d26aba770acd7654fda86d797b4a3578cdc641f2600459
+    md5: 975ddede394aadcf21df60622090048b
+    retrieved: "2026-12-06"

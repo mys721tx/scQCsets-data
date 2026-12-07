@@ -1,0 +1,21 @@
+organism: Bactrocera neohumeralis
+taxid: 98809
+assembly:
+  accession: NC_062139.1
+  name: NC_062139.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_062139.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bactrocera neohumeralis isolate Bn135 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_062139.1&rettype=gff3&retmode=text
+    file: NC_062139.1.gff3
+    sha256: c1e7924772d57507975b9786e6cca7441db3bf7608092ddd182a5e200b1ca1e2
+    md5: 306d744fceeba3d1513c834cc0fec35f
+    retrieved: "2026-12-07"

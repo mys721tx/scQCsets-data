@@ -1,0 +1,28 @@
+organism: Schistocerca gregaria
+taxid: 7010
+assembly:
+  accession: GCF_023897955.1
+  name: iqSchGreg1.2
+  aliases: [GCA_023897955.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_064683.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7010/100/GCF_023897955.1_iqSchGreg1.2/GCF_023897955.1_iqSchGreg1.2_genomic.gff.gz
+    md5: ac2bbf26e162a58cb8ecf6d7c99099e4
+    sha256: 47b7532bfe45b0346d7e262f4111e46c4c2587e2f9e581b394c6970218a38807
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7010/100/GCF_023897955.1_iqSchGreg1.2/GCF_023897955.1_iqSchGreg1.2_assembly_report.txt
+    md5: 6ff8e5f7126a2a46f37e007d9216b347
+    sha256: 17be91e98943524a759320f3d4b0680dc30163559aa48ab974c6b285bf600211
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7010/100/GCF_023897955.1_iqSchGreg1.2/GCF_023897955.1_iqSchGreg1.2_protein.faa.gz
+    md5: 73798631ebedfbb70799683a868b136d
+    sha256: 19931162bfe934cc0f169e774cf76aaf441633ec8a3095b9b3bab1d1f6640040
+    retrieved: "2026-12-06"

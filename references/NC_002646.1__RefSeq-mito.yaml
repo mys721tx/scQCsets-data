@@ -1,0 +1,21 @@
+organism: Coregonus lavaretus
+taxid: 59291
+assembly:
+  accession: NC_002646.1
+  name: NC_002646.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_002646.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Coregonus lavaretus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_002646.1&rettype=gff3&retmode=text
+    file: NC_002646.1.gff3
+    sha256: 9fe7d02a6e9a6cd4c3db9a7f3d038b7d436c492b006c71fed596b3ea6991f69d
+    md5: ad17af17b810c21ecf1391e77e3d2c42
+    retrieved: "2026-12-07"

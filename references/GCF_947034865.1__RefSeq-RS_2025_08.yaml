@@ -1,0 +1,31 @@
+organism: Barbatula barbatula
+taxid: 135647
+assembly:
+  accession: GCF_947034865.1
+  name: fBarBar1.1
+  aliases: [GCA_947034865.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_947034865.1-RS_2025_08. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX344793.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/947/034/865/GCF_947034865.1_fBarBar1.1/GCF_947034865.1_fBarBar1.1_genomic.gff.gz
+    md5: be1033e6dc217b09738b045fa8fbe77b
+    sha256: b5ae45f1eb772055905242f903aff915fc7e894365b961b0a504771608d97712
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/947/034/865/GCF_947034865.1_fBarBar1.1/GCF_947034865.1_fBarBar1.1_assembly_report.txt
+    md5: 8c4bdcec6fa6d85760c7f59ae2c5df92
+    sha256: 072f06830cf813131cf9c0c0eeae7ef5a525d88c54f4e7a9611caa445488ca8f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/947/034/865/GCF_947034865.1_fBarBar1.1/GCF_947034865.1_fBarBar1.1_protein.faa.gz
+    md5: 0ed00cdbc25c4f5b519f1e4e40d827a5
+    sha256: 583fc3cacca39e2e169a5a5461f47c5e479e4e48f90a8fd3c69d26dd188fb419
+    retrieved: "2026-12-07"

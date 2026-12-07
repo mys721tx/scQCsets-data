@@ -1,0 +1,21 @@
+organism: Molothrus aeneus
+taxid: 84833
+assembly:
+  accession: NC_018806.1
+  name: NC_018806.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_018806.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Molothrus aeneus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_018806.1&rettype=gff3&retmode=text
+    file: NC_018806.1.gff3
+    sha256: 9208de74239b79a338b1c873a48bdd08ce81915990bf1b7230737afd2b992164
+    md5: 310df5b95a90481e5851c78bf87183be
+    retrieved: "2026-12-07"

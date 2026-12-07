@@ -1,0 +1,21 @@
+organism: Antechinus flavipes
+taxid: 38775
+assembly:
+  accession: NC_056379.1
+  name: NC_056379.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_056379.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Antechinus flavipes isolate Adam Ant mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_056379.1&rettype=gff3&retmode=text
+    file: NC_056379.1.gff3
+    sha256: b1c019cd30294e2298a4977135d1a27bbfef7ddd67997687d6cc5eb3a1ef345a
+    md5: 644ca502a4233be93de9f4b5bd08807b
+    retrieved: "2026-12-06"

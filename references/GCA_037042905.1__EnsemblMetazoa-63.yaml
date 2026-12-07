@@ -1,0 +1,30 @@
+organism: Lytechinus pictus
+taxid: 7653
+assembly:
+  accession: GCA_037042905.1
+  name: Lp3.0
+  aliases: [GCF_037042905.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/lytechinus_pictus_gca037042905v1rs/Lytechinus_pictus_gca037042905v1rs.Lp3.0.63.gff3.gz
+    sum: 10734 9073
+    sha256: 6e70ca900c283bbbc0fb6e084bfab2b324c9717699e992fa7fa4937cd9d6dde4
+    md5: e079f0d2c32aae258293586b7c229882
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/037/042/905/GCA_037042905.1_Lp3.0/GCA_037042905.1_Lp3.0_assembly_report.txt
+    md5: e3de75825fc5f561412907ab134c26bb
+    sha256: db801531209cbe453195de29d95bd5f8f8f9ff27d06f34112b87aeed8cd84edc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/lytechinus_pictus_gca037042905v1rs/pep/Lytechinus_pictus_gca037042905v1rs.Lp3.0.pep.all.fa.gz
+    sum: 38169 8850
+    sha256: fbc99535be59883672b2a9ccad98a55aec1120e93d955d2cf5dabcb19a4ee110
+    md5: 24b9e16a8c93bc200c6aa52cd34bed26
+    retrieved: "2026-12-06"

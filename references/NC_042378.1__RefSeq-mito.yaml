@@ -1,0 +1,21 @@
+organism: Lactuca serriola
+taxid: 75943
+assembly:
+  accession: NC_042378.1
+  name: NC_042378.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042378.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lactuca serriola mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042378.1&rettype=gff3&retmode=text
+    file: NC_042378.1.gff3
+    sha256: 6f25cf9c17dfaa3f7ce7e1a74171e14e6c8e99aca337aba0d617cdc068137bda
+    md5: fd4384f0bcd0210feeeab0a2b4398dbd
+    retrieved: "2026-12-07"

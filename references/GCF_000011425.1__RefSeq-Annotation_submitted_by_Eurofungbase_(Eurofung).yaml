@@ -1,0 +1,31 @@
+organism: Aspergillus nidulans FGSC A4
+taxid: 227321
+assembly:
+  accession: GCF_000011425.1
+  name: ASM1142v1
+  aliases: [GCA_000011425.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Eurofungbase_(Eurofung)
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Eurofungbase (Eurofung). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_genomic.gff.gz
+    md5: c5691dd379413a1ed20e23f21ff47b1e
+    sha256: 9f8900a042dfad76c4b79590a97f7ea6476d5b0905677a34840e74a9572bf635
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_assembly_report.txt
+    md5: ab41e4a5ca8f96f6adf9c48b2872297b
+    sha256: f0e37b0314b237c450f74d2a5a3e3b6c556709102b870134c5686ad094c84943
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/011/425/GCF_000011425.1_ASM1142v1/GCF_000011425.1_ASM1142v1_protein.faa.gz
+    md5: 38cc6c10d7b7ae46105471c62c326a57
+    sha256: 5597b51000b28e9758970a4f44b23e195471bdec8125dfde649f2949b8b3e19e
+    retrieved: "2026-12-07"

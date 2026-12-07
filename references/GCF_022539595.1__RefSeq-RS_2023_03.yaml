@@ -1,0 +1,28 @@
+organism: Amphiprion ocellaris
+taxid: 80972
+assembly:
+  accession: GCF_022539595.1
+  name: ASM2253959v1
+  aliases: [GCA_022539595.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_03
+mito: NC_009065.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80972/GCF_022539595.1-RS_2023_03/GCF_022539595.1_ASM2253959v1_genomic.gff.gz
+    md5: de02672fc030cfc9e58ca8ca9afffdc0
+    sha256: 3c0fe9b0b5966bcd5e275f23e56c67eaf7a373839d20577b01a73c1bd60ffa8f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80972/GCF_022539595.1-RS_2023_03/GCF_022539595.1_ASM2253959v1_assembly_report.txt
+    md5: 4e4f6a9ad6b3629cfb7d69f1dc984d5d
+    sha256: 63db20b079d28ed93a7f63d57b40f1f109745bd9a17a7f401f43f062e3826fd3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/80972/GCF_022539595.1-RS_2023_03/GCF_022539595.1_ASM2253959v1_protein.faa.gz
+    md5: 0b2eed6a38ac64210f2e5103cf357e20
+    sha256: bf14b287e6c8f4b46198db4679a8681ebb759e11b3da15d9ae61daf0c0b20e72
+    retrieved: "2026-12-07"

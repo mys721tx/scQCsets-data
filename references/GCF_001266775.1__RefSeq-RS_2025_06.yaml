@@ -1,0 +1,30 @@
+organism: Austrofundulus limnaeus
+taxid: 52670
+assembly:
+  accession: GCF_001266775.1
+  name: Austrofundulus_limnaeus-1.0
+  aliases: [GCA_001266775.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/52670/GCF_001266775.1-RS_2025_06/GCF_001266775.1_Austrofundulus_limnaeus-1.0_genomic.gff.gz
+    md5: 868def5b9e65a74fee7411910250daa2
+    sha256: 9e4c47689c967235b4ef2406eb7c80014edf6470c6eae22c95d66fb93c83a4ce
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/52670/GCF_001266775.1-RS_2025_06/GCF_001266775.1_Austrofundulus_limnaeus-1.0_assembly_report.txt
+    md5: 243979d33fac9c27fc236dbe9b5ed961
+    sha256: ec2fb19a5e3abcbe4f5a57668d702964e513fcd5bfed94863ecd4c0c55f5e2ba
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/52670/GCF_001266775.1-RS_2025_06/GCF_001266775.1_Austrofundulus_limnaeus-1.0_protein.faa.gz
+    md5: 3cd155b5fc58011698ffc24f3eca89c5
+    sha256: 2f817916725cfaefca8eb580ef390eb37a369ec32c34181e47e8724b263e9d42
+    retrieved: "2026-12-07"

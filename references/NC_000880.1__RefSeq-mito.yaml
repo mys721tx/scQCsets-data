@@ -1,0 +1,21 @@
+organism: Vidua chalybeata
+taxid: 81927
+assembly:
+  accession: NC_000880.1
+  name: NC_000880.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000880.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Vidua chalybeata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000880.1&rettype=gff3&retmode=text
+    file: NC_000880.1.gff3
+    sha256: 05172f452fb044e1535be17180cdf044646535ab2eb8619ad4d4d11c353a75cc
+    md5: 93fd32610b7bf21d31cc080181459127
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Anopheles bellator
+taxid: 139047
+assembly:
+  accession: NC_030249.1
+  name: NC_030249.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_030249.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anopheles bellator isolate SP24_3_1, LabID 2-140 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_030249.1&rettype=gff3&retmode=text
+    file: NC_030249.1.gff3
+    sha256: 8ec7f796002dd060a1ed5563da86b00b145d55ea483f0cc2f3dae5e4301c3654
+    md5: 79fb4152ce91e96a131adc163febbc47
+    retrieved: "2026-12-07"

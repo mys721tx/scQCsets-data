@@ -1,0 +1,30 @@
+organism: Somniosus microcephalus
+taxid: 191813
+assembly:
+  accession: GCF_052327205.1
+  name: FLI_Smic_1.0
+  aliases: [GCA_052327205.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_07
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM126236.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/191813/GCF_052327205.1-RS_2026_07/GCF_052327205.1_FLI_Smic_1.0_genomic.gff.gz
+    md5: 2435969260676863908ac2153638ebb3
+    sha256: 3ab25232a88eccdac74cd16940d7ba2f0d02c75d2eefd4c656ccd8975070fcab
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/191813/GCF_052327205.1-RS_2026_07/GCF_052327205.1_FLI_Smic_1.0_assembly_report.txt
+    md5: b7785f1c574924f0d68559462d1e2a28
+    sha256: c83f6a913fe963b5f5a1ce9ed409e4b79ecf2048120aa62a1469f0cfc40dccc7
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/191813/GCF_052327205.1-RS_2026_07/GCF_052327205.1_FLI_Smic_1.0_protein.faa.gz
+    md5: 3700cdb6dd98668ce9d0d5ff2ce5e22b
+    sha256: 7fedab9291050a2aea7ac5d65d7e8ba89ab84adf50676fbce0ccf7e7decb65ab
+    retrieved: "2026-12-07"

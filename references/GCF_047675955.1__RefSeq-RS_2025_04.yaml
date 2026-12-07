@@ -1,0 +1,28 @@
+organism: Chlorocebus sabaeus
+taxid: 60711
+assembly:
+  accession: GCF_047675955.1
+  name: mChlSab1.0.hap1
+  aliases: [GCA_047675955.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_04
+mito: NC_008066.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/60711/GCF_047675955.1-RS_2025_04/GCF_047675955.1_mChlSab1.0.hap1_genomic.gff.gz
+    md5: 460a7d151c9aae0f5fdb08b21e12c559
+    sha256: 69d7fabd68c82479626681e7532df73f01e01e78a7ba68d3d7c3f33bb440fd21
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/60711/GCF_047675955.1-RS_2025_04/GCF_047675955.1_mChlSab1.0.hap1_assembly_report.txt
+    md5: 76dc7c31036d6e9bb8682a36d0a8c5f9
+    sha256: dc63ef076f750bbce3b49ef9f5bdfc292cdcb6d594075496fcd566d6b57d2c8c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/60711/GCF_047675955.1-RS_2025_04/GCF_047675955.1_mChlSab1.0.hap1_protein.faa.gz
+    md5: c3ce6b8f4e18b720492a77162f3559a0
+    sha256: b4ec8e60615475a87dce156f113f071bf7adfbc2eb1a4d2a91dd7cbc0f296b3c
+    retrieved: "2026-12-07"

@@ -1,0 +1,32 @@
+organism: Portunus trituberculatus
+taxid: 210409
+assembly:
+  accession: GCA_017591435.1
+  name: ASM1759143v1
+  aliases: [GCF_017591435.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/portunus_trituberculatus_gca017591435v1/Portunus_trituberculatus_gca017591435v1.ASM1759143v1.63.gff3.gz
+    sum: 33601 9964
+    sha256: 5a46ff13740b128f3956186162b1fc788b10ca06607e4af4ca477a1cf34c6f60
+    md5: c4575eb875dc0a8451bd011e6940d01c
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/017/591/435/GCA_017591435.1_ASM1759143v1/GCA_017591435.1_ASM1759143v1_assembly_report.txt
+    md5: 55bf333e99de5687393e17234fc4156e
+    sha256: 265bdaa9aaa02e5a8ad262761841736760b330a9320b30f547af86334360a460
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/portunus_trituberculatus_gca017591435v1/pep/Portunus_trituberculatus_gca017591435v1.ASM1759143v1.pep.all.fa.gz
+    sum: 12137 8017
+    sha256: efa578f66349118b9e97ddfb86f4dd5cc610cc05b68c1d89a3776520c5b82e12
+    md5: d216aa6c4095c482f1c5a7022c66a2a4
+    retrieved: "2026-12-07"

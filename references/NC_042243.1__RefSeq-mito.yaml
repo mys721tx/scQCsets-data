@@ -1,0 +1,21 @@
+organism: Marmota flaviventris
+taxid: 93162
+assembly:
+  accession: NC_042243.1
+  name: NC_042243.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_042243.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Marmota flaviventris mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_042243.1&rettype=gff3&retmode=text
+    file: NC_042243.1.gff3
+    sha256: f5d3fdb2c41a1a673f4cb52f3cbf23d2899c4d42c06816251e3b145313b78cbb
+    md5: 5b4994d272b9fbe181e76fb383f142ae
+    retrieved: "2026-12-07"

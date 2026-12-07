@@ -1,0 +1,30 @@
+organism: Cyanistes caeruleus
+taxid: 156563
+assembly:
+  accession: GCF_971803275.1
+  name: bCyaCae1.hap1.1
+  aliases: [GCA_971803275.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ310558.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/156563/GCF_971803275.1-RS_2026_08/GCF_971803275.1_bCyaCae1.hap1.1_genomic.gff.gz
+    md5: 70d97f439f063161072056ee52b128cb
+    sha256: e1ff5c12bf94df6a15270c958931df3cd25fd5cde901e411da9cd607be968e94
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/156563/GCF_971803275.1-RS_2026_08/GCF_971803275.1_bCyaCae1.hap1.1_assembly_report.txt
+    md5: fccaa41342025dd20d8b98edd5af9ad3
+    sha256: 669e860c143d500eeda3c57ae5be9ec7d0d9cafc53353e0b7e5e1e2bc809fd9e
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/156563/GCF_971803275.1-RS_2026_08/GCF_971803275.1_bCyaCae1.hap1.1_protein.faa.gz
+    md5: 4634d2e27a128aba2c6bc36fec3ea881
+    sha256: 3cf1017c653c9e2e8c918aaadc334f23ac555b7504c307dc9055241693687725
+    retrieved: "2026-12-07"

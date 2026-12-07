@@ -1,0 +1,31 @@
+organism: Aspergillus ambiguus
+taxid: 176160
+assembly:
+  accession: GCF_047715705.1
+  name: Aspamb1
+  aliases: [GCA_047715705.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/705/GCF_047715705.1_Aspamb1/GCF_047715705.1_Aspamb1_genomic.gff.gz
+    md5: ba03f58490a3c623a76c99350ebe861f
+    sha256: 17ebec4ffca893eee52cb06ee6f49bffe8948fcc47b285d69bb29440ea8f9ec0
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/705/GCF_047715705.1_Aspamb1/GCF_047715705.1_Aspamb1_assembly_report.txt
+    md5: 99a8c5f168ba01c383a623c2b3fdca5b
+    sha256: e008e953d80611508cbadca45d9237dfcfd81396ff580793682e3b2350ace43f
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/047/715/705/GCF_047715705.1_Aspamb1/GCF_047715705.1_Aspamb1_protein.faa.gz
+    md5: bc9f3de581c6240f0cb4a3b9d260ee61
+    sha256: 759a6775e4f90a8179e2c8b54fa4adc71caf90af1b2f5c82f8056185cd26b0a2
+    retrieved: "2026-12-07"

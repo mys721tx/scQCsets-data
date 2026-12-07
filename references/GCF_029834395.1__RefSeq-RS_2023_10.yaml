@@ -1,0 +1,30 @@
+organism: Sorex fumeus
+taxid: 62283
+assembly:
+  accession: GCF_029834395.1
+  name: SorFum_2.1
+  aliases: [GCA_029834395.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/62283/GCF_029834395.1-RS_2023_10/GCF_029834395.1_SorFum_2.1_genomic.gff.gz
+    md5: 0521bdb8805509d517ad47ccf66c5783
+    sha256: 630880eabb551634080094088b4790b9d59f1172e0c8f5a16eedefcffb7ca173
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/62283/GCF_029834395.1-RS_2023_10/GCF_029834395.1_SorFum_2.1_assembly_report.txt
+    md5: 929761e802bfe13f2e0f3205a0f574bc
+    sha256: 9b50867fc9d11e4a142f34d1f89fa8775bc83c2066d1d7f8dbc73bf68bec94a0
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/62283/GCF_029834395.1-RS_2023_10/GCF_029834395.1_SorFum_2.1_protein.faa.gz
+    md5: dd32359597d90384be6a2694577bc35e
+    sha256: af8bf57ba0338a217c1137e40cdd47235c3fdd8f5a2082041962ca2e5a8a12bd
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Cydia pomonella
+taxid: 82600
+assembly:
+  accession: GCA_033807575.1
+  name: ilCydPomo1
+  aliases: [GCF_033807575.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/cydia_pomonella_gca033807575v1rs/Cydia_pomonella_gca033807575v1rs.ilCydPomo1.63.gff3.gz
+    sum: 35689 6489
+    sha256: 262d835fc5e038fce7a12b3a051329fa98db910dd32e5b1182a8810f646c6d5d
+    md5: 6bc34d1a9822d14b33ac9c9380811320
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/033/807/575/GCA_033807575.1_ilCydPomo1/GCA_033807575.1_ilCydPomo1_assembly_report.txt
+    md5: 66c72465e774d1f0b1c12e8d92126284
+    sha256: 130e75e6d99ecc7018b89d6a9ba3da7978b3fc3664bd583d4580231c95f52bfe
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/cydia_pomonella_gca033807575v1rs/pep/Cydia_pomonella_gca033807575v1rs.ilCydPomo1.pep.all.fa.gz
+    sum: 42401 6918
+    sha256: ecfd89db8a54b561cb63ea44af579dabe88bd0dd8402eef3bb80eba8eaac2ed2
+    md5: 9109299517fc5398806915180eabae35
+    retrieved: "2026-12-07"

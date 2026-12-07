@@ -1,0 +1,21 @@
+organism: Barbatula barbatula
+taxid: 135647
+assembly:
+  accession: NC_027192.1
+  name: NC_027192.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027192.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Barbatula barbatula mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027192.1&rettype=gff3&retmode=text
+    file: NC_027192.1.gff3
+    sha256: acebafcbd099f54356713f6d44dbec6edf4c728907ebcf0c70f12a617e4e3a91
+    md5: ac7c137a99c69772d9db4d7ffcb022a8
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Aspergillus brasiliensis CBS 101740
+taxid: 767769
+assembly:
+  accession: GCA_001889945.1
+  name: Aspbr1
+  aliases: [GCF_001889945.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/aspergillus_brasiliensis_cbs_101740_gca_001889945/Aspergillus_brasiliensis_cbs_101740_gca_001889945.Aspbr1.63.gff3.gz
+    sum: 37602 1584
+    sha256: 41fd18cff2b1bdb85983e4eeb26c50af19cbbe14fa8c2cb112a5460b84103dcf
+    md5: 278d5e76d66cdd74697458fc572b9484
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/889/945/GCA_001889945.1_Aspbr1/GCA_001889945.1_Aspbr1_assembly_report.txt
+    md5: a146116b182ac7c044b2ec9ec029c179
+    sha256: 68045486bf3b4ccb5e090d7289182987e122613758651782159254730d0ae913
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/aspergillus_brasiliensis_cbs_101740_gca_001889945/pep/Aspergillus_brasiliensis_cbs_101740_gca_001889945.Aspbr1.pep.all.fa.gz
+    sum: 58471 3996
+    sha256: 6edb7039312251c48c25d39b9551f1a5613acbfd86960d0c879a10ba9270f8fb
+    md5: 6142216985efe093d356f46881971adb
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Tigriopus californicus
+taxid: 6832
+assembly:
+  accession: GCF_007210705.1
+  name: Tcal_SD_v2.1
+  aliases: [GCA_007210705.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_08
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6832/GCF_007210705.1-RS_2023_08/GCF_007210705.1_Tcal_SD_v2.1_genomic.gff.gz
+    md5: 5702e3106db153053cd05ac61cce49dc
+    sha256: ef4299935b52dc7ae792c0da88a4799a296d08fe007faacfd5faac67f77a2af6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6832/GCF_007210705.1-RS_2023_08/GCF_007210705.1_Tcal_SD_v2.1_assembly_report.txt
+    md5: 90aff6a3191abef9bf98c8ec02ed6f5a
+    sha256: 1a2cef78192ee84eb2b17b46a9344600c0f4ee07752c3fb948a823b2a46b4ea4
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6832/GCF_007210705.1-RS_2023_08/GCF_007210705.1_Tcal_SD_v2.1_protein.faa.gz
+    md5: e9b2a29f1db54b8835fd15f1f2c00f16
+    sha256: 6dd96f33b3d0634851d04755884283867c2d498cd30b16c1b413491b46da31c9
+    retrieved: "2026-12-06"

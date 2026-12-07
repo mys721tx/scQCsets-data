@@ -1,0 +1,28 @@
+organism: Varroa destructor
+taxid: 109461
+assembly:
+  accession: GCF_002443255.2
+  name: Vdes_3.0
+  aliases: [GCA_002443255.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: NC_004454.2
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109461/GCF_002443255.2-RS_2026_08/GCF_002443255.2_Vdes_3.0_genomic.gff.gz
+    md5: 7ec8ab7b9cebfb0f110cc442a70bca69
+    sha256: 9a632121722a3526906c7772cf1fcd007921760913bad674b350ea2769db8629
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109461/GCF_002443255.2-RS_2026_08/GCF_002443255.2_Vdes_3.0_assembly_report.txt
+    md5: dd97eacc5a6e5cdf28a4db65365508be
+    sha256: 69b609ad81123205dbe9eb97180781463f4c74099ff3aaf8b2b0c215f1fe2bec
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/109461/GCF_002443255.2-RS_2026_08/GCF_002443255.2_Vdes_3.0_protein.faa.gz
+    md5: 81e9c448fa6c1d014eb47c3e342168db
+    sha256: 94f32785eef928dfdb8dd5875456e9d3aed655a10c18c852982925b05f3c22f3
+    retrieved: "2026-12-07"

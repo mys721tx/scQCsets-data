@@ -1,0 +1,30 @@
+organism: Eurytemora carolleeae
+taxid: 1294199
+assembly:
+  accession: GCF_000591075.1
+  name: Eaff_2.0
+  aliases: [GCA_000591075.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1294199/GCF_000591075.1-RS_2023_10/GCF_000591075.1_Eaff_2.0_genomic.gff.gz
+    md5: 07221cdb9d4b1cf75a0bd6cddaafff90
+    sha256: 69ada858407401d4803bc7e938d8f77078e5dc5a556b11a8bae69409aceda6a5
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1294199/GCF_000591075.1-RS_2023_10/GCF_000591075.1_Eaff_2.0_assembly_report.txt
+    md5: 6481d43efed1c8e2bda4af279d820bbb
+    sha256: f62ed97f793705112502a935bcd5b5a3c76833db3dc3cf74705f172f8aebdf48
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1294199/GCF_000591075.1-RS_2023_10/GCF_000591075.1_Eaff_2.0_protein.faa.gz
+    md5: ac4b6852d9d7d9d5ff3b14d0873cf795
+    sha256: 6a04def98b50885a8dd77e521f3c5d93df030ec09c7d1ac0565653ed3ed3b859
+    retrieved: "2026-12-07"

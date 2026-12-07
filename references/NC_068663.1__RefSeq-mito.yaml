@@ -1,0 +1,21 @@
+organism: Aythya marila
+taxid: 189534
+assembly:
+  accession: NC_068663.1
+  name: NC_068663.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_068663.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aythya marila mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_068663.1&rettype=gff3&retmode=text
+    file: NC_068663.1.gff3
+    sha256: 0564808a902cd4fe3f176d5deab93d084142c4d7b5de26e7700edc323e5daf23
+    md5: ed897fb7bc1e4094f42d21843afe58ad
+    retrieved: "2026-12-07"

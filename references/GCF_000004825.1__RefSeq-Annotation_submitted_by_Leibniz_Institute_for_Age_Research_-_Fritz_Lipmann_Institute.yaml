@@ -1,0 +1,31 @@
+organism: Heterostelium album PN500
+taxid: 670386
+assembly:
+  accession: GCF_000004825.1
+  name: PolPal_Dec2009
+  aliases: [GCA_000004825.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Leibniz_Institute_for_Age_Research_-_Fritz_Lipmann_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Leibniz Institute for Age Research - Fritz Lipmann Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/825/GCF_000004825.1_PolPal_Dec2009/GCF_000004825.1_PolPal_Dec2009_genomic.gff.gz
+    md5: 8ca1fc5161c19534aa1eb7c3b0e83147
+    sha256: 24a69e8e64dbc2f124184b23ed1ebd834232fb6fdb7d5bacdd9cff4ecfca04a8
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/825/GCF_000004825.1_PolPal_Dec2009/GCF_000004825.1_PolPal_Dec2009_assembly_report.txt
+    md5: 281ae2fcaeac25b740ff97f3e9406d81
+    sha256: 59c1d15d9e2dc68121891e50fe863f507f63e9ee43ab87bc4a37d5224d3c6fe3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/004/825/GCF_000004825.1_PolPal_Dec2009/GCF_000004825.1_PolPal_Dec2009_protein.faa.gz
+    md5: 407122c09cec2d004cba690bb99888c2
+    sha256: 0c04ef1437264df6d61ed88885190af459df0937621dd38a75928e24c860e1fe
+    retrieved: "2026-12-07"

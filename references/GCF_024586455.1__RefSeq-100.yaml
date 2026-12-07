@@ -1,0 +1,28 @@
+organism: Bactrocera neohumeralis
+taxid: 98809
+assembly:
+  accession: GCF_024586455.1
+  name: APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2
+  aliases: [GCA_024586455.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_062139.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/98809/100/GCF_024586455.1_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2/GCF_024586455.1_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2_genomic.gff.gz
+    md5: e5ac730cf072219572ad7711a8b66f08
+    sha256: d100abeaa59bdd6dfa0159f37fb5fba428a9a1ae1ed60cb2c17291b24bfdc263
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/98809/100/GCF_024586455.1_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2/GCF_024586455.1_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2_assembly_report.txt
+    md5: d7f78ffbf0e52c2b1b696e3092c9c33b
+    sha256: 2894733f569cfddfdda83c0ddcf24c176b8e6886093f0fab2d4bbb9fbed26186
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/98809/100/GCF_024586455.1_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2/GCF_024586455.1_APGP_CSIRO_Bneo_wtdbg2-racon-allhic-juicebox.fasta_v2_protein.faa.gz
+    md5: b1c1134c321ea29a853d729229982ac6
+    sha256: de4761c0266240dbb4dbadbadadf2f87bdc765d70892000910fc983d7bfb5e89
+    retrieved: "2026-12-07"

@@ -1,0 +1,30 @@
+organism: Danio aesculapii
+taxid: 1142201
+assembly:
+  accession: GCF_903798145.1
+  name: fDanAes4.1
+  aliases: [GCA_903798145.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_05
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1142201/GCF_903798145.1-RS_2023_05/GCF_903798145.1_fDanAes4.1_genomic.gff.gz
+    md5: 045f7741c9772d5b78a8a3eb2b99fc83
+    sha256: 5fbe99a51d71c57e2f106399007dcbe97c3baa2d3e363c2bd1d086a4b62e586a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1142201/GCF_903798145.1-RS_2023_05/GCF_903798145.1_fDanAes4.1_assembly_report.txt
+    md5: cb54f7212bb590f0c15cdf30a5bf71ab
+    sha256: f95b7d3472da0c9da6e6c21459d8e165346c5986f11ae62b0e80110230b1d8e2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1142201/GCF_903798145.1-RS_2023_05/GCF_903798145.1_fDanAes4.1_protein.faa.gz
+    md5: 01a81fe226ab5be9c53fb026d5349409
+    sha256: 01b1a41889d99ef3063c63cc3a3e10b1b6163a2f0b1e8beef069eaa87bcece3c
+    retrieved: "2026-12-07"

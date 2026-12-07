@@ -1,0 +1,21 @@
+organism: Magallana gigas
+taxid: 29159
+assembly:
+  accession: NC_001276.1
+  name: NC_001276.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_001276.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Crassostrea gigas mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_001276.1&rettype=gff3&retmode=text
+    file: NC_001276.1.gff3
+    sha256: 7a1947a009515725ea967210cd98e488a6c8edcfe67ad56aa1997ba2a93c7259
+    md5: 7cdc8f308c698a374b9b1434b5476f90
+    retrieved: "2026-12-06"

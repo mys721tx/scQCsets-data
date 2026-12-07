@@ -1,0 +1,21 @@
+organism: Anastrepha ludens
+taxid: 28586
+assembly:
+  accession: NC_071714.1
+  name: NC_071714.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_071714.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Anastrepha ludens isolate Mexico 01 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_071714.1&rettype=gff3&retmode=text
+    file: NC_071714.1.gff3
+    sha256: 3976239dcc1269879d5fd446d4e8d75b04fe5e7383e8635ccd8b135543b70e67
+    md5: ea47e3097dfcffe2d23f08af09e21fe2
+    retrieved: "2026-12-06"

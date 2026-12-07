@@ -1,0 +1,30 @@
+organism: Penicilliopsis zonata CBS 506.65
+taxid: 1073090
+assembly:
+  accession: GCA_001890105.1
+  name: Aspzo1
+  aliases: [GCF_001890105.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota3_collection/penicilliopsis_zonata_cbs_506_65_gca_001890105/Penicilliopsis_zonata_cbs_506_65_gca_001890105.Aspzo1.63.gff3.gz
+    sum: 50133 1222
+    sha256: 739fa163f8e89d1f43b8c83be6e836f71e20eddcba2bb99f8268401f0efbb33a
+    md5: 1b5cfba0e26cef733e9b658ea6414c39
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/890/105/GCA_001890105.1_Aspzo1/GCA_001890105.1_Aspzo1_assembly_report.txt
+    md5: 9e88ec5db172954a2e123c3b6fff9917
+    sha256: b1be8cd71f9f669b02f68e791692175987e95533aa4ccea271b95d3f5060c3bd
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota3_collection/penicilliopsis_zonata_cbs_506_65_gca_001890105/pep/Penicilliopsis_zonata_cbs_506_65_gca_001890105.Aspzo1.pep.all.fa.gz
+    sum: 44062 3143
+    sha256: 255f4cf105467f52e2aeb138576cb605cd73d0679dcf2ae68a4d81ce2c852267
+    md5: 5e53937367a3caea7c33f4f1b34d3bc7
+    retrieved: "2026-12-06"

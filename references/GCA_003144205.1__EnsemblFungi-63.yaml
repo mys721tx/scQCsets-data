@@ -1,0 +1,30 @@
+organism: Meira miltonrushii
+taxid: 1280837
+assembly:
+  accession: GCA_003144205.1
+  name: Meimi1
+  aliases: [GCF_003144205.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/meira_miltonrushii_gca_003144205/Meira_miltonrushii_gca_003144205.Meimi1.63.gff3.gz
+    sum: 55601 707
+    sha256: 7f08bea7214fe003c7726f832e14358ee385a594f33cef462a1c56dcc3cea21d
+    md5: fb9ab9c2b40fe055d03c6993cae44ef9
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/144/205/GCA_003144205.1_Meimi1/GCA_003144205.1_Meimi1_assembly_report.txt
+    md5: 95628116c1fc7451f3ad39fdb59a9159
+    sha256: e1bfad9f680b9bbca3ef1c1d377f6859bd092f6b0776d1aab37d116d5783f5a2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/meira_miltonrushii_gca_003144205/pep/Meira_miltonrushii_gca_003144205.Meimi1.pep.all.fa.gz
+    sum: 46529 2489
+    sha256: 59a0acf3dd528f1e70a4620d41515228ced52a24bd4f3f30286b047a2197b94f
+    md5: b6b85308cdd32527bcae879586546e78
+    retrieved: "2026-12-07"

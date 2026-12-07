@@ -1,0 +1,21 @@
+organism: Saccharomyces cerevisiae
+taxid: 4932
+assembly:
+  accession: NC_027264.1
+  name: NC_027264.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_027264.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Saccharomyces cerevisiae isolate NCYC3594 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_027264.1&rettype=gff3&retmode=text
+    file: NC_027264.1.gff3
+    sha256: 81dce942cee263665a5b62822d4c659a0f9836155ca145e1f99d639a375e72ad
+    md5: cae197588de91df098ed48302e5ba75c
+    retrieved: "2026-12-06"

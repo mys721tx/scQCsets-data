@@ -1,0 +1,21 @@
+organism: Trichophyton rubrum
+taxid: 5551
+assembly:
+  accession: NC_012824.1
+  name: NC_012824.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_012824.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Trichophyton rubrum mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_012824.1&rettype=gff3&retmode=text
+    file: NC_012824.1.gff3
+    sha256: 5b35b7fc31f70653920fed273654c53afc95507561e61d5c28baaefe0accab6c
+    md5: 785f955589f6f1dbd6d1f37ab08171f3
+    retrieved: "2026-12-06"

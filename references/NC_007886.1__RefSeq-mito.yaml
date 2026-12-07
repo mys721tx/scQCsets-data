@@ -1,0 +1,21 @@
+organism: Oryza sativa Indica Group
+taxid: 39946
+assembly:
+  accession: NC_007886.1
+  name: NC_007886.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_007886.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Oryza sativa Indica Group mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_007886.1&rettype=gff3&retmode=text
+    file: NC_007886.1.gff3
+    sha256: a5690e697f041a95467007e73c337e2bdd40f9cb1e7b2a06b996805006d7dca7
+    md5: 8c4d4c4195044a227856176b5aecc933
+    retrieved: "2026-12-06"

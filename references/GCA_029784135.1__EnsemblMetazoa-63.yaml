@@ -1,0 +1,30 @@
+organism: Toxorhynchites rutilus septentrionalis
+taxid: 329112
+assembly:
+  accession: GCA_029784135.1
+  name: ASM2978413v1
+  aliases: [GCF_029784135.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/toxorhynchites_rutilus_gca029784135v1rs/Toxorhynchites_rutilus_gca029784135v1rs.ASM2978413v1.63.gff3.gz
+    sum: 20150 5936
+    sha256: 71d1626a6d6a39b1609bc3071cc2e6887a06859eab13486395522d7a21990428
+    md5: 9cebcb90c68c4f822cf08565cfcb7bd1
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/029/784/135/GCA_029784135.1_ASM2978413v1/GCA_029784135.1_ASM2978413v1_assembly_report.txt
+    md5: ea9b7d52b81725b90bcdc819269db9d1
+    sha256: e227709fa5eaf924dd438de8837876bd3d233482e0dfca22d6efc68b8505d5d4
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/toxorhynchites_rutilus_gca029784135v1rs/pep/Toxorhynchites_rutilus_gca029784135v1rs.ASM2978413v1.pep.all.fa.gz
+    sum: 14413 7686
+    sha256: b72a9f69f7b70e5fbc97d3cae96b00fc1825490260871c4c5e2a1b4a2dba14f1
+    md5: 7944614998c07c47a664094ee97723c8
+    retrieved: "2026-12-07"

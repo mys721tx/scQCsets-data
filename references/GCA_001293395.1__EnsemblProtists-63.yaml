@@ -1,0 +1,30 @@
+organism: Leptomonas pyrrhocoris
+taxid: 157538
+assembly:
+  accession: GCA_001293395.1
+  name: ASM129339v1
+  aliases: [GCF_001293395.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_euglenozoa1_collection/leptomonas_pyrrhocoris_gca_001293395/Leptomonas_pyrrhocoris_gca_001293395.ASM129339v1.63.gff3.gz
+    sum: 52683 934
+    sha256: 19a47cc299e26fb0beb8cf0ab13fb08a01124702532e9d22a1d518713c00ba69
+    md5: 9e979cfdb13b6a12bfb37317ceca3e16
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/001/293/395/GCA_001293395.1_ASM129339v1/GCA_001293395.1_ASM129339v1_assembly_report.txt
+    md5: adb88f1ff379433cb4a4e4e971b8ec88
+    sha256: 7e39c95447dc388dea6599f4c394cb22f6ae132de604019ae5fe8a9074ef1b22
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_euglenozoa1_collection/leptomonas_pyrrhocoris_gca_001293395/pep/Leptomonas_pyrrhocoris_gca_001293395.ASM129339v1.pep.all.fa.gz
+    sum: 23259 3911
+    sha256: 8c206758487cfe6beb1415d3a31fe0bea946fa7c66e3a32bc1f5c669078fb10e
+    md5: 0c1738c65d9432aa9d47530826c3138f
+    retrieved: "2026-12-07"

@@ -1,0 +1,28 @@
+organism: Mesoplodon densirostris
+taxid: 48708
+assembly:
+  accession: GCF_025265405.1
+  name: mMesDen1 primary haplotype
+  aliases: [GCA_025265405.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_10
+mito: NC_021974.2
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48708/GCF_025265405.1-RS_2023_10/GCF_025265405.1_mMesDen1_primary_haplotype_genomic.gff.gz
+    md5: 41eba88da7f831237e821e1bdc645006
+    sha256: 4bdc5044adbe53972231d6ca2d2e14a9b5f6c29b547e5559cdb123f06bdbfe58
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48708/GCF_025265405.1-RS_2023_10/GCF_025265405.1_mMesDen1_primary_haplotype_assembly_report.txt
+    md5: f1575043cd4ba214ced801aaf28455e8
+    sha256: d0631bc5c89630ef28f1672d92ac9ddee824d2a81b4da35285f0940af3795ba7
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/48708/GCF_025265405.1-RS_2023_10/GCF_025265405.1_mMesDen1_primary_haplotype_protein.faa.gz
+    md5: 49123e797ead6b25c21dfdae43a91ef6
+    sha256: afa6a837534d1ad9b6a76bc5d6a235378989c4af92a1ad4293873b4393e12208
+    retrieved: "2026-12-06"

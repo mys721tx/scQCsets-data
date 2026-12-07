@@ -1,0 +1,30 @@
+organism: Drosophila grimshawi
+taxid: 7222
+assembly:
+  accession: GCF_018153295.1
+  name: ASM1815329v1
+  aliases: [GCA_018153295.1]
+annotation:
+  source: RefSeq
+  release: "103"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7222/103/GCF_018153295.1_ASM1815329v1/GCF_018153295.1_ASM1815329v1_genomic.gff.gz
+    md5: 1b7463385f8ecbff76d5126011a6fef6
+    sha256: 54d30b31b54e7c26d3247be6d49d1035379088ae585b53d12f13f4e15c7679bf
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7222/103/GCF_018153295.1_ASM1815329v1/GCF_018153295.1_ASM1815329v1_assembly_report.txt
+    md5: 694cc61a2d9256f4b24b6aa9c354c0d9
+    sha256: 25b566750542c558a78d730fb3817bcaae04158a56b7d4f749a4c2de1799bdc2
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7222/103/GCF_018153295.1_ASM1815329v1/GCF_018153295.1_ASM1815329v1_protein.faa.gz
+    md5: 0d96f2bad4bb86a04bd6bb4850f8b93e
+    sha256: 5e3512f069d53e5bae48484261acf5cde76fb1bc4c4f24dff9cb05014fb0de9f
+    retrieved: "2026-12-06"

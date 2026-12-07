@@ -1,0 +1,30 @@
+organism: Poeciliopsis prolifica
+taxid: 188132
+assembly:
+  accession: GCF_027474105.1
+  name: Auburn_PproV2
+  aliases: [GCA_027474105.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188132/GCF_027474105.1-RS_2023_04/GCF_027474105.1_Auburn_PproV2_genomic.gff.gz
+    md5: 16d35199d2d8ce592464ae5449df23bd
+    sha256: 1c734e450af43ca0170f2b42fc26d05e5e0bb5a754e45fc9cd3b5c334965d5b2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188132/GCF_027474105.1-RS_2023_04/GCF_027474105.1_Auburn_PproV2_assembly_report.txt
+    md5: b6de659cc919c4e1d242ec6d7dce2838
+    sha256: 092933606e782814425ad6eced328c418464190a33e990948460761a90661495
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/188132/GCF_027474105.1-RS_2023_04/GCF_027474105.1_Auburn_PproV2_protein.faa.gz
+    md5: 6d68bf649fcbccce3ebfd6f827de0262
+    sha256: c8548021d3c556c997f24adf9ca10f2780df3e3c592c3acf904ed6a7d91f1449
+    retrieved: "2026-12-07"

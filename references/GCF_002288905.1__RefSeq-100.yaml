@@ -1,0 +1,28 @@
+organism: Enhydra lutris kenyoni
+taxid: 391180
+assembly:
+  accession: GCF_002288905.1
+  name: ASM228890v2
+  aliases: [GCA_002288905.2]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_009692.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/391180/100/GCF_002288905.1_ASM228890v2/GCF_002288905.1_ASM228890v2_genomic.gff.gz
+    md5: 473a146b062c405feb0613605f0b1f72
+    sha256: 4477e7f6b3f4fdf1fac04121013baad166291df8c876359906fb9f8b9e78ff84
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/391180/100/GCF_002288905.1_ASM228890v2/GCF_002288905.1_ASM228890v2_assembly_report.txt
+    md5: 7f349ff61c18efa10172c3dedbce70d5
+    sha256: e85d47716510c32a82c712d7e928414e361939c4813d4ffc75f61ea0c2e248ba
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/391180/100/GCF_002288905.1_ASM228890v2/GCF_002288905.1_ASM228890v2_protein.faa.gz
+    md5: deb7040fc2c91ea41f729c6a81c20ac7
+    sha256: 4722cf2868c144042428c245b1961645ff8d4cf8449d02ceaca04bde72093960
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Phytophthora nicotianae INRA-310
+taxid: 761204
+assembly:
+  accession: GCA_000247585.2
+  name: PP_INRA-310_V2
+  aliases: [GCF_000247585.1]
+annotation:
+  source: EnsemblProtists
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/gff3/protists_stramenopiles1_collection/phytophthora_parasitica_inra_310_gca_000247585/Phytophthora_parasitica_inra_310_gca_000247585.PP_INRA-310_V2.63.gff3.gz
+    sum: 5292 2905
+    sha256: 538e991d3612e9b68c42f09a70a49c1dd436522db1ed5d611f297b44e6eec03c
+    md5: f7bd0a4074f88f2312cd522a5e617ded
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/247/585/GCA_000247585.2_PP_INRA-310_V2/GCA_000247585.2_PP_INRA-310_V2_assembly_report.txt
+    md5: 488734e7777b5bf90b348eefb5d94ccf
+    sha256: e03a9bbc6ed910f8667c69541e8b6ce8a1c01e55891007b79e9f509c328c3c59
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/protists/release-63/fasta/protists_stramenopiles1_collection/phytophthora_parasitica_inra_310_gca_000247585/pep/Phytophthora_parasitica_inra_310_gca_000247585.PP_INRA-310_V2.pep.all.fa.gz
+    sum: 18624 6302
+    sha256: 412a0ada6ed9969f60bf0d3859d7deae4be58b836038db68c19620537a6b89e0
+    md5: a620509f3d18433fd52f400a571bedbe
+    retrieved: "2026-12-06"

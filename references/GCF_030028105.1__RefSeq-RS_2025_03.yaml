@@ -1,0 +1,30 @@
+organism: Mobula birostris
+taxid: 1983395
+assembly:
+  accession: GCF_030028105.1
+  name: sMobBir1.hap1
+  aliases: [GCA_030028105.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1983395/GCF_030028105.1-RS_2025_03/GCF_030028105.1_sMobBir1.hap1_genomic.gff.gz
+    md5: 465a02b28d2c68423238733fade5036e
+    sha256: 61b61ce689c9eba32479b5a1e7f2c3bcb27f7deaf2b1ab3dfec9a512beaef3e2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1983395/GCF_030028105.1-RS_2025_03/GCF_030028105.1_sMobBir1.hap1_assembly_report.txt
+    md5: 082b08e3a22bf4f5273cd21213f281dd
+    sha256: b49ff648f8d55f752f434a4d991c575911ef47b4e4625666029a2f6d66fba35b
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1983395/GCF_030028105.1-RS_2025_03/GCF_030028105.1_sMobBir1.hap1_protein.faa.gz
+    md5: f168c154bf28503f3c526a3cdd75ef6e
+    sha256: 8415eec97f429b1dd53ec0e465e911960ff0cc8ee8031d83238547591a4f8b53
+    retrieved: "2026-12-07"

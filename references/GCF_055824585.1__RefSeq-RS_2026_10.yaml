@@ -1,0 +1,28 @@
+organism: Amblyomma mixtum
+taxid: 1581418
+assembly:
+  accession: GCF_055824585.1
+  name: ASM5582458v1
+  aliases: [GCA_055824585.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: NC_067899.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1581418/GCF_055824585.1-RS_2026_10/GCF_055824585.1_ASM5582458v1_genomic.gff.gz
+    md5: cb9810b6824c16d9eb72a8dacfa90675
+    sha256: 9debe468c37f742cb93e43847e5edfc338efa6ec3956bf9ee6592e091222de90
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1581418/GCF_055824585.1-RS_2026_10/GCF_055824585.1_ASM5582458v1_assembly_report.txt
+    md5: 56226308f5f8698341545b174cedebcf
+    sha256: e438ba55c318b6f471eab02df4b005338382c4788e125611fc4dbe791d6551bb
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/1581418/GCF_055824585.1-RS_2026_10/GCF_055824585.1_ASM5582458v1_protein.faa.gz
+    md5: cf7051201001f62198dad5da4a172de0
+    sha256: 696a633e19c924f30b64a7e3a5667c86df2a5c014dedf050abaf623af4cc5481
+    retrieved: "2026-12-07"

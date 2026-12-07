@@ -1,0 +1,28 @@
+organism: Procambarus clarkii
+taxid: 6728
+assembly:
+  accession: GCF_040958095.1
+  name: FALCON_Pclarkii_2.0
+  aliases: [GCA_040958095.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: NC_016926.1
+members: blast
+categories: [mito, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6728/GCF_040958095.1-RS_2024_10/GCF_040958095.1_FALCON_Pclarkii_2.0_genomic.gff.gz
+    md5: 67f798e7f82a49cda4d9fc1710fd5441
+    sha256: 29607b5bf894db659819c7d5594ce605135f04236a3e8d3c69328fa0ccfd9584
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6728/GCF_040958095.1-RS_2024_10/GCF_040958095.1_FALCON_Pclarkii_2.0_assembly_report.txt
+    md5: 4a8c1c70d37404b91f683f5d5549fab7
+    sha256: b1144bc3fdf27a811135fe69209ee5f1763589f4722d683b28dacf0f786e6942
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6728/GCF_040958095.1-RS_2024_10/GCF_040958095.1_FALCON_Pclarkii_2.0_protein.faa.gz
+    md5: 5ff306d068b9f2793600fe550b906e49
+    sha256: e4216b3b1d0b9bb0c6c352ffe1bef0f296b2ae11a9488e70e1f4ca97a771ab58
+    retrieved: "2026-12-06"

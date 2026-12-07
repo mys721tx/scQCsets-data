@@ -1,0 +1,21 @@
+organism: Pavona decussata
+taxid: 227230
+assembly:
+  accession: NC_026527.1
+  name: NC_026527.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_026527.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pavona decussata mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_026527.1&rettype=gff3&retmode=text
+    file: NC_026527.1.gff3
+    sha256: 93956e5825914fa35765c38c3855b32882a6715f242a14a246aecdbb571bcddc
+    md5: af842e2b8fb904800b561fa7f104021e
+    retrieved: "2026-12-07"

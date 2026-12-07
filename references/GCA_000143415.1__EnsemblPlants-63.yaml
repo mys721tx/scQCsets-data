@@ -1,0 +1,30 @@
+organism: Selaginella moellendorffii
+taxid: 88036
+assembly:
+  accession: GCA_000143415.1
+  name: v1.0
+  aliases: [GCF_000143415.4, GCA_000143415.2]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/selaginella_moellendorffii/Selaginella_moellendorffii.v1.0.63.gff3.gz
+    sum: 8244 6003
+    sha256: b4ae08423f31bad09dc318714bcf54c9a640f827773a7905f6aa10f8b050b1c4
+    md5: 47aa53c28ce44c4d5031cd7286056e8a
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/143/415/GCA_000143415.1_v1.0/GCA_000143415.1_v1.0_assembly_report.txt
+    md5: 6aea5c315975a2558f84e3117023f141
+    sha256: b76bba20ebce7b8fb604bf60113095750f1c86665e6423717fe21fc134bbadf3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/selaginella_moellendorffii/pep/Selaginella_moellendorffii.v1.0.pep.all.fa.gz
+    sum: 31443 8981
+    sha256: 437a38b2ed69b8676ea792c7c632736ea1d1bec0a33569db09a5f6592c62447c
+    md5: 5936e090715fa04e74f9771c2bb6154a
+    retrieved: "2026-12-07"

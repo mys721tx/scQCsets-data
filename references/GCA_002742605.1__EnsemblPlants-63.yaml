@@ -1,0 +1,30 @@
+organism: Olea europaea var. sylvestris
+taxid: 158386
+assembly:
+  accession: GCA_002742605.1
+  name: O_europaea_v1
+  aliases: [GCF_002742605.1]
+annotation:
+  source: EnsemblPlants
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/gff3/olea_europaea_sylvestris/Olea_europaea_sylvestris.O_europaea_v1.63.gff3.gz
+    sum: 26418 8726
+    sha256: 9b0e21988e344956df6d937233125f01c302effd2f138d97cc7b07a657976355
+    md5: 15decd86d2ad4ba943361f943fb75e09
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/742/605/GCA_002742605.1_O_europaea_v1/GCA_002742605.1_O_europaea_v1_assembly_report.txt
+    md5: 555e1cdfbbd9fcf3601fef7d5176ae55
+    sha256: bcbee0b659afca6d2851716aa02472456534f0255dea2b480b2cf2a858a35410
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/plants/release-63/fasta/olea_europaea_sylvestris/pep/Olea_europaea_sylvestris.O_europaea_v1.pep.all.fa.gz
+    sum: 62583 12109
+    sha256: 825988eb0606547faaaee84a021797ed0ee63b8193e5b36ef130cdc451ac6ea5
+    md5: 91432053cc57a033dbf74cba57a94efe
+    retrieved: "2026-12-06"

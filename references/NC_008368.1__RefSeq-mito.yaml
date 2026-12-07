@@ -1,0 +1,21 @@
+organism: Mycosarcoma maydis
+taxid: 5270
+assembly:
+  accession: NC_008368.1
+  name: NC_008368.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008368.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ustilago maydis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008368.1&rettype=gff3&retmode=text
+    file: NC_008368.1.gff3
+    sha256: 80060e53bccd606e44a46e4401bc2e3e2c5ddc8c0c5d1511457d4568d25afa2f
+    md5: 5ce47335ab78c510c02cd93ced0f81b7
+    retrieved: "2026-12-06"

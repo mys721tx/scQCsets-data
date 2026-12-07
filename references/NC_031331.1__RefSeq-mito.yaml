@@ -1,0 +1,21 @@
+organism: Lutjanus erythropterus
+taxid: 211835
+assembly:
+  accession: NC_031331.1
+  name: NC_031331.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_031331.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Lutjanus erythropterus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_031331.1&rettype=gff3&retmode=text
+    file: NC_031331.1.gff3
+    sha256: a58fe817de8c63e29677c6e25b17bfd18a08a5a57afa0a0093555c6abf02e6d3
+    md5: 41517f5b4edc18b3a0d818af232f0f49
+    retrieved: "2026-12-07"

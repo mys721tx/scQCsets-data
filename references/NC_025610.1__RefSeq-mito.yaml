@@ -1,0 +1,21 @@
+organism: Haemorhous mexicanus
+taxid: 30427
+assembly:
+  accession: NC_025610.1
+  name: NC_025610.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_025610.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Haemorhous mexicanus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_025610.1&rettype=gff3&retmode=text
+    file: NC_025610.1.gff3
+    sha256: 4848721a812c4c46a7e2a26887223402e93719321e8da7cb8fdb93fbc3163d97
+    md5: 49961f964229006cd5769bd3f8778f17
+    retrieved: "2026-12-06"

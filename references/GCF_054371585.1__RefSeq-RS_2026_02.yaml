@@ -1,0 +1,30 @@
+organism: Giraffa tippelskirchi
+taxid: 439328
+assembly:
+  accession: GCF_054371585.1
+  name: T2T-mGirTip1v1.2.pri
+  aliases: [GCA_054371585.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM136050.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/439328/GCF_054371585.1-RS_2026_02/GCF_054371585.1_T2T-mGirTip1v1.2.pri_genomic.gff.gz
+    md5: 8876963915e310b064fe1007f21c2948
+    sha256: cd5cba941886df1701f33c0e3962e3d7473182a346ef399ee7dca63fe4f98ba2
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/439328/GCF_054371585.1-RS_2026_02/GCF_054371585.1_T2T-mGirTip1v1.2.pri_assembly_report.txt
+    md5: 9710d83edde3ba6b1708bfe8cee66ba1
+    sha256: deff9c49b72f93774873b4df0703a9b2440c9a03ad5a4bdf0a8bbeb6e3c60a67
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/439328/GCF_054371585.1-RS_2026_02/GCF_054371585.1_T2T-mGirTip1v1.2.pri_protein.faa.gz
+    md5: 230010e122e5bd96d0b689d999808777
+    sha256: a3e1fbc609c81ea4f2f4dd99b1a643ea5ba5ffe2de5f9243e8513df92e3060de
+    retrieved: "2026-12-07"

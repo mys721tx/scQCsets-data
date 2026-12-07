@@ -1,0 +1,30 @@
+organism: Tenebrio molitor
+taxid: 7067
+assembly:
+  accession: GCF_963966145.1
+  name: icTenMoli1.1
+  aliases: [GCA_963966145.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_10
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ014549.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7067/GCF_963966145.1-RS_2024_10/GCF_963966145.1_icTenMoli1.1_genomic.gff.gz
+    md5: b1cb437a740c769ca866639218b91a00
+    sha256: 3271c1ecdb18909cda6deb255315e42749c1dac4285a1dcd8e3a57229fef768b
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7067/GCF_963966145.1-RS_2024_10/GCF_963966145.1_icTenMoli1.1_assembly_report.txt
+    md5: 2cc47cd9173c05e558e5748631fdfcf6
+    sha256: a0fad7268d1e4bd943169949bc556dc1e4d136f1f2e9f76e22e2d827f2234b42
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7067/GCF_963966145.1-RS_2024_10/GCF_963966145.1_icTenMoli1.1_protein.faa.gz
+    md5: 6c7da2a50ac40e5453b596812c070b6c
+    sha256: 4a27cbe04a0ebd10fb7139d6ed27423ea9c0d13514ab3918390bafa82a0be801
+    retrieved: "2026-12-06"

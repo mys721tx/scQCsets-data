@@ -1,0 +1,28 @@
+organism: Diceros bicornis minor
+taxid: 77932
+assembly:
+  accession: GCF_020826845.1
+  name: mDicBic1.mat.cur
+  aliases: [GCA_020826845.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_07
+mito: NC_012682.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77932/GCF_020826845.1-RS_2023_07/GCF_020826845.1_mDicBic1.mat.cur_genomic.gff.gz
+    md5: 476fe0b72a36ba614232d48a48d741f8
+    sha256: 51a6efb81415b34b3ab4930fb9f5b74780cb2e3cfb1dae3ebe07582440b8d8ff
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77932/GCF_020826845.1-RS_2023_07/GCF_020826845.1_mDicBic1.mat.cur_assembly_report.txt
+    md5: d59324a7b20bf0de5f5d5202776a081b
+    sha256: 0efacb9f73d6b46ea70d6232f30b5e3807cfd862f7e212dac989df8c07539baa
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/77932/GCF_020826845.1-RS_2023_07/GCF_020826845.1_mDicBic1.mat.cur_protein.faa.gz
+    md5: 2b0eaabdb1f28e464da809e9bc39059f
+    sha256: afb10997aded8210e95f3527436c6b6231edc1e657d22170c5782954a478e742
+    retrieved: "2026-12-06"

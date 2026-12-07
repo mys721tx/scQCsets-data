@@ -1,0 +1,21 @@
+organism: Aphis gossypii
+taxid: 80765
+assembly:
+  accession: NC_024581.1
+  name: NC_024581.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_024581.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Aphis gossypii mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_024581.1&rettype=gff3&retmode=text
+    file: NC_024581.1.gff3
+    sha256: c95650b45c2027731aa8033ff01c810b1e6069701fd6bf95b1b5138b09d7a457
+    md5: 1de1f6c523937ec91e3e0cf4345eb639
+    retrieved: "2026-12-07"

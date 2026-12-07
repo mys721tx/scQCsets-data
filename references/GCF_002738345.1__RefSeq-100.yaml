@@ -1,0 +1,30 @@
+organism: Cucurbita maxima
+taxid: 3661
+assembly:
+  accession: GCF_002738345.1
+  name: Cmax_1.0
+  aliases: [GCA_002738345.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3661/100/GCF_002738345.1_Cmax_1.0/GCF_002738345.1_Cmax_1.0_genomic.gff.gz
+    md5: 1f58dedf693b4a3b3db2c0da3d1132df
+    sha256: 6202f8e26aba2a87df4a82f6f5cf4f749871821158734fe0581ad8cc7b316406
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3661/100/GCF_002738345.1_Cmax_1.0/GCF_002738345.1_Cmax_1.0_assembly_report.txt
+    md5: 4b81e76547a2d536c9064e2e2144c085
+    sha256: a7c84b36085c4182e7a70e165c6f56ca52bff581451888f36cfc2ac527d3aa52
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/3661/100/GCF_002738345.1_Cmax_1.0/GCF_002738345.1_Cmax_1.0_protein.faa.gz
+    md5: 422e930ca7fa5b5deb0442ee81562154
+    sha256: 829fc37fb5afe3e55dbf16ad90f967f73cc83377b038d4b448a7f097b9ae05df
+    retrieved: "2026-12-06"

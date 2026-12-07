@@ -1,0 +1,30 @@
+organism: Mytilus edulis
+taxid: 6550
+assembly:
+  accession: GCF_963676685.1
+  name: xbMytEdul2.2
+  aliases: [GCA_963676685.2]
+annotation:
+  source: RefSeq
+  release: RS_2025_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY782974.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6550/GCF_963676685.1-RS_2025_02/GCF_963676685.1_xbMytEdul2.2_genomic.gff.gz
+    md5: 2e4031cb2e926d7b0bf64fb558e3e1e7
+    sha256: 0d88317da485be3fbbdc49b3be876813d3cd3687544c117f61db63b93c2a67a3
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6550/GCF_963676685.1-RS_2025_02/GCF_963676685.1_xbMytEdul2.2_assembly_report.txt
+    md5: ab39247f7ead966adf546bbce37c9ba0
+    sha256: 8ed0446100c6f0f261f68f31ddf4230fe59f621f7b4c799390daa2ab3f25e157
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/6550/GCF_963676685.1-RS_2025_02/GCF_963676685.1_xbMytEdul2.2_protein.faa.gz
+    md5: 9264253c308fa6118379b32d927efb75
+    sha256: 5476a564af11361858706f0322cc57132e04616d8d7afd5b245bf2da1c6ba8ae
+    retrieved: "2026-12-06"

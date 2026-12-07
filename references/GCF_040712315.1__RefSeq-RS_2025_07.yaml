@@ -1,0 +1,31 @@
+organism: Castanea sativa
+taxid: 21020
+assembly:
+  accession: GCF_040712315.1
+  name: ASM4071231v1
+  aliases: [GCA_040712315.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_07
+mito: null
+plastid: NC_054204.1
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/21020/GCF_040712315.1-RS_2025_07/GCF_040712315.1_ASM4071231v1_genomic.gff.gz
+    md5: 6d8a0fd7927ab1ffcbac3a00cb5caf5d
+    sha256: add6c462401ee32d595c2cf62e5b5a951f74004819fa0e0f7efd630d3b5b4c5f
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/21020/GCF_040712315.1-RS_2025_07/GCF_040712315.1_ASM4071231v1_assembly_report.txt
+    md5: 9d257790a1013e51fcfd33a56e29e09e
+    sha256: ffe932511c9c8c21afef080a98a67a94555e46ddcf10cf70079032783a5f1d73
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/21020/GCF_040712315.1-RS_2025_07/GCF_040712315.1_ASM4071231v1_protein.faa.gz
+    md5: 4cd0b06e612cfcc7d1e46c973103d0b2
+    sha256: 2a3018674e4f5d77a54b4673433d7cec76545a2db7a7ab08dbcd76b8d0301da2
+    retrieved: "2026-12-06"

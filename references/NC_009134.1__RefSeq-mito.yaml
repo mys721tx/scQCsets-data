@@ -1,0 +1,21 @@
+organism: Melopsittacus undulatus
+taxid: 13146
+assembly:
+  accession: NC_009134.1
+  name: NC_009134.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_009134.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Melopsittacus undulatus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_009134.1&rettype=gff3&retmode=text
+    file: NC_009134.1.gff3
+    sha256: 944d0f25e8c19c954d71a50d41eff6faef1a266a67ad984acda8caf3f8faa134
+    md5: 962a102b27bec5e17b483e9963f6c86d
+    retrieved: "2026-12-06"

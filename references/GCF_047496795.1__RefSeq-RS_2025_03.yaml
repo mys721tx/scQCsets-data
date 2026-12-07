@@ -1,0 +1,30 @@
+organism: Chiloscyllium punctatum
+taxid: 137246
+assembly:
+  accession: GCF_047496795.1
+  name: sChiPun1.3
+  aliases: [GCA_047496795.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_03
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM105054.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137246/GCF_047496795.1-RS_2025_03/GCF_047496795.1_sChiPun1.3_genomic.gff.gz
+    md5: aafb26b2597fe25a09f625fe489fef2c
+    sha256: 2b0a482071dab4da1ce9d04f7b564b162aedf30b276b1c9e4b57985eead7be43
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137246/GCF_047496795.1-RS_2025_03/GCF_047496795.1_sChiPun1.3_assembly_report.txt
+    md5: ab364e83579f1e4d37512f12a1430786
+    sha256: 0baa924ff54896d648cc71877a94681150c9143bbacb539b98d2337c4751f988
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/137246/GCF_047496795.1-RS_2025_03/GCF_047496795.1_sChiPun1.3_protein.faa.gz
+    md5: e7feda6c1cdc5c704282bbad4bff62c6
+    sha256: 37fc66f9c1004158357eddc833a5d3fb294c4e27d9cd95eb0346d960af55055b
+    retrieved: "2026-12-07"

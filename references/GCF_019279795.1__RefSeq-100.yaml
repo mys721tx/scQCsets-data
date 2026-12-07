@@ -1,0 +1,28 @@
+organism: Protopterus annectens
+taxid: 7888
+assembly:
+  accession: GCF_019279795.1
+  name: PAN1.0
+  aliases: [GCA_019279795.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: NC_018822.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7888/100/GCF_019279795.1_PAN1.0/GCF_019279795.1_PAN1.0_genomic.gff.gz
+    md5: b60d09cb03f3bec93c3382f93d6affbe
+    sha256: 7f535716d5a6b6af40a95e6ba07ccb3c0ce1cf462a601d7bf040624f0b739419
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7888/100/GCF_019279795.1_PAN1.0/GCF_019279795.1_PAN1.0_assembly_report.txt
+    md5: 4c8bff49f68665c22c873cddd3d2c319
+    sha256: ea8b8345bb3fed3cd05e9f7922363f7a7b52798064665aad69d1d16886b84400
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7888/100/GCF_019279795.1_PAN1.0/GCF_019279795.1_PAN1.0_protein.faa.gz
+    md5: 41edc4738d661b4fc918c36c464d4104
+    sha256: 5b31a819ea5828b915b18f61fb1f1b5fd46fe1120736ae0de406996053609268
+    retrieved: "2026-12-06"

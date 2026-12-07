@@ -1,0 +1,21 @@
+organism: Gopherus evgoodei
+taxid: 1825980
+assembly:
+  accession: NC_044186.1
+  name: NC_044186.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044186.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Gopherus evgoodei ecotype Sinaloan lineage mitochondrion, complete sequence". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044186.1&rettype=gff3&retmode=text
+    file: NC_044186.1.gff3
+    sha256: c6523d4ef09b6d83a917741de519aeecad68a82d2ad7e630206504839b79a15c
+    md5: 2aba5165d71ff521b8e3b991a7d91953
+    retrieved: "2026-12-07"

@@ -1,0 +1,21 @@
+organism: Bubalus bubalis
+taxid: 89462
+assembly:
+  accession: NC_049568.1
+  name: NC_049568.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_049568.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Bubalus bubalis mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_049568.1&rettype=gff3&retmode=text
+    file: NC_049568.1.gff3
+    sha256: 0e31dc9a8bb53903c8a728d3471c2769ed95411d6545d01eaab2930ed1826293
+    md5: 4cb5d7929388328798f3bea325b8de2a
+    retrieved: "2026-12-07"

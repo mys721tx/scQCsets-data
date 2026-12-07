@@ -1,0 +1,21 @@
+organism: Chelonia mydas
+taxid: 8469
+assembly:
+  accession: NC_000886.1
+  name: NC_000886.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000886.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Chelonia mydas mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000886.1&rettype=gff3&retmode=text
+    file: NC_000886.1.gff3
+    sha256: 5c81c24662e38dc1b7ab38322ee5c18fb07daab133fdee35294664eaed6aab04
+    md5: 18005bcb2b9e5d9274f923707610a92e
+    retrieved: "2026-12-06"

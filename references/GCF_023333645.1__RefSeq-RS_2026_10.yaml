@@ -1,0 +1,30 @@
+organism: Sceloporus occidentalis
+taxid: 8519
+assembly:
+  accession: GCF_023333645.1
+  name: rSceOcc1.0.p
+  aliases: [GCA_023333645.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_10
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM041364.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8519/GCF_023333645.1-RS_2026_10/GCF_023333645.1_rSceOcc1.0.p_genomic.gff.gz
+    md5: c9375f782329d240b4fc68e7d6cf6fc5
+    sha256: 26ba37c4e2fc65761ed5b0c9e8879243e881df88ee041ac3664d9793075b2ad6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8519/GCF_023333645.1-RS_2026_10/GCF_023333645.1_rSceOcc1.0.p_assembly_report.txt
+    md5: 34807bdb94ca730a97a2b3bc2f1e3d7f
+    sha256: 8efcd9a7b1dcfa45ebc5a42d55bcf74c58e6005303bc021e62ba7938eb2e1f00
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8519/GCF_023333645.1-RS_2026_10/GCF_023333645.1_rSceOcc1.0.p_protein.faa.gz
+    md5: 75d5cc0bc6802b4cfcca49a2a84846b5
+    sha256: d67b288125e228752ba3560c8701896dcfddefa2dda1f1b2dd305a3bb7d10df8
+    retrieved: "2026-12-06"

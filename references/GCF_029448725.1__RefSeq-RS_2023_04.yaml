@@ -1,0 +1,30 @@
+organism: Salvelinus fontinalis
+taxid: 8038
+assembly:
+  accession: GCF_029448725.1
+  name: ASM2944872v1
+  aliases: [GCA_029448725.1]
+annotation:
+  source: RefSeq
+  release: RS_2023_04
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM055727.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8038/GCF_029448725.1-RS_2023_04/GCF_029448725.1_ASM2944872v1_genomic.gff.gz
+    md5: 45bb4b3e9d2f82955c4f07b1285b4e20
+    sha256: 51af6b5fa4e5001e5b58c6a1915b35c40195560cdb6112a2b4576a2e42ee641e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8038/GCF_029448725.1-RS_2023_04/GCF_029448725.1_ASM2944872v1_assembly_report.txt
+    md5: 6537bf4bc09549c789497d6d322a268f
+    sha256: 3296453969d2301d3e5f21423666f11559b4b70a819907d81063eed5aba32455
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8038/GCF_029448725.1-RS_2023_04/GCF_029448725.1_ASM2944872v1_protein.faa.gz
+    md5: 240c8f3c3abded164e4b921448eed85f
+    sha256: 6f8f98aac561b16cb0fb120c63e736d18bfa19d69421ba8da3ff956abef9ff58
+    retrieved: "2026-12-06"

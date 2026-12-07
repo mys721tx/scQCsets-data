@@ -1,0 +1,30 @@
+organism: Kuraishia capsulata CBS 1993
+taxid: 1382522
+assembly:
+  accession: GCA_000576695.1
+  name: AUH_PRJEB4427_v1
+  aliases: [GCF_000576695.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota1_collection/kuraishia_capsulata_cbs_1993_gca_000576695/Kuraishia_capsulata_cbs_1993_gca_000576695.AUH_PRJEB4427_v1.63.gff3.gz
+    sum: 10852 364
+    sha256: 93558b4fd2ee133a43f63845dcfbec2570101783b6023f3954cfac1d747cfec4
+    md5: fb229c46de327efa0add971656568d2f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/576/695/GCA_000576695.1_AUH_PRJEB4427_v1/GCA_000576695.1_AUH_PRJEB4427_v1_assembly_report.txt
+    md5: 0dda5cae42f79d2dc56a5eb3f5ffeaa1
+    sha256: 6cf1d297a8c46dc4a9bd415247b1ec2d951662291a88a0dd4c062e2d754aaa36
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota1_collection/kuraishia_capsulata_cbs_1993_gca_000576695/pep/Kuraishia_capsulata_cbs_1993_gca_000576695.AUH_PRJEB4427_v1.pep.all.fa.gz
+    sum: 58122 1832
+    sha256: ecd0f670d5843b706bdb19c9b407c2db222126d6771cb0080939b68e6a396fc6
+    md5: e92f895010e1bcce6f75cd39faa8a025
+    retrieved: "2026-12-07"

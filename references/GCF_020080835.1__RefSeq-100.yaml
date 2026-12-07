@@ -1,0 +1,30 @@
+organism: Cotesia glomerata
+taxid: 32391
+assembly:
+  accession: GCF_020080835.1
+  name: MPM_Cglom_v2.3
+  aliases: [GCA_020080835.1]
+annotation:
+  source: RefSeq
+  release: "100"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32391/100/GCF_020080835.1_MPM_Cglom_v2.3/GCF_020080835.1_MPM_Cglom_v2.3_genomic.gff.gz
+    md5: 0ef4f1fe6c40a943aaa0f45f2e97e823
+    sha256: a643a8a7df44873e991466dd6c08461e886ca45b742df50faff8e8c0e93a9a35
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32391/100/GCF_020080835.1_MPM_Cglom_v2.3/GCF_020080835.1_MPM_Cglom_v2.3_assembly_report.txt
+    md5: b1c9f1595bb59cffb37a21ffb2124aec
+    sha256: ce06281ba3c97ca5aa410c4f839e830e776d18905e6dfa0427c063912aa7e447
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/32391/100/GCF_020080835.1_MPM_Cglom_v2.3/GCF_020080835.1_MPM_Cglom_v2.3_protein.faa.gz
+    md5: 8bf6521e231425293ec3ffc72b9cd331
+    sha256: 1cae32989c239a455db30263ccbd45eace5d2d30b20f5124403684778959a73a
+    retrieved: "2026-12-06"

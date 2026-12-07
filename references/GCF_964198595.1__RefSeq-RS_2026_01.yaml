@@ -1,0 +1,30 @@
+organism: Lampetra fluviatilis
+taxid: 7748
+assembly:
+  accession: GCF_964198595.1
+  name: kcLamFluv1.1
+  aliases: [GCA_964198595.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OZ110990.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7748/GCF_964198595.1-RS_2026_01/GCF_964198595.1_kcLamFluv1.1_genomic.gff.gz
+    md5: b77939b49365d64521126636a053a3f3
+    sha256: 657b1366206eb52dc0ff05b756a774861db81da1255dbcd40b3df7b6e6716f9e
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7748/GCF_964198595.1-RS_2026_01/GCF_964198595.1_kcLamFluv1.1_assembly_report.txt
+    md5: d70015299f5fc31304482ef1599ce0d2
+    sha256: 48edac8b69fb6745ce1f76872f177a7535af8b4779d1403a825d0c295beb53fc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7748/GCF_964198595.1-RS_2026_01/GCF_964198595.1_kcLamFluv1.1_protein.faa.gz
+    md5: fab8edbd96122711f121e71987ff5fd6
+    sha256: 981ffda04e5f40c2c553f5f93e4aceae196f4a3ebc9f6342847a02c832ae4017
+    retrieved: "2026-12-06"

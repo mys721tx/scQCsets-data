@@ -1,0 +1,21 @@
+organism: Panthera leo
+taxid: 9689
+assembly:
+  accession: NC_028302.1
+  name: NC_028302.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_028302.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Panthera leo isolate PLE mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_028302.1&rettype=gff3&retmode=text
+    file: NC_028302.1.gff3
+    sha256: 33c8ea77865508ea4082aafedf6d6fc67c5f785748d3d4d4e808ebbdd0089c4b
+    md5: 35814a75c1a4713bb4fe1d02081985a3
+    retrieved: "2026-12-06"

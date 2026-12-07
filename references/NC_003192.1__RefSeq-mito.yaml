@@ -1,0 +1,21 @@
+organism: Monopterus albus
+taxid: 43700
+assembly:
+  accession: NC_003192.1
+  name: NC_003192.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003192.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Monopterus albus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003192.1&rettype=gff3&retmode=text
+    file: NC_003192.1.gff3
+    sha256: 3179108564b6b774a17142d0bfe25c7f913e83ec1c1ceed7c288026892b6a75b
+    md5: c9c03cb45a36f6bc09725c8d3d98a0a0
+    retrieved: "2026-12-06"

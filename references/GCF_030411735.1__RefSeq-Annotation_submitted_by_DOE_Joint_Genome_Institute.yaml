@@ -1,0 +1,31 @@
+organism: Phialemonium atrogriseum
+taxid: 1093897
+assembly:
+  accession: GCF_030411735.1
+  name: Phiatr1
+  aliases: [GCA_030411735.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_DOE_Joint_Genome_Institute
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/411/735/GCF_030411735.1_Phiatr1/GCF_030411735.1_Phiatr1_genomic.gff.gz
+    md5: 0477ac75133abc4d95a5d3317c218d2b
+    sha256: 893e958b467b527fb39e179f1e14576d7141a86e9929f6483c709b1422650f90
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/411/735/GCF_030411735.1_Phiatr1/GCF_030411735.1_Phiatr1_assembly_report.txt
+    md5: 95aa0193accf88212bd1c3eff90d6bb2
+    sha256: 17890543f849085046fcf86b5b4ba98b1b7af865cf8e9705ec905018c25205dd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/030/411/735/GCF_030411735.1_Phiatr1/GCF_030411735.1_Phiatr1_protein.faa.gz
+    md5: dd563a37fbe057129018f93c6a955f45
+    sha256: b730e9725c17ae0a78817d173e09567d95a932424b97760e2a28c6306748c799
+    retrieved: "2026-12-07"

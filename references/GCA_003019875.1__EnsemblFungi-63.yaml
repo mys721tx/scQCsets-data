@@ -1,0 +1,30 @@
+organism: Amorphotheca resinae ATCC 22711
+taxid: 857342
+assembly:
+  accession: GCA_003019875.1
+  name: Amore1
+  aliases: [GCF_003019875.1]
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_ascomycota4_collection/amorphotheca_resinae_atcc_22711_gca_003019875/Amorphotheca_resinae_atcc_22711_gca_003019875.Amore1.63.gff3.gz
+    sum: 15431 1128
+    sha256: 907406f736c9667060b8bd32a0406da0c0e02240043a7c5a51f4a35c22e14648
+    md5: cf9cf1bf079e50d1ec1ed5bd663285fb
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/019/875/GCA_003019875.1_Amore1/GCA_003019875.1_Amore1_assembly_report.txt
+    md5: bc80b2599dee2ada30ad260f58306532
+    sha256: 5b291887da0e09db61012a811ac2e0f1aedbac6065237d6a637588315a1098be
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_ascomycota4_collection/amorphotheca_resinae_atcc_22711_gca_003019875/pep/Amorphotheca_resinae_atcc_22711_gca_003019875.Amore1.pep.all.fa.gz
+    sum: 23592 2919
+    sha256: 279f5917e57f42b30af4eadf0655e4488039bad34572f579f3637d78508ae283
+    md5: 90d419ad342f4c57dca57da5bef9c113
+    retrieved: "2026-12-06"

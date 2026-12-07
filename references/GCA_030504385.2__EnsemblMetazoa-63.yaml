@@ -1,0 +1,32 @@
+organism: Musca domestica
+taxid: 7370
+assembly:
+  accession: GCA_030504385.2
+  name: Musca_domestica.polishedcontigs.V.1.1
+  aliases: [GCF_030504385.1]
+annotation:
+  source: EnsemblMetazoa
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl has no mitochondrial sequence file. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/musca_domestica_gca030504385v2rs/Musca_domestica_gca030504385v2rs.Musca_domestica.polishedcontigs.V.1.1.63.gff3.gz
+    sum: 4106 5576
+    sha256: 6e5bbb68f234e4e45c35d66634a42170f9253ab91411e6fdde77ed7ced43de31
+    md5: 02d962189c1aa1c0df331749cae24421
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/504/385/GCA_030504385.2_Musca_domestica.polishedcontigs.V.1.1/GCA_030504385.2_Musca_domestica.polishedcontigs.V.1.1_assembly_report.txt
+    md5: 830363e693911279feebc2cbe1c06c88
+    sha256: 7e0da04e1ac7379bc90b181062aa3d918fc73f7703e4fe726df9386f0bac390c
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/musca_domestica_gca030504385v2rs/pep/Musca_domestica_gca030504385v2rs.Musca_domestica.polishedcontigs.V.1.1.pep.all.fa.gz
+    sum: 42250 7663
+    sha256: 90ef02bb179316b5f2aaebe4ad7d1c69643b3480c974d8a4e5efb0b332a9f400
+    md5: b7828c421b8f7f5000839a32a85ebc7b
+    retrieved: "2026-12-06"

@@ -1,0 +1,30 @@
+organism: Sabethes cyaneus
+taxid: 53552
+assembly:
+  accession: GCF_943734655.1
+  name: idSabCyanKW18_F2
+  aliases: [GCA_943734655.2]
+annotation:
+  source: RefSeq
+  release: RS_2023_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OX030890.2. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/53552/GCF_943734655.1-RS_2023_02/GCF_943734655.1_idSabCyanKW18_F2_genomic.gff.gz
+    md5: aa83a3bb15804060701639be45185304
+    sha256: de46c616730d6c4a8a70ecac1f8067238aef4b0eed78d7a6119ef70a341c832d
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/53552/GCF_943734655.1-RS_2023_02/GCF_943734655.1_idSabCyanKW18_F2_assembly_report.txt
+    md5: 57e08c5e63eddb3d8e395cc5ae4fdbe6
+    sha256: 5c28d9bd3fdcea76cfc0f924fc5dbbf661c86a5c02c5f37c78290cd25abbad62
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/53552/GCF_943734655.1-RS_2023_02/GCF_943734655.1_idSabCyanKW18_F2_protein.faa.gz
+    md5: 5a299ece9d28b7b3fe34f83179986c5a
+    sha256: 277bddbe0309601aeda4620f3ee92990eabc1a14064e3ff6c8d16c44d7c687da
+    retrieved: "2026-12-07"

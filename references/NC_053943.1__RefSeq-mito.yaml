@@ -1,0 +1,21 @@
+organism: Parambassis ranga
+taxid: 210632
+assembly:
+  accession: NC_053943.1
+  name: NC_053943.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_053943.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Parambassis ranga mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_053943.1&rettype=gff3&retmode=text
+    file: NC_053943.1.gff3
+    sha256: b42de134b50f023402604e6585d30dc1ad7b58f2f6f358bc8e52efdac3d8bf52
+    md5: 45eddea3b35bd12966a04234c6978c28
+    retrieved: "2026-12-07"

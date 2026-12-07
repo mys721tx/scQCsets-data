@@ -1,0 +1,21 @@
+organism: Amphimedon queenslandica
+taxid: 400682
+assembly:
+  accession: NC_008944.1
+  name: NC_008944.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_008944.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Amphimedon queenslandica mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_008944.1&rettype=gff3&retmode=text
+    file: NC_008944.1.gff3
+    sha256: 92d75618cb85c9808adda60721e07a29ae89d1deff6c53f25244073d24158e93
+    md5: 593b6c87e070f7da36ad14452a2d2c21
+    retrieved: "2026-12-07"

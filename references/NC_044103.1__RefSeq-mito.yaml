@@ -1,0 +1,21 @@
+organism: Puccinia triticina
+taxid: 208348
+assembly:
+  accession: NC_044103.1
+  name: NC_044103.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_044103.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Puccinia triticina isolate HnZU18-3 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_044103.1&rettype=gff3&retmode=text
+    file: NC_044103.1.gff3
+    sha256: f616390fcda7c4ec56289bb5fabc3fbf18093381e037a31f45c7760a9b7183d9
+    md5: 768052f00252930e14921e1d6400370e
+    retrieved: "2026-12-07"

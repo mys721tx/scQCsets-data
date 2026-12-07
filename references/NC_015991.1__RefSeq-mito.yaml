@@ -1,0 +1,21 @@
+organism: Drepanopeziza brunnea f. sp. 'multigermtubi'
+taxid: 698441
+assembly:
+  accession: NC_015991.1
+  name: NC_015991.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_015991.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Marssonina brunnea f. sp. 'multigermtubi' mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_015991.1&rettype=gff3&retmode=text
+    file: NC_015991.1.gff3
+    sha256: 61746acde83d9884a1e765a6e8e2d259e7a23c61aa5e68e0d0a35f472e511d4a
+    md5: dfe6febf1ca69016a8af9073a46d9049
+    retrieved: "2026-12-07"

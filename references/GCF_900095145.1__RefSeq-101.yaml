@@ -1,0 +1,30 @@
+organism: Mus pahari
+taxid: 10093
+assembly:
+  accession: GCF_900095145.1
+  name: PAHARI_EIJ_v1.1
+  aliases: [GCA_900095145.2]
+annotation:
+  source: RefSeq
+  release: "101"
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10093/101/GCF_900095145.1_PAHARI_EIJ_v1.1/GCF_900095145.1_PAHARI_EIJ_v1.1_genomic.gff.gz
+    md5: 135e05d70b9dfdd1a0121e978701a211
+    sha256: 46718a5d7053eb90e703c56490894db0e18521993a293abd17c03e2d8a3ad474
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10093/101/GCF_900095145.1_PAHARI_EIJ_v1.1/GCF_900095145.1_PAHARI_EIJ_v1.1_assembly_report.txt
+    md5: 49c08dbebe49122f589459921094af15
+    sha256: c06a216fe02633ffeae0a759901450fe4d976eef4fdccecbdd6eb5dcb1a66021
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10093/101/GCF_900095145.1_PAHARI_EIJ_v1.1/GCF_900095145.1_PAHARI_EIJ_v1.1_protein.faa.gz
+    md5: fcc7451a53c9110f39f75b70d64a6bc2
+    sha256: d4c8e853d56e2d68ab8f73b6a35c0b79895b1703dddc55d7267b0982bee62ed6
+    retrieved: "2026-12-06"

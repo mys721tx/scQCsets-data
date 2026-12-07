@@ -1,0 +1,21 @@
+organism: Myripristis murdjan
+taxid: 586833
+assembly:
+  accession: NC_085253.1
+  name: NC_085253.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_085253.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Myripristis murdjan mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_085253.1&rettype=gff3&retmode=text
+    file: NC_085253.1.gff3
+    sha256: 579e6c93962db6fedb1b58268ad3512dca93b256f542c5fbd33c479b476d7a65
+    md5: 206952da39d1689befb9ea4a87bd5f84
+    retrieved: "2026-12-07"

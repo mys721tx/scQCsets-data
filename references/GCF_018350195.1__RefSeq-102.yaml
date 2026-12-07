@@ -1,0 +1,28 @@
+organism: Panthera tigris
+taxid: 9694
+assembly:
+  accession: GCF_018350195.1
+  name: P.tigris_Pti1_mat1.1
+  aliases: [GCA_018350195.2]
+annotation:
+  source: RefSeq
+  release: "102"
+mito: NC_010642.1
+members: blast
+categories: [mito, hemoglobin, ribosomal, mito_ribosomal]
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9694/102/GCF_018350195.1_P.tigris_Pti1_mat1.1/GCF_018350195.1_P.tigris_Pti1_mat1.1_genomic.gff.gz
+    md5: a49c576583d9b8d1192b2558e8369e56
+    sha256: 8cb4fa55f479cc21ecf9b19beb61c9785865c2078df684910be7eb430bd275f5
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9694/102/GCF_018350195.1_P.tigris_Pti1_mat1.1/GCF_018350195.1_P.tigris_Pti1_mat1.1_assembly_report.txt
+    md5: eff2614a62fb0a856bf285a9e216116f
+    sha256: 135dcdfe86c5edbf7183cc4015977ab542fc4e3268748842cba6da0009ce48fc
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9694/102/GCF_018350195.1_P.tigris_Pti1_mat1.1/GCF_018350195.1_P.tigris_Pti1_mat1.1_protein.faa.gz
+    md5: 496a222097a09b8dbf8e2ff8c90b5f79
+    sha256: 70993bbeb2a7611bf709f3d5e96edfad5517d7349dd8449d6150a5258c70733e
+    retrieved: "2026-12-06"

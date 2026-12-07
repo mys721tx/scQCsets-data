@@ -1,0 +1,21 @@
+organism: Ursus arctos
+taxid: 9644
+assembly:
+  accession: NC_003427.1
+  name: NC_003427.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_003427.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Ursus arctos mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_003427.1&rettype=gff3&retmode=text
+    file: NC_003427.1.gff3
+    sha256: f523fc82d4a0f74f5d8a6c5f30eb722d45f654c14a4246f19e879c732a80d46e
+    md5: 345828ef75fcf72e20631d297bc00f55
+    retrieved: "2026-12-06"

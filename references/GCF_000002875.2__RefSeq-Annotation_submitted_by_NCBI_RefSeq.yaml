@@ -1,0 +1,31 @@
+organism: Leishmania infantum JPCM5
+taxid: 435258
+assembly:
+  accession: GCF_000002875.2
+  name: ASM287v2
+  aliases: [GCA_000002875.2]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_NCBI_RefSeq
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by NCBI RefSeq. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/875/GCF_000002875.2_ASM287v2/GCF_000002875.2_ASM287v2_genomic.gff.gz
+    md5: 2495b87058ea4ddef6752591e8081687
+    sha256: e10c91438a7e1940d9a301cb419c201c652d3bd3be4a6dc02eceebf55058e960
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/875/GCF_000002875.2_ASM287v2/GCF_000002875.2_ASM287v2_assembly_report.txt
+    md5: f30569109357adda66f9051001e855dc
+    sha256: 5da57a3166865e34a9ed7aa6abeadac70873b99188c1524ae24872affb68039d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/875/GCF_000002875.2_ASM287v2/GCF_000002875.2_ASM287v2_protein.faa.gz
+    md5: 72234ddaa115deb810ab9674c43989b1
+    sha256: 1dff34f51065476571788141bc9dc733484eddb18e161c8914c1754f30f71487
+    retrieved: "2026-12-06"

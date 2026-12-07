@@ -1,0 +1,31 @@
+organism: Laccaria bicolor S238N-H82
+taxid: 486041
+assembly:
+  accession: GCF_000143565.1
+  name: V1.0
+  aliases: [GCA_000143565.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_Laccaria_Genome_Consortium
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Laccaria Genome Consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/565/GCF_000143565.1_V1.0/GCF_000143565.1_V1.0_genomic.gff.gz
+    md5: 990e8f6b59eda7843bf1fe5e1b6b3c94
+    sha256: 4bef85957861ca3eb3470159e7d2d24ed81081a5373c0003f0c834648efa14ec
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/565/GCF_000143565.1_V1.0/GCF_000143565.1_V1.0_assembly_report.txt
+    md5: 98c2e4e0f5cfddb7681e2b9824d03249
+    sha256: 2b74575ac4a4f1071b45b799f232efd031b64225da195c6ba9f1c7931fb108da
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/143/565/GCF_000143565.1_V1.0/GCF_000143565.1_V1.0_protein.faa.gz
+    md5: 4907ad66ae25f279c4233dd2d9e6aedf
+    sha256: 46b464bb83f02065e1f648415e4430d4a7a6229e17428e583b4c95ba96d99e15
+    retrieved: "2026-12-06"

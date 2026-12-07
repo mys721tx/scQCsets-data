@@ -1,0 +1,30 @@
+organism: Monodelphis domestica
+taxid: 13616
+assembly:
+  accession: GCF_027887165.2
+  name: mMonDom1.pri
+  aliases: [GCA_027887165.2]
+annotation:
+  source: RefSeq
+  release: RS_2026_06
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome CM051233.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13616/GCF_027887165.2-RS_2026_06/GCF_027887165.2_mMonDom1.pri_genomic.gff.gz
+    md5: 5cf69d6ff32f5f2184e6e5b9d1669efa
+    sha256: b2e2dea345ed4e390159dd9f2ca5db95203a8c9210d9dbdef218dc23f07755fd
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13616/GCF_027887165.2-RS_2026_06/GCF_027887165.2_mMonDom1.pri_assembly_report.txt
+    md5: e618ed57eb82fe5215dcd4c3b5647657
+    sha256: a769ae07bd1ec88086346e6b168bd3d2397739daf09b42cddf0bae04304a81ca
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13616/GCF_027887165.2-RS_2026_06/GCF_027887165.2_mMonDom1.pri_protein.faa.gz
+    md5: acf313b0d35766dba3472c63d375f7f4
+    sha256: 4ae6d4f54b75f20f748daac68994762af2a43b1fde4fc9c9b774d4a9ebb47a41
+    retrieved: "2026-12-06"

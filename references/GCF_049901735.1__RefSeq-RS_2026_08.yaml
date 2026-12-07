@@ -1,0 +1,30 @@
+organism: Notechis scutatus
+taxid: 8663
+assembly:
+  accession: GCF_049901735.1
+  name: rNotScu1.2
+  aliases: [GCA_049901735.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_08
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8663/GCF_049901735.1-RS_2026_08/GCF_049901735.1_rNotScu1.2_genomic.gff.gz
+    md5: 3cc028c12daacecda1ee252f12aa1aaa
+    sha256: 6e637c4d7dee4cd481b4102533aa19ed910e21666c1cfad210ec63f630e0972d
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8663/GCF_049901735.1-RS_2026_08/GCF_049901735.1_rNotScu1.2_assembly_report.txt
+    md5: c9d6672bb08c536f06310f30c325d2a6
+    sha256: a9dd2227719fa265eca7772ef07808c2d734a208a913d001e40b1fc6ae856587
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8663/GCF_049901735.1-RS_2026_08/GCF_049901735.1_rNotScu1.2_protein.faa.gz
+    md5: 0101d37e4a3826e5b4d952559bc09263
+    sha256: 30b290178238a97f01839c960bccdce4dea9713701b0c9bc902ab50154c3a29b
+    retrieved: "2026-12-06"

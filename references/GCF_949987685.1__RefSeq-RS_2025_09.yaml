@@ -1,0 +1,31 @@
+organism: Ammodytes marinus
+taxid: 146480
+assembly:
+  accession: GCF_949987685.1
+  name: fAmmMar1.1
+  aliases: [GCA_949987685.1]
+annotation:
+  source: RefSeq
+  release: RS_2025_09
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_949987685.1-RS_2025_09. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The GenBank assembly includes the mitochondrial genome OX465170.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/685/GCF_949987685.1_fAmmMar1.1/GCF_949987685.1_fAmmMar1.1_genomic.gff.gz
+    md5: cbd67a3fe202ad585274ff65a4a9c00f
+    sha256: 0b596df032f2fa31e405c82f8f3b0b0fe48d1e285b198a7b29d8a96f6e4342fe
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/685/GCF_949987685.1_fAmmMar1.1/GCF_949987685.1_fAmmMar1.1_assembly_report.txt
+    md5: 1c67b87b9f5979e83d3dccd83de3d961
+    sha256: f364ef1850c44af7fa122d026d3fd79e9a75705264caea92eaf3c8a293c7b7e2
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/949/987/685/GCF_949987685.1_fAmmMar1.1/GCF_949987685.1_fAmmMar1.1_protein.faa.gz
+    md5: f43b37793f7e139245c814c851a506bd
+    sha256: cf703c711a065432d28288761f6b51c4910e7106cfcd611710b6f124f320adf3
+    retrieved: "2026-12-07"

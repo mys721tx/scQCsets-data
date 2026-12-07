@@ -1,0 +1,21 @@
+organism: Abramis brama
+taxid: 38527
+assembly:
+  accession: NC_020356.1
+  name: NC_020356.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_020356.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Abramis brama mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_020356.1&rettype=gff3&retmode=text
+    file: NC_020356.1.gff3
+    sha256: d4284a479f2eaef613d5c67ead6dcb25fecf7e38b3c37a5ebf8364b19ad153b9
+    md5: 7a89f5b4f9fb8a1668cc877d2f73307d
+    retrieved: "2026-12-06"

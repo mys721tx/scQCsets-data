@@ -1,0 +1,30 @@
+organism: Scomber scombrus
+taxid: 13677
+assembly:
+  accession: GCF_963691925.1
+  name: fScoSco1.1
+  aliases: [GCA_963691925.1]
+annotation:
+  source: RefSeq
+  release: RS_2024_01
+mito: null
+members: blast
+categories: [hemoglobin, ribosomal, mito_ribosomal]
+notes:
+  - The GenBank assembly includes the mitochondrial genome OY829942.1. The RefSeq annotation leaves it out. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13677/GCF_963691925.1-RS_2024_01/GCF_963691925.1_fScoSco1.1_genomic.gff.gz
+    md5: e873a345f4bf30233d6407847d05b7d2
+    sha256: 62f7feb374d715ed6cc752bc9a68f33db1e0ea65b967068b740cdb6bd3ae42e6
+    retrieved: "2026-12-06"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13677/GCF_963691925.1-RS_2024_01/GCF_963691925.1_fScoSco1.1_assembly_report.txt
+    md5: a4c31cdabdd1d19e48d1bea26ef10a34
+    sha256: 0e214f9448b429cbf5534a53c5057fece0cac0b7458c19e3816c1deb1e97c45d
+    retrieved: "2026-12-06"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/13677/GCF_963691925.1-RS_2024_01/GCF_963691925.1_fScoSco1.1_protein.faa.gz
+    md5: 40c0b257ed12c7ec760ace3f1bb904f7
+    sha256: 623fc6c0bba35ae5e2838040db67fbf269c99dce10983a3944ce0cdea75baf2b
+    retrieved: "2026-12-06"

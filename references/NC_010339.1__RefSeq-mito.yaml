@@ -1,0 +1,21 @@
+organism: Mus musculus musculus
+taxid: 39442
+assembly:
+  accession: NC_010339.1
+  name: NC_010339.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_010339.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Mus musculus musculus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_010339.1&rettype=gff3&retmode=text
+    file: NC_010339.1.gff3
+    sha256: 5fbcff350226882bb5cbe03446e95b011d15a0f4570e1f112521290709533407
+    md5: 96fff2866d957f0989f8272fb4bca20c
+    retrieved: "2026-12-06"

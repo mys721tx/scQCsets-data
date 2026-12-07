@@ -1,0 +1,21 @@
+organism: Pseudorca crassidens
+taxid: 82174
+assembly:
+  accession: NC_019577.1
+  name: NC_019577.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_019577.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Pseudorca crassidens mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_019577.1&rettype=gff3&retmode=text
+    file: NC_019577.1.gff3
+    sha256: 0aa938a71ba3f3acf71cbf0f420c40a5f016538308e6df4f403382540df6c599
+    md5: ba03d56066ba73cfdcf4919002d8ffcd
+    retrieved: "2026-12-07"

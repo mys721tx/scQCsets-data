@@ -1,0 +1,31 @@
+organism: Nematocida homosporus
+taxid: 1912981
+assembly:
+  accession: GCF_024244095.1
+  name: nhom_JUm1504
+  aliases: [GCA_024244095.1]
+annotation:
+  source: RefSeq
+  release: Annotation_submitted_by_University_of_Toronto
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by University of Toronto. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/244/095/GCF_024244095.1_nhom_JUm1504/GCF_024244095.1_nhom_JUm1504_genomic.gff.gz
+    md5: faf469e5f3deeac70c529e6b05dde339
+    sha256: edd81b4f8782af7e3dfa627d126c128523bf18f31eca302f05232f41c4e45c75
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/244/095/GCF_024244095.1_nhom_JUm1504/GCF_024244095.1_nhom_JUm1504_assembly_report.txt
+    md5: 58e3597a37acbfc96ed55ae809bd019f
+    sha256: f61d4c300d2f1602a022f14390a138e702fb960e9a309870661f9966d1721efd
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/024/244/095/GCF_024244095.1_nhom_JUm1504/GCF_024244095.1_nhom_JUm1504_protein.faa.gz
+    md5: 551083bb9d3a4dce6e18d8ae29be8f7a
+    sha256: 520b6b87f546bf471daaa44c8a3bf1d36cc9622d939ec151a9f6c46bec484574
+    retrieved: "2026-12-07"

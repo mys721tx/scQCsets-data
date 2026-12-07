@@ -1,0 +1,21 @@
+organism: Falco peregrinus
+taxid: 8954
+assembly:
+  accession: NC_000878.1
+  name: NC_000878.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_000878.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Falco peregrinus mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_000878.1&rettype=gff3&retmode=text
+    file: NC_000878.1.gff3
+    sha256: 20034969d63b072913350bdf42bc5c6aaca6ecb6441e8ac016dee1e025622411
+    md5: 5fc5f43fb126e7a3191d49585a630d67
+    retrieved: "2026-12-06"
