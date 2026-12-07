@@ -1,0 +1,21 @@
+organism: Dichomitus squalens
+taxid: 114155
+assembly:
+  accession: NC_086782.1
+  name: NC_086782.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_086782.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Dichomitus squalens strain CBS463.89 mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_086782.1&rettype=gff3&retmode=text
+    file: NC_086782.1.gff3
+    sha256: 64b1468858c3f1d0fc54b0e5a91498a968032793350246e3cf3b503b9ecb4909
+    md5: 6b8c2b252670ae3e016ea41832818472
+    retrieved: "2026-12-07"

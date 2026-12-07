@@ -1,0 +1,31 @@
+organism: Penicillium arizonense
+taxid: 1835702
+assembly:
+  accession: GCF_001773325.1
+  name: ASM177332v1
+  aliases: [GCA_001773325.1]
+annotation:
+  source: RefSeq
+  release: RS_2026_02
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from GCF_001773325.1-RS_2026_02. NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/773/325/GCF_001773325.1_ASM177332v1/GCF_001773325.1_ASM177332v1_genomic.gff.gz
+    md5: f36eaed36b64eaa75bd6292dff16b250
+    sha256: 971d862ddab080c69319df0072d99a9c24a863a47576ea5a807c2c4ac61f47ce
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/773/325/GCF_001773325.1_ASM177332v1/GCF_001773325.1_ASM177332v1_assembly_report.txt
+    md5: 30ceedc7f9c3653ee6c09980d0a2fa81
+    sha256: ae663da9b620d7261ff7b31c8a539f32607a4c97f4a09066b104c6c5b514be1c
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/001/773/325/GCF_001773325.1_ASM177332v1/GCF_001773325.1_ASM177332v1_protein.faa.gz
+    md5: 9da5dd2a5e7ef3ae81eb8d0b7b280746
+    sha256: 90e4577bceacecf1c5e1ac86a4244761cedd7d6d7f9e38bdfe29b0d47bd2fe90
+    retrieved: "2026-12-07"

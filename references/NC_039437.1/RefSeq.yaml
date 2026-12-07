@@ -1,0 +1,21 @@
+organism: Thrips palmi
+taxid: 161013
+assembly:
+  accession: NC_039437.1
+  name: NC_039437.1
+  aliases: []
+annotation:
+  source: RefSeq
+  release: mito
+mito: NC_039437.1
+members: null
+categories: [mito]
+notes:
+  - NCBI titles the record "Thrips palmi mitochondrion, complete genome". It is kept apart from the assemblies of the species. Its genes keep the GeneIDs of the record.
+files:
+  annotation:
+    url: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=NC_039437.1&rettype=gff3&retmode=text
+    file: NC_039437.1.gff3
+    sha256: 383cecad81475fceec495e0baac915acde9562bf810266747e9f6af586b0fe10
+    md5: 3e6a9dc47281386255e312c3bce52cc7
+    retrieved: "2026-12-07"

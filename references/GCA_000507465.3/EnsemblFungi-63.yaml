@@ -1,0 +1,32 @@
+organism: Kwoniella mangroviensis CBS 8507
+taxid: 1296122
+assembly:
+  accession: GCA_000507465.3
+  name: Kwon_mang_CBS8507_V2
+  aliases: []
+annotation:
+  source: EnsemblFungi
+  release: "63"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - Ensembl annotates GCA_000507465.3. The RefSeq assembly pairs with GCA_000507465.4. The two hold different sequences. The entries share no aliases.
+files:
+  annotation:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/gff3/fungi_basidiomycota1_collection/kwoniella_mangroviensis_cbs_8507_gca_000507465/Kwoniella_mangroviensis_cbs_8507_gca_000507465.Kwon_mang_CBS8507_V2.63.gff3.gz
+    sum: 49948 1532
+    sha256: 10ef704a1d955dcec1b77d55a4ec6cae34e49651bb90a8dc3a51cfa94d5563f2
+    md5: 0bbaa0139286cdce057186d4fe0c9f0f
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/507/465/GCA_000507465.3_Kwon_mang_CBS8507_V2/GCA_000507465.3_Kwon_mang_CBS8507_V2_assembly_report.txt
+    md5: 0059a1bed92b11b5740e77d4ce91191f
+    sha256: 40fc6864a344e43eb7d8d99dd4da8004871820763fe1c216398a45029d022892
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/fungi/release-63/fasta/fungi_basidiomycota1_collection/kwoniella_mangroviensis_cbs_8507_gca_000507465/pep/Kwoniella_mangroviensis_cbs_8507_gca_000507465.Kwon_mang_CBS8507_V2.pep.all.fa.gz
+    sum: 57682 2819
+    sha256: 4b28f3b40dc078d0e09820d9f02469e862fd5cb7c6d0c46817463f4c553a9849
+    md5: 4a7effdf1db5c141cb861a52f67875a1
+    retrieved: "2026-12-07"

@@ -1,0 +1,31 @@
+organism: Kalmanozyma brasiliensis GHG001
+taxid: 1365824
+assembly:
+  accession: GCF_000497045.1
+  name: PSEUBRA1
+  aliases: [GCA_000497045.1]
+annotation:
+  source: RefSeq
+  release: "2023-09-13"
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+notes:
+  - RefSeq takes this annotation from Annotation submitted by Brazilian Biorenewables National Laboratory (LNBR/CNPEM). NCBI serves it from the latest assembly directory. A new release replaces the files there.
+  - The assembly has no mitochondrial sequence. It has no mito list.
+files:
+  annotation:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/497/045/GCF_000497045.1_PSEUBRA1/GCF_000497045.1_PSEUBRA1_genomic.gff.gz
+    md5: d74ad87ff8bbf39d76e4b98e3497e63a
+    sha256: 4090fb77fd8cb4e0223b326f582b2764db5356f7bde7a8b9f8671482b28467dd
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/497/045/GCF_000497045.1_PSEUBRA1/GCF_000497045.1_PSEUBRA1_assembly_report.txt
+    md5: 33d4925238fc8cc6aa918dede51ed23c
+    sha256: 18e514a2763346e9c7313b556e133bd2bc479d389e45785ee67d1bc9d7be2fc3
+    retrieved: "2026-12-07"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/497/045/GCF_000497045.1_PSEUBRA1/GCF_000497045.1_PSEUBRA1_protein.faa.gz
+    md5: d7f6b9b2716ba3519472950b110aa49e
+    sha256: c19d7db97747a3a33fc4aacc6a4c7e39c5eff0d7e35a486999b1efde1e9249ad
+    retrieved: "2026-12-07"
