@@ -16,7 +16,9 @@ that have no lists yet. A run that stopped early resumes.
      source searches only the new bundles. It fetches the human reference
      first.
   4. build.py writes their lists.
-  5. check.py reports their flags.
+  5. fixture.py writes their rows of the test fixture. It merges them
+     into fixture/genomes.tsv.
+  6. check.py reports their flags.
 
 It prints the paths to commit at the end. Set BLAST_BIN and THREADS as
 for members.py.
@@ -128,6 +130,8 @@ def main() -> None:
         run("download.py", manifest["blast"]["human"])
         run("members.py", "blast", *bundles)
     run("build.py", *bundles)
+    run("fixture.py", *bundles)
+    run("fixture.py", "--merge")
 
     results = check.check(manifest, bundles)
     print()
@@ -142,6 +146,7 @@ def main() -> None:
         f"blast/{b}" for b in bundles if manifest["references"][b]["members"] == "blast"
     ]
     paths += sorted(sources - {"blast"})
+    paths.append("fixture/genomes.tsv")
     print("\nCommit:", " ".join(paths))
 
 

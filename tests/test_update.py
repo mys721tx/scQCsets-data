@@ -41,3 +41,23 @@ def test_add_only_prints_the_bundles(root, monkeypatch, capsys):
     monkeypatch.setattr(update, "pending", lambda target, manifest: {})
     update.main()
     assert capsys.readouterr().out.splitlines() == ["Nothing to add.", "Bundles:"]
+
+
+def test_run_writes_the_fixture(root, monkeypatch, capsys):
+    (root / "references.yaml").write_text("resources: {}\n")
+    (root / "references" / "G").mkdir(parents=True)
+    monkeypatch.setattr(
+        update, "pending", lambda target, manifest: {"GCF_1.1": ["G/A"]}
+    )
+    ran = []
+
+    def run(script, *args):
+        ran.append(" ".join([script, *args]))
+        (root / "references" / "G" / "A.yaml").write_text("files: {}\nmembers: hgnc\n")
+
+    monkeypatch.setattr(update, "run", run)
+    monkeypatch.setattr(update.check, "check", lambda manifest, bundles: [])
+    monkeypatch.setattr(update.sys, "argv", ["update.py", "9606"])
+    update.main()
+    assert ran[-3:] == ["build.py G/A", "fixture.py G/A", "fixture.py --merge"]
+    assert "fixture/genomes.tsv" in capsys.readouterr().out.splitlines()[-1]
