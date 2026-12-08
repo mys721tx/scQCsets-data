@@ -7,6 +7,9 @@ file is downloaded.
 A transfer can stop before the length the server announced. It then
 resumes where it stopped. Each file gets up to ten attempts.
 
+The wait between attempts doubles from 2 seconds up to 5 minutes. A
+server that refuses or cuts connections for a while is then waited out.
+
 A download must match the sha256 in the manifest. A mismatched download
 is deleted.
 
@@ -37,6 +40,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import RAW, load_manifest, local_path, parser, save_manifest
 
 ATTEMPTS = 10
+LONGEST_WAIT = 300
+
+
+def wait(attempt: int) -> int:
+    """Return the seconds to wait after an attempt."""
+    return min(2**attempt, LONGEST_WAIT)
 
 
 def digest(path: Path, algorithm: str) -> str:
@@ -74,11 +83,11 @@ def fetch(url: str, path: Path) -> None:
         except OSError:
             if attempt == ATTEMPTS:
                 raise
-            time.sleep(attempt)
+            time.sleep(wait(attempt))
             continue
         if total is None or path.stat().st_size == total:
             return
-        time.sleep(attempt)
+        time.sleep(wait(attempt))
     raise OSError(f"{url} stopped at {path.stat().st_size} of {total} bytes")
 
 
