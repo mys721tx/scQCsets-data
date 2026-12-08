@@ -1,3 +1,3 @@
-gene_id	human_gene_id	human_Name	pident	length	evalue	bitscore	best_human_gene_id	best_bitscore	paralog_bitscore
-ENSPANG00000013695	3050	HBZ	93.662	142	3.26e-98	278	3050	278	
-ENSPANG00000030004	3043	HBB	91.270	126	2.32e-82	240	3043	240	
+gene_id	protein_id	human_gene_id	human_Name	pident	length	evalue	bitscore	best_human_gene_id	best_bitscore	paralog_bitscore
+ENSPANG00000013695	ENSPANP00000013418.3	3050	HBZ	93.662	142	3.26e-98	278	3050	278	
+ENSPANG00000030004	ENSPANP00000035802.2	3048	HBG2	97.279	147	6.77e-106	298	3048	298	
