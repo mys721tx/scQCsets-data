@@ -13,7 +13,7 @@ categories: [mito, ribosomal, mito_ribosomal]
 accepted: [inflated, twin_mismatch]
 notes:
   - The ribosomal list has 143 genes. Most S. pombe ribosomal proteins have two paralogs.
-  - The mito list has 51 genes here and 39 in GCF_000002945.2__RefSeq-RS_2026_11.
+  - The mito list has 51 genes here and 39 in GCA_000002945.3/RefSeq-RS_2026_11.
   - The RefSeq and Ensembl annotations model these genes differently.
   - Ensembl annotates GCA_000002945.2. The RefSeq assembly pairs with GCA_000002945.3. The two hold different sequences. The entries share no aliases.
 files:
