@@ -14,7 +14,7 @@ accepted: [inflated, unnamed, twin_mismatch]
 notes:
   - The ribosomal list has 213 genes. 87 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
   - The annotation gives most genes of the ribosomal list no Name.
-  - The ribosomal list has 213 genes here and 170 in GCF_002263795.3__RefSeq-RS_2024_12.
+  - The ribosomal list has 213 genes here and 170 in GCA_002263795.4/RefSeq-RS_2024_12.
   - The RefSeq and Ensembl annotations model these genes differently.
 files:
   annotation:

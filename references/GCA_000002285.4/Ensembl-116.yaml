@@ -14,9 +14,9 @@ accepted: [inflated, unnamed, twin_mismatch]
 notes:
   - The ribosomal list has 350 genes. 83 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
   - The annotation gives most genes of the ribosomal list no Name.
-  - The hemoglobin list has 6 genes here and 11 in GCF_000002285.5__RefSeq-106.
-  - The ribosomal list has 350 genes here and 301 in GCF_000002285.5__RefSeq-106.
-  - The mito_ribosomal list has 100 genes here and 88 in GCF_000002285.5__RefSeq-106.
+  - The hemoglobin list has 6 genes here and 11 in GCA_000002285.4/RefSeq-106.
+  - The ribosomal list has 350 genes here and 301 in GCA_000002285.4/RefSeq-106.
+  - The mito_ribosomal list has 100 genes here and 88 in GCA_000002285.4/RefSeq-106.
   - The RefSeq and Ensembl annotations model these genes differently.
 files:
   annotation:

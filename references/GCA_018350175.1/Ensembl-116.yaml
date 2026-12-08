@@ -14,8 +14,8 @@ accepted: [inflated, twin_mismatch]
 notes:
   - Ensembl has no mitochondrial sequence file. It has no mito list.
   - The ribosomal list has 243 genes. 114 carry ribosomal protein names. Most others are LOC or unnamed genes, many of them retrocopies the annotation models as protein coding.
-  - The hemoglobin list has 5 genes here and 10 in GCF_018350175.1__RefSeq-105.
-  - The ribosomal list has 243 genes here and 214 in GCF_018350175.1__RefSeq-105.
+  - The hemoglobin list has 5 genes here and 10 in GCA_018350175.1/RefSeq-105.
+  - The ribosomal list has 243 genes here and 214 in GCA_018350175.1/RefSeq-105.
   - The RefSeq and Ensembl annotations model these genes differently.
 files:
   annotation:

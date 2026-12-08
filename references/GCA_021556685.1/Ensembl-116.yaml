@@ -13,9 +13,9 @@ categories: [hemoglobin, ribosomal, mito_ribosomal]
 accepted: [twin_mismatch]
 notes:
   - Ensembl has no mitochondrial sequence file. It has no mito list.
-  - The hemoglobin list has 4 genes here and 12 in GCF_021556685.1__RefSeq-RS_2026_08.
-  - The ribosomal list has 45 genes here and 236 in GCF_021556685.1__RefSeq-RS_2026_08.
-  - The mito_ribosomal list has 54 genes here and 83 in GCF_021556685.1__RefSeq-RS_2026_08.
+  - The hemoglobin list has 4 genes here and 12 in GCA_021556685.2/RefSeq-RS_2026_08.
+  - The ribosomal list has 45 genes here and 236 in GCA_021556685.2/RefSeq-RS_2026_08.
+  - The mito_ribosomal list has 54 genes here and 83 in GCA_021556685.2/RefSeq-RS_2026_08.
   - The RefSeq and Ensembl annotations model these genes differently.
   - Ensembl annotates GCA_021556685.1. The RefSeq assembly pairs with GCA_021556685.2. The two hold different sequences. The entries share no aliases.
 files:
