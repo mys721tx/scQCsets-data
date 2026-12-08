@@ -44,7 +44,9 @@ repository root:
    inflated, mostly pseudogenes, or mostly unnamed. A reference lists the
    flags that were reviewed under `accepted`.
 6. `uv run scripts/fixture.py` writes `fixture/genomes.tsv`. It holds
-   good and bad genes of every bundle for the tests of scqcsets.
+   good and bad genes of every bundle for the tests of scqcsets. Given
+   bundle IDs, it writes their rows to `raw/fixture/` instead.
+   `uv run scripts/fixture.py --merge` puts those rows into the fixture.
 
 To add a genome, run `uv run scripts/add.py ACCESSION` with its RefSeq
 accession, such as `GCF_000001405.40`. It writes the files of the RefSeq
@@ -78,8 +80,14 @@ bundle IDs, or `--bundles FILE`. Without them it takes every species of
 Each bundle passes through two pools. The download pool fetches one
 bundle per job. `--downloads` sets its size. The default of 2 is polite
 to EBI and NCBI. The compute pool takes each bundle as soon as its files
-are in `raw/`. It runs `members.py` and `build.py` on it. `--jobs` sets
-its size.
+are in `raw/`. It runs `members.py`, `build.py`, and `fixture.py` on
+it. `--jobs` sets its size. The fixture rows are merged into
+`fixture/genomes.tsv` at the end.
+
+`--fixture-only` writes the fixture rows of bundles that are already
+built. It downloads their annotations and runs only `fixture.py`.
+Without bundle IDs it takes every bundle of `references/`. Its status
+goes to `raw/batch/fixture.tsv`.
 
 The human BLAST database is built once for the whole batch. A species
 first runs `update.py --add-only` in the download pool. Its bundles then

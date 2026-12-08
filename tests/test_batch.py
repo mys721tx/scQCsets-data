@@ -158,7 +158,7 @@ print("Bundles:", *{{"1": ["G/A", "G/C"], "3": []}}[taxid])
 def fake_scripts(tmp_path, monkeypatch, fail):
     scripts = tmp_path / "scripts"
     scripts.mkdir()
-    for name in ("download.py", "members.py", "build.py"):
+    for name in ("download.py", "members.py", "build.py", "fixture.py"):
         (scripts / name).write_text(FAKE.format(fail=fail))
     (scripts / "update.py").write_text(UPDATE.format())
     monkeypatch.setattr(batch, "SCRIPTS", scripts)
@@ -172,7 +172,13 @@ def fake_scripts(tmp_path, monkeypatch, fail):
 
 def options(**changes):
     values = dict(
-        jobs=2, downloads=2, ahead=None, keep_raw=False, every=0, skip_failed=False
+        jobs=2,
+        downloads=2,
+        ahead=None,
+        keep_raw=False,
+        every=0,
+        skip_failed=False,
+        fixture_only=False,
     )
     return argparse.Namespace(**{**values, **changes})
 
@@ -220,6 +226,9 @@ def test_run_bundles(root, monkeypatch, capsys):
     assert "members.py mgi" in calls
     assert not any(call.startswith("members.py G/C") for call in calls)
     assert "build.py G/C" in calls
+    # The fixture rows come last. The files are still in raw/ then.
+    assert calls.index("fixture.py G/A") > calls.index("build.py G/A")
+    assert "fixture.py G/D" not in calls
     # A failed download never reaches the compute pool.
     assert not any("G/B" in call for call in calls if not call.startswith("download"))
     # Built bundles lose their files. Failed ones keep them.
@@ -332,3 +341,36 @@ def test_interrupt(root, monkeypatch):
         pipeline.run()
     assert all(job.process.returncode is not None for job in pipeline.running)
     assert not pipeline.bundle_status.exists()
+
+
+def test_run_fixture_only(root, monkeypatch):
+    manifest(root, {"H": ("hgnc", []), "A": ("blast", []), "M": ("mgi", [])})
+    scripts, built = fake_scripts(root, monkeypatch, {})
+    args = options(fixture_only=True)
+    pipeline = batch.Pipeline(args, root / "raw" / "batch", [], ["G/A", "G/M"])
+    assert pipeline.run().ok == 2
+    calls = sorted((scripts / "calls.txt").read_text().splitlines())
+    assert calls == [
+        "download.py G/A",
+        "download.py G/M",
+        "fixture.py G/A",
+        "fixture.py G/M",
+    ]
+    assert built == []
+    assert pipeline.bundle_status.name == "fixture.tsv"
+    assert batch.read_status(pipeline.bundle_status, "bundle") == {
+        "G/A": "ok",
+        "G/M": "ok",
+    }
+
+
+def test_merge_fixture(root, monkeypatch):
+    monkeypatch.setattr(batch.fixture, "PARTS", root / "raw" / "fixture")
+    merged = []
+    monkeypatch.setattr(batch.fixture, "merge", lambda out: merged.append(out) or 0)
+    batch.merge_fixture()
+    assert merged == []
+    (root / "raw" / "fixture" / "G").mkdir(parents=True)
+    (root / "raw" / "fixture" / "G" / "A.tsv").write_text("bundle\n")
+    batch.merge_fixture()
+    assert merged == [root / "fixture" / "genomes.tsv"]
