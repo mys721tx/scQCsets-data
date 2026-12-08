@@ -15,7 +15,15 @@ Each bundle passes through two pools of jobs.
      download.py waits out a server that refuses connections anyway.
   2. The compute pool takes each bundle once its files are in raw/. It
      has --jobs jobs. Each runs members.py on its bundle. It then runs
-     build.py.
+     build.py and fixture.py.
+
+fixture.py writes the bundle's rows of the test fixture to raw/fixture/.
+The batch merges them into fixture/genomes.tsv when it ends. A run that
+stops early leaves them for the next merge.
+
+--fixture-only runs fixture.py alone in the compute pool. It needs the
+lists in bundles/ to be built. Without a target it takes every bundle of
+references/. Its status goes to raw/batch/fixture.tsv instead.
 
 A species first runs update.py --add-only in the download pool. Its new
 bundles then join the download queue.
@@ -90,6 +98,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common  # noqa: E402
 import members  # noqa: E402
 from common import clock, log  # noqa: E402
+
+import fixture  # noqa: E402
 
 SCRIPTS = Path(__file__).resolve().parent
 STATUS_HEADER = ["taxid", "name", "clade", "status", "seconds", "bundles", "ended"]
@@ -323,7 +333,7 @@ class Pipeline:
     ) -> None:
         self.args = args
         self.logs = directory / "logs"
-        self.bundle_status = directory / "bundles.tsv"
+        self.bundle_status = directory / status_name(args)
         self.species_status = directory / "status.tsv"
         self.human_db = directory / "human-db"
         self.human_built = False
@@ -433,7 +443,8 @@ class Pipeline:
         for bundle in list(self.ready):
             if len(computing) >= self.args.jobs:
                 break
-            source = self.source(bundle)
+            # A fixture-only run reads no snapshot.
+            source = None if self.args.fixture_only else self.source(bundle)
             if source in held:
                 continue
             steps = []
@@ -445,7 +456,9 @@ class Pipeline:
             elif source:
                 steps.append(["members.py", source])
                 held.add(source)
-            steps.append(["build.py", bundle])
+            if not self.args.fixture_only:
+                steps.append(["build.py", bundle])
+            steps.append(["fixture.py", bundle])
             self.ready.remove(bundle)
             job = self.start("compute", bundle, steps, False)
             job.source = source
@@ -573,6 +586,19 @@ class Pipeline:
         return self.progress
 
 
+def status_name(args) -> str:
+    """Return the name of the bundle status file of a run."""
+    return "fixture.tsv" if getattr(args, "fixture_only", False) else "bundles.tsv"
+
+
+def merge_fixture() -> None:
+    """Merge the fixture rows in raw/fixture/ into fixture/genomes.tsv."""
+    if not any(fixture.PARTS.glob("**/*.tsv")):
+        return
+    out = common.ROOT / "fixture" / "genomes.tsv"
+    log(f"merged the fixture rows. {out} holds {fixture.merge(out)} genes")
+
+
 def main() -> None:
     cli = common.parser(__doc__)
     cli.add_argument(
@@ -627,6 +653,12 @@ def main() -> None:
         help="Keep the downloads of built bundles.",
     )
     cli.add_argument(
+        "--fixture-only",
+        action="store_true",
+        help="Only write the fixture rows of built bundles. "
+        "Without a target it takes every bundle.",
+    )
+    cli.add_argument(
         "--every",
         type=float,
         default=60,
@@ -642,6 +674,10 @@ def main() -> None:
     if bundles and taxids:
         cli.error("give either taxids or bundles")
     known = common.load_manifest()["references"]
+    if args.fixture_only:
+        if taxids:
+            cli.error("--fixture-only takes bundles, not taxids")
+        bundles = bundles or list(known)
     if unknown := [bundle for bundle in bundles if bundle not in known]:
         cli.error(f"references/ lacks {' '.join(unknown)}")
 
@@ -649,7 +685,7 @@ def main() -> None:
     directory.mkdir(parents=True, exist_ok=True)
     skip = {"ok", "failed"} if args.skip_failed else {"ok"}
     if bundles:
-        status = read_status(directory / "bundles.tsv", "bundle")
+        status = read_status(directory / status_name(args), "bundle")
         queue = [bundle for bundle in bundles if status.get(bundle) not in skip]
         chosen, noun, species = bundles, "bundles", []
     else:
@@ -664,6 +700,7 @@ def main() -> None:
         f"{len(chosen)} {noun} chosen, {len(chosen) - len(queue)} already ended, {len(queue)} to run. {args.downloads} download and {args.jobs} compute at once"
     )
     if not queue:
+        merge_fixture()
         return
     prefetch(directory)
     pipeline = Pipeline(args, directory, species, [] if species else queue)
@@ -671,6 +708,7 @@ def main() -> None:
         progress = pipeline.run()
     except KeyboardInterrupt:
         sys.exit(130)
+    merge_fixture()
     path = pipeline.species_status if species else pipeline.bundle_status
     log(
         f"finished. {progress.ok} {noun} ok, {progress.failed} failed. Status in {path}"
