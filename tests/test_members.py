@@ -225,3 +225,32 @@ def test_reciprocal_sizes_the_first_search_only():
     hits = {("members", "T"): ["H1 T1 0 0 0 90"]}
     members.reciprocal(Sized(hits), {"H1": "RPSA"}, {}, "H", {}, "T", {}, 9)
     assert sizes == [("members", 9), ("candidates", None)]
+
+
+def test_shared_human_builds_once(tmp_path, monkeypatch):
+    reads = []
+
+    def proteome(ref):
+        reads.append(ref)
+        return {"1": "MKV", "2": "MAAL"}
+
+    def database(self, name, proteins):
+        self.fasta(name, proteins)
+        (self.work / f"{name}.pin").write_bytes(b"")
+        return self.work / name
+
+    monkeypatch.setattr(members, "proteome", proteome)
+    monkeypatch.setattr(members.Blast, "database", database)
+    files = {"annotation": {"sha256": "a"}, "proteins": {"sha256": "p"}}
+    manifest = {"blast": {"human": "G/H"}, "references": {"G/H": {"files": files}}}
+    directory = tmp_path / "raw" / "human-db"
+    human, db = members.shared_human(directory, manifest)
+    assert human == {"1": "MKV", "2": "MAAL"}
+    assert db == directory / "human" and (directory / "human.pin").exists()
+    assert members.shared_human(directory, manifest)[0] == human
+    assert len(reads) == 1
+    # A new human reference builds the directory again.
+    files["proteins"]["sha256"] = "q"
+    members.shared_human(directory, manifest)
+    assert len(reads) == 2
+    assert sorted(path.name for path in directory.parent.iterdir()) == ["human-db"]

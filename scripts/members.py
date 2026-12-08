@@ -51,6 +51,14 @@ The gene is dropped when its best cyanobacterial hit scores higher than
 its best human hit and its best alphaproteobacterial hit. The snapshot
 adds both outgroup bitscores.
 
+Each run reads the human proteins and builds their BLAST database. The
+reading alone takes about a minute and a half. --human-db DIR keeps the
+proteins and the database in DIR. Later runs with the same DIR reuse
+them.
+
+DIR is built again when the human reference changes. batch.py passes
+it to every bundle it searches.
+
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.
   THREADS    The number of BLAST threads. The default is 4.
@@ -58,12 +66,14 @@ environment:
 examples:
   uv run scripts/members.py hgnc
   BLAST_BIN=/usr/local/ncbi/blast/bin THREADS=8 uv run scripts/members.py blast
+  uv run scripts/members.py blast --human-db raw/human-db BUNDLE
 """
 
 import gzip
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -448,16 +458,65 @@ def drop_plastid(
 OUTGROUP_HEADER = ("cyanobacterium_bitscore", "alphaproteobacterium_bitscore")
 
 
+def human_stamp(manifest: dict) -> str:
+    """Return the bundle and checksums of the human reference."""
+    bundle = manifest["blast"]["human"]
+    files = manifest["references"][bundle]["files"]
+    sums = [files[name].get("sha256", "") for name in ("annotation", "proteins")]
+    return "\n".join([bundle, *sums]) + "\n"
+
+
+def shared_human(directory: Path, manifest: dict) -> tuple[dict[str, str], Path]:
+    """Return the human proteome and its BLAST database from a directory.
+
+    The directory is built when it is missing. It is also built when its
+    stamp names another human reference. A new directory is built beside
+    it and then renamed. A run that stops halfway leaves the old one
+    whole.
+    """
+    stamp = directory / "stamp.txt"
+    want = human_stamp(manifest)
+    if not (stamp.exists() and stamp.read_text(encoding="utf-8") == want):
+        human = proteome(manifest["references"][manifest["blast"]["human"]])
+        directory.parent.mkdir(parents=True, exist_ok=True)
+        part = Path(tempfile.mkdtemp(prefix=f"{directory.name}.", dir=directory.parent))
+        Blast(part).database("human", human)
+        (part / "stamp.txt").write_text(want, encoding="utf-8")
+        shutil.rmtree(directory, ignore_errors=True)
+        try:
+            part.rename(directory)
+        except OSError:
+            # Another run built the directory first. Its copy is the same.
+            shutil.rmtree(part)
+    with open(directory / "human.fa", encoding="utf-8", errors=ERRORS) as handle:
+        human = {
+            header.split()[0]: sequence
+            for header, sequence in SimpleFastaParser(handle)
+        }
+    return human, directory / "human"
+
+
 def refresh_blast(
-    manifest: dict, categories: list[str], bundles: list[str] | None = None
+    manifest: dict,
+    categories: list[str],
+    bundles: list[str] | None = None,
+    human_dir: Path | None = None,
 ) -> None:
+    """Write the blast snapshots of bundles.
+
+    human_dir keeps the human proteome and database for later runs. See
+    shared_human.
+    """
     references = manifest["references"]
     human_bundle = manifest["blast"]["human"]
-    human = proteome(references[human_bundle])
     resources = manifest["resources"]
     with tempfile.TemporaryDirectory(dir=os.environ.get("TMPDIR")) as scratch:
         blast = Blast(Path(scratch))
-        human_db = blast.database("human", human)
+        if human_dir:
+            human, human_db = shared_human(human_dir, manifest)
+        else:
+            human = proteome(references[human_bundle])
+            human_db = blast.database("human", human)
         outgroups = []
         for bundle in bundles or references:
             ref = references[bundle]
@@ -514,6 +573,13 @@ def main() -> None:
         help="With blast, the bundles to search. Without one, every blast "
         "bundle is searched.",
     )
+    cli.add_argument(
+        "--human-db",
+        type=Path,
+        metavar="DIR",
+        help="With blast, keep the human proteins and BLAST database in DIR "
+        "and reuse them.",
+    )
     args = cli.parse_args()
     groups = {
         name: list(category["hgnc_groups"])
@@ -522,7 +588,7 @@ def main() -> None:
     }
 
     if args.source == "blast":
-        refresh_blast(manifest, list(groups), args.bundles)
+        refresh_blast(manifest, list(groups), args.bundles, args.human_db)
         return
     if args.source in alliance:
         used = {

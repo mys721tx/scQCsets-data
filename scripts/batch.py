@@ -1,43 +1,77 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Run update.py on many species at once.
+"""Build many bundles at once with downloads that stream into BLAST.
 
-The species come from survey/species.tsv. survey.py writes it. Only
-species with a RefSeq genome are taken. add.py needs a RefSeq accession.
+TARGET is a taxid or a bundle ID. --bundles FILE reads one more bundle
+ID from each line of FILE. Give either taxids or bundles.
 
-Taxids on the command line take the place of the survey.
+Without a target the species come from survey/species.tsv. survey.py
+writes it. Only species with a RefSeq genome are taken. add.py needs a
+RefSeq accession.
 
-Several species run at once. Each runs update.py with its output in
-raw/batch/logs/TAXID.log.
+Each bundle passes through two pools of jobs.
 
-raw/batch/status.tsv records the status and time of each species that
-ends. A new run skips the species that ended well. It tries the failed
-ones again unless --skip-failed is given.
+  1. The download pool runs download.py on one bundle per job. It has
+     --downloads jobs. The default of 2 is polite to EBI and NCBI.
+     download.py waits out a server that refuses connections anyway.
+  2. The compute pool takes each bundle once its files are in raw/. It
+     has --jobs jobs. Each runs members.py on its bundle. It then runs
+     build.py.
 
-Ctrl-C stops the running species. update.py resumes them on the next
-run.
+A species first runs update.py --add-only in the download pool. Its new
+bundles then join the download queue.
+
+The download pool stays at most --ahead bundles ahead of the compute
+pool. raw/ then holds only the bundles that wait or run.
+
+A bundle whose members are blast passes --human-db to members.py. The
+human proteins and their BLAST database are built once for the whole
+batch. They go in raw/batch/human-db/.
+
+Another member source refreshes its whole snapshot. Two bundles of one
+such source never run at once.
+
+Each job logs to raw/batch/logs/. A bundle logs to BUNDLE.log and a
+species to TAXID.log.
+
+raw/batch/bundles.tsv records the status, last step, and time of each
+bundle that ends. raw/batch/status.tsv records each species that ends.
+A species ends with its last bundle.
+
+A new run skips the bundles and species that ended well. It tries the
+failed ones again unless --skip-failed is given. Delete both files to
+build the same bundles again.
+
+Ctrl-C stops the running jobs. The next run resumes them. download.py
+keeps the files that match their checksums.
 
 The human reference and the resources are fetched once before the
-species start.
+bundles start.
 
-Each finished species then has its downloads deleted from raw/. The
-resources and the human reference stay. --keep-raw keeps them all.
+Each built bundle then has its downloads deleted from raw/. The
+resources and the human reference stay. So do the files of the bundles
+that wait or run. A failed bundle keeps its files for the next run.
+--keep-raw keeps them all.
 
-Progress goes to stderr. A line is printed when a species starts and
+Progress goes to stderr. A line is printed when a bundle starts to
+compute and when it ends. A species prints a line when it is added and
 when it ends.
 
 Every minute a line gives the counts and the time left. It also gives
 the size of raw/, and the step and the last log line of each running
-species.
+job.
+
+Run check.py once the batch ends.
 
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.
-  THREADS    The BLAST threads of each species. The default is the
+  THREADS    The BLAST threads of each compute job. The default is the
              number of CPUs divided by --jobs.
 
 examples:
   uv run scripts/batch.py --jobs 8
   uv run scripts/batch.py --clade mammals --limit 20
   uv run scripts/batch.py 9544 9598
+  THREADS=8 uv run scripts/batch.py --jobs 8 --bundles todo.txt
 """
 
 import csv
@@ -46,16 +80,22 @@ import os
 import subprocess
 import sys
 import time
+from collections import Counter
+from collections.abc import Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import common  # noqa: E402
+import members  # noqa: E402
 from common import clock, log  # noqa: E402
 
 SCRIPTS = Path(__file__).resolve().parent
 STATUS_HEADER = ["taxid", "name", "clade", "status", "seconds", "bundles", "ended"]
+BUNDLE_HEADER = ["bundle", "taxid", "status", "step", "seconds", "ended"]
+# Seconds between checks on the running jobs.
+POLL = 1.0
 
 
 @dataclass
@@ -67,9 +107,20 @@ class Species:
 
 @dataclass
 class Job:
-    species: Species
-    process: subprocess.Popen
+    """One species to add, or one bundle to download or compute.
+
+    steps holds the commands still to run. Each is a script of this
+    directory with its arguments. They run one after another in the
+    same log.
+    """
+
+    kind: str
+    name: str
+    steps: list[list[str]]
     log: Path
+    process: subprocess.Popen | None = None
+    script: str = ""
+    source: str | None = None
     began: float = field(default_factory=time.monotonic)
 
 
@@ -85,29 +136,46 @@ def select(path: Path, clades: list[str], limit: int | None) -> list[Species]:
     return chosen[:limit] if limit else chosen
 
 
-def read_status(path: Path) -> dict[str, str]:
-    """Return the last status of each taxid in the status file."""
+def read_status(path: Path, key: str = "taxid") -> dict[str, str]:
+    """Return the last status of each key in a status file."""
     if not path.exists():
         return {}
     with open(path, encoding="utf-8") as handle:
         return {
-            row["taxid"]: row["status"]
-            for row in csv.DictReader(handle, delimiter="\t")
+            row[key]: row["status"] for row in csv.DictReader(handle, delimiter="\t")
         }
+
+
+def append_row(path: Path, header: list[str], row: list[str]) -> None:
+    """Append a row and the time to a status file. A new file gets a header."""
+    new = not path.exists()
+    with open(path, "a", encoding="utf-8") as handle:
+        if new:
+            handle.write("\t".join(header) + "\n")
+        ended = datetime.datetime.now().isoformat(timespec="seconds")
+        handle.write("\t".join([*row, ended]) + "\n")
 
 
 def write_status(
     path: Path, species: Species, status: str, seconds: float, bundles: list[str]
 ) -> None:
     """Append the end of a species to the status file."""
-    new = not path.exists()
-    with open(path, "a", encoding="utf-8") as handle:
-        if new:
-            handle.write("\t".join(STATUS_HEADER) + "\n")
-        ended = datetime.datetime.now().isoformat(timespec="seconds")
-        row = [species.taxid, species.name, species.clade, status]
-        row += [f"{seconds:.0f}", " ".join(bundles), ended]
-        handle.write("\t".join(row) + "\n")
+    row = [species.taxid, species.name, species.clade, status]
+    append_row(path, STATUS_HEADER, row + [f"{seconds:.0f}", " ".join(bundles)])
+
+
+def write_bundle(
+    path: Path, bundle: str, taxid: str, status: str, script: str, seconds: float
+) -> None:
+    """Append the end of a bundle to the bundle status file."""
+    row = [bundle, taxid, status, script, f"{seconds:.0f}"]
+    append_row(path, BUNDLE_HEADER, row)
+
+
+def read_bundles(path: Path) -> list[str]:
+    """Return the bundle IDs on the lines of a file. Blank lines are skipped."""
+    with open(path, encoding="utf-8") as handle:
+        return [line.strip() for line in handle if line.strip()]
 
 
 def last_lines(path: Path, size: int = 4096) -> list[str]:
@@ -123,9 +191,9 @@ def last_lines(path: Path, size: int = 4096) -> list[str]:
 
 
 def step(path: Path) -> tuple[str, str]:
-    """Return the running script and the last line of an update.py log.
+    """Return the running script and the last line of a job's log.
 
-    update.py writes "$ SCRIPT ARGS" before each step.
+    The job and update.py write "$ SCRIPT ARGS" before each step.
     """
     lines = last_lines(path)
     script = next(
@@ -140,14 +208,10 @@ def step(path: Path) -> tuple[str, str]:
 
 
 def bundles_of(path: Path) -> list[str]:
-    """Return the bundles that the Commit line of an update.py log names."""
+    """Return the bundles of the Bundles line of an update.py --add-only log."""
     for line in reversed(last_lines(path, 1 << 16)):
-        if line.startswith("Commit:"):
-            return [
-                word.removeprefix("references/").removesuffix(".yaml")
-                for word in line.split()[1:]
-                if word.startswith("references/")
-            ]
+        if line.startswith("Bundles:"):
+            return line.split()[1:]
     return []
 
 
@@ -158,17 +222,35 @@ def shared_paths(manifest: dict) -> set[Path]:
     return {common.local_path(entry) for entry in entries}
 
 
-def prune(bundles: list[str]) -> int:
+def bundle_paths(manifest: dict, bundle: str) -> set[Path]:
+    """Return the raw/ paths that building a bundle reads.
+
+    They are its own files and those of the bundle its xref_bridge names.
+    """
+    references = manifest["references"]
+    ref = references[bundle]
+    entries = list(ref["files"].values())
+    if (bridge := ref.get("xref_bridge")) and bridge in references:
+        entries += references[bridge]["files"].values()
+    return {common.local_path(entry) for entry in entries}
+
+
+def prune(bundles: list[str], others: Iterable[str] = ()) -> int:
     """Delete the raw/ files of bundles. Return the number of bytes freed.
 
-    The resources and the human reference stay. Every species needs them.
-    The other references are not read. A file that another species shares
-    is fetched again when that species needs it.
+    The resources and the human reference stay. Every bundle needs them.
+    The files of the others stay too. They are the bundles that wait or
+    run.
+
+    A file that a later bundle shares is fetched again when that bundle
+    needs it.
     """
     if not bundles:
         return 0
     manifest = common.load_manifest()
     keep = shared_paths(manifest)
+    for other in others:
+        keep |= bundle_paths(manifest, other)
     freed = 0
     for bundle in bundles:
         for entry in manifest["references"][bundle]["files"].values():
@@ -185,7 +267,7 @@ def raw_size() -> int:
 
 
 def prefetch(directory: Path) -> None:
-    """Fetch the human reference and the resources once for every species."""
+    """Fetch the human reference and the resources once for every bundle."""
     human = common.load_manifest()["blast"]["human"]
     path = directory / "prefetch.log"
     log(f"fetching the resources and {human}. Log in {path}")
@@ -199,19 +281,6 @@ def prefetch(directory: Path) -> None:
     log("fetched the resources")
 
 
-def start(species: Species, logs: Path, env: dict) -> Job:
-    path = logs / f"{species.taxid}.log"
-    handle = open(path, "w", encoding="utf-8")
-    process = subprocess.Popen(
-        [sys.executable, str(SCRIPTS / "update.py"), species.taxid],
-        stdout=handle,
-        stderr=subprocess.STDOUT,
-        env=env,
-    )
-    handle.close()
-    return Job(species, process, path)
-
-
 def label(species: Species) -> str:
     """Return the taxid, name, and clade of a species that are known."""
     text = f"{species.taxid} {species.name}".strip()
@@ -219,94 +288,304 @@ def label(species: Species) -> str:
 
 
 class Progress:
-    """Count the species and estimate the time left."""
+    """Count the species or bundles and estimate the time left."""
 
-    def __init__(self, total: int, jobs: int) -> None:
-        self.total, self.jobs = total, jobs
+    def __init__(self, total: int, noun: str = "") -> None:
+        self.total, self.noun = total, noun
         self.ok = self.failed = 0
-        self.seconds: list[float] = []
         self.began = time.monotonic()
 
-    def end(self, ok: bool, seconds: float) -> None:
+    def end(self, ok: bool) -> None:
         self.ok += ok
         self.failed += not ok
-        self.seconds.append(seconds)
 
-    def line(self, running: int) -> str:
+    def line(self, state: str) -> str:
         done = self.ok + self.failed
-        text = f"{done}/{self.total} done, {self.failed} failed, {running} running"
-        if self.seconds and done < self.total:
-            # Species end at the rate seen so far.
+        noun = f" {self.noun}" if self.noun else ""
+        text = f"{done}/{self.total}{noun} done, {self.failed} failed, {state}"
+        if done and done < self.total:
+            # The rest end at the rate seen so far.
             rate = done / (time.monotonic() - self.began)
             text += f", about {clock((self.total - done) / rate)} left"
         return text
 
 
-def run(queue: list[Species], args, directory: Path) -> Progress:
-    logs = directory / "logs"
-    logs.mkdir(parents=True, exist_ok=True)
-    status_path = directory / "status.tsv"
-    env = {**os.environ, "PYTHONUNBUFFERED": "1"}
-    env.setdefault("THREADS", str(max(1, (os.cpu_count() or 1) // args.jobs)))
-    progress = Progress(len(queue), args.jobs)
-    pending = list(reversed(queue))
-    running: list[Job] = []
-    last_report = time.monotonic()
-    try:
-        while pending or running:
-            while pending and len(running) < args.jobs:
-                species = pending.pop()
-                running.append(start(species, logs, env))
-                log(f"start {label(species)}")
-            time.sleep(1)
-            for job in [job for job in running if job.process.poll() is not None]:
-                running.remove(job)
-                seconds = time.monotonic() - job.began
-                ok = job.process.returncode == 0
-                bundles = bundles_of(job.log) if ok else []
-                write_status(
-                    status_path, job.species, "ok" if ok else "failed", seconds, bundles
+class Pipeline:
+    """Stream species and bundles through the download and compute pools.
+
+    The download pool adds species and downloads bundles. The compute
+    pool searches and builds the downloaded bundles. Each queue is a
+    list in the order its items came.
+    """
+
+    def __init__(
+        self, args, directory: Path, species: list[Species], bundles: list[str]
+    ) -> None:
+        self.args = args
+        self.logs = directory / "logs"
+        self.bundle_status = directory / "bundles.tsv"
+        self.species_status = directory / "status.tsv"
+        self.human_db = directory / "human-db"
+        self.human_built = False
+        self.env = {**os.environ, "PYTHONUNBUFFERED": "1"}
+        self.env.setdefault("THREADS", str(max(1, (os.cpu_count() or 1) // args.jobs)))
+        self.by_species = bool(species)
+        self.species = {one.taxid: one for one in species}
+        self.adds = [one.taxid for one in species]
+        self.downloads = list(bundles)
+        self.ready: list[str] = []
+        self.running: list[Job] = []
+        self.sources: dict[str, str | None] = {}
+        self.owner: dict[str, str] = {}
+        self.left: dict[str, set[str]] = {}
+        self.built: dict[str, list[str]] = {}
+        self.lost: set[str] = set()
+        self.began: dict[str, float] = {}
+        self.species_began: dict[str, float] = {}
+        self.bundles = Counter()
+        if species:
+            self.progress = Progress(len(species), "species")
+        else:
+            self.progress = Progress(len(bundles), "bundles")
+
+    def kinds(self) -> Counter:
+        return Counter(job.kind for job in self.running)
+
+    def state(self) -> str:
+        """Return the jobs and queues in words."""
+        kinds = self.kinds()
+        parts = []
+        if self.by_species:
+            parts.append(
+                f"{self.bundles['ok']} bundles built, {self.bundles['failed']} failed"
+            )
+            parts.append(f"{kinds['add']} adding")
+        parts += [
+            f"{kinds['download']} downloading",
+            f"{len(self.downloads)} queued",
+            f"{len(self.ready)} downloaded",
+            f"{kinds['compute']} computing",
+        ]
+        return ", ".join(parts)
+
+    def source(self, bundle: str) -> str | None:
+        """Return the member source of a bundle. A mito bundle has None."""
+        if bundle not in self.sources:
+            ref = common.yaml().load(common.REFERENCES / f"{bundle}.yaml")
+            self.sources[bundle] = ref.get("members")
+        return self.sources[bundle]
+
+    def launch(self, job: Job) -> None:
+        """Start the next step of a job."""
+        command = job.steps.pop(0)
+        job.script = command[0]
+        with open(job.log, "a", encoding="utf-8") as handle:
+            handle.write("$ " + " ".join(command) + "\n")
+            handle.flush()
+            job.process = subprocess.Popen(
+                [sys.executable, str(SCRIPTS / command[0]), *command[1:]],
+                stdout=handle,
+                stderr=subprocess.STDOUT,
+                env=self.env,
+            )
+
+    def start(self, kind: str, name: str, steps: list[list[str]], fresh: bool) -> Job:
+        path = self.logs / f"{name}.log"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if fresh:
+            path.write_text("", encoding="utf-8")
+        job = Job(kind, name, steps, path)
+        self.launch(job)
+        self.running.append(job)
+        return job
+
+    def build_human(self) -> None:
+        """Build the human proteins and BLAST database once for the batch."""
+        if self.human_built:
+            return
+        log(f"building the human BLAST database in {self.human_db}")
+        members.shared_human(self.human_db, common.load_manifest())
+        self.human_built = True
+        log("built the human BLAST database")
+
+    def fill(self) -> None:
+        """Start jobs while the pools have room."""
+        ahead = self.args.ahead or self.args.jobs
+        while True:
+            kinds = self.kinds()
+            if kinds["add"] + kinds["download"] >= self.args.downloads:
+                break
+            if self.downloads and len(self.ready) + kinds["download"] < ahead:
+                bundle = self.downloads.pop(0)
+                self.began.setdefault(bundle, time.monotonic())
+                self.start("download", bundle, [["download.py", bundle]], True)
+            elif self.adds and len(self.downloads) < ahead:
+                taxid = self.adds.pop(0)
+                command = ["update.py", "--add-only", taxid]
+                self.start("add", taxid, [command], True)
+                log(f"add {label(self.species[taxid])}")
+            else:
+                break
+        computing = [job for job in self.running if job.kind == "compute"]
+        # A source other than blast rewrites a whole snapshot. Every bundle of
+        # the source reads it.
+        held = {job.source for job in computing} - {"blast", None}
+        for bundle in list(self.ready):
+            if len(computing) >= self.args.jobs:
+                break
+            source = self.source(bundle)
+            if source in held:
+                continue
+            steps = []
+            if source == "blast":
+                self.build_human()
+                steps.append(
+                    ["members.py", "blast", bundle, "--human-db", str(self.human_db)]
                 )
-                progress.end(ok, seconds)
-                if ok:
-                    note = f"{len(bundles)} bundles"
-                    if not args.keep_raw and bundles:
-                        note += f", freed {prune(bundles) / 1e6:.0f} MB"
-                    log(
-                        f"done {label(job.species)} in {clock(seconds)}, {note}. {progress.line(len(running))}"
-                    )
-                else:
-                    _, last = step(job.log)
-                    log(
-                        f"FAILED {label(job.species)} in {clock(seconds)}. See {job.log}. {last}"
-                    )
-            if time.monotonic() - last_report >= args.every:
-                last_report = time.monotonic()
-                gigabytes = raw_size() / 1e9
-                log(f"{progress.line(len(running))}, raw/ holds {gigabytes:.1f} GB")
-                for job in running:
-                    script, last = step(job.log)
-                    elapsed = clock(time.monotonic() - job.began)
-                    log(f"  {label(job.species)} {elapsed} in {script}: {last[:120]}")
-    except KeyboardInterrupt:
+            elif source:
+                steps.append(["members.py", source])
+                held.add(source)
+            steps.append(["build.py", bundle])
+            self.ready.remove(bundle)
+            job = self.start("compute", bundle, steps, False)
+            job.source = source
+            computing.append(job)
+            waited = clock(time.monotonic() - self.began[bundle])
+            log(f"compute {bundle}, {waited} after its download began")
+
+    def in_flight(self) -> list[str]:
+        """Return the bundles that wait or run."""
+        names = [job.name for job in self.running if job.kind != "add"]
+        return self.downloads + self.ready + names
+
+    def end_species(self, taxid: str, ok: bool, began: float) -> None:
+        species = self.species[taxid]
+        seconds = time.monotonic() - began
+        bundles = self.built.pop(taxid, [])
+        status = "ok" if ok else "failed"
+        write_status(self.species_status, species, status, seconds, bundles)
+        self.progress.end(ok)
+        word = "done" if ok else "FAILED"
+        note = f"{len(bundles)} bundles built"
         log(
-            f"stopping {len(running)} running species. update.py resumes them next time"
+            f"{word} {label(species)} in {clock(seconds)}, {note}. {self.progress.line(self.state())}"
         )
-        for job in running:
-            job.process.terminate()
-        for job in running:
-            job.process.wait()
-        raise
-    return progress
+
+    def end_add(self, job: Job, ok: bool) -> None:
+        species = self.species[job.name]
+        if not ok:
+            _, last = step(job.log)
+            log(f"FAILED to add {label(species)}. See {job.log}. {last}")
+            self.end_species(job.name, False, job.began)
+            return
+        bundles = bundles_of(job.log)
+        log(f"added {label(species)}, {len(bundles)} bundles to build")
+        if not bundles:
+            self.end_species(job.name, True, job.began)
+            return
+        self.species_began[job.name] = job.began
+        self.left[job.name] = set(bundles)
+        self.built[job.name] = []
+        for bundle in bundles:
+            self.owner[bundle] = job.name
+        self.downloads += bundles
+
+    def end_bundle(self, job: Job, ok: bool) -> None:
+        bundle = job.name
+        seconds = time.monotonic() - self.began.pop(bundle, job.began)
+        taxid = self.owner.pop(bundle, "")
+        status = "ok" if ok else "failed"
+        write_bundle(self.bundle_status, bundle, taxid, status, job.script, seconds)
+        self.bundles[status] += 1
+        if not self.by_species:
+            self.progress.end(ok)
+        if ok:
+            note = ""
+            if not self.args.keep_raw:
+                freed = prune([bundle], self.in_flight())
+                note = f", freed {freed / 1e6:.0f} MB"
+            log(
+                f"done {bundle} in {clock(seconds)}{note}. {self.progress.line(self.state())}"
+            )
+        else:
+            _, last = step(job.log)
+            log(
+                f"FAILED {bundle} in {job.script} after {clock(seconds)}. See {job.log}. {last}"
+            )
+        if taxid:
+            if ok:
+                self.built[taxid].append(bundle)
+            else:
+                self.lost.add(taxid)
+            self.left[taxid].discard(bundle)
+            if not self.left[taxid]:
+                del self.left[taxid]
+                failed = taxid in self.lost
+                self.lost.discard(taxid)
+                self.end_species(taxid, not failed, self.species_began.pop(taxid))
+
+    def reap(self, job: Job) -> None:
+        """Start the next step of a job that ended well, or end the job."""
+        ok = job.process.returncode == 0
+        if ok and job.steps:
+            self.launch(job)
+            return
+        self.running.remove(job)
+        if job.kind == "add":
+            self.end_add(job, ok)
+        elif job.kind == "download" and ok:
+            self.ready.append(job.name)
+        else:
+            self.end_bundle(job, ok)
+
+    def report(self) -> None:
+        gigabytes = raw_size() / 1e9
+        log(f"{self.progress.line(self.state())}, raw/ holds {gigabytes:.1f} GB")
+        for job in self.running:
+            script, last = step(job.log)
+            elapsed = clock(time.monotonic() - job.began)
+            log(f"  {job.name} {elapsed} in {script}: {last[:120]}")
+
+    def run(self) -> Progress:
+        self.logs.mkdir(parents=True, exist_ok=True)
+        last_report = time.monotonic()
+        try:
+            while self.adds or self.downloads or self.ready or self.running:
+                self.fill()
+                time.sleep(POLL)
+                for job in [
+                    job for job in self.running if job.process.poll() is not None
+                ]:
+                    self.reap(job)
+                if time.monotonic() - last_report >= self.args.every:
+                    last_report = time.monotonic()
+                    self.report()
+        except BaseException as error:
+            if isinstance(error, KeyboardInterrupt):
+                log(
+                    f"stopping {len(self.running)} running jobs. The next run resumes them"
+                )
+            for job in self.running:
+                job.process.terminate()
+            for job in self.running:
+                job.process.wait()
+            raise
+        return self.progress
 
 
 def main() -> None:
     cli = common.parser(__doc__)
     cli.add_argument(
-        "taxids",
+        "targets",
         nargs="*",
-        metavar="TAXID",
-        help="Run these species instead of the survey's.",
+        metavar="TARGET",
+        help="Run these taxids or bundles instead of the survey's species.",
+    )
+    cli.add_argument(
+        "--bundles",
+        type=Path,
+        metavar="FILE",
+        help="Also run the bundle IDs of FILE, one per line.",
     )
     cli.add_argument(
         "--species",
@@ -315,7 +594,20 @@ def main() -> None:
         help="The species table of survey.py. (default: survey/species.tsv)",
     )
     cli.add_argument(
-        "--jobs", type=int, default=8, help="Species at once. (default: 8)"
+        "--jobs", type=int, default=8, help="Bundles that compute at once. (default: 8)"
+    )
+    cli.add_argument(
+        "--downloads",
+        type=int,
+        default=2,
+        help="Bundles that download at once. Adding a species counts as one. "
+        "(default: 2)",
+    )
+    cli.add_argument(
+        "--ahead",
+        type=int,
+        help="Bundles that may download before the compute pool takes them. "
+        "(default: --jobs)",
     )
     cli.add_argument(
         "--clade",
@@ -325,12 +617,14 @@ def main() -> None:
     )
     cli.add_argument("--limit", type=int, help="Take only the first N species.")
     cli.add_argument(
-        "--skip-failed", action="store_true", help="Do not try failed species again."
+        "--skip-failed",
+        action="store_true",
+        help="Do not try failed species or bundles again.",
     )
     cli.add_argument(
         "--keep-raw",
         action="store_true",
-        help="Keep the downloads of finished species.",
+        help="Keep the downloads of built bundles.",
     )
     cli.add_argument(
         "--every",
@@ -340,27 +634,46 @@ def main() -> None:
     )
     args = cli.parse_args()
 
+    targets = list(args.targets)
+    if args.bundles:
+        targets += read_bundles(args.bundles)
+    bundles = [target for target in targets if "/" in target]
+    taxids = [target for target in targets if "/" not in target]
+    if bundles and taxids:
+        cli.error("give either taxids or bundles")
+    known = common.load_manifest()["references"]
+    if unknown := [bundle for bundle in bundles if bundle not in known]:
+        cli.error(f"references/ lacks {' '.join(unknown)}")
+
     directory = common.RAW / "batch"
     directory.mkdir(parents=True, exist_ok=True)
-    if args.taxids:
-        chosen = [Species(taxid) for taxid in args.taxids]
-    else:
-        chosen = select(args.species, args.clade, args.limit)
-    status = read_status(directory / "status.tsv")
     skip = {"ok", "failed"} if args.skip_failed else {"ok"}
-    queue = [species for species in chosen if status.get(species.taxid) not in skip]
+    if bundles:
+        status = read_status(directory / "bundles.tsv", "bundle")
+        queue = [bundle for bundle in bundles if status.get(bundle) not in skip]
+        chosen, noun, species = bundles, "bundles", []
+    else:
+        if taxids:
+            chosen = [Species(taxid) for taxid in taxids]
+        else:
+            chosen = select(args.species, args.clade, args.limit)
+        status = read_status(directory / "status.tsv")
+        species = [one for one in chosen if status.get(one.taxid) not in skip]
+        queue, noun = species, "species"
     log(
-        f"{len(chosen)} species chosen, {len(chosen) - len(queue)} already ended, {len(queue)} to run with {args.jobs} at once"
+        f"{len(chosen)} {noun} chosen, {len(chosen) - len(queue)} already ended, {len(queue)} to run. {args.downloads} download and {args.jobs} compute at once"
     )
     if not queue:
         return
     prefetch(directory)
+    pipeline = Pipeline(args, directory, species, [] if species else queue)
     try:
-        progress = run(queue, args, directory)
+        progress = pipeline.run()
     except KeyboardInterrupt:
         sys.exit(130)
+    path = pipeline.species_status if species else pipeline.bundle_status
     log(
-        f"finished. {progress.ok} ok, {progress.failed} failed. Status in {directory / 'status.tsv'}"
+        f"finished. {progress.ok} {noun} ok, {progress.failed} failed. Status in {path}"
     )
     sys.exit(1 if progress.failed else 0)
 

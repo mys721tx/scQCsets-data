@@ -21,6 +21,9 @@ that have no lists yet. A run that stopped early resumes.
 It prints the paths to commit at the end. Set BLAST_BIN and THREADS as
 for members.py.
 
+--add-only stops after add.py. It prints the bundles to build on a line
+that starts with "Bundles:". batch.py runs the other steps itself.
+
 examples:
   uv run scripts/update.py 9544
   BLAST_BIN=/usr/local/ncbi/blast/bin uv run scripts/update.py GCF_049350105.2
@@ -89,16 +92,26 @@ def pending(target: str, manifest: dict) -> dict[str, list[str]]:
 def main() -> None:
     cli = common.parser(__doc__)
     cli.add_argument("target", metavar="TARGET", help="A taxid or RefSeq accession.")
+    cli.add_argument(
+        "--add-only",
+        action="store_true",
+        help="Stop after add.py and print the bundles to build.",
+    )
     args = cli.parse_args()
     manifest = common.load_manifest()
     wanted = pending(args.target, manifest)
     if not wanted:
         print("Nothing to add.")
+        if args.add_only:
+            print("Bundles:")
         return
 
     run("add.py", *wanted)
     known = set(common.load_manifest()["references"])
     bundles = [b for found in wanted.values() for b in found if b in known]
+    if args.add_only:
+        print("Bundles:", *bundles)
+        return
     if not bundles:
         print("No new reference files.")
         return

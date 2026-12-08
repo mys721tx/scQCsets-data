@@ -71,12 +71,25 @@ species in each source. It also writes `survey/summary.tsv` with the
 species of each clade that one source or both cover. `--cached` reuses
 the downloads. `--out` names another output directory.
 
-`uv run scripts/batch.py` runs `update.py` on every species of
-`survey/species.tsv` that has a RefSeq genome. `--jobs` sets how many
-species run at once. Each species logs to `raw/batch/logs/`.
-`raw/batch/status.tsv` records the species that ended. A new run skips
-those that ended well. The downloads of a finished species are deleted
-unless `--keep-raw` is given. Progress goes to stderr each minute.
+`uv run scripts/batch.py` builds many bundles at once. It takes taxids,
+bundle IDs, or `--bundles FILE`. Without them it takes every species of
+`survey/species.tsv` that has a RefSeq genome.
+
+Each bundle passes through two pools. The download pool fetches one
+bundle per job. `--downloads` sets its size. The default of 2 is polite
+to EBI and NCBI. The compute pool takes each bundle as soon as its files
+are in `raw/`. It runs `members.py` and `build.py` on it. `--jobs` sets
+its size.
+
+The human BLAST database is built once for the whole batch. A species
+first runs `update.py --add-only` in the download pool. Its bundles then
+join the queue.
+
+Each job logs to `raw/batch/logs/`. `raw/batch/bundles.tsv` and
+`raw/batch/status.tsv` record the bundles and species that ended. A new
+run skips those that ended well. It tries the failed ones again. The
+downloads of a built bundle are deleted unless `--keep-raw` is given.
+Progress goes to stderr each minute.
 
 `uv run scripts/update.py TAXID` runs the whole pipeline for one species.
 It adds the species' missing annotations and RefSeq mitochondrial
