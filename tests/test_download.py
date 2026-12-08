@@ -57,6 +57,11 @@ def test_fetch_resumes_short_transfer(server, tmp_path, monkeypatch):
     assert Flaky.served == 2
 
 
+def test_wait_doubles_up_to_five_minutes():
+    waits = [download.wait(attempt) for attempt in range(1, download.ATTEMPTS)]
+    assert waits == [2, 4, 8, 16, 32, 64, 128, 256, 300]
+
+
 def test_digest(tmp_path):
     path = tmp_path / "x"
     path.write_bytes(b"abc")
