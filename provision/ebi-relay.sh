@@ -14,7 +14,8 @@
 #
 # Run every step from your own machine, in this order:
 #
-#   provision/ebi-relay.sh create         Creates the Linode and prints its IP.
+#   provision/ebi-relay.sh create         Creates the firewall and the
+#                                         Linode. Prints its IP.
 #   provision/ebi-relay.sh ip             Prints the IP of the Linode.
 #   provision/ebi-relay.sh setup          Installs wget and rsync on it.
 #   provision/ebi-relay.sh urls [TODO [STATUS]]
@@ -30,7 +31,8 @@
 #   provision/ebi-relay.sh status         Shows how far wget has got.
 #   provision/ebi-relay.sh sync           Prints the command that pulls the
 #                                         files into raw/ on RELAY_HOST.
-#   provision/ebi-relay.sh delete         Deletes the Linode.
+#   provision/ebi-relay.sh delete         Deletes the Linode and the
+#                                         firewall.
 #
 # RELAY_HOST needs the public half of the key once:
 #   scp ~/.ssh/linode_id_ed25519.pub "$RELAY_HOST":.ssh/
@@ -41,6 +43,10 @@
 # create gives the Linode a random label, such as gb-lon-3f9a1c2e. It keeps
 # the label in raw/ebi-relay.label. The other steps find the Linode by it.
 # delete removes the file. The Linode has no backups. It is disposable.
+#
+# The firewall is disposable too. It has the label of the Linode. It
+# accepts SSH on port 22 and ICMP and drops all other inbound traffic.
+# All outbound traffic passes.
 #
 # The root password is random and is not kept. Log in with the keys of
 # the Linode users in RELAY_USERS. It is the user of the linode-cli
@@ -92,6 +98,26 @@ id() {
 	echo "$found"
 }
 
+# The ID of the firewall of the relay.
+firewall() {
+	local name found
+	name=$(label) || exit 1
+	found=$(linode-cli firewalls list --label "$name" --text --no-headers --format id)
+	if [[ ! $found =~ ^[0-9]+$ ]]; then
+		echo "Expected one firewall labelled $name, found: ${found:-none}" >&2
+		exit 1
+	fi
+	echo "$found"
+}
+
+# The inbound rules of the firewall. Each takes any IPv4 or IPv6 source.
+RULES='[
+	{"label": "ssh", "action": "ACCEPT", "protocol": "TCP", "ports": "22",
+	 "addresses": {"ipv4": ["0.0.0.0/0"], "ipv6": ["::/0"]}},
+	{"label": "icmp", "action": "ACCEPT", "protocol": "ICMP",
+	 "addresses": {"ipv4": ["0.0.0.0/0"], "ipv6": ["::/0"]}}
+]'
+
 # relay [SSH OPTIONS] -- COMMAND runs COMMAND as root on the Linode.
 relay() {
 	local address options=()
@@ -113,16 +139,25 @@ create() {
 		echo "A relay already exists: $(cat "$STATE"). Delete it first." >&2
 		exit 1
 	fi
-	local name users
+	local name users wall
 	users=${RELAY_USERS:-$(linode-cli profile view --text --no-headers --format username)}
 	name=gb-lon-$(openssl rand -hex 4)
 	mkdir -p "$(dirname "$STATE")"
 	echo "$name" >"$STATE"
+	wall=$(linode-cli firewalls create \
+		--label "$name" \
+		--rules.inbound "$RULES" \
+		--rules.inbound_policy DROP \
+		--rules.outbound_policy ACCEPT \
+		--text --no-headers --format id) || {
+		rm "$STATE"
+		exit 1
+	}
 	linode-cli linodes create \
 		--backups_enabled false \
 		--image linode/arch \
 		--interface_generation linode \
-		--interfaces '[{"firewall_id":165285029,"public":{}}]' \
+		--interfaces "[{\"firewall_id\":$wall,\"public\":{}}]" \
 		--maintenance_policy linode/migrate \
 		--region gb-lon \
 		--type "${RELAY_TYPE:-g6-nanode-1}" \
@@ -131,6 +166,7 @@ create() {
 		--root_pass "$(openssl rand -base64 32)" \
 		--disk_encryption enabled \
 		--text --no-headers --format id >/dev/null || {
+		linode-cli firewalls delete "$wall"
 		rm "$STATE"
 		exit 1
 	}
@@ -192,9 +228,11 @@ sync() {
 }
 
 delete() {
-	local number
+	local number wall
 	number=$(id) || exit 1
+	wall=$(firewall) || exit 1
 	linode-cli linodes delete "$number"
+	linode-cli firewalls delete "$wall"
 	rm "$STATE"
 }
 
