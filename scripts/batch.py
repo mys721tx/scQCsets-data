@@ -1,25 +1,33 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Run update.py on many species at once.
 
-The species come from survey/species.tsv, which survey.py writes. Only
+The species come from survey/species.tsv. survey.py writes it. Only
 species with a RefSeq genome are taken. add.py needs a RefSeq accession.
-Taxids on the command line take their place.
+
+Taxids on the command line take the place of the survey.
 
 Several species run at once. Each runs update.py with its output in
-raw/batch/logs/TAXID.log. raw/batch/status.tsv records each species that
-ends, with its status and its time. A new run skips the species that
-ended well. It tries the failed ones again unless --skip-failed is given.
-Ctrl-C stops the running species. update.py resumes them on the next run.
+raw/batch/logs/TAXID.log.
+
+raw/batch/status.tsv records the status and time of each species that
+ends. A new run skips the species that ended well. It tries the failed
+ones again unless --skip-failed is given.
+
+Ctrl-C stops the running species. update.py resumes them on the next
+run.
 
 The human reference and the resources are fetched once before the
-species start. Each finished species then has its downloads deleted from
-raw/. The resources and the human reference stay. --keep-raw keeps them
-all.
+species start.
+
+Each finished species then has its downloads deleted from raw/. The
+resources and the human reference stay. --keep-raw keeps them all.
 
 Progress goes to stderr. A line is printed when a species starts and
-when it ends. Every minute a line gives the counts and the time left.
-It also gives the size of raw/, and the step and the last log line of
-each running species.
+when it ends.
+
+Every minute a line gives the counts and the time left. It also gives
+the size of raw/, and the step and the last log line of each running
+species.
 
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.

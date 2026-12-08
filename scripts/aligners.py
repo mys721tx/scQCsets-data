@@ -3,8 +3,10 @@
 
 Each aligner runs the whole search of members.py blast on the given
 bundles. That covers the reciprocal search, the paralog search, and the
-plastid filter. The first aligner is the baseline. Each other aligner's
-kept genes are compared with the baseline's for each category.
+plastid filter.
+
+The first aligner is the baseline. Each other aligner's kept genes are
+compared with the baseline's for each category.
 
 An aligner is blast, diamond:MODE, or mmseqs:SENSITIVITY. MODE is a
 DIAMOND sensitivity such as default, sensitive, very-sensitive, or
@@ -20,6 +22,7 @@ be built. Nothing in blast/ is written.
 The output is a TSV with one row for each aligner, bundle, and category.
 The seconds column holds the time of the target database and all the
 searches of the bundle. It repeats on each category row of the bundle.
+
 The human and outgroup databases are timed once. Their row has the
 category "shared databases". Progress goes to stderr.
 
