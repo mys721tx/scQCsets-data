@@ -22,8 +22,21 @@ The annotations come from raw/. Run download.py and build.py first.
 The columns are bundle, gene_id, Name, biotype, and categories. The
 categories of a good gene are its lists. A bad gene has none.
 
+Without arguments every bundle is read again. That needs the annotation
+of every bundle in raw/.
+
+Bundle IDs write the rows of those bundles alone. Each goes to
+raw/fixture/BUNDLE.tsv. batch.py writes them this way while the
+annotation is still in raw/.
+
+--merge puts those rows into the fixture. A bundle's new rows take the
+place of its old ones. Bundles that references/ lacks are dropped. The
+merged files are deleted.
+
 examples:
   uv run scripts/fixture.py
+  uv run scripts/fixture.py GCA_000001405.29/RefSeq-RS_2026_11
+  uv run scripts/fixture.py --merge
 """
 
 import hashlib
@@ -37,6 +50,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import common  # noqa: E402
 from build import GENE_TYPES, GTF_BIOTYPE, GTF_ID, GTF_NAME, gff3_gene  # noqa: E402
 
+PARTS = common.RAW / "fixture"
 LOOKALIKE = re.compile(r"^(mt[-:]|rp[ls]|mrp[ls]|hb[a-z])", re.IGNORECASE)
 HEADER = ("bundle", "gene_id", "Name", "biotype", "categories")
 
@@ -139,8 +153,52 @@ def bundle_rows(bundle: str, ref: dict) -> list[tuple]:
     return rows
 
 
+def part(bundle: str) -> Path:
+    """Return the file that holds the new rows of one bundle."""
+    return PARTS / f"{bundle}.tsv"
+
+
+def write_part(bundle: str, ref: dict) -> int:
+    """Write the rows of one bundle to its part. Return the number of rows."""
+    return common.write_tsv(part(bundle), HEADER, bundle_rows(bundle, ref))
+
+
+def merge(out: Path) -> int:
+    """Merge the parts into a fixture. Return the number of rows.
+
+    A part takes the place of the old rows of its bundle. The rows follow
+    the order of references/. A bundle that references/ lacks is dropped.
+    The merged parts are deleted.
+    """
+    rows: dict[str, list] = defaultdict(list)
+    if out.exists():
+        for row in common.read_tsv(out):
+            rows[row[0]].append(row)
+    parts = sorted(PARTS.glob("**/*.tsv"))
+    for path in parts:
+        bundle = path.relative_to(PARTS).with_suffix("").as_posix()
+        rows[bundle] = common.read_tsv(path)
+    references = common.load_manifest()["references"]
+    merged = [row for bundle in references for row in rows.get(bundle, [])]
+    count = common.write_tsv(out, HEADER, merged)
+    for path in parts:
+        path.unlink()
+    return count
+
+
 def main() -> None:
     cli = common.parser(__doc__)
+    cli.add_argument(
+        "bundles",
+        nargs="*",
+        metavar="BUNDLE",
+        help="Write the rows of these bundles to raw/fixture/.",
+    )
+    cli.add_argument(
+        "--merge",
+        action="store_true",
+        help="Merge the rows in raw/fixture/ into the fixture.",
+    )
     cli.add_argument(
         "--out",
         type=Path,
@@ -149,10 +207,18 @@ def main() -> None:
         help="The file to write. The default is fixture/genomes.tsv.",
     )
     args = cli.parse_args()
-    rows = []
-    for bundle, ref in common.load_manifest()["references"].items():
-        rows += bundle_rows(bundle, ref)
-    print(f"{args.out}: {common.write_tsv(args.out, HEADER, rows)} genes")
+    references = common.load_manifest()["references"]
+    if args.bundles:
+        for bundle in args.bundles:
+            count = write_part(bundle, references[bundle])
+            print(f"{part(bundle)}: {count} genes")
+    elif args.merge:
+        print(f"{args.out}: {merge(args.out)} genes")
+    else:
+        rows = []
+        for bundle, ref in references.items():
+            rows += bundle_rows(bundle, ref)
+        print(f"{args.out}: {common.write_tsv(args.out, HEADER, rows)} genes")
 
 
 if __name__ == "__main__":
