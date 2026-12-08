@@ -15,8 +15,8 @@ notes:
   - Ensembl has no mitochondrial sequence file. It has no mito list.
   - The ribosomal list has 390 genes. Each ribosomal protein of this plant has a family of paralogs.
   - The annotation gives most genes of the mito_ribosomal and ribosomal lists no Name.
-  - The ribosomal list has 390 genes here and 321 in GCF_902167145.1__RefSeq-RS_2025_02.
-  - The mito_ribosomal list has 87 genes here and 44 in GCF_902167145.1__RefSeq-RS_2025_02.
+  - The ribosomal list has 390 genes here and 321 in GCA_902167145.1/RefSeq-RS_2025_02.
+  - The mito_ribosomal list has 87 genes here and 44 in GCA_902167145.1/RefSeq-RS_2025_02.
   - The RefSeq and Ensembl annotations model these genes differently.
 files:
   annotation:

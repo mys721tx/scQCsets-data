@@ -12,7 +12,7 @@ members: blast
 categories: [hemoglobin, ribosomal, mito_ribosomal]
 accepted: [twin_mismatch]
 notes:
-  - The hemoglobin list has 4 genes here and 7 in GCF_016700215.2__RefSeq-106.
+  - The hemoglobin list has 4 genes here and 7 in GCA_016700215.2/RefSeq-106.
   - The RefSeq and Ensembl annotations model these genes differently.
 files:
   annotation:
