@@ -2,10 +2,13 @@
 """Add and build the new annotations of one species.
 
 TARGET is an NCBI taxid or a RefSeq accession. A taxid takes every
-current RefSeq annotation of the taxon, with its Ensembl twin. Either
-also takes the RefSeq mitochondrial genomes of the taxon. Each is a
-bundle of its own. The script runs the pipeline on the bundles that
-references/ lacks or that have no lists yet. A run that stopped early resumes.
+current RefSeq annotation of the taxon and its Ensembl twin.
+
+Either also takes the RefSeq mitochondrial genomes of the taxon. Each is
+a bundle of its own.
+
+The script runs the pipeline on the bundles that references/ lacks or
+that have no lists yet. A run that stopped early resumes.
 
   1. add.py writes the reference files.
   2. download.py fetches their files and the resources.

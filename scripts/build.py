@@ -2,31 +2,37 @@
 """Build the lists of references/ into bundles/.
 
 The annotations come from raw/. Run download.py first. Each annotation
-is read once for all of its categories. Each list is a TSV with the
-columns gene_id, Name, and biotype.
+is read once for all of its categories.
+
+Each list is a TSV with the columns gene_id, Name, and biotype.
 
 A mito list holds every gene on the sequence the bundle names as mito.
-The other lists take their members from a snapshot. The bundle names
-the snapshot directory. It is hgnc/, mgi/, the directory of an
-Alliance source, or blast/BUNDLE/. Run members.py to refresh them.
 
-The other snapshots hold IDs of their source. The members table of
-references.yaml gives the pattern of each source's IDs. RefSeq gives
-those IDs in Dbxref. A RefSeq gene
-without one takes it from the other lines of its GeneID. Ensembl gives
-them in description. Ensembl fly and worm genes carry the FlyBase or
-WormBase ID as gene_id. Some Ensembl genes give an NCBI GeneID in
-description instead. A bundle can name a RefSeq bundle of the same
-assembly as xref_bridge. That annotation then maps the GeneID to the ID.
-Only genes on chromosomes and their scaffolds count. Genes on alternate
-loci and patches do not. A blast snapshot holds gene IDs of the bundle
-itself.
+The other lists take their members from a snapshot. The bundle names
+the snapshot directory. It is hgnc/, mgi/, the directory of an Alliance
+source, or blast/BUNDLE/. Run members.py to refresh them.
+
+A blast snapshot holds gene IDs of the bundle itself. The other
+snapshots hold IDs of their source. The members table of
+references.yaml gives the pattern of each source's IDs.
+
+RefSeq gives those IDs in Dbxref. A RefSeq gene without one takes it
+from the other lines of its GeneID.
+
+Ensembl gives them in description. Ensembl fly and worm genes carry the
+FlyBase or WormBase ID as gene_id.
+
+Some Ensembl genes give an NCBI GeneID in description instead. A bundle
+can name a RefSeq bundle of the same assembly as xref_bridge. That
+annotation then maps the GeneID to the ID. Only its genes on chromosomes
+and their scaffolds count. Genes on alternate loci and patches do not.
 
 The gene_id column takes Ensembl's gene_id or RefSeq's GeneID. Without
-either it takes the GFF3 ID with any "source:" prefix removed. The
-biotype column takes Ensembl's biotype or RefSeq's gene_biotype. A GTF
-gene takes its gene_name and gene_biotype from any of its lines. Values
-the source does not give stay empty.
+either it takes the GFF3 ID with any "source:" prefix removed.
+
+The biotype column takes Ensembl's biotype or RefSeq's gene_biotype. A
+GTF gene takes its gene_name and gene_biotype from any of its lines.
+Values the source does not give stay empty.
 
 examples:
   uv run scripts/build.py

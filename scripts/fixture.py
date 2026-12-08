@@ -6,13 +6,17 @@ the release it pins.
 
 Good genes are list members. Each category gives two named
 protein-coding genes. It also gives one named gene, one unnamed gene,
-one pseudogene, and one gene of another biotype where it has them. Bad
-genes come from the same annotation but are in no list. Up to three look
-like QC genes, such as names that start with MT-, RPL, RPS, MRP, or HB.
-Up to three are ordinary named protein-coding genes. One has no name.
+one pseudogene, and one gene of another biotype where it has them.
+
+Bad genes come from the same annotation but are in no list. Up to three
+look like QC genes, such as names that start with MT-, RPL, RPS, MRP, or
+HB. Up to three are ordinary named protein-coding genes. One has no
+name.
+
 No bad gene shares a Name with a list member.
 
 The picks are stable. Each comes from a hash of the bundle and gene ID.
+
 The annotations come from raw/. Run download.py and build.py first.
 
 The columns are bundle, gene_id, Name, biotype, and categories. The

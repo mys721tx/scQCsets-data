@@ -2,10 +2,13 @@
 """Download the files of the manifest into raw/ and check them.
 
 A file in raw/ is kept when its sha256 matches the manifest. Any other
-file is downloaded. A transfer can stop before the length the server
-announced. It then resumes where it stopped. Each file gets up to ten
-attempts. A download must match the sha256 in the manifest. A
-mismatched download is deleted.
+file is downloaded.
+
+A transfer can stop before the length the server announced. It then
+resumes where it stopped. Each file gets up to ten attempts.
+
+A download must match the sha256 in the manifest. A mismatched download
+is deleted.
 
 An entry without a sha256 is new. Its sha256, md5, and retrieved date
 are written into the manifest. Check a new entry against the checksums

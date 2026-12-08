@@ -3,9 +3,10 @@
 
 A snapshot lists the members of one category. Each category of
 references.yaml that has HGNC groups gets one snapshot from each source.
+The members table of references.yaml lists the sources.
+
 Run the steps in this order: hgnc, mgi, the Alliance sources, build.py,
-blast, and build.py again. The members table of references.yaml lists
-the sources.
+blast, and build.py again.
 
 sources:
   hgnc   Writes hgnc/CATEGORY.tsv from the HGNC REST API. It holds every
@@ -31,19 +32,24 @@ sources:
 The blast search runs blastp twice with an e-value of at most 1e-5. The
 human members are searched against every distinct protein of the
 bundle. Each protein they hit is searched against all human proteins.
+
 A protein passes when its best human hit is a member. It also passes
 when its best member hit M and its best hit T are in-paralogs. That
-holds when M scores higher against T than the protein does. A gene is
-kept when one of its proteins passes. The first search sizes its
-e-values by the longest protein of each gene.
+holds when M scores higher against T than the protein does.
+
+A gene is kept when one of its proteins passes. The first search sizes
+its e-values by the longest protein of each gene.
 
 A bundle with a plastid sequence drops plastid proteins. A gene on the
-plastid sequence is dropped. A gene on the mito sequence is kept. A
-nuclear gene is searched against a cyanobacterium and an
+plastid sequence is dropped. A gene on the mito sequence is kept.
+
+A nuclear gene is searched against a cyanobacterium and an
 alphaproteobacterium. Plastids come from cyanobacteria. Mitochondria
-come from alphaproteobacteria. The gene is dropped when its best
-cyanobacterial hit scores higher than its best human hit and its best
-alphaproteobacterial hit. The snapshot adds both outgroup bitscores.
+come from alphaproteobacteria.
+
+The gene is dropped when its best cyanobacterial hit scores higher than
+its best human hit and its best alphaproteobacterial hit. The snapshot
+adds both outgroup bitscores.
 
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.
@@ -166,13 +172,16 @@ def alliance_members(
 def proteins(ref: dict) -> list[tuple[str, str, str]]:
     """Return the gene, protein ID, and sequence of each protein of a reference.
 
-    A sequence that repeats within one gene is kept once. The gene IDs
-    match those of build.py. RefSeq links a protein to its GeneID on the
-    CDS lines of the GFF3. RefSeq readthrough genes are left out. Each
-    fuses two genes and would outscore both of them. Ensembl names the
-    gene in each header. GHOST names a transcript. Its gene is
-    the part before ".v". Stop codons are removed. Most sources mark them
-    with "*". GHOST KH marks them with "+".
+    A sequence that repeats within one gene is kept once. Stop codons are
+    removed. Most sources mark them with "*". GHOST KH marks them with
+    "+".
+
+    The gene IDs match those of build.py. RefSeq links a protein to its
+    GeneID on the CDS lines of the GFF3. RefSeq readthrough genes are left
+    out. Each fuses two genes and would outscore both of them.
+
+    Ensembl names the gene in each header. GHOST names a transcript. Its
+    gene is the part before ".v".
     """
     source = ref["annotation"]["source"]
     gene_of = {}

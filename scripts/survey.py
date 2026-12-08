@@ -3,14 +3,18 @@
 
 The script downloads the species lists of Ensembl and Ensembl Genomes.
 It also downloads the RefSeq assembly summary and the NCBI taxonomy into
-raw/survey/. Ensembl Rapid Release is left out. The NCBI taxonomy rolls each taxon ID
-up to its species. A species with several strains or assemblies thus
-counts once. Taxa outside Eukaryota are dropped.
+raw/survey/. Ensembl Rapid Release is left out.
+
+The NCBI taxonomy rolls each taxon ID up to its species. A species with
+several strains or assemblies thus counts once. Taxa outside Eukaryota
+are dropped.
 
 The output directory gets two files. species.tsv has one row for each
 species. It gives the number of genomes in each source and the RefSeq
-reference assembly. summary.tsv counts the species of each clade in each
-source and in both. The summary is also printed.
+reference assembly.
+
+summary.tsv counts the species of each clade in each source and in
+both. The summary is also printed.
 
 --cached reuses the files in raw/survey/ instead of downloading them.
 
