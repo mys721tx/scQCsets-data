@@ -1,43 +1,53 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 """Write the references/ files of a RefSeq assembly and its Ensembl twin.
 
-ACCESSION is a RefSeq assembly such as GCF_000001405.40, or a RefSeq
-mitochondrial genome such as NC_012920.1. The NCBI
-Datasets API gives its organism, aliases, and annotation release. The
-assembly report gives its mito and plastid sequences. md5checksums.txt
-gives the md5 of each file. The Ensembl REST API then looks for a genome
-of the same taxon with the same GenBank accession number. Ensembl and
-Ensembl Genomes both count. The Ensembl CHECKSUMS files give the BSD
-sums.
+ACCESSION is a RefSeq assembly such as GCF_000001405.40. It can also be
+a RefSeq mitochondrial genome such as NC_012920.1.
+
+The NCBI Datasets API gives the organism, aliases, and annotation
+release. The assembly report gives the mito and plastid sequences.
+md5checksums.txt gives the md5 of each file.
+
+The Ensembl REST API then looks for a genome of the same taxon with the
+same GenBank accession number. Ensembl and Ensembl Genomes both count.
+The Ensembl CHECKSUMS files give the BSD sums.
 
 A bundle ID is ASSEMBLY/SOURCE-RELEASE. ASSEMBLY is the GenBank
-accession of the assembly. The RefSeq and Ensembl annotations of one
-assembly sit in one folder. A RefSeq assembly without a GenBank pair
-keeps its own accession. GCA_000001405.29/RefSeq-RS_2026_11 is an
+accession of the assembly. GCA_000001405.29/RefSeq-RS_2026_11 is an
 example.
 
+The RefSeq and Ensembl annotations of one assembly sit in one folder. A
+RefSeq assembly without a GenBank pair keeps its own accession.
+
 A mitochondrial genome gets a bundle of its own with only a mito list.
-Its bundle ID is ACCESSION/RefSeq. NCBI E-utilities give its
-organism and its annotation as GFF3. The genes keep the GeneIDs of the
-record. An assembly may use another mitochondrial sequence. Its own mito
-list is kept apart.
+Its bundle ID is ACCESSION/RefSeq. NCBI E-utilities give its organism
+and its annotation as GFF3. The genes keep the GeneIDs of the record.
+
+An assembly may use another mitochondrial sequence. Its own mito list is
+kept apart.
 
 Hemoglobin goes to vertebrates. The members table of references.yaml
 gives the member source of a taxon. Any other taxon gets blast and a
-proteins file. The sha256 and retrieved fields stay empty. download.py
-fills them.
+proteins file.
+
+The sha256 and retrieved fields stay empty. download.py fills them.
 
 RefSeq annotations of NCBI live in annotation_releases/. Annotations
 that RefSeq takes from FlyBase, WormBase, SGD, or TAIR live in the
 latest assembly directory. Their release label comes from the
-annotation name. An annotation from any other submitter gets the date
-NCBI released it. Submitter names can hold any character. One holds a
-slash. release_labels in references.yaml overrides it for some
-names. --release overrides both.
+annotation name.
+
+An annotation from any other submitter gets the date NCBI released it.
+Submitter names can hold any character. One holds a slash.
+
+release_labels in references.yaml overrides the label for some names.
+--release overrides both.
 
 An existing file is kept unless --force is given. --dry-run prints the
-entries instead of writing them. Read each new entry before you build
-it. Notes on caveats are written by hand.
+entries instead of writing them.
+
+Read each new entry before you build it. Notes on caveats are written by
+hand.
 
 examples:
   uv run scripts/add.py GCF_000001405.40
@@ -155,10 +165,13 @@ def release_label(info: dict, labels: dict | None = None) -> str:
 
     The label comes from the name. GCF_000001405.40-RS_2026_11 gives
     RS_2026_11. NCBI Sus scrofa Annotation Release 106 gives 106. FlyBase
-    Release 6.54 gives FlyBase_6.54. An annotation submitted by any
-    submitter gives its release date. 2021-12-10 is one. The reference
-    notes keep the name of the submitter. labels maps names to labels that
-    override these.
+    Release 6.54 gives FlyBase_6.54.
+
+    An annotation submitted by any other submitter gives its release
+    date. 2021-12-10 is one. The reference notes keep the name of the
+    submitter.
+
+    labels maps names to labels that override these.
     """
     name = info["name"]
     if labels and name in labels:
