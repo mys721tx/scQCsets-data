@@ -1,5 +1,5 @@
-gene_id	human_gene_id	human_Name	pident	length	evalue	bitscore	best_human_gene_id	best_bitscore	paralog_bitscore
-104271586	3046	HBE1	69.136	81	1.09e-39	127	3046	127	
-104274863	3039	HBA1	69.231	117	1.45e-54	166	3039	166	
-104279961	3046	HBE1	80.769	52	1.05e-26	93.6	3046	93.6	
-104280934	3050	HBZ	74.648	142	3.00e-79	230	3050	230	
+gene_id	protein_id	human_gene_id	human_Name	pident	length	evalue	bitscore	best_human_gene_id	best_bitscore	paralog_bitscore
+104271586	XP_009864601.1	3046	HBE1	69.136	81	1.09e-39	127	3046	127	
+104274863	XP_009868919.1	3039	HBA1	69.231	117	1.45e-54	166	3039	166	
+104279961	XP_009875740.1	3046	HBE1	80.769	52	1.05e-26	93.6	3046	93.6	
+104280934	XP_009877048.1	3050	HBZ	74.648	142	3.00e-79	230	3050	230	
