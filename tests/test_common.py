@@ -98,3 +98,18 @@ def test_references_read_on_use(root):
     common.save_manifest(manifest, top=False)
     assert (root / "references" / "H" / "C.yaml").read_text() == "taxid: 3\n"
     assert "G/A" not in references.loaded
+
+
+def test_request_ncbi_key(monkeypatch):
+    monkeypatch.setenv("NCBI_API_KEY", "secret")
+    datasets = common.request("https://api.ncbi.nlm.nih.gov/datasets/v2/x")
+    assert datasets.get_header("Api-key") == "secret"
+    assert "secret" not in datasets.full_url
+    eutils = common.request("https://eutils.ncbi.nlm.nih.gov/e/esearch.fcgi?db=sra")
+    assert eutils.full_url.endswith("?db=sra&api_key=secret")
+    other = common.request("https://ftp.ensembl.org/pub/x", {"Accept": "a"})
+    assert "secret" not in other.full_url
+    assert other.get_header("Api-key") is None
+    monkeypatch.delenv("NCBI_API_KEY")
+    monkeypatch.setattr(common, "ROOT", common.Path("/nonexistent"))
+    assert "api_key" not in common.request("https://eutils.ncbi.nlm.nih.gov/e").full_url
