@@ -23,7 +23,12 @@ stops early leaves them for the next merge.
 
 --fixture-only runs fixture.py alone in the compute pool. It needs the
 lists in bundles/ to be built. Without a target it takes every bundle of
-references/. Its status goes to raw/batch/fixture.tsv instead.
+references/. Its status goes to raw/batch/fixture.tsv instead. It fetches
+only the annotation of each bundle. That is the one file fixture.py reads.
+
+A bundle whose files are all in raw/ skips the download pool. Its compute
+job runs download.py first. That checks the files and fetches any that
+fail. A relayed or kept download then waits for no download slot.
 
 A species first runs update.py --add-only in the download pool. Its new
 bundles then join the download queue.
@@ -342,8 +347,10 @@ class Pipeline:
         self.by_species = bool(species)
         self.species = {one.taxid: one for one in species}
         self.adds = [one.taxid for one in species]
-        self.downloads = list(bundles)
+        self.downloads: list[str] = []
         self.ready: list[str] = []
+        # The ready bundles whose files were in raw/ before any download.
+        self.local: set[str] = set()
         self.running: list[Job] = []
         self.sources: dict[str, str | None] = {}
         self.owner: dict[str, str] = {}
@@ -353,10 +360,37 @@ class Pipeline:
         self.began: dict[str, float] = {}
         self.species_began: dict[str, float] = {}
         self.bundles = Counter()
+        self.queue(bundles)
         if species:
             self.progress = Progress(len(species), "species")
         else:
             self.progress = Progress(len(bundles), "bundles")
+
+    def download_step(self, bundle: str) -> list[str]:
+        """Return the download.py step of a bundle."""
+        files = ["--file", "annotation"] if self.args.fixture_only else []
+        return ["download.py", *files, bundle]
+
+    def queue(self, bundles: list[str]) -> None:
+        """Queue bundles for download.
+
+        A bundle whose files are all in raw/ is ready at once. Its compute
+        job checks them.
+        """
+        if not bundles:
+            return
+        references = common.load_manifest()["references"]
+        for bundle in bundles:
+            files = references[bundle]["files"]
+            if self.args.fixture_only:
+                files = {key: files[key] for key in ("annotation",) if key in files}
+            paths = [common.local_path(entry) for entry in files.values()]
+            if paths and all(path.exists() for path in paths):
+                self.began.setdefault(bundle, time.monotonic())
+                self.local.add(bundle)
+                self.ready.append(bundle)
+            else:
+                self.downloads.append(bundle)
 
     def kinds(self) -> Counter:
         return Counter(job.kind for job in self.running)
@@ -425,10 +459,12 @@ class Pipeline:
             kinds = self.kinds()
             if kinds["add"] + kinds["download"] >= self.args.downloads:
                 break
-            if self.downloads and len(self.ready) + kinds["download"] < ahead:
+            # Local bundles hold no new files. They do not count as ahead.
+            waiting = len(self.ready) - len(self.local)
+            if self.downloads and waiting + kinds["download"] < ahead:
                 bundle = self.downloads.pop(0)
                 self.began.setdefault(bundle, time.monotonic())
-                self.start("download", bundle, [["download.py", bundle]], True)
+                self.start("download", bundle, [self.download_step(bundle)], True)
             elif self.adds and len(self.downloads) < ahead:
                 taxid = self.adds.pop(0)
                 command = ["update.py", "--add-only", taxid]
@@ -448,6 +484,11 @@ class Pipeline:
             if source in held:
                 continue
             steps = []
+            # A local bundle had no download job. Its log starts here.
+            local = bundle in self.local
+            if local:
+                self.local.discard(bundle)
+                steps.append(self.download_step(bundle))
             if source == "blast":
                 self.build_human()
                 steps.append(
@@ -460,7 +501,7 @@ class Pipeline:
                 steps.append(["build.py", bundle])
             steps.append(["fixture.py", bundle])
             self.ready.remove(bundle)
-            job = self.start("compute", bundle, steps, False)
+            job = self.start("compute", bundle, steps, local)
             job.source = source
             computing.append(job)
             waited = clock(time.monotonic() - self.began[bundle])
@@ -501,7 +542,7 @@ class Pipeline:
         self.built[job.name] = []
         for bundle in bundles:
             self.owner[bundle] = job.name
-        self.downloads += bundles
+        self.queue(bundles)
 
     def end_bundle(self, job: Job, ok: bool) -> None:
         bundle = job.name
