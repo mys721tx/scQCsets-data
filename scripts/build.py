@@ -34,6 +34,11 @@ The biotype column takes Ensembl's biotype or RefSeq's gene_biotype. A
 GTF gene takes its gene_name and gene_biotype from any of its lines.
 Values the source does not give stay empty.
 
+The GHOST KH models of 2008 and 2010 come in an older GFF2 format. It
+has no gene lines. Each mRNA line names its transcript in a Target
+attribute such as KH.C2.208.v2.A.SL4-1. The gene is the part before
+".v". Here that is KH.C2.208. GHOST names its protein headers the same way.
+
 examples:
   uv run scripts/build.py
   uv run scripts/build.py GCA_000001405.29/RefSeq-RS_2026_11
@@ -65,6 +70,15 @@ NCBI_GENE = re.compile(r"Source:NCBI gene[^%]*%3BAcc:([0-9]+)")
 GTF_ID = re.compile(r'gene_id "([^"]*)"')
 GTF_NAME = re.compile(r'gene_name "([^"]*)"')
 GTF_BIOTYPE = re.compile(r'gene_biotype "([^"]*)"')
+# The transcript of a GHOST GFF2 mRNA line up to its ".v" version.
+TARGET_GENE = re.compile(r"Target [^ :]+:([^ ;]+?)\.v[0-9]")
+
+
+def target_gene(kind: str, attributes: str) -> str:
+    """Return the gene of a GHOST GFF2 mRNA line, or "" for any other line."""
+    if kind == "mRNA" and (match := TARGET_GENE.match(attributes)):
+        return match.group(1)
+    return ""
 
 
 def gff3_gene(attributes: str, id_fallback: bool) -> tuple[str, str, str]:
@@ -158,8 +172,10 @@ def build(bundle: str, manifest: dict, out: Path) -> None:
         if len(field) < 9:
             continue
         seqid, kind, attributes = field[0], field[2], field[8]
-        if attributes.startswith('gene_id "'):
+        gene_id = target_gene(kind, attributes)
+        if not gene_id and attributes.startswith('gene_id "'):
             gene_id = GTF_ID.search(attributes).group(1)
+        if gene_id:
             for category in categories:
                 if category in xref or not wants(category, gene_id, seqid):
                     continue

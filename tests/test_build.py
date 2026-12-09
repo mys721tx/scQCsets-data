@@ -238,6 +238,27 @@ def test_build_gtf_blast(root):
     assert lines(root / "out/G/ribosomal.tsv")[1:] == ["G1\trpl3\tprotein_coding"]
 
 
+def test_build_ghost_gff2(root):
+    """A GFF2 gene comes from the transcripts of its mRNA lines."""
+    gff2 = (
+        "KhC2\tkh2010\tmRNA\t1\t9\t.\t-\t.\t"
+        'Target KH2010:KH.C2.208.v2.A.SL4-1 1 9;Note "ORF:[1..9]"\n'
+        "KhC2\tkh2010\tCDS\t1\t9\t.\t-\t.\tTarget KH2010:KH.C2.208.v2.A.SL4-1 1 9\n"
+        "KhC2\tkh2010\tmRNA\t1\t9\t.\t-\t.\tTarget KH2010:KH.C2.208.v3.A.SL1-1 1 9\n"
+        "KhL9\tkh\tmRNA\t1\t9\t.\t-\t.\t"
+        "Target KH:KH.L9.22.v1.A.SL1-1 1 9;Gene KH.L9.22\n"
+    )
+    write_gz(root / "raw" / "ghost.gff3.gz", gff2)
+    common.write_tsv(
+        root / "blast/G/ribosomal.tsv", ("gene_id",), [("KH.C2.208",), ("KH.L9.22",)]
+    )
+    ref = {"members": "blast", "categories": ["ribosomal"], "files": files("ghost")}
+    build.build("G", manifest({"G": ref}), root / "out")
+    assert lines(root / "out/G/ribosomal.tsv")[1:] == ["KH.C2.208\t\t", "KH.L9.22\t\t"]
+    assert build.target_gene("CDS", "Target KH:KH.L9.22.v1.A.SL1-1 1 9") == ""
+    assert build.target_gene("mRNA", "ID=x;Target=y") == ""
+
+
 def test_build_needs_mito_sequence(root):
     ref = {"members": "blast", "mito": None, "categories": ["mito"], "files": {}}
     with pytest.raises(SystemExit, match="no mito sequence"):

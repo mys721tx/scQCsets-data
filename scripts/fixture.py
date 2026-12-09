@@ -48,7 +48,14 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import common  # noqa: E402
-from build import GENE_TYPES, GTF_BIOTYPE, GTF_ID, GTF_NAME, gff3_gene  # noqa: E402
+from build import (  # noqa: E402
+    GENE_TYPES,
+    GTF_BIOTYPE,
+    GTF_ID,
+    GTF_NAME,
+    gff3_gene,
+    target_gene,
+)
 
 PARTS = common.RAW / "fixture"
 LOOKALIKE = re.compile(r"^(mt[-:]|rp[ls]|mrp[ls]|hb[a-z])", re.IGNORECASE)
@@ -71,7 +78,9 @@ def annotation_genes(ref: dict) -> dict[str, list[str]]:
         if len(field) < 9:
             continue
         attributes = field[8]
-        if attributes.startswith('gene_id "'):
+        if gene_id := target_gene(field[2], attributes):
+            genes.setdefault(gene_id, [gene_id, "", ""])
+        elif attributes.startswith('gene_id "'):
             gene_id = GTF_ID.search(attributes).group(1)
             gene = genes.setdefault(gene_id, [gene_id, "", ""])
             if not gene[1] and (match := GTF_NAME.search(attributes)):

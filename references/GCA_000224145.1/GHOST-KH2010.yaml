@@ -1,0 +1,34 @@
+organism: Ciona robusta
+taxid: 1774208
+assembly:
+  accession: GCA_000224145.1
+  name: KH
+  aliases: [KH]
+annotation:
+  source: GHOST
+  release: KH2010
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+accepted: [unnamed]
+notes:
+  - No KH release annotates mitochondrial genes. It has no mito list.
+  - The KH scaffold KhM0 is about 690 bp short of the complete C. robusta mitochondrial genome.
+  - The annotation gives no names or biotypes.
+  - The annotation is the GFF2 of 2010. It has no gene lines. Each gene comes from the transcript names of its mRNA lines.
+files:
+  annotation:
+    url: https://ghost.zool.kyoto-u.ac.jp/datas/KH2010.1.KHGene.gff.zip
+    sha256: d4edaaa6851058f9ecb5749a4c150b5dbe260bdcb75298ba7cc8aba56fe9c946
+    md5: e75354c06b8bda1dc80acc52b447fc44
+    retrieved: "2026-12-08"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/224/145/GCA_000224145.1_KH/GCA_000224145.1_KH_assembly_report.txt
+    md5: 36289f89e9da7b70ef38f126ae197d80
+    sha256: 9614a32c0a2ce30a0c16b35e394b63f92fa5ba4e8e22337c42f131f84e7f85f3
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ghost.zool.kyoto-u.ac.jp/datas/KH2010.KHGene_fromMet.protein.zip
+    sha256: 0bdae5df8c6a251238504078b2f01c02a3d74f4a961ccbc4385f05afd1c9d2e4
+    md5: bb24762e2d0e31e750d5b6438157b293
+    retrieved: "2026-12-08"
