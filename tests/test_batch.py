@@ -345,17 +345,32 @@ def test_interrupt(root, monkeypatch):
 
 def test_run_fixture_only(root, monkeypatch):
     manifest(root, {"H": ("hgnc", []), "A": ("blast", []), "M": ("mgi", [])})
+    # A has its annotation in raw/ already. Its proteins do not count.
+    files = {
+        "annotation": {"url": "https://x/a.gff.gz"},
+        "proteins": {"url": "https://x/a.faa.gz"},
+    }
+    common.yaml().dump(
+        {"members": "blast", "files": files}, root / "references" / "G" / "A.yaml"
+    )
+    (root / "raw" / "a.gff.gz").write_bytes(b"x")
     scripts, built = fake_scripts(root, monkeypatch, {})
     args = options(fixture_only=True)
     pipeline = batch.Pipeline(args, root / "raw" / "batch", [], ["G/A", "G/M"])
+    assert pipeline.ready == ["G/A"] and pipeline.downloads == ["G/M"]
     assert pipeline.run().ok == 2
     calls = sorted((scripts / "calls.txt").read_text().splitlines())
     assert calls == [
-        "download.py G/A",
-        "download.py G/M",
+        "download.py --file annotation G/A",
+        "download.py --file annotation G/M",
         "fixture.py G/A",
         "fixture.py G/M",
     ]
+    # G/A checks its annotation in its compute job.
+    log = (root / "raw" / "batch" / "logs" / "G" / "A.log").read_text()
+    assert log.index("$ download.py --file annotation G/A") < log.index(
+        "$ fixture.py G/A"
+    )
     assert built == []
     assert pipeline.bundle_status.name == "fixture.tsv"
     assert batch.read_status(pipeline.bundle_status, "bundle") == {

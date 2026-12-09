@@ -85,9 +85,12 @@ it. `--jobs` sets its size. The fixture rows are merged into
 `fixture/genomes.tsv` at the end.
 
 `--fixture-only` writes the fixture rows of bundles that are already
-built. It downloads their annotations and runs only `fixture.py`.
+built. It downloads only their annotations and runs only `fixture.py`.
 Without bundle IDs it takes every bundle of `references/`. Its status
 goes to `raw/batch/fixture.tsv`.
+
+A bundle whose files are all in `raw/` skips the download pool. Its
+compute job checks them first.
 
 The human BLAST database is built once for the whole batch. A species
 first runs `update.py --add-only` in the download pool. Its bundles then

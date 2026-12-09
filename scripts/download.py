@@ -19,9 +19,12 @@ its source publishes before you commit it.
 
 The exit status is 1 when any download fails its check.
 
+--file takes only the named files of each bundle, such as annotation.
+
 examples:
   uv run scripts/download.py
   uv run scripts/download.py GCA_000001405.29/RefSeq-RS_2026_11
+  uv run scripts/download.py --file annotation GCA_000001405.29/Ensembl-116
 """
 
 import datetime
@@ -105,6 +108,13 @@ def main() -> None:
         action="store_true",
         help="Also fetch the resources when bundles are given.",
     )
+    cli.add_argument(
+        "--file",
+        action="append",
+        metavar="KEY",
+        help="Fetch only this file of each bundle, such as annotation. "
+        "Give it once for each file.",
+    )
     args = cli.parse_args()
     manifest = load_manifest()
     # Each entry comes with its bundle. A resource has the bundle None.
@@ -112,8 +122,9 @@ def main() -> None:
     if not args.bundles or args.resources:
         entries += [(None, entry) for entry in manifest["resources"].values()]
     for bundle in args.bundles or manifest["references"]:
-        files = manifest["references"][bundle]["files"].values()
-        entries += [(bundle, entry) for entry in files]
+        files = manifest["references"][bundle]["files"]
+        keys = args.file or list(files)
+        entries += [(bundle, files[key]) for key in keys if key in files]
 
     RAW.mkdir(exist_ok=True)
     changed: set[str | None] = set()
