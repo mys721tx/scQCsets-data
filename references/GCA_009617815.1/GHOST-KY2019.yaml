@@ -1,0 +1,32 @@
+organism: Ciona robusta
+taxid: 1774208
+assembly:
+  accession: GCA_009617815.1
+  name: Ciona intestinalis HT (Hoya T-line) assembly 2019
+  aliases: [HT]
+annotation:
+  source: GHOST
+  release: KY2019
+mito: null
+members: blast
+categories: [ribosomal, mito_ribosomal]
+accepted: [unnamed]
+citations: [10.1093/gbe/evz228]
+notes:
+  - KY2019 annotates no mitochondrial genes. It has no mito list. KY21 adds the mitochondrial genome MG0.
+  - The annotation gives no names or biotypes.
+  - The proteins are the longest ORFs. They do not always begin with a methionine.
+files:
+  annotation:
+    url: https://ghost.zool.kyoto-u.ac.jp/datas/HT.KYGene.gff3.zip
+    sha256: f7352f95c77c52aa0aff210e9ce35719aed6ec09f9000a8797bcb7b026662379
+    retrieved: "2026-12-07"
+  assembly_report:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/617/815/GCA_009617815.1_Ciona_intestinalis_HT_Hoya_T-line_assembly_2019/GCA_009617815.1_Ciona_intestinalis_HT_Hoya_T-line_assembly_2019_assembly_report.txt
+    md5: fe7b8643a5682e567c5168a9103ea05a
+    sha256: 0421c7ed045211adb477aa1cf7ee72aace8180808d5d49c4c236cf2294212a77
+    retrieved: "2026-11-29"
+  proteins:
+    url: https://ghost.zool.kyoto-u.ac.jp/datas/HT.KYGene.protein.fasta.zip
+    sha256: ef5ce6e36197c7ae9f4ea0078333860a1847b8940381db00c6f00bb74cda5db5
+    retrieved: "2026-12-07"
