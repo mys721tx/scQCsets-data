@@ -6,8 +6,11 @@ The manifest is references.yaml and the files of references/.
 
 import argparse
 import gzip
+import os
 import sys
 import time
+import urllib.parse
+import urllib.request
 import zipfile
 from collections.abc import Iterable, Iterator, MutableMapping
 from pathlib import Path
@@ -149,6 +152,42 @@ def save_manifest(
         path = REFERENCES / f"{bundle}.yaml"
         path.parent.mkdir(parents=True, exist_ok=True)
         handler.dump(references[bundle], path)
+
+
+def ncbi_key() -> str:
+    """Return the NCBI API key or an empty string.
+
+    NCBI_API_KEY in the environment comes first. Otherwise the key is read
+    from a line NCBI_API_KEY=KEY in .env at the top of the repository.
+    .env is ignored by git. A key raises the NCBI limit from 3 to 10
+    requests a second.
+    """
+    if key := os.environ.get("NCBI_API_KEY"):
+        return key
+    path = ROOT / ".env"
+    if path.exists():
+        for line in path.read_text(encoding="utf-8").splitlines():
+            name, _, value = line.strip().partition("=")
+            if name.strip() == "NCBI_API_KEY":
+                return value.strip().strip("\"'")
+    return ""
+
+
+def request(url: str, headers: dict[str, str] | None = None) -> urllib.request.Request:
+    """Return a request for a URL that carries the NCBI API key to NCBI APIs.
+
+    The Datasets API takes the key in an api-key header. E-utilities takes
+    it as the api_key parameter. The key is added to the request only.
+    Callers that print the URL then do not print the key.
+    """
+    headers = dict(headers or {})
+    key = ncbi_key()
+    host = urllib.parse.urlsplit(url).hostname or ""
+    if key and host == "api.ncbi.nlm.nih.gov":
+        headers["api-key"] = key
+    elif key and host == "eutils.ncbi.nlm.nih.gov":
+        url += ("&" if "?" in url else "?") + urllib.parse.urlencode({"api_key": key})
+    return urllib.request.Request(url, headers=headers)
 
 
 def local_path(entry: dict) -> Path:

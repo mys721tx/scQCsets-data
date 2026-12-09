@@ -43,7 +43,9 @@ CLASSES = ("protein_coding", "rRNA", "tRNA")
 def lineage(taxid: int) -> list[int]:
     """Return the lineage of a taxon, or the taxon alone when offline."""
     try:
-        with urllib.request.urlopen(DATASETS.format(taxid), timeout=60) as response:
+        with urllib.request.urlopen(
+            common.request(DATASETS.format(taxid)), timeout=60
+        ) as response:
             nodes = json.load(response)["taxonomy_nodes"]
     except OSError:
         return [taxid]

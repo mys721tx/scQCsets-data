@@ -105,9 +105,10 @@ def get(url: str, attempts: int = 6) -> bytes:
         headers = {"Accept": "application/json"}
         if body:
             headers["Range"] = f"bytes={len(body)}-"
-        request = urllib.request.Request(url, headers=headers)
         try:
-            with urllib.request.urlopen(request, timeout=120) as response:
+            with urllib.request.urlopen(
+                common.request(url, headers), timeout=120
+            ) as response:
                 if response.status != 206:
                     body = b""
                 return body + response.read()
