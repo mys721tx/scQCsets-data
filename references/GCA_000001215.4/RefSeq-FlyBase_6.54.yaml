@@ -23,3 +23,8 @@ files:
     sha256: 22bf2cefea3bf4abc56aab340bdfb32f27dcd02b78f57c0762f8f1036e7963e7
     md5: ecb1db60e27f4f5ce3dd35fa46b4d7c6
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/215/GCF_000001215.4_Release_6_plus_ISO1_MT/GCF_000001215.4_Release_6_plus_ISO1_MT_protein.faa.gz
+    sha256: 4bf959b02c5b4c58accb36552e30bbf77f5088713b155ef4e02f4e6edc2d9dff
+    md5: d0a81857fd1aa796ff9236cbd5105ab0
+    retrieved: "2026-12-09"

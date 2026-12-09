@@ -21,3 +21,8 @@ files:
     md5: 1fd6ffdf5da458e9d4f4e5b82d482601
     sha256: e3fb259bf1d1ee3b646c1f697a39c8394a6342d790fca9c1b36a8c873063ae26
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10090/GCF_000001635.27-RS_2024_02/GCF_000001635.27_GRCm39_protein.faa.gz
+    sha256: ebcd51699bf677cb8af1730cea34f5aab9052c2bceb48d95b0d6c88b72f880a2
+    md5: 234563084013b9e3ebe68e4f5a92fd53
+    retrieved: "2026-12-09"

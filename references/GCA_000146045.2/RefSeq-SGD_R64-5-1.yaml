@@ -27,3 +27,8 @@ files:
     sha256: 6534526baea6bdaae69c1a2ec1339d9f15d4ba0fe65ad58e8579cad3d0af2a0c
     md5: dc747ca264896255e63aa1f05d56dcee
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/146/045/GCF_000146045.2_R64/GCF_000146045.2_R64_protein.faa.gz
+    sha256: 43b97707ae1a08a4b30c200aba6e5c39be47c674321b096478065a2400b1494e
+    md5: ead80d943dc55bc55731be41620fb641
+    retrieved: "2026-12-09"
