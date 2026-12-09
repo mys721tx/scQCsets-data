@@ -24,3 +24,8 @@ files:
     sha256: bdbf9fd4cb2961859b1fe6fdaa0349f62e93fa8d13dbcd4f044409e35c7e3dbe
     md5: 61a31ab29fc962d665351854afd35290
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/002/985/GCF_000002985.6_WBcel235/GCF_000002985.6_WBcel235_protein.faa.gz
+    sha256: 00c8ab50fbc0d79e10dcad1f94315474349bfde506b364f2d5bba5812a23ae17
+    md5: 3cd85a5a608dc15b30bff170290cb8e3
+    retrieved: "2026-12-09"

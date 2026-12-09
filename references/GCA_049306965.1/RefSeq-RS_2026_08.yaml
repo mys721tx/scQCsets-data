@@ -24,3 +24,8 @@ files:
     md5: 7be2868651e7f9d417e9b570690dba9a
     sha256: c1ccd19af6e5041de6027768758de2ea9d46dcd6f83fc03af3fdbf7d62826138
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_049306965.2-RS_2026_08/GCF_049306965.2_GRCz12tu_protein.faa.gz
+    sha256: 69f0005bfe3e8e6da58f5b282667d961dad75324467aa3132206fce480eea69c
+    md5: cfbae1d5ad193ba3cefe218469c6ec2c
+    retrieved: "2026-12-09"
