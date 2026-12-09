@@ -29,6 +29,7 @@ def test_parts_merge_into_the_fixture(root, monkeypatch):
     assert fixture.write_part("G/B", {}) == 1
     assert fixture.write_part("G/A", {}) == 1
     assert (root / "raw" / "fixture" / "G" / "B.tsv").exists()
+    assert not list((root / "raw" / "fixture").glob("**/*.tmp"))
     assert fixture.merge(out) == 3
     # New rows replace old ones. Unknown bundles are dropped. The order
     # follows references/.

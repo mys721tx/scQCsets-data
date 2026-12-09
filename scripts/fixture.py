@@ -159,8 +159,16 @@ def part(bundle: str) -> Path:
 
 
 def write_part(bundle: str, ref: dict) -> int:
-    """Write the rows of one bundle to its part. Return the number of rows."""
-    return common.write_tsv(part(bundle), HEADER, bundle_rows(bundle, ref))
+    """Write the rows of one bundle to its part. Return the number of rows.
+
+    The rows go to a temporary file first. A merge that runs meanwhile
+    then sees the whole part or none of it.
+    """
+    path = part(bundle)
+    temporary = path.with_name(path.name + ".tmp")
+    count = common.write_tsv(temporary, HEADER, bundle_rows(bundle, ref))
+    temporary.replace(path)
+    return count
 
 
 def merge(out: Path) -> int:
