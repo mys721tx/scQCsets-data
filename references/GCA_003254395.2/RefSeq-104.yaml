@@ -16,9 +16,13 @@ files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7460/104/GCF_003254395.2_Amel_HAv3.1/GCF_003254395.2_Amel_HAv3.1_genomic.gff.gz
     md5: 1131d4a4996935cbee56f86fc94c185f
+    sha256: 79dc8b0cf1af584179887d9daa600be8c10e874f2f2f68b822af3a44b8ad4ba3
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7460/104/GCF_003254395.2_Amel_HAv3.1/GCF_003254395.2_Amel_HAv3.1_assembly_report.txt
     md5: ebc3236492f6ec345b18855ba035d2e7
   proteins:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7460/104/GCF_003254395.2_Amel_HAv3.1/GCF_003254395.2_Amel_HAv3.1_protein.faa.gz
     md5: 392f5344a0432eb55fccfe2b76f92e24
+    sha256: ed9ef12928027c8a81834b572e664a9dc78133c20673c10b803640604c470b00
+    retrieved: "2026-12-09"

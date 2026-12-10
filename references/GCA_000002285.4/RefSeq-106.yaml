@@ -18,9 +18,13 @@ files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_000002285.5_Dog10K_Boxer_Tasha/GCF_000002285.5_Dog10K_Boxer_Tasha_genomic.gff.gz
     md5: b69c3690f0d0c063382db999e85b395b
+    sha256: 96a3fe5d57a26513c25a1fd9d486406adc6b18876210a604637cfa4bf2f226a9
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_000002285.5_Dog10K_Boxer_Tasha/GCF_000002285.5_Dog10K_Boxer_Tasha_assembly_report.txt
     md5: 8d198a72e9e610d582af352431b0e660
   proteins:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_000002285.5_Dog10K_Boxer_Tasha/GCF_000002285.5_Dog10K_Boxer_Tasha_protein.faa.gz
     md5: 594d3447bdcb525a90f65576b05c042b
+    sha256: 6f3153d7be038257d9201aa242b8cc04cd4d04ad0d350854217958bb3f33b684
+    retrieved: "2026-12-09"

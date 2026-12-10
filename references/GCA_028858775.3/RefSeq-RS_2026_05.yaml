@@ -18,9 +18,13 @@ files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9598/GCF_028858775.2-RS_2026_05/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_genomic.gff.gz
     md5: 7befd090db7fb1ecd7209f58dedee68b
+    sha256: eb1d2607d3e3514fe303816640b4763be5595982a02e93cef6ec9d928144f2e8
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9598/GCF_028858775.2-RS_2026_05/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_assembly_report.txt
     md5: 63795cf1c53822402bc2e39efcf3fb13
   proteins:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9598/GCF_028858775.2-RS_2026_05/GCF_028858775.2_NHGRI_mPanTro3-v2.1_pri_protein.faa.gz
     md5: 75c551f7cbb98328220cfc2472535247
+    sha256: cdf7320731b2b3399c25fa3ab82a2465c174603123d27b123df69c860370f85d
+    retrieved: "2026-12-09"

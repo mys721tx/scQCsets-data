@@ -18,9 +18,15 @@ files:
   annotation:
     url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/anopheles_gambiae_gca943734735v2vb/Anopheles_gambiae_gca943734735v2vb.GCA943734735v2.63.gff3.gz
     sum: 33641 5867
+    sha256: 3efa1d0986762b79d28ad689795143798d113f178457d352a2cfec823f308a2b
+    md5: 8030ac2711fbdc3ff5282849ead0cb4d
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/943/734/735/GCA_943734735.2_idAnoGambNW_F1_1/GCA_943734735.2_idAnoGambNW_F1_1_assembly_report.txt
     md5: 5cbb9df61587fb7c222dae5164f13bfd
   proteins:
     url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/anopheles_gambiae_gca943734735v2vb/pep/Anopheles_gambiae_gca943734735v2vb.GCA943734735v2.pep.all.fa.gz
     sum: 43350 6360
+    sha256: a29118b2068cfa55764ba509f6f9c1979b6193fa2a8a0cdc2528aaaafe73824f
+    md5: 66d5fd8ba30d06f8e14f7b01f2d06eb4
+    retrieved: "2026-12-09"
