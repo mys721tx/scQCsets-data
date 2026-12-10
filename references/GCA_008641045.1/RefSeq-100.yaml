@@ -10,6 +10,7 @@ annotation:
 mito: null
 plastid: NC_034998.1
 members: blast
+blast_reference: GCA_000001735.1/EnsemblPlants-63
 categories: [ribosomal, mito_ribosomal]
 notes:
   - The GenBank assembly includes the mitochondrial genome VTWI01001038.1. The RefSeq annotation leaves it out. It has no mito list.

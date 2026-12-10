@@ -389,3 +389,22 @@ def test_merge_fixture(root, monkeypatch):
     (root / "raw" / "fixture" / "G" / "A.tsv").write_text("bundle\n")
     batch.merge_fixture()
     assert merged == [root / "fixture" / "genomes.tsv"]
+
+
+def test_prune_keeps_the_search_references(root):
+    manifest(
+        root,
+        {
+            "H": ("hgnc", ["human.gz"]),
+            "R": ("sgd", ["yeast.gz"]),
+            "A": ("blast", ["a.gz", "yeast.gz"]),
+        },
+    )
+    top = common.yaml().load(root / "references.yaml")
+    top["blast"]["references"] = [{"clade": 4751, "bundle": "G/R"}]
+    common.yaml().dump(top, root / "references.yaml")
+    assert batch.search_bundles(common.load_manifest()) == ["G/H", "G/R"]
+    for name in ("a.gz", "yeast.gz"):
+        (root / "raw" / name).write_bytes(b"x" * 10)
+    assert batch.prune(["G/A"]) == 10
+    assert [path.name for path in (root / "raw").iterdir()] == ["yeast.gz"]

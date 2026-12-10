@@ -154,6 +154,21 @@ def save_manifest(
         handler.dump(references[bundle], path)
 
 
+def blast_reference(taxa: Iterable[int], manifest: dict) -> str | None:
+    """Return the curated bundle for a blast bundle of a lineage.
+
+    taxa is the lineage from the root to the taxon. The deepest clade of
+    the references table of blast wins. None means human.
+    """
+    depth = {taxid: number for number, taxid in enumerate(taxa)}
+    found = [
+        (depth[entry["clade"]], entry["bundle"])
+        for entry in manifest["blast"].get("references") or []
+        if entry["clade"] in depth
+    ]
+    return max(found)[1] if found else None
+
+
 def ncbi_key() -> str:
     """Return the NCBI API key or an empty string.
 

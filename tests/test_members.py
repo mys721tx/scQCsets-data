@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import zipfile
 
+import common
 import members
 import pytest
 from conftest import gff, write_gz
@@ -418,3 +419,72 @@ def test_arabidopsis_members(monkeypatch):
         ("AT5G02870", "HGNC:3", "eL4", "Lan2022 S4"),
         ("AT5G02870", "HGNC:20", "eL4", "Lan2022 S4"),
     ]
+
+
+def test_search_reference():
+    manifest = {
+        "blast": {"human": "H"},
+        "references": {"R": {"categories": ["ribosomal", "mito_ribosomal"]}},
+    }
+    plant = {"blast_reference": "R"}
+    assert members.search_reference(plant, "mito_ribosomal", manifest) == "R"
+    assert members.search_reference(plant, "hemoglobin", manifest) == "H"
+    assert members.search_reference({}, "ribosomal", manifest) == "H"
+
+
+def test_reference_directory(tmp_path):
+    directory = members.reference_directory(tmp_path / "human-db", "GCA_1.1/RefSeq-1")
+    assert directory == tmp_path / "reference-db" / "GCA_1.1_RefSeq-1"
+
+
+def test_reference_header():
+    assert members.REFERENCE_HEADER[2:4] == ("reference_gene_id", "reference_Name")
+    assert "best_reference_gene_id" in members.REFERENCE_HEADER
+    assert len(members.REFERENCE_HEADER) == len(members.BLAST_HEADER)
+
+
+def test_refresh_blast_searches_the_reference(root, monkeypatch):
+    for bundle, genes in (("H", ["h1"]), ("R", ["r1"])):
+        for category in ("ribosomal", "hemoglobin"):
+            common.write_tsv(
+                root / "bundles" / bundle / f"{category}.tsv",
+                ("gene_id", "Name", "biotype"),
+                [(gene, gene.upper(), "protein_coding") for gene in genes],
+            )
+    manifest = {
+        "blast": {"human": "H"},
+        "resources": {},
+        "references": {
+            "H": {"members": "hgnc", "categories": ["ribosomal", "hemoglobin"]},
+            "R": {"members": "sgd", "categories": ["ribosomal"]},
+            "T": {
+                "members": "blast",
+                "blast_reference": "R",
+                "categories": ["ribosomal", "hemoglobin"],
+            },
+        },
+    }
+    searched = []
+
+    def reciprocal(blast, group, proteins, database, *rest):
+        searched.append((sorted(group), database.name))
+        return [
+            ("t1", "p0", next(iter(group)), "X", "90", "100", "1e-50", "200")
+            + (next(iter(group)), "200", "")
+        ]
+
+    monkeypatch.setattr(members, "reciprocal", reciprocal)
+    monkeypatch.setattr(members, "proteome", lambda ref: {"x": "M"})
+    monkeypatch.setattr(
+        members, "keyed", lambda ref: ({"p0": "M"}, {"p0": "t1"}, {"p0": "P0"})
+    )
+    monkeypatch.setattr(
+        members.Blast, "database", lambda self, name, proteins: self.work / name
+    )
+    members.refresh_blast(manifest, ["ribosomal", "hemoglobin"], ["T"])
+    assert searched == [(["r1"], "reference0"), (["h1"], "human")]
+    ribosomal = (root / "blast" / "T" / "ribosomal.tsv").read_text().splitlines()
+    assert ribosomal[0].split("\t")[2] == "reference_gene_id"
+    assert ribosomal[1].split("\t")[:3] == ["t1", "P0", "r1"]
+    hemoglobin = (root / "blast" / "T" / "hemoglobin.tsv").read_text().splitlines()
+    assert hemoglobin[0].split("\t")[2] == "human_gene_id"

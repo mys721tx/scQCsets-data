@@ -113,3 +113,19 @@ def test_request_ncbi_key(monkeypatch):
     monkeypatch.delenv("NCBI_API_KEY")
     monkeypatch.setattr(common, "ROOT", common.Path("/nonexistent"))
     assert "api_key" not in common.request("https://eutils.ncbi.nlm.nih.gov/e").full_url
+
+
+def test_blast_reference():
+    manifest = {
+        "blast": {
+            "human": "H",
+            "references": [
+                {"clade": 33208, "bundle": "fly"},
+                {"clade": 6656, "bundle": "arthropod"},
+            ],
+        }
+    }
+    assert common.blast_reference([1, 2759, 33208, 6656, 7227], manifest) == "arthropod"
+    assert common.blast_reference([1, 2759, 33208, 7711], manifest) == "fly"
+    assert common.blast_reference([1, 2759, 33090], manifest) is None
+    assert common.blast_reference([1], {"blast": {"human": "H"}}) is None

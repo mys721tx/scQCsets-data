@@ -37,8 +37,11 @@ repository root:
    `uv run scripts/members.py SOURCE` for each.
 3. `uv run scripts/build.py` writes the lists into `bundles/`.
 4. `uv run scripts/members.py blast` finds members for species that
-   Alliance does not cover. Run `uv run scripts/build.py` again
-   afterwards.
+   Alliance does not cover. A species searches human by default.
+   Its bundle can name a nearer curated bundle as `blast_reference`.
+   Yeast serves Dikarya, fly serves Arthropoda, worm serves Nematoda,
+   and Arabidopsis serves land plants. Run `uv run scripts/build.py`
+   again afterwards.
 
 5. `uv run scripts/check.py` writes a review report of the lists. It
    flags mito counts that differ from the clade, RefSeq and Ensembl

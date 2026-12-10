@@ -82,3 +82,29 @@ def test_check_twins_and_accepted(root):
     assert only[0][2] == results["GCA_1.1/Ensembl-1"][0]
     text = check.report(check.check(manifest))
     assert "1 have new flags" in text
+
+
+def test_inflated_against_the_blast_reference(root):
+    references = {
+        "H/RefSeq-1": reference("RefSeq", "H", [], ["ribosomal"]),
+        "R/RefSeq-1": reference("RefSeq", "R", [], ["ribosomal"]),
+        "T/RefSeq-1": reference(
+            "RefSeq", "T", [], ["ribosomal"], blast_reference="R/RefSeq-1"
+        ),
+        "U/RefSeq-1": reference("RefSeq", "U", [], ["ribosomal"]),
+    }
+    for bundle, n in (("H", 80), ("R", 200), ("T", 250), ("U", 250)):
+        common.write_tsv(
+            root / "bundles" / f"{bundle}/RefSeq-1" / "ribosomal.tsv",
+            ("gene_id", "Name", "biotype"),
+            [(str(i), f"RPL{i}", "protein_coding") for i in range(n)],
+        )
+    manifest = {
+        "references": references,
+        "categories": {"mito": {}},
+        "blast": {"human": "H/RefSeq-1"},
+    }
+    results = {bundle: new for bundle, _, new, _ in check.check(manifest)}
+    assert results["T/RefSeq-1"] == []
+    assert results["U/RefSeq-1"] == ["inflated: ribosomal has 250 genes, human has 80"]
+    assert results["R/RefSeq-1"] == ["inflated: ribosomal has 200 genes, human has 80"]

@@ -9,6 +9,7 @@ annotation:
   release: "100"
 mito: NC_002184.1
 members: blast
+blast_reference: GCA_000001215.4/RefSeq-FlyBase_6.54
 categories: [mito, ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from NCBI Penaeus monodon Annotation Release 100. NCBI serves it from the latest assembly directory. A new release replaces the files there.

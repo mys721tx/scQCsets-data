@@ -38,7 +38,8 @@ pool. raw/ then holds only the bundles that wait or run.
 
 A bundle whose members are blast passes --human-db to members.py. The
 human proteins and their BLAST database are built once for the whole
-batch. They go in raw/batch/human-db/.
+batch. They go in raw/batch/human-db/. The curated references of blast
+get theirs in raw/batch/reference-db/.
 
 Another member source refreshes its whole snapshot. Two bundles of one
 such source never run at once.
@@ -57,11 +58,11 @@ build the same bundles again.
 Ctrl-C stops the running jobs. The next run resumes them. download.py
 keeps the files that match their checksums.
 
-The human reference and the resources are fetched once before the
-bundles start.
+The human reference, the curated references of blast, and the
+resources are fetched once before the bundles start.
 
 Each built bundle then has its downloads deleted from raw/. The
-resources and the human reference stay. So do the files of the bundles
+resources and those references stay. So do the files of the bundles
 that wait or run. A failed bundle keeps its files for the next run.
 --keep-raw keeps them all.
 
@@ -230,10 +231,20 @@ def bundles_of(path: Path) -> list[str]:
     return []
 
 
+def search_bundles(manifest: dict) -> list[str]:
+    """Return the human reference and the curated references of blast."""
+    blast = manifest["blast"]
+    return [
+        blast["human"],
+        *(entry["bundle"] for entry in blast.get("references") or []),
+    ]
+
+
 def shared_paths(manifest: dict) -> set[Path]:
-    """Return the raw/ paths of the resources and of the human reference."""
-    human = manifest["references"][manifest["blast"]["human"]]
-    entries = [*manifest["resources"].values(), *human["files"].values()]
+    """Return the raw/ paths of the resources and of the search references."""
+    entries = list(manifest["resources"].values())
+    for bundle in search_bundles(manifest):
+        entries += manifest["references"][bundle]["files"].values()
     return {common.local_path(entry) for entry in entries}
 
 
@@ -253,7 +264,7 @@ def bundle_paths(manifest: dict, bundle: str) -> set[Path]:
 def prune(bundles: list[str], others: Iterable[str] = ()) -> int:
     """Delete the raw/ files of bundles. Return the number of bytes freed.
 
-    The resources and the human reference stay. Every bundle needs them.
+    The resources and the search references stay. Every bundle needs them.
     The files of the others stay too. They are the bundles that wait or
     run.
 
@@ -282,13 +293,13 @@ def raw_size() -> int:
 
 
 def prefetch(directory: Path) -> None:
-    """Fetch the human reference and the resources once for every bundle."""
-    human = common.load_manifest()["blast"]["human"]
+    """Fetch the search references and the resources once for every bundle."""
+    bundles = search_bundles(common.load_manifest())
     path = directory / "prefetch.log"
-    log(f"fetching the resources and {human}. Log in {path}")
+    log(f"fetching the resources and {len(bundles)} search references. Log in {path}")
     with open(path, "w", encoding="utf-8") as handle:
         subprocess.run(
-            [sys.executable, str(SCRIPTS / "download.py"), "--resources", human],
+            [sys.executable, str(SCRIPTS / "download.py"), "--resources", *bundles],
             check=True,
             stdout=handle,
             stderr=subprocess.STDOUT,
@@ -444,13 +455,18 @@ class Pipeline:
         return job
 
     def build_human(self) -> None:
-        """Build the human proteins and BLAST database once for the batch."""
+        """Build the BLAST databases of the search references once for the batch."""
         if self.human_built:
             return
+        manifest = common.load_manifest()
         log(f"building the human BLAST database in {self.human_db}")
-        members.shared_human(self.human_db, common.load_manifest())
+        members.shared_human(self.human_db, manifest)
+        for bundle in search_bundles(manifest)[1:]:
+            directory = members.reference_directory(self.human_db, bundle)
+            log(f"building the BLAST database of {bundle} in {directory}")
+            members.shared_proteome(directory, manifest, bundle, "reference")
         self.human_built = True
-        log("built the human BLAST database")
+        log("built the search databases")
 
     def fill(self) -> None:
         """Start jobs while the pools have room."""

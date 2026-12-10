@@ -9,6 +9,7 @@ annotation:
   release: "2024-07-31"
 mito: null
 members: blast
+blast_reference: GCA_000146045.2/RefSeq-SGD_R64-5-1
 categories: [ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from Annotation submitted by DOE Joint Genome Institute. NCBI serves it from the latest assembly directory. A new release replaces the files there.

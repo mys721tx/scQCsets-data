@@ -9,6 +9,7 @@ annotation:
   release: "2021-08-17"
 mito: null
 members: blast
+blast_reference: GCA_000002985.3/RefSeq-WormBase_WS298
 categories: [ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from Annotation submitted by WormBase group, EBI. NCBI serves it from the latest assembly directory. A new release replaces the files there.

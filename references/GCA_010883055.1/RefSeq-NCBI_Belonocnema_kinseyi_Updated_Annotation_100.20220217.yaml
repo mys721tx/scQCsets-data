@@ -9,6 +9,7 @@ annotation:
   release: NCBI_Belonocnema_kinseyi_Updated_Annotation_100.20220217
 mito: null
 members: blast
+blast_reference: GCA_000001215.4/RefSeq-FlyBase_6.54
 categories: [ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from NCBI Belonocnema kinseyi Updated Annotation Release 100.20220217. NCBI serves it from the latest assembly directory. A new release replaces the files there.
