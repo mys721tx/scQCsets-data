@@ -43,8 +43,9 @@ categories:
 # The sources of members and the pattern of their IDs in an annotation. A
 # reference names its source in members. An alliance source takes the
 # orthologs of the HGNC members from the Alliance file. Its species are
-# those of the references that name it. taxa lists the NCBI taxa that
-# scripts/add.py gives each source. Other taxa get blast.
+# those of the references that name it. The arabidopsis source takes
+# published tables of Arabidopsis ribosomal proteins. taxa lists the NCBI
+# taxa that scripts/add.py gives each source. Other taxa get blast.
 members:
   hgnc:
     taxa: [9606]
@@ -76,6 +77,9 @@ members:
     alliance: true
     taxa: [4932, 559292]
     pattern: '(?<=:)S[0-9]{9}'
+  arabidopsis:
+    taxa: [3702]
+    pattern: '(?<=TAIR:)AT[1-5CM]G[0-9]{5}|(?<=gene_id=)AT[1-5CM]G[0-9]{5}'
 # Members of a category come from HGNC for human and MGI for mouse. Other
 # species use Alliance orthology when Alliance covers them. The rest use
 # BLAST against the proteins of the human reference named here. That step
@@ -154,3 +158,16 @@ resources:
     sha256: 97216eb86f1b563c20ccb3a856ad375adc1217a0563877fddf015df1ec63d9d3
     md5: 9a8e9dce3c790c0aaf36b26416690a7d
     retrieved: "2026-11-29"
+  lan2022_tables:
+    url: https://onlinelibrary.wiley.com/action/downloadSupplement?doi=10.1111%2Ftpj.15667&file=tpj15667-sup-0004-tables1-s11.xlsx
+    file: tpj15667-sup-0004-tables1-s11.xlsx
+    citation: Lan et al. 2022, Plant J 110:292-318, doi:10.1111/tpj.15667
+    sha256: 75a1de7aee5eacdb3360083fd56b90c5b08859b0e4804cfd01eec6b918777e55
+    md5: 9aec1926e627bb856b44ce6920571592
+    retrieved: "2026-12-09"
+  waltz2019_tables:
+    url: https://static-content.springer.com/esm/art%3A10.1038%2Fs41477-018-0339-y/MediaObjects/41477_2018_339_MOESM3_ESM.xlsx
+    citation: Waltz et al. 2019, Nat Plants 5:106-117, doi:10.1038/s41477-018-0339-y
+    sha256: be81f59866672662e750349e280e7fcbc8867d97236c637555a5c6db1a83f00f
+    md5: 6ce959502204720b0f53e105e2fa401e
+    retrieved: "2026-12-09"

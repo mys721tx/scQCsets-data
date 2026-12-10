@@ -9,15 +9,14 @@ annotation:
   release: "63"
 mito: Mt
 plastid: Pt
-members: blast
+members: arabidopsis
 categories: [mito, ribosomal, mito_ribosomal]
 accepted: [inflated, twin_mismatch]
 notes:
   - The mito sequence Mt is the original TAIR10 sequence. It differs from the NC_037304.1 of RefSeq.
-  - The mito_ribosomal list drops plastid ribosomal proteins with the cyanobacterial outgroup. Its genes on the mito sequence stay.
-  - Most mitochondrially encoded ribosomal proteins have no BLAST hit in human. They are missing from mito_ribosomal.
-  - Some members come from human members that are not ribosomal proteins. PTCD3 brings in PPR proteins. MRPL38 brings in TFL1.
-  - The ribosomal list has about 240 genes. Each Arabidopsis ribosomal protein has a family of two to seven paralogs.
+  - The ribosomal and mito_ribosomal lists come from published tables instead of BLAST. Table S4 of Lan et al. 2022 lists the cytoplasmic ribosomal proteins. Its Table S5 and Supplementary Table 6 of Waltz et al. 2019 list the mitochondrial ones.
+  - A family joins a list only when a human protein of the same family is in the human list. The plant-specific P3, the rPPRs, and the other plant-specific mitoribosome proteins are left out. Human lacks uS4m, uS8m, uS13m, uS19m, uL5m, uL6m, bL25m, and bL31m. They are left out too.
+  - The ribosomal list has 228 genes. Each Arabidopsis ribosomal protein has a family of two to seven paralogs.
   - Ensembl annotates GCA_000001735.1. The RefSeq assembly pairs with GCA_000001735.2. The two hold different sequences. The entries share no aliases.
 files:
   annotation:

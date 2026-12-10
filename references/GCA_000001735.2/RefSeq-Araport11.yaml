@@ -9,16 +9,16 @@ annotation:
   release: Araport11
 mito: NC_037304.1
 plastid: NC_000932.1
-members: blast
+members: arabidopsis
 categories: [mito, ribosomal, mito_ribosomal]
 accepted: [inflated]
 notes:
   - RefSeq takes this annotation from TAIR and Araport11. NCBI serves it from the latest assembly directory. A new release replaces the files there.
   - The mito sequence is the 2018 Col-0 assembly NC_037304.1. RefSeq annotates 218 unnamed ncRNA genes on it.
-  - The mito_ribosomal list drops plastid ribosomal proteins with the cyanobacterial outgroup. Its genes on the mito sequence stay.
-  - Most mitochondrially encoded ribosomal proteins have no BLAST hit in human. They are missing from mito_ribosomal.
-  - Some members come from human members that are not ribosomal proteins. PTCD3 brings in PPR proteins. MRPL38 brings in TFL1.
-  - The ribosomal list has about 240 genes. Each Arabidopsis ribosomal protein has a family of two to seven paralogs.
+  - The ribosomal and mito_ribosomal lists come from published tables instead of BLAST. Table S4 of Lan et al. 2022 lists the cytoplasmic ribosomal proteins. Its Table S5 and Supplementary Table 6 of Waltz et al. 2019 list the mitochondrial ones.
+  - A family joins a list only when a human protein of the same family is in the human list. The plant-specific P3, the rPPRs, and the other plant-specific mitoribosome proteins are left out. Human lacks uS4m, uS8m, uS13m, uS19m, uL5m, uL6m, bL25m, and bL31m. They are left out too.
+  - The mito sequence NC_037304.1 gives its genes locus tags and no AGI codes. Its four ribosomal protein genes rps3, rpl16, rps7, and rps12 are in the mito list but not in mito_ribosomal.
+  - The ribosomal list has 228 genes. Each Arabidopsis ribosomal protein has a family of two to seven paralogs.
 files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/001/735/GCF_000001735.4_TAIR10.1/GCF_000001735.4_TAIR10.1_genomic.gff.gz
