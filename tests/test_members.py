@@ -193,6 +193,29 @@ def test_reciprocal_shared_domain_is_not_a_paralog():
     assert [(row[0], row[8]) for row in rows] == [("T2", "U1")]
 
 
+def test_reciprocal_near_rival():
+    # T1 is ubiquitin-like. Its hit on the fusion U1 barely beats plain
+    # ubiquitin U2. T2 is the fusion. T3 nearly ties with H2, a full-length
+    # in-paralog of the member H1.
+    hits = {
+        ("members", "T"): ["U1 T1 0 0 0 92", "U1 T2 0 0 0 257", "H1 T3 0 0 0 200"],
+        ("candidates", "H"): [
+            "T1 U1 58 76 1e-26 92.4",
+            "T1 U2 57 77 1e-24 91.7",
+            "T2 U1 97 128 1e-90 257",
+            "T2 U2 95 76 1e-40 150",
+            "T3 H1 80 100 1e-60 200",
+            "T3 H2 78 100 1e-58 195",
+        ],
+        ("rivals", "H"): ["U1 U2 100 76 1e-40 150", "H1 H2 90 98 1e-60 210"],
+    }
+    human = {"U1": "M" * 128, "U2": "M" * 381, "H1": "M" * 100}
+    rows = members.reciprocal(
+        FakeBlast(hits), {"U1": "RPL40B", "H1": "RPSA"}, human, "H", {}, "T", {}
+    )
+    assert [(row[0], row[2]) for row in rows] == [("T2", "U1"), ("T3", "H1")]
+
+
 def test_reciprocal_keeps_a_gene_by_any_protein():
     # G1 has a member model T1 and a longer neighbor T2 under one gene ID.
     hits = {
