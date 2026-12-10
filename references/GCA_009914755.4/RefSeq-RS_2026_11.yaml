@@ -23,3 +23,8 @@ files:
     md5: 2a979f2ca165fdcf898be504398d6d77
     sha256: f4ce48c1e49139f21b7194501ecc19969d51d37291b7d4a8379da57afe2d9863
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9606/GCF_009914755.1-RS_2026_11/GCF_009914755.1_T2T-CHM13v2.0_protein.faa.gz
+    sha256: 3dcb56d2f8781f8966dd741c14d9a9f05577d5af99734ffaa3c246c1ad5e8742
+    md5: d0bec7f9e8aea09f1ff8bb12a9077333
+    retrieved: "2026-12-10"

@@ -23,3 +23,8 @@ files:
     md5: 399160fad64aca4d6ec435d2846e272b
     sha256: 4c29fe88d55ac26c64cc6b0c7e6a75f636ed95547b87a115e1a9820709d10ff0
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7955/GCF_052040795.2-RS_2026_08/GCF_052040795.2_GRCz13ab_protein.faa.gz
+    sha256: 87615c85c87e1859badff8c45be75fea9fdef3eccce1b79fb865543a2bfa51f8
+    md5: 6a068f3c55141dbb5a9c863284ac6037
+    retrieved: "2026-12-10"

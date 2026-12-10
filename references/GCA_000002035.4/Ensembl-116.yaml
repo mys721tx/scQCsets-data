@@ -23,3 +23,8 @@ files:
     md5: 5932e4e07e656e0b3d4a8023eb6314e3
     sha256: 3cb6981c39180ff3301c5752f5628d65c65661f964623eeccae8b4c6656e6bc6
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/danio_rerio/pep/Danio_rerio.GRCz11.pep.all.fa.gz
+    sha256: 554ad9e76101d96db674bc9eab1c07116d7c84ecfcd24519f3d70ae810e82ecc
+    md5: bb9339902b58bc0758ae4c959482dc9e
+    retrieved: "2026-12-10"

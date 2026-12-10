@@ -30,3 +30,8 @@ files:
     md5: e0f83166da7b71917032b8c8f759f536
     sha256: 8a5c95393755fb16c41bb7c29962a47c9c49980c5cf352e97dada86de52a0fd0
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/rattus_norvegicus_shrspbbbutx/pep/Rattus_norvegicus_shrspbbbutx.UTH_Rnor_SHRSP_BbbUtx_1.0.pep.all.fa.gz
+    sha256: 21a4775e3868e9355e751bb7f3c62e48b8f36553ec0ee1a661ec553db05b36dc
+    md5: e2dfe715e730e4c8ef11d8d8c90c8529
+    retrieved: "2026-12-10"

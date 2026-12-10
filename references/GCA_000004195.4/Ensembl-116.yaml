@@ -29,3 +29,8 @@ files:
     sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
     md5: 0fc55e6cb369979c4e981e51d1f290f2
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/xenopus_tropicalis/pep/Xenopus_tropicalis.UCB_Xtro_10.0.pep.all.fa.gz
+    sha256: e78ed181ae5788d3f5d6f44e86de98098ba8924bdec817fc96ba107f99b316d5
+    md5: 17616cbaad8cdfcc86a20445afc62e08
+    retrieved: "2026-12-10"

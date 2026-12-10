@@ -26,3 +26,8 @@ files:
     sha256: 42af9740efdc0b0c8e05195bd3b7ec571187a21fab9f985a91c605cc05b84eb9
     md5: 44aff3727da27b726967ab3780d693a9
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8355/101/GCF_017654675.1_Xenopus_laevis_v10.1/GCF_017654675.1_Xenopus_laevis_v10.1_protein.faa.gz
+    sha256: 96f06b0a84bd07f092eb03cb56070b27dead604a4bdd657f2aa26e551b71f76c
+    md5: f0ca22d1973e8a974e80e91b0037af38
+    retrieved: "2026-12-10"
