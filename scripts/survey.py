@@ -43,7 +43,7 @@ import pycurl
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from common import RAW, ROOT, log, parser, write_tsv  # noqa: E402
+from common import RAW, ROOT, clock, log, parser, write_tsv  # noqa: E402
 
 SOURCES = {
     "ensembl.txt": "https://ftp.ensembl.org/pub/current/species_EnsemblVertebrates.txt",
@@ -329,7 +329,7 @@ def download(directory: Path, cached: bool) -> None:
         fetch(url, part)
         part.replace(path)
         seconds = time.monotonic() - began
-        log(f"{step} fetched {name} ({megabytes(path)} in {seconds:.0f}s)")
+        log(f"{step} fetched {name} ({megabytes(path)} in {clock(seconds)})")
 
 
 def tally(result: Survey, taxa: Iterable[int], column: str, name: str) -> None:
