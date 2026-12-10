@@ -9,6 +9,7 @@ annotation:
   release: NCBI_Brassica_rapa_Updated_Annotation_103.20201202
 mito: null
 members: blast
+blast_reference: GCA_000001735.1/EnsemblPlants-63
 categories: [ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from NCBI Brassica rapa Updated Annotation Release 103.20201202. NCBI serves it from the latest assembly directory. A new release replaces the files there.

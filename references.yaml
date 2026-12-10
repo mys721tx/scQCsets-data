@@ -86,6 +86,20 @@ members:
 # is scripts/members.py blast.
 blast:
   human: GCA_000001405.29/RefSeq-RS_2026_11
+  # Each clade here names a curated bundle. A blast bundle in the clade
+  # searches the members and proteins of that bundle. It does not
+  # search human. The deepest clade wins. scripts/add.py writes the
+  # choice into the bundle as blast_reference. A category that the
+  # curated bundle lacks searches human.
+  references:
+    - clade: 451864  # Dikarya
+      bundle: GCA_000146045.2/RefSeq-SGD_R64-5-1
+    - clade: 6656  # Arthropoda
+      bundle: GCA_000001215.4/RefSeq-FlyBase_6.54
+    - clade: 6231  # Nematoda
+      bundle: GCA_000002985.3/RefSeq-WormBase_WS298
+    - clade: 3193  # Embryophyta
+      bundle: GCA_000001735.1/EnsemblPlants-63
   # Plastids come from cyanobacteria. Mitochondria come from
   # alphaproteobacteria. A reference with a plastid sequence drops BLAST
   # members whose best cyanobacterial hit beats their best human and

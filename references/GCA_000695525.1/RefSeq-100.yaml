@@ -9,6 +9,7 @@ annotation:
   release: "100"
 mito: NC_016118.1
 members: blast
+blast_reference: GCA_000001735.1/EnsemblPlants-63
 categories: [mito, ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from NCBI Brassica oleracea Annotation Release 100. NCBI serves it from the latest assembly directory. A new release replaces the files there.

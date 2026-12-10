@@ -12,7 +12,8 @@ flags:
                  size by more than 10% and 2 genes.
   empty          A list has no genes.
   inflated       A list has more than 1.5 times the genes of the human
-                 reference list. Retrocopies often cause this.
+                 reference list. A bundle with a blast_reference is held
+                 to that reference's list. Retrocopies often cause this.
   pseudogenes    More than a quarter of a list is pseudogenes.
   unnamed        More than half of a list other than mito has no Name.
 
@@ -88,12 +89,21 @@ def mito_flags(rows: list[list[str]], expected: dict | None) -> list[str]:
     return [f"mito_counts: {', '.join(wrong)} for {expected['name']}"]
 
 
-def list_flags(category: str, rows: list[list[str]], human: int | None) -> list[str]:
+def list_flags(
+    category: str, rows: list[list[str]], human: int | None, against: str = "human"
+) -> list[str]:
+    """Return the flags of one list.
+
+    human is the size of the list that this list is held to. against
+    names that list in the flag. It is human or a curated reference.
+    """
     flags = []
     if not rows:
         return [f"empty: {category}"]
     if human and category != "mito" and len(rows) > 1.5 * human:
-        flags.append(f"inflated: {category} has {len(rows)} genes, human has {human}")
+        flags.append(
+            f"inflated: {category} has {len(rows)} genes, {against} has {human}"
+        )
     pseudo = sum("pseudogene" in row[2] for row in rows if len(row) > 2)
     if pseudo > len(rows) / 4:
         flags.append(f"pseudogenes: {pseudo} of {len(rows)} in {category}")
@@ -132,9 +142,14 @@ def check(
     wanted = set(references if bundles is None else bundles)
     expectations = manifest["categories"]["mito"].get("expected") or []
     human_bundle = manifest["blast"]["human"]
-    human = {
-        k: len(v) for k, v in read_lists(human_bundle, references[human_bundle]).items()
-    }
+    sizes_of: dict[str, dict[str, int]] = {}
+
+    def list_sizes(bundle: str) -> dict[str, int]:
+        if bundle not in sizes_of:
+            lists = read_lists(bundle, references[bundle])
+            sizes_of[bundle] = {k: len(v) for k, v in lists.items()}
+        return sizes_of[bundle]
+
     lineages: dict[int, list[int]] = {}
     results = []
     for bundle in [bundle for bundle in references if bundle in wanted]:
@@ -146,7 +161,11 @@ def check(
             expected = next((e for e in expectations if e["clade"] in taxa), None)
             flags += mito_flags(lists["mito"], expected)
         for category, rows in lists.items():
-            flags += list_flags(category, rows, human.get(category))
+            held = ref.get("blast_reference")
+            if not held or category not in references[held]["categories"]:
+                held = human_bundle
+            against = "human" if held == human_bundle else held
+            flags += list_flags(category, rows, list_sizes(held).get(category), against)
         if (other := twin(bundle, ref, references)) is not None:
             theirs = read_lists(other, references[other])
             for category, rows in lists.items():

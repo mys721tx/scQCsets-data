@@ -9,6 +9,7 @@ annotation:
   release: RS_2026_05
 mito: null
 members: blast
+blast_reference: GCA_000001215.4/RefSeq-FlyBase_6.54
 categories: [ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from GCF_001687245.2-RS_2026_05. NCBI serves it from the latest assembly directory. A new release replaces the files there.

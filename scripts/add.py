@@ -284,6 +284,16 @@ def categories(mito: str | None, taxa: list[int]) -> CommentedSeq:
     return flow(wanted)
 
 
+def with_reference(ref: CommentedMap, reference: str | None) -> CommentedMap:
+    """Name the curated bundle that a blast entry searches.
+
+    The name goes after members.
+    """
+    if reference and ref["members"] == "blast":
+        ref.insert(list(ref).index("members") + 1, "blast_reference", reference)
+    return ref
+
+
 def entry(
     report: dict,
     accession: str,
@@ -377,6 +387,7 @@ def refseq_entry(report: dict, manifest: dict, release: str | None) -> tuple:
         notes,
         files,
     )
+    with_reference(ref, common.blast_reference(taxa, manifest))
     return bundle, ref, taxa
 
 
@@ -545,6 +556,7 @@ def ensembl_entry(report: dict, refseq: CommentedMap, taxa: list[int]) -> tuple 
         notes,
         files,
     )
+    with_reference(ref, refseq.get("blast_reference"))
     aliases = list(dict.fromkeys(ref["assembly"]["aliases"]))
     ref["assembly"]["aliases"] = flow(aliases)
     return f"{home}/{source}-{release}", ref

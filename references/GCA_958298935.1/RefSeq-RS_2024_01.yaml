@@ -9,6 +9,7 @@ annotation:
   release: RS_2024_01
 mito: null
 members: blast
+blast_reference: GCA_000001735.1/EnsemblPlants-63
 categories: [ribosomal, mito_ribosomal]
 notes:
   - The GenBank assembly includes the mitochondrial genome OY282636.1. The RefSeq annotation leaves it out. It has no mito list.

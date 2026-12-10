@@ -10,6 +10,7 @@ annotation:
 mito: null
 plastid: Pltd
 members: blast
+blast_reference: GCA_000001735.1/EnsemblPlants-63
 categories: [ribosomal, mito_ribosomal]
 notes:
   - Ensembl annotates GCA_001633185.2. The RefSeq assembly pairs with GCA_001633185.5. The two hold different sequences. The entries share no aliases.

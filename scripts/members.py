@@ -37,21 +37,30 @@ sources:
          families without a human member are left out.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
          are blast. Bundle IDs after the source limit it to those. It
-         reads the human lists in bundles/. Build those first.
+         reads the lists of the reference in bundles/. Build those first.
+
+The reference is human unless the bundle names a curated bundle as
+blast_reference. The references table of blast in references.yaml maps
+clades to curated bundles. A category the curated bundle lacks searches
+human. A snapshot of a curated reference names its columns reference_
+instead of human_.
 
 The blast search runs blastp twice with an e-value of at most 1e-5. The
-human members are searched against every distinct protein of the
-bundle. Each protein they hit is searched against all human proteins.
+reference members are searched against every distinct protein of the
+bundle. Each protein they hit is searched against all reference
+proteins.
 
-A protein passes when its best human hit is a member. It also passes
+A protein passes when its best reference hit is a member. It also passes
 when its best member hit M and its best hit T are in-paralogs. That
 holds when M scores higher against T than the protein does.
 
 A gene is kept when one of its proteins passes. The first search sizes
 its e-values by the longest protein of each gene.
 
-A bundle with a plastid sequence drops plastid proteins. A gene on the
-plastid sequence is dropped. A gene on the mito sequence is kept.
+Some bundles have a plastid sequence and search human. They drop
+plastid proteins. A curated reference needs no such step. Its own
+plastid paralogs outscore its members. A gene on the plastid sequence is
+dropped. A gene on the mito sequence is kept.
 
 A nuclear gene is searched against a cyanobacterium and an
 alphaproteobacterium. Plastids come from cyanobacteria. Mitochondria
@@ -66,8 +75,9 @@ reading alone takes about a minute and a half. --human-db DIR keeps the
 proteins and the database in DIR. Later runs with the same DIR reuse
 them.
 
-DIR is built again when the human reference changes. batch.py passes
-it to every bundle it searches.
+DIR is built again when the human reference changes. The curated
+references get their own directories in reference-db/ beside DIR.
+batch.py passes DIR to every bundle it searches.
 
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.
@@ -551,6 +561,10 @@ BLAST_HEADER = (
     "best_bitscore",
     "paralog_bitscore",
 )
+# The header of a snapshot searched against a curated reference.
+REFERENCE_HEADER = tuple(
+    column.replace("human", "reference") for column in BLAST_HEADER
+)
 
 
 def fasta(entry: dict) -> dict[str, str]:
@@ -613,29 +627,30 @@ def drop_plastid(
 OUTGROUP_HEADER = ("cyanobacterium_bitscore", "alphaproteobacterium_bitscore")
 
 
-def human_stamp(manifest: dict) -> str:
-    """Return the bundle and checksums of the human reference."""
-    bundle = manifest["blast"]["human"]
+def proteome_stamp(manifest: dict, bundle: str) -> str:
+    """Return a bundle and the checksums of its annotation and proteins."""
     files = manifest["references"][bundle]["files"]
     sums = [files[name].get("sha256", "") for name in ("annotation", "proteins")]
     return "\n".join([bundle, *sums]) + "\n"
 
 
-def shared_human(directory: Path, manifest: dict) -> tuple[dict[str, str], Path]:
-    """Return the human proteome and its BLAST database from a directory.
+def shared_proteome(
+    directory: Path, manifest: dict, bundle: str, name: str
+) -> tuple[dict[str, str], Path]:
+    """Return the proteome of a bundle and its BLAST database from a directory.
 
     The directory is built when it is missing. It is also built when its
-    stamp names another human reference. A new directory is built beside
-    it and then renamed. A run that stops halfway leaves the old one
-    whole.
+    stamp names another bundle or other files. A new directory is built
+    beside it and then renamed. A run that stops halfway leaves the old
+    one whole.
     """
     stamp = directory / "stamp.txt"
-    want = human_stamp(manifest)
+    want = proteome_stamp(manifest, bundle)
     if not (stamp.exists() and stamp.read_text(encoding="utf-8") == want):
-        human = proteome(manifest["references"][manifest["blast"]["human"]])
+        proteins = proteome(manifest["references"][bundle])
         directory.parent.mkdir(parents=True, exist_ok=True)
         part = Path(tempfile.mkdtemp(prefix=f"{directory.name}.", dir=directory.parent))
-        Blast(part).database("human", human)
+        Blast(part).database(name, proteins)
         (part / "stamp.txt").write_text(want, encoding="utf-8")
         shutil.rmtree(directory, ignore_errors=True)
         try:
@@ -643,12 +658,37 @@ def shared_human(directory: Path, manifest: dict) -> tuple[dict[str, str], Path]
         except OSError:
             # Another run built the directory first. Its copy is the same.
             shutil.rmtree(part)
-    with open(directory / "human.fa", encoding="utf-8", errors=ERRORS) as handle:
-        human = {
+    with open(directory / f"{name}.fa", encoding="utf-8", errors=ERRORS) as handle:
+        proteins = {
             header.split()[0]: sequence
             for header, sequence in SimpleFastaParser(handle)
         }
-    return human, directory / "human"
+    return proteins, directory / name
+
+
+def shared_human(directory: Path, manifest: dict) -> tuple[dict[str, str], Path]:
+    """Return the human proteome and its BLAST database from a directory."""
+    return shared_proteome(directory, manifest, manifest["blast"]["human"], "human")
+
+
+def reference_directory(human_dir: Path, bundle: str) -> Path:
+    """Return the directory that keeps the database of a curated reference.
+
+    It sits in reference-db/ beside the human directory.
+    """
+    return human_dir.parent / "reference-db" / bundle.replace("/", "_")
+
+
+def search_reference(ref: dict, category: str, manifest: dict) -> str:
+    """Return the bundle whose members a blast bundle searches in a category.
+
+    It is the bundle's blast_reference. A category the reference lacks
+    falls back to human.
+    """
+    chosen = ref.get("blast_reference")
+    if chosen and category in manifest["references"][chosen]["categories"]:
+        return chosen
+    return manifest["blast"]["human"]
 
 
 def refresh_blast(
@@ -659,19 +699,34 @@ def refresh_blast(
 ) -> None:
     """Write the blast snapshots of bundles.
 
-    human_dir keeps the human proteome and database for later runs. See
-    shared_human.
+    human_dir keeps the human proteome and database for later runs. The
+    databases of the curated references go beside it. See
+    shared_proteome and reference_directory.
     """
     references = manifest["references"]
     human_bundle = manifest["blast"]["human"]
     resources = manifest["resources"]
     with tempfile.TemporaryDirectory(dir=os.environ.get("TMPDIR")) as scratch:
         blast = Blast(Path(scratch))
-        if human_dir:
-            human, human_db = shared_human(human_dir, manifest)
-        else:
-            human = proteome(references[human_bundle])
-            human_db = blast.database("human", human)
+        loaded: dict[str, tuple[dict[str, str], Path]] = {}
+
+        def searched(bundle: str) -> tuple[dict[str, str], Path]:
+            if bundle not in loaded:
+                if human_dir and bundle == human_bundle:
+                    loaded[bundle] = shared_human(human_dir, manifest)
+                elif human_dir:
+                    directory = reference_directory(human_dir, bundle)
+                    loaded[bundle] = shared_proteome(
+                        directory, manifest, bundle, "reference"
+                    )
+                else:
+                    name = (
+                        "human" if bundle == human_bundle else f"reference{len(loaded)}"
+                    )
+                    proteins = proteome(references[bundle])
+                    loaded[bundle] = (proteins, blast.database(name, proteins))
+            return loaded[bundle]
+
         outgroups = []
         for bundle in bundles or references:
             ref = references[bundle]
@@ -679,27 +734,31 @@ def refresh_blast(
                 continue
             target, gene_of, protein_of = keyed(ref)
             target_db = blast.database("target", target)
-            if ref.get("plastid") and not outgroups:
-                for name in ("cyanobacterium", "alphaproteobacterium"):
-                    outgroup = fasta(resources[manifest["blast"][name]])
-                    outgroups.append(blast.database(name, outgroup))
             for category in ref["categories"]:
                 if category not in categories:
                     continue
-                path = ROOT / "bundles" / human_bundle / f"{category}.tsv"
+                chosen = search_reference(ref, category, manifest)
+                proteins, database = searched(chosen)
+                path = ROOT / "bundles" / chosen / f"{category}.tsv"
                 members = {row[0]: row[1] for row in read_tsv(path)}
                 rows = reciprocal(
                     blast,
                     members,
-                    human,
-                    human_db,
+                    proteins,
+                    database,
                     target,
                     target_db,
                     gene_of,
                     gene_residues(target, gene_of),
                 )
-                header = BLAST_HEADER
-                if ref.get("plastid"):
+                header = BLAST_HEADER if chosen == human_bundle else REFERENCE_HEADER
+                # A curated reference tells organelle paralogs apart by
+                # itself. Only the human search needs the outgroups.
+                if ref.get("plastid") and chosen == human_bundle:
+                    if not outgroups:
+                        for name in ("cyanobacterium", "alphaproteobacterium"):
+                            outgroup = fasta(resources[manifest["blast"][name]])
+                            outgroups.append(blast.database(name, outgroup))
                     rows = drop_plastid(blast, rows, ref, target, outgroups)
                     header += OUTGROUP_HEADER
                 rows = [(row[0], protein_of[row[1]], *row[2:]) for row in rows]

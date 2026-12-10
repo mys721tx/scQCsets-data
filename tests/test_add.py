@@ -334,3 +334,15 @@ def test_get_waits_longer_after_each_refusal(monkeypatch):
     with pytest.raises(urllib.error.URLError):
         add.get("https://h/x", attempts=7)
     assert waits == [2, 4, 8, 16, 32, 60]
+
+
+def test_with_reference():
+    ref = add.CommentedMap(members="blast", categories=["ribosomal"])
+    add.with_reference(ref, "R")
+    assert list(ref) == ["members", "blast_reference", "categories"]
+    assert ref["blast_reference"] == "R"
+    curated = add.CommentedMap(members="sgd", categories=["ribosomal"])
+    add.with_reference(curated, "R")
+    assert "blast_reference" not in curated
+    add.with_reference(ref := add.CommentedMap(members="blast"), None)
+    assert "blast_reference" not in ref

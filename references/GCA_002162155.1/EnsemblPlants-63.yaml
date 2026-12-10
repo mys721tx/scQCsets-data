@@ -9,6 +9,7 @@ annotation:
   release: "63"
 mito: null
 members: blast
+blast_reference: GCA_000001735.1/EnsemblPlants-63
 categories: [ribosomal, mito_ribosomal]
 notes:
   - Ensembl annotates GCA_002162155.1. The RefSeq assembly pairs with GCA_002162155.3. The two hold different sequences. The entries share no aliases.

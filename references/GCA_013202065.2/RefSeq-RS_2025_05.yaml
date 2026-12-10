@@ -9,6 +9,7 @@ annotation:
   release: RS_2025_05
 mito: null
 members: blast
+blast_reference: GCA_000001215.4/RefSeq-FlyBase_6.54
 categories: [ribosomal, mito_ribosomal]
 notes:
   - The assembly has no mitochondrial sequence. It has no mito list.

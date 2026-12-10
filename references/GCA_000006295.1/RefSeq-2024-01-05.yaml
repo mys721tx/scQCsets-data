@@ -9,6 +9,7 @@ annotation:
   release: "2024-01-05"
 mito: null
 members: blast
+blast_reference: GCA_000001215.4/RefSeq-FlyBase_6.54
 categories: [ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from Annotation submitted by The human body louse genome consortium. NCBI serves it from the latest assembly directory. A new release replaces the files there.

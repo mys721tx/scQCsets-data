@@ -9,6 +9,7 @@ annotation:
   release: "100"
 mito: null
 members: blast
+blast_reference: GCA_000001215.4/RefSeq-FlyBase_6.54
 categories: [ribosomal, mito_ribosomal]
 notes:
   - The GenBank assembly includes the mitochondrial genome CM027232.1. The RefSeq annotation leaves it out. It has no mito list.

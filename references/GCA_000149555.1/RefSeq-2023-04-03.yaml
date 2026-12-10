@@ -9,6 +9,7 @@ annotation:
   release: "2023-04-03"
 mito: NC_016687.1
 members: blast
+blast_reference: GCA_000146045.2/RefSeq-SGD_R64-5-1
 categories: [mito, ribosomal, mito_ribosomal]
 notes:
   - RefSeq takes this annotation from Annotation submitted by Syngenta Biotechnology, Inc.. NCBI serves it from the latest assembly directory. A new release replaces the files there.
