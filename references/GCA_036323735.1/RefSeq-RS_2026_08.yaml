@@ -25,3 +25,8 @@ files:
     sha256: 20a1ff05e11bb5a1bbe8df674ccad3c2d79de627bd08b529c192bb7c2e6ba48a
     md5: 8248d32bc30fe1ca1d80b55087fffff0
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_036323735.1-RS_2026_08/GCF_036323735.1_GRCr8_protein.faa.gz
+    sha256: 4818a20aa758897fd77806880e06e6620b739224fc207ecc892aca1f610c37d4
+    md5: 6af9a004e5547830cd21e8783d09f6b4
+    retrieved: "2026-12-10"

@@ -26,3 +26,8 @@ files:
     sha256: bdbf9fd4cb2961859b1fe6fdaa0349f62e93fa8d13dbcd4f044409e35c7e3dbe
     md5: 61a31ab29fc962d665351854afd35290
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/caenorhabditis_elegans/pep/Caenorhabditis_elegans.WBcel235.pep.all.fa.gz
+    sha256: 78fb77ec7908a1a7ae2a9ab56b6194b0e7d25b2e1170779230a351fa9e9c378a
+    md5: 168e3df4dc35b962a9b9fed77ea0b63a
+    retrieved: "2026-12-10"

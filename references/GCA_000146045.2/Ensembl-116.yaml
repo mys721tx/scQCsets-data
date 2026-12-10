@@ -27,3 +27,8 @@ files:
     sha256: 6534526baea6bdaae69c1a2ec1339d9f15d4ba0fe65ad58e8579cad3d0af2a0c
     md5: dc747ca264896255e63aa1f05d56dcee
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/saccharomyces_cerevisiae/pep/Saccharomyces_cerevisiae.R64-1-1.pep.all.fa.gz
+    sha256: 67ae76c720e52cec167378ec2b8cb5c5929360fc30de31abb37ae1035ef8455c
+    md5: cc69b7dd8625a09eb4491756843fefc3
+    retrieved: "2026-12-10"

@@ -24,3 +24,8 @@ files:
     sha256: e7b0bbb15d428a7109fac1331a4b4904cf569431d94e9f66746eddc88b20ed2b
     md5: 0fc55e6cb369979c4e981e51d1f290f2
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/8364/GCF_000004195.4-RS_2026_09/GCF_000004195.4_UCB_Xtro_10.0_protein.faa.gz
+    sha256: 96831b81b5961a0de4a1ebe62ce2bf9b15fb27868c3b93a85d0dab8e777498e4
+    md5: f4683ab21c3ea78a8757719c2b251b3d
+    retrieved: "2026-12-10"

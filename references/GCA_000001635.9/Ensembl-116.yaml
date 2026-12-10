@@ -21,3 +21,8 @@ files:
     md5: 1fd6ffdf5da458e9d4f4e5b82d482601
     sha256: e3fb259bf1d1ee3b646c1f697a39c8394a6342d790fca9c1b36a8c873063ae26
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/mus_musculus/pep/Mus_musculus.GRCm39.pep.all.fa.gz
+    sha256: 480d4a6eb540b1cc26bb4a80ad8f8a50aba514791c576ed41362127f56809a37
+    md5: afdb870c5699f056cc211f05685fb979
+    retrieved: "2026-12-10"

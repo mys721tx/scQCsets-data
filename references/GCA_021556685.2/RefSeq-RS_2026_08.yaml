@@ -25,3 +25,8 @@ files:
     md5: 5fb83f0b7837c74a7b2b5a6419cfbfbc
     sha256: 668dfaa58d73653c43c2f231d555e391930ac2fb188fdc60b2574d417437ed72
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/10116/GCF_021556685.1-RS_2026_08/GCF_021556685.1_SHRSP_T2T_protein.faa.gz
+    sha256: 37b8e54354c0591ad1620dbd7036bf69c2c4466b8d03d47414a56c8fdcbcc895
+    md5: 0298b0c13699e19163db99296ddbe114
+    retrieved: "2026-12-10"

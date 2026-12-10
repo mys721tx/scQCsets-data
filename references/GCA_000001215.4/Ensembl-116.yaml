@@ -25,3 +25,8 @@ files:
     sha256: 22bf2cefea3bf4abc56aab340bdfb32f27dcd02b78f57c0762f8f1036e7963e7
     md5: ecb1db60e27f4f5ce3dd35fa46b4d7c6
     retrieved: "2026-11-29"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/drosophila_melanogaster/pep/Drosophila_melanogaster.BDGP6.54.pep.all.fa.gz
+    sha256: a2175de6335a8af53935ccf2ca223a2335d0c0f70cbb2db48159645367f9a7ee
+    md5: 52b144ca63a06cc02e8b607fa0dea095
+    retrieved: "2026-12-10"

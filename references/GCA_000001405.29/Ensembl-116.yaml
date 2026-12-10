@@ -21,3 +21,8 @@ files:
     md5: 21f3ac4aa8245a99eb874082051b9dde
     sha256: 64318ddff470b69b261a667d813210044f60d4ce654253a547db80ff73638d38
     retrieved: "2026-11-28"
+  proteins:
+    url: https://ftp.ensembl.org/pub/release-116/fasta/homo_sapiens/pep/Homo_sapiens.GRCh38.pep.all.fa.gz
+    sha256: 9b43da92651b35814597af6a8b18f500b768679a49fa4678224f384917ce7668
+    md5: 2b76acfd14109da0dc22bdbb93a4e70a
+    retrieved: "2026-12-10"
