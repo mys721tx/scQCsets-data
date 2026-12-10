@@ -1,5 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+import zipfile
+
 import members
+import pytest
 from conftest import gff, write_gz
 
 HEADER = (
@@ -254,3 +257,164 @@ def test_shared_human_builds_once(tmp_path, monkeypatch):
     members.shared_human(directory, manifest)
     assert len(reads) == 2
     assert sorted(path.name for path in directory.parent.iterdir()) == ["human-db"]
+
+
+def xlsx(path, sheets):
+    """Write a minimal workbook. sheets maps names to rows of strings."""
+    main = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+    rel = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+    shared = sorted({cell for rows in sheets.values() for row in rows for cell in row})
+    index = {cell: number for number, cell in enumerate(shared)}
+    with zipfile.ZipFile(path, "w") as book:
+        book.writestr(
+            "xl/sharedStrings.xml",
+            f'<sst xmlns="{main}">'
+            + "".join(f"<si><r><t>{cell}</t></r></si>" for cell in shared)
+            + "</sst>",
+        )
+        entries, links = [], []
+        for number, (name, rows) in enumerate(sheets.items(), 1):
+            entries.append(
+                f'<sheet name="{name}" sheetId="{number}" r:id="rId{number}"/>'
+            )
+            links.append(
+                f'<Relationship Id="rId{number}" Target="worksheets/sheet{number}.xml"/>'
+            )
+            cells = "".join(
+                f'<row r="{r}">'
+                + "".join(
+                    f'<c r="{chr(65 + c)}{r}" t="s"><v>{index[cell]}</v></c>'
+                    for c, cell in enumerate(row)
+                    if cell
+                )
+                + "</row>"
+                for r, row in enumerate(rows, 1)
+            )
+            book.writestr(
+                f"xl/worksheets/sheet{number}.xml",
+                f'<worksheet xmlns="{main}"><sheetData>{cells}</sheetData></worksheet>',
+            )
+        book.writestr(
+            "xl/workbook.xml",
+            f'<workbook xmlns="{main}" xmlns:r="{rel}"><sheets>'
+            + "".join(entries)
+            + "</sheets></workbook>",
+        )
+        book.writestr(
+            "xl/_rels/workbook.xml.rels",
+            '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/'
+            'relationships">' + "".join(links) + "</Relationships>",
+        )
+    return path
+
+
+def test_xlsx_rows(tmp_path):
+    path = xlsx(tmp_path / "book.xlsx", {"S1": [["a", "", "c"], ["d"]]})
+    assert members.xlsx_rows(path, "S1") == [["a", "", "c"], ["d"]]
+    with pytest.raises(KeyError):
+        members.xlsx_rows(path, "S2")
+
+
+def test_after_header():
+    rows = [["Table S4."], ["Family", "Gene"], ["uL1", "AT1G08360"]]
+    assert members.after_header(rows, "Family") == [["uL1", "AT1G08360"]]
+    with pytest.raises(ValueError):
+        members.after_header(rows, "AGI")
+
+
+@pytest.mark.parametrize(
+    ("names", "found"),
+    [
+        ("Large ribosomal subunit protein uL1m (39S ribosomal protein L1)", ["uL1m"]),
+        (
+            "Small ribosomal subunit protein eS4, X isoform (40S ribosomal protein S4)",
+            ["eS4"],
+        ),
+        (
+            "Ubiquitin-ribosomal protein eS31 fusion protein [Cleaved into: Ubiquitin;"
+            " Small ribosomal subunit protein eS31]",
+            ["eS31", "eS31"],
+        ),
+        (
+            "Large ribosomal subunit protein P1 (60S acidic ribosomal protein P1)",
+            ["P1"],
+        ),
+        ("Large ribosomal subunit protein eL22-like 1", []),
+        ("60S ribosomal protein L10 (Ribosomal protein L10)", []),
+    ],
+)
+def test_ribosomal_family(names, found):
+    assert members.RIBOSOMAL_FAMILY.findall(names) == found
+
+
+def test_arabidopsis_genes(root):
+    lan = xlsx(
+        root / "raw" / "lan.xlsx",
+        {
+            "S4": [
+                ["Table S4."],
+                ["New Family Name", "New Gene Name", "AGI number"],
+                ["uL1", "AthuL1A", "AT1G08360"],
+                ["", "AthuL1B", "AT2G27530e"],
+                ["", "pseudogene", "AT2G27535d,e"],
+                ["P3", "AthP3A", "AT4G25890"],
+            ],
+            "S5": [
+                ["Table S5."],
+                ["New name", "Arabidopsis ribosomal genes", "", "New name"],
+                ["uL1m", "At2g42710", "", "mL102 (rPPR5)", "At2g37230"],
+            ],
+        },
+    )
+    waltz = xlsx(
+        root / "raw" / "waltz.xlsx",
+        {
+            "Supp Table 6": [
+                ["AGI", "Length aa", "Name"],
+                ["AT2G42710", "300", "uL1m"],
+                ["ATMG00090", "500", "uS3m"],
+            ]
+        },
+    )
+    manifest = {
+        "resources": {
+            "lan2022_tables": {"url": "https://h/x", "file": lan.name},
+            "waltz2019_tables": {"url": f"https://h/{waltz.name}"},
+        }
+    }
+    assert members.arabidopsis_genes(manifest) == {
+        "AT1G08360": ("uL1", "Lan2022 S4"),
+        "AT2G27530": ("uL1", "Lan2022 S4"),
+        "AT4G25890": ("P3", "Lan2022 S4"),
+        "AT2G42710": ("uL1m", "Lan2022 S5, Waltz2019 T6"),
+        "AT2G37230": ("mL102", "Lan2022 S5"),
+        "ATMG00090": ("uS3m", "Waltz2019 T6"),
+    }
+
+
+def test_arabidopsis_members(monkeypatch):
+    monkeypatch.setattr(
+        members,
+        "arabidopsis_genes",
+        lambda manifest: {
+            "AT2G42710": ("uL1m", "Lan2022 S5"),
+            "AT4G25890": ("P3", "Lan2022 S4"),
+            "AT1G08360": ("uL1", "Lan2022 S4"),
+            "AT5G02870": ("eL4", "Lan2022 S4"),
+        },
+    )
+    monkeypatch.setattr(
+        members,
+        "uniprot_families",
+        lambda: {
+            "uL1m": {"HGNC:14275"},
+            "uL1": {"HGNC:10299"},
+            "eL4": {"HGNC:3", "HGNC:20"},
+        },
+    )
+    rows = members.arabidopsis_members({}, {"HGNC:14275", "HGNC:3", "HGNC:20"})
+    assert rows == [
+        ("AT2G42710", "HGNC:14275", "uL1m", "Lan2022 S5"),
+        ("AT5G02870", "HGNC:3", "eL4", "Lan2022 S4"),
+        ("AT5G02870", "HGNC:20", "eL4", "Lan2022 S4"),
+    ]

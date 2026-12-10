@@ -31,7 +31,9 @@ repository root:
 2. `uv run scripts/members.py hgnc` and `uv run scripts/members.py mgi`
    refresh the HGNC and MGI snapshots. The sources rgd, zfin, xenbase,
    flybase, wormbase, and sgd project them onto rat, zebrafish,
-   Xenopus, fly, worm, and yeast with Alliance orthology. Run
+   Xenopus, fly, worm, and yeast with Alliance orthology. The source
+   arabidopsis takes the ribosomal proteins of Arabidopsis thaliana from
+   the tables of Lan et al. 2022 and Waltz et al. 2019. Run
    `uv run scripts/members.py SOURCE` for each.
 3. `uv run scripts/build.py` writes the lists into `bundles/`.
 4. `uv run scripts/members.py blast` finds members for species that

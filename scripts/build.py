@@ -26,6 +26,8 @@ Some Ensembl genes give an NCBI GeneID in description instead. A bundle
 can name a RefSeq bundle of the same assembly as xref_bridge. That
 annotation then maps the GeneID to the ID. Only its genes on chromosomes
 and their scaffolds count. Genes on alternate loci and patches do not.
+The mito and plastid sequences of the bundle count even when the
+assembly report leaves them out.
 
 The gene_id column takes Ensembl's gene_id or RefSeq's GeneID. Without
 either it takes the GFF3 ID with any "source:" prefix removed.
@@ -152,7 +154,11 @@ def build(bundle: str, manifest: dict, out: Path) -> None:
             path = ROOT / members / f"{category}.tsv"
             pattern = re.compile(manifest["members"][members]["pattern"])
             xref[category] = {row[0] for row in read_tsv(path)}
-    primary = primary_seqids(local_path(files["assembly_report"])) if xref else set()
+    primary = set()
+    if xref:
+        primary = primary_seqids(local_path(files["assembly_report"]))
+        # Some assembly reports leave out the organelles. Their genes still count.
+        primary |= {mito, ref.get("plastid")} - {None}
 
     linked: dict[str, str] = {}
     if bridge := ref.get("xref_bridge"):

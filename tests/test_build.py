@@ -68,6 +68,8 @@ def test_primary_seqids(root):
         ("rgd", "RGD:735105", "735105"),
         ("rgd", "[Source:RGD Symbol%3BAcc:2783]", "2783"),
         ("xenbase", "Acc:XB-GENE-974206]", "XB-GENE-974206"),
+        ("arabidopsis", "ID=gene-AT1G01100;Dbxref=TAIR:AT1G01100", "AT1G01100"),
+        ("arabidopsis", "ID=gene:ATMG00090;gene_id=ATMG00090", "ATMG00090"),
     ],
 )
 def test_member_patterns(source, text, found):
@@ -318,4 +320,58 @@ def test_build_mito_record(root):
     assert lines(root / "NC_5.1/RefSeq/mito.tsv")[1:] == [
         "11\tND1\tprotein_coding",
         "12\ttrnF\ttRNA",
+    ]
+
+
+def test_build_counts_an_organelle_the_report_leaves_out(root):
+    report = "".join(REPORT.splitlines(keepends=True)[:2])
+    (root / "raw" / "report.txt").write_text(report)
+    attributes = "ID=gene:{0};Name={1};biotype=protein_coding;gene_id={0}"
+    write_gz(
+        root / "raw" / "ensembl.gff3.gz",
+        gff(
+            (
+                "1",
+                "a",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                attributes.format("AT1G01100", "P1"),
+            ),
+            (
+                "Mt",
+                "a",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                attributes.format("ATMG00090", "rps3"),
+            ),
+            (
+                "Un",
+                "a",
+                "gene",
+                1,
+                9,
+                ".",
+                "+",
+                ".",
+                attributes.format("AT9G99999", "x"),
+            ),
+        ),
+    )
+    snapshot(
+        root, "arabidopsis", "ribosomal", "agi", ["AT1G01100", "ATMG00090", "AT9G99999"]
+    )
+    ref = {"members": "arabidopsis", "mito": "Mt", "categories": ["ribosomal"]}
+    ref["files"] = files("ensembl")
+    build.build("B", manifest({"B": ref}), root / "out")
+    assert lines(root / "out/B/ribosomal.tsv")[1:] == [
+        "AT1G01100\tP1\tprotein_coding",
+        "ATMG00090\trps3\tprotein_coding",
     ]

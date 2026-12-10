@@ -5,8 +5,8 @@ A snapshot lists the members of one category. Each category of
 references.yaml that has HGNC groups gets one snapshot from each source.
 The members table of references.yaml lists the sources.
 
-Run the steps in this order: hgnc, mgi, the Alliance sources, build.py,
-blast, and build.py again.
+Run the steps in this order: hgnc, mgi, the Alliance sources,
+arabidopsis, build.py, blast, and build.py again.
 
 sources:
   hgnc   Writes hgnc/CATEGORY.tsv from the HGNC REST API. It holds every
@@ -25,6 +25,16 @@ sources:
          member with a gene of those species is kept. The last four
          columns are the Alliance support counts and best-score flags.
          The flags are read from the human side.
+  arabidopsis
+         Writes arabidopsis/CATEGORY.tsv from published tables. Table S4
+         of Lan et al. 2022 lists the cytoplasmic ribosomal proteins of
+         Arabidopsis thaliana. Its Table S5 and Supplementary Table 6 of
+         Waltz et al. 2019 list the mitochondrial ones. Each gene has a
+         family name of Ban et al. 2014. uL1m is one. UniProt gives
+         human ribosomal proteins the same names. A gene is kept when a
+         human protein of its family is in hgnc/CATEGORY.tsv. Each pair
+         of the gene and such a member gets a row. Pseudogenes and
+         families without a human member are left out.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
          are blast. Bundle IDs after the source limit it to those. It
          reads the human lists in bundles/. Build those first.
@@ -78,8 +88,10 @@ import subprocess
 import sys
 import tempfile
 import urllib.request
+import zipfile
 from collections.abc import Iterator
 from pathlib import Path
+from xml.etree import ElementTree
 
 from Bio import SeqIO
 from Bio.Seq import Seq
@@ -101,6 +113,18 @@ from common import (
 )
 
 HGNC_GROUP = "https://rest.genenames.org/fetch/gene_group_id/{}"
+UNIPROT_RIBOSOMAL = (
+    "https://rest.uniprot.org/uniprotkb/stream?format=tsv"
+    "&fields=accession,protein_name,xref_hgnc&query=organism_id:9606"
+    "+AND+reviewed:true+AND+protein_name:%22ribosomal+subunit+protein%22"
+)
+# The family in a UniProt protein name. uL1m and eS31 are two.
+RIBOSOMAL_FAMILY = re.compile(
+    r"(?:(?:Small|Large) ribosomal subunit protein|Ubiquitin-ribosomal protein)"
+    r" ([a-z]{1,2}[SL][0-9]+[a-z]?|P[0-3]|RACK1)\b(?!-)"
+)
+HGNC_ID = re.compile(r"HGNC:[0-9]+")
+AGI = re.compile(r"AT[1-5CM]G[0-9]{5}", re.IGNORECASE)
 PROTEIN_CODING = "gene with protein product"
 GENE_ID = re.compile(r"GeneID:[0-9]+")
 READTHROUGH = re.compile(r"description=[^;]* readthrough(;|$)")
@@ -177,6 +201,137 @@ def alliance_members(
             column = column or prefix.lower() + "_id"
             rows.add((gene, human, field[9], field[10], best, rev))
     return column, sorted(rows, key=lambda row: "\t".join(row))
+
+
+def xlsx_rows(path: Path, sheet: str) -> list[list[str]]:
+    """Return the cells of one sheet of a workbook as rows of strings.
+
+    A missing cell is an empty string. Only the standard library is used.
+    """
+    ns = {
+        "m": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+        "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
+        "p": "http://schemas.openxmlformats.org/package/2006/relationships",
+    }
+    with zipfile.ZipFile(path) as book:
+        shared = []
+        if "xl/sharedStrings.xml" in book.namelist():
+            root = ElementTree.fromstring(book.read("xl/sharedStrings.xml"))
+            for item in root.findall("m:si", ns):
+                shared.append(
+                    "".join(t.text or "" for t in item.iter(f"{{{ns['m']}}}t"))
+                )
+        workbook = ElementTree.fromstring(book.read("xl/workbook.xml"))
+        rels = ElementTree.fromstring(book.read("xl/_rels/workbook.xml.rels"))
+        target = {
+            rel.get("Id"): rel.get("Target")
+            for rel in rels.findall("p:Relationship", ns)
+        }
+        for entry in workbook.find("m:sheets", ns):
+            if entry.get("name") == sheet:
+                rid = entry.get(f"{{{ns['r']}}}id")
+                break
+        else:
+            raise KeyError(f"{path.name} has no sheet {sheet}")
+        name = target[rid].lstrip("/")
+        name = name if name.startswith("xl/") else f"xl/{name}"
+        root = ElementTree.fromstring(book.read(name))
+    rows = []
+    for row in root.iter(f"{{{ns['m']}}}row"):
+        cells: dict[int, str] = {}
+        for cell in row.findall("m:c", ns):
+            letters = re.match(r"[A-Z]+", cell.get("r")).group()
+            column = 0
+            for letter in letters:
+                column = column * 26 + ord(letter) - 64
+            kind = cell.get("t")
+            if kind == "inlineStr":
+                text = "".join(t.text or "" for t in cell.iter(f"{{{ns['m']}}}t"))
+            else:
+                value = cell.find("m:v", ns)
+                text = value.text if value is not None and value.text else ""
+                if kind == "s" and text:
+                    text = shared[int(text)]
+            cells[column - 1] = text.strip()
+        width = max(cells, default=-1) + 1
+        rows.append([cells.get(i, "") for i in range(width)])
+    return rows
+
+
+def uniprot_families() -> dict[str, set[str]]:
+    """Return the HGNC IDs of each ribosomal protein family of human.
+
+    UniProt names human ribosomal proteins by the families of Ban et al.
+    2014. "Large ribosomal subunit protein uL1m" is one such name.
+    """
+    with urllib.request.urlopen(UNIPROT_RIBOSOMAL, timeout=120) as response:
+        lines = response.read().decode().splitlines()
+    families: dict[str, set[str]] = {}
+    for line in lines[1:]:
+        _, names, hgnc = line.split("\t")
+        for family in set(RIBOSOMAL_FAMILY.findall(names)):
+            families.setdefault(family, set()).update(HGNC_ID.findall(hgnc))
+    return families
+
+
+def after_header(rows: list[list[str]], first: str) -> list[list[str]]:
+    """Return the rows after the first row whose first cell is first."""
+    for number, row in enumerate(rows):
+        if row and row[0] == first:
+            return rows[number + 1 :]
+    raise ValueError(f"no header row starts with {first}")
+
+
+def arabidopsis_genes(manifest: dict) -> dict[str, tuple[str, str]]:
+    """Return the family and tables of each Arabidopsis ribosomal protein gene.
+
+    Table S4 of Lan et al. 2022 lists the cytoplasmic ones. Its
+    pseudogenes and fragments without an AGI code are left out. Table S5
+    lists the mitochondrial ones in two pairs of columns. Supplementary
+    Table 6 of Waltz et al. 2019 adds the mitochondrial ones it found.
+    Lan names the family when both list a gene.
+    """
+    resources = manifest["resources"]
+    lan = local_path(resources["lan2022_tables"])
+    genes: dict[str, tuple[str, str]] = {}
+    family = ""
+    for row in after_header(xlsx_rows(lan, "S4"), "New Family Name"):
+        row += [""] * 3
+        family = row[0] or family
+        if row[1] != "pseudogene" and (match := AGI.match(row[2])):
+            genes[match.group().upper()] = (family, "Lan2022 S4")
+    for column in (0, 3):
+        family = ""
+        for row in after_header(xlsx_rows(lan, "S5"), "New name"):
+            row += [""] * 5
+            family = row[column] or family
+            if match := AGI.match(row[column + 1]):
+                genes[match.group().upper()] = (family, "Lan2022 S5")
+    waltz = local_path(resources["waltz2019_tables"])
+    for row in after_header(xlsx_rows(waltz, "Supp Table 6"), "AGI"):
+        row += [""] * 3
+        if (match := AGI.match(row[0])) and row[2]:
+            agi = match.group().upper()
+            family, tables = genes.get(agi, (row[2], ""))
+            tables = ", ".join(filter(None, [tables, "Waltz2019 T6"]))
+            genes[agi] = (family, tables)
+    return {
+        agi: (re.sub(r" *\(.*\)$", "", family), tables)
+        for agi, (family, tables) in genes.items()
+    }
+
+
+def arabidopsis_members(manifest: dict, members: set[str]) -> list[tuple]:
+    """Return each Arabidopsis gene whose family has a human member.
+
+    Each pair of a gene and a human member of its family gets a row.
+    """
+    families = uniprot_families()
+    rows = set()
+    for agi, (family, tables) in arabidopsis_genes(manifest).items():
+        for hgnc_id in families.get(family, set()) & members:
+            rows.add((agi, hgnc_id, family, tables))
+    return sorted(rows, key=lambda row: (row[0], number(row[1])))
 
 
 def proteins(ref: dict) -> list[tuple[str, str, str]]:
@@ -561,10 +716,10 @@ def main() -> None:
     cli = parser(__doc__)
     cli.add_argument(
         "source",
-        choices=["hgnc", "mgi", *alliance, "blast"],
+        choices=["hgnc", "mgi", *alliance, "arabidopsis", "blast"],
         metavar="SOURCE",
-        help="One of hgnc, mgi, an Alliance source, or blast. Each is described "
-        "below.",
+        help="One of hgnc, mgi, an Alliance source, arabidopsis, or blast. Each "
+        "is described below.",
     )
     cli.add_argument(
         "bundles",
@@ -590,7 +745,7 @@ def main() -> None:
     if args.source == "blast":
         refresh_blast(manifest, list(groups), args.bundles, args.human_db)
         return
-    if args.source in alliance:
+    if args.source in alliance or args.source == "arabidopsis":
         used = {
             category
             for ref in manifest["references"].values()
@@ -604,6 +759,10 @@ def main() -> None:
             write_tsv(out, ("hgnc_id", "symbol", "locus_type"), hgnc_members(ids))
         elif args.source == "mgi":
             write_tsv(out, ("mgi_id", "hgnc_id"), mgi_members(ids))
+        elif args.source == "arabidopsis":
+            members = {row[0] for row in read_tsv(ROOT / "hgnc" / f"{category}.tsv")}
+            rows = arabidopsis_members(manifest, members)
+            write_tsv(out, ("agi", "hgnc_id", "family", "tables"), rows)
         else:
             taxids = {
                 ref["taxid"]
