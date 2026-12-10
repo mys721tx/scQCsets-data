@@ -496,7 +496,10 @@ class Pipeline:
                     except asyncio.CancelledError:
                         with contextlib.suppress(ProcessLookupError):
                             job.process.terminate()
-                        await job.process.wait()
+                        # A second cancel must not leave the step running.
+                        while job.process.returncode is None:
+                            with contextlib.suppress(asyncio.CancelledError):
+                                await job.process.wait()
                         raise
                 if job.process.returncode != 0:
                     return job, False
