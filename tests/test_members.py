@@ -162,16 +162,35 @@ def test_reciprocal_in_paralog_rule():
             "T3 H3 50 100 1e-30 200",
             "T3 H1 30 100 1e-5 80",
         ],
-        ("rivals", "H"): ["H1 H2 0 0 0 150", "H1 H3 0 0 0 50"],
+        ("rivals", "H"): ["H1 H2 0 90 0 150", "H1 H3 0 90 0 50"],
     }
     gene_of = {"T1": "G1", "T2": "G2", "T3": "G3"}
+    human = {"H1": "M" * 100}
     rows = members.reciprocal(
-        FakeBlast(hits), {"H1": "RPSA"}, {}, "H", {}, "T", gene_of
+        FakeBlast(hits), {"H1": "RPSA"}, human, "H", {}, "T", gene_of
     )
     assert [(row[0], row[1], row[8], row[10]) for row in rows] == [
         ("G1", "T1", "H1", ""),
         ("G2", "T2", "H2", "150"),
     ]
+
+
+def test_reciprocal_shared_domain_is_not_a_paralog():
+    # U1 fuses ubiquitin to a ribosomal protein. U2 is plain ubiquitin.
+    # T1 is ubiquitin-like and ties between them. T2 is the fusion itself.
+    hits = {
+        ("members", "T"): ["U1 T1 0 0 0 90", "U1 T2 0 0 0 250"],
+        ("candidates", "H"): [
+            "T1 U1 58 76 1e-20 90",
+            "T1 U2 58 76 1e-20 90",
+            "T2 U1 95 128 1e-60 250",
+            "T2 U2 95 76 1e-40 140",
+        ],
+        ("rivals", "H"): ["U1 U2 100 76 1e-40 150"],
+    }
+    human = {"U1": "M" * 128, "U2": "M" * 229}
+    rows = members.reciprocal(FakeBlast(hits), {"U1": "UBA52"}, human, "H", {}, "T", {})
+    assert [(row[0], row[8]) for row in rows] == [("T2", "U1")]
 
 
 def test_reciprocal_keeps_a_gene_by_any_protein():

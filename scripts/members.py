@@ -52,7 +52,13 @@ proteins.
 
 A protein passes when its best reference hit is a member. It also passes
 when its best member hit M and its best hit T are in-paralogs. That
-holds when M scores higher against T than the protein does.
+holds when M scores higher against T than the protein does. Their
+alignment must also cover at least 70% of M.
+
+A non-member wins a tie for the best hit. Some members fuse ubiquitin to
+a ribosomal protein. A ubiquitin-like protein ties between such a
+member and plain ubiquitin. The coverage rule then turns it away. M and
+T share only the ubiquitin domain.
 
 A gene is kept when one of its proteins passes. The first search sizes
 its e-values by the longest protein of each gene.
@@ -147,6 +153,8 @@ STABLE_VERSION = re.compile(r"^([A-Za-z][A-Za-z_]*[0-9]{6,})\.[0-9]+$")
 EVALUE = "1e-5"
 # A member can hit every protein of a gene. The forward search keeps more.
 FORWARD_TARGETS = "250"
+# In-paralogs align over at least this share of the member.
+PARALOG_COVERAGE = 0.7
 REVERSE_TARGETS = "50"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
 
@@ -502,9 +510,10 @@ def reciprocal(
     found = blast.search(query, target_db, FORWARD_TARGETS, dbsize)
     candidates = {hit[1] for hit in found}
     query = blast.fasta("candidates", target, candidates)
+    # A non-member sorts before a member of the same score.
     reverse = sorted(
         blast.search(query, human_db),
-        key=lambda hit: (hit[0], -float(hit[5]), "\t".join(hit)),
+        key=lambda hit: (hit[0], -float(hit[5]), hit[1] in members, "\t".join(hit)),
     )
 
     best = []
@@ -521,6 +530,9 @@ def reciprocal(
     if rivals:
         query = blast.fasta("rivals", human, rivals)
         for hit in blast.search(query, human_db):
+            # A shared domain alone does not make two proteins in-paralogs.
+            if int(hit[3]) < PARALOG_COVERAGE * len(human[hit[0]]):
+                continue
             pair = (hit[0], hit[1])
             paralogs[pair] = max(paralogs.get(pair, float("-inf")), float(hit[5]))
 
