@@ -18,9 +18,13 @@ files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_014441545.1_ROS_Cfam_1.0/GCF_014441545.1_ROS_Cfam_1.0_genomic.gff.gz
     md5: daea603d79f064d10d24d0faae42f298
+    sha256: 80f6c1c1fcb77395a7ec063475383054056233d024db8ac3bcb7796b358ccdd1
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_014441545.1_ROS_Cfam_1.0/GCF_014441545.1_ROS_Cfam_1.0_assembly_report.txt
     md5: 02714f6f2b177dd051d12dab9a6b33c6
   proteins:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_014441545.1_ROS_Cfam_1.0/GCF_014441545.1_ROS_Cfam_1.0_protein.faa.gz
     md5: e6861bcc684ebac67f0435511e63b293
+    sha256: 73c000ab85596a8952ffede31dbc808ca251964ddf38c991dde0eed364725f95
+    retrieved: "2026-12-09"

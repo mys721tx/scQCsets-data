@@ -18,9 +18,13 @@ files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_011100685.1_UU_Cfam_GSD_1.0/GCF_011100685.1_UU_Cfam_GSD_1.0_genomic.gff.gz
     md5: f820e31b2385da95a003d3fce7662560
+    sha256: a778743911854da826fb8b2e3ee627144eb3d91a65cc478c920c8e1cd9750cfb
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_011100685.1_UU_Cfam_GSD_1.0/GCF_011100685.1_UU_Cfam_GSD_1.0_assembly_report.txt
     md5: 618e18d455c2534f10038d4c8adc78f7
   proteins:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/9615/106/GCF_011100685.1_UU_Cfam_GSD_1.0/GCF_011100685.1_UU_Cfam_GSD_1.0_protein.faa.gz
     md5: 221aed6590973a6f3ea68784c6bada08
+    sha256: 478ff85988e53be0f8c36fcf290a4d512792bbdb8148a0c5132e1022e15eeb49
+    retrieved: "2026-12-09"

@@ -18,9 +18,15 @@ files:
   annotation:
     url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/gff3/bombyx_mori_gca030269925v1rs/Bombyx_mori_gca030269925v1rs.ASM3026992v2.63.gff3.gz
     sum: 17174 7622
+    sha256: c62536a6b4607053fc9fd8ee7e34d7717db13cfaf6896737860855f1422a1fca
+    md5: 76b93767e0a95afcf7b707a5e908dbf0
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/030/269/925/GCA_030269925.2_ASM3026992v2/GCA_030269925.2_ASM3026992v2_assembly_report.txt
     md5: f22b2137113c0da78ad8d13174bd80d9
   proteins:
     url: https://ftp.ebi.ac.uk/ensemblgenomes/pub/metazoa/release-63/fasta/bombyx_mori_gca030269925v1rs/pep/Bombyx_mori_gca030269925v1rs.ASM3026992v2.pep.all.fa.gz
     sum: 20056 6305
+    sha256: 617b1ea265c5345cf3013ee196bf9cf88bc18d374677942853fb656a31375fd4
+    md5: 56d1976352f265642e72fe07d34db456
+    retrieved: "2026-12-09"

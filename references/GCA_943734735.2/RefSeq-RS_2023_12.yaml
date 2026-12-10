@@ -14,9 +14,13 @@ files:
   annotation:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7165/GCF_943734735.2-RS_2023_12/GCF_943734735.2_idAnoGambNW_F1_1_genomic.gff.gz
     md5: 59b24edc093b8a100cadc484f62a613d
+    sha256: df9274cf1dbe4c16fa24fbc7ff6dc60f8f98f3efe9573693733b8aca5e859237
+    retrieved: "2026-12-09"
   assembly_report:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7165/GCF_943734735.2-RS_2023_12/GCF_943734735.2_idAnoGambNW_F1_1_assembly_report.txt
     md5: 5cbb9df61587fb7c222dae5164f13bfd
   proteins:
     url: https://ftp.ncbi.nlm.nih.gov/genomes/all/annotation_releases/7165/GCF_943734735.2-RS_2023_12/GCF_943734735.2_idAnoGambNW_F1_1_protein.faa.gz
     md5: 6bd853b11ef84818012d2d0816f1dcd7
+    sha256: d313068722798d8158691f6490754ca5986eac8c3d7f3659ab786b37c515b60e
+    retrieved: "2026-12-09"
