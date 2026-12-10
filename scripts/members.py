@@ -55,10 +55,14 @@ when its best member hit M and its best hit T are in-paralogs. That
 holds when M scores higher against T than the protein does. Their
 alignment must also cover at least 70% of M.
 
-A non-member wins a tie for the best hit. Some members fuse ubiquitin to
-a ribosomal protein. A ubiquitin-like protein ties between such a
-member and plain ubiquitin. The coverage rule then turns it away. M and
-T share only the ubiquitin domain.
+A non-member wins a tie for the best hit. A protein also fails when its
+best hit is a member M and a non-member N scores at least 90% as high.
+It still passes when M and N are in-paralogs by the coverage rule.
+
+Some members fuse ubiquitin to a ribosomal protein. A ubiquitin-like
+protein such as NEDD8 scores almost as high against plain ubiquitin as
+against such a member. The two share only the ubiquitin domain. A true
+ortholog of the fusion scores far higher against the member.
 
 A gene is kept when one of its proteins passes. The first search sizes
 its e-values by the longest protein of each gene.
@@ -155,6 +159,8 @@ EVALUE = "1e-5"
 FORWARD_TARGETS = "250"
 # In-paralogs align over at least this share of the member.
 PARALOG_COVERAGE = 0.7
+# A non-member within this share of the best member score is a near rival.
+NEAR_TIE = 0.9
 REVERSE_TARGETS = "50"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
 
@@ -519,13 +525,23 @@ def reciprocal(
     best = []
     seen = set()
     top: dict[str, list[str]] = {}
+    outside: dict[str, list[str]] = {}
     for hit in reverse:
         top.setdefault(hit[0], hit)
+        if hit[1] not in members:
+            outside.setdefault(hit[0], hit)
         if hit[0] not in seen and hit[1] in members:
             seen.add(hit[0])
             best.append(hit + top[hit[0]][1:2] + top[hit[0]][5:6])
 
-    rivals = {row[1] for row in best if row[1] != row[6]}
+    # A non-member that comes close to the best member hit is a near rival.
+    near: dict[str, str] = {}
+    for row in best:
+        rival = outside.get(row[0])
+        if row[1] == row[6] and rival:
+            if float(rival[5]) >= NEAR_TIE * float(row[5]):
+                near[row[0]] = rival[1]
+    rivals = {row[1] for row in best if row[1] != row[6] or row[0] in near}
     paralogs: dict[tuple[str, str], float] = {}
     if rivals:
         query = blast.fasta("rivals", human, rivals)
@@ -539,6 +555,10 @@ def reciprocal(
     kept: dict[str, tuple] = {}
     for key, member, pident, length, evalue, bits, top_gene, top_bits in best:
         paralog = ""
+        # A near rival that is no in-paralog of the member explains the hit
+        # as well as the member does.
+        if key in near and (member, near[key]) not in paralogs:
+            continue
         if member != top_gene:
             pair_score = paralogs.get((member, top_gene))
             if pair_score is None or pair_score <= float(top_bits):
