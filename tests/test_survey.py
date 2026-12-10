@@ -4,6 +4,7 @@ import tarfile
 
 import pycurl
 import pytest
+
 import survey
 
 # 1 root, 2759 Eukaryota, 2 Bacteria, 40674 Mammalia, 9606 Homo sapiens,
@@ -126,7 +127,7 @@ def test_download(tmp_path, monkeypatch, capsys):
     err = capsys.readouterr().err
     assert "download 1/4 cached ensembl.txt" in err
     assert "download 2/4 fetching https://ftp.ensemblgenomes" in err
-    assert "fetched taxdump.tar.gz (1.0 MB in 0s)" in err
+    assert "fetched taxdump.tar.gz (1.0 MB in 0m00s)" in err
     assert (tmp_path / "taxdump.tar.gz").stat().st_size == 10**6
     assert not list(tmp_path.glob("*.part"))
 
