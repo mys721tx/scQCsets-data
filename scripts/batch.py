@@ -14,7 +14,7 @@ Each bundle passes through two pools of jobs.
      --downloads jobs. The default of 2 is polite to EBI and NCBI.
      download.py waits out a server that refuses connections anyway.
   2. The compute pool takes each bundle once its files are in raw/. It
-     has --jobs jobs. Each runs members.py on its bundle. It then runs
+     has --compute jobs. Each runs members.py on its bundle. It then runs
      build.py and fixture.py.
 
 fixture.py writes the bundle's rows of the test fixture to raw/fixture/.
@@ -33,8 +33,10 @@ fail. A relayed or kept download then waits for no download slot.
 A species first runs update.py --add-only in the download pool. Its new
 bundles then join the download queue.
 
-The download pool stays at most --ahead bundles ahead of the compute
-pool. raw/ then holds only the bundles that wait or run.
+Each pool takes only from the queue before it. The download pool runs
+whenever a bundle is left to fetch. Downloaded bundles wait in a queue
+of any length until a compute job is free. Downloads are the slow part
+of a batch.
 
 A bundle whose members are blast passes --human-db to members.py. The
 human proteins and their BLAST database are built once for the whole
@@ -79,17 +81,20 @@ Run check.py once the batch ends.
 environment:
   BLAST_BIN  The BLAST+ directory. Set it when blastp is not on the PATH.
   THREADS    The BLAST threads of each compute job. The default is the
-             number of CPUs divided by --jobs.
+             number of CPUs divided by --compute.
 
 examples:
-  uv run scripts/batch.py --jobs 8
+  uv run scripts/batch.py --compute 8
   uv run scripts/batch.py --clade mammals --limit 20
   uv run scripts/batch.py 9544 9598
-  THREADS=8 uv run scripts/batch.py --jobs 8 --bundles todo.txt
+  THREADS=8 uv run scripts/batch.py --compute 8 --bundles todo.txt
 """
 
+import asyncio
+import contextlib
 import csv
 import datetime
+import itertools
 import os
 import subprocess
 import sys
@@ -110,7 +115,7 @@ import fixture  # noqa: E402
 SCRIPTS = Path(__file__).resolve().parent
 STATUS_HEADER = ["taxid", "name", "clade", "status", "seconds", "bundles", "ended"]
 BUNDLE_HEADER = ["bundle", "taxid", "status", "step", "seconds", "ended"]
-# Seconds between checks on the running jobs.
+# The fewest seconds between progress reports.
 POLL = 1.0
 
 
@@ -134,7 +139,7 @@ class Job:
     name: str
     steps: list[list[str]]
     log: Path
-    process: subprocess.Popen | None = None
+    process: asyncio.subprocess.Process | None = None
     script: str = ""
     source: str | None = None
     began: float = field(default_factory=time.monotonic)
@@ -336,12 +341,28 @@ class Progress:
         return text
 
 
+class Line(asyncio.Queue):
+    """An asyncio queue whose waiting items can be read."""
+
+    def __iter__(self):
+        return iter(list(self._queue))
+
+
+class Fetches(asyncio.PriorityQueue):
+    """The download queue. A bundle goes before a species to add."""
+
+    def __iter__(self):
+        return iter(sorted(self._queue))
+
+
 class Pipeline:
     """Stream species and bundles through the download and compute pools.
 
-    The download pool adds species and downloads bundles. The compute
-    pool searches and builds the downloaded bundles. Each queue is a
-    list in the order its items came.
+    Each pool is a set of asyncio workers. The download workers take
+    from the download queue. They add species and download bundles. A
+    downloaded bundle goes into the ready queue. The compute workers take
+    from the ready queue. They search and build each bundle. A pool waits
+    only on the queue before it.
     """
 
     def __init__(
@@ -354,16 +375,21 @@ class Pipeline:
         self.human_db = directory / "human-db"
         self.human_built = False
         self.env = {**os.environ, "PYTHONUNBUFFERED": "1"}
-        self.env.setdefault("THREADS", str(max(1, (os.cpu_count() or 1) // args.jobs)))
+        cpus = os.cpu_count() or 1
+        self.env.setdefault("THREADS", str(max(1, cpus // args.compute)))
         self.by_species = bool(species)
         self.species = {one.taxid: one for one in species}
-        self.adds = [one.taxid for one in species]
-        self.downloads: list[str] = []
-        self.ready: list[str] = []
+        self.order = itertools.count()
+        self.fetches = Fetches()
+        self.ready = Line()
         # The ready bundles whose files were in raw/ before any download.
         self.local: set[str] = set()
         self.running: list[Job] = []
         self.sources: dict[str, str | None] = {}
+        # A source other than blast rewrites a whole snapshot. Every bundle of
+        # the source reads it. Its bundles compute one at a time.
+        self.locks: dict[str, asyncio.Lock] = {}
+        self.human_lock = asyncio.Lock()
         self.owner: dict[str, str] = {}
         self.left: dict[str, set[str]] = {}
         self.built: dict[str, list[str]] = {}
@@ -371,6 +397,8 @@ class Pipeline:
         self.began: dict[str, float] = {}
         self.species_began: dict[str, float] = {}
         self.bundles = Counter()
+        for one in species:
+            self.fetches.put_nowait((1, next(self.order), "add", one.taxid))
         self.queue(bundles)
         if species:
             self.progress = Progress(len(species), "species")
@@ -399,9 +427,13 @@ class Pipeline:
             if paths and all(path.exists() for path in paths):
                 self.began.setdefault(bundle, time.monotonic())
                 self.local.add(bundle)
-                self.ready.append(bundle)
+                self.ready.put_nowait(bundle)
             else:
-                self.downloads.append(bundle)
+                self.fetches.put_nowait((0, next(self.order), "download", bundle))
+
+    def queued(self) -> list[str]:
+        """Return the bundles that wait for a download worker."""
+        return [name for _, _, kind, name in self.fetches if kind == "download"]
 
     def kinds(self) -> Counter:
         return Counter(job.kind for job in self.running)
@@ -417,8 +449,8 @@ class Pipeline:
             parts.append(f"{kinds['add']} adding")
         parts += [
             f"{kinds['download']} downloading",
-            f"{len(self.downloads)} queued",
-            f"{len(self.ready)} downloaded",
+            f"{len(self.queued())} queued",
+            f"{self.ready.qsize()} downloaded",
             f"{kinds['compute']} computing",
         ]
         return ", ".join(parts)
@@ -430,34 +462,57 @@ class Pipeline:
             self.sources[bundle] = ref.get("members")
         return self.sources[bundle]
 
-    def launch(self, job: Job) -> None:
-        """Start the next step of a job."""
-        command = job.steps.pop(0)
-        job.script = command[0]
-        with open(job.log, "a", encoding="utf-8") as handle:
-            handle.write("$ " + " ".join(command) + "\n")
-            handle.flush()
-            job.process = subprocess.Popen(
-                [sys.executable, str(SCRIPTS / command[0]), *command[1:]],
-                stdout=handle,
-                stderr=subprocess.STDOUT,
-                env=self.env,
-            )
+    async def run_job(
+        self, kind: str, name: str, steps: list[list[str]], fresh: bool
+    ) -> tuple[Job, bool]:
+        """Run the steps of a job one after another in its log.
 
-    def start(self, kind: str, name: str, steps: list[list[str]], fresh: bool) -> Job:
+        Return the job and whether every step ended well. A step that
+        fails ends the job. A cancelled job stops its running step.
+        """
         path = self.logs / f"{name}.log"
         path.parent.mkdir(parents=True, exist_ok=True)
         if fresh:
             path.write_text("", encoding="utf-8")
         job = Job(kind, name, steps, path)
-        self.launch(job)
         self.running.append(job)
-        return job
+        try:
+            while job.steps:
+                command = job.steps.pop(0)
+                job.script = command[0]
+                with open(job.log, "a", encoding="utf-8") as handle:
+                    handle.write("$ " + " ".join(command) + "\n")
+                    handle.flush()
+                    job.process = await asyncio.create_subprocess_exec(
+                        sys.executable,
+                        str(SCRIPTS / command[0]),
+                        *command[1:],
+                        stdout=handle,
+                        stderr=subprocess.STDOUT,
+                        env=self.env,
+                    )
+                    try:
+                        await job.process.wait()
+                    except asyncio.CancelledError:
+                        with contextlib.suppress(ProcessLookupError):
+                            job.process.terminate()
+                        await job.process.wait()
+                        raise
+                if job.process.returncode != 0:
+                    return job, False
+            return job, True
+        finally:
+            self.running.remove(job)
 
-    def build_human(self) -> None:
+    async def build_human(self) -> None:
         """Build the BLAST databases of the search references once for the batch."""
-        if self.human_built:
-            return
+        async with self.human_lock:
+            if self.human_built:
+                return
+            await asyncio.to_thread(self.build_references)
+            self.human_built = True
+
+    def build_references(self) -> None:
         manifest = common.load_manifest()
         log(f"building the human BLAST database in {self.human_db}")
         members.shared_human(self.human_db, manifest)
@@ -465,68 +520,70 @@ class Pipeline:
             directory = members.reference_directory(self.human_db, bundle)
             log(f"building the BLAST database of {bundle} in {directory}")
             members.shared_proteome(directory, manifest, bundle, "reference")
-        self.human_built = True
         log("built the search databases")
 
-    def fill(self) -> None:
-        """Start jobs while the pools have room."""
-        ahead = self.args.ahead or self.args.jobs
+    async def fetcher(self) -> None:
+        """Add species and download bundles from the download queue."""
         while True:
-            kinds = self.kinds()
-            if kinds["add"] + kinds["download"] >= self.args.downloads:
-                break
-            # Local bundles hold no new files. They do not count as ahead.
-            waiting = len(self.ready) - len(self.local)
-            if self.downloads and waiting + kinds["download"] < ahead:
-                bundle = self.downloads.pop(0)
-                self.began.setdefault(bundle, time.monotonic())
-                self.start("download", bundle, [self.download_step(bundle)], True)
-            elif self.adds and len(self.downloads) < ahead:
-                taxid = self.adds.pop(0)
-                command = ["update.py", "--add-only", taxid]
-                self.start("add", taxid, [command], True)
-                log(f"add {label(self.species[taxid])}")
-            else:
-                break
-        computing = [job for job in self.running if job.kind == "compute"]
-        # A source other than blast rewrites a whole snapshot. Every bundle of
-        # the source reads it.
-        held = {job.source for job in computing} - {"blast", None}
-        for bundle in list(self.ready):
-            if len(computing) >= self.args.jobs:
-                break
-            # A fixture-only run reads no snapshot.
-            source = None if self.args.fixture_only else self.source(bundle)
-            if source in held:
-                continue
-            steps = []
-            # A local bundle had no download job. Its log starts here.
-            local = bundle in self.local
-            if local:
-                self.local.discard(bundle)
-                steps.append(self.download_step(bundle))
-            if source == "blast":
-                self.build_human()
-                steps.append(
-                    ["members.py", "blast", bundle, "--human-db", str(self.human_db)]
-                )
-            elif source:
-                steps.append(["members.py", source])
-                held.add(source)
-            if not self.args.fixture_only:
-                steps.append(["build.py", bundle])
-            steps.append(["fixture.py", bundle])
-            self.ready.remove(bundle)
-            job = self.start("compute", bundle, steps, local)
-            job.source = source
-            computing.append(job)
-            waited = clock(time.monotonic() - self.began[bundle])
-            log(f"compute {bundle}, {waited} after its download began")
+            _, _, kind, name = await self.fetches.get()
+            try:
+                if kind == "add":
+                    log(f"add {label(self.species[name])}")
+                    command = ["update.py", "--add-only", name]
+                    job, ok = await self.run_job("add", name, [command], True)
+                    self.end_add(job, ok)
+                    continue
+                self.began.setdefault(name, time.monotonic())
+                command = self.download_step(name)
+                job, ok = await self.run_job("download", name, [command], True)
+                if ok:
+                    self.ready.put_nowait(name)
+                else:
+                    self.end_bundle(job, False)
+            finally:
+                self.fetches.task_done()
+
+    async def computer(self) -> None:
+        """Search and build the bundles of the ready queue."""
+        while True:
+            bundle = await self.ready.get()
+            try:
+                # A fixture-only run reads no snapshot.
+                source = None if self.args.fixture_only else self.source(bundle)
+                if source in ("blast", None):
+                    await self.compute(bundle, source)
+                else:
+                    async with self.locks.setdefault(source, asyncio.Lock()):
+                        await self.compute(bundle, source)
+            finally:
+                self.ready.task_done()
+
+    async def compute(self, bundle: str, source: str | None) -> None:
+        steps = []
+        # A local bundle had no download job. Its log starts here.
+        local = bundle in self.local
+        if local:
+            self.local.discard(bundle)
+            steps.append(self.download_step(bundle))
+        if source == "blast":
+            await self.build_human()
+            steps.append(
+                ["members.py", "blast", bundle, "--human-db", str(self.human_db)]
+            )
+        elif source:
+            steps.append(["members.py", source])
+        if not self.args.fixture_only:
+            steps.append(["build.py", bundle])
+        steps.append(["fixture.py", bundle])
+        waited = clock(time.monotonic() - self.began[bundle])
+        log(f"compute {bundle}, {waited} after its download began")
+        job, ok = await self.run_job("compute", bundle, steps, local)
+        self.end_bundle(job, ok)
 
     def in_flight(self) -> list[str]:
         """Return the bundles that wait or run."""
         names = [job.name for job in self.running if job.kind != "add"]
-        return self.downloads + self.ready + names
+        return self.queued() + list(self.ready) + names
 
     def end_species(self, taxid: str, ok: bool, began: float) -> None:
         species = self.species[taxid]
@@ -594,20 +651,6 @@ class Pipeline:
                 self.lost.discard(taxid)
                 self.end_species(taxid, not failed, self.species_began.pop(taxid))
 
-    def reap(self, job: Job) -> None:
-        """Start the next step of a job that ended well, or end the job."""
-        ok = job.process.returncode == 0
-        if ok and job.steps:
-            self.launch(job)
-            return
-        self.running.remove(job)
-        if job.kind == "add":
-            self.end_add(job, ok)
-        elif job.kind == "download" and ok:
-            self.ready.append(job.name)
-        else:
-            self.end_bundle(job, ok)
-
     def report(self) -> None:
         gigabytes = raw_size() / 1e9
         log(f"{self.progress.line(self.state())}, raw/ holds {gigabytes:.1f} GB")
@@ -616,31 +659,35 @@ class Pipeline:
             elapsed = clock(time.monotonic() - job.began)
             log(f"  {job.name} {elapsed} in {script}: {last[:120]}")
 
-    def run(self) -> Progress:
+    async def reporter(self) -> None:
+        while True:
+            await asyncio.sleep(max(self.args.every, POLL))
+            self.report()
+
+    async def work(self) -> Progress:
+        """Run the workers until both queues are empty."""
         self.logs.mkdir(parents=True, exist_ok=True)
-        last_report = time.monotonic()
+        workers = [
+            *(asyncio.create_task(self.fetcher()) for _ in range(self.args.downloads)),
+            *(asyncio.create_task(self.computer()) for _ in range(self.args.compute)),
+            asyncio.create_task(self.reporter()),
+        ]
         try:
-            while self.adds or self.downloads or self.ready or self.running:
-                self.fill()
-                time.sleep(POLL)
-                for job in [
-                    job for job in self.running if job.process.poll() is not None
-                ]:
-                    self.reap(job)
-                if time.monotonic() - last_report >= self.args.every:
-                    last_report = time.monotonic()
-                    self.report()
-        except BaseException as error:
-            if isinstance(error, KeyboardInterrupt):
-                log(
-                    f"stopping {len(self.running)} running jobs. The next run resumes them"
-                )
-            for job in self.running:
-                job.process.terminate()
-            for job in self.running:
-                job.process.wait()
+            # A species adds its bundles before its add counts as done.
+            # A download fills the ready queue before it counts as done.
+            await self.fetches.join()
+            await self.ready.join()
+        except asyncio.CancelledError:
+            log(f"stopping {len(self.running)} running jobs. The next run resumes them")
             raise
+        finally:
+            for worker in workers:
+                worker.cancel()
+            await asyncio.gather(*workers, return_exceptions=True)
         return self.progress
+
+    def run(self) -> Progress:
+        return asyncio.run(self.work())
 
 
 def status_name(args) -> str:
@@ -677,7 +724,10 @@ def main() -> None:
         help="The species table of survey.py. (default: survey/species.tsv)",
     )
     cli.add_argument(
-        "--jobs", type=int, default=8, help="Bundles that compute at once. (default: 8)"
+        "--compute",
+        type=int,
+        default=8,
+        help="Bundles that compute at once. (default: 8)",
     )
     cli.add_argument(
         "--downloads",
@@ -685,12 +735,6 @@ def main() -> None:
         default=2,
         help="Bundles that download at once. Adding a species counts as one. "
         "(default: 2)",
-    )
-    cli.add_argument(
-        "--ahead",
-        type=int,
-        help="Bundles that may download before the compute pool takes them. "
-        "(default: --jobs)",
     )
     cli.add_argument(
         "--clade",
@@ -754,7 +798,7 @@ def main() -> None:
         species = [one for one in chosen if status.get(one.taxid) not in skip]
         queue, noun = species, "species"
     log(
-        f"{len(chosen)} {noun} chosen, {len(chosen) - len(queue)} already ended, {len(queue)} to run. {args.downloads} download and {args.jobs} compute at once"
+        f"{len(chosen)} {noun} chosen, {len(chosen) - len(queue)} already ended, {len(queue)} to run. {args.downloads} download and {args.compute} compute at once"
     )
     if not queue:
         merge_fixture()

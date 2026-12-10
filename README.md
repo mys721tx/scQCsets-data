@@ -86,7 +86,7 @@ Each bundle passes through two pools. The download pool fetches one
 bundle per job. `--downloads` sets its size. The default of 2 is polite
 to EBI and NCBI. The compute pool takes each bundle as soon as its files
 are in `raw/`. It runs `members.py`, `build.py`, and `fixture.py` on
-it. `--jobs` sets its size. The fixture rows are merged into
+it. `--compute` sets its size. The fixture rows are merged into
 `fixture/genomes.tsv` at the end.
 
 `--fixture-only` writes the fixture rows of bundles that are already

@@ -172,9 +172,8 @@ def fake_scripts(tmp_path, monkeypatch, fail):
 
 def options(**changes):
     values = dict(
-        jobs=2,
+        compute=2,
         downloads=2,
-        ahead=None,
         keep_raw=False,
         every=0,
         skip_failed=False,
@@ -254,17 +253,18 @@ def test_run_holds_a_source(root, monkeypatch):
     )
     fake_scripts(root, monkeypatch, {})
     pipeline = batch.Pipeline(
-        options(jobs=3), root / "raw" / "batch", [], ["G/M", "G/N", "G/A"]
+        options(compute=3), root / "raw" / "batch", [], ["G/M", "G/N", "G/A"]
     )
     most = []
-    fill = pipeline.fill
+    run_job = pipeline.run_job
 
-    def watch():
-        fill()
+    async def watch(kind, name, steps, fresh):
         computing = [job.name for job in pipeline.running if job.kind == "compute"]
-        most.append(sum(name in ("G/M", "G/N") for name in computing))
+        if kind == "compute":
+            most.append(sum(one in ("G/M", "G/N") for one in [*computing, name]))
+        return await run_job(kind, name, steps, fresh)
 
-    monkeypatch.setattr(pipeline, "fill", watch)
+    monkeypatch.setattr(pipeline, "run_job", watch)
     assert pipeline.run().ok == 3
     assert max(most) == 1
 
@@ -307,24 +307,21 @@ def test_run_species(root, monkeypatch, capsys):
     assert "1 bundles built, 1 failed" in err
 
 
-def test_ahead_bounds_the_downloads(root, monkeypatch):
+def test_downloads_do_not_wait_on_compute(root, monkeypatch):
     manifest(root, {"H": ("hgnc", []), **{b: ("blast", []) for b in "ABCDE"}})
     fake_scripts(root, monkeypatch, {})
     queue = [f"G/{b}" for b in "ABCDE"]
-    pipeline = batch.Pipeline(
-        options(jobs=1, ahead=1), root / "raw" / "batch", [], queue
-    )
+    pipeline = batch.Pipeline(options(compute=1), root / "raw" / "batch", [], queue)
     most = []
-    fill = pipeline.fill
+    run_job = pipeline.run_job
 
-    def watch():
-        fill()
-        kinds = pipeline.kinds()
-        most.append(len(pipeline.ready) + kinds["download"])
+    async def watch(kind, name, steps, fresh):
+        most.append(pipeline.ready.qsize() + pipeline.kinds()["download"])
+        return await run_job(kind, name, steps, fresh)
 
-    monkeypatch.setattr(pipeline, "fill", watch)
+    monkeypatch.setattr(pipeline, "run_job", watch)
     assert pipeline.run().ok == 5
-    assert max(most) == 1
+    assert max(most) > 1
 
 
 def test_interrupt(root, monkeypatch):
@@ -332,14 +329,18 @@ def test_interrupt(root, monkeypatch):
     scripts, _ = fake_scripts(root, monkeypatch, {})
     (scripts / "download.py").write_text("import time\ntime.sleep(60)\n")
 
-    def stop(seconds):
+    pipeline = batch.Pipeline(options(every=0), root / "raw" / "batch", [], ["G/A"])
+    jobs = []
+
+    def stop():
+        jobs.extend(pipeline.running)
         raise KeyboardInterrupt
 
-    monkeypatch.setattr(batch.time, "sleep", stop)
-    pipeline = batch.Pipeline(options(every=60), root / "raw" / "batch", [], ["G/A"])
+    monkeypatch.setattr(pipeline, "report", stop)
     with pytest.raises(KeyboardInterrupt):
         pipeline.run()
-    assert all(job.process.returncode is not None for job in pipeline.running)
+    assert jobs and all(job.process.returncode is not None for job in jobs)
+    assert not pipeline.running
     assert not pipeline.bundle_status.exists()
 
 
@@ -357,7 +358,7 @@ def test_run_fixture_only(root, monkeypatch):
     scripts, built = fake_scripts(root, monkeypatch, {})
     args = options(fixture_only=True)
     pipeline = batch.Pipeline(args, root / "raw" / "batch", [], ["G/A", "G/M"])
-    assert pipeline.ready == ["G/A"] and pipeline.downloads == ["G/M"]
+    assert list(pipeline.ready) == ["G/A"] and pipeline.queued() == ["G/M"]
     assert pipeline.run().ok == 2
     calls = sorted((scripts / "calls.txt").read_text().splitlines())
     assert calls == [
