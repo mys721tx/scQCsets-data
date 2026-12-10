@@ -132,7 +132,7 @@ class Diamond(members.Blast):
 class MMseqs(members.Blast):
     """Run MMseqs2 easy-search with the interface of members.Blast."""
 
-    FIELDS = "query,target,pident,alnlen,evalue,bits"
+    FIELDS = "query,target,pident,alnlen,evalue,bits,qstart,qend,tstart,tend"
 
     def __init__(self, work: Path, sensitivity: str) -> None:
         super().__init__(work)
