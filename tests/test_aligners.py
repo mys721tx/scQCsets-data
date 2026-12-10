@@ -46,9 +46,7 @@ def test_diamond(tmp_path, monkeypatch):
     assert makedb[:3] == ["diamond", "makedb", "--quiet"]
     assert "--very-sensitive" in blastp
     assert blastp[blastp.index("--threads") + 1] == "8"
-    assert blastp[-6:] == ["qseqid", "sseqid", "pident", "length", "evalue"] + [
-        "bitscore"
-    ]
+    assert blastp[-10:] == members.BLAST_FIELDS.split()[1:]
     list(aligners.Diamond(tmp_path, "default").search(tmp_path / "q.fa", database))
     assert not any(part.endswith("sensitive") for part in run.calls[-1])
 

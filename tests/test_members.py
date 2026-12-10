@@ -195,25 +195,45 @@ def test_reciprocal_shared_domain_is_not_a_paralog():
 
 def test_reciprocal_near_rival():
     # T1 is ubiquitin-like. Its hit on the fusion U1 barely beats plain
-    # ubiquitin U2. T2 is the fusion. T3 nearly ties with H2, a full-length
-    # in-paralog of the member H1.
+    # ubiquitin U2 and lies within the ubiquitin part. T2 is the fusion.
+    # T4 covers all of U1 and nearly ties with U2. T3 nearly ties with H2.
+    # H2 is a full-length in-paralog of the member H1. T5 is a readthrough.
+    # Its other half hits R. R does not align to H1.
     hits = {
-        ("members", "T"): ["U1 T1 0 0 0 92", "U1 T2 0 0 0 257", "H1 T3 0 0 0 200"],
-        ("candidates", "H"): [
-            "T1 U1 58 76 1e-26 92.4",
-            "T1 U2 57 77 1e-24 91.7",
-            "T2 U1 97 128 1e-90 257",
-            "T2 U2 95 76 1e-40 150",
-            "T3 H1 80 100 1e-60 200",
-            "T3 H2 78 100 1e-58 195",
+        ("members", "T"): [
+            "U1 T1 0 0 0 92",
+            "U1 T2 0 0 0 257",
+            "H1 T3 0 0 0 200",
+            "U1 T4 0 0 0 164",
+            "H1 T5 0 0 0 201",
         ],
-        ("rivals", "H"): ["U1 U2 100 76 1e-40 150", "H1 H2 90 98 1e-60 210"],
+        ("candidates", "H"): [
+            "T1 U1 58 76 1e-26 92.4 1 76 1 76",
+            "T1 U2 57 77 1e-24 91.7 1 77 1 77",
+            "T2 U1 97 128 1e-90 257 1 128 1 128",
+            "T2 U2 95 76 1e-40 150 1 76 1 76",
+            "T3 H1 80 100 1e-60 200 1 100 1 100",
+            "T3 H2 78 100 1e-58 195 1 100 1 100",
+            "T4 U1 60 128 1e-40 164 1 128 1 128",
+            "T4 U2 90 76 1e-38 152 1 76 1 76",
+            "T5 H1 80 119 1e-60 201 140 257 64 182",
+            "T5 R 70 139 1e-58 197 8 146 47 208",
+        ],
+        ("rivals", "H"): [
+            "U1 U2 100 76 1e-40 150 1 76 1 76",
+            "H1 H2 90 98 1e-60 210 1 98 1 98",
+        ],
     }
     human = {"U1": "M" * 128, "U2": "M" * 381, "H1": "M" * 100}
     rows = members.reciprocal(
         FakeBlast(hits), {"U1": "RPL40B", "H1": "RPSA"}, human, "H", {}, "T", {}
     )
-    assert [(row[0], row[2]) for row in rows] == [("T2", "U1"), ("T3", "H1")]
+    assert [(row[0], row[2]) for row in rows] == [
+        ("T2", "U1"),
+        ("T3", "H1"),
+        ("T4", "U1"),
+        ("T5", "H1"),
+    ]
 
 
 def test_reciprocal_keeps_a_gene_by_any_protein():

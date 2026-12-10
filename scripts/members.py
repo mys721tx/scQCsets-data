@@ -57,12 +57,17 @@ alignment must also cover at least 70% of M.
 
 A non-member wins a tie for the best hit. A protein also fails when its
 best hit is a member M and a non-member N scores at least 90% as high.
-It still passes when M and N are in-paralogs by the coverage rule.
+Its hit on M must also lie within the part of M that N aligns to. It
+still passes when M and N are in-paralogs by the coverage rule.
 
 Some members fuse ubiquitin to a ribosomal protein. A ubiquitin-like
 protein such as NEDD8 scores almost as high against plain ubiquitin as
-against such a member. The two share only the ubiquitin domain. A true
-ortholog of the fusion scores far higher against the member.
+against such a member. Its hit lies within the ubiquitin domain of the
+member. A true ortholog of the fusion also covers the ribosomal part.
+
+Some genomes annotate a readthrough of two neighbouring genes. A
+TPD52-MRPS28 readthrough hits MRPS28 with one half and TPD52 with the
+other. MRPS28 and TPD52 do not align. The readthrough passes.
 
 A gene is kept when one of its proteins passes. The first search sizes
 its e-values by the longest protein of each gene.
@@ -161,8 +166,10 @@ FORWARD_TARGETS = "250"
 PARALOG_COVERAGE = 0.7
 # A non-member within this share of the best member score is a near rival.
 NEAR_TIE = 0.9
+# A hit within this many residues of a shared part lies within it.
+SLACK = 10
 REVERSE_TARGETS = "50"
-BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore"
+BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore qstart qend sstart send"
 
 
 def number(identifier: str) -> int:
@@ -524,6 +531,8 @@ def reciprocal(
 
     best = []
     seen = set()
+    # The part of the member that each best hit covers.
+    span: dict[str, tuple[int, int]] = {}
     top: dict[str, list[str]] = {}
     outside: dict[str, list[str]] = {}
     for hit in reverse:
@@ -532,7 +541,9 @@ def reciprocal(
             outside.setdefault(hit[0], hit)
         if hit[0] not in seen and hit[1] in members:
             seen.add(hit[0])
-            best.append(hit + top[hit[0]][1:2] + top[hit[0]][5:6])
+            best.append(hit[:6] + top[hit[0]][1:2] + top[hit[0]][5:6])
+            if len(hit) >= 10:
+                span[hit[0]] = (int(hit[8]), int(hit[9]))
 
     # A non-member that comes close to the best member hit is a near rival.
     near: dict[str, str] = {}
@@ -543,22 +554,31 @@ def reciprocal(
                 near[row[0]] = rival[1]
     rivals = {row[1] for row in best if row[1] != row[6] or row[0] in near}
     paralogs: dict[tuple[str, str], float] = {}
+    # The part of a member that a rival aligns to.
+    shared: dict[tuple[str, str], tuple[int, int]] = {}
     if rivals:
         query = blast.fasta("rivals", human, rivals)
         for hit in blast.search(query, human_db):
+            pair = (hit[0], hit[1])
+            if len(hit) >= 10:
+                low, high = shared.get(pair, (int(hit[6]), int(hit[7])))
+                shared[pair] = (min(low, int(hit[6])), max(high, int(hit[7])))
             # A shared domain alone does not make two proteins in-paralogs.
             if int(hit[3]) < PARALOG_COVERAGE * len(human[hit[0]]):
                 continue
-            pair = (hit[0], hit[1])
             paralogs[pair] = max(paralogs.get(pair, float("-inf")), float(hit[5]))
 
     kept: dict[str, tuple] = {}
     for key, member, pident, length, evalue, bits, top_gene, top_bits in best:
         paralog = ""
-        # A near rival that is no in-paralog of the member explains the hit
-        # as well as the member does.
+        # A near rival that is no in-paralog of the member explains a hit
+        # within the part of the member they share.
         if key in near and (member, near[key]) not in paralogs:
-            continue
+            part = shared.get((member, near[key]))
+            if part and key in span:
+                start, end = span[key]
+                if start >= part[0] - SLACK and end <= part[1] + SLACK:
+                    continue
         if member != top_gene:
             pair_score = paralogs.get((member, top_gene))
             if pair_score is None or pair_score <= float(top_bits):
