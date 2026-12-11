@@ -1,5 +1,4 @@
 gene_id	Name	biotype
-TraesCS1A03G0028600		protein_coding
 TraesCS1A03G0224700		protein_coding
 TraesCS1A03G0232800		protein_coding
 TraesCS1A03G0255200		protein_coding
@@ -23,11 +22,10 @@ TraesCS1A03G0868400		protein_coding
 TraesCS1A03G0886300		protein_coding
 TraesCS1A03G0926300		protein_coding
 TraesCS1A03G0940900		protein_coding
-TraesCS1A03G0948700		protein_coding
 TraesCS1A03G0969800		protein_coding
 TraesCS1A03G0969900		protein_coding
 TraesCS1A03G0974500		protein_coding
-TraesCS1A03G1053100		protein_coding
+TraesCS1B03G0321400		protein_coding
 TraesCS1B03G0326800		protein_coding
 TraesCS1B03G0345200		protein_coding
 TraesCS1B03G0355800		protein_coding
@@ -62,7 +60,6 @@ TraesCS1D03G0366600		protein_coding
 TraesCS1D03G0369400		protein_coding
 TraesCS1D03G0405100		protein_coding
 TraesCS1D03G0450000		protein_coding
-TraesCS1D03G0471700		protein_coding
 TraesCS1D03G0560200		protein_coding
 TraesCS1D03G0563400		protein_coding
 TraesCS1D03G0636400		protein_coding
@@ -79,6 +76,7 @@ TraesCS1D03G0942600		protein_coding
 TraesCS1D03G0946100		protein_coding
 TraesCS2A03G0130900		protein_coding
 TraesCS2A03G0131000		protein_coding
+TraesCS2A03G0190900		protein_coding
 TraesCS2A03G0192600		protein_coding
 TraesCS2A03G0224200		protein_coding
 TraesCS2A03G0225700		protein_coding
@@ -111,11 +109,13 @@ TraesCS2A03G1081200		protein_coding
 TraesCS2A03G1081400		protein_coding
 TraesCS2A03G1082800		protein_coding
 TraesCS2A03G1083200		protein_coding
+TraesCS2A03G1114800		protein_coding
 TraesCS2A03G1133700		protein_coding
-TraesCS2A03G1255800		protein_coding
 TraesCS2B03G0125100		protein_coding
 TraesCS2B03G0176900		protein_coding
 TraesCS2B03G0177000		protein_coding
+TraesCS2B03G0254500		protein_coding
+TraesCS2B03G0254900		protein_coding
 TraesCS2B03G0257400		protein_coding
 TraesCS2B03G0309800		protein_coding
 TraesCS2B03G0313100		protein_coding
@@ -130,7 +130,6 @@ TraesCS2B03G0538600		protein_coding
 TraesCS2B03G0593300		protein_coding
 TraesCS2B03G0671100		protein_coding
 TraesCS2B03G0671500		protein_coding
-TraesCS2B03G0703200	rpl14	protein_coding
 TraesCS2B03G0728900		protein_coding
 TraesCS2B03G0766500		protein_coding
 TraesCS2B03G0773900		protein_coding
@@ -151,9 +150,9 @@ TraesCS2B03G1213700		protein_coding
 TraesCS2B03G1213800		protein_coding
 TraesCS2B03G1214400		protein_coding
 TraesCS2B03G1353600		protein_coding
-TraesCS2B03G1439500		protein_coding
 TraesCS2D03G0127800		protein_coding
 TraesCS2D03G0127900		protein_coding
+TraesCS2D03G0192100		protein_coding
 TraesCS2D03G0192300		protein_coding
 TraesCS2D03G0193300		protein_coding
 TraesCS2D03G0231300		protein_coding
@@ -169,7 +168,6 @@ TraesCS2D03G0426500		protein_coding
 TraesCS2D03G0478500		protein_coding
 TraesCS2D03G0504500		protein_coding
 TraesCS2D03G0519400		protein_coding
-TraesCS2D03G0544500		protein_coding
 TraesCS2D03G0560100		protein_coding
 TraesCS2D03G0606300		protein_coding
 TraesCS2D03G0639100		protein_coding
@@ -191,8 +189,6 @@ TraesCS2D03G1023900		protein_coding
 TraesCS2D03G1024500		protein_coding
 TraesCS2D03G1024700		protein_coding
 TraesCS2D03G1025000		protein_coding
-TraesCS2D03G1212800	WHLP	protein_coding
-TraesCS2D03G1240500		protein_coding
 TraesCS2D03G1294200		protein_coding
 TraesCS2D03G1310800		protein_coding
 TraesCS3A03G0016800		protein_coding
@@ -200,7 +196,6 @@ TraesCS3A03G0190200		protein_coding
 TraesCS3A03G0235700		protein_coding
 TraesCS3A03G0235800		protein_coding
 TraesCS3A03G0304900		protein_coding
-TraesCS3A03G0374300		protein_coding
 TraesCS3A03G0450100		protein_coding
 TraesCS3A03G0636900		protein_coding
 TraesCS3A03G0649200		protein_coding
@@ -209,18 +204,16 @@ TraesCS3A03G0715000		protein_coding
 TraesCS3A03G0725500		protein_coding
 TraesCS3A03G0811800		protein_coding
 TraesCS3A03G0824400		protein_coding
-TraesCS3A03G0829100		protein_coding
 TraesCS3A03G0840700		protein_coding
 TraesCS3A03G0846100		protein_coding
 TraesCS3A03G0853000		protein_coding
 TraesCS3A03G0870000		protein_coding
 TraesCS3A03G0881900		protein_coding
 TraesCS3A03G0897600		protein_coding
-TraesCS3A03G1003600		protein_coding
+TraesCS3A03G1184900		protein_coding
 TraesCS3A03G1202400		protein_coding
 TraesCS3A03G1255600		protein_coding
 TraesCS3A03G1255800		protein_coding
-TraesCS3A03G1258700		protein_coding
 TraesCS3B03G0000800		protein_coding
 TraesCS3B03G0016800		protein_coding
 TraesCS3B03G0018100		protein_coding
@@ -230,8 +223,6 @@ TraesCS3B03G0078200		protein_coding
 TraesCS3B03G0230100		protein_coding
 TraesCS3B03G0369200		protein_coding
 TraesCS3B03G0378600		protein_coding
-TraesCS3B03G0449800	rpl14	protein_coding
-TraesCS3B03G0460900		protein_coding
 TraesCS3B03G0527400		protein_coding
 TraesCS3B03G0703500		protein_coding
 TraesCS3B03G0732200		protein_coding
@@ -247,16 +238,13 @@ TraesCS3B03G0998800		protein_coding
 TraesCS3B03G1008200		protein_coding
 TraesCS3B03G1123100		protein_coding
 TraesCS3B03G1248500		protein_coding
+TraesCS3B03G1428800		protein_coding
 TraesCS3B03G1445600		protein_coding
-TraesCS3B03G1504600		protein_coding
 TraesCS3D03G0013300		protein_coding
 TraesCS3D03G0014700		protein_coding
-TraesCS3D03G0108400	rps4	protein_coding
-TraesCS3D03G0109100		protein_coding
 TraesCS3D03G0169100		protein_coding
 TraesCS3D03G0289300		protein_coding
 TraesCS3D03G0296500		protein_coding
-TraesCS3D03G0361600		protein_coding
 TraesCS3D03G0417300		protein_coding
 TraesCS3D03G0558700		protein_coding
 TraesCS3D03G0573800		protein_coding
@@ -273,14 +261,13 @@ TraesCS3D03G0776100		protein_coding
 TraesCS3D03G0781500		protein_coding
 TraesCS3D03G0809900		protein_coding
 TraesCS3D03G1097800		protein_coding
+TraesCS3D03G1125500		protein_coding
 TraesCS3D03G1145800		protein_coding
 TraesCS3D03G1183200		protein_coding
-TraesCS3D03G1184900		protein_coding
 TraesCS4A03G0010100		protein_coding
 TraesCS4A03G0012600		protein_coding
 TraesCS4A03G0040100		protein_coding
 TraesCS4A03G0041200		protein_coding
-TraesCS4A03G0083000		protein_coding
 TraesCS4A03G0086900		protein_coding
 TraesCS4A03G0155600		protein_coding
 TraesCS4A03G0176200		protein_coding
@@ -295,20 +282,17 @@ TraesCS4A03G0511000		protein_coding
 TraesCS4A03G0546900		protein_coding
 TraesCS4A03G0553900	RPL3-B2	protein_coding
 TraesCS4A03G0617300		protein_coding
-TraesCS4A03G0705000		protein_coding
+TraesCS4A03G0700000		protein_coding
 TraesCS4A03G0729400		protein_coding
 TraesCS4A03G0768100		protein_coding
 TraesCS4A03G0769500		protein_coding
 TraesCS4A03G0770500		protein_coding
 TraesCS4A03G0805500		protein_coding
 TraesCS4A03G1029100		protein_coding
-TraesCS4A03G1151000		protein_coding
-TraesCS4A03G1151500		protein_coding
 TraesCS4A03G1188300		protein_coding
 TraesCS4B03G0015000		protein_coding
 TraesCS4B03G0015700		protein_coding
 TraesCS4B03G0017900		protein_coding
-TraesCS4B03G0090000		protein_coding
 TraesCS4B03G0187300		protein_coding
 TraesCS4B03G0246400		protein_coding
 TraesCS4B03G0249100		protein_coding
@@ -318,7 +302,6 @@ TraesCS4B03G0304700		protein_coding
 TraesCS4B03G0305000		protein_coding
 TraesCS4B03G0402500		protein_coding
 TraesCS4B03G0448200		protein_coding
-TraesCS4B03G0457400		protein_coding
 TraesCS4B03G0469000		protein_coding
 TraesCS4B03G0483600		protein_coding
 TraesCS4B03G0534500		protein_coding
@@ -326,16 +309,15 @@ TraesCS4B03G0599200		protein_coding
 TraesCS4B03G0599300		protein_coding
 TraesCS4B03G0635500		protein_coding
 TraesCS4B03G0694300		protein_coding
-TraesCS4B03G0700900		protein_coding
 TraesCS4B03G0743300		protein_coding
 TraesCS4B03G0744500		protein_coding
 TraesCS4B03G0781500		protein_coding
 TraesCS4B03G0785400		protein_coding
+TraesCS4B03G0869000		protein_coding
 TraesCS4B03G0882900		protein_coding
 TraesCS4B03G0894800		protein_coding
 TraesCS4D03G0012000		protein_coding
 TraesCS4D03G0012700		protein_coding
-TraesCS4D03G0065100		protein_coding
 TraesCS4D03G0154200		protein_coding
 TraesCS4D03G0209000		protein_coding
 TraesCS4D03G0210100		protein_coding
@@ -344,39 +326,37 @@ TraesCS4D03G0245900		protein_coding
 TraesCS4D03G0246100		protein_coding
 TraesCS4D03G0246900		protein_coding
 TraesCS4D03G0312600		protein_coding
-TraesCS4D03G0327900		protein_coding
 TraesCS4D03G0361400		protein_coding
 TraesCS4D03G0415800		protein_coding
 TraesCS4D03G0420500		protein_coding
 TraesCS4D03G0422600		protein_coding
 TraesCS4D03G0431300		protein_coding
 TraesCS4D03G0474600		protein_coding
-TraesCS4D03G0498000		protein_coding
 TraesCS4D03G0530900		protein_coding
 TraesCS4D03G0531000		protein_coding
 TraesCS4D03G0564000		protein_coding
 TraesCS4D03G0621900		protein_coding
-TraesCS4D03G0627000		protein_coding
 TraesCS4D03G0655300		protein_coding
 TraesCS4D03G0664500		protein_coding
+TraesCS4D03G0690400		protein_coding
 TraesCS4D03G0701800		protein_coding
 TraesCS4D03G0703900		protein_coding
 TraesCS4D03G0780800		protein_coding
 TraesCS4D03G0788200		protein_coding
 TraesCS5A03G0079300		protein_coding
-TraesCS5A03G0079800		protein_coding
 TraesCS5A03G0097900		protein_coding
-TraesCS5A03G0187700		protein_coding
 TraesCS5A03G0209700		protein_coding
 TraesCS5A03G0256200		protein_coding
 TraesCS5A03G0259600		protein_coding
 TraesCS5A03G0269400		protein_coding
 TraesCS5A03G0274800		protein_coding
 TraesCS5A03G0304100	RPL3-A3	protein_coding
+TraesCS5A03G0317800		protein_coding
 TraesCS5A03G0397500		protein_coding
 TraesCS5A03G0427000		protein_coding
 TraesCS5A03G0458000		protein_coding
 TraesCS5A03G0458500		protein_coding
+TraesCS5A03G0496000		protein_coding
 TraesCS5A03G0496300		protein_coding
 TraesCS5A03G0582500		protein_coding
 TraesCS5A03G0674700		protein_coding
@@ -403,7 +383,6 @@ TraesCS5A03G1195000		protein_coding
 TraesCS5A03G1203100	RPL21	protein_coding
 TraesCS5A03G1264700		protein_coding
 TraesCS5B03G0063900		protein_coding
-TraesCS5B03G0081500		protein_coding
 TraesCS5B03G0104100		protein_coding
 TraesCS5B03G0222400		protein_coding
 TraesCS5B03G0274000		protein_coding
@@ -433,12 +412,12 @@ TraesCS5B03G1172100		protein_coding
 TraesCS5B03G1172200		protein_coding
 TraesCS5B03G1174100		protein_coding
 TraesCS5B03G1184300		protein_coding
+TraesCS5B03G1273200		protein_coding
 TraesCS5B03G1273300		protein_coding
+TraesCS5B03G1273500		protein_coding
 TraesCS5B03G1345000		protein_coding
-TraesCS5D03G0015100		protein_coding
 TraesCS5D03G0090600		protein_coding
 TraesCS5D03G0104100		protein_coding
-TraesCS5D03G0104300		protein_coding
 TraesCS5D03G0114500		protein_coding
 TraesCS5D03G0226400		protein_coding
 TraesCS5D03G0270700		protein_coding
@@ -449,7 +428,6 @@ TraesCS5D03G0395300		protein_coding
 TraesCS5D03G0423300		protein_coding
 TraesCS5D03G0423500		protein_coding
 TraesCS5D03G0461500		protein_coding
-TraesCS5D03G0514400		protein_coding
 TraesCS5D03G0555200		protein_coding
 TraesCS5D03G0619100		protein_coding
 TraesCS5D03G0654800		protein_coding
@@ -464,28 +442,26 @@ TraesCS5D03G0956400		protein_coding
 TraesCS5D03G0968700		protein_coding
 TraesCS5D03G0978900		protein_coding
 TraesCS5D03G0989800		protein_coding
-TraesCS5D03G1001700		protein_coding
 TraesCS5D03G1025000		protein_coding
 TraesCS5D03G1037100		protein_coding
 TraesCS5D03G1059800		protein_coding
 TraesCS5D03G1069200		protein_coding
 TraesCS5D03G1081400		protein_coding
 TraesCS5D03G1199200		protein_coding
-TraesCS5D03G1230700	rpl14	protein_coding
 TraesCS6A03G0107000		protein_coding
 TraesCS6A03G0325400		protein_coding
 TraesCS6A03G0353400		protein_coding
-TraesCS6A03G0500300		protein_coding
 TraesCS6A03G0508100		protein_coding
 TraesCS6A03G0556100		protein_coding
+TraesCS6A03G0605700		protein_coding
 TraesCS6A03G0619400		protein_coding
 TraesCS6A03G0636600		protein_coding
+TraesCS6A03G0705000		protein_coding
 TraesCS6A03G0717500		protein_coding
 TraesCS6A03G0923700		protein_coding
 TraesCS6A03G0944000		protein_coding
 TraesCS6A03G0972500		protein_coding
 TraesCS6A03G0972800		protein_coding
-TraesCS6B03G0087900		protein_coding
 TraesCS6B03G0097200		protein_coding
 TraesCS6B03G0149600		protein_coding
 TraesCS6B03G0419900		protein_coding
@@ -505,7 +481,6 @@ TraesCS6D03G0066800		protein_coding
 TraesCS6D03G0114300		protein_coding
 TraesCS6D03G0280100		protein_coding
 TraesCS6D03G0307200		protein_coding
-TraesCS6D03G0396500		protein_coding
 TraesCS6D03G0405000		protein_coding
 TraesCS6D03G0423000		protein_coding
 TraesCS6D03G0472800		protein_coding
@@ -519,7 +494,6 @@ TraesCS6D03G0764000		protein_coding
 TraesCS6D03G0796600		protein_coding
 TraesCS6D03G0823100		protein_coding
 TraesCS7A03G0041400		protein_coding
-TraesCS7A03G0067000		protein_coding
 TraesCS7A03G0193100		protein_coding
 TraesCS7A03G0341700		protein_coding
 TraesCS7A03G0363100		protein_coding
@@ -528,7 +502,6 @@ TraesCS7A03G0589300		protein_coding
 TraesCS7A03G0590500		protein_coding
 TraesCS7A03G0599800		protein_coding
 TraesCS7A03G0605700		protein_coding
-TraesCS7A03G0617600		protein_coding
 TraesCS7A03G0648100		protein_coding
 TraesCS7A03G0728400		protein_coding
 TraesCS7A03G0740700		protein_coding
@@ -554,7 +527,6 @@ TraesCS7B03G0414300		protein_coding
 TraesCS7B03G0415800		protein_coding
 TraesCS7B03G0428400		protein_coding
 TraesCS7B03G0434300		protein_coding
-TraesCS7B03G0448600		protein_coding
 TraesCS7B03G0474500		protein_coding
 TraesCS7B03G0529600		protein_coding
 TraesCS7B03G0544400		protein_coding
@@ -570,13 +542,11 @@ TraesCS7B03G0675700		protein_coding
 TraesCS7B03G0742900		protein_coding
 TraesCS7B03G0767800		protein_coding
 TraesCS7B03G0785300		protein_coding
-TraesCS7B03G0840900		protein_coding
 TraesCS7B03G0866500		protein_coding
 TraesCS7B03G0952400		protein_coding
 TraesCS7B03G0953700		protein_coding
 TraesCS7B03G0984600		protein_coding
 TraesCS7B03G0998800		protein_coding
-TraesCS7B03G1016000		protein_coding
 TraesCS7B03G1051000		protein_coding
 TraesCS7B03G1051100		protein_coding
 TraesCS7B03G1076200		protein_coding
@@ -584,7 +554,6 @@ TraesCS7B03G1101600		protein_coding
 TraesCS7B03G1200200		protein_coding
 TraesCS7B03G1201500		protein_coding
 TraesCS7D03G0036300		protein_coding
-TraesCS7D03G0063500		protein_coding
 TraesCS7D03G0150700		protein_coding
 TraesCS7D03G0172700		protein_coding
 TraesCS7D03G0296700		protein_coding
@@ -595,7 +564,6 @@ TraesCS7D03G0571300		protein_coding
 TraesCS7D03G0582900		protein_coding
 TraesCS7D03G0588600		protein_coding
 TraesCS7D03G0594200		protein_coding
-TraesCS7D03G0607600		protein_coding
 TraesCS7D03G0627400		protein_coding
 TraesCS7D03G0689800		protein_coding
 TraesCS7D03G0696000		protein_coding
@@ -609,9 +577,7 @@ TraesCS7D03G0803000		protein_coding
 TraesCS7D03G0863800		protein_coding
 TraesCS7D03G0904500		protein_coding
 TraesCS7D03G1055200		protein_coding
-TraesCS7D03G1078600	polyubiquitin (last repeat)	protein_coding
 TraesCS7D03G1084200		protein_coding
-TraesCS7D03G1099200		protein_coding
 TraesCS7D03G1122200		protein_coding
 TraesCS7D03G1122400		protein_coding
 TraesCS7D03G1137500		protein_coding

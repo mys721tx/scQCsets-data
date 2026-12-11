@@ -1,2 +1,2 @@
-gene_id	protein_id	human_gene_id	human_Name	pident	length	evalue	bitscore	best_human_gene_id	best_bitscore	paralog_bitscore
-STEHIDRAFT_68936	EIM79907	64968	MRPS6	28.571	98	3.26e-08	48.1	64968	48.1	
+gene_id	protein_id	reference_gene_id	reference_Name	pident	length	evalue	bitscore	best_reference_gene_id	best_bitscore	paralog_bitscore
+STEHIDRAFT_68936	EIM79907	853867	MRP17	33.684	95	1.09e-11	55.8	853867	55.8	

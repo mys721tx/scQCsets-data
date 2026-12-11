@@ -15,7 +15,6 @@ Vitis01g01950		protein_coding
 Vitis01g01973		protein_coding
 Vitis01g01978	RPL10_1	protein_coding
 Vitis02g00032		protein_coding
-Vitis02g00162		protein_coding
 Vitis02g00278		protein_coding
 Vitis02g00656	RPL15_4	protein_coding
 Vitis02g00787		protein_coding
@@ -23,6 +22,7 @@ Vitis02g01264		protein_coding
 Vitis02g01508		protein_coding
 Vitis03g00422	RPS25B	protein_coding
 Vitis03g00693	RPS16_1	protein_coding
+Vitis03g01492		protein_coding
 Vitis03g01499		protein_coding
 Vitis04g00005		protein_coding
 Vitis04g00078		protein_coding
@@ -32,13 +32,11 @@ Vitis04g00654		protein_coding
 Vitis04g01114		protein_coding
 Vitis04g01354		protein_coding
 Vitis04g01595	RPL8_5	protein_coding
+Vitis04g01708		protein_coding
 Vitis05g00012		protein_coding
 Vitis05g00033		protein_coding
 Vitis05g00055		protein_coding
 Vitis05g00123	RPL29A_0	protein_coding
-Vitis05g00246		protein_coding
-Vitis05g00258		protein_coding
-Vitis05g00272		protein_coding
 Vitis05g00404		protein_coding
 Vitis05g00558		protein_coding
 Vitis05g00603	RPS18A_5	protein_coding
@@ -61,7 +59,6 @@ Vitis06g00479		protein_coding
 Vitis06g00490		protein_coding
 Vitis06g00733		protein_coding
 Vitis06g00823		protein_coding
-Vitis06g00950		protein_coding
 Vitis06g01653		protein_coding
 Vitis06g01713		protein_coding
 Vitis06g01742		protein_coding
@@ -107,31 +104,30 @@ Vitis09g00052	GSVIVT00034021001_1	protein_coding
 Vitis09g00086		protein_coding
 Vitis09g00150	RPS3C_1	protein_coding
 Vitis09g00167	RPL9_3	protein_coding
-Vitis09g00263		protein_coding
 Vitis09g00272		protein_coding
 Vitis09g00442		protein_coding
 Vitis09g00595		protein_coding
 Vitis09g00597		protein_coding
 Vitis09g01084		protein_coding
-Vitis09g01092		protein_coding
+Vitis09g01458		protein_coding
 Vitis09g01465		protein_coding
 Vitis09g01472		protein_coding
 Vitis09g01480		protein_coding
 Vitis09g01483		protein_coding
 Vitis09g01490		protein_coding
+Vitis09g01491		protein_coding
 Vitis09g01496		protein_coding
-Vitis10g00739		protein_coding
 Vitis10g00908		protein_coding
 Vitis10g01045	RPL32A_3	protein_coding
+Vitis10g01109	RPL18A_3	protein_coding
 Vitis10g01112		protein_coding
 Vitis10g01426		protein_coding
-Vitis10g01588		protein_coding
-Vitis10g01589		protein_coding
 Vitis10g01833	RPP2B_5	protein_coding
 Vitis10g01859		protein_coding
 Vitis11g00080		protein_coding
 Vitis11g00134		protein_coding
 Vitis11g00276		protein_coding
+Vitis11g00279		protein_coding
 Vitis11g00704	RPL14B_1	protein_coding
 Vitis11g00705		protein_coding
 Vitis11g00771		protein_coding
@@ -140,7 +136,6 @@ Vitis11g00821		protein_coding
 Vitis11g01272		protein_coding
 Vitis11g01375		protein_coding
 Vitis12g00204		protein_coding
-Vitis12g00674		protein_coding
 Vitis12g00727		protein_coding
 Vitis12g00736		protein_coding
 Vitis12g00735		protein_coding
@@ -154,7 +149,6 @@ Vitis13g00241		protein_coding
 Vitis13g00285		protein_coding
 Vitis13g00320		protein_coding
 Vitis13g00338		protein_coding
-Vitis13g00437		protein_coding
 Vitis13g00522	RPL35AA_2	protein_coding
 Vitis13g00571		protein_coding
 Vitis13g00607		protein_coding
@@ -180,14 +174,12 @@ Vitis14g00684		protein_coding
 Vitis14g01004		protein_coding
 Vitis14g01193		protein_coding
 Vitis14g01424		protein_coding
-Vitis14g01484		protein_coding
 Vitis14g01642		protein_coding
 Vitis14g01780		protein_coding
 Vitis14g01852		protein_coding
 Vitis14g02110	RPL27AC_5	protein_coding
 Vitis14g02379		protein_coding
 Vitis14g02409	RPL34_2	protein_coding
-Vitis15g00175		protein_coding
 Vitis15g00345		protein_coding
 Vitis15g00375	RPL4_0	protein_coding
 Vitis15g00376		protein_coding
@@ -196,10 +188,11 @@ Vitis15g00646		protein_coding
 Vitis15g00807		protein_coding
 Vitis15g00925		protein_coding
 Vitis15g01138		protein_coding
-Vitis15g01350	RPL5_4	protein_coding
 Vitis16g00186		protein_coding
 Vitis16g00523		protein_coding
+Vitis16g00530		protein_coding
 Vitis16g00592	RPL15_5	protein_coding
+Vitis16g00775		protein_coding
 Vitis16g00981		protein_coding
 Vitis16g00992		protein_coding
 Vitis16g01193		protein_coding
@@ -208,7 +201,6 @@ Vitis16g01406		protein_coding
 Vitis16g01753		protein_coding
 Vitis16g01787		protein_coding
 Vitis16g01805		protein_coding
-Vitis16g01862		protein_coding
 Vitis17g00084		protein_coding
 Vitis17g00136		protein_coding
 Vitis17g00210		protein_coding
@@ -218,9 +210,7 @@ Vitis17g00825		protein_coding
 Vitis17g01083	RPL27AC_4	protein_coding
 Vitis17g01227		protein_coding
 Vitis17g01351	UBQ	protein_coding
-Vitis17g01416		protein_coding
 Vitis17g01417		protein_coding
-Vitis18g00368		protein_coding
 Vitis18g00405		protein_coding
 Vitis18g00486	rps6_1	protein_coding
 Vitis18g00912		protein_coding
@@ -234,7 +224,6 @@ Vitis18g02793	RPL17B_6	protein_coding
 Vitis19g00261		protein_coding
 Vitis19g00520	RPL8_1	protein_coding
 Vitis19g00770	RPS8_1	protein_coding
-Vitis19g00813		protein_coding
 Vitis19g01077		protein_coding
 Vitis19g01204		protein_coding
 Vitis19g01486	RPL27_2	protein_coding
