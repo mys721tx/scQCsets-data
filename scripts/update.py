@@ -20,79 +20,51 @@ that have no lists yet. A run that stopped early resumes.
      into fixture/genomes.tsv.
   6. check.py reports their flags.
 
+Each step runs in this process. It prints a line that starts with "$"
+as it begins. A failed step stops the script with its error.
+
 It prints the paths to commit at the end. Set BLAST_BIN and THREADS as
 for members.py.
-
---add-only stops after add.py. It prints the bundles to build on a line
-that starts with "Bundles:". batch.py runs the other steps itself.
 
 examples:
   uv run scripts/update.py 9544
   BLAST_BIN=/usr/local/ncbi/blast/bin uv run scripts/update.py GCF_049350105.2
 """
 
-import subprocess
-import sys
-from pathlib import Path
-
-from lib import check, common
-from lib.discover import pending
-
-SCRIPTS = Path(__file__).resolve().parent
+from lib import check, common, jobs
+from lib.fixture import merge
 
 
-def run(script: str, *args: str) -> None:
-    """Run a script of this directory.
-
-    Its output is passed on line by line as it comes. A log then shows
-    the step that is running.
-    """
-    command = [sys.executable, str(SCRIPTS / script), *args]
-    print("$", " ".join(command[1:]), flush=True)
-    subprocess.run(command, check=True, stdout=sys.stdout, stderr=sys.stderr)
+def step(name: str, function, *args):
+    """Run one step after its "$" line."""
+    print("$", jobs.label(name, args), flush=True)
+    return function(*args)
 
 
 def main() -> None:
     cli = common.parser(__doc__)
     cli.add_argument("target", metavar="TARGET", help="A taxid or RefSeq accession.")
-    cli.add_argument(
-        "--add-only",
-        action="store_true",
-        help="Stop after add.py and print the bundles to build.",
-    )
     args = cli.parse_args()
-    manifest = common.load_manifest()
-    wanted = pending(args.target, manifest)
-    if not wanted:
-        print("Nothing to add.")
-        if args.add_only:
-            print("Bundles:")
-        return
-
-    run("add.py", *wanted)
-    known = set(common.load_manifest()["references"])
-    bundles = [b for found in wanted.values() for b in found if b in known]
-    if args.add_only:
-        print("Bundles:", *bundles)
-        return
+    bundles = step("add", jobs.add, args.target)
     if not bundles:
-        print("No new reference files.")
+        print("No new bundles to build.")
         return
-    run("download.py", "--resources", *bundles)
+    step("download", jobs.download, bundles, True)
 
     manifest = common.load_manifest()
     # A mitochondrial genome has no member source.
     sources = {manifest["references"][bundle]["members"] for bundle in bundles}
     sources.discard(None)
     for source in sorted(sources - {"blast"}):
-        run("members.py", source)
+        step("members", jobs.members, source)
     if "blast" in sources:
         # BLAST searches the proteins of the human reference too.
-        run("download.py", manifest["blast"]["human"])
-        run("members.py", "blast", *bundles)
-    run("build.py", *bundles)
-    run("fixture.py", *bundles)
-    run("fixture.py", "--merge")
+        step("download", jobs.download, [manifest["blast"]["human"]])
+        step("members", jobs.members, "blast", bundles)
+    step("build", jobs.build, bundles)
+    step("fixture", jobs.fixture, bundles)
+    out = common.ROOT / "fixture" / "genomes.tsv"
+    print(f"{out}: {merge(out)} genes")
 
     results = check.check(manifest, bundles)
     print()

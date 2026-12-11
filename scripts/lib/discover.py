@@ -99,3 +99,18 @@ def pending(target: str, manifest: dict) -> dict[str, list[str]]:
         if bundle not in known or not (common.ROOT / "bundles" / bundle).is_dir():
             found[accession] = [bundle]
     return found
+
+
+def add_target(target: str) -> list[str]:
+    """Add the unfinished bundles of a target. Return those references/ holds.
+
+    add.new_entries writes nothing for a bundle it cannot place. Such a
+    bundle stays out of the list.
+    """
+    wanted = pending(target, common.load_manifest())
+    if not wanted:
+        print("Nothing to add.")
+        return []
+    add.save(add.new_entries(common.load_manifest(), list(wanted)))
+    known = set(common.load_manifest()["references"])
+    return [bundle for found in wanted.values() for bundle in found if bundle in known]
