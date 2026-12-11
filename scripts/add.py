@@ -64,14 +64,11 @@ import sys
 import time
 import urllib.error
 import urllib.request
-from pathlib import Path
 
 from ruamel.yaml.comments import CommentedMap, CommentedSeq
 from ruamel.yaml.scalarstring import DoubleQuotedScalarString
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import common  # noqa: E402
+import common
 
 DATASETS = "https://api.ncbi.nlm.nih.gov/datasets/v2"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"

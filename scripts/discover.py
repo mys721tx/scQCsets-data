@@ -22,12 +22,9 @@ examples:
 
 import json
 import sys
-from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import add  # noqa: E402
-import common  # noqa: E402
+import add
+import common
 
 TAXON = (
     "{}/genome/taxon/{}/dataset_report?filters.assembly_source=refseq"

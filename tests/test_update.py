@@ -34,7 +34,7 @@ def test_add_only_prints_the_bundles(root, monkeypatch, capsys):
         (root / "references" / "G" / "A.yaml").write_text("files: {}\n")
 
     monkeypatch.setattr(update, "run", run)
-    monkeypatch.setattr(update.sys, "argv", ["update.py", "--add-only", "9606"])
+    monkeypatch.setattr("sys.argv", ["update.py", "--add-only", "9606"])
     update.main()
     assert ran == ["add.py"]
     assert capsys.readouterr().out.splitlines()[-1] == "Bundles: G/A"
@@ -57,7 +57,7 @@ def test_run_writes_the_fixture(root, monkeypatch, capsys):
 
     monkeypatch.setattr(update, "run", run)
     monkeypatch.setattr(update.check, "check", lambda manifest, bundles: [])
-    monkeypatch.setattr(update.sys, "argv", ["update.py", "9606"])
+    monkeypatch.setattr("sys.argv", ["update.py", "9606"])
     update.main()
     assert ran[-3:] == ["build.py G/A", "fixture.py G/A", "fixture.py --merge"]
     assert "fixture/genomes.tsv" in capsys.readouterr().out.splitlines()[-1]

@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import zipfile
 
+import pytest
+
 import common
 import members
-import pytest
 from conftest import gff, write_gz
 
 HEADER = (

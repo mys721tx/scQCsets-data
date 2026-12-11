@@ -104,13 +104,10 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import common  # noqa: E402
-import members  # noqa: E402
-from common import clock, log  # noqa: E402
-
-import fixture  # noqa: E402
+import common
+import fixture
+import members
+from common import clock, log
 
 SCRIPTS = Path(__file__).resolve().parent
 STATUS_HEADER = ["taxid", "name", "clade", "status", "seconds", "bundles", "ended"]

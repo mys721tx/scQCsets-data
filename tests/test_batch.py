@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import argparse
 
+import pytest
+
 import batch
 import common
-import pytest
 
 SURVEY = (
     "species_taxid\tname\tclade\tensembl\trapid_release\trefseq"

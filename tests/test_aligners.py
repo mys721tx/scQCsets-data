@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import subprocess
 
+import pytest
+
 import aligners
 import members
-import pytest
 
 
 def test_aligner(tmp_path):

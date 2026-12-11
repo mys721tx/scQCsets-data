@@ -38,8 +38,6 @@ from pathlib import Path
 
 from ruamel.yaml.scalarstring import DoubleQuotedScalarString
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
 from common import RAW, load_manifest, local_path, parser, save_manifest
 
 ATTEMPTS = 10

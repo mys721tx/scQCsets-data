@@ -41,14 +41,11 @@ examples:
 
 import hashlib
 import re
-import sys
 from collections import defaultdict
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import common  # noqa: E402
-from build import (  # noqa: E402
+import common
+from build import (
     GENE_TYPES,
     GTF_BIOTYPE,
     GTF_ID,

@@ -40,17 +40,14 @@ examples:
 
 import os
 import subprocess
-import sys
 import tempfile
 import time
 from collections import Counter
 from collections.abc import Iterator
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import members  # noqa: E402
-from common import load_manifest, log, parser, read_tsv, write_tsv  # noqa: E402
+import members
+from common import load_manifest, log, parser, read_tsv, write_tsv
 
 DEFAULT = [
     "blast",
