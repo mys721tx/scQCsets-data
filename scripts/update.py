@@ -35,9 +35,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-import check
 import discover
-from lib import common
+from lib import check, common
 
 SCRIPTS = Path(__file__).resolve().parent
 
