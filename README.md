@@ -31,7 +31,9 @@ repository root:
 2. `uv run scripts/members.py hgnc` and `uv run scripts/members.py mgi`
    refresh the HGNC and MGI snapshots. The sources rgd, zfin, xenbase,
    flybase, wormbase, and sgd project them onto rat, zebrafish,
-   Xenopus, fly, worm, and yeast with Alliance orthology. The source
+   Xenopus, fly, worm, and yeast with Alliance orthology. The yeast
+   mitoribosome comes from Complex Portal instead. Orthology misses its
+   subunits without a human ortholog. The source
    arabidopsis takes the ribosomal proteins of Arabidopsis thaliana from
    the tables of Lan et al. 2022 and Waltz et al. 2019. Run
    `uv run scripts/members.py SOURCE` for each.

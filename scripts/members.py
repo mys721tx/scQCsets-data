@@ -24,7 +24,12 @@ sources:
          references whose members are SOURCE. Every pair of a human
          member with a gene of those species is kept. The last four
          columns are the Alliance support counts and best-score flags.
-         The flags are read from the human side.
+         The flags are read from the human side. A source can name
+         Complex Portal complexes for a category. Their members then
+         replace the orthologs. sgd takes the yeast mitoribosome that
+         way. Orthology misses the subunits without a human ortholog.
+         A member keeps its ortholog rows. A member without one gets a
+         row of its own. The complex column names its complex.
   arabidopsis
          Writes arabidopsis/CATEGORY.tsv from published tables. Table S4
          of Lan et al. 2022 lists the cytoplasmic ribosomal proteins of
@@ -311,6 +316,42 @@ def after_header(rows: list[list[str]], first: str) -> list[list[str]]:
         if row and row[0] == first:
             return rows[number + 1 :]
     raise ValueError(f"no header row starts with {first}")
+
+
+def complex_members(manifest: dict, complexes: list[str]) -> dict[str, str]:
+    """Return the SGD ID and complex of each protein in some yeast complexes.
+
+    Complex Portal lists the UniProt accessions of each complex. The SGD
+    cross-references map them to SGD IDs. RNA members are left out.
+    """
+    resources = manifest["resources"]
+    sgd = {}
+    for line in read_lines(resources["sgd_dbxref"]):
+        field = line.rstrip("\n").split("\t")
+        if len(field) > 4 and field[1] == "UniProtKB":
+            sgd[field[0]] = field[4]
+    genes = {}
+    for line in read_lines(resources["complex_portal_yeast"]):
+        field = line.rstrip("\n").split("\t")
+        if field[0] in complexes:
+            for member in field[4].split("|"):
+                accession = member.split("(")[0]
+                if accession in sgd:
+                    genes[sgd[accession]] = field[0]
+    return genes
+
+
+def with_complexes(rows: list[tuple], genes: dict[str, str]) -> list[tuple]:
+    """Return the ortholog rows of complex members. The members without one follow.
+
+    Each row gains the complex of its gene.
+    """
+    kept = [row + (genes[row[0]],) for row in rows if row[0] in genes]
+    paired = {row[0] for row in kept}
+    kept += [
+        (gene, "", "", "", "", "", genes[gene]) for gene in genes if gene not in paired
+    ]
+    return sorted(kept, key=lambda row: "\t".join(row))
 
 
 def arabidopsis_genes(manifest: dict) -> dict[str, tuple[str, str]]:
@@ -884,7 +925,13 @@ def main() -> None:
             orthology = local_path(manifest["resources"]["alliance_orthology"])
             column, rows = alliance_members(orthology, taxids, members)
             header = (column, "hgnc_id", "AlgorithmsMatch", "OutOfAlgorithms")
-            write_tsv(out, header + ("IsBestScore", "IsBestRevScore"), rows)
+            header += ("IsBestScore", "IsBestRevScore")
+            complexes = manifest["members"][args.source].get("complexes") or {}
+            if category in complexes:
+                genes = complex_members(manifest, list(complexes[category]))
+                rows = with_complexes(rows, genes)
+                header += ("complex",)
+            write_tsv(out, header, rows)
         print(out)
 
 

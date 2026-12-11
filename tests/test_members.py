@@ -410,6 +410,41 @@ def test_ribosomal_family(names, found):
     assert members.RIBOSOMAL_FAMILY.findall(names) == found
 
 
+def test_complex_members(root):
+    (root / "raw" / "dbxref.tab").write_text(
+        "P1\tUniProtKB\tUniProtKB ID\tYAL001C\tS000000001\t\n"
+        "P2\tUniProtKB\tUniProtKB ID\tYAL002W\tS000000002\t\n"
+        "P3\tUniProtKB\tUniProtKB ID\tYAL003W\tS000000003\t\n"
+        "X1\tGenBank/EMBL/DDBJ\tDNA version ID\tYAL001C\tS000000001\t\n"
+    )
+    (root / "raw" / "cpx.tsv").write_text(
+        "#Complex ac\tRecommended name\tAliases\tTaxonomy\tIdentifiers\n"
+        "CPX-1\tlarge\t-\t559292\tP1(1)|URS0001_559292(1)\n"
+        "CPX-2\tsmall\t-\t559292\tP2(1)|P9(1)\n"
+        "CPX-3\tother\t-\t559292\tP3(1)\n"
+    )
+    manifest = {
+        "resources": {
+            "sgd_dbxref": {"url": "https://x/dbxref.tab"},
+            "complex_portal_yeast": {"url": "https://x/cpx.tsv"},
+        }
+    }
+    genes = members.complex_members(manifest, ["CPX-1", "CPX-2"])
+    assert genes == {"S000000001": "CPX-1", "S000000002": "CPX-2"}
+    # S000000003 is an ortholog outside the complexes. S000000002 has no
+    # ortholog.
+    rows = [
+        ("S000000001", "HGNC:1", "5", "9", "Yes", "Yes"),
+        ("S000000001", "HGNC:2", "1", "9", "No", "No"),
+        ("S000000003", "HGNC:3", "9", "9", "Yes", "Yes"),
+    ]
+    assert members.with_complexes(rows, genes) == [
+        ("S000000001", "HGNC:1", "5", "9", "Yes", "Yes", "CPX-1"),
+        ("S000000001", "HGNC:2", "1", "9", "No", "No", "CPX-1"),
+        ("S000000002", "", "", "", "", "", "CPX-2"),
+    ]
+
+
 def test_arabidopsis_genes(root):
     lan = xlsx(
         root / "raw" / "lan.xlsx",

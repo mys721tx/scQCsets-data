@@ -43,9 +43,11 @@ categories:
 # The sources of members and the pattern of their IDs in an annotation. A
 # reference names its source in members. An alliance source takes the
 # orthologs of the HGNC members from the Alliance file. Its species are
-# those of the references that name it. The arabidopsis source takes
-# published tables of Arabidopsis ribosomal proteins. taxa lists the NCBI
-# taxa that scripts/add.py gives each source. Other taxa get blast.
+# those of the references that name it. complexes names the Complex
+# Portal complexes that list a category instead. The arabidopsis source
+# takes published tables of Arabidopsis ribosomal proteins. taxa lists
+# the NCBI taxa that scripts/add.py gives each source. Other taxa get
+# blast.
 members:
   hgnc:
     taxa: [9606]
@@ -77,6 +79,11 @@ members:
     alliance: true
     taxa: [4932, 559292]
     pattern: '(?<=:)S[0-9]{9}'
+    # Orthology misses the yeast mitoribosome proteins without a human
+    # ortholog. Complex Portal lists all of them. The members of these
+    # complexes replace the orthologs in the category.
+    complexes:
+      mito_ribosomal: [CPX-1602, CPX-1603]
   arabidopsis:
     taxa: [3702]
     pattern: '(?<=TAIR:)AT[1-5CM]G[0-9]{5}|(?<=gene_id=)AT[1-5CM]G[0-9]{5}'
@@ -185,3 +192,16 @@ resources:
     sha256: be81f59866672662e750349e280e7fcbc8867d97236c637555a5c6db1a83f00f
     md5: 6ce959502204720b0f53e105e2fa401e
     retrieved: "2026-12-09"
+  complex_portal_yeast:
+    url: https://ftp.ebi.ac.uk/pub/databases/intact/complex/current/complextab/559292.tsv
+    file: complexportal_559292.tsv
+    citation: Meldal et al. 2022, Nucleic Acids Res 50:D578-D586, doi:10.1093/nar/gkab991
+    sha256: c104ffe324f69c3e9820e9b7ab9b648cd7177b390e402529ed7446ae59ab7ec5
+    md5: d64f39bf37fec1d6054e025f244f10a7
+    retrieved: "2026-12-10"
+  sgd_dbxref:
+    url: https://downloads.yeastgenome.org/curation/chromosomal_feature/dbxref.tab
+    file: sgd_dbxref.tab
+    sha256: e48cc1c7afa0e8b059f0b68d0fb8e6e6db3b0107c109ae8ce84364c145b13a4e
+    md5: d1e0a99005b68561c38ff8ec3b050fb8
+    retrieved: "2026-12-10"
