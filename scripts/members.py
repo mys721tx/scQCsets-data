@@ -143,7 +143,7 @@ from Bio.Seq import Seq
 from Bio.SeqIO.FastaIO import SimpleFastaParser
 from Bio.SeqRecord import SeqRecord
 
-from build import GENE_TYPES, gff3_gene
+from lib.build import GENE_TYPES, gff3_gene
 from lib.common import (
     ERRORS,
     ROOT,

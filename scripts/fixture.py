@@ -44,7 +44,8 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
-from build import (
+from lib import common
+from lib.build import (
     GENE_TYPES,
     GTF_BIOTYPE,
     GTF_ID,
@@ -52,7 +53,6 @@ from build import (
     gff3_gene,
     target_gene,
 )
-from lib import common
 
 PARTS = common.RAW / "fixture"
 LOOKALIKE = re.compile(r"^(mt[-:]|rp[ls]|mrp[ls]|hb[a-z])", re.IGNORECASE)
