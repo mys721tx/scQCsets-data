@@ -8,7 +8,7 @@ def test_introns():
 
 
 def test_residue_map():
-    # The member has an extra residue, then a gap against the human protein.
+    # The member has an extra residue and then a gap against the reference protein.
     assert retro.residue_map(1, 5, "AB-CD", "A-XCD") == {1: 5, 3: 7, 4: 8}
 
 
@@ -57,3 +57,30 @@ def test_lookup():
     assert retro.lookup(exons, "XP_1.1") == [3]
     assert retro.lookup(exons, "ENSP1.4") == [6]
     assert retro.lookup(exons, "XP_2.1") is None
+
+
+def test_species_parents():
+    family = {g: ("6125", "RPL5") for g in ("real", "copy", "tie", "single")}
+    best = {
+        "real": ("A" * 297, [30] * 8),
+        "copy": ("A" * 297, [891]),
+        "tie": ("A" * 320, [30] * 8),
+        "single": ("A" * 297, [891]),
+    }
+    score = {"real": 600.0, "copy": 610.0, "tie": 590.0, "single": 500.0}
+    # The most coding exons win over a higher score.
+    assert retro.species_parents(best, family, score) == {"6125": "real"}
+    # A tie in exons goes to the higher score.
+    score["tie"] = 605.0
+    assert retro.species_parents(best, family, score) == {"6125": "tie"}
+    # A family with only one-exon members has no parent.
+    assert retro.species_parents({"copy": best["copy"]}, family, score) == {}
+
+
+def test_measure_length():
+    parent = ("A" * 200, [90, 90, 120, 300])
+    # A full copy of a 100-residue protein covers half of a 200-residue model.
+    measures = retro.measure(row("A" * 100, "A" * 100), [300], parent)
+    assert measures[1] == 0.5
+    # Against the 100-residue reference protein it covers all of it.
+    assert retro.measure(row("A" * 100, "A" * 100), [300], parent, 100)[1] == 1.0
