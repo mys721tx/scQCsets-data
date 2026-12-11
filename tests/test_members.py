@@ -4,9 +4,8 @@ import zipfile
 
 import pytest
 
-import members
 from conftest import gff, write_gz
-from lib import common
+from lib import common, members
 
 HEADER = (
     "Gene1ID\tGene1Symbol\tGene1SpeciesTaxonID\tGene1SpeciesName\tGene2ID"
