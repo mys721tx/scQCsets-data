@@ -1,0 +1,5 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+309338645	LOC309338645	protein_coding	6160	RPL31	309339704	0.872	1.000	125	2	0	1	processed
+309343303	LOC309343303	protein_coding	6170	RPL39	309334260	0.980	1.000	51	1	0	0	processed
+309352406	LOC309352406	protein_coding	6231	RPS26	309335087	1.000	1.000	115	2	0	0	processed
+309334331	LOC309334331	protein_coding	6136	RPL12	309333695	0.691	0.842	139	4	1	2	partial

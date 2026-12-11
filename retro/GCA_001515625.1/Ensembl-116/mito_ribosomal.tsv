@@ -1,0 +1,5 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+ENSSRHG00000033206	mrps31	protein_coding	10240	MRPS31	ENSSRHG00000025818	0.872	1.000	362	3	4	1	partial
+ENSSRHG00000026069	mrps9	protein_coding	64965	MRPS9	ENSSRHG00000042651	0.857	1.000	389	2	9	1	partial
+ENSSRHG00000035054		protein_coding	55037	PTCD3	ENSSRHG00000038677	0.827	1.000	668	6	17	2	partial
+ENSSRHG00000023955		protein_coding	51073	MRPL4	ENSSRHG00000029364	0.921	1.000	301	2	6	1	partial

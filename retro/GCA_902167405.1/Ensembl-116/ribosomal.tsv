@@ -1,0 +1,4 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+ENSGMOG00000022399		protein_coding	6133	RPL9	ENSGMOG00000001002	0.981	0.589	113	2	0	1	processed
+ENSGMOG00000027821		protein_coding	6133	RPL9	ENSGMOG00000001002	0.947	0.589	113	2	0	1	processed
+ENSGMOG00000033837	RPSA	protein_coding	3921	RPSA	ENSGMOG00000011219	0.912	1.000	300	2	4	1	partial
