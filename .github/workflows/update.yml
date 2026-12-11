@@ -103,14 +103,7 @@ jobs:
             bundles/${{ matrix.bundle }}/
             blast/${{ matrix.bundle }}/
             raw/fixture/${{ matrix.bundle }}.tsv
-            hgnc/
-            mgi/
-            rgd/
-            zfin/
-            xenbase/
-            flybase/
-            wormbase/
-            sgd/
+            ground_truth/
           if-no-files-found: ignore
 
   pr:
@@ -148,11 +141,4 @@ jobs:
             bundles/
             blast/
             fixture/
-            hgnc/
-            mgi/
-            rgd/
-            zfin/
-            xenbase/
-            flybase/
-            wormbase/
-            sgd/
+            ground_truth/

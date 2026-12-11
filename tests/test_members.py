@@ -51,14 +51,29 @@ def test_alliance_members(tmp_path):
         + pair("HGNC:1", 9606, "MGI:5", 10090)
         + pair("HGNC:2", 9606, "ZFIN:ZDB-GENE-3-3", 7955),
     )
-    column, rows = members.alliance_members(path, {7955}, {"HGNC:1"})
-    assert column == "zfin_id"
+    rows = members.alliance_members(path, {7955}, {"HGNC:1"})
     assert rows == [
         ("ZDB-GENE-1-1", "HGNC:1", "9", "10", "Yes", "No"),
         ("ZDB-GENE-2-2", "HGNC:1", "9", "10", "Yes", "No"),
     ]
-    column, rows = members.alliance_members(path, {10090}, {"HGNC:1"})
-    assert (column, rows[0][0]) == ("mgi_id", "MGI:5")
+    rows = members.alliance_members(path, {10090}, {"HGNC:1"})
+    assert rows[0][0] == "MGI:5"
+
+
+def test_alliance_truth():
+    rows = members.alliance_truth(
+        [
+            ("S1", "HGNC:1", "4", "9", "Yes", "No", "CPX-1"),
+            ("S2", "", "", "", "", "", "CPX-2"),
+            ("ZDB-GENE-1-1", "HGNC:2", "9", "10", "Yes", "Yes"),
+        ]
+    )
+    named = [dict(zip(common.TRUTH_HEADER, row, strict=True)) for row in rows]
+    assert named[0]["evidence"] == "alliance"
+    assert named[0]["algorithms_match"] == "4"
+    assert named[0]["complex"] == "CPX-1"
+    assert (named[1]["hgnc_id"], named[1]["evidence"]) == ("", "complex_portal")
+    assert (named[2]["is_best_rev_score"], named[2]["complex"]) == ("Yes", "")
 
 
 def test_proteome_refseq(root):

@@ -9,8 +9,10 @@ Each list is a TSV with the columns gene_id, Name, and biotype.
 A mito list holds every gene on the sequence the bundle names as mito.
 
 The other lists take their members from a snapshot. The bundle names
-the snapshot directory. It is hgnc/, mgi/, the directory of an Alliance
-source, or blast/BUNDLE/. Run members.py to refresh them.
+the source of the snapshot. A curated source keeps its ground truth in
+ground_truth/SOURCE/. It is hgnc, mgi, an Alliance source, or
+arabidopsis. A blast source keeps its snapshots in blast/BUNDLE/. Run
+members.py to refresh them.
 
 A blast snapshot holds gene IDs of the bundle itself. The other
 snapshots hold IDs of their source. The members table of
@@ -58,6 +60,7 @@ from common import (
     parser,
     read_lines,
     read_tsv,
+    truth_path,
     write_tsv,
 )
 
@@ -148,7 +151,7 @@ def build(bundle: str, manifest: dict, out: Path) -> None:
             path = ROOT / "blast" / bundle / f"{category}.tsv"
             ids[category] = {row[0] for row in read_tsv(path)}
         else:
-            path = ROOT / members / f"{category}.tsv"
+            path = truth_path(members, category)
             pattern = re.compile(manifest["members"][members]["pattern"])
             xref[category] = {row[0] for row in read_tsv(path)}
     primary = set()
