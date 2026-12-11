@@ -47,7 +47,7 @@ from collections.abc import Iterator
 from pathlib import Path
 
 import members
-from common import load_manifest, log, parser, read_tsv, write_tsv
+from lib.common import load_manifest, log, parser, read_tsv, write_tsv
 
 DEFAULT = [
     "blast",

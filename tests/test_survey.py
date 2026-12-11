@@ -2,9 +2,6 @@
 import io
 import tarfile
 
-import pycurl
-import pytest
-
 import survey
 
 # 1 root, 2759 Eukaryota, 2 Bacteria, 40674 Mammalia, 9606 Homo sapiens,
@@ -130,22 +127,3 @@ def test_download(tmp_path, monkeypatch, capsys):
     assert "fetched taxdump.tar.gz (1.0 MB in 0m00s)" in err
     assert (tmp_path / "taxdump.tar.gz").stat().st_size == 10**6
     assert not list(tmp_path.glob("*.part"))
-
-
-def test_fetch(tmp_path, monkeypatch, capsys):
-    source = tmp_path / "source.txt"
-    source.write_bytes(b"genomes\n" * 100_000)
-    target = tmp_path / "target.txt"
-    target.write_bytes(b"stale")
-    monkeypatch.setattr(survey, "PROGRESS", 0)
-    survey.fetch(source.as_uri(), target)
-    assert target.read_bytes() == source.read_bytes()
-    assert "target.txt" in capsys.readouterr().err
-
-
-def test_fetch_fails(tmp_path, monkeypatch, capsys):
-    monkeypatch.setattr(survey, "ATTEMPTS", 2)
-    monkeypatch.setattr(survey.time, "sleep", lambda seconds: None)
-    with pytest.raises(pycurl.error):
-        survey.fetch((tmp_path / "missing").as_uri(), tmp_path / "target.txt")
-    assert "attempt 1 failed at 0.0 MB" in capsys.readouterr().err

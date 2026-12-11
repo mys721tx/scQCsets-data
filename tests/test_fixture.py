@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-import common
 import fixture
+from lib import common
 
 HEADER = "\t".join(fixture.HEADER) + "\n"
 

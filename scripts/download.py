@@ -4,11 +4,10 @@
 A file in raw/ is kept when its sha256 matches the manifest. Any other
 file is downloaded.
 
-A transfer can stop before the length the server announced. It then
-resumes where it stopped. Each file gets up to ten attempts.
-
-The wait between attempts doubles from 2 seconds up to 5 minutes. A
-server that refuses or cuts connections for a while is then waited out.
+lib/net.py fetches each file. A transfer that stops early resumes where it
+stopped. Each file gets up to ten attempts. The wait between attempts
+doubles from 2 seconds up to 5 minutes. A server that refuses or cuts
+connections for a while is then waited out.
 
 A download must match the sha256 in the manifest. A mismatched download
 is deleted.
@@ -38,26 +37,15 @@ examples:
 
 import datetime
 import hashlib
-import http.client
 import json
 import os
-import shutil
 import sys
-import time
-import urllib.request
 from pathlib import Path
 
 from ruamel.yaml.scalarstring import DoubleQuotedScalarString
 
-from common import RAW, load_manifest, local_path, parser, save_manifest
-
-ATTEMPTS = 10
-LONGEST_WAIT = 300
-
-
-def wait(attempt: int) -> int:
-    """Return the seconds to wait after an attempt."""
-    return min(2**attempt, LONGEST_WAIT)
+from lib.common import RAW, load_manifest, local_path, parser, save_manifest
+from lib.net import fetch
 
 
 def digest(path: Path, algorithm: str) -> str:
@@ -75,44 +63,6 @@ def drop_keys(path: Path, keys: list[str]) -> None:
         data.pop(key, None)
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
     path.write_text(text, encoding="utf-8")
-
-
-def fetch(url: str, path: Path, accept: str | None = None) -> None:
-    """Download a URL to a path.
-
-    urllib reads a connection that closes early as a complete file. The
-    size is checked against the length the server announced. A short
-    transfer resumes with an HTTP range request. A chunked answer that
-    stops early raises an error. It is fetched again.
-    """
-    path.write_bytes(b"")
-    total = None
-    for attempt in range(1, ATTEMPTS + 1):
-        have = path.stat().st_size
-        headers = {"Range": f"bytes={have}-"} if have else {}
-        if accept:
-            headers["Accept"] = accept
-        try:
-            request = urllib.request.Request(url, headers=headers)
-            with urllib.request.urlopen(request, timeout=120) as response:
-                if response.status == 206:
-                    mode = "ab"
-                    total = int(response.headers["Content-Range"].rsplit("/", 1)[1])
-                else:
-                    mode = "wb"
-                    length = response.headers.get("Content-Length")
-                    total = int(length) if length else None
-                with open(path, mode) as handle:
-                    shutil.copyfileobj(response, handle)
-        except (OSError, http.client.HTTPException):
-            if attempt == ATTEMPTS:
-                raise
-            time.sleep(wait(attempt))
-            continue
-        if total is None or path.stat().st_size == total:
-            return
-        time.sleep(wait(attempt))
-    raise OSError(f"{url} stopped at {path.stat().st_size} of {total} bytes")
 
 
 def main() -> None:

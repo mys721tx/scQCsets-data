@@ -18,7 +18,7 @@ both. The summary is also printed.
 
 --cached reuses the files in raw/survey/ instead of downloading them.
 
-libcurl downloads the files. A failed transfer resumes where it stopped.
+lib/net.py downloads the files. A failed transfer resumes where it stopped.
 Each file gets up to ten attempts.
 
 Progress goes to stderr. Each line starts with the time since the start.
@@ -38,9 +38,8 @@ from collections import Counter
 from collections.abc import Iterable, Iterator
 from pathlib import Path
 
-import pycurl
-
-from common import RAW, ROOT, clock, log, parser, write_tsv
+from lib.common import RAW, ROOT, clock, log, parser, write_tsv
+from lib.net import fetch, megabytes
 
 SOURCES = {
     "ensembl.txt": "https://ftp.ensembl.org/pub/current/species_EnsemblVertebrates.txt",
@@ -48,16 +47,6 @@ SOURCES = {
     "assembly_summary_refseq.txt": "https://ftp.ncbi.nlm.nih.gov/genomes/refseq/assembly_summary_refseq.txt",
     "taxdump.tar.gz": "https://ftp.ncbi.nlm.nih.gov/pub/taxonomy/taxdump.tar.gz",
 }
-
-# Seconds between the progress reports of a download.
-PROGRESS = 15
-
-ATTEMPTS = 10
-
-# A transfer slower than LOW_SPEED bytes a second for LOW_TIME seconds
-# fails. It then resumes.
-LOW_SPEED = 1024
-LOW_TIME = 60
 
 EUKARYOTA = 2759
 
@@ -167,8 +156,11 @@ def refseq_genomes(lines: Iterable[str]) -> Iterator[tuple[int, str, bool, bool]
     for row in csv.reader(lines, delimiter="\t"):
         if not row or row[0].startswith("#") or row[10] != "latest":
             continue
-        yield int(row[6]), row[0], row[4] == "reference genome", (
-            "NCBI RefSeq" in row[31]
+        yield (
+            int(row[6]),
+            row[0],
+            row[4] == "reference genome",
+            ("NCBI RefSeq" in row[31]),
         )
 
 
@@ -248,68 +240,8 @@ class Survey:
         ]
 
 
-def megabytes(path: Path) -> str:
-    size = path.stat().st_size if path.exists() else 0
-    return f"{size / 1e6:.1f} MB"
-
-
-def reporter(path: Path, offset: int):
-    """Return a libcurl progress callback that logs every PROGRESS seconds.
-
-    libcurl counts the bytes of this attempt. The offset adds the bytes
-    of the earlier attempts.
-    """
-    last = time.monotonic()
-
-    def progress(total, now, _up_total, _up_now):
-        nonlocal last
-        if time.monotonic() - last < PROGRESS:
-            return 0
-        last = time.monotonic()
-        have = (offset + now) / 1e6
-        if total:
-            log(f"  {path.name} {have:.1f} of {(offset + total) / 1e6:.1f} MB")
-        else:
-            log(f"  {path.name} {have:.1f} MB so far")
-        return 0
-
-    return progress
-
-
-def fetch(url: str, path: Path) -> None:
-    """Download a URL to a path with libcurl.
-
-    libcurl fails a transfer that ends short of its announced length. The
-    next attempt resumes from the end of the file. A server that ignores
-    the range makes the next attempt start over.
-    """
-    path.write_bytes(b"")
-    for attempt in range(1, ATTEMPTS + 1):
-        offset = path.stat().st_size
-        curl = pycurl.Curl()
-        try:
-            with open(path, "ab") as handle:
-                curl.setopt(pycurl.URL, url)
-                curl.setopt(pycurl.WRITEDATA, handle)
-                curl.setopt(pycurl.FOLLOWLOCATION, True)
-                curl.setopt(pycurl.FAILONERROR, True)
-                curl.setopt(pycurl.RESUME_FROM_LARGE, offset)
-                curl.setopt(pycurl.LOW_SPEED_LIMIT, LOW_SPEED)
-                curl.setopt(pycurl.LOW_SPEED_TIME, LOW_TIME)
-                curl.setopt(pycurl.NOPROGRESS, False)
-                curl.setopt(pycurl.XFERINFOFUNCTION, reporter(path, offset))
-                curl.perform()
-            return
-        except pycurl.error as error:
-            code, message = error.args
-            if attempt == ATTEMPTS:
-                raise
-            if code == pycurl.E_RANGE_ERROR:
-                path.write_bytes(b"")
-            log(f"  attempt {attempt} failed at {megabytes(path)}. {message}")
-        finally:
-            curl.close()
-        time.sleep(attempt)
+def size(path: Path) -> str:
+    return megabytes(path.stat().st_size if path.exists() else 0)
 
 
 def download(directory: Path, cached: bool) -> None:
@@ -318,7 +250,7 @@ def download(directory: Path, cached: bool) -> None:
         path = directory / name
         step = f"download {number}/{len(SOURCES)}"
         if cached and path.exists():
-            log(f"{step} cached {name} ({megabytes(path)})")
+            log(f"{step} cached {name} ({size(path)})")
             continue
         log(f"{step} fetching {url}")
         part = path.with_name(f"{name}.{os.getpid()}.part")
@@ -326,7 +258,7 @@ def download(directory: Path, cached: bool) -> None:
         fetch(url, part)
         part.replace(path)
         seconds = time.monotonic() - began
-        log(f"{step} fetched {name} ({megabytes(path)} in {clock(seconds)})")
+        log(f"{step} fetched {name} ({size(path)} in {clock(seconds)})")
 
 
 def tally(result: Survey, taxa: Iterable[int], column: str, name: str) -> None:

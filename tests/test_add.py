@@ -1,12 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import io
 import json
-import urllib.error
 
 import pytest
 
 import add
-import common
+from lib import common, net
 
 REPORT = {
     "accession": "GCF_000002035.6",
@@ -65,7 +64,7 @@ PAGES = {
 def network(monkeypatch):
     def fake(url, attempts=6):
         if url not in PAGES:
-            raise urllib.error.HTTPError(url, 404, "Not Found", {}, None)
+            raise net.Error(url, "Not Found", code=404)
         return PAGES[url].encode()
 
     monkeypatch.setattr(add, "get", fake)
@@ -322,19 +321,6 @@ def test_release_of_an_older_version_is_skipped(network, monkeypatch):
     monkeypatch.setitem(PAGES, RS, f'<a href="{old}_genomic.gff.gz">x</a>')
     monkeypatch.setitem(PAGES, latest, f'<a href="{PREFIX}/">x</a>')
     assert add.refseq_directory(REPORT) == (folder, False)
-
-
-def test_get_waits_longer_after_each_refusal(monkeypatch):
-    waits = []
-    monkeypatch.setattr(add.time, "sleep", waits.append)
-
-    def refuse(request, timeout):
-        raise urllib.error.URLError(ConnectionRefusedError(111, "refused"))
-
-    monkeypatch.setattr(add.urllib.request, "urlopen", refuse)
-    with pytest.raises(urllib.error.URLError):
-        add.get("https://h/x", attempts=7)
-    assert waits == [2, 4, 8, 16, 32, 60]
 
 
 def test_with_reference():

@@ -104,10 +104,10 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 
-import common
 import fixture
 import members
-from common import clock, log
+from lib import common
+from lib.common import clock, log
 
 SCRIPTS = Path(__file__).resolve().parent
 STATUS_HEADER = ["taxid", "name", "clade", "status", "seconds", "bundles", "ended"]

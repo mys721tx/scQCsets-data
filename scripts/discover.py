@@ -24,7 +24,7 @@ import json
 import sys
 
 import add
-import common
+from lib import common
 
 TAXON = (
     "{}/genome/taxon/{}/dataset_report?filters.assembly_source=refseq"

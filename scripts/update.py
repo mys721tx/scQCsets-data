@@ -36,8 +36,8 @@ import sys
 from pathlib import Path
 
 import check
-import common
 import discover
+from lib import common
 
 SCRIPTS = Path(__file__).resolve().parent
 
