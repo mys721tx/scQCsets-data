@@ -4,7 +4,7 @@ import subprocess
 import pytest
 
 import aligners
-import members
+from lib import members
 
 
 def test_aligner(tmp_path):

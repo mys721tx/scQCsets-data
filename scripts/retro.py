@@ -83,7 +83,7 @@ from urllib.parse import unquote
 
 from Bio.SeqIO.FastaIO import SimpleFastaParser
 
-import members
+from lib import members
 from lib.common import (
     RAW,
     ROOT,

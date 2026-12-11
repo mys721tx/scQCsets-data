@@ -3,8 +3,7 @@ import gzip
 
 import pytest
 
-import members
-from lib import build, common
+from lib import build, common, members
 
 
 @pytest.fixture

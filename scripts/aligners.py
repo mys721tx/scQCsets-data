@@ -46,7 +46,7 @@ from collections import Counter
 from collections.abc import Iterator
 from pathlib import Path
 
-import members
+from lib import members
 from lib.common import load_manifest, log, parser, read_tsv, write_tsv
 
 DEFAULT = [
