@@ -19,6 +19,8 @@ dev = ["black==26.12.0", "pytest>=9.2.0", "pytest-cov>=7.1.0", "ruff==0.17.6"]
 package = false
 
 [tool.ruff]
+# Modules in scripts and tests are first party.
+src = ["scripts", "tests"]
 # pre-commit passes files by name. force-exclude keeps them under the
 # exclude settings.
 force-exclude = true

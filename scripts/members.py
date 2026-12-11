@@ -116,7 +116,6 @@ import os
 import re
 import shutil
 import subprocess
-import sys
 import tempfile
 import urllib.request
 import zipfile
@@ -128,8 +127,6 @@ from Bio import SeqIO
 from Bio.Seq import Seq
 from Bio.SeqIO.FastaIO import SimpleFastaParser
 from Bio.SeqRecord import SeqRecord
-
-sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from build import GENE_TYPES, gff3_gene
 from common import (

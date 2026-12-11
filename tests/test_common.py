@@ -1,8 +1,9 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import zipfile
 
-import common
 import pytest
+
+import common
 from conftest import write_gz
 
 

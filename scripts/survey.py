@@ -32,7 +32,6 @@ examples:
 import csv
 import io
 import os
-import sys
 import tarfile
 import time
 from collections import Counter
@@ -41,9 +40,7 @@ from pathlib import Path
 
 import pycurl
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-from common import RAW, ROOT, clock, log, parser, write_tsv  # noqa: E402
+from common import RAW, ROOT, clock, log, parser, write_tsv
 
 SOURCES = {
     "ensembl.txt": "https://ftp.ensembl.org/pub/current/species_EnsemblVertebrates.txt",

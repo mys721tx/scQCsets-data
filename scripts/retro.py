@@ -76,7 +76,6 @@ examples:
 import os
 import re
 import subprocess
-import sys
 import tempfile
 from collections import defaultdict
 from pathlib import Path
@@ -84,9 +83,7 @@ from urllib.parse import unquote
 
 from Bio.SeqIO.FastaIO import SimpleFastaParser
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import members  # noqa: E402
+import members
 from common import (
     RAW,
     ROOT,
@@ -96,7 +93,7 @@ from common import (
     read_lines,
     read_tsv,
     write_tsv,
-)  # noqa: E402
+)
 
 END = 10
 NEAR = 5

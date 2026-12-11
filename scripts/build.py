@@ -48,11 +48,8 @@ examples:
 """
 
 import re
-import sys
 from pathlib import Path
 from urllib.parse import unquote
-
-sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from common import (
     ROOT,

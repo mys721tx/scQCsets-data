@@ -1,10 +1,11 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import gzip
 
+import pytest
+
 import build
 import common
 import members
-import pytest
 
 
 @pytest.fixture

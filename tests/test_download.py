@@ -2,8 +2,9 @@
 import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-import download
 import pytest
+
+import download
 
 PAYLOAD = bytes(range(256)) * 64
 

@@ -33,9 +33,7 @@ import urllib.request
 from collections.abc import Iterable
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-
-import common  # noqa: E402
+import common
 
 DATASETS = "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/{}"
 CLASSES = ("protein_coding", "rRNA", "tRNA")

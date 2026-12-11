@@ -3,9 +3,10 @@ import io
 import json
 import urllib.error
 
+import pytest
+
 import add
 import common
-import pytest
 
 REPORT = {
     "accession": "GCF_000002035.6",

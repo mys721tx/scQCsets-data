@@ -1,9 +1,10 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import re
 
+import pytest
+
 import build
 import common
-import pytest
 from conftest import gff, write_gz
 
 # The members table of the real references.yaml.
