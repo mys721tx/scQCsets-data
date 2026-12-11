@@ -3,9 +3,8 @@ import re
 
 import pytest
 
-import build
 from conftest import gff, write_gz
-from lib import common
+from lib import build, common
 
 # The members table of the real references.yaml.
 MEMBERS = common.load_manifest()["members"]
