@@ -1,0 +1,6 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+KYUSg_chr2.15936		protein_coding	AT4G00100	RPS13A	KYUSg_chr7.18577	0.730	1.000	137	2	0	0	processed
+KYUSg_chr2.36986		protein_coding	AT3G25520	ATL5	KYUSg_chr4.34634	0.905	1.000	301	3	4	0	partial
+KYUSg_chr2.54708		protein_coding	AT1G26880	AT1G26880	KYUSg_chr5.31953	1.000	1.000	119	3	0	0	processed
+KYUSg_chr5.43456		protein_coding	AT5G22440	AT5G22440	KYUSg_chr5.43459	0.977	1.000	238	2	3	0	partial
+KYUSg_contig_2197.121		protein_coding	AT2G36170	AT2G36170	KYUSg_chr5.22297	0.604	0.828	106	1	0	0	processed

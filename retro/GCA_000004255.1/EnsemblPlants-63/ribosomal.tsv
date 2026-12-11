@@ -1,0 +1,5 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+fgenesh2_kg.3__983__AT3G09630.2		protein_coding	AT3G09630	AT3G09630	fgenesh1_pm.C_scaffold_1002787	0.770	1.000	243	4	1	0	partial
+Al_scaffold_0004_500		protein_coding	AT3G09630	AT3G09630	fgenesh1_pm.C_scaffold_1002787	0.709	0.523	127	2	0	1	processed
+fgenesh1_pm.C_scaffold_4000338		protein_coding	AT3G09630	AT3G09630	fgenesh1_pm.C_scaffold_1002787	0.743	1.000	243	4	1	1	partial
+fgenesh2_kg.7__451__AT4G36130.1		protein_coding	AT4G36130	AT4G36130	Al_scaffold_0008_538	0.685	0.752	97	2	0	0	processed

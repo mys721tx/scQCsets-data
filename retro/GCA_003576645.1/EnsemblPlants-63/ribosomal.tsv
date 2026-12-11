@@ -1,0 +1,12 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+itb10g06740		protein_coding	AT4G27090	AT4G27090	itb14g19540	0.977	0.993	133	3	0	0	processed
+itb11g22660		protein_coding	AT3G13580	AT3G13580	itb06g17060	0.996	1.000	246	5	0	0	processed
+itb14g12790		protein_coding	AT1G07770	RPS15A	itb05g03840	1.000	0.969	126	2	0	1	processed
+itb14g15770		protein_coding	AT2G37190	AT2G37190	itb02g22960	0.835	0.982	109	1	0	0	processed
+itb03g23760		protein_coding	AT2G19740	AT2G19740	itb12g20350	1.000	1.000	122	1	0	0	processed
+itb04g07860		protein_coding	AT1G43170	RP1	itb01g02350	0.811	0.527	205	2	1	0	partial
+itb04g08770		protein_coding	AT1G74270	AT1G74270	itb05g02890	0.937	1.000	126	3	0	0	processed
+itb04g19570		protein_coding	AT4G00100	RPS13A	itb11g01060	0.921	0.755	114	2	0	0	processed
+itb04g30200		protein_coding	AT2G37190	AT2G37190	itb02g22960	0.827	0.991	110	1	0	0	processed
+itb07g13050		protein_coding	AT2G37190	AT2G37190	itb02g22960	0.856	1.000	111	1	0	0	processed
+itb07g20210		protein_coding	AT1G43170	RP1	itb01g02350	0.803	0.527	205	2	1	0	partial

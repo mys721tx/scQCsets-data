@@ -1,0 +1,5 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+Zm00001eb109610	rps6-2	protein_coding	AT5G10360	EMB3010	Zm00001eb327790	0.944	1.000	292	2	4	0	partial
+Zm00001eb172130		protein_coding	AT5G35530	AT5G35530	Zm00001eb327250	0.946	0.961	223	2	2	0	partial
+Zm00001eb202810		protein_coding	AT5G59240	AT5G59240	Zm00001eb155780	0.738	1.000	371	4	6	2	partial
+Zm00001eb382210		protein_coding	AT2G17360	AT2G17360	Zm00001eb098200	0.672	0.540	141	2	1	1	partial

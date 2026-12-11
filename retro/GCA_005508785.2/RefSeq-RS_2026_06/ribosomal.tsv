@@ -1,0 +1,6 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+100161103	LOC100161103	protein_coding	43349	RpL4	100167366	0.956	1.000	459	2	4	1	partial
+100166359	RpS27	protein_coding	43039	RpS27	100162990	0.671	0.988	82	1	0	0	processed
+100164159	LOC100164159	protein_coding	34420	RpS27A	100145844	0.933	1.000	150	2	0	1	processed
+103310742	LOC103310742	protein_coding	34420	RpS27A	100145844	0.933	1.000	150	2	0	0	processed
+100169273	Rpl26	protein_coding	40060	RpL26	100572810	1.000	1.000	153	2	0	1	processed

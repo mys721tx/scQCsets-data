@@ -1,0 +1,5 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+gene-Ccrd_010536		protein_coding	AT1G61580	RPL3B	gene-Ccrd_010529	0.996	1.000	803	5	5	0	partial
+gene-Ccrd_005816		protein_coding	AT1G04480	AT1G04480	gene-Ccrd_017843	0.700	1.000	140	2	0	1	processed
+gene-Ccrd_002916		protein_coding	AT5G02960	AT5G02960	gene-Ccrd_015267	0.829	1.000	205	4	0	2	processed
+gene-Ccrd_006417		protein_coding	AT3G49010	BBC1	gene-Ccrd_008143	0.925	1.000	232	2	2	1	partial

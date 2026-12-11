@@ -1,0 +1,9 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+EVM0011735		protein_coding	AT1G43170	RP1	EVM0027047	0.915	1.000	389	2	2	2	partial
+EVM0026334		protein_coding	AT3G10090	AT3G10090	EVM0004823	0.736	0.914	53	1	0	0	processed
+EVM0017357		protein_coding	AT1G61580	RPL3B	EVM0028065	0.608	0.946	368	3	1	3	partial
+EVM0019781		protein_coding	AT1G61580	RPL3B	EVM0028065	0.707	0.617	240	2	0	3	processed
+EVM0007545		protein_coding	AT2G19730	AT2G19730	EVM0029381	0.690	0.842	85	2	0	0	processed
+EVM0031774		protein_coding	AT2G42740	RPL16A	EVM0019326	0.989	0.994	180	2	1	0	partial
+EVM0016398		protein_coding	AT2G36170	AT2G36170	EVM0001324	0.794	1.000	128	2	1	2	partial
+EVM0010217		protein_coding	AT3G05560	AT3G05560	EVM0018782	0.912	1.000	102	2	0	0	processed

@@ -1,0 +1,8 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+115512686	LOC115512686	protein_coding	28977	MRPL42	115519432	0.823	1.000	142	3	1	0	partial
+115520748	LOC115520748	protein_coding	51318	MRPL35	115510802	0.977	0.941	177	3	0	0	processed
+115521198	MRPS21	protein_coding	54460	MRPS21	115519710	0.953	0.977	85	2	0	1	processed
+115525379	LOC115525379	protein_coding	51263	MRPL30	115510488	0.821	1.000	180	4	0	2	processed
+115527158	LOC115527158	protein_coding	54460	MRPS21	115519710	0.941	0.977	85	2	0	0	processed
+115504316	LOC115504316	protein_coding	28977	MRPL42	115519432	0.914	1.000	142	4	0	1	processed
+115506874	LOC115506874	protein_coding	51081	MRPS7	115501685	0.779	0.764	185	2	1	0	partial

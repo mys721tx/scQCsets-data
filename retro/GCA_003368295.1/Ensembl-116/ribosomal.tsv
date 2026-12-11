@@ -1,0 +1,6 @@
+gene_id	Name	biotype	reference_gene_id	reference_Name	parent	identity	coverage	aligned	lost	kept	novel	call
+ENSCARG00000037452		protein_coding	3921	RPSA	ENSCARG00000036434	0.894	1.000	308	2	4	1	partial
+ENSCARG00000006557	rps4x	protein_coding	6191	RPS4X	ENSCARG00000016641	0.971	0.984	242	2	4	0	partial
+ENSCARG00000040297	rpl22l1	protein_coding	200916	RPL22L1	ENSCARG00000069240	0.922	0.959	116	2	1	0	partial
+ENSCARG00000010083	rps4x	protein_coding	6191	RPS4X	ENSCARG00000016641	0.959	1.000	246	2	4	0	partial
+ENSCARG00000029042	rpl28	protein_coding	6158	RPL28	ENSCARG00000024408	0.716	0.847	116	2	2	3	partial
