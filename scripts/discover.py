@@ -23,8 +23,7 @@ examples:
 import json
 import sys
 
-import add
-from lib import common
+from lib import add, common
 
 TAXON = (
     "{}/genome/taxon/{}/dataset_report?filters.assembly_source=refseq"

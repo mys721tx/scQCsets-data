@@ -4,8 +4,7 @@ import json
 
 import pytest
 
-import add
-from lib import common, net
+from lib import add, common, net
 
 REPORT = {
     "accession": "GCF_000002035.6",
