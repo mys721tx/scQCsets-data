@@ -104,9 +104,8 @@ from collections.abc import Iterable
 from dataclasses import dataclass, field
 from pathlib import Path
 
-import fixture
 import members
-from lib import common
+from lib import common, fixture
 from lib.common import clock, log
 
 SCRIPTS = Path(__file__).resolve().parent
