@@ -1,8 +1,8 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import json
 
-import add
 import discover
+from lib import add
 
 
 def report(accession, name, taxid=7955, paired="GCA_1.1"):
