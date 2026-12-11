@@ -26,9 +26,9 @@ def files(name):
     }
 
 
-def snapshot(root, directory, category, header, ids):
-    path = root / directory / f"{category}.tsv"
-    common.write_tsv(path, (header, "x"), [(gene, "") for gene in ids])
+def snapshot(root, source, category, ids):
+    rows = [common.truth_row(gene, "HGNC:1", "test") for gene in ids]
+    common.write_tsv(common.truth_path(source, category), common.TRUTH_HEADER, rows)
 
 
 def manifest(references):
@@ -144,7 +144,7 @@ def test_build_refseq(root):
             ),
         ),
     )
-    snapshot(root, "hgnc", "hemoglobin", "hgnc_id", ["HGNC:4827", "HGNC:4829"])
+    snapshot(root, "hgnc", "hemoglobin", ["HGNC:4827", "HGNC:4829"])
     ref = {"members": "hgnc", "mito": "NC_9.1", "categories": ["mito", "hemoglobin"]}
     ref["files"] = files("refseq")
     build.build("B", manifest({"B": ref}), root / "out")
@@ -203,13 +203,7 @@ def test_build_ensembl_bridge(root):
             ),
         ),
     )
-    snapshot(
-        root,
-        "xenbase",
-        "ribosomal",
-        "xenbase_id",
-        ["XB-GENE-1008855", "XB-GENE-974206"],
-    )
+    snapshot(root, "xenbase", "ribosomal", ["XB-GENE-1008855", "XB-GENE-974206"])
     refseq = {
         "members": "xenbase",
         "categories": ["ribosomal"],
@@ -366,9 +360,7 @@ def test_build_counts_an_organelle_the_report_leaves_out(root):
             ),
         ),
     )
-    snapshot(
-        root, "arabidopsis", "ribosomal", "agi", ["AT1G01100", "ATMG00090", "AT9G99999"]
-    )
+    snapshot(root, "arabidopsis", "ribosomal", ["AT1G01100", "ATMG00090", "AT9G99999"])
     ref = {"members": "arabidopsis", "mito": "Mt", "categories": ["ribosomal"]}
     ref["files"] = files("ensembl")
     build.build("B", manifest({"B": ref}), root / "out")

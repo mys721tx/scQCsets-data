@@ -239,6 +239,39 @@ def read_tsv(path: Path) -> list[list[str]]:
         return [line.rstrip("\n").split("\t") for line in handle]
 
 
+# The columns of a ground truth snapshot. Each row pairs a gene of the
+# source with a human member. A source leaves the columns it lacks empty.
+TRUTH_HEADER = (
+    "gene_id",
+    "hgnc_id",
+    "evidence",
+    "symbol",
+    "locus_type",
+    "algorithms_match",
+    "out_of_algorithms",
+    "is_best_score",
+    "is_best_rev_score",
+    "complex",
+    "family",
+    "tables",
+)
+
+
+def truth_path(source: str, category: str) -> Path:
+    """Return the ground truth snapshot of one source and category."""
+    return ROOT / "ground_truth" / source / f"{category}.tsv"
+
+
+def truth_row(gene_id: str, hgnc_id: str, evidence: str, **fields: str) -> tuple:
+    """Return a ground truth row with the named columns filled."""
+    unknown = set(fields) - set(TRUTH_HEADER[3:])
+    if unknown:
+        raise ValueError(f"no truth column {sorted(unknown)[0]}")
+    return (gene_id, hgnc_id, evidence) + tuple(
+        fields.get(column, "") for column in TRUTH_HEADER[3:]
+    )
+
+
 def write_tsv(path: Path, header: Iterable[str], rows: Iterable[Iterable]) -> int:
     """Write a TSV file and return its number of rows."""
     path.parent.mkdir(parents=True, exist_ok=True)

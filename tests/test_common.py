@@ -130,3 +130,19 @@ def test_blast_reference():
     assert common.blast_reference([1, 2759, 33208, 7711], manifest) == "fly"
     assert common.blast_reference([1, 2759, 33090], manifest) is None
     assert common.blast_reference([1], {"blast": {"human": "H"}}) is None
+
+
+def test_truth_row():
+    row = common.truth_row("AT1G01100", "HGNC:1", "published_table", family="P1")
+    assert len(row) == len(common.TRUTH_HEADER)
+    assert row[:3] == ("AT1G01100", "HGNC:1", "published_table")
+    assert row[common.TRUTH_HEADER.index("family")] == "P1"
+    with pytest.raises(ValueError):
+        common.truth_row("a", "b", "c", nonsense="x")
+
+
+def test_truth_path(root):
+    assert (
+        common.truth_path("hgnc", "ribosomal")
+        == root / "ground_truth/hgnc/ribosomal.tsv"
+    )

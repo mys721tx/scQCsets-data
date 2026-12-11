@@ -36,7 +36,13 @@ repository root:
    subunits without a human ortholog. The source
    arabidopsis takes the ribosomal proteins of Arabidopsis thaliana from
    the tables of Lan et al. 2022 and Waltz et al. 2019. Run
-   `uv run scripts/members.py SOURCE` for each.
+   `uv run scripts/members.py SOURCE` for each. These snapshots are the
+   ground truth. Each goes to `ground_truth/SOURCE/CATEGORY.tsv`. All
+   of them share one set of columns. Each row pairs a gene of the source
+   with a human member. The `evidence` column names where the pair comes from.
+   The other columns hold what the source gives, such as Alliance support
+   counts, Complex Portal complexes, or Arabidopsis families. A source
+   leaves the columns it lacks empty.
 3. `uv run scripts/build.py` writes the lists into `bundles/`.
 4. `uv run scripts/members.py blast` finds members for species that
    Alliance does not cover. A species searches human by default.

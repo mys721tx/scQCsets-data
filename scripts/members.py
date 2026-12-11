@@ -5,42 +5,53 @@ A snapshot lists the members of one category. Each category of
 references.yaml that has HGNC groups gets one snapshot from each source.
 The members table of references.yaml lists the sources.
 
+The curated sources are the ground truth. Each writes
+ground_truth/SOURCE/CATEGORY.tsv. All of them share one set of columns.
+A row pairs a gene of the source in gene_id with a human member in
+hgnc_id. The evidence column says where the pair comes from. A source
+leaves the other columns it lacks empty.
+
 Run the steps in this order: hgnc, mgi, the Alliance sources,
 arabidopsis, build.py, blast, and build.py again.
 
 sources:
-  hgnc   Writes hgnc/CATEGORY.tsv from the HGNC REST API. It holds every
-         member of the category's HGNC groups. That includes
-         pseudogenes. The locus_type column holds the HGNC locus type.
-  mgi    Writes mgi/CATEGORY.tsv from the HGNC REST API. Each human
-         member contributes the MGI IDs in its mgd_id field. One mouse
+  hgnc   Reads the HGNC REST API. It holds every member of the
+         category's HGNC groups. That includes pseudogenes. Each row
+         pairs a member with itself. The evidence is hgnc_group. The
+         symbol and locus_type columns come from HGNC.
+  mgi    Reads the HGNC REST API. Each human member contributes the MGI
+         IDs in its mgd_id field. The evidence is hgnc_mgd_id. One mouse
          gene can come from several human genes. Each pair gets its own
          row.
   alliance sources
          The members table marks them. Today they are rgd, zfin,
-         xenbase, flybase, wormbase, and sgd. Each writes
-         SOURCE/CATEGORY.tsv from the Alliance orthology file in raw/.
-         It reads hgnc/. It takes the species and categories of the
-         references whose members are SOURCE. Every pair of a human
-         member with a gene of those species is kept. The last four
-         columns are the Alliance support counts and best-score flags.
-         The flags are read from the human side. A source can name
-         Complex Portal complexes for a category. Their members then
-         replace the orthologs. sgd takes the yeast mitoribosome that
-         way. Orthology misses the subunits without a human ortholog.
-         A member keeps its ortholog rows. A member without one gets a
-         row of its own. The complex column names its complex. A
-         member named in leave_out stays out.
+         xenbase, flybase, wormbase, and sgd. Each reads the Alliance
+         orthology file in raw/ and ground_truth/hgnc/. It takes the
+         species and categories of the references whose members are
+         SOURCE.
+         Every pair of a human member with a gene of those species is
+         kept. The evidence is alliance. The algorithms_match,
+         out_of_algorithms, is_best_score, and is_best_rev_score columns
+         come from Alliance. The flags are read from the human side. A
+         source can name Complex Portal complexes for a category. Their
+         members then replace the orthologs. sgd takes the yeast
+         mitoribosome that way. Orthology misses the subunits without a
+         human ortholog. A member keeps its ortholog rows. A member
+         without one gets a row of its own. That row has no hgnc_id. Its
+         evidence is complex_portal. The complex column names the
+         complex of each member. A member named in leave_out stays out.
   arabidopsis
-         Writes arabidopsis/CATEGORY.tsv from published tables. Table S4
+         Reads published tables. The evidence is published_table. Table S4
          of Lan et al. 2022 lists the cytoplasmic ribosomal proteins of
          Arabidopsis thaliana. Its Table S5 and Supplementary Table 6 of
          Waltz et al. 2019 list the mitochondrial ones. Each gene has a
          family name of Ban et al. 2014. uL1m is one. UniProt gives
          human ribosomal proteins the same names. A gene is kept when a
-         human protein of its family is in hgnc/CATEGORY.tsv. Each pair
-         of the gene and such a member gets a row. Pseudogenes and
-         families without a human member are left out.
+         human protein of its family is in
+         ground_truth/hgnc/CATEGORY.tsv. Each pair of the gene and such a
+         member gets a row. The family and
+         tables columns give its family and the tables that list it.
+         Pseudogenes and families without a human member are left out.
   blast  Writes blast/BUNDLE/CATEGORY.tsv for each bundle whose members
          are blast. Bundle IDs after the source limit it to those. It
          reads the lists of the reference in bundles/. Build those first.
@@ -132,11 +143,14 @@ from build import GENE_TYPES, gff3_gene
 from common import (
     ERRORS,
     ROOT,
+    TRUTH_HEADER,
     load_manifest,
     local_path,
     parser,
     read_lines,
     read_tsv,
+    truth_path,
+    truth_row,
     write_tsv,
 )
 
@@ -213,10 +227,9 @@ def mgi_members(groups: list[int]) -> list[tuple[str, str]]:
 
 def alliance_members(
     orthology: Path, taxids: set[int], members: set[str]
-) -> tuple[str, list[tuple]]:
-    """Return the ID column and the orthologs of members in some species."""
+) -> list[tuple]:
+    """Return the orthologs of members in some species."""
     taxa = {f"NCBITaxon:{taxid}" for taxid in taxids}
-    column = ""
     rows = set()
     with gzip.open(orthology, "rt", encoding="utf-8", errors=ERRORS) as handle:
         for line in handle:
@@ -232,9 +245,33 @@ def alliance_members(
             prefix = other.split(":")[0]
             # MGI IDs keep their prefix. The others drop it.
             gene = other if prefix == "MGI" else other[len(prefix) + 1 :]
-            column = column or prefix.lower() + "_id"
             rows.add((gene, human, field[9], field[10], best, rev))
-    return column, sorted(rows, key=lambda row: "\t".join(row))
+    return sorted(rows, key=lambda row: "\t".join(row))
+
+
+def alliance_truth(rows: list[tuple]) -> list[tuple]:
+    """Return the ground truth rows of Alliance orthologs.
+
+    A row from with_complexes ends in its complex. A complex member
+    without an ortholog has no human member.
+    """
+    found = []
+    for gene, human, match, out_of, best, rev, *rest in rows:
+        complex_id = rest[0] if rest else ""
+        evidence = "alliance" if human else "complex_portal"
+        found.append(
+            truth_row(
+                gene,
+                human,
+                evidence,
+                algorithms_match=match,
+                out_of_algorithms=out_of,
+                is_best_score=best,
+                is_best_rev_score=rev,
+                complex=complex_id,
+            )
+        )
+    return found
 
 
 def xlsx_rows(path: Path, sheet: str) -> list[list[str]]:
@@ -904,26 +941,31 @@ def main() -> None:
         }
         groups = {name: ids for name, ids in groups.items() if name in used}
     for category, ids in groups.items():
-        out = ROOT / args.source / f"{category}.tsv"
+        out = truth_path(args.source, category)
         if args.source == "hgnc":
-            write_tsv(out, ("hgnc_id", "symbol", "locus_type"), hgnc_members(ids))
+            rows = [
+                truth_row(hgnc, hgnc, "hgnc_group", symbol=symbol, locus_type=locus)
+                for hgnc, symbol, locus in hgnc_members(ids)
+            ]
         elif args.source == "mgi":
-            write_tsv(out, ("mgi_id", "hgnc_id"), mgi_members(ids))
+            rows = [
+                truth_row(mgi, hgnc, "hgnc_mgd_id") for mgi, hgnc in mgi_members(ids)
+            ]
         elif args.source == "arabidopsis":
-            members = {row[0] for row in read_tsv(ROOT / "hgnc" / f"{category}.tsv")}
-            rows = arabidopsis_members(manifest, members)
-            write_tsv(out, ("agi", "hgnc_id", "family", "tables"), rows)
+            members = {row[0] for row in read_tsv(truth_path("hgnc", category))}
+            rows = [
+                truth_row(agi, hgnc, "published_table", family=family, tables=tables)
+                for agi, hgnc, family, tables in arabidopsis_members(manifest, members)
+            ]
         else:
             taxids = {
                 ref["taxid"]
                 for ref in manifest["references"].values()
                 if ref["members"] == args.source
             }
-            members = {row[0] for row in read_tsv(ROOT / "hgnc" / f"{category}.tsv")}
+            members = {row[0] for row in read_tsv(truth_path("hgnc", category))}
             orthology = local_path(manifest["resources"]["alliance_orthology"])
-            column, rows = alliance_members(orthology, taxids, members)
-            header = (column, "hgnc_id", "AlgorithmsMatch", "OutOfAlgorithms")
-            header += ("IsBestScore", "IsBestRevScore")
+            rows = alliance_members(orthology, taxids, members)
             complexes = manifest["members"][args.source].get("complexes") or {}
             if category in complexes:
                 genes = complex_members(manifest, list(complexes[category]))
@@ -931,8 +973,8 @@ def main() -> None:
                 for gene in leave_out.get(category, []):
                     genes.pop(gene, None)
                 rows = with_complexes(rows, genes)
-                header += ("complex",)
-            write_tsv(out, header, rows)
+            rows = alliance_truth(rows)
+        write_tsv(out, TRUTH_HEADER, rows)
         print(out)
 
 
