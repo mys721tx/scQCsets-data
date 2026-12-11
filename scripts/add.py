@@ -117,7 +117,7 @@ def checksums(url: str) -> dict[str, str]:
 
 
 def dataset_report(accession: str) -> dict:
-    """Return the NCBI Datasets report of an assembly, current or not."""
+    """Return the NCBI Datasets report of a current or replaced assembly."""
     for query in ("", "?filters.assembly_version=all_assemblies"):
         url = f"{DATASETS}/genome/accession/{accession}/dataset_report{query}"
         if reports := get_json(url).get("reports"):
