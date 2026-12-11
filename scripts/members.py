@@ -29,7 +29,8 @@ sources:
          replace the orthologs. sgd takes the yeast mitoribosome that
          way. Orthology misses the subunits without a human ortholog.
          A member keeps its ortholog rows. A member without one gets a
-         row of its own. The complex column names its complex.
+         row of its own. The complex column names its complex. A
+         member named in leave_out stays out.
   arabidopsis
          Writes arabidopsis/CATEGORY.tsv from published tables. Table S4
          of Lan et al. 2022 lists the cytoplasmic ribosomal proteins of
@@ -929,6 +930,9 @@ def main() -> None:
             complexes = manifest["members"][args.source].get("complexes") or {}
             if category in complexes:
                 genes = complex_members(manifest, list(complexes[category]))
+                leave_out = manifest["members"][args.source].get("leave_out") or {}
+                for gene in leave_out.get(category, []):
+                    genes.pop(gene, None)
                 rows = with_complexes(rows, genes)
                 header += ("complex",)
             write_tsv(out, header, rows)

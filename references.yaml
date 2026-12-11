@@ -84,6 +84,11 @@ members:
     # complexes replace the orthologs in the category.
     complexes:
       mito_ribosomal: [CPX-1602, CPX-1603]
+    # EHD3 (S000002443) is a crotonase that Complex Portal puts in the
+    # small subunit. The other crotonases of a fungus best hit it in
+    # BLAST. leave_out keeps it out of the category.
+    leave_out:
+      mito_ribosomal: [S000002443]
   arabidopsis:
     taxa: [3702]
     pattern: '(?<=TAIR:)AT[1-5CM]G[0-9]{5}|(?<=gene_id=)AT[1-5CM]G[0-9]{5}'
