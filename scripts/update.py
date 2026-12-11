@@ -35,8 +35,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-import discover
 from lib import check, common
+from lib.discover import pending
 
 SCRIPTS = Path(__file__).resolve().parent
 
@@ -50,42 +50,6 @@ def run(script: str, *args: str) -> None:
     command = [sys.executable, str(SCRIPTS / script), *args]
     print("$", " ".join(command[1:]), flush=True)
     subprocess.run(command, check=True, stdout=sys.stdout, stderr=sys.stderr)
-
-
-def pending(target: str, manifest: dict) -> dict[str, list[str]]:
-    """Return the accessions of a target with their unfinished bundles.
-
-    A bundle is unfinished when references/ lacks it or bundles/ has no
-    lists for it. A run that stopped early then resumes.
-    """
-    if target.startswith("GCF_"):
-        reports = [discover.add.dataset_report(target)]
-        taxid = reports[0]["organism"]["tax_id"]
-    else:
-        reports = discover.annotations(int(target))
-        taxid = int(target)
-    labels = manifest.get("release_labels") or {}
-    known = set(manifest["references"])
-    found = {}
-    for report in reports:
-        label = discover.add.release_label(report["annotation_info"], labels)
-        bundles = [
-            discover.add.refseq_bundle(report, label),
-            discover.ensembl_bundle(report),
-        ]
-        unfinished = [
-            bundle
-            for bundle in bundles
-            if bundle
-            and (bundle not in known or not (common.ROOT / "bundles" / bundle).is_dir())
-        ]
-        if unfinished:
-            found[report["accession"]] = unfinished
-    for accession in discover.add.mito_records(taxid):
-        bundle = discover.add.mito_bundle(accession)
-        if bundle not in known or not (common.ROOT / "bundles" / bundle).is_dir():
-            found[accession] = [bundle]
-    return found
 
 
 def main() -> None:
