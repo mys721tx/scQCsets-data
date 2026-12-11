@@ -29,11 +29,13 @@ examples:
 
 import json
 import sys
-import urllib.request
 from collections.abc import Iterable
 from pathlib import Path
 
-import common
+from lib import (
+    common,
+    net,
+)
 
 DATASETS = "https://api.ncbi.nlm.nih.gov/datasets/v2/taxonomy/taxon/{}"
 CLASSES = ("protein_coding", "rRNA", "tRNA")
@@ -42,10 +44,8 @@ CLASSES = ("protein_coding", "rRNA", "tRNA")
 def lineage(taxid: int) -> list[int]:
     """Return the lineage of a taxon, or the taxon alone when offline."""
     try:
-        with urllib.request.urlopen(
-            common.request(DATASETS.format(taxid)), timeout=60
-        ) as response:
-            nodes = json.load(response)["taxonomy_nodes"]
+        answer = net.get(DATASETS.format(taxid), attempts=1)
+        nodes = json.loads(answer)["taxonomy_nodes"]
     except OSError:
         return [taxid]
     return list(nodes[0]["taxonomy"].get("lineage", [])) + [taxid]

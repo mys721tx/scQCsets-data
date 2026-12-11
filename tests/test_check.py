@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import check
-import common
+from lib import common
 
 EXPECTED = {"name": "Vertebrata", "protein_coding": 13, "rRNA": 2, "tRNA": 22}
 

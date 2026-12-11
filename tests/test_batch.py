@@ -4,7 +4,7 @@ import argparse
 import pytest
 
 import batch
-import common
+from lib import common
 
 SURVEY = (
     "species_taxid\tname\tclade\tensembl\trapid_release\trefseq"

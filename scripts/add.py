@@ -57,18 +57,18 @@ examples:
 """
 
 import functools
-import http.client
 import json
 import re
 import sys
-import time
-import urllib.error
-import urllib.request
 
 from ruamel.yaml.comments import CommentedMap, CommentedSeq
 from ruamel.yaml.scalarstring import DoubleQuotedScalarString
 
-import common
+from lib import (
+    common,
+    net,
+)
+from lib.net import get
 
 DATASETS = "https://api.ncbi.nlm.nih.gov/datasets/v2"
 EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
@@ -87,38 +87,6 @@ CATEGORIES = ("mito", "hemoglobin", "ribosomal", "mito_ribosomal")
 MITO = re.compile(r"^(MT|Mt|MtDNA|Mito|chrM|M|mitochondrion(_genome)?)$", re.I)
 PLASTID = re.compile(r"^(Pt|Pltd|API|chloroplast|plastid|apicoplast)$", re.I)
 SEQUENCE_FILE = re.compile(r"\.(?:chromosome|primary_assembly)\.([^.]+)\.gff3\.gz$")
-
-
-def get(url: str, attempts: int = 6) -> bytes:
-    """Return the body of a URL.
-
-    A failed request is tried again. The wait doubles after each try. It
-    stops growing at a minute. A busy server such as the Ensembl FTP can
-    refuse connections for longer than a few seconds. A body cut short
-    resumes with an HTTP range request.
-    """
-    body = b""
-    for attempt in range(1, attempts + 1):
-        headers = {"Accept": "application/json"}
-        if body:
-            headers["Range"] = f"bytes={len(body)}-"
-        try:
-            with urllib.request.urlopen(
-                common.request(url, headers), timeout=120
-            ) as response:
-                if response.status != 206:
-                    body = b""
-                return body + response.read()
-        except http.client.IncompleteRead as error:
-            body += error.partial
-        except urllib.error.HTTPError as error:
-            if error.code in (400, 404) or attempt == attempts:
-                raise
-        except (OSError, http.client.HTTPException):
-            if attempt == attempts:
-                raise
-        time.sleep(min(2**attempt, 60))
-    raise OSError(f"{url} failed after {attempts} attempts")
 
 
 def get_json(url: str):
@@ -216,7 +184,9 @@ def refseq_directory(report: dict) -> tuple[str, bool]:
     for pinned, base in [(True, url) for url in candidates] + [(False, latest)]:
         try:
             entries = listing(base)
-        except urllib.error.HTTPError:
+        except net.Error as error:
+            if not error.code:
+                raise
             continue
         if any(
             entry.startswith(f"{accession}_") and entry.endswith("_genomic.gff.gz")
@@ -450,7 +420,9 @@ def ensembl_genome(taxid: int, genbank: str) -> dict | None:
     """Return the Ensembl genome with the accession number of genbank."""
     try:
         genomes = get_json(f"{ENSEMBL_REST}/info/genomes/taxonomy/{taxid}")
-    except urllib.error.HTTPError:
+    except net.Error as error:
+        if not error.code:
+            raise
         return None
     number = genbank.split(".")[0]
     matches = [

@@ -53,7 +53,7 @@ import re
 from pathlib import Path
 from urllib.parse import unquote
 
-from common import (
+from lib.common import (
     ROOT,
     load_manifest,
     local_path,
