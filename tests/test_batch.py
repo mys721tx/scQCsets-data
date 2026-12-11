@@ -1,9 +1,12 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
 import argparse
+import json
+import os
 
 import pytest
 
 import batch
+import fake_steps
 from lib import common
 
 SURVEY = (
@@ -42,14 +45,14 @@ def test_status(tmp_path):
         "A B",
     ]
     path = tmp_path / "bundles.tsv"
-    batch.write_bundle(path, "G/A", "", "failed", "download.py", 3)
-    batch.write_bundle(path, "G/A", "9606", "ok", "build.py", 9.6)
+    batch.write_bundle(path, "G/A", "", "failed", "download", 3)
+    batch.write_bundle(path, "G/A", "9606", "ok", "build", 9.6)
     assert batch.read_status(path, "bundle") == {"G/A": "ok"}
     assert path.read_text().splitlines()[2].split("\t")[:5] == [
         "G/A",
         "9606",
         "ok",
-        "build.py",
+        "build",
         "10",
     ]
 
@@ -60,21 +63,11 @@ def test_read_bundles(tmp_path):
     assert batch.read_bundles(path) == ["G/A", "G/B"]
 
 
-def test_step(tmp_path):
+def test_last_line(tmp_path):
     path = tmp_path / "x.log"
-    assert batch.step(path) == ("update.py", "")
-    path.write_text(
-        "$ /a/scripts/add.py GCF_1\nwrote x\n"
-        "$ /a/scripts/download.py --resources B\nfetched raw/y\n\n"
-    )
-    assert batch.step(path) == ("download.py", "fetched raw/y")
-    path.write_text("$ members.py blast G/B --human-db d\nraw/x\n")
-    assert batch.step(path) == ("members.py", "raw/x")
-    path.write_text("x\nBundles: G/B1 G/B2\n")
-    assert batch.bundles_of(path) == ["G/B1", "G/B2"]
-    path.write_text("Nothing to add.\nBundles:\n")
-    assert batch.bundles_of(path) == []
-    assert batch.bundles_of(tmp_path / "missing.log") == []
+    assert batch.last_line(path) == ""
+    path.write_text("$ download G/A\nfetched raw/y\n\n")
+    assert batch.last_line(path) == "fetched raw/y"
 
 
 def manifest(root, bundles):
@@ -132,43 +125,26 @@ def test_progress(monkeypatch):
     assert progress.line("x") == "2/10 bundles done, 1 failed, x, about 4m00s left"
 
 
-# Each fake script logs its arguments to calls.txt. A name in FAIL fails
-# at that script.
-FAKE = """import pathlib, sys, time
-here = pathlib.Path(__file__)
-args = sys.argv[1:]
-with open(here.parent / "calls.txt", "a") as handle:
-    handle.write(here.name + " " + " ".join(args) + "\\n")
-print("working on", *args, flush=True)
-time.sleep(0.2)
-fail = {fail}
-if any(arg in fail.get(here.name, ()) for arg in args):
-    print("boom")
-    sys.exit(1)
-"""
+def fake(root, monkeypatch, fail):
+    """Run fake steps that log to calls.txt. fail maps a step to its bad words.
 
-UPDATE = """import sys
-taxid = sys.argv[-1]
-print("$ scripts/add.py GCF_" + taxid, flush=True)
-if taxid == "2":
-    sys.exit(1)
-print("Bundles:", *{{"1": ["G/A", "G/C"], "3": []}}[taxid])
-"""
-
-
-def fake_scripts(tmp_path, monkeypatch, fail):
-    scripts = tmp_path / "scripts"
-    scripts.mkdir()
-    for name in ("download.py", "members.py", "build.py", "fixture.py"):
-        (scripts / name).write_text(FAKE.format(fail=fail))
-    (scripts / "update.py").write_text(UPDATE.format())
-    monkeypatch.setattr(batch, "SCRIPTS", scripts)
+    Return the calls file and the list that counts human database builds.
+    """
+    calls = root / "calls.txt"
+    monkeypatch.setenv("FAKE_CALLS", str(calls))
+    monkeypatch.setenv("FAKE_FAIL", json.dumps(fail))
     monkeypatch.setattr(batch, "POLL", 0.05)
     built = []
     monkeypatch.setattr(
         batch.members, "shared_human", lambda directory, manifest: built.append(1)
     )
-    return scripts, built
+    return calls, built
+
+
+def pipeline_of(args, root, species, bundles, **steps):
+    pipeline = batch.Pipeline(args, root / "raw" / "batch", species, bundles)
+    pipeline.steps = {**fake_steps.STEPS, **steps}
+    return pipeline
 
 
 def options(**changes):
@@ -198,10 +174,9 @@ def test_run_bundles(root, monkeypatch, capsys):
     )
     for name in ("a.gz", "b.gz", "c.gz", "d.gz", "human.gz"):
         (root / "raw" / name).write_bytes(b"x" * 10)
-    fail = {"download.py": ["G/B"], "build.py": ["G/D"]}
-    scripts, built = fake_scripts(root, monkeypatch, fail)
+    calls_file, built = fake(root, monkeypatch, {"download": ["G/B"], "build": ["G/D"]})
     queue = ["G/A", "G/B", "G/C", "G/D", "G/M", "G/N"]
-    pipeline = batch.Pipeline(options(), root / "raw" / "batch", [], queue)
+    pipeline = pipeline_of(options(), root, [], queue)
     progress = pipeline.run()
     assert (progress.ok, progress.failed) == (4, 2)
     status = batch.read_status(pipeline.bundle_status, "bundle")
@@ -217,31 +192,34 @@ def test_run_bundles(root, monkeypatch, capsys):
         line.split("\t") for line in pipeline.bundle_status.read_text().splitlines()
     ]
     steps = {row[0]: row[3] for row in rows[1:]}
-    assert steps["G/B"] == "download.py" and steps["G/D"] == "build.py"
+    assert steps["G/B"] == "download" and steps["G/D"] == "build"
     # The human database is built once for every blast bundle.
     assert built == [1]
-    calls = (scripts / "calls.txt").read_text().splitlines()
+    calls = calls_file.read_text().splitlines()
     human_db = str(root / "raw" / "batch" / "human-db")
-    assert f"members.py blast G/A --human-db {human_db}" in calls
-    assert "members.py mgi" in calls
-    assert not any(call.startswith("members.py G/C") for call in calls)
-    assert "build.py G/C" in calls
+    assert f"members blast G/A {human_db}" in calls
+    assert "members mgi" in calls
+    assert not any(call.startswith("members") and "G/C" in call for call in calls)
+    assert "build G/C" in calls
     # The fixture rows come last. The files are still in raw/ then.
-    assert calls.index("fixture.py G/A") > calls.index("build.py G/A")
-    assert "fixture.py G/D" not in calls
+    assert calls.index("fixture G/A") > calls.index("build G/A")
+    assert "fixture G/D" not in calls
     # A failed download never reaches the compute pool.
     assert not any("G/B" in call for call in calls if not call.startswith("download"))
     # Built bundles lose their files. Failed ones keep them.
     left = sorted(path.name for path in (root / "raw").iterdir() if path.is_file())
     assert left == ["b.gz", "d.gz", "human.gz"]
     log = (root / "raw" / "batch" / "logs" / "G" / "A.log").read_text()
-    assert log.index("$ download.py G/A") < log.index("$ members.py blast G/A")
-    assert log.index("$ members.py blast") < log.index("$ build.py G/A")
+    assert log.index("$ download G/A") < log.index("$ members blast G/A")
+    assert log.index("$ members blast") < log.index("$ build G/A")
+    # A failed step leaves its traceback in the log.
+    log = (root / "raw" / "batch" / "logs" / "G" / "D.log").read_text()
+    assert "Traceback" in log and "RuntimeError: boom" in log
     err = capsys.readouterr().err
     assert "compute G/A" in err
     assert "done G/A in" in err and "freed 0 MB" in err
-    assert "FAILED G/B in download.py after" in err
-    assert "FAILED G/D in build.py after" in err and "boom" in err
+    assert "FAILED G/B in download after" in err
+    assert "FAILED G/D in build after" in err and "RuntimeError: boom" in err
     assert "6/6 bundles done, 2 failed" in err
     assert "raw/ holds" in err
 
@@ -252,10 +230,8 @@ def test_run_holds_a_source(root, monkeypatch):
         root,
         {"H": ("hgnc", []), "M": ("mgi", []), "N": ("mgi", []), "A": ("blast", [])},
     )
-    fake_scripts(root, monkeypatch, {})
-    pipeline = batch.Pipeline(
-        options(compute=3), root / "raw" / "batch", [], ["G/M", "G/N", "G/A"]
-    )
+    fake(root, monkeypatch, {})
+    pipeline = pipeline_of(options(compute=3), root, [], ["G/M", "G/N", "G/A"])
     most = []
     run_job = pipeline.run_job
 
@@ -272,11 +248,9 @@ def test_run_holds_a_source(root, monkeypatch):
 
 def test_run_species(root, monkeypatch, capsys):
     manifest(root, {"H": ("hgnc", []), "A": ("blast", []), "C": (None, [])})
-    scripts, _ = fake_scripts(root, monkeypatch, {"build.py": ["G/C"]})
+    calls_file, _ = fake(root, monkeypatch, {"build": ["G/C"]})
     species = [batch.Species(taxid) for taxid in ("1", "2", "3")]
-    pipeline = batch.Pipeline(
-        options(keep_raw=True), root / "raw" / "batch", species, []
-    )
+    pipeline = pipeline_of(options(keep_raw=True), root, species, [])
     progress = pipeline.run()
     assert (progress.ok, progress.failed) == (1, 2)
     assert batch.read_status(pipeline.species_status) == {
@@ -296,12 +270,12 @@ def test_run_species(root, monkeypatch, capsys):
         "G/A": ["1", "ok"],
         "G/C": ["1", "failed"],
     }
-    calls = (scripts / "calls.txt").read_text().splitlines()
-    assert "download.py G/A" in calls and "download.py G/C" in calls
+    calls = calls_file.read_text().splitlines()
+    assert "download G/A" in calls and "download G/C" in calls
     err = capsys.readouterr().err
     assert "add 1\n" in err
     assert "added 1, 2 bundles to build" in err
-    assert "FAILED to add 2." in err and "add.py" in err
+    assert "FAILED to add 2." in err and "no assembly for taxon 2" in err
     assert "done 3 in" in err
     assert "FAILED 1 in" in err and "1 bundles built" in err
     assert "3/3 species done, 2 failed" in err
@@ -310,9 +284,9 @@ def test_run_species(root, monkeypatch, capsys):
 
 def test_downloads_do_not_wait_on_compute(root, monkeypatch):
     manifest(root, {"H": ("hgnc", []), **{b: ("blast", []) for b in "ABCDE"}})
-    fake_scripts(root, monkeypatch, {})
+    fake(root, monkeypatch, {})
     queue = [f"G/{b}" for b in "ABCDE"]
-    pipeline = batch.Pipeline(options(compute=1), root / "raw" / "batch", [], queue)
+    pipeline = pipeline_of(options(compute=1), root, [], queue)
     most = []
     run_job = pipeline.run_job
 
@@ -327,22 +301,25 @@ def test_downloads_do_not_wait_on_compute(root, monkeypatch):
 
 def test_interrupt(root, monkeypatch):
     manifest(root, {"H": ("hgnc", []), "A": ("blast", [])})
-    scripts, _ = fake_scripts(root, monkeypatch, {})
-    (scripts / "download.py").write_text("import time\ntime.sleep(60)\n")
-
-    pipeline = batch.Pipeline(options(every=0), root / "raw" / "batch", [], ["G/A"])
-    jobs = []
+    calls_file, _ = fake(root, monkeypatch, {})
+    pipeline = pipeline_of(
+        options(every=0), root, [], ["G/A"], download=fake_steps.slow
+    )
 
     def stop():
-        jobs.extend(pipeline.running)
+        # Wait until the job process has started its step.
+        if "pid" not in (calls_file.read_text() if calls_file.exists() else ""):
+            return
         raise KeyboardInterrupt
 
     monkeypatch.setattr(pipeline, "report", stop)
     with pytest.raises(KeyboardInterrupt):
         pipeline.run()
-    assert jobs and all(job.process.returncode is not None for job in jobs)
     assert not pipeline.running
     assert not pipeline.bundle_status.exists()
+    pid = int(calls_file.read_text().split()[1])
+    with pytest.raises(ProcessLookupError):
+        os.kill(pid, 0)
 
 
 def test_run_fixture_only(root, monkeypatch):
@@ -356,23 +333,21 @@ def test_run_fixture_only(root, monkeypatch):
         {"members": "blast", "files": files}, root / "references" / "G" / "A.yaml"
     )
     (root / "raw" / "a.gff.gz").write_bytes(b"x")
-    scripts, built = fake_scripts(root, monkeypatch, {})
+    calls_file, built = fake(root, monkeypatch, {})
     args = options(fixture_only=True)
-    pipeline = batch.Pipeline(args, root / "raw" / "batch", [], ["G/A", "G/M"])
+    pipeline = pipeline_of(args, root, [], ["G/A", "G/M"])
     assert list(pipeline.ready) == ["G/A"] and pipeline.queued() == ["G/M"]
     assert pipeline.run().ok == 2
-    calls = sorted((scripts / "calls.txt").read_text().splitlines())
+    calls = sorted(calls_file.read_text().splitlines())
     assert calls == [
-        "download.py --file annotation G/A",
-        "download.py --file annotation G/M",
-        "fixture.py G/A",
-        "fixture.py G/M",
+        "download G/A annotation",
+        "download G/M annotation",
+        "fixture G/A",
+        "fixture G/M",
     ]
     # G/A checks its annotation in its compute job.
     log = (root / "raw" / "batch" / "logs" / "G" / "A.log").read_text()
-    assert log.index("$ download.py --file annotation G/A") < log.index(
-        "$ fixture.py G/A"
-    )
+    assert log.index("$ download G/A annotation") < log.index("$ fixture G/A")
     assert built == []
     assert pipeline.bundle_status.name == "fixture.tsv"
     assert batch.read_status(pipeline.bundle_status, "bundle") == {

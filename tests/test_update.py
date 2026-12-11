@@ -23,42 +23,55 @@ def test_pending_takes_mito_records(root, monkeypatch):
     }
 
 
-def test_add_only_prints_the_bundles(root, monkeypatch, capsys):
+def test_add_target(root, monkeypatch, capsys):
     (root / "references.yaml").write_text("resources: {}\n")
     (root / "references" / "G").mkdir(parents=True)
     wanted = {"GCF_1.1": ["G/A", "G/B"]}
-    monkeypatch.setattr(update, "pending", lambda target, manifest: wanted)
-    ran = []
+    monkeypatch.setattr(discover, "pending", lambda target, manifest: wanted)
+    monkeypatch.setattr(
+        discover.add, "new_entries", lambda manifest, accessions: accessions
+    )
+    saved = []
 
-    def run(script, *args):
-        ran.append(script)
+    def save(found):
+        saved.append(found)
         (root / "references" / "G" / "A.yaml").write_text("files: {}\n")
 
-    monkeypatch.setattr(update, "run", run)
-    monkeypatch.setattr("sys.argv", ["update.py", "--add-only", "9606"])
-    update.main()
-    assert ran == ["add.py"]
-    assert capsys.readouterr().out.splitlines()[-1] == "Bundles: G/A"
-    monkeypatch.setattr(update, "pending", lambda target, manifest: {})
-    update.main()
-    assert capsys.readouterr().out.splitlines() == ["Nothing to add.", "Bundles:"]
+    monkeypatch.setattr(discover.add, "save", save)
+    # G/B could not be placed. Only G/A is in references/.
+    assert discover.add_target("9606") == ["G/A"]
+    assert saved == [["GCF_1.1"]]
+    monkeypatch.setattr(discover, "pending", lambda target, manifest: {})
+    assert discover.add_target("9606") == []
+    assert capsys.readouterr().out == "Nothing to add.\n"
 
 
 def test_run_writes_the_fixture(root, monkeypatch, capsys):
     (root / "references.yaml").write_text("resources: {}\n")
     (root / "references" / "G").mkdir(parents=True)
-    monkeypatch.setattr(
-        update, "pending", lambda target, manifest: {"GCF_1.1": ["G/A"]}
-    )
     ran = []
 
-    def run(script, *args):
-        ran.append(" ".join([script, *args]))
+    def add(target):
         (root / "references" / "G" / "A.yaml").write_text("files: {}\nmembers: hgnc\n")
+        return ["G/A"]
 
-    monkeypatch.setattr(update, "run", run)
+    def record(name):
+        return lambda *args: ran.append(update.jobs.label(name, args))
+
+    monkeypatch.setattr(update.jobs, "add", add)
+    for name in ("download", "members", "build", "fixture"):
+        monkeypatch.setattr(update.jobs, name, record(name))
+    monkeypatch.setattr(update, "merge", lambda out: ran.append("merge") or 0)
     monkeypatch.setattr(update.check, "check", lambda manifest, bundles: [])
     monkeypatch.setattr("sys.argv", ["update.py", "9606"])
     update.main()
-    assert ran[-3:] == ["build.py G/A", "fixture.py G/A", "fixture.py --merge"]
-    assert "fixture/genomes.tsv" in capsys.readouterr().out.splitlines()[-1]
+    assert ran == [
+        "download G/A",
+        "members hgnc",
+        "build G/A",
+        "fixture G/A",
+        "merge",
+    ]
+    out = capsys.readouterr().out.splitlines()
+    assert out[0] == "$ add 9606" and "$ build G/A" in out
+    assert "fixture/genomes.tsv" in out[-1]

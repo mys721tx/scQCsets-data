@@ -98,12 +98,12 @@ bundle IDs, or `--bundles FILE`. Without them it takes every species of
 Each bundle passes through two pools. The download pool fetches one
 bundle per job. `--downloads` sets its size. The default of 2 is polite
 to EBI and NCBI. The compute pool takes each bundle as soon as its files
-are in `raw/`. It runs `members.py`, `build.py`, and `fixture.py` on
-it. `--compute` sets its size. The fixture rows are merged into
+are in `raw/`. It refreshes the bundle's members, builds its lists,
+and writes its fixture rows. `--compute` sets its size. The fixture rows are merged into
 `fixture/genomes.tsv` at the end.
 
 `--fixture-only` writes the fixture rows of bundles that are already
-built. It downloads only their annotations and runs only `fixture.py`.
+built. It downloads only their annotations and writes only the rows.
 Without bundle IDs it takes every bundle of `references/`. Its status
 goes to `raw/batch/fixture.tsv`.
 
@@ -111,10 +111,12 @@ A bundle whose files are all in `raw/` skips the download pool. Its
 compute job checks them first.
 
 The human BLAST database is built once for the whole batch. A species
-first runs `update.py --add-only` in the download pool. Its bundles then
-join the queue.
+first adds its unfinished bundles in the download pool. Its bundles
+then join the queue.
 
-Each job logs to `raw/batch/logs/`. `raw/batch/bundles.tsv` and
+Each job runs the steps of `scripts/lib/jobs.py` in a process of its
+own. A failed job reports the step that failed and its error. Each job
+logs to `raw/batch/logs/`. `raw/batch/bundles.tsv` and
 `raw/batch/status.tsv` record the bundles and species that ended. A new
 run skips those that ended well. It tries the failed ones again. The
 downloads of a built bundle are deleted unless `--keep-raw` is given.
