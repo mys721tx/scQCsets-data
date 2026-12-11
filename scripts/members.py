@@ -11,15 +11,19 @@ A row pairs a gene of the source in gene_id with a human member in
 hgnc_id. The evidence column says where the pair comes from. A source
 leaves the other columns it lacks empty.
 
+Each source reads its files from raw/. The resources table of
+references.yaml gives the URL and checksums of each one. Fetch them
+with download.py --resources first.
+
 Run the steps in this order: hgnc, mgi, the Alliance sources,
 arabidopsis, build.py, blast, and build.py again.
 
 sources:
-  hgnc   Reads the HGNC REST API. It holds every member of the
-         category's HGNC groups. That includes pseudogenes. Each row
+  hgnc   Reads the HGNC REST API answers in raw/. It holds every member
+         of the category's HGNC groups. That includes pseudogenes. Each row
          pairs a member with itself. The evidence is hgnc_group. The
          symbol and locus_type columns come from HGNC.
-  mgi    Reads the HGNC REST API. Each human member contributes the MGI
+  mgi    Reads the same HGNC answers. Each human member gives the MGI
          IDs in its mgd_id field. The evidence is hgnc_mgd_id. One mouse
          gene can come from several human genes. Each pair gets its own
          row.
@@ -46,7 +50,8 @@ sources:
          Arabidopsis thaliana. Its Table S5 and Supplementary Table 6 of
          Waltz et al. 2019 list the mitochondrial ones. Each gene has a
          family name of Ban et al. 2014. uL1m is one. UniProt gives
-         human ribosomal proteins the same names. A gene is kept when a
+         human ribosomal proteins the same names. A UniProt query saved
+         in raw/ holds those names. A gene is kept when a
          human protein of its family is in
          ground_truth/hgnc/CATEGORY.tsv. Each pair of the gene and such a
          member gets a row. The family and
@@ -128,7 +133,6 @@ import re
 import shutil
 import subprocess
 import tempfile
-import urllib.request
 import zipfile
 from collections.abc import Iterator
 from pathlib import Path
@@ -154,12 +158,6 @@ from common import (
     write_tsv,
 )
 
-HGNC_GROUP = "https://rest.genenames.org/fetch/gene_group_id/{}"
-UNIPROT_RIBOSOMAL = (
-    "https://rest.uniprot.org/uniprotkb/stream?format=tsv"
-    "&fields=accession,protein_name,xref_hgnc&query=organism_id:9606"
-    "+AND+reviewed:true+AND+protein_name:%22ribosomal+subunit+protein%22"
-)
 # The family in a UniProt protein name. uL1m and eS31 are two.
 RIBOSOMAL_FAMILY = re.compile(
     r"(?:(?:Small|Large) ribosomal subunit protein|Ubiquitin-ribosomal protein)"
@@ -194,33 +192,35 @@ def number(identifier: str) -> int:
     return int(identifier.split(":")[-1])
 
 
-def hgnc_group(group: int) -> list[dict]:
-    """Return the HGNC records of a gene group."""
-    request = urllib.request.Request(
-        HGNC_GROUP.format(group), headers={"Accept": "application/json"}
-    )
-    with urllib.request.urlopen(request, timeout=60) as response:
-        return json.load(response)["response"]["docs"]
+def hgnc_group_members(manifest: dict, groups: list[int]) -> list[dict]:
+    """Return the HGNC records of the members of some gene groups.
+
+    Each group is the saved answer of the HGNC REST API in raw/.
+    """
+    records = []
+    for group in groups:
+        path = local_path(manifest["resources"][f"hgnc_group_{group}"])
+        records += json.loads(path.read_text(encoding="utf-8"))["response"]["docs"]
+    return records
 
 
-def hgnc_members(groups: list[int]) -> list[tuple[str, str, str]]:
+def hgnc_members(records: list[dict]) -> list[tuple[str, str, str]]:
     """Return hgnc_id, symbol, and locus_type of every group member."""
     members = {}
-    for group in groups:
-        for doc in hgnc_group(group):
-            members.setdefault(
-                doc["hgnc_id"], (doc["hgnc_id"], doc["symbol"], doc["locus_type"])
-            )
+    for record in records:
+        members.setdefault(
+            record["hgnc_id"],
+            (record["hgnc_id"], record["symbol"], record["locus_type"]),
+        )
     return [members[key] for key in sorted(members, key=number)]
 
 
-def mgi_members(groups: list[int]) -> list[tuple[str, str]]:
+def mgi_members(records: list[dict]) -> list[tuple[str, str]]:
     """Return every pair of an MGI ID and the HGNC ID it comes from."""
     pairs = {
-        (mgi, doc["hgnc_id"])
-        for group in groups
-        for doc in hgnc_group(group)
-        for mgi in doc.get("mgd_id", [])
+        (mgi, record["hgnc_id"])
+        for record in records
+        for mgi in record.get("mgd_id", [])
     }
     return sorted(pairs, key=lambda pair: (number(pair[0]), number(pair[1])))
 
@@ -329,17 +329,16 @@ def xlsx_rows(path: Path, sheet: str) -> list[list[str]]:
     return rows
 
 
-def uniprot_families() -> dict[str, set[str]]:
+def uniprot_families(manifest: dict) -> dict[str, set[str]]:
     """Return the HGNC IDs of each ribosomal protein family of human.
 
     UniProt names human ribosomal proteins by the families of Ban et al.
     2014. "Large ribosomal subunit protein uL1m" is one such name.
     """
-    with urllib.request.urlopen(UNIPROT_RIBOSOMAL, timeout=120) as response:
-        lines = response.read().decode().splitlines()
+    lines = list(read_lines(manifest["resources"]["uniprot_ribosomal_human"]))
     families: dict[str, set[str]] = {}
     for line in lines[1:]:
-        _, names, hgnc = line.split("\t")
+        _, names, hgnc = line.rstrip("\n").split("\t")
         for family in set(RIBOSOMAL_FAMILY.findall(names)):
             families.setdefault(family, set()).update(HGNC_ID.findall(hgnc))
     return families
@@ -433,7 +432,7 @@ def arabidopsis_members(manifest: dict, members: set[str]) -> list[tuple]:
 
     Each pair of a gene and a human member of its family gets a row.
     """
-    families = uniprot_families()
+    families = uniprot_families(manifest)
     rows = set()
     for agi, (family, tables) in arabidopsis_genes(manifest).items():
         for hgnc_id in families.get(family, set()) & members:
@@ -945,11 +944,14 @@ def main() -> None:
         if args.source == "hgnc":
             rows = [
                 truth_row(hgnc, hgnc, "hgnc_group", symbol=symbol, locus_type=locus)
-                for hgnc, symbol, locus in hgnc_members(ids)
+                for hgnc, symbol, locus in hgnc_members(
+                    hgnc_group_members(manifest, ids)
+                )
             ]
         elif args.source == "mgi":
             rows = [
-                truth_row(mgi, hgnc, "hgnc_mgd_id") for mgi, hgnc in mgi_members(ids)
+                truth_row(mgi, hgnc, "hgnc_mgd_id")
+                for mgi, hgnc in mgi_members(hgnc_group_members(manifest, ids))
             ]
         elif args.source == "arabidopsis":
             members = {row[0] for row in read_tsv(truth_path("hgnc", category))}

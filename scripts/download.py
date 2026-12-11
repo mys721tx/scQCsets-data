@@ -21,14 +21,25 @@ The exit status is 1 when any download fails its check.
 
 --file takes only the named files of each bundle such as annotation.
 
+An entry can name the accept header of its request. An API then
+answers in that format. An entry can also drop top-level keys of a JSON
+answer. A key such as a query time changes with each call. The file is
+saved without those keys before it is checked.
+
+--resources fetches the resources. Without bundles it fetches only
+them. members.py reads them.
+
 examples:
   uv run scripts/download.py
   uv run scripts/download.py GCA_000001405.29/RefSeq-RS_2026_11
+  uv run scripts/download.py --resources
   uv run scripts/download.py --file annotation GCA_000001405.29/Ensembl-116
 """
 
 import datetime
 import hashlib
+import http.client
+import json
 import os
 import shutil
 import sys
@@ -57,18 +68,30 @@ def digest(path: Path, algorithm: str) -> str:
     return value.hexdigest()
 
 
-def fetch(url: str, path: Path) -> None:
+def drop_keys(path: Path, keys: list[str]) -> None:
+    """Rewrite a JSON file without some of its top-level keys."""
+    data = json.loads(path.read_bytes())
+    for key in keys:
+        data.pop(key, None)
+    text = json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
+    path.write_text(text, encoding="utf-8")
+
+
+def fetch(url: str, path: Path, accept: str | None = None) -> None:
     """Download a URL to a path.
 
     urllib reads a connection that closes early as a complete file. The
     size is checked against the length the server announced. A short
-    transfer resumes with an HTTP range request.
+    transfer resumes with an HTTP range request. A chunked answer that
+    stops early raises an error. It is fetched again.
     """
     path.write_bytes(b"")
     total = None
     for attempt in range(1, ATTEMPTS + 1):
         have = path.stat().st_size
         headers = {"Range": f"bytes={have}-"} if have else {}
+        if accept:
+            headers["Accept"] = accept
         try:
             request = urllib.request.Request(url, headers=headers)
             with urllib.request.urlopen(request, timeout=120) as response:
@@ -81,7 +104,7 @@ def fetch(url: str, path: Path) -> None:
                     total = int(length) if length else None
                 with open(path, mode) as handle:
                     shutil.copyfileobj(response, handle)
-        except OSError:
+        except (OSError, http.client.HTTPException):
             if attempt == ATTEMPTS:
                 raise
             time.sleep(wait(attempt))
@@ -104,7 +127,7 @@ def main() -> None:
     cli.add_argument(
         "--resources",
         action="store_true",
-        help="Also fetch the resources when bundles are given.",
+        help="Fetch the resources. Without bundles, fetch only them.",
     )
     cli.add_argument(
         "--file",
@@ -119,7 +142,8 @@ def main() -> None:
     entries = []
     if not args.bundles or args.resources:
         entries += [(None, entry) for entry in manifest["resources"].values()]
-    for bundle in args.bundles or manifest["references"]:
+    every = [] if args.resources else list(manifest["references"])
+    for bundle in args.bundles or every:
         files = manifest["references"][bundle]["files"]
         keys = args.file or list(files)
         entries += [(bundle, files[key]) for key in keys if key in files]
@@ -136,7 +160,9 @@ def main() -> None:
         # Each process gets its own partial file. Parallel runs then cannot
         # write into the same one.
         part = path.with_name(f"{path.name}.{os.getpid()}.part")
-        fetch(entry["url"], part)
+        fetch(entry["url"], part, entry.get("accept"))
+        if keys := entry.get("drop"):
+            drop_keys(part, list(keys))
         got = digest(part, "sha256")
         if not want:
             part.replace(path)

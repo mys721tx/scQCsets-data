@@ -1,4 +1,5 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+import json
 import zipfile
 
 import pytest
@@ -58,6 +59,48 @@ def test_alliance_members(tmp_path):
     ]
     rows = members.alliance_members(path, {10090}, {"HGNC:1"})
     assert rows[0][0] == "MGI:5"
+
+
+def hgnc_answer(*docs):
+    return json.dumps({"response": {"numFound": len(docs), "docs": list(docs)}})
+
+
+def test_hgnc_group_members(root):
+    hba1 = {"hgnc_id": "HGNC:4823", "symbol": "HBA1", "locus_type": "gene"}
+    hba2 = {"hgnc_id": "HGNC:4824", "symbol": "HBA2", "locus_type": "gene"}
+    hbb = {"hgnc_id": "HGNC:4830", "symbol": "HBB", "locus_type": "gene"}
+    hba1["mgd_id"] = ["MGI:96015"]
+    hba2["mgd_id"] = ["MGI:96015", "MGI:7"]
+    (root / "raw" / "g1.json").write_text(hgnc_answer(hba1, hba2))
+    (root / "raw" / "g2.json").write_text(hgnc_answer(hba2, hbb))
+    resources = {
+        "hgnc_group_1": {"url": "https://h/1", "file": "g1.json"},
+        "hgnc_group_2": {"url": "https://h/2", "file": "g2.json"},
+    }
+    records = members.hgnc_group_members({"resources": resources}, [1, 2])
+    assert members.hgnc_members(records) == [
+        ("HGNC:4823", "HBA1", "gene"),
+        ("HGNC:4824", "HBA2", "gene"),
+        ("HGNC:4830", "HBB", "gene"),
+    ]
+    assert members.mgi_members(records) == [
+        ("MGI:7", "HGNC:4824"),
+        ("MGI:96015", "HGNC:4823"),
+        ("MGI:96015", "HGNC:4824"),
+    ]
+
+
+def test_uniprot_families(root):
+    (root / "raw" / "u.tsv").write_text(
+        "Entry\tProtein names\tHGNC\n"
+        "P1\tLarge ribosomal subunit protein uL1m (39S L1)\tHGNC:14275;\n"
+        "P2\tSmall ribosomal subunit protein eS31 (Ubiquitin)\tHGNC:3;HGNC:20;\n"
+    )
+    manifest = {"resources": {"uniprot_ribosomal_human": {"url": "x", "file": "u.tsv"}}}
+    assert members.uniprot_families(manifest) == {
+        "uL1m": {"HGNC:14275"},
+        "eS31": {"HGNC:3", "HGNC:20"},
+    }
 
 
 def test_alliance_truth():
@@ -520,7 +563,7 @@ def test_arabidopsis_members(monkeypatch):
     monkeypatch.setattr(
         members,
         "uniprot_families",
-        lambda: {
+        lambda manifest: {
             "uL1m": {"HGNC:14275"},
             "uL1": {"HGNC:10299"},
             "eL4": {"HGNC:3", "HGNC:20"},

@@ -210,3 +210,55 @@ resources:
     sha256: e48cc1c7afa0e8b059f0b68d0fb8e6e6db3b0107c109ae8ce84364c145b13a4e
     md5: d1e0a99005b68561c38ff8ec3b050fb8
     retrieved: "2026-12-10"
+  # The ground truth of hgnc and mgi comes from the HGNC REST API. Each
+  # category names its gene groups in hgnc_groups. Each group gets an
+  # entry here. The API answers in JSON when asked to. Its responseHeader
+  # times the query and changes with each call. download.py drops it
+  # before it checks the file.
+  hgnc_group_940:
+    url: https://rest.genenames.org/fetch/gene_group_id/940
+    file: hgnc_group_940.json
+    accept: application/json
+    drop: [responseHeader]
+    citation: Seal et al. 2023, Nucleic Acids Res 51:D1003-D1009, doi:10.1093/nar/gkac888
+    sha256: 6d90e89876949965c8907afb4849aa52c84e5d80f8a8bf7548efdfa7da0389ce
+    md5: 4d33376573b067eff9d081417cdea910
+    retrieved: "2026-12-11"
+  hgnc_group_728:
+    url: https://rest.genenames.org/fetch/gene_group_id/728
+    file: hgnc_group_728.json
+    accept: application/json
+    drop: [responseHeader]
+    citation: Seal et al. 2023, Nucleic Acids Res 51:D1003-D1009, doi:10.1093/nar/gkac888
+    sha256: bf9f78dca8fc9a2571d120c5c4af7194843c6b4c9bb835e7289c50502b38a4da
+    md5: fff05f09bdbe73b8a3c425d58f5f0356
+    retrieved: "2026-12-11"
+  hgnc_group_729:
+    url: https://rest.genenames.org/fetch/gene_group_id/729
+    file: hgnc_group_729.json
+    accept: application/json
+    drop: [responseHeader]
+    citation: Seal et al. 2023, Nucleic Acids Res 51:D1003-D1009, doi:10.1093/nar/gkac888
+    sha256: 393ad46c839e101791507d10e732e82276296ff4c7762a8098a085847d894ddb
+    md5: a224fbd77e43a9c8d401104c14b95a89
+    retrieved: "2026-12-11"
+  hgnc_group_646:
+    url: https://rest.genenames.org/fetch/gene_group_id/646
+    file: hgnc_group_646.json
+    accept: application/json
+    drop: [responseHeader]
+    citation: Seal et al. 2023, Nucleic Acids Res 51:D1003-D1009, doi:10.1093/nar/gkac888
+    sha256: 7b1545d993fa9ff422927bff75259f22fd27ee9756c63fcf7b2102adde77cfe9
+    md5: bc4ce67f5f2346f682cf59b2048e731f
+    retrieved: "2026-12-11"
+  # The family names of the human ribosomal proteins. arabidopsis pairs
+  # each Arabidopsis gene with the human members of its family. UniProt
+  # serves only its current release. The file name keeps the release.
+  uniprot_ribosomal_human:
+    url: https://rest.uniprot.org/uniprotkb/stream?format=tsv&fields=accession,protein_name,xref_hgnc&query=organism_id:9606+AND+reviewed:true+AND+protein_name:%22ribosomal+subunit+protein%22
+    file: uniprot_ribosomal_human_2026_04.tsv
+    version: "2026_04"
+    citation: UniProt Consortium 2025, Nucleic Acids Res 53:D609-D617, doi:10.1093/nar/gkae1010
+    sha256: 18e5fb5bf5a8149eccb718d2bc1743053bab9ee5155c87bca7315eda7273bd33
+    md5: 1639fd1fb802220216f9baa5c3abe648
+    retrieved: "2026-12-11"

@@ -27,7 +27,12 @@ their Python dependencies. The BLAST step also needs BLAST+. Set
 repository root:
 
 1. `uv run scripts/download.py` fetches the files into `raw/` and checks
-   them.
+   them. `uv run scripts/download.py --resources` fetches only the
+   resources. The ground truth needs only them. The resources table of
+   `references.yaml` gives the URL and checksums of each file. The HGNC
+   REST API gives the human and mouse members of each gene group. A
+   UniProt query gives the families of the human ribosomal proteins.
+   Both answers are saved in `raw/`.
 2. `uv run scripts/members.py hgnc` and `uv run scripts/members.py mgi`
    refresh the HGNC and MGI snapshots. The sources rgd, zfin, xenbase,
    flybase, wormbase, and sgd project them onto rat, zebrafish,
