@@ -1,5 +1,4 @@
 gene_id	Name	biotype
-A4A49_29627	PI4KG4_0	protein_coding
 A4A49_62913	RPL36B_1	protein_coding
 A4A49_19998	RPS16_3	protein_coding
 A4A49_09410	RPS15_1	protein_coding
@@ -9,8 +8,7 @@ A4A49_12264	RPL22B_1	protein_coding
 A4A49_09359	RPL18B_3	protein_coding
 A4A49_63341	RPL37A_3	protein_coding
 A4A49_63226	RPS13_4	protein_coding
-A4A49_01110	RPS10	protein_coding
-A4A49_03833	PI4KG3	protein_coding
+A4A49_20469	RPS30A_1	protein_coding
 A4A49_51248	RPL26A_0	protein_coding
 A4A49_20584	RPL19B_0	protein_coding
 A4A49_63014	RPS13_1	protein_coding
@@ -45,12 +43,10 @@ A4A49_60647	RPS19C_0	protein_coding
 A4A49_60535	RPS9C_0	protein_coding
 A4A49_60754	RPL10_0	protein_coding
 A4A49_04515	RPL31_2	protein_coding
-A4A49_22126	RPS13_0	protein_coding
 A4A49_36492	RPL23A_4	protein_coding
 A4A49_58648	RPL9B_4	protein_coding
 A4A49_20717	UBI3_1	protein_coding
 A4A49_15619	RPS27B_1	protein_coding
-A4A49_33897	UBQ12	protein_coding
 A4A49_61506	RPL14A_1	protein_coding
 A4A49_61521	RPS14B_0	protein_coding
 A4A49_32965	RPS4_3	protein_coding
@@ -70,16 +66,15 @@ A4A49_65150	SB62_0	protein_coding
 A4A49_04231	RPS5B_1	protein_coding
 A4A49_65391	RPP1A_1	protein_coding
 A4A49_36218	SB62_1	protein_coding
-A4A49_22549	RAN1_2	protein_coding
 A4A49_37886	RPL17A_1	protein_coding
 A4A49_65255	RPL17A_2	protein_coding
 A4A49_31935	RPL27AC_0	protein_coding
-A4A49_32887	RPL7A_1	protein_coding
 A4A49_64300	RPS10C_1	protein_coding
 A4A49_23464	RPS16_5	protein_coding
 A4A49_64316	RPS13_5	protein_coding
 A4A49_57632	RPL35AC_3	protein_coding
 A4A49_11186	RPL27C	protein_coding
+A4A49_00255		protein_coding
 A4A49_33427	RPL6A_1	protein_coding
 A4A49_02062	RPS18A_4	protein_coding
 A4A49_57589	RPL24_2	protein_coding
@@ -114,7 +109,6 @@ A4A49_17501	RPL24_4	protein_coding
 A4A49_62566	RPS8_6	protein_coding
 A4A49_62733	RPS23_1	protein_coding
 A4A49_23451	RPL28A_2	protein_coding
-A4A49_24199	RPS15AB	protein_coding
 A4A49_05318	RPL27_2	protein_coding
 A4A49_60832	RPS15_0	protein_coding
 A4A49_57221	RPL35D_1	protein_coding
@@ -129,6 +123,7 @@ A4A49_59665	RPL5_2	protein_coding
 A4A49_40695	RPS24A_0	protein_coding
 A4A49_32163	RPL6A_0	protein_coding
 A4A49_61918	RPL7A-2_1	protein_coding
+A4A49_03624	RPS8_3	protein_coding
 A4A49_07311	RPL12_7	protein_coding
 A4A49_59471	RPL38_5	protein_coding
 A4A49_01131	RPL4_3	protein_coding
@@ -155,6 +150,8 @@ A4A49_61985	RPS8_1	protein_coding
 A4A49_01489	CYC07_1	protein_coding
 A4A49_56002	CYC07_0	protein_coding
 A4A49_62841	RPL37A_2	protein_coding
+A4A49_10677	RPL27AC_6	protein_coding
+A4A49_58207		protein_coding
 A4A49_19973	RPL30B_2	protein_coding
 A4A49_65062	RPL39_0	protein_coding
 A4A49_63762	RPL44_4	protein_coding
@@ -169,7 +166,6 @@ A4A49_32875	RPS15_3	protein_coding
 A4A49_17312	RPS2D	protein_coding
 A4A49_61903	RPL13B_0	protein_coding
 A4A49_37199	RPL38_4	protein_coding
-A4A49_12979	UBQ4_1	protein_coding
 A4A49_10032	RLA0_0	protein_coding
 A4A49_63912	RPL26A_3	protein_coding
 A4A49_18292	RPS21C	protein_coding
@@ -186,8 +182,6 @@ A4A49_58122	RPL11B_2	protein_coding
 A4A49_65737	RPL38_2	protein_coding
 A4A49_62178	RPS9C_3	protein_coding
 A4A49_05421	RLA2_0	protein_coding
-A4A49_25730	UBQ9_0	protein_coding
-A4A49_63790	UBQ9_1	protein_coding
 A4A49_46097	RPS16_4	protein_coding
 A4A49_64599	RPS13_2	protein_coding
 A4A49_18722	RPS10C_0	protein_coding
@@ -222,11 +216,9 @@ A4A49_32625	RPS5_0	protein_coding
 A4A49_57113	RPS3C_0	protein_coding
 A4A49_55048	RL132_0	protein_coding
 A4A49_39026	RPL35AC_1	protein_coding
-A4A49_19809	RPS5_2	protein_coding
 A4A49_12213	RPL34_0	protein_coding
 A4A49_61785	RPL13AD_1	protein_coding
 A4A49_24066	RPS5_4	protein_coding
-A4A49_25232	UBQ4_5	protein_coding
 A4A49_64591	RPL28A_0	protein_coding
 A4A49_64626	RPL23A_0	protein_coding
 A4A49_25555	RPL7A_0	protein_coding

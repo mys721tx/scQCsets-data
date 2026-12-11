@@ -23,7 +23,6 @@ ORGLA10G0083700		protein_coding
 ORGLA10G0083900		protein_coding
 ORGLA10G0112100		protein_coding
 ORGLA10G0113000		protein_coding
-ORGLA10G0123100		protein_coding
 ORGLA10G0139300		protein_coding
 ORGLA11G0014300		protein_coding
 ORGLA11G0019200		protein_coding
@@ -31,7 +30,6 @@ ORGLA11G0030600	Ogl11g0082B12_4	protein_coding
 ORGLA11G0032300		protein_coding
 ORGLA11G0040200		protein_coding
 ORGLA11G0063800		protein_coding
-ORGLA11G0088200		protein_coding
 ORGLA11G0097700		protein_coding
 ORGLA11G0101400		protein_coding
 ORGLA11G0115300		protein_coding
@@ -41,22 +39,16 @@ ORGLA11G0169300		protein_coding
 ORGLA12G0011800		protein_coding
 ORGLA12G0017600	Ogl12g0013E06_2	protein_coding
 ORGLA12G0028800	Ogl12g0041P16_7	protein_coding
-ORGLA12G0078500		protein_coding
-ORGLA12G0078700		protein_coding
-ORGLA12G0083700		protein_coding
 ORGLA12G0089400		protein_coding
 ORGLA12G0141800		protein_coding
-ORGLA12G0161800		protein_coding
 ORGLA02G0002800		protein_coding
 ORGLA02G0004400		protein_coding
 ORGLA02G0004600		protein_coding
 ORGLA02G0008300		protein_coding
-ORGLA02G0043600		protein_coding
 ORGLA02G0044000		protein_coding
 ORGLA02G0052400		protein_coding
 ORGLA02G0085600		protein_coding
 ORGLA02G0089600		protein_coding
-ORGLA02G0099300		protein_coding
 ORGLA02G0111900		protein_coding
 ORGLA02G0113200		protein_coding
 ORGLA02G0125700		protein_coding
@@ -76,13 +68,11 @@ ORGLA02G0323100		protein_coding
 ORGLA02G0323400		protein_coding
 ORGLA02G0328400		protein_coding
 ORGLA03G0005400		protein_coding
-ORGLA03G0017300		protein_coding
 ORGLA03G0028700		protein_coding
 ORGLA03G0030000		protein_coding
 ORGLA03G0039400		protein_coding
 ORGLA03G0047600		protein_coding
 ORGLA03G0058200		protein_coding
-ORGLA03G0068100		protein_coding
 ORGLA03G0070300		protein_coding
 ORGLA03G0092400		protein_coding
 ORGLA03G0102300		protein_coding
@@ -97,19 +87,16 @@ ORGLA03G0182400		protein_coding
 ORGLA03G0186800		protein_coding
 ORGLA03G0196100		protein_coding
 ORGLA03G0203800		protein_coding
-ORGLA03G0213600		protein_coding
 ORGLA03G0223200		protein_coding
 ORGLA03G0223400		protein_coding
 ORGLA03G0225100		protein_coding
 ORGLA03G0234300		protein_coding
 ORGLA03G0266500		protein_coding
-ORGLA03G0288200		protein_coding
 ORGLA03G0316400		protein_coding
 ORGLA03G0316700		protein_coding
 ORGLA03G0328000		protein_coding
 ORGLA03G0341400		protein_coding
 ORGLA03G0348900		protein_coding
-ORGLA03G0349500		protein_coding
 ORGLA03G0354800		protein_coding
 ORGLA03G0356900		protein_coding
 ORGLA03G0389900		protein_coding
@@ -132,7 +119,6 @@ ORGLA05G0083900		protein_coding
 ORGLA05G0107700		protein_coding
 ORGLA05G0111400		protein_coding
 ORGLA05G0118900		protein_coding
-ORGLA05G0138400		protein_coding
 ORGLA05G0159000		protein_coding
 ORGLA05G0166900		protein_coding
 ORGLA05G0176300		protein_coding
@@ -146,12 +132,8 @@ ORGLA05G0224200		protein_coding
 ORGLA06G0009700		protein_coding
 ORGLA06G0012700		protein_coding
 ORGLA06G0021500		protein_coding
-ORGLA06G0112500		protein_coding
-ORGLA06G0114000	rps4	protein_coding
 ORGLA06G0150400		protein_coding
 ORGLA06G0152300		protein_coding
-ORGLA06G0240300	rps4	protein_coding
-ORGLA06G0246900	rpl14	protein_coding
 ORGLA07G0005600		protein_coding
 ORGLA07G0027600		protein_coding
 ORGLA07G0040400		protein_coding
@@ -161,6 +143,7 @@ ORGLA07G0059100		protein_coding
 ORGLA07G0063700		protein_coding
 ORGLA07G0066500		protein_coding
 ORGLA07G0076100		protein_coding
+ORGLA07G0100700		protein_coding
 ORGLA07G0110700		protein_coding
 ORGLA07G0116700		protein_coding
 ORGLA07G0137400		protein_coding
@@ -178,7 +161,7 @@ ORGLA08G0005800		protein_coding
 ORGLA08G0005900		protein_coding
 ORGLA08G0011500		protein_coding
 ORGLA08G0028000		protein_coding
-ORGLA08G0042500		protein_coding
+ORGLA08G0032800		protein_coding
 ORGLA08G0054300		protein_coding
 ORGLA08G0060200		protein_coding
 ORGLA08G0067000		protein_coding
@@ -187,7 +170,6 @@ ORGLA08G0173900		protein_coding
 ORGLA08G0189200		protein_coding
 ORGLA08G0189500		protein_coding
 ORGLA09G0022500		protein_coding
-ORGLA09G0055500		protein_coding
 ORGLA09G0094400		protein_coding
 ORGLA09G0110800		protein_coding
 ORGLA09G0112000		protein_coding
@@ -197,27 +179,16 @@ ORGLA09G0122400		protein_coding
 ORGLA09G0163100		protein_coding
 ORGLA09G0163500		protein_coding
 ORGLA02G0356000		protein_coding
-ORGLA06G0259800	rpl14	protein_coding
-ORGLA06G0292400		protein_coding
-ORGLA03G0397900	rps4	protein_coding
 ORGLA06G0261500		protein_coding
-ORGLA06G0268900	rpl14	protein_coding
 ORGLA06G0292100		protein_coding
 ORGLA07G0229300		protein_coding
 ORGLA07G0251100		protein_coding
 ORGLA07G0259800		protein_coding
-ORGLA08G0206400	rpl14	protein_coding
-ORGLA08G0222700		protein_coding
 ORGLA08G0231100		protein_coding
 ORGLA08G0236300		protein_coding
-ORGLA10G0153400	rpl14	protein_coding
-ORGLA10G0155100	rps4	protein_coding
 ORGLA10G0165400		protein_coding
-ORGLA11G0191200	rpl14	protein_coding
-ORGLA11G0193200	rps4	protein_coding
 ORGLA11G0213000		protein_coding
 ORGLA11G0217000		protein_coding
-ORGLA12G0179500		protein_coding
 ORGLA12G0181900		protein_coding
 ORGLA12G0196400		protein_coding
 ORGLA12G0205900		protein_coding

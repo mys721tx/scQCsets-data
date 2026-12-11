@@ -1,15 +1,12 @@
 gene_id	Name	biotype
-Zm00001eb001840		protein_coding
 Zm00001eb002520		protein_coding
 Zm00001eb002640		protein_coding
 Zm00001eb003180		protein_coding
 Zm00001eb003420		protein_coding
-Zm00001eb003570		protein_coding
 Zm00001eb004220		protein_coding
 Zm00001eb005140	RPS28_1	protein_coding
 Zm00001eb006110		protein_coding
 Zm00001eb007860		protein_coding
-Zm00001eb008100		protein_coding
 Zm00001eb008560		protein_coding
 Zm00001eb009900		protein_coding
 Zm00001eb009920		protein_coding
@@ -23,7 +20,6 @@ Zm00001eb020200	RPS19A_1	protein_coding
 Zm00001eb024470		protein_coding
 Zm00001eb024580		protein_coding
 Zm00001eb025050		protein_coding
-Zm00001eb026970		protein_coding
 Zm00001eb027140		protein_coding
 Zm00001eb028150		protein_coding
 Zm00001eb028730		protein_coding
@@ -43,25 +39,19 @@ Zm00001eb039550		protein_coding
 Zm00001eb040600		protein_coding
 Zm00001eb041160		protein_coding
 Zm00001eb041340	RPL34_2	protein_coding
-Zm00001eb043240		protein_coding
 Zm00001eb044940		protein_coding
 Zm00001eb045500		protein_coding
-Zm00001eb045950		protein_coding
 Zm00001eb046340		protein_coding
-Zm00001eb049250		protein_coding
 Zm00001eb049570	RPL10_0	protein_coding
 Zm00001eb049720		protein_coding
-Zm00001eb054380		protein_coding
 Zm00001eb055120		protein_coding
-Zm00001eb055480		protein_coding
 Zm00001eb057690		protein_coding
+Zm00001eb058980		protein_coding
 Zm00001eb060550		protein_coding
 Zm00001eb060730		protein_coding
 Zm00001eb061760	RPS2D_2	protein_coding
-Zm00001eb061840		protein_coding
 Zm00001eb062250		protein_coding
 Zm00001eb062450	RPS23_0	protein_coding
-Zm00001eb063950		protein_coding
 Zm00001eb063980	RPS4_39	protein_coding
 Zm00001eb405580	RPS16A_2	protein_coding
 Zm00001eb413490		protein_coding
@@ -92,6 +82,7 @@ Zm00001eb072110		protein_coding
 Zm00001eb074620		protein_coding
 Zm00001eb078130		protein_coding
 Zm00001eb078210		protein_coding
+Zm00001eb081520		protein_coding
 Zm00001eb082850		protein_coding
 Zm00001eb082930		protein_coding
 Zm00001eb082960		protein_coding
@@ -101,6 +92,7 @@ Zm00001eb084920	RPL12_5	protein_coding
 Zm00001eb085730		protein_coding
 Zm00001eb086050		protein_coding
 Zm00001eb086460		protein_coding
+Zm00001eb087610		protein_coding
 Zm00001eb088030		protein_coding
 Zm00001eb089160		protein_coding
 Zm00001eb089500		protein_coding
@@ -129,9 +121,9 @@ Zm00001eb109030		protein_coding
 Zm00001eb109330		protein_coding
 Zm00001eb109610	rps6-2	protein_coding
 Zm00001eb109830		protein_coding
+Zm00001eb110480		protein_coding
 Zm00001eb111360		protein_coding
 Zm00001eb111770		protein_coding
-Zm00001eb114180		protein_coding
 Zm00001eb116830	RPS15_2	protein_coding
 Zm00001eb116850	RPS15_2	protein_coding
 Zm00001eb116930		protein_coding
@@ -143,7 +135,6 @@ Zm00001eb125740		protein_coding
 Zm00001eb127120		protein_coding
 Zm00001eb130220		protein_coding
 Zm00001eb132050		protein_coding
-Zm00001eb134780		protein_coding
 Zm00001eb135100		protein_coding
 Zm00001eb135820		protein_coding
 Zm00001eb136620	RPL8_0	protein_coding
@@ -159,7 +150,6 @@ Zm00001eb147170		protein_coding
 Zm00001eb148830	RPS23_0	protein_coding
 Zm00001eb150930		protein_coding
 Zm00001eb151050		protein_coding
-Zm00001eb152440		protein_coding
 Zm00001eb154510	RPS24B_5	protein_coding
 Zm00001eb155460		protein_coding
 Zm00001eb155780		protein_coding
@@ -170,6 +160,7 @@ Zm00001eb160850		protein_coding
 Zm00001eb163700	RPS16A_3	protein_coding
 Zm00001eb169000		protein_coding
 Zm00001eb170250		protein_coding
+Zm00001eb170700		protein_coding
 Zm00001eb172130		protein_coding
 Zm00001eb172570		protein_coding
 Zm00001eb173180	RP-P0_0	protein_coding
@@ -190,21 +181,19 @@ Zm00001eb179240		protein_coding
 Zm00001eb179750		protein_coding
 Zm00001eb180400		protein_coding
 Zm00001eb181430		protein_coding
+Zm00001eb181600		protein_coding
 Zm00001eb182600		protein_coding
 Zm00001eb183410	RPL6_6	protein_coding
 Zm00001eb183420	RPL6_1	protein_coding
 Zm00001eb183450		protein_coding
 Zm00001eb184740		protein_coding
-Zm00001eb187860		protein_coding
 Zm00001eb188040	RPL12_4	protein_coding
 Zm00001eb189260	RPL31_0	protein_coding
-Zm00001eb189880		protein_coding
 Zm00001eb191550		protein_coding
 Zm00001eb192310	RPL39_2	protein_coding
 Zm00001eb192860	RPL35AC_3	protein_coding
 Zm00001eb194880		protein_coding
 Zm00001eb196850		protein_coding
-Zm00001eb197100		protein_coding
 Zm00001eb197600		protein_coding
 Zm00001eb198420		protein_coding
 Zm00001eb198430	RPL7A_1	protein_coding
@@ -228,19 +217,18 @@ Zm00001eb211090		protein_coding
 Zm00001eb211900	RPS23_0	protein_coding
 Zm00001eb212030		protein_coding
 Zm00001eb212470	RPS2D_0	protein_coding
-Zm00001eb212490		protein_coding
 Zm00001eb212960		protein_coding
 Zm00001eb213080		protein_coding
 Zm00001eb214650		protein_coding
 Zm00001eb214990		protein_coding
 Zm00001eb219320	RPL24_2	protein_coding
 Zm00001eb219490	RPL10_1	protein_coding
-Zm00001eb219510		protein_coding
 Zm00001eb222160		protein_coding
 Zm00001eb222240		protein_coding
 Zm00001eb223000		protein_coding
 Zm00001eb223610		protein_coding
 Zm00001eb224520		protein_coding
+Zm00001eb224760		protein_coding
 Zm00001eb225190		protein_coding
 Zm00001eb227660	RPL30_2	protein_coding
 Zm00001eb229690	RPL37C_0	protein_coding
@@ -256,7 +244,6 @@ Zm00001eb241550	RPL35D_0	protein_coding
 Zm00001eb244820		protein_coding
 Zm00001eb245740		protein_coding
 Zm00001eb251610		protein_coding
-Zm00001eb252610		protein_coding
 Zm00001eb252830	RPL31_1	protein_coding
 Zm00001eb256130		protein_coding
 Zm00001eb260880	RPP1A_0	protein_coding
@@ -271,7 +258,6 @@ Zm00001eb273660		protein_coding
 Zm00001eb273670	RPL27C_3	protein_coding
 Zm00001eb276520		protein_coding
 Zm00001eb276890		protein_coding
-Zm00001eb276960		protein_coding
 Zm00001eb277530	RPS24B_8	protein_coding
 Zm00001eb278610	RPS17D	protein_coding
 Zm00001eb281060		protein_coding
@@ -297,14 +283,19 @@ Zm00001eb301420		protein_coding
 Zm00001eb301550		protein_coding
 Zm00001eb301640		protein_coding
 Zm00001eb302840		protein_coding
+Zm00001eb302860		protein_coding
 Zm00001eb303080	RPS2D_1	protein_coding
 Zm00001eb303720		protein_coding
+Zm00001eb304440		protein_coding
+Zm00001eb304470		protein_coding
+Zm00001eb304810		protein_coding
 Zm00001eb305140		protein_coding
 Zm00001eb305760	RPL8_2	protein_coding
 Zm00001eb305900		protein_coding
 Zm00001eb306370		protein_coding
 Zm00001eb307230		protein_coding
 Zm00001eb309130		protein_coding
+Zm00001eb310700		protein_coding
 Zm00001eb312560	RPL34_3	protein_coding
 Zm00001eb317450		protein_coding
 Zm00001eb317470	RPL32A_1	protein_coding
@@ -314,8 +305,6 @@ Zm00001eb320980		protein_coding
 Zm00001eb321280		protein_coding
 Zm00001eb321580		protein_coding
 Zm00001eb321600		protein_coding
-Zm00001eb321840		protein_coding
-Zm00001eb321850		protein_coding
 Zm00001eb321960		protein_coding
 Zm00001eb322940		protein_coding
 Zm00001eb327250		protein_coding
@@ -327,17 +316,15 @@ Zm00001eb328230		protein_coding
 Zm00001eb330470	RPL22B_0	protein_coding
 Zm00001eb330480	RPL18C_2	protein_coding
 Zm00001eb332790	RPL30_0	protein_coding
-Zm00001eb333870	HLP_3	protein_coding
 Zm00001eb334050		protein_coding
+Zm00001eb334980		protein_coding
 Zm00001eb335620	RPL26A_5	protein_coding
 Zm00001eb339270		protein_coding
 Zm00001eb340580		protein_coding
-Zm00001eb341690		protein_coding
 Zm00001eb342400	RPL28A_0	protein_coding
 Zm00001eb343250	Os05g0557000_2	protein_coding
 Zm00001eb343830		protein_coding
 Zm00001eb344440	rpp2a-2	protein_coding
-Zm00001eb345210	PI4KG4_1	protein_coding
 Zm00001eb346100	RPL18C_1	protein_coding
 Zm00001eb347340		protein_coding
 Zm00001eb347380	RPL11_5	protein_coding
@@ -362,18 +349,17 @@ Zm00001eb373680		protein_coding
 Zm00001eb373790	RPS17C	protein_coding
 Zm00001eb374200	RPL35AC_0	protein_coding
 Zm00001eb374300		protein_coding
-Zm00001eb375330		protein_coding
-Zm00001eb376870		protein_coding
 Zm00001eb378000		protein_coding
 Zm00001eb379270		protein_coding
+Zm00001eb380710		protein_coding
 Zm00001eb381630	RPL31_3	protein_coding
 Zm00001eb382210		protein_coding
+Zm00001eb383260		protein_coding
 Zm00001eb384890		protein_coding
 Zm00001eb386340		protein_coding
 Zm00001eb386940		protein_coding
 Zm00001eb387880		protein_coding
 Zm00001eb392290		protein_coding
-Zm00001eb392950	RPS15AE	protein_coding
 Zm00001eb393200		protein_coding
 Zm00001eb394850		protein_coding
 Zm00001eb394940	RPL22B_1	protein_coding
@@ -382,7 +368,6 @@ Zm00001eb396730		protein_coding
 Zm00001eb398590	RPS20_0	protein_coding
 Zm00001eb400450		protein_coding
 Zm00001eb400820		protein_coding
-Zm00001eb401060		protein_coding
 Zm00001eb401700		protein_coding
 Zm00001eb402130		protein_coding
 Zm00001eb402570		protein_coding
