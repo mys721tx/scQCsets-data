@@ -1,0 +1,617 @@
+category	variant	side	group	gene_id	symbol	biotype
+mito	literal	list	unnamed	ENSSSCG00000018060	ENSSSCG00000018060	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018061	ENSSSCG00000018061	Mt_rRNA
+mito	literal	list	unnamed	ENSSSCG00000018062	ENSSSCG00000018062	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018063	ENSSSCG00000018063	Mt_rRNA
+mito	literal	list	unnamed	ENSSSCG00000018064	ENSSSCG00000018064	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018065	ND1	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018066	ENSSSCG00000018066	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018067	ENSSSCG00000018067	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018068	ENSSSCG00000018068	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018069	ND2	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018070	ENSSSCG00000018070	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018071	ENSSSCG00000018071	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018072	ENSSSCG00000018072	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018073	ENSSSCG00000018073	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018074	ENSSSCG00000018074	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018075	COX1	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018076	ENSSSCG00000018076	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018077	ENSSSCG00000018077	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018078	COX2	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018079	ENSSSCG00000018079	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018080	ATP8	protein_coding
+mito	literal	list	other	ENSSSCG00000018081	ATP6	protein_coding
+mito	literal	list	other	ENSSSCG00000018082	COX3	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018083	ENSSSCG00000018083	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018084	ND3	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018085	ENSSSCG00000018085	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018086	ND4L	protein_coding
+mito	literal	list	other	ENSSSCG00000018087	ND4	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018088	ENSSSCG00000018088	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018089	ENSSSCG00000018089	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018090	ENSSSCG00000018090	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018091	ND5	protein_coding
+mito	literal	list	other	ENSSSCG00000018092	ND6	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018093	ENSSSCG00000018093	Mt_tRNA
+mito	literal	list	other	ENSSSCG00000018094	CYTB	protein_coding
+mito	literal	list	unnamed	ENSSSCG00000018095	ENSSSCG00000018095	Mt_tRNA
+mito	literal	list	unnamed	ENSSSCG00000018096	ENSSSCG00000018096	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018060	ENSSSCG00000018060	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018061	ENSSSCG00000018061	Mt_rRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018062	ENSSSCG00000018062	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018063	ENSSSCG00000018063	Mt_rRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018064	ENSSSCG00000018064	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018065	ND1	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018066	ENSSSCG00000018066	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018067	ENSSSCG00000018067	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018068	ENSSSCG00000018068	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018069	ND2	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018070	ENSSSCG00000018070	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018071	ENSSSCG00000018071	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018072	ENSSSCG00000018072	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018073	ENSSSCG00000018073	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018074	ENSSSCG00000018074	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018075	COX1	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018076	ENSSSCG00000018076	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018077	ENSSSCG00000018077	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018078	COX2	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018079	ENSSSCG00000018079	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018080	ATP8	protein_coding
+mito	insensitive	list	other	ENSSSCG00000018081	ATP6	protein_coding
+mito	insensitive	list	other	ENSSSCG00000018082	COX3	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018083	ENSSSCG00000018083	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018084	ND3	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018085	ENSSSCG00000018085	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018086	ND4L	protein_coding
+mito	insensitive	list	other	ENSSSCG00000018087	ND4	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018088	ENSSSCG00000018088	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018089	ENSSSCG00000018089	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018090	ENSSSCG00000018090	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018091	ND5	protein_coding
+mito	insensitive	list	other	ENSSSCG00000018092	ND6	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018093	ENSSSCG00000018093	Mt_tRNA
+mito	insensitive	list	other	ENSSSCG00000018094	CYTB	protein_coding
+mito	insensitive	list	unnamed	ENSSSCG00000018095	ENSSSCG00000018095	Mt_tRNA
+mito	insensitive	list	unnamed	ENSSSCG00000018096	ENSSSCG00000018096	Mt_tRNA
+ribosomal	literal	regex	kinase	ENSSSCG00000004022	RPS6KA2	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000053549	ENSSSCG00000053549	protein_coding
+ribosomal	literal	both		ENSSSCG00000004177	RPS12	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000028308	ENSSSCG00000028308	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000004261	ENSSSCG00000004261	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000029003	ENSSSCG00000029003	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000004389	ENSSSCG00000004389	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000031482	ENSSSCG00000031482	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000008882	ENSSSCG00000008882	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000039669	ENSSSCG00000039669	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000035007	ENSSSCG00000035007	protein_coding
+ribosomal	literal	both		ENSSSCG00000023158	RPS27L	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000024660	ENSSSCG00000024660	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000034352	ENSSSCG00000034352	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000056841	ENSSSCG00000056841	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000005612	ENSSSCG00000005612	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000004770	ENSSSCG00000004770	protein_coding
+ribosomal	literal	both		ENSSSCG00000004945	RPL4	protein_coding
+ribosomal	literal	both		ENSSSCG00000004970	RPLP1	protein_coding
+ribosomal	literal	both		ENSSSCG00000005001	RPL10L	protein_coding
+ribosomal	literal	both		ENSSSCG00000038507	RPS29	protein_coding
+ribosomal	literal	both	retro	ENSSSCG00000005006	RPL36AL	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000045820	ENSSSCG00000045820	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000060230	ENSSSCG00000060230	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000041512	ENSSSCG00000041512	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000056042	ENSSSCG00000056042	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000005169	ENSSSCG00000005169	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000005209	ENSSSCG00000005209	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000057774	ENSSSCG00000057774	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000005432	ENSSSCG00000005432	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000060411	ENSSSCG00000060411	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000040472	ENSSSCG00000040472	protein_coding
+ribosomal	literal	both		ENSSSCG00000034227	RPL35	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033019	ENSSSCG00000033019	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000035904	ENSSSCG00000035904	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000053644	ENSSSCG00000053644	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000017768	ENSSSCG00000017768	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000034258	ENSSSCG00000034258	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000035626	ENSSSCG00000035626	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033904	ENSSSCG00000033904	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000056707	ENSSSCG00000056707	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000055608	ENSSSCG00000055608	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000026941	ENSSSCG00000026941	protein_coding
+ribosomal	literal	both		ENSSSCG00000009303	RPL21	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000048332	ENSSSCG00000048332	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000057192	ENSSSCG00000057192	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000009458	ENSSSCG00000009458	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000004054	ENSSSCG00000004054	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033091	ENSSSCG00000033091	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000016840	ENSSSCG00000016840	protein_coding
+ribosomal	literal	both		ENSSSCG00000017239	RPL38	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000054353	ENSSSCG00000054353	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000017377	ENSSSCG00000017377	protein_coding
+ribosomal	literal	both		ENSSSCG00000025507	RPL27	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000017509	ENSSSCG00000017509	protein_coding
+ribosomal	literal	both		ENSSSCG00000038880	RPL23	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058743	ENSSSCG00000058743	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000017670	RPS6KB1	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058804	ENSSSCG00000058804	protein_coding
+ribosomal	literal	both		ENSSSCG00000035080	RPL23A	protein_coding
+ribosomal	literal	both		ENSSSCG00000028850	RPL26	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000014178	ENSSSCG00000014178	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000011206	ENSSSCG00000011206	protein_coding
+ribosomal	literal	both		ENSSSCG00000037030	RPL15	protein_coding
+ribosomal	literal	both		ENSSSCG00000037236	RPSA	protein_coding
+ribosomal	literal	both		ENSSSCG00000011272	RPL14	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000060697	ENSSSCG00000060697	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000022640	ENSSSCG00000022640	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062849	ENSSSCG00000062849	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000011344	ENSSSCG00000011344	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000008531	ENSSSCG00000008531	protein_coding
+ribosomal	literal	both		ENSSSCG00000027573	RPL29	protein_coding
+ribosomal	literal	both		ENSSSCG00000035811	RPL32	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058234	ENSSSCG00000058234	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000034370	ENSSSCG00000034370	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000011688	ENSSSCG00000011688	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000011718	ENSSSCG00000011718	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000059448	ENSSSCG00000059448	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000037498	ENSSSCG00000037498	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036114	ENSSSCG00000036114	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000031922	ENSSSCG00000031922	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062332	ENSSSCG00000062332	protein_coding
+ribosomal	literal	both		ENSSSCG00000040273	RPL35A	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058360	ENSSSCG00000058360	protein_coding
+ribosomal	literal	both		ENSSSCG00000011952	RPL24	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000012052	ENSSSCG00000012052	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000051671	ENSSSCG00000051671	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058717	ENSSSCG00000058717	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000061332	ENSSSCG00000061332	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000009838	ENSSSCG00000009838	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000060306	ENSSSCG00000060306	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000009848	ENSSSCG00000009848	protein_coding
+ribosomal	literal	both		ENSSSCG00000039130	RPL6	protein_coding
+ribosomal	literal	both		ENSSSCG00000036014	RPLP0	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000010234	ENSSSCG00000010234	protein_coding
+ribosomal	literal	both		ENSSSCG00000039544	RPS24	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000027329	ENSSSCG00000027329	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000056090	ENSSSCG00000056090	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000031691	ENSSSCG00000031691	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000054388	ENSSSCG00000054388	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000055602	ENSSSCG00000055602	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000026916	ENSSSCG00000026916	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000032755	ENSSSCG00000032755	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000032982	ENSSSCG00000032982	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033605	ENSSSCG00000033605	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000055400	ENSSSCG00000055400	protein_coding
+ribosomal	literal	both		ENSSSCG00000036716	RPL37A	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000016837	ENSSSCG00000016837	protein_coding
+ribosomal	literal	both		ENSSSCG00000033326	RPL37	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062846	ENSSSCG00000062846	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000035738	ENSSSCG00000035738	protein_coding
+ribosomal	literal	both		ENSSSCG00000016989	RPL26L1	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033783	ENSSSCG00000033783	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000025403	ENSSSCG00000025403	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000006973	ENSSSCG00000006973	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062379	ENSSSCG00000062379	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000007065	ENSSSCG00000007065	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000035283	ENSSSCG00000035283	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000034263	ENSSSCG00000034263	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058047	ENSSSCG00000058047	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033077	ENSSSCG00000033077	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000007500	ENSSSCG00000007500	protein_coding
+ribosomal	literal	both		ENSSSCG00000021825	RPS21	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036974	ENSSSCG00000036974	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000039349	ENSSSCG00000039349	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000016571	ENSSSCG00000016571	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062187	ENSSSCG00000062187	protein_coding
+ribosomal	literal	both		ENSSSCG00000012842	RPLP2	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000012910	RPS6KB2	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000040263	ENSSSCG00000040263	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000030977	ENSSSCG00000030977	protein_coding
+ribosomal	literal	list	other	ENSSSCG00000027057	FAU	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000028806	RPS6KA4	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000013051	ENSSSCG00000013051	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000055325	ENSSSCG00000055325	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000034018	ENSSSCG00000034018	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000032047	ENSSSCG00000032047	protein_coding
+ribosomal	literal	both		ENSSSCG00000013381	RPS13	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000022191	ENSSSCG00000022191	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000055519	ENSSSCG00000055519	protein_coding
+ribosomal	literal	list	other	ENSSSCG00000053292	UBA52	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000043019	ENSSSCG00000043019	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000013889	ENSSSCG00000013889	protein_coding
+ribosomal	literal	both		ENSSSCG00000013597	RPS28	protein_coding
+ribosomal	literal	both		ENSSSCG00000059007	RPL36	protein_coding
+ribosomal	literal	both		ENSSSCG00000033169	RPS15	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000014078	ENSSSCG00000014078	protein_coding
+ribosomal	literal	both		ENSSSCG00000014133	RPS23	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000038060	ENSSSCG00000038060	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062798	ENSSSCG00000062798	protein_coding
+ribosomal	literal	both		ENSSSCG00000054578	RPS14	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000007813	ENSSSCG00000007813	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000063178	ENSSSCG00000063178	protein_coding
+ribosomal	literal	both		ENSSSCG00000035768	RPS15A	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000031982	ENSSSCG00000031982	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033697	ENSSSCG00000033697	protein_coding
+ribosomal	literal	both		ENSSSCG00000032657	RPL3L	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000006050	ENSSSCG00000006050	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000008170	ENSSSCG00000008170	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000038865	ENSSSCG00000038865	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058352	ENSSSCG00000058352	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000022842	ENSSSCG00000022842	protein_coding
+ribosomal	literal	both		ENSSSCG00000034617	RPS27A	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000022357	ENSSSCG00000022357	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000040752	ENSSSCG00000040752	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000031088	ENSSSCG00000031088	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000029830	ENSSSCG00000029830	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000013683	ENSSSCG00000013683	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000006008	ENSSSCG00000006008	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000049578	ENSSSCG00000049578	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000006081	ENSSSCG00000006081	protein_coding
+ribosomal	literal	both		ENSSSCG00000032111	RPL7	protein_coding
+ribosomal	literal	both		ENSSSCG00000040470	RPS20	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000031838	ENSSSCG00000031838	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000006770	ENSSSCG00000006770	protein_coding
+ribosomal	literal	both		ENSSSCG00000006899	RPL5	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000061921	ENSSSCG00000061921	protein_coding
+ribosomal	literal	regex	pseudogene_name	ENSSSCG00000060019	RPS19BP1	protein_coding
+ribosomal	literal	both		ENSSSCG00000040494	RPL3	protein_coding
+ribosomal	literal	both		ENSSSCG00000053807	RPS26	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033310	ENSSSCG00000033310	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062576	ENSSSCG00000062576	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000059689	ENSSSCG00000059689	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033294	ENSSSCG00000033294	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036398	ENSSSCG00000036398	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036142	ENSSSCG00000036142	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000000744	ENSSSCG00000000744	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000026545	ENSSSCG00000026545	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000053020	ENSSSCG00000053020	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000034097	ENSSSCG00000034097	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036349	ENSSSCG00000036349	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000024974	ENSSSCG00000024974	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000055534	ENSSSCG00000055534	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000018018	ENSSSCG00000018018	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000063486	ENSSSCG00000063486	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058098	ENSSSCG00000058098	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000002850	ENSSSCG00000002850	protein_coding
+ribosomal	literal	both		ENSSSCG00000020817	RPS16	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000003042	ENSSSCG00000003042	protein_coding
+ribosomal	literal	both		ENSSSCG00000025928	RPL18	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000052671	ENSSSCG00000052671	protein_coding
+ribosomal	literal	both		ENSSSCG00000003165	RPS11	protein_coding
+ribosomal	literal	both		ENSSSCG00000029785	RPS9	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058328	ENSSSCG00000058328	protein_coding
+ribosomal	literal	both		ENSSSCG00000039460	RPL28	protein_coding
+ribosomal	literal	both		ENSSSCG00000004002	RPS5	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000057276	ENSSSCG00000057276	protein_coding
+ribosomal	literal	both		ENSSSCG00000054047	RPL22	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000052362	ENSSSCG00000052362	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000003495	ENSSSCG00000003495	protein_coding
+ribosomal	literal	both		ENSSSCG00000024260	RPL11	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000003558	RPS6KA1	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000059283	ENSSSCG00000059283	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000003746	ENSSSCG00000003746	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000037233	ENSSSCG00000037233	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000033042	ENSSSCG00000033042	protein_coding
+ribosomal	literal	both		ENSSSCG00000003930	RPS8	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000046784	ENSSSCG00000046784	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000039020	ENSSSCG00000039020	protein_coding
+ribosomal	literal	both		ENSSSCG00000001502	RPS18	protein_coding
+ribosomal	literal	both		ENSSSCG00000060493	RPS10	protein_coding
+ribosomal	literal	both		ENSSSCG00000001543	RPL10A	protein_coding
+ribosomal	literal	both		ENSSSCG00000026472	RPL7L1	protein_coding
+ribosomal	literal	both		ENSSSCG00000027358	RPS17	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000062022	ENSSSCG00000062022	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000002375	RPS6KL1	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000024377	RPS6KA5	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000008767	ENSSSCG00000008767	protein_coding
+ribosomal	literal	both		ENSSSCG00000061243	RPL9	protein_coding
+ribosomal	literal	both		ENSSSCG00000009019	RPS3A	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000009133	ENSSSCG00000009133	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000009146	ENSSSCG00000009146	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058771	ENSSSCG00000058771	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000014569	ENSSSCG00000014569	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000061202	ENSSSCG00000061202	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036853	ENSSSCG00000036853	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000014855	ENSSSCG00000014855	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000059638	ENSSSCG00000059638	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000037097	ENSSSCG00000037097	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058217	ENSSSCG00000058217	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036296	ENSSSCG00000036296	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000060160	ENSSSCG00000060160	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000015408	ENSSSCG00000015408	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000027026	ENSSSCG00000027026	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000015460	ENSSSCG00000015460	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000036198	ENSSSCG00000036198	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000043373	ENSSSCG00000043373	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000028670	ENSSSCG00000028670	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000015586	RPS6KC1	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000053591	ENSSSCG00000053591	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000012163	RPS6KA3	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000012200	ENSSSCG00000012200	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000059900	ENSSSCG00000059900	protein_coding
+ribosomal	literal	both		ENSSSCG00000012405	RPS4X	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000012427	ENSSSCG00000012427	protein_coding
+ribosomal	literal	regex	kinase	ENSSSCG00000012456	RPS6KA6	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000039046	ENSSSCG00000039046	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000058323	ENSSSCG00000058323	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000030849	ENSSSCG00000030849	protein_coding
+ribosomal	literal	both		ENSSSCG00000035997	RPL10	protein_coding
+ribosomal	literal	list	unnamed	ENSSSCG00000039365	ENSSSCG00000039365	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000004022	RPS6KA2	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000053549	ENSSSCG00000053549	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000004177	RPS12	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000028308	ENSSSCG00000028308	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000004261	ENSSSCG00000004261	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000029003	ENSSSCG00000029003	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000004389	ENSSSCG00000004389	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000031482	ENSSSCG00000031482	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000008882	ENSSSCG00000008882	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000039669	ENSSSCG00000039669	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000035007	ENSSSCG00000035007	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000023158	RPS27L	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000024660	ENSSSCG00000024660	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000034352	ENSSSCG00000034352	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000056841	ENSSSCG00000056841	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000005612	ENSSSCG00000005612	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000004770	ENSSSCG00000004770	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000004945	RPL4	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000004970	RPLP1	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000005001	RPL10L	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000038507	RPS29	protein_coding
+ribosomal	insensitive	both	retro	ENSSSCG00000005006	RPL36AL	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000045820	ENSSSCG00000045820	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000060230	ENSSSCG00000060230	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000041512	ENSSSCG00000041512	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000056042	ENSSSCG00000056042	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000005169	ENSSSCG00000005169	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000005209	ENSSSCG00000005209	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000057774	ENSSSCG00000057774	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000005432	ENSSSCG00000005432	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000060411	ENSSSCG00000060411	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000040472	ENSSSCG00000040472	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000034227	RPL35	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033019	ENSSSCG00000033019	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000035904	ENSSSCG00000035904	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000053644	ENSSSCG00000053644	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000017768	ENSSSCG00000017768	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000034258	ENSSSCG00000034258	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000035626	ENSSSCG00000035626	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033904	ENSSSCG00000033904	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000056707	ENSSSCG00000056707	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000055608	ENSSSCG00000055608	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000026941	ENSSSCG00000026941	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000009303	RPL21	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000048332	ENSSSCG00000048332	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000057192	ENSSSCG00000057192	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000009458	ENSSSCG00000009458	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000004054	ENSSSCG00000004054	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033091	ENSSSCG00000033091	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000016840	ENSSSCG00000016840	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000017239	RPL38	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000054353	ENSSSCG00000054353	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000017377	ENSSSCG00000017377	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000025507	RPL27	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000017509	ENSSSCG00000017509	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000038880	RPL23	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058743	ENSSSCG00000058743	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000017670	RPS6KB1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058804	ENSSSCG00000058804	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000035080	RPL23A	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000028850	RPL26	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000014178	ENSSSCG00000014178	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000011206	ENSSSCG00000011206	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000037030	RPL15	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000037236	RPSA	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000011272	RPL14	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000060697	ENSSSCG00000060697	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000022640	ENSSSCG00000022640	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062849	ENSSSCG00000062849	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000011344	ENSSSCG00000011344	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000008531	ENSSSCG00000008531	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000027573	RPL29	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000035811	RPL32	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058234	ENSSSCG00000058234	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000034370	ENSSSCG00000034370	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000011688	ENSSSCG00000011688	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000011718	ENSSSCG00000011718	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000059448	ENSSSCG00000059448	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000037498	ENSSSCG00000037498	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036114	ENSSSCG00000036114	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000031922	ENSSSCG00000031922	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062332	ENSSSCG00000062332	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000040273	RPL35A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058360	ENSSSCG00000058360	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000011952	RPL24	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000012052	ENSSSCG00000012052	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000051671	ENSSSCG00000051671	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058717	ENSSSCG00000058717	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000061332	ENSSSCG00000061332	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000009838	ENSSSCG00000009838	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000060306	ENSSSCG00000060306	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000009848	ENSSSCG00000009848	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000039130	RPL6	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000036014	RPLP0	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000010234	ENSSSCG00000010234	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000039544	RPS24	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000027329	ENSSSCG00000027329	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000056090	ENSSSCG00000056090	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000031691	ENSSSCG00000031691	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000054388	ENSSSCG00000054388	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000055602	ENSSSCG00000055602	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000026916	ENSSSCG00000026916	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000032755	ENSSSCG00000032755	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000032982	ENSSSCG00000032982	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033605	ENSSSCG00000033605	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000055400	ENSSSCG00000055400	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000036716	RPL37A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000016837	ENSSSCG00000016837	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000033326	RPL37	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062846	ENSSSCG00000062846	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000035738	ENSSSCG00000035738	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000016989	RPL26L1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033783	ENSSSCG00000033783	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000025403	ENSSSCG00000025403	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000006973	ENSSSCG00000006973	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062379	ENSSSCG00000062379	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000007065	ENSSSCG00000007065	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000035283	ENSSSCG00000035283	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000034263	ENSSSCG00000034263	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058047	ENSSSCG00000058047	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033077	ENSSSCG00000033077	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000007500	ENSSSCG00000007500	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000021825	RPS21	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036974	ENSSSCG00000036974	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000039349	ENSSSCG00000039349	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000016571	ENSSSCG00000016571	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062187	ENSSSCG00000062187	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000012842	RPLP2	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000012910	RPS6KB2	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000040263	ENSSSCG00000040263	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000030977	ENSSSCG00000030977	protein_coding
+ribosomal	insensitive	list	other	ENSSSCG00000027057	FAU	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000028806	RPS6KA4	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000013051	ENSSSCG00000013051	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000055325	ENSSSCG00000055325	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000034018	ENSSSCG00000034018	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000032047	ENSSSCG00000032047	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000013381	RPS13	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000022191	ENSSSCG00000022191	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000055519	ENSSSCG00000055519	protein_coding
+ribosomal	insensitive	list	other	ENSSSCG00000053292	UBA52	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000043019	ENSSSCG00000043019	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000013889	ENSSSCG00000013889	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000013597	RPS28	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000059007	RPL36	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000033169	RPS15	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000014078	ENSSSCG00000014078	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000014133	RPS23	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000038060	ENSSSCG00000038060	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062798	ENSSSCG00000062798	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000054578	RPS14	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000007813	ENSSSCG00000007813	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000063178	ENSSSCG00000063178	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000035768	RPS15A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000031982	ENSSSCG00000031982	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033697	ENSSSCG00000033697	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000032657	RPL3L	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000006050	ENSSSCG00000006050	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000008170	ENSSSCG00000008170	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000038865	ENSSSCG00000038865	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058352	ENSSSCG00000058352	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000022842	ENSSSCG00000022842	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000034617	RPS27A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000022357	ENSSSCG00000022357	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000040752	ENSSSCG00000040752	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000031088	ENSSSCG00000031088	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000029830	ENSSSCG00000029830	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000013683	ENSSSCG00000013683	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000006008	ENSSSCG00000006008	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000049578	ENSSSCG00000049578	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000006081	ENSSSCG00000006081	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000032111	RPL7	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000040470	RPS20	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000031838	ENSSSCG00000031838	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000006770	ENSSSCG00000006770	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000006899	RPL5	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000061921	ENSSSCG00000061921	protein_coding
+ribosomal	insensitive	regex	pseudogene_name	ENSSSCG00000060019	RPS19BP1	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000040494	RPL3	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000053807	RPS26	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033310	ENSSSCG00000033310	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062576	ENSSSCG00000062576	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000059689	ENSSSCG00000059689	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033294	ENSSSCG00000033294	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036398	ENSSSCG00000036398	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036142	ENSSSCG00000036142	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000000744	ENSSSCG00000000744	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000026545	ENSSSCG00000026545	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000053020	ENSSSCG00000053020	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000034097	ENSSSCG00000034097	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036349	ENSSSCG00000036349	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000024974	ENSSSCG00000024974	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000055534	ENSSSCG00000055534	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000018018	ENSSSCG00000018018	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000063486	ENSSSCG00000063486	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058098	ENSSSCG00000058098	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000002850	ENSSSCG00000002850	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000020817	RPS16	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000003042	ENSSSCG00000003042	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000025928	RPL18	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000052671	ENSSSCG00000052671	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000003165	RPS11	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000029785	RPS9	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058328	ENSSSCG00000058328	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000039460	RPL28	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000004002	RPS5	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000057276	ENSSSCG00000057276	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000054047	RPL22	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000052362	ENSSSCG00000052362	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000003495	ENSSSCG00000003495	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000024260	RPL11	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000003558	RPS6KA1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000059283	ENSSSCG00000059283	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000003746	ENSSSCG00000003746	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000037233	ENSSSCG00000037233	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000033042	ENSSSCG00000033042	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000003930	RPS8	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000046784	ENSSSCG00000046784	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000039020	ENSSSCG00000039020	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000001502	RPS18	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000060493	RPS10	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000001543	RPL10A	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000026472	RPL7L1	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000027358	RPS17	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000062022	ENSSSCG00000062022	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000002375	RPS6KL1	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000024377	RPS6KA5	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000008767	ENSSSCG00000008767	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000061243	RPL9	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000009019	RPS3A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000009133	ENSSSCG00000009133	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000009146	ENSSSCG00000009146	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058771	ENSSSCG00000058771	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000014569	ENSSSCG00000014569	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000061202	ENSSSCG00000061202	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036853	ENSSSCG00000036853	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000014855	ENSSSCG00000014855	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000059638	ENSSSCG00000059638	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000037097	ENSSSCG00000037097	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058217	ENSSSCG00000058217	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036296	ENSSSCG00000036296	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000060160	ENSSSCG00000060160	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000015408	ENSSSCG00000015408	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000027026	ENSSSCG00000027026	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000015460	ENSSSCG00000015460	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000036198	ENSSSCG00000036198	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000043373	ENSSSCG00000043373	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000028670	ENSSSCG00000028670	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000015586	RPS6KC1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000053591	ENSSSCG00000053591	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000012163	RPS6KA3	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000012200	ENSSSCG00000012200	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000059900	ENSSSCG00000059900	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000012405	RPS4X	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000012427	ENSSSCG00000012427	protein_coding
+ribosomal	insensitive	regex	kinase	ENSSSCG00000012456	RPS6KA6	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000039046	ENSSSCG00000039046	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000058323	ENSSSCG00000058323	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000030849	ENSSSCG00000030849	protein_coding
+ribosomal	insensitive	both		ENSSSCG00000035997	RPL10	protein_coding
+ribosomal	insensitive	list	unnamed	ENSSSCG00000039365	ENSSSCG00000039365	protein_coding
+hemoglobin	literal	regex	other	ENSSSCG00000004169	HBS1L	protein_coding
+hemoglobin	literal	regex	other	ENSSSCG00000014362	HBEGF	protein_coding
+hemoglobin	literal	both		ENSSSCG00000038804	HBQ1	protein_coding
+hemoglobin	literal	list	unnamed	ENSSSCG00000007978	ENSSSCG00000007978	protein_coding
+hemoglobin	literal	both		ENSSSCG00000007977	HBM	protein_coding
+hemoglobin	literal	both		ENSSSCG00000007975	HBZ	protein_coding
+hemoglobin	literal	both		ENSSSCG00000014725	HBB	protein_coding
+hemoglobin	literal	list	unnamed	ENSSSCG00000014727	ENSSSCG00000014727	protein_coding
+hemoglobin	literal	list	unnamed	ENSSSCG00000036777	ENSSSCG00000036777	protein_coding
+hemoglobin	literal	both		ENSSSCG00000014726	HBE1	protein_coding
+hemoglobin	insensitive	regex	other	ENSSSCG00000004169	HBS1L	protein_coding
+hemoglobin	insensitive	regex	other	ENSSSCG00000014362	HBEGF	protein_coding
+hemoglobin	insensitive	both		ENSSSCG00000038804	HBQ1	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSSSCG00000007978	ENSSSCG00000007978	protein_coding
+hemoglobin	insensitive	both		ENSSSCG00000007977	HBM	protein_coding
+hemoglobin	insensitive	both		ENSSSCG00000007975	HBZ	protein_coding
+hemoglobin	insensitive	both		ENSSSCG00000014725	HBB	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSSSCG00000014727	ENSSSCG00000014727	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSSSCG00000036777	ENSSSCG00000036777	protein_coding
+hemoglobin	insensitive	both		ENSSSCG00000014726	HBE1	protein_coding

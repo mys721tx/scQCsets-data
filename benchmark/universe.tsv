@@ -1,0 +1,159 @@
+bundle	clade	category	variant	both	regex	list	regex_pseudogene_name	regex_antisense	regex_readthrough	regex_kinase	regex_like	regex_organelle	regex_other	list_unnamed	list_case	list_other	both_retro
+GCA_000001215.4/Ensembl-116	invertebrates	mito	insensitive	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000001215.4/Ensembl-116	invertebrates	mito	literal	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000001215.4/Ensembl-116	invertebrates	ribosomal	insensitive	89	3	1	0	0	2	0	0	0	1	0	0	1	0
+GCA_000001215.4/Ensembl-116	invertebrates	ribosomal	literal	0	0	90	0	0	0	0	0	0	0	0	89	1	0
+GCA_000001215.4/RefSeq-FlyBase_6.54	invertebrates	mito	insensitive	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000001215.4/RefSeq-FlyBase_6.54	invertebrates	mito	literal	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000001215.4/RefSeq-FlyBase_6.54	invertebrates	ribosomal	insensitive	89	3	1	0	0	2	0	0	0	1	0	0	1	0
+GCA_000001215.4/RefSeq-FlyBase_6.54	invertebrates	ribosomal	literal	0	0	90	0	0	0	0	0	0	0	0	89	1	0
+GCA_000001405.29/Ensembl-116	mammals	hemoglobin	insensitive	10	2	0	0	0	0	0	0	0	2	0	0	0	0
+GCA_000001405.29/Ensembl-116	mammals	hemoglobin	literal	10	2	0	0	0	0	0	0	0	2	0	0	0	0
+GCA_000001405.29/Ensembl-116	mammals	mito	insensitive	37	0	0	0	0	0	0	0	0	0	0	0	0	0
+GCA_000001405.29/Ensembl-116	mammals	mito	literal	37	0	0	0	0	0	0	0	0	0	0	0	0	0
+GCA_000001405.29/Ensembl-116	mammals	ribosomal	insensitive	87	32	2	9	8	3	10	0	0	2	0	0	2	0
+GCA_000001405.29/Ensembl-116	mammals	ribosomal	literal	87	32	2	9	8	3	10	0	0	2	0	0	2	0
+GCA_000001405.29/RefSeq-RS_2026_11	mammals	hemoglobin	insensitive	10	2	0	0	0	0	0	0	0	2	0	0	0	0
+GCA_000001405.29/RefSeq-RS_2026_11	mammals	hemoglobin	literal	10	2	0	0	0	0	0	0	0	2	0	0	0	0
+GCA_000001405.29/RefSeq-RS_2026_11	mammals	mito	insensitive	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000001405.29/RefSeq-RS_2026_11	mammals	mito	literal	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000001405.29/RefSeq-RS_2026_11	mammals	ribosomal	insensitive	87	22	2	1	6	4	10	0	0	1	0	0	2	0
+GCA_000001405.29/RefSeq-RS_2026_11	mammals	ribosomal	literal	87	22	2	1	6	4	10	0	0	1	0	0	2	0
+GCA_000001635.9/Ensembl-116	mammals	hemoglobin	insensitive	10	2	0	0	0	0	0	0	0	2	0	0	0	0
+GCA_000001635.9/Ensembl-116	mammals	hemoglobin	literal	0	0	10	0	0	0	0	0	0	0	0	10	0	0
+GCA_000001635.9/Ensembl-116	mammals	mito	insensitive	37	0	0	0	0	0	0	0	0	0	0	0	0	0
+GCA_000001635.9/Ensembl-116	mammals	mito	literal	0	0	37	0	0	0	0	0	0	0	0	37	0	0
+GCA_000001635.9/Ensembl-116	mammals	ribosomal	insensitive	84	23	2	6	0	0	10	7	0	0	0	0	2	0
+GCA_000001635.9/Ensembl-116	mammals	ribosomal	literal	0	0	86	0	0	0	0	0	0	0	0	84	2	0
+GCA_000001635.9/RefSeq-RS_2024_02	mammals	hemoglobin	insensitive	10	2	0	0	0	0	0	0	0	2	0	0	0	0
+GCA_000001635.9/RefSeq-RS_2024_02	mammals	hemoglobin	literal	0	0	10	0	0	0	0	0	0	0	0	10	0	0
+GCA_000001635.9/RefSeq-RS_2024_02	mammals	mito	insensitive	2	0	35	0	0	0	0	0	0	0	0	0	35	0
+GCA_000001635.9/RefSeq-RS_2024_02	mammals	mito	literal	0	0	37	0	0	0	0	0	0	0	0	2	35	0
+GCA_000001635.9/RefSeq-RS_2024_02	mammals	ribosomal	insensitive	84	32	2	17	0	0	10	5	0	0	0	0	2	0
+GCA_000001635.9/RefSeq-RS_2024_02	mammals	ribosomal	literal	0	0	86	0	0	0	0	0	0	0	0	84	2	0
+GCA_000001735.1/EnsemblPlants-63	plants	mito	insensitive	0	0	152	0	0	0	0	0	0	0	133	0	19	0
+GCA_000001735.1/EnsemblPlants-63	plants	mito	literal	0	0	152	0	0	0	0	0	0	0	133	0	19	0
+GCA_000001735.1/EnsemblPlants-63	plants	ribosomal	insensitive	23	52	205	0	0	0	0	0	27	25	184	0	21	0
+GCA_000001735.1/EnsemblPlants-63	plants	ribosomal	literal	23	23	205	0	0	0	0	0	0	23	184	0	21	0
+GCA_000001735.2/RefSeq-Araport11	plants	mito	insensitive	0	0	276	0	0	0	0	0	0	0	218	0	58	0
+GCA_000001735.2/RefSeq-Araport11	plants	mito	literal	0	0	276	0	0	0	0	0	0	0	218	0	58	0
+GCA_000001735.2/RefSeq-Araport11	plants	ribosomal	insensitive	23	57	205	0	0	0	0	0	32	25	184	0	21	0
+GCA_000001735.2/RefSeq-Araport11	plants	ribosomal	literal	23	23	205	0	0	0	0	0	0	23	184	0	21	0
+GCA_000002035.4/Ensembl-116	other vertebrates	hemoglobin	insensitive	15	6	2	0	0	0	0	0	0	6	0	0	2	0
+GCA_000002035.4/Ensembl-116	other vertebrates	hemoglobin	literal	0	0	17	0	0	0	0	0	0	0	0	15	2	0
+GCA_000002035.4/Ensembl-116	other vertebrates	mito	insensitive	13	0	24	0	0	0	0	0	0	0	24	0	0	0
+GCA_000002035.4/Ensembl-116	other vertebrates	mito	literal	0	0	37	0	0	0	0	0	0	0	24	13	0	0
+GCA_000002035.4/Ensembl-116	other vertebrates	ribosomal	insensitive	82	13	5	1	0	0	11	1	0	0	2	0	3	0
+GCA_000002035.4/Ensembl-116	other vertebrates	ribosomal	literal	0	0	87	0	0	0	0	0	0	0	2	82	3	0
+GCA_000002035.4/RefSeq-RS_2024_08	other vertebrates	hemoglobin	insensitive	15	6	2	0	0	0	0	0	0	6	0	0	2	0
+GCA_000002035.4/RefSeq-RS_2024_08	other vertebrates	hemoglobin	literal	0	0	17	0	0	0	0	0	0	0	0	15	2	0
+GCA_000002035.4/RefSeq-RS_2024_08	other vertebrates	mito	insensitive	2	0	35	0	0	0	0	0	0	0	0	0	35	0
+GCA_000002035.4/RefSeq-RS_2024_08	other vertebrates	mito	literal	0	0	37	0	0	0	0	0	0	0	0	2	35	0
+GCA_000002035.4/RefSeq-RS_2024_08	other vertebrates	ribosomal	insensitive	84	12	5	1	0	0	11	0	0	0	2	0	3	0
+GCA_000002035.4/RefSeq-RS_2024_08	other vertebrates	ribosomal	literal	0	0	89	0	0	0	0	0	0	0	2	84	3	0
+GCA_000002945.2/EnsemblFungi-63	fungi	mito	insensitive	0	0	51	0	0	0	0	0	0	0	28	0	23	0
+GCA_000002945.2/EnsemblFungi-63	fungi	mito	literal	0	0	51	0	0	0	0	0	0	0	28	0	23	0
+GCA_000002945.2/EnsemblFungi-63	fungi	ribosomal	insensitive	128	12	12	0	9	0	0	0	0	3	0	0	12	2
+GCA_000002945.2/EnsemblFungi-63	fungi	ribosomal	literal	0	0	140	0	0	0	0	0	0	0	0	128	12	0
+GCA_000002985.3/Ensembl-116	invertebrates	mito	insensitive	0	0	36	0	0	0	0	0	0	0	26	0	10	0
+GCA_000002985.3/Ensembl-116	invertebrates	mito	literal	0	0	36	0	0	0	0	0	0	0	26	0	10	0
+GCA_000002985.3/Ensembl-116	invertebrates	ribosomal	insensitive	74	4	9	0	0	3	0	0	0	1	0	0	9	0
+GCA_000002985.3/Ensembl-116	invertebrates	ribosomal	literal	0	0	83	0	0	0	0	0	0	0	0	74	9	0
+GCA_000002985.3/RefSeq-WormBase_WS298	invertebrates	mito	insensitive	0	0	36	0	0	0	0	0	0	0	0	0	36	0
+GCA_000002985.3/RefSeq-WormBase_WS298	invertebrates	mito	literal	0	0	36	0	0	0	0	0	0	0	0	0	36	0
+GCA_000002985.3/RefSeq-WormBase_WS298	invertebrates	ribosomal	insensitive	80	3	3	0	0	2	0	0	0	1	0	0	3	0
+GCA_000002985.3/RefSeq-WormBase_WS298	invertebrates	ribosomal	literal	0	0	83	0	0	0	0	0	0	0	0	80	3	0
+GCA_000003025.6/Ensembl-116	mammals	hemoglobin	insensitive	5	2	3	0	0	0	0	0	0	2	3	0	0	0
+GCA_000003025.6/Ensembl-116	mammals	hemoglobin	literal	5	2	3	0	0	0	0	0	0	2	3	0	0	0
+GCA_000003025.6/Ensembl-116	mammals	mito	insensitive	0	0	37	0	0	0	0	0	0	0	24	0	13	0
+GCA_000003025.6/Ensembl-116	mammals	mito	literal	0	0	37	0	0	0	0	0	0	0	24	0	13	0
+GCA_000003025.6/Ensembl-116	mammals	ribosomal	insensitive	61	11	189	1	0	0	10	0	0	0	187	0	2	1
+GCA_000003025.6/Ensembl-116	mammals	ribosomal	literal	61	11	189	1	0	0	10	0	0	0	187	0	2	1
+GCA_000003025.6/RefSeq-106	mammals	hemoglobin	insensitive	5	2	4	0	0	0	0	0	0	2	4	0	0	0
+GCA_000003025.6/RefSeq-106	mammals	hemoglobin	literal	5	2	4	0	0	0	0	0	0	2	4	0	0	0
+GCA_000003025.6/RefSeq-106	mammals	mito	insensitive	0	1	37	0	0	0	0	0	0	1	0	0	37	0
+GCA_000003025.6/RefSeq-106	mammals	mito	literal	0	1	37	0	0	0	0	0	0	1	0	0	37	0
+GCA_000003025.6/RefSeq-106	mammals	ribosomal	insensitive	83	12	41	1	0	0	10	0	0	1	39	0	2	3
+GCA_000003025.6/RefSeq-106	mammals	ribosomal	literal	83	12	41	1	0	0	10	0	0	1	39	0	2	3
+GCA_000004195.4/Ensembl-116	other vertebrates	hemoglobin	insensitive	6	3	0	0	0	0	0	0	0	3	0	0	0	0
+GCA_000004195.4/Ensembl-116	other vertebrates	hemoglobin	literal	0	0	6	0	0	0	0	0	0	0	0	6	0	0
+GCA_000004195.4/Ensembl-116	other vertebrates	mito	insensitive	0	0	37	0	0	0	0	0	0	0	24	0	13	0
+GCA_000004195.4/Ensembl-116	other vertebrates	mito	literal	0	0	37	0	0	0	0	0	0	0	24	0	13	0
+GCA_000004195.4/Ensembl-116	other vertebrates	ribosomal	insensitive	76	10	3	1	0	0	7	0	0	2	0	0	3	0
+GCA_000004195.4/Ensembl-116	other vertebrates	ribosomal	literal	0	0	79	0	0	0	0	0	0	0	0	76	3	0
+GCA_000004195.4/RefSeq-RS_2026_09	other vertebrates	hemoglobin	insensitive	10	5	2	0	0	0	0	0	0	5	2	0	0	0
+GCA_000004195.4/RefSeq-RS_2026_09	other vertebrates	hemoglobin	literal	0	0	12	0	0	0	0	0	0	0	2	10	0	0
+GCA_000004195.4/RefSeq-RS_2026_09	other vertebrates	mito	insensitive	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000004195.4/RefSeq-RS_2026_09	other vertebrates	mito	literal	0	0	37	0	0	0	0	0	0	0	0	0	37	0
+GCA_000004195.4/RefSeq-RS_2026_09	other vertebrates	ribosomal	insensitive	79	12	3	1	0	0	10	0	0	1	0	0	3	0
+GCA_000004195.4/RefSeq-RS_2026_09	other vertebrates	ribosomal	literal	0	0	82	0	0	0	0	0	0	0	0	79	3	0
+GCA_000146045.2/Ensembl-116	fungi	mito	insensitive	0	0	55	0	0	0	0	0	0	0	34	0	21	0
+GCA_000146045.2/Ensembl-116	fungi	mito	literal	0	0	55	0	0	0	0	0	0	0	34	0	21	0
+GCA_000146045.2/Ensembl-116	fungi	ribosomal	insensitive	130	2	6	0	0	0	0	0	0	2	0	0	6	0
+GCA_000146045.2/Ensembl-116	fungi	ribosomal	literal	130	2	6	0	0	0	0	0	0	2	0	0	6	0
+GCA_000146045.2/RefSeq-SGD_R64-5-1	fungi	mito	insensitive	0	0	46	0	0	0	0	0	0	0	0	0	46	0
+GCA_000146045.2/RefSeq-SGD_R64-5-1	fungi	mito	literal	0	0	46	0	0	0	0	0	0	0	0	0	46	0
+GCA_000146045.2/RefSeq-SGD_R64-5-1	fungi	ribosomal	insensitive	130	2	6	0	0	0	0	0	0	2	0	0	6	0
+GCA_000146045.2/RefSeq-SGD_R64-5-1	fungi	ribosomal	literal	130	2	6	0	0	0	0	0	0	2	0	0	6	0
+GCA_000224145.1/Ensembl-116	invertebrates	mito	insensitive	0	1	39	0	0	0	0	0	0	1	26	0	13	0
+GCA_000224145.1/Ensembl-116	invertebrates	mito	literal	0	1	39	0	0	0	0	0	0	1	26	0	13	0
+GCA_000224145.1/Ensembl-116	invertebrates	ribosomal	insensitive	1	0	76	0	0	0	0	0	0	0	72	0	4	0
+GCA_000224145.1/Ensembl-116	invertebrates	ribosomal	literal	0	0	77	0	0	0	0	0	0	0	72	1	4	0
+GCA_000224145.1/GHOST-KH2008	invertebrates	ribosomal	insensitive	0	0	76	0	0	0	0	0	0	0	76	0	0	0
+GCA_000224145.1/GHOST-KH2008	invertebrates	ribosomal	literal	0	0	76	0	0	0	0	0	0	0	76	0	0	0
+GCA_000224145.1/GHOST-KH2010	invertebrates	ribosomal	insensitive	0	0	76	0	0	0	0	0	0	0	76	0	0	0
+GCA_000224145.1/GHOST-KH2010	invertebrates	ribosomal	literal	0	0	76	0	0	0	0	0	0	0	76	0	0	0
+GCA_000224145.1/GHOST-KH2012	invertebrates	ribosomal	insensitive	0	0	76	0	0	0	0	0	0	0	76	0	0	0
+GCA_000224145.1/GHOST-KH2012	invertebrates	ribosomal	literal	0	0	76	0	0	0	0	0	0	0	76	0	0	0
+GCA_000224145.1/GHOST-KH2013	invertebrates	ribosomal	insensitive	0	0	80	0	0	0	0	0	0	0	80	0	0	0
+GCA_000224145.1/GHOST-KH2013	invertebrates	ribosomal	literal	0	0	80	0	0	0	0	0	0	0	80	0	0	0
+GCA_000224145.2/RefSeq-104	invertebrates	mito	insensitive	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_000224145.2/RefSeq-104	invertebrates	mito	literal	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_000224145.2/RefSeq-104	invertebrates	ribosomal	insensitive	1	0	71	0	0	0	0	0	0	0	67	0	4	0
+GCA_000224145.2/RefSeq-104	invertebrates	ribosomal	literal	0	0	72	0	0	0	0	0	0	0	67	1	4	0
+GCA_009617815.1/GHOST-KY2019	invertebrates	ribosomal	insensitive	0	0	81	0	0	0	0	0	0	0	81	0	0	0
+GCA_009617815.1/GHOST-KY2019	invertebrates	ribosomal	literal	0	0	81	0	0	0	0	0	0	0	81	0	0	0
+GCA_009617815.1/GHOST-KY21.2	invertebrates	mito	insensitive	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_009617815.1/GHOST-KY21.2	invertebrates	mito	literal	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_009617815.1/GHOST-KY21.2	invertebrates	ribosomal	insensitive	76	19	4	0	0	0	9	1	0	9	0	0	4	0
+GCA_009617815.1/GHOST-KY21.2	invertebrates	ribosomal	literal	76	19	4	0	0	0	9	1	0	9	0	0	4	0
+GCA_009617815.2/RefSeq-RS_2026_10	invertebrates	mito	insensitive	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_009617815.2/RefSeq-RS_2026_10	invertebrates	mito	literal	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_009617815.2/RefSeq-RS_2026_10	invertebrates	ribosomal	insensitive	0	0	80	0	0	0	0	0	0	0	80	0	0	0
+GCA_009617815.2/RefSeq-RS_2026_10	invertebrates	ribosomal	literal	0	0	80	0	0	0	0	0	0	0	80	0	0	0
+GCA_017654675.1/RefSeq-101	other vertebrates	hemoglobin	insensitive	8	8	0	0	0	1	0	0	0	7	0	0	0	0
+GCA_017654675.1/RefSeq-101	other vertebrates	hemoglobin	literal	0	0	8	0	0	0	0	0	0	0	0	8	0	0
+GCA_017654675.1/RefSeq-101	other vertebrates	mito	insensitive	0	0	13	0	0	0	0	0	0	0	0	0	13	0
+GCA_017654675.1/RefSeq-101	other vertebrates	mito	literal	0	0	13	0	0	0	0	0	0	0	0	0	13	0
+GCA_017654675.1/RefSeq-101	other vertebrates	ribosomal	insensitive	127	21	3	0	0	0	11	0	0	10	0	0	3	0
+GCA_017654675.1/RefSeq-101	other vertebrates	ribosomal	literal	0	0	130	0	0	0	0	0	0	0	0	127	3	0
+GCA_018327825.2/RefSeq-RS_2026_01	invertebrates	mito	insensitive	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_018327825.2/RefSeq-RS_2026_01	invertebrates	mito	literal	0	0	39	0	0	0	0	0	0	0	0	0	39	0
+GCA_018327825.2/RefSeq-RS_2026_01	invertebrates	ribosomal	insensitive	1	0	74	0	0	0	0	0	0	0	70	0	4	0
+GCA_018327825.2/RefSeq-RS_2026_01	invertebrates	ribosomal	literal	0	0	75	0	0	0	0	0	0	0	70	1	4	0
+GCA_036323735.1/Ensembl-116	mammals	hemoglobin	insensitive	8	3	0	1	0	0	0	0	0	2	0	0	0	0
+GCA_036323735.1/Ensembl-116	mammals	hemoglobin	literal	0	0	8	0	0	0	0	0	0	0	0	8	0	0
+GCA_036323735.1/Ensembl-116	mammals	mito	insensitive	13	0	24	0	0	0	0	0	0	0	24	0	0	0
+GCA_036323735.1/Ensembl-116	mammals	mito	literal	0	0	37	0	0	0	0	0	0	0	24	13	0	0
+GCA_036323735.1/Ensembl-116	mammals	ribosomal	insensitive	197	90	12	29	0	0	10	51	0	0	7	0	5	0
+GCA_036323735.1/Ensembl-116	mammals	ribosomal	literal	0	0	209	0	0	0	0	0	0	0	7	197	5	0
+GCA_036323735.1/RefSeq-RS_2026_08	mammals	hemoglobin	insensitive	12	3	0	0	0	0	0	0	0	3	0	0	0	0
+GCA_036323735.1/RefSeq-RS_2026_08	mammals	hemoglobin	literal	0	0	12	0	0	0	0	0	0	0	0	12	0	0
+GCA_036323735.1/RefSeq-RS_2026_08	mammals	ribosomal	insensitive	101	53	10	15	0	0	10	28	0	0	7	0	3	0
+GCA_036323735.1/RefSeq-RS_2026_08	mammals	ribosomal	literal	0	0	111	0	0	0	0	0	0	0	7	101	3	0
+GCA_049306965.1/RefSeq-RS_2026_08	other vertebrates	hemoglobin	insensitive	16	6	1	0	0	0	0	0	0	6	0	0	1	0
+GCA_049306965.1/RefSeq-RS_2026_08	other vertebrates	hemoglobin	literal	0	0	17	0	0	0	0	0	0	0	0	16	1	0
+GCA_049306965.1/RefSeq-RS_2026_08	other vertebrates	ribosomal	insensitive	85	13	4	1	0	0	11	0	0	1	1	0	3	0
+GCA_049306965.1/RefSeq-RS_2026_08	other vertebrates	ribosomal	literal	0	0	89	0	0	0	0	0	0	0	1	85	3	0
+GCA_052040795.2/RefSeq-RS_2026_08	other vertebrates	hemoglobin	insensitive	16	6	1	0	0	0	0	0	0	6	0	0	1	0
+GCA_052040795.2/RefSeq-RS_2026_08	other vertebrates	hemoglobin	literal	0	0	17	0	0	0	0	0	0	0	0	16	1	0
+GCA_052040795.2/RefSeq-RS_2026_08	other vertebrates	mito	insensitive	2	0	35	0	0	0	0	0	0	0	0	0	35	0
+GCA_052040795.2/RefSeq-RS_2026_08	other vertebrates	mito	literal	0	0	37	0	0	0	0	0	0	0	0	2	35	0
+GCA_052040795.2/RefSeq-RS_2026_08	other vertebrates	ribosomal	insensitive	85	13	4	1	0	0	11	0	0	1	1	0	3	0
+GCA_052040795.2/RefSeq-RS_2026_08	other vertebrates	ribosomal	literal	0	0	89	0	0	0	0	0	0	0	1	85	3	0
+GCA_054392235.2/RefSeq-RS_2026_06	mammals	hemoglobin	insensitive	5	2	3	0	0	0	0	0	0	2	3	0	0	0
+GCA_054392235.2/RefSeq-RS_2026_06	mammals	hemoglobin	literal	5	2	3	0	0	0	0	0	0	2	3	0	0	0
+GCA_054392235.2/RefSeq-RS_2026_06	mammals	ribosomal	insensitive	82	13	34	1	0	1	10	0	0	1	32	0	2	1
+GCA_054392235.2/RefSeq-RS_2026_06	mammals	ribosomal	literal	82	13	34	1	0	1	10	0	0	1	32	0	2	1
+NC_037304.1/RefSeq	plants	mito	insensitive	0	0	276	0	0	0	0	0	0	0	218	0	58	0
+NC_037304.1/RefSeq	plants	mito	literal	0	0	276	0	0	0	0	0	0	0	218	0	58	0

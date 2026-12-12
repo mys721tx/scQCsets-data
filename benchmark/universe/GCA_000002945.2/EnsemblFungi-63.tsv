@@ -1,0 +1,395 @@
+category	variant	side	group	gene_id	symbol	biotype
+mito	literal	list	other	SPRRNA.01	21S_rRNA	rRNA
+mito	literal	list	unnamed	SPMITTRNALYS.01	SPMITTRNALYS.01	tRNA
+mito	literal	list	other	ENSRNA049625665	tRNA-Lys	tRNA
+mito	literal	list	unnamed	SPMITTRNASER.01	SPMITTRNASER.01	tRNA
+mito	literal	list	unnamed	SPMITTRNAASN.01	SPMITTRNAASN.01	tRNA
+mito	literal	list	other	ENSRNA049625774	tRNA-Asn	tRNA
+mito	literal	list	other	SPRRNA.02	15S_rRNA	rRNA
+mito	literal	list	unnamed	SPMITTRNAMET.01	SPMITTRNAMET.01	tRNA
+mito	literal	list	other	ENSRNA049625835	tRNA-Met	tRNA
+mito	literal	list	other	SPMIT.01	cox1	protein_coding
+mito	literal	list	unnamed	SPMIT.02	SPMIT.02	protein_coding
+mito	literal	list	unnamed	SPMIT.03	SPMIT.03	protein_coding
+mito	literal	list	other	SPMIT.04	cox3	protein_coding
+mito	literal	list	other	ENSRNA049625876	tRNA-Arg	tRNA
+mito	literal	list	unnamed	SPMITTRNAARG.01	SPMITTRNAARG.01	tRNA
+mito	literal	list	unnamed	SPMITTRNATHR.01	SPMITTRNATHR.01	tRNA
+mito	literal	list	other	ENSRNA049625910	tRNA-Thr	tRNA
+mito	literal	list	other	SPMIT.05	cob1	protein_coding
+mito	literal	list	unnamed	SPMIT.06	SPMIT.06	protein_coding
+mito	literal	list	unnamed	SPMITTRNAMET.02	SPMITTRNAMET.02	tRNA
+mito	literal	list	unnamed	SPMITTRNAPHE.01	SPMITTRNAPHE.01	tRNA
+mito	literal	list	other	ENSRNA049625975	tRNA-Phe	tRNA
+mito	literal	list	unnamed	SPMITTRNAASP.01	SPMITTRNAASP.01	tRNA
+mito	literal	list	unnamed	SPMITTRNAGLY.01	SPMITTRNAGLY.01	tRNA
+mito	literal	list	unnamed	SPMITTRNALEU.01	SPMITTRNALEU.01	tRNA
+mito	literal	list	unnamed	SPMITTRNATRP.01	SPMITTRNATRP.01	tRNA
+mito	literal	list	unnamed	SPMITTRNALEU.02	SPMITTRNALEU.02	tRNA
+mito	literal	list	other	ENSRNA049626050	tRNA-Leu	tRNA
+mito	literal	list	other	SPMIT.07	atp6	protein_coding
+mito	literal	list	unnamed	SPMITTRNAHIS.01	SPMITTRNAHIS.01	tRNA
+mito	literal	list	unnamed	SPMITTRNAPRO.01	SPMITTRNAPRO.01	tRNA
+mito	literal	list	unnamed	SPMITTRNAGLN.01	SPMITTRNAGLN.01	tRNA
+mito	literal	list	other	SPMIT.08	var1	protein_coding
+mito	literal	list	unnamed	SPMITTRNAILE.01	SPMITTRNAILE.01	tRNA
+mito	literal	list	other	ENSRNA049626140	tRNA-Ile	tRNA
+mito	literal	list	other	SPMIT.09	atp8	protein_coding
+mito	literal	list	unnamed	SPMITTRNACYS.01	SPMITTRNACYS.01	tRNA
+mito	literal	list	unnamed	SPMITTRNAVAL.01	SPMITTRNAVAL.01	tRNA
+mito	literal	list	other	ENSRNA049626205	tRNA-Val	tRNA
+mito	literal	list	unnamed	SPMITTRNATYR.01	SPMITTRNATYR.01	tRNA
+mito	literal	list	unnamed	SPMITTRNAARG.02	SPMITTRNAARG.02	tRNA
+mito	literal	list	other	ENSRNA049626270	tRNA-Arg	tRNA
+mito	literal	list	unnamed	SPMITTRNAILE.02	SPMITTRNAILE.02	tRNA
+mito	literal	list	other	ENSRNA049626304	tRNA-Met	tRNA
+mito	literal	list	unnamed	SPMITTRNASER.02	SPMITTRNASER.02	tRNA
+mito	literal	list	other	ENSRNA049626359	tRNA-Ser	tRNA
+mito	literal	list	other	SPMIT.10	atp9	protein_coding
+mito	literal	list	unnamed	SPMITTRNAALA.01	SPMITTRNAALA.01	tRNA
+mito	literal	list	unnamed	SPMITTRNAGLU.01	SPMITTRNAGLU.01	tRNA
+mito	literal	list	other	ENSRNA049626437	tRNA-Glu	tRNA
+mito	literal	list	other	SPMIT.11	cox2	protein_coding
+mito	insensitive	list	other	SPRRNA.01	21S_rRNA	rRNA
+mito	insensitive	list	unnamed	SPMITTRNALYS.01	SPMITTRNALYS.01	tRNA
+mito	insensitive	list	other	ENSRNA049625665	tRNA-Lys	tRNA
+mito	insensitive	list	unnamed	SPMITTRNASER.01	SPMITTRNASER.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAASN.01	SPMITTRNAASN.01	tRNA
+mito	insensitive	list	other	ENSRNA049625774	tRNA-Asn	tRNA
+mito	insensitive	list	other	SPRRNA.02	15S_rRNA	rRNA
+mito	insensitive	list	unnamed	SPMITTRNAMET.01	SPMITTRNAMET.01	tRNA
+mito	insensitive	list	other	ENSRNA049625835	tRNA-Met	tRNA
+mito	insensitive	list	other	SPMIT.01	cox1	protein_coding
+mito	insensitive	list	unnamed	SPMIT.02	SPMIT.02	protein_coding
+mito	insensitive	list	unnamed	SPMIT.03	SPMIT.03	protein_coding
+mito	insensitive	list	other	SPMIT.04	cox3	protein_coding
+mito	insensitive	list	other	ENSRNA049625876	tRNA-Arg	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAARG.01	SPMITTRNAARG.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNATHR.01	SPMITTRNATHR.01	tRNA
+mito	insensitive	list	other	ENSRNA049625910	tRNA-Thr	tRNA
+mito	insensitive	list	other	SPMIT.05	cob1	protein_coding
+mito	insensitive	list	unnamed	SPMIT.06	SPMIT.06	protein_coding
+mito	insensitive	list	unnamed	SPMITTRNAMET.02	SPMITTRNAMET.02	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAPHE.01	SPMITTRNAPHE.01	tRNA
+mito	insensitive	list	other	ENSRNA049625975	tRNA-Phe	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAASP.01	SPMITTRNAASP.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAGLY.01	SPMITTRNAGLY.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNALEU.01	SPMITTRNALEU.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNATRP.01	SPMITTRNATRP.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNALEU.02	SPMITTRNALEU.02	tRNA
+mito	insensitive	list	other	ENSRNA049626050	tRNA-Leu	tRNA
+mito	insensitive	list	other	SPMIT.07	atp6	protein_coding
+mito	insensitive	list	unnamed	SPMITTRNAHIS.01	SPMITTRNAHIS.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAPRO.01	SPMITTRNAPRO.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAGLN.01	SPMITTRNAGLN.01	tRNA
+mito	insensitive	list	other	SPMIT.08	var1	protein_coding
+mito	insensitive	list	unnamed	SPMITTRNAILE.01	SPMITTRNAILE.01	tRNA
+mito	insensitive	list	other	ENSRNA049626140	tRNA-Ile	tRNA
+mito	insensitive	list	other	SPMIT.09	atp8	protein_coding
+mito	insensitive	list	unnamed	SPMITTRNACYS.01	SPMITTRNACYS.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAVAL.01	SPMITTRNAVAL.01	tRNA
+mito	insensitive	list	other	ENSRNA049626205	tRNA-Val	tRNA
+mito	insensitive	list	unnamed	SPMITTRNATYR.01	SPMITTRNATYR.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAARG.02	SPMITTRNAARG.02	tRNA
+mito	insensitive	list	other	ENSRNA049626270	tRNA-Arg	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAILE.02	SPMITTRNAILE.02	tRNA
+mito	insensitive	list	other	ENSRNA049626304	tRNA-Met	tRNA
+mito	insensitive	list	unnamed	SPMITTRNASER.02	SPMITTRNASER.02	tRNA
+mito	insensitive	list	other	ENSRNA049626359	tRNA-Ser	tRNA
+mito	insensitive	list	other	SPMIT.10	atp9	protein_coding
+mito	insensitive	list	unnamed	SPMITTRNAALA.01	SPMITTRNAALA.01	tRNA
+mito	insensitive	list	unnamed	SPMITTRNAGLU.01	SPMITTRNAGLU.01	tRNA
+mito	insensitive	list	other	ENSRNA049626437	tRNA-Glu	tRNA
+mito	insensitive	list	other	SPMIT.11	cox2	protein_coding
+ribosomal	literal	list	case	SPAC13G6.02c	rps101	protein_coding
+ribosomal	literal	list	case	SPAC13G6.07c	rps601	protein_coding
+ribosomal	literal	list	case	SPAC806.03c	rps2601	protein_coding
+ribosomal	literal	list	case	SPAC24H6.07	rps901	protein_coding
+ribosomal	literal	list	case	SPAC521.05	rps802	protein_coding
+ribosomal	literal	list	case	SPAC22H12.04c	rps102	protein_coding
+ribosomal	literal	list	case	SPAC30D11.12	rpl3802	protein_coding
+ribosomal	literal	list	case	SPAC22A12.04c	rps2201	protein_coding
+ribosomal	literal	list	case	SPAPB17E12.05	rpl3703	protein_coding
+ribosomal	literal	list	case	SPAPB17E12.13	rpl1802	protein_coding
+ribosomal	literal	list	case	SPAC3A12.10	rpl2001	protein_coding
+ribosomal	literal	list	case	SPAC5D6.01	rps2202	protein_coding
+ribosomal	literal	list	case	SPAC664.04c	rps1602	protein_coding
+ribosomal	literal	list	case	SPAC664.05	rpl13	protein_coding
+ribosomal	literal	list	other	SPAC664.06	rlp7	protein_coding
+ribosomal	literal	list	case	SPAC17A5.03	rpl301	protein_coding
+ribosomal	literal	list	case	SPAC9G1.03c	rpl3001	protein_coding
+ribosomal	literal	list	case	SPAC23C11.02c	rps23	protein_coding
+ribosomal	literal	list	case	SPAC1783.08c	rpl1502	protein_coding
+ribosomal	literal	list	case	SPAC18G6.14c	rps7	protein_coding
+ribosomal	literal	list	case	SPAC4G9.16c	rpl901	protein_coding
+ribosomal	literal	list	other	SPAC644.15	rpp101	protein_coding
+ribosomal	literal	list	case	SPAC6F6.07c	rps13	protein_coding
+ribosomal	literal	list	case	SPAC1805.11c	rps2602	protein_coding
+ribosomal	literal	list	other	SPAC1805.12c	uep1	protein_coding
+ribosomal	literal	list	case	SPAC1805.13	rpl14	protein_coding
+ribosomal	literal	list	case	SPAC31G5.03	rps1101	protein_coding
+ribosomal	literal	list	case	SPAC31G5.17c	rps1001	protein_coding
+ribosomal	literal	list	other	SPAC589.10c	ubi5	protein_coding
+ribosomal	literal	list	case	SPAC3G9.03	rpl2301	protein_coding
+ribosomal	literal	list	other	SPAC6G10.11c	ubi3	protein_coding
+ribosomal	literal	list	case	SPAC6G9.09c	rpl2401	protein_coding
+ribosomal	literal	list	case	SPAPB1E7.12	rps602	protein_coding
+ribosomal	literal	list	case	SPAC26A3.04	rpl2002	protein_coding
+ribosomal	literal	list	case	SPAC26A3.07c	rpl1101	protein_coding
+ribosomal	literal	list	case	SPAC959.07	rps403	protein_coding
+ribosomal	literal	list	case	SPAC959.08	rpl2102	protein_coding
+ribosomal	literal	list	case	SPAC3H5.12c	rpl501	protein_coding
+ribosomal	literal	list	case	SPAC3H5.10	rpl3202	protein_coding
+ribosomal	literal	list	case	SPAC3H5.07	rpl702	protein_coding
+ribosomal	literal	list	case	SPAC3H5.05c	rps1401	protein_coding
+ribosomal	literal	list	case	SPAC328.10c	rps502	protein_coding
+ribosomal	literal	list	case	SPAC17G6.06	rps2401	protein_coding
+ribosomal	literal	list	case	SPAC8C9.08	rps5	protein_coding
+ribosomal	literal	list	case	SPAC15E1.03	rpl42	protein_coding
+ribosomal	literal	list	case	SPAP7G5.05	rpl1002	protein_coding
+ribosomal	literal	list	case	SPAC1071.07c	rps1502	protein_coding
+ribosomal	literal	list	other	SPAC1071.08	rpp203	protein_coding
+ribosomal	literal	list	other	SPAC11G7.04	ubi1	protein_coding
+ribosomal	literal	list	case	SPAPJ698.02c	rps002	protein_coding
+ribosomal	literal	list	case	SPAC23A1.08c	rpl3401	protein_coding
+ribosomal	literal	list	case	SPAC23A1.11	rpl1602	protein_coding
+ribosomal	literal	list	case	SPAC694.05c	rps2502	protein_coding
+ribosomal	literal	list	case	SPAC1F7.13c	rpl801	protein_coding
+ribosomal	literal	list	case	SPAC2C4.16c	rps801	protein_coding
+ribosomal	literal	list	case	SPAC25G10.06	rps2801	protein_coding
+ribosomal	literal	list	case	SPAC144.11	rps1102	protein_coding
+ribosomal	literal	list	case	SPAC19B12.04	rps3001	protein_coding
+ribosomal	literal	list	case	SPAPB8E5.06c	rpl302	protein_coding
+ribosomal	literal	list	case	SPAC890.08	rpl31	protein_coding
+ribosomal	literal	list	case	SPAC1250.05	rpl3002	protein_coding
+ribosomal	literal	list	case	SPAC11E3.15	rpl22	protein_coding
+ribosomal	literal	list	case	SPBC800.04c	rpl4301	protein_coding
+ribosomal	literal	list	case	SPBC106.18	rpl2501	protein_coding
+ribosomal	literal	list	case	SPBC1685.02c	rps1202	protein_coding
+ribosomal	literal	list	case	SPBC1685.09	rps29	protein_coding
+ribosomal	literal	list	case	SPBC1685.10	rps27	protein_coding
+ribosomal	literal	list	case	SPBC649.02	rps1902	protein_coding
+ribosomal	literal	list	case	SPBC839.04	rpl803	protein_coding
+ribosomal	literal	list	case	SPBC839.05c	rps1701	protein_coding
+ribosomal	literal	list	case	SPBC839.13c	rpl1601	protein_coding
+ribosomal	literal	list	case	SPBC577.02	rpl3801	protein_coding
+ribosomal	literal	list	case	SPBC3D6.15	rps2501	protein_coding
+ribosomal	literal	list	case	SPBP22H7.08	rps1002	protein_coding
+ribosomal	literal	list	case	SPBC83.02c	rpl4302	protein_coding
+ribosomal	literal	list	case	SPBC29B5.03c	rpl26	protein_coding
+ribosomal	literal	list	case	SPBC21B10.10	rps402	protein_coding
+ribosomal	literal	list	case	SPBC2F12.07c	rpl802	protein_coding
+ribosomal	literal	list	case	SPBC2F12.04	rpl1701	protein_coding
+ribosomal	literal	list	case	SPBC18H10.12c	rpl701	protein_coding
+ribosomal	literal	list	case	SPBC18H10.13	rps1402	protein_coding
+ribosomal	literal	list	case	SPBC18H10.14	rps1601	protein_coding
+ribosomal	literal	list	case	SPBC29A3.04	rpl8	protein_coding
+ribosomal	literal	list	case	SPBC29A3.12	rps902	protein_coding
+ribosomal	literal	list	case	SPBC18E5.04	rpl1001	protein_coding
+ribosomal	literal	list	case	SPBC18E5.06	rps21	protein_coding
+ribosomal	literal	list	other	SPBC23G7.15c	rpp202	protein_coding
+ribosomal	literal	list	case	SPBC1711.06	rpl401	protein_coding
+ribosomal	literal	list	case	SPBC17G9.07	rps2402	protein_coding
+ribosomal	literal	list	case	SPBC17G9.10	rpl1102	protein_coding
+ribosomal	literal	list	case	SPBC19G7.03c	rps3002	protein_coding
+ribosomal	literal	list	case	SPBC1921.01c	rpl35b	protein_coding
+ribosomal	literal	list	case	SPBC365.03c	rpl2101	protein_coding
+ribosomal	literal	list	case	SPBC4F6.04	rpl2502	protein_coding
+ribosomal	literal	list	case	SPBC685.06	rps001	protein_coding
+ribosomal	literal	list	case	SPBC685.07c	rpl2701	protein_coding
+ribosomal	literal	list	case	SPBP4H10.13	rps2302	protein_coding
+ribosomal	literal	list	case	SPBC30D10.18c	rpl102	protein_coding
+ribosomal	literal	list	case	SPBC405.07	rpl3602	protein_coding
+ribosomal	literal	list	case	SPBC776.01	rpl29	protein_coding
+ribosomal	literal	list	case	SPBC776.11	rpl2801	protein_coding
+ribosomal	literal	list	case	SPBC19F8.08	rps401	protein_coding
+ribosomal	literal	list	case	SPBC11C11.07	rpl1801	protein_coding
+ribosomal	literal	list	case	SPBC11C11.09c	rpl502	protein_coding
+ribosomal	literal	list	case	SPBC2G2.05	rpl1603	protein_coding
+ribosomal	literal	list	case	SPBC16D10.11c	rps1801	protein_coding
+ribosomal	literal	list	case	SPBP8B7.03c	rpl402	protein_coding
+ribosomal	literal	list	other	SPBP8B7.06	rpp201	protein_coding
+ribosomal	literal	list	case	SPBC21C3.13	rps1901	protein_coding
+ribosomal	literal	list	other	SPBC3B9.13c	rpp102	protein_coding
+ribosomal	literal	list	case	SPBC56F2.02	rpl1901	protein_coding
+ribosomal	literal	list	case	SPBC16G5.14c	rps3	protein_coding
+ribosomal	literal	list	case	SPBC16C6.11	rpl3201	protein_coding
+ribosomal	literal	list	case	SPCC613.05c	rpl35	protein_coding
+ribosomal	literal	list	case	SPCC613.06	rpl902	protein_coding
+ribosomal	literal	list	case	SPCC330.14c	rpl2402	protein_coding
+ribosomal	literal	list	case	SPCC1682.14	rpl1902	protein_coding
+ribosomal	literal	list	case	SPCC364.03	rpl1702	protein_coding
+ribosomal	literal	list	case	SPCC970.05	rpl3601	protein_coding
+ribosomal	literal	list	case	SPCP31B10.08c	rpl35a	protein_coding
+ribosomal	literal	list	case	SPCC962.04	rps1201	protein_coding
+ribosomal	literal	list	case	SPCC1183.08c	rpl101	protein_coding
+ribosomal	literal	list	case	SPCC31H12.04c	rpl1202	protein_coding
+ribosomal	literal	list	case	SPCC5E4.07	rpl2802	protein_coding
+ribosomal	literal	list	case	SPCC16C4.13c	rpl1201	protein_coding
+ribosomal	literal	list	case	SPCC1393.03	rps1501	protein_coding
+ribosomal	literal	list	case	SPCC24B10.09	rps1702	protein_coding
+ribosomal	literal	list	case	SPCC1259.01c	rps1802	protein_coding
+ribosomal	literal	list	case	SPCC1322.11	rpl2302	protein_coding
+ribosomal	literal	list	case	SPCC1322.15	rpl3402	protein_coding
+ribosomal	literal	list	case	SPCC622.18	rpl6	protein_coding
+ribosomal	literal	list	case	SPCC663.04	rpl39	protein_coding
+ribosomal	literal	list	case	SPCC285.15c	rps2802	protein_coding
+ribosomal	literal	list	case	SPCC1223.05c	rpl3702	protein_coding
+ribosomal	literal	list	case	SPCC74.05	rpl2702	protein_coding
+ribosomal	literal	list	other	SPCC18.14c	rpp0	protein_coding
+ribosomal	literal	list	case	SPCC576.08c	rps2	protein_coding
+ribosomal	literal	list	case	SPCC576.09	rps20	protein_coding
+ribosomal	literal	list	case	SPCC576.11	rpl15	protein_coding
+ribosomal	literal	list	other	SPCP1E11.09c	rpp103	protein_coding
+ribosomal	insensitive	both		SPAC13G6.02c	rps101	protein_coding
+ribosomal	insensitive	both		SPAC13G6.07c	rps601	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.625	rps2601-antisense-1	ncRNA
+ribosomal	insensitive	both	retro	SPAC806.03c	rps2601	protein_coding
+ribosomal	insensitive	both		SPAC24H6.07	rps901	protein_coding
+ribosomal	insensitive	both		SPAC521.05	rps802	protein_coding
+ribosomal	insensitive	both		SPAC22H12.04c	rps102	protein_coding
+ribosomal	insensitive	regex	other	SPAC1687.06c	rpl44	protein_coding
+ribosomal	insensitive	both		SPAC30D11.12	rpl3802	protein_coding
+ribosomal	insensitive	both		SPAC22A12.04c	rps2201	protein_coding
+ribosomal	insensitive	both		SPAPB17E12.05	rpl3703	protein_coding
+ribosomal	insensitive	both		SPAPB17E12.13	rpl1802	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.741	rpl2001-antisense-1	ncRNA
+ribosomal	insensitive	both		SPAC3A12.10	rpl2001	protein_coding
+ribosomal	insensitive	both		SPAC5D6.01	rps2202	protein_coding
+ribosomal	insensitive	both		SPAC664.04c	rps1602	protein_coding
+ribosomal	insensitive	both		SPAC664.05	rpl13	protein_coding
+ribosomal	insensitive	list	other	SPAC664.06	rlp7	protein_coding
+ribosomal	insensitive	both		SPAC17A5.03	rpl301	protein_coding
+ribosomal	insensitive	both		SPAC9G1.03c	rpl3001	protein_coding
+ribosomal	insensitive	both		SPAC23C11.02c	rps23	protein_coding
+ribosomal	insensitive	both		SPAC1783.08c	rpl1502	protein_coding
+ribosomal	insensitive	both		SPAC18G6.14c	rps7	protein_coding
+ribosomal	insensitive	both		SPAC4G9.16c	rpl901	protein_coding
+ribosomal	insensitive	list	other	SPAC644.15	rpp101	protein_coding
+ribosomal	insensitive	both		SPAC6F6.07c	rps13	protein_coding
+ribosomal	insensitive	both		SPAC1805.11c	rps2602	protein_coding
+ribosomal	insensitive	list	other	SPAC1805.12c	uep1	protein_coding
+ribosomal	insensitive	both		SPAC1805.13	rpl14	protein_coding
+ribosomal	insensitive	regex	other	SPAC3F10.18c	rpl4102	protein_coding
+ribosomal	insensitive	both		SPAC31G5.03	rps1101	protein_coding
+ribosomal	insensitive	both		SPAC31G5.17c	rps1001	protein_coding
+ribosomal	insensitive	list	other	SPAC589.10c	ubi5	protein_coding
+ribosomal	insensitive	both		SPAC3G9.03	rpl2301	protein_coding
+ribosomal	insensitive	list	other	SPAC6G10.11c	ubi3	protein_coding
+ribosomal	insensitive	both		SPAC6G9.09c	rpl2401	protein_coding
+ribosomal	insensitive	both		SPAPB1E7.12	rps602	protein_coding
+ribosomal	insensitive	both		SPAC26A3.04	rpl2002	protein_coding
+ribosomal	insensitive	both		SPAC26A3.07c	rpl1101	protein_coding
+ribosomal	insensitive	both		SPAC959.07	rps403	protein_coding
+ribosomal	insensitive	both		SPAC959.08	rpl2102	protein_coding
+ribosomal	insensitive	both		SPAC3H5.12c	rpl501	protein_coding
+ribosomal	insensitive	both		SPAC3H5.10	rpl3202	protein_coding
+ribosomal	insensitive	both		SPAC3H5.07	rpl702	protein_coding
+ribosomal	insensitive	both		SPAC3H5.05c	rps1401	protein_coding
+ribosomal	insensitive	both		SPAC328.10c	rps502	protein_coding
+ribosomal	insensitive	both		SPAC17G6.06	rps2401	protein_coding
+ribosomal	insensitive	both		SPAC8C9.08	rps5	protein_coding
+ribosomal	insensitive	both		SPAC15E1.03	rpl42	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.933	rpl1002-antisense-1	ncRNA
+ribosomal	insensitive	both		SPAP7G5.05	rpl1002	protein_coding
+ribosomal	insensitive	both		SPAC1071.07c	rps1502	protein_coding
+ribosomal	insensitive	list	other	SPAC1071.08	rpp203	protein_coding
+ribosomal	insensitive	list	other	SPAC11G7.04	ubi1	protein_coding
+ribosomal	insensitive	both		SPAPJ698.02c	rps002	protein_coding
+ribosomal	insensitive	both		SPAC23A1.08c	rpl3401	protein_coding
+ribosomal	insensitive	both		SPAC23A1.11	rpl1602	protein_coding
+ribosomal	insensitive	both		SPAC694.05c	rps2502	protein_coding
+ribosomal	insensitive	both		SPAC1F7.13c	rpl801	protein_coding
+ribosomal	insensitive	both		SPAC2C4.16c	rps801	protein_coding
+ribosomal	insensitive	both		SPAC25G10.06	rps2801	protein_coding
+ribosomal	insensitive	both		SPAC144.11	rps1102	protein_coding
+ribosomal	insensitive	both		SPAC19B12.04	rps3001	protein_coding
+ribosomal	insensitive	both		SPAPB8E5.06c	rpl302	protein_coding
+ribosomal	insensitive	both		SPAC890.08	rpl31	protein_coding
+ribosomal	insensitive	both		SPAC1250.05	rpl3002	protein_coding
+ribosomal	insensitive	both		SPAC11E3.15	rpl22	protein_coding
+ribosomal	insensitive	regex	other	SPAC3G6.13c	rpl4101	protein_coding
+ribosomal	insensitive	both		SPBC800.04c	rpl4301	protein_coding
+ribosomal	insensitive	both		SPBC106.18	rpl2501	protein_coding
+ribosomal	insensitive	both		SPBC1685.02c	rps1202	protein_coding
+ribosomal	insensitive	both		SPBC1685.09	rps29	protein_coding
+ribosomal	insensitive	both		SPBC1685.10	rps27	protein_coding
+ribosomal	insensitive	both		SPBC649.02	rps1902	protein_coding
+ribosomal	insensitive	both		SPBC839.04	rpl803	protein_coding
+ribosomal	insensitive	both		SPBC839.05c	rps1701	protein_coding
+ribosomal	insensitive	both		SPBC839.13c	rpl1601	protein_coding
+ribosomal	insensitive	both		SPBC577.02	rpl3801	protein_coding
+ribosomal	insensitive	both		SPBC3D6.15	rps2501	protein_coding
+ribosomal	insensitive	both		SPBP22H7.08	rps1002	protein_coding
+ribosomal	insensitive	both		SPBC83.02c	rpl4302	protein_coding
+ribosomal	insensitive	both		SPBC29B5.03c	rpl26	protein_coding
+ribosomal	insensitive	both		SPBC21B10.10	rps402	protein_coding
+ribosomal	insensitive	both		SPBC2F12.07c	rpl802	protein_coding
+ribosomal	insensitive	both		SPBC2F12.04	rpl1701	protein_coding
+ribosomal	insensitive	both		SPBC18H10.12c	rpl701	protein_coding
+ribosomal	insensitive	both		SPBC18H10.13	rps1402	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.1465	rps1601-antisense-1	ncRNA
+ribosomal	insensitive	both		SPBC18H10.14	rps1601	protein_coding
+ribosomal	insensitive	both		SPBC29A3.04	rpl8	protein_coding
+ribosomal	insensitive	both		SPBC29A3.12	rps902	protein_coding
+ribosomal	insensitive	both		SPBC18E5.04	rpl1001	protein_coding
+ribosomal	insensitive	both		SPBC18E5.06	rps21	protein_coding
+ribosomal	insensitive	list	other	SPBC23G7.15c	rpp202	protein_coding
+ribosomal	insensitive	both		SPBC1711.06	rpl401	protein_coding
+ribosomal	insensitive	both		SPBC17G9.07	rps2402	protein_coding
+ribosomal	insensitive	both		SPBC17G9.10	rpl1102	protein_coding
+ribosomal	insensitive	both		SPBC19G7.03c	rps3002	protein_coding
+ribosomal	insensitive	both		SPBC1921.01c	rpl35b	protein_coding
+ribosomal	insensitive	both		SPBC365.03c	rpl2101	protein_coding
+ribosomal	insensitive	both		SPBC4F6.04	rpl2502	protein_coding
+ribosomal	insensitive	both		SPBC685.06	rps001	protein_coding
+ribosomal	insensitive	both		SPBC685.07c	rpl2701	protein_coding
+ribosomal	insensitive	both		SPBP4H10.13	rps2302	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.1578	rpl102-antisense-1	ncRNA
+ribosomal	insensitive	both		SPBC30D10.18c	rpl102	protein_coding
+ribosomal	insensitive	both		SPBC405.07	rpl3602	protein_coding
+ribosomal	insensitive	both		SPBC776.01	rpl29	protein_coding
+ribosomal	insensitive	both		SPBC776.11	rpl2801	protein_coding
+ribosomal	insensitive	both		SPBC19F8.08	rps401	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.1594	rpl1801-antisense-1	ncRNA
+ribosomal	insensitive	both		SPBC11C11.07	rpl1801	protein_coding
+ribosomal	insensitive	both		SPBC11C11.09c	rpl502	protein_coding
+ribosomal	insensitive	both		SPBC2G2.05	rpl1603	protein_coding
+ribosomal	insensitive	both		SPBC16D10.11c	rps1801	protein_coding
+ribosomal	insensitive	both		SPBP8B7.03c	rpl402	protein_coding
+ribosomal	insensitive	list	other	SPBP8B7.06	rpp201	protein_coding
+ribosomal	insensitive	both		SPBC21C3.13	rps1901	protein_coding
+ribosomal	insensitive	list	other	SPBC3B9.13c	rpp102	protein_coding
+ribosomal	insensitive	both		SPBC56F2.02	rpl1901	protein_coding
+ribosomal	insensitive	both		SPBC16G5.14c	rps3	protein_coding
+ribosomal	insensitive	both		SPBC16C6.11	rpl3201	protein_coding
+ribosomal	insensitive	both		SPCC613.05c	rpl35	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.1103	rpl902-antisense-1	ncRNA
+ribosomal	insensitive	both		SPCC613.06	rpl902	protein_coding
+ribosomal	insensitive	both		SPCC330.14c	rpl2402	protein_coding
+ribosomal	insensitive	both		SPCC1682.14	rpl1902	protein_coding
+ribosomal	insensitive	both		SPCC364.03	rpl1702	protein_coding
+ribosomal	insensitive	both		SPCC970.05	rpl3601	protein_coding
+ribosomal	insensitive	both		SPCP31B10.08c	rpl35a	protein_coding
+ribosomal	insensitive	both		SPCC962.04	rps1201	protein_coding
+ribosomal	insensitive	both	retro	SPCC1183.08c	rpl101	protein_coding
+ribosomal	insensitive	both		SPCC31H12.04c	rpl1202	protein_coding
+ribosomal	insensitive	both		SPCC5E4.07	rpl2802	protein_coding
+ribosomal	insensitive	both		SPCC16C4.13c	rpl1201	protein_coding
+ribosomal	insensitive	both		SPCC1393.03	rps1501	protein_coding
+ribosomal	insensitive	both		SPCC24B10.09	rps1702	protein_coding
+ribosomal	insensitive	both		SPCC1259.01c	rps1802	protein_coding
+ribosomal	insensitive	both		SPCC1322.11	rpl2302	protein_coding
+ribosomal	insensitive	both		SPCC1322.15	rpl3402	protein_coding
+ribosomal	insensitive	both		SPCC622.18	rpl6	protein_coding
+ribosomal	insensitive	both		SPCC663.04	rpl39	protein_coding
+ribosomal	insensitive	both		SPCC285.15c	rps2802	protein_coding
+ribosomal	insensitive	both		SPCC1223.05c	rpl3702	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.1245	rpl2702-antisense-1	ncRNA
+ribosomal	insensitive	both		SPCC74.05	rpl2702	protein_coding
+ribosomal	insensitive	list	other	SPCC18.14c	rpp0	protein_coding
+ribosomal	insensitive	both		SPCC576.08c	rps2	protein_coding
+ribosomal	insensitive	regex	antisense	SPNCRNA.1261	rpl20-antisense-1	ncRNA
+ribosomal	insensitive	both		SPCC576.09	rps20	protein_coding
+ribosomal	insensitive	both		SPCC576.11	rpl15	protein_coding
+ribosomal	insensitive	list	other	SPCP1E11.09c	rpp103	protein_coding
