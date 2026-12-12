@@ -2,7 +2,7 @@ category	variant	side	group	gene_id	symbol	biotype
 mito	literal	list	other	75002064	trnP	tRNA
 mito	literal	list	other	75002063	nad1	protein_coding
 mito	literal	list	other	75001997	cox3	protein_coding
-mito	literal	list	other	75001998	orf25	protein_coding
+mito	literal	list	unnamed	75001998	orf25	protein_coding
 mito	literal	list	other	75001996	nad5	protein_coding
 mito	literal	list	other	75002000	trnM	tRNA
 mito	literal	list	other	75002001	trnH	tRNA
@@ -10,7 +10,7 @@ mito	literal	list	other	75002002	trnP	tRNA
 mito	literal	list	other	75002003	trnW	tRNA
 mito	literal	list	other	75002004	trnQ	tRNA
 mito	literal	list	other	75002005	rps7	protein_coding
-mito	literal	list	other	75002006	orfB	protein_coding
+mito	literal	list	unnamed	75002006	orfB	protein_coding
 mito	literal	list	other	75002007	trnM	tRNA
 mito	literal	list	other	75002008	nad6	protein_coding
 mito	literal	list	other	75002009	ccmC	protein_coding
@@ -71,7 +71,7 @@ mito	literal	list	other	75002062	nad7	protein_coding
 mito	insensitive	list	other	75002064	trnP	tRNA
 mito	insensitive	list	other	75002063	nad1	protein_coding
 mito	insensitive	list	other	75001997	cox3	protein_coding
-mito	insensitive	list	other	75001998	orf25	protein_coding
+mito	insensitive	list	unnamed	75001998	orf25	protein_coding
 mito	insensitive	list	other	75001996	nad5	protein_coding
 mito	insensitive	list	other	75002000	trnM	tRNA
 mito	insensitive	list	other	75002001	trnH	tRNA
@@ -79,7 +79,7 @@ mito	insensitive	list	other	75002002	trnP	tRNA
 mito	insensitive	list	other	75002003	trnW	tRNA
 mito	insensitive	list	other	75002004	trnQ	tRNA
 mito	insensitive	list	other	75002005	rps7	protein_coding
-mito	insensitive	list	other	75002006	orfB	protein_coding
+mito	insensitive	list	unnamed	75002006	orfB	protein_coding
 mito	insensitive	list	other	75002007	trnM	tRNA
 mito	insensitive	list	other	75002008	nad6	protein_coding
 mito	insensitive	list	other	75002009	ccmC	protein_coding

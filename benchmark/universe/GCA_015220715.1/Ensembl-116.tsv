@@ -128,7 +128,7 @@ ribosomal	literal	list	unnamed	ENSPNAG00000032740	ENSPNAG00000032740	protein_cod
 ribosomal	literal	list	case	ENSPNAG00000021555	rpl39	protein_coding
 ribosomal	literal	regex	like	ENSPNAG00000032854	RPL7L1	protein_coding
 ribosomal	literal	regex	other	ENSPNAG00000032509	RPL19	protein_coding
-ribosomal	literal	list	other	ENSPNAG00000020152	si:dkey-151g10.6	protein_coding
+ribosomal	literal	list	unnamed	ENSPNAG00000020152	si:dkey-151g10.6	protein_coding
 ribosomal	literal	regex	other	ENSPNAG00000030930	RPL19	protein_coding
 ribosomal	literal	list	case	ENSPNAG00000026298	rps12	protein_coding
 ribosomal	literal	both		ENSPNAG00000024263	RPS26	protein_coding
@@ -282,7 +282,7 @@ ribosomal	insensitive	both		ENSPNAG00000021555	rpl39	protein_coding
 ribosomal	insensitive	regex	kinase	ENSPNAG00000012021	rps6kal	protein_coding
 ribosomal	insensitive	regex	like	ENSPNAG00000032854	RPL7L1	protein_coding
 ribosomal	insensitive	regex	other	ENSPNAG00000032509	RPL19	protein_coding
-ribosomal	insensitive	list	other	ENSPNAG00000020152	si:dkey-151g10.6	protein_coding
+ribosomal	insensitive	list	unnamed	ENSPNAG00000020152	si:dkey-151g10.6	protein_coding
 ribosomal	insensitive	regex	other	ENSPNAG00000030930	RPL19	protein_coding
 ribosomal	insensitive	both		ENSPNAG00000026298	rps12	protein_coding
 ribosomal	insensitive	both		ENSPNAG00000024263	RPS26	protein_coding

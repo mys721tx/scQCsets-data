@@ -52,7 +52,7 @@ ribosomal	literal	list	case	10447316	rpl19	protein_coding
 ribosomal	literal	list	case	10447322	rpl18	protein_coding
 ribosomal	literal	list	case	10447323	rpl7A	protein_coding
 ribosomal	literal	list	case	10447333	rpl12	protein_coding
-ribosomal	literal	list	other	10447343	CPARA_3gp428	protein_coding
+ribosomal	literal	list	unnamed	10447343	CPARA_3gp428	protein_coding
 ribosomal	literal	list	case	10447352	rps29A	protein_coding
 ribosomal	literal	list	case	10447355	rpl27	protein_coding
 ribosomal	literal	list	case	10447360	rpl37A	protein_coding
@@ -118,7 +118,7 @@ ribosomal	insensitive	both		10447322	rpl18	protein_coding
 ribosomal	insensitive	both		10447323	rpl7A	protein_coding
 ribosomal	insensitive	both		10447333	rpl12	protein_coding
 ribosomal	insensitive	regex	other	10447336	rpl34	protein_coding
-ribosomal	insensitive	list	other	10447343	CPARA_3gp428	protein_coding
+ribosomal	insensitive	list	unnamed	10447343	CPARA_3gp428	protein_coding
 ribosomal	insensitive	both		10447352	rps29A	protein_coding
 ribosomal	insensitive	both		10447355	rpl27	protein_coding
 ribosomal	insensitive	both		10447360	rpl37A	protein_coding

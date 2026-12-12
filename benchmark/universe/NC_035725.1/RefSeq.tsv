@@ -30,12 +30,12 @@ mito	literal	list	other	33910716	rps10	protein_coding
 mito	literal	list	other	33910691	tRNA-Phe(gaa)	tRNA
 mito	literal	list	other	33910717	nad2	protein_coding
 mito	literal	list	other	33910692	nad7	protein_coding
-mito	literal	list	other	33910693	orf142	protein_coding
+mito	literal	list	unnamed	33910693	orf142	protein_coding
 mito	literal	list	other	33910694	tRNA-His(gtg)	tRNA
 mito	literal	list	other	33910718	nad4	protein_coding
 mito	literal	list	other	33910695	tRNA-Glu(ttc)	tRNA
 mito	literal	list	other	33910719	atp1	protein_coding
-mito	literal	list	other	33910696	orf183	protein_coding
+mito	literal	list	unnamed	33910696	orf183	protein_coding
 mito	literal	list	other	33910697	nad5	protein_coding
 mito	literal	list	other	33910671	nad6	protein_coding
 mito	literal	list	other	33910672	tRNA-Arg(tct)	tRNA
@@ -44,7 +44,7 @@ mito	literal	list	other	33910673	nad1	protein_coding
 mito	literal	list	other	33910674	nad11	protein_coding
 mito	literal	list	other	33910698	tRNA-Leu(tag)	tRNA
 mito	literal	list	other	33910721	tRNA-Leu(taa)	tRNA
-mito	literal	list	other	33910722	ymf16	protein_coding
+mito	literal	list	unnamed	33910722	ymf16	protein_coding
 mito	literal	list	other	33910699	tRNA-Cys(gca)	tRNA
 mito	literal	list	other	33910723	tRNA-Ser(tga)	tRNA
 mito	literal	list	other	33910724	rps11	protein_coding
@@ -54,7 +54,7 @@ mito	literal	list	other	33910677	rps19	protein_coding
 mito	literal	list	other	33910678	rps3	protein_coding
 mito	literal	list	other	33910700	rpl16	protein_coding
 mito	literal	list	other	33910679	tRNA-Met3(cat)	tRNA
-mito	literal	list	other	33910725	orf217	protein_coding
+mito	literal	list	unnamed	33910725	orf217	protein_coding
 mito	literal	list	other	33910701	atp8	protein_coding
 mito	literal	list	other	33910680	tRNA-Lys(ttt)	tRNA
 mito	literal	list	other	33910726	tRNA-Ala(tgc)	tRNA
@@ -63,7 +63,7 @@ mito	literal	list	other	33910681	rps8	protein_coding
 mito	literal	list	other	33910682	rpl6	protein_coding
 mito	literal	list	other	33910683	rps2	protein_coding
 mito	literal	list	other	33910702	rps4	protein_coding
-mito	literal	list	other	33910684	orf100	protein_coding
+mito	literal	list	unnamed	33910684	orf100	protein_coding
 mito	insensitive	list	other	33910727	rnl	rRNA
 mito	insensitive	list	other	33910664	tRNA-Asn(gtt)	tRNA
 mito	insensitive	list	other	33910703	tRNA-Ser(gct)	tRNA
@@ -95,12 +95,12 @@ mito	insensitive	list	other	33910716	rps10	protein_coding
 mito	insensitive	list	other	33910691	tRNA-Phe(gaa)	tRNA
 mito	insensitive	list	other	33910717	nad2	protein_coding
 mito	insensitive	list	other	33910692	nad7	protein_coding
-mito	insensitive	list	other	33910693	orf142	protein_coding
+mito	insensitive	list	unnamed	33910693	orf142	protein_coding
 mito	insensitive	list	other	33910694	tRNA-His(gtg)	tRNA
 mito	insensitive	list	other	33910718	nad4	protein_coding
 mito	insensitive	list	other	33910695	tRNA-Glu(ttc)	tRNA
 mito	insensitive	list	other	33910719	atp1	protein_coding
-mito	insensitive	list	other	33910696	orf183	protein_coding
+mito	insensitive	list	unnamed	33910696	orf183	protein_coding
 mito	insensitive	list	other	33910697	nad5	protein_coding
 mito	insensitive	list	other	33910671	nad6	protein_coding
 mito	insensitive	list	other	33910672	tRNA-Arg(tct)	tRNA
@@ -109,7 +109,7 @@ mito	insensitive	list	other	33910673	nad1	protein_coding
 mito	insensitive	list	other	33910674	nad11	protein_coding
 mito	insensitive	list	other	33910698	tRNA-Leu(tag)	tRNA
 mito	insensitive	list	other	33910721	tRNA-Leu(taa)	tRNA
-mito	insensitive	list	other	33910722	ymf16	protein_coding
+mito	insensitive	list	unnamed	33910722	ymf16	protein_coding
 mito	insensitive	list	other	33910699	tRNA-Cys(gca)	tRNA
 mito	insensitive	list	other	33910723	tRNA-Ser(tga)	tRNA
 mito	insensitive	list	other	33910724	rps11	protein_coding
@@ -119,7 +119,7 @@ mito	insensitive	list	other	33910677	rps19	protein_coding
 mito	insensitive	list	other	33910678	rps3	protein_coding
 mito	insensitive	list	other	33910700	rpl16	protein_coding
 mito	insensitive	list	other	33910679	tRNA-Met3(cat)	tRNA
-mito	insensitive	list	other	33910725	orf217	protein_coding
+mito	insensitive	list	unnamed	33910725	orf217	protein_coding
 mito	insensitive	list	other	33910701	atp8	protein_coding
 mito	insensitive	list	other	33910680	tRNA-Lys(ttt)	tRNA
 mito	insensitive	list	other	33910726	tRNA-Ala(tgc)	tRNA
@@ -128,4 +128,4 @@ mito	insensitive	list	other	33910681	rps8	protein_coding
 mito	insensitive	list	other	33910682	rpl6	protein_coding
 mito	insensitive	list	other	33910683	rps2	protein_coding
 mito	insensitive	list	other	33910702	rps4	protein_coding
-mito	insensitive	list	other	33910684	orf100	protein_coding
+mito	insensitive	list	unnamed	33910684	orf100	protein_coding

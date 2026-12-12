@@ -1,8 +1,8 @@
 category	variant	side	group	gene_id	symbol	biotype
 mito	literal	list	other	3703570	cob	protein_coding
 mito	literal	list	other	3703571	nad1	protein_coding
-mito	literal	list	other	3703581	orf1	protein_coding
-mito	literal	list	other	3703582	orf2	protein_coding
+mito	literal	list	unnamed	3703581	orf1	protein_coding
+mito	literal	list	unnamed	3703582	orf2	protein_coding
 mito	literal	list	other	3703572	nad4	protein_coding
 mito	literal	list	other	3907539	Asnift01	tRNA
 mito	literal	list	other	3907540	Asnift02	tRNA
@@ -44,8 +44,8 @@ mito	literal	list	other	3703575	nad5	protein_coding
 mito	literal	list	other	3703576	nad2	protein_coding
 mito	insensitive	list	other	3703570	cob	protein_coding
 mito	insensitive	list	other	3703571	nad1	protein_coding
-mito	insensitive	list	other	3703581	orf1	protein_coding
-mito	insensitive	list	other	3703582	orf2	protein_coding
+mito	insensitive	list	unnamed	3703581	orf1	protein_coding
+mito	insensitive	list	unnamed	3703582	orf2	protein_coding
 mito	insensitive	list	other	3703572	nad4	protein_coding
 mito	insensitive	list	other	3907539	Asnift01	tRNA
 mito	insensitive	list	other	3907540	Asnift02	tRNA

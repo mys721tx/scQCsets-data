@@ -1,5 +1,5 @@
 category	variant	side	group	gene_id	symbol	biotype
-mito	literal	list	other	16694739	orf1060	protein_coding
+mito	literal	list	unnamed	16694739	orf1060	protein_coding
 mito	literal	list	other	16694689	trnV(uac)	tRNA
 mito	literal	list	other	16694690	trnP(ugg)	tRNA
 mito	literal	list	other	16694691	trnR(ucu)	tRNA
@@ -33,9 +33,9 @@ mito	literal	list	other	16694718	trnM(cau)	tRNA
 mito	literal	list	other	16694719	rns	rRNA
 mito	literal	list	other	16694720	trnI(gau)	tRNA
 mito	literal	list	other	16694721	atp9	protein_coding
-mito	literal	list	other	16694722	orf293	protein_coding
-mito	literal	list	other	16694723	orf177	protein_coding
-mito	literal	list	other	16694724	orf130	protein_coding
+mito	literal	list	unnamed	16694722	orf293	protein_coding
+mito	literal	list	unnamed	16694723	orf177	protein_coding
+mito	literal	list	unnamed	16694724	orf130	protein_coding
 mito	literal	list	other	16694725	cox2	protein_coding
 mito	literal	list	other	16694726	trnA(ugc)	tRNA
 mito	literal	list	other	16694727	rnl	rRNA
@@ -49,8 +49,8 @@ mito	literal	list	other	16694734	cox1-I4	protein_coding
 mito	literal	list	other	16694735	cox1-I3	protein_coding
 mito	literal	list	other	16694736	cox1-I2	protein_coding
 mito	literal	list	other	16694737	cox1-I1	protein_coding
-mito	literal	list	other	16694738	orf953	protein_coding
-mito	insensitive	list	other	16694739	orf1060	protein_coding
+mito	literal	list	unnamed	16694738	orf953	protein_coding
+mito	insensitive	list	unnamed	16694739	orf1060	protein_coding
 mito	insensitive	list	other	16694689	trnV(uac)	tRNA
 mito	insensitive	list	other	16694690	trnP(ugg)	tRNA
 mito	insensitive	list	other	16694691	trnR(ucu)	tRNA
@@ -84,9 +84,9 @@ mito	insensitive	list	other	16694718	trnM(cau)	tRNA
 mito	insensitive	list	other	16694719	rns	rRNA
 mito	insensitive	list	other	16694720	trnI(gau)	tRNA
 mito	insensitive	list	other	16694721	atp9	protein_coding
-mito	insensitive	list	other	16694722	orf293	protein_coding
-mito	insensitive	list	other	16694723	orf177	protein_coding
-mito	insensitive	list	other	16694724	orf130	protein_coding
+mito	insensitive	list	unnamed	16694722	orf293	protein_coding
+mito	insensitive	list	unnamed	16694723	orf177	protein_coding
+mito	insensitive	list	unnamed	16694724	orf130	protein_coding
 mito	insensitive	list	other	16694725	cox2	protein_coding
 mito	insensitive	list	other	16694726	trnA(ugc)	tRNA
 mito	insensitive	list	other	16694727	rnl	rRNA
@@ -100,7 +100,7 @@ mito	insensitive	list	other	16694734	cox1-I4	protein_coding
 mito	insensitive	list	other	16694735	cox1-I3	protein_coding
 mito	insensitive	list	other	16694736	cox1-I2	protein_coding
 mito	insensitive	list	other	16694737	cox1-I1	protein_coding
-mito	insensitive	list	other	16694738	orf953	protein_coding
+mito	insensitive	list	unnamed	16694738	orf953	protein_coding
 ribosomal	literal	both		73379271	RPL9B	protein_coding
 ribosomal	literal	both		73379320	RPS12	protein_coding
 ribosomal	literal	list	unnamed	73381536	KGF56_003921	protein_coding

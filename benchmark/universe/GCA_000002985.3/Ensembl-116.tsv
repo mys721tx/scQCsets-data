@@ -75,7 +75,7 @@ ribosomal	literal	list	case	WBGene00004418	rpl-7	protein_coding
 ribosomal	literal	list	case	WBGene00004429	rpl-17	protein_coding
 ribosomal	literal	list	case	WBGene00004441	rpl-27	protein_coding
 ribosomal	literal	list	other	WBGene00004409	rla-1	protein_coding
-ribosomal	literal	list	other	WBGene00021350	Y37E3.8	protein_coding
+ribosomal	literal	list	unnamed	WBGene00021350	Y37E3.8	protein_coding
 ribosomal	literal	list	case	WBGene00004412	rpl-1	protein_coding
 ribosomal	literal	list	case	WBGene00004425	rpl-13	protein_coding
 ribosomal	literal	list	case	WBGene00004479	rps-10	protein_coding
@@ -83,7 +83,7 @@ ribosomal	literal	list	case	WBGene00004436	rpl-24.1	protein_coding
 ribosomal	literal	list	case	WBGene00004415	rpl-4	protein_coding
 ribosomal	literal	list	case	WBGene00004431	rpl-19	protein_coding
 ribosomal	literal	list	case	WBGene00004486	rps-17	protein_coding
-ribosomal	literal	list	other	WBGene00016493	C37A2.7	protein_coding
+ribosomal	literal	list	unnamed	WBGene00016493	C37A2.7	protein_coding
 ribosomal	literal	list	case	WBGene00004439	rpl-25.2	protein_coding
 ribosomal	literal	list	case	WBGene00004484	rps-15	protein_coding
 ribosomal	literal	list	case	WBGene00004488	rps-19	protein_coding
@@ -104,7 +104,7 @@ ribosomal	literal	list	case	WBGene00004446	rpl-32	protein_coding
 ribosomal	literal	list	case	WBGene00004454	rpl-36.A	protein_coding
 ribosomal	literal	list	case	WBGene00004478	rps-9	protein_coding
 ribosomal	literal	list	case	WBGene00004456	rpl-43	protein_coding
-ribosomal	literal	list	other	WBGene00012179	W01D2.1	protein_coding
+ribosomal	literal	list	unnamed	WBGene00012179	W01D2.1	protein_coding
 ribosomal	literal	list	case	WBGene00004498	rps-29	protein_coding
 ribosomal	literal	list	case	WBGene00004491	rps-22	protein_coding
 ribosomal	literal	list	other	WBGene00006725	ubl-1	protein_coding
@@ -124,7 +124,7 @@ ribosomal	literal	list	case	WBGene00004417	rpl-6	protein_coding
 ribosomal	literal	list	case	WBGene00004420	rpl-9	protein_coding
 ribosomal	literal	list	case	WBGene00004449	rpl-35	protein_coding
 ribosomal	literal	list	case	WBGene00004433	rpl-21	protein_coding
-ribosomal	literal	list	other	WBGene00012060	T26G10.3	protein_coding
+ribosomal	literal	list	unnamed	WBGene00012060	T26G10.3	protein_coding
 ribosomal	literal	list	other	WBGene00006728	ubq-2	protein_coding
 ribosomal	literal	list	case	WBGene00004493	rps-24	protein_coding
 ribosomal	literal	list	case	WBGene00004427	rpl-15	protein_coding
@@ -158,7 +158,7 @@ ribosomal	insensitive	both		WBGene00004418	rpl-7	protein_coding
 ribosomal	insensitive	both		WBGene00004429	rpl-17	protein_coding
 ribosomal	insensitive	both		WBGene00004441	rpl-27	protein_coding
 ribosomal	insensitive	list	other	WBGene00004409	rla-1	protein_coding
-ribosomal	insensitive	list	other	WBGene00021350	Y37E3.8	protein_coding
+ribosomal	insensitive	list	unnamed	WBGene00021350	Y37E3.8	protein_coding
 ribosomal	insensitive	both		WBGene00004412	rpl-1	protein_coding
 ribosomal	insensitive	both		WBGene00004425	rpl-13	protein_coding
 ribosomal	insensitive	both		WBGene00004479	rps-10	protein_coding
@@ -168,7 +168,7 @@ ribosomal	insensitive	regex	readthrough	WBGene00023067	rpl-41.1	protein_coding
 ribosomal	insensitive	regex	readthrough	WBGene00023068	rpl-41.2	protein_coding
 ribosomal	insensitive	both		WBGene00004431	rpl-19	protein_coding
 ribosomal	insensitive	both		WBGene00004486	rps-17	protein_coding
-ribosomal	insensitive	list	other	WBGene00016493	C37A2.7	protein_coding
+ribosomal	insensitive	list	unnamed	WBGene00016493	C37A2.7	protein_coding
 ribosomal	insensitive	both		WBGene00004439	rpl-25.2	protein_coding
 ribosomal	insensitive	both		WBGene00004484	rps-15	protein_coding
 ribosomal	insensitive	both		WBGene00004488	rps-19	protein_coding
@@ -191,7 +191,7 @@ ribosomal	insensitive	regex	other	WBGene00004455	rpl-42	protein_coding
 ribosomal	insensitive	both		WBGene00004454	rpl-36.A	protein_coding
 ribosomal	insensitive	both		WBGene00004478	rps-9	protein_coding
 ribosomal	insensitive	both		WBGene00004456	rpl-43	protein_coding
-ribosomal	insensitive	list	other	WBGene00012179	W01D2.1	protein_coding
+ribosomal	insensitive	list	unnamed	WBGene00012179	W01D2.1	protein_coding
 ribosomal	insensitive	both		WBGene00004498	rps-29	protein_coding
 ribosomal	insensitive	both		WBGene00004491	rps-22	protein_coding
 ribosomal	insensitive	list	other	WBGene00006725	ubl-1	protein_coding
@@ -211,7 +211,7 @@ ribosomal	insensitive	both		WBGene00004417	rpl-6	protein_coding
 ribosomal	insensitive	both		WBGene00004420	rpl-9	protein_coding
 ribosomal	insensitive	both		WBGene00004449	rpl-35	protein_coding
 ribosomal	insensitive	both		WBGene00004433	rpl-21	protein_coding
-ribosomal	insensitive	list	other	WBGene00012060	T26G10.3	protein_coding
+ribosomal	insensitive	list	unnamed	WBGene00012060	T26G10.3	protein_coding
 ribosomal	insensitive	list	other	WBGene00006728	ubq-2	protein_coding
 ribosomal	insensitive	both		WBGene00004493	rps-24	protein_coding
 ribosomal	insensitive	both		WBGene00004427	rpl-15	protein_coding
