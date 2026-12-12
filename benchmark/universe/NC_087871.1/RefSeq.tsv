@@ -1,8 +1,8 @@
 category	variant	side	group	gene_id	symbol	biotype
 mito	literal	list	other	89432285	cox1	protein_coding
-mito	literal	list	other	89432247	orf834	protein_coding
-mito	literal	list	other	89432244	orf316	protein_coding
-mito	literal	list	other	89432245	orf323	protein_coding
+mito	literal	list	unnamed	89432247	orf834	protein_coding
+mito	literal	list	unnamed	89432244	orf316	protein_coding
+mito	literal	list	unnamed	89432245	orf323	protein_coding
 mito	literal	list	other	89432246	nad5	protein_coding
 mito	literal	list	other	89432248	nad4L	protein_coding
 mito	literal	list	other	89432249	nad2	protein_coding
@@ -24,7 +24,7 @@ mito	literal	list	other	89432264	trnP(tgg)	tRNA
 mito	literal	list	other	89432265	atp8	protein_coding
 mito	literal	list	other	89432266	atp6	protein_coding
 mito	literal	list	other	89432268	cob	protein_coding
-mito	literal	list	other	89432270	orf775	protein_coding
+mito	literal	list	unnamed	89432270	orf775	protein_coding
 mito	literal	list	other	89432269	atp9	protein_coding
 mito	literal	list	other	89432271	trnI(gat)	tRNA
 mito	literal	list	other	89432272	nad1	protein_coding
@@ -42,9 +42,9 @@ mito	literal	list	other	89432286	trnM(cat)	tRNA
 mito	literal	list	other	89432283	trnM(cat)	tRNA
 mito	literal	list	other	89432284	rnl	rRNA
 mito	insensitive	list	other	89432285	cox1	protein_coding
-mito	insensitive	list	other	89432247	orf834	protein_coding
-mito	insensitive	list	other	89432244	orf316	protein_coding
-mito	insensitive	list	other	89432245	orf323	protein_coding
+mito	insensitive	list	unnamed	89432247	orf834	protein_coding
+mito	insensitive	list	unnamed	89432244	orf316	protein_coding
+mito	insensitive	list	unnamed	89432245	orf323	protein_coding
 mito	insensitive	list	other	89432246	nad5	protein_coding
 mito	insensitive	list	other	89432248	nad4L	protein_coding
 mito	insensitive	list	other	89432249	nad2	protein_coding
@@ -66,7 +66,7 @@ mito	insensitive	list	other	89432264	trnP(tgg)	tRNA
 mito	insensitive	list	other	89432265	atp8	protein_coding
 mito	insensitive	list	other	89432266	atp6	protein_coding
 mito	insensitive	list	other	89432268	cob	protein_coding
-mito	insensitive	list	other	89432270	orf775	protein_coding
+mito	insensitive	list	unnamed	89432270	orf775	protein_coding
 mito	insensitive	list	other	89432269	atp9	protein_coding
 mito	insensitive	list	other	89432271	trnI(gat)	tRNA
 mito	insensitive	list	other	89432272	nad1	protein_coding

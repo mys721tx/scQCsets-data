@@ -1,6 +1,6 @@
 category	variant	side	group	gene_id	symbol	biotype
 mito	literal	list	other	3671146	cox1	protein_coding
-mito	literal	list	other	3671188	orf718	protein_coding
+mito	literal	list	unnamed	3671188	orf718	protein_coding
 mito	literal	list	other	3671147	nad5	protein_coding
 mito	literal	list	other	3671129	trnM(cau)	tRNA
 mito	literal	list	other	3671130	trnI(gau)	tRNA
@@ -61,7 +61,7 @@ mito	literal	list	other	3671185	nad9	protein_coding
 mito	literal	list	other	3671186	nad7	protein_coding
 mito	literal	list	other	3671187	cob	protein_coding
 mito	insensitive	list	other	3671146	cox1	protein_coding
-mito	insensitive	list	other	3671188	orf718	protein_coding
+mito	insensitive	list	unnamed	3671188	orf718	protein_coding
 mito	insensitive	list	other	3671147	nad5	protein_coding
 mito	insensitive	list	other	3671129	trnM(cau)	tRNA
 mito	insensitive	list	other	3671130	trnI(gau)	tRNA

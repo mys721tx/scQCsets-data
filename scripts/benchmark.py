@@ -20,10 +20,12 @@ columns of lists.tsv:
   bundle, clade, category  The list. The clade comes from survey/.
   genes  The members of the list.
   pseudogenes  The members whose biotype names a pseudogene.
-  named  The other members that carry a symbol. An empty Name, a Name
-         equal to the gene_id, LOC123, and any Name with a run of five
-         digits do not count. The last covers Ensembl IDs, locus tags,
-         GenBank accessions, and clone names.
+  named  The other members that carry a usable symbol. The kind of a
+         Name decides it. Symbols count in any case, as do tRNA and rRNA
+         names, and symbols with a copy number, a species prefix, or MT-.
+         An empty Name does not. Neither does a Name equal to the gene_id,
+         LOC123, a locus tag, a systematic ID, a clone or ORF name, or
+         free text.
   literal, insensitive  The other members that each rule matches.
   retro  The other members that retro.py calls retrocopies.
   retro_matched  The retrocopies that the insensitive rule matches.
@@ -42,7 +44,7 @@ columns of universe/BUNDLE.tsv:
          pseudogene_name (RPL13AP17, Rpl13a-ps1), antisense (-AS1, -DT,
          -IT, -OT, -antisense), readthrough (RPL17-C18orf32), kinase
          (RPS6K), like (Rpl35rt, Rpl27l2), or other.
-         list: unnamed (no symbol), case (only the insensitive rule
+         list: unnamed (no usable symbol), case (only the insensitive rule
          matches), or other.
          both: retro when retro.py calls the gene a retrocopy.
   gene_id, symbol, biotype  The gene.

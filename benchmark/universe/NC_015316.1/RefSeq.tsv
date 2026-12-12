@@ -1,6 +1,6 @@
 category	variant	side	group	gene_id	symbol	biotype
 mito	literal	list	other	10358565	rrnL	rRNA
-mito	literal	list	other	10358508	orf160	protein_coding
+mito	literal	list	unnamed	10358508	orf160	protein_coding
 mito	literal	list	other	10358509	rrnS	rRNA
 mito	literal	list	other	10358510	trnN	tRNA
 mito	literal	list	other	10358511	rps3	protein_coding
@@ -60,7 +60,7 @@ mito	literal	list	other	10358562	rps4	protein_coding
 mito	literal	list	other	10358563	rps19	protein_coding
 mito	literal	list	other	10358564	trnR2	tRNA
 mito	insensitive	list	other	10358565	rrnL	rRNA
-mito	insensitive	list	other	10358508	orf160	protein_coding
+mito	insensitive	list	unnamed	10358508	orf160	protein_coding
 mito	insensitive	list	other	10358509	rrnS	rRNA
 mito	insensitive	list	other	10358510	trnN	tRNA
 mito	insensitive	list	other	10358511	rps3	protein_coding

@@ -1,6 +1,6 @@
 category	variant	side	group	gene_id	symbol	biotype
-mito	literal	list	other	12079266	PHTRM_r01	rRNA
-mito	literal	list	other	12079267	PHTRM_r02	rRNA
+mito	literal	list	unnamed	12079266	PHTRM_r01	rRNA
+mito	literal	list	unnamed	12079267	PHTRM_r02	rRNA
 mito	literal	list	other	11542526	nad6	protein_coding
 mito	literal	list	other	11542528	nad2	protein_coding
 mito	literal	list	other	11542531	trnM(cau)e	tRNA
@@ -58,8 +58,8 @@ mito	literal	list	other	11542537	trnM(cau)	tRNA
 mito	literal	list	other	11542539	trnS(gct)	tRNA
 mito	literal	list	other	11542540	nad5	protein_coding
 mito	literal	list	other	11542542	trnH(gug)	tRNA
-mito	insensitive	list	other	12079266	PHTRM_r01	rRNA
-mito	insensitive	list	other	12079267	PHTRM_r02	rRNA
+mito	insensitive	list	unnamed	12079266	PHTRM_r01	rRNA
+mito	insensitive	list	unnamed	12079267	PHTRM_r02	rRNA
 mito	insensitive	list	other	11542526	nad6	protein_coding
 mito	insensitive	list	other	11542528	nad2	protein_coding
 mito	insensitive	list	other	11542531	trnM(cau)e	tRNA

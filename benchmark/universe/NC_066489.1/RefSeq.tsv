@@ -1,6 +1,6 @@
 category	variant	side	group	gene_id	symbol	biotype
 mito	literal	list	other	75002111	trnF(aaa)	tRNA
-mito	literal	list	other	75002066	N8E38_mgr02	rRNA
+mito	literal	list	unnamed	75002066	N8E38_mgr02	rRNA
 mito	literal	list	other	75002112	trnY(gta)	tRNA
 mito	literal	list	other	75002067	trnN(gtt)	tRNA
 mito	literal	list	other	75002068	trnK(ttt)	tRNA
@@ -35,7 +35,7 @@ mito	literal	list	other	75002096	trnQ(ttg)	tRNA
 mito	literal	list	other	75002097	trnT(tag)	tRNA
 mito	literal	list	other	75002098	trnR_2(tcg)	tRNA
 mito	literal	list	other	75002099	cox2	protein_coding
-mito	literal	list	other	75002100	N8E38_mgr01	rRNA
+mito	literal	list	unnamed	75002100	N8E38_mgr01	rRNA
 mito	literal	list	other	75002113	rps3	protein_coding
 mito	literal	list	other	75002101	trnT(tgt)	tRNA
 mito	literal	list	other	75002102	cox3	protein_coding
@@ -48,7 +48,7 @@ mito	literal	list	other	75002108	atp8	protein_coding
 mito	literal	list	other	75002109	trnH	tRNA
 mito	literal	list	other	75002110	cox1	protein_coding
 mito	insensitive	list	other	75002111	trnF(aaa)	tRNA
-mito	insensitive	list	other	75002066	N8E38_mgr02	rRNA
+mito	insensitive	list	unnamed	75002066	N8E38_mgr02	rRNA
 mito	insensitive	list	other	75002112	trnY(gta)	tRNA
 mito	insensitive	list	other	75002067	trnN(gtt)	tRNA
 mito	insensitive	list	other	75002068	trnK(ttt)	tRNA
@@ -83,7 +83,7 @@ mito	insensitive	list	other	75002096	trnQ(ttg)	tRNA
 mito	insensitive	list	other	75002097	trnT(tag)	tRNA
 mito	insensitive	list	other	75002098	trnR_2(tcg)	tRNA
 mito	insensitive	list	other	75002099	cox2	protein_coding
-mito	insensitive	list	other	75002100	N8E38_mgr01	rRNA
+mito	insensitive	list	unnamed	75002100	N8E38_mgr01	rRNA
 mito	insensitive	list	other	75002113	rps3	protein_coding
 mito	insensitive	list	other	75002101	trnT(tgt)	tRNA
 mito	insensitive	list	other	75002102	cox3	protein_coding

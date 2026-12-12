@@ -1,7 +1,7 @@
 category	variant	side	group	gene_id	symbol	biotype
 mito	literal	list	other	31078805	trnG(tcc)	tRNA
 mito	literal	list	other	31078763	cox1	protein_coding
-mito	literal	list	other	31078764	orf32	protein_coding
+mito	literal	list	unnamed	31078764	orf32	protein_coding
 mito	literal	list	other	31078765	atp8	protein_coding
 mito	literal	list	other	31078766	nad4l	protein_coding
 mito	literal	list	other	31078767	nad5	protein_coding
@@ -47,7 +47,7 @@ mito	literal	list	other	31078807	nad4	protein_coding
 mito	literal	list	other	31078808	cox2	protein_coding
 mito	insensitive	list	other	31078805	trnG(tcc)	tRNA
 mito	insensitive	list	other	31078763	cox1	protein_coding
-mito	insensitive	list	other	31078764	orf32	protein_coding
+mito	insensitive	list	unnamed	31078764	orf32	protein_coding
 mito	insensitive	list	other	31078765	atp8	protein_coding
 mito	insensitive	list	other	31078766	nad4l	protein_coding
 mito	insensitive	list	other	31078767	nad5	protein_coding

@@ -37,10 +37,118 @@ PATTERNS = {
     for variant in VARIANTS
 }
 
-# Symbols that stand in for a missing name. A run of five digits marks
-# LOC123456, Ensembl IDs, locus tags such as AT1G01100, GenBank accessions,
-# and zebrafish clone names such as zgc:110286.
-PLACEHOLDER = re.compile(r"^LOC[0-9]+$|[0-9]{5,}")
+# The kinds of gene names and their patterns. IDs and placeholders come
+# first. Gene symbols come last, split by case.
+KINDS = [
+    # LOC and a number, as RefSeq names a gene without a symbol.
+    ("loc", re.compile(r"^LOC[0-9]+$")),
+    # Clone and ORF names, such as zgc:114188, si:ch211-1a2, unm_sa911,
+    # MGC108497, 1110002E22Rik, orf116-a, C1orf43, and c9_10h17orf75.L.
+    (
+        "clone_or_orf",
+        re.compile(
+            r"^(zgc|si|wu|im|sb|sc|cabz|ch|mgc|dkey|xb-gene|zmp|gb):|^unm_"
+            r"|^MGC[0-9]|^orf|[0-9]orf[0-9]|^ymf[0-9]|^[0-9][0-9A-Z]{5,}Rikl?[0-9]*$",
+            re.I,
+        ),
+    ),
+    # tRNA and rRNA names of the nucleus or an organelle, such as trnC(gca),
+    # trnfM, TrnE, TRND, tRNA-Ser, trnav-uac, Trnal-uaa1, Trnad-guc-2,
+    # trnastop-uca, TRN-GTT5-1, n-TEttc1, n-R5s209, F56C11.t1, tM(CAU)Q1,
+    # rrn16, rrnL, rrl, rnl-i1, 26rrn, 12S rRNA, 21S_RRNA, and
+    # 5SrRNA:CR33452. Case and the rRNA sizes matter. Symbols such as
+    # TRNT1, trnau1ap, TNRC6A, rrn3, rrs1, and rnls stay symbols.
+    (
+        "trna_rrna",
+        re.compile(
+            r"^[Tt]rn[a-z]?[A-Z]|^[Tt][Rr][Nn][Aa]([A-Za-z]|stop|sec|STOP|SEC)-[A-Za-z]{3}[0-9]*(-[0-9]+)?$"
+            r"|^tRNA|^tnr[A-Z]\(|^TRN[A-Z]([(-]|$)|^t[A-Z]\(|^TR[A-Z]-[ACGTN]{3}[0-9]+-[0-9]+$"
+            r"|^n-T[A-Z][a-z]{3}[0-9]+$|^n-R5[0-9.]*s[0-9]+$|^[A-Z0-9]+\.t[0-9]+$"
+            r"|^(rrn(4\.5|5|5S|5\.8|12|16|18|23|26|28|L|S)|rrl|rrs|rns|rnl)([-_ (]|$)"
+            r"|^[0-9]+rrn$|^[0-9.]+S[ _]?[rR][rR][nN][aA]|_[rR][rR][nN][aA]"
+        ),
+    ),
+    # A symbol and a copy number, such as Nad4L_1 and RPL7_2.
+    ("copy_suffix", re.compile(r"^[A-Za-z][A-Za-z0-9]{1,7}_[0-9]{1,2}$")),
+    # Locus tags. A prefix, an underscore, and a part with a digit, such as
+    # VCUG_00003, KEG89_t01, AAIO29_mgp1, HAN_1g123, PAS_chr2-1_0683, and
+    # CAALFM_C102330CA.
+    (
+        "locus_tag",
+        re.compile(
+            r"^[A-Za-z][A-Za-z0-9]*(_[A-Za-z0-9-]+)*_[A-Za-z]*[0-9][A-Za-z0-9.]*$"
+        ),
+    ),
+    # Systematic IDs without an underscore. A run of five digits, such as
+    # KNAG0A03030, NCU01800, and AI182371, but not LINC00261. Two letters, or
+    # four or more capitals, and four digits, such as Bm3456, CG1234,
+    # CNBC1930, and KIAA0040. Yeast and mouse symbols such as TIF4631 and
+    # Olfr1289 have three letters or lowercase. Worm sequence names, such as
+    # B0001.4, F12A3.4, Y54E10A.1, and 170F8.7. Names with two dots, such as
+    # Tb927.2.4890. The genes of a mito record named after the species, such
+    # as CaalfMt44 and ChcroMp51.
+    (
+        "systematic_id",
+        re.compile(
+            r"^(?!LINC[0-9])(.*[0-9]{5,}|([A-Z]{2}|[A-Z][a-z]|[A-Z]{4,})[0-9]{4}|CG[0-9]{3,}$|KIAA[0-9])"
+            r"|^([A-Z]{1,2}[0-9]{2,}[A-Z]?[0-9]*[A-Z]?|[0-9]+[A-Z][0-9]+)\.[0-9]+[a-z]?$"
+            r"|^[A-Za-z]+[0-9][A-Za-z0-9]*(\.[A-Za-z]*[0-9][A-Za-z0-9]*){2,}$"
+            r"|^[A-Z][a-z]{3,4}(Mt|Mp|Mr)[0-9]{2,}$"
+        ),
+    ),
+    # MT- and the gene, as HGNC names the mito genes. FlyBase writes mt:.
+    ("mt_prefix", re.compile(r"^MT[-:]", re.I)),
+    # A species prefix and a worm-style name, such as Cbr-rpl-4.
+    ("species_prefix", re.compile(r"^[A-Z][a-z]{2}-[a-z]+-[0-9]")),
+    # Worm style. Lowercase letters, a hyphen, and a number, such as rpl-15.
+    ("worm_style", re.compile(r"^[a-z]{2,5}-[0-9]+(\.[0-9]+)?$")),
+    # All letters uppercase, such as RPL13A, ND4L, and CYTB.
+    ("uppercase", re.compile(r"^[A-Z][A-Z0-9-]*$")),
+    # A capital, then lowercase, such as Rpl13a and Hba-a1.
+    ("capitalized", re.compile(r"^[A-Z][a-z0-9.-]*$")),
+    # All letters lowercase but a .L or .S suffix, such as rpl13a, rpl9.L,
+    # hbae1.1, and hrh4.b2.
+    ("lowercase", re.compile(r"^[a-z][a-z0-9-]*(\.[a-z0-9]+)*(\.[LS])?$")),
+    # Mixed case, such as RpL13A, mRpL3, rpsO, and nad4L.
+    ("mixed_case", re.compile(r"^[A-Za-z][A-Za-z0-9.-]*$")),
+    # Free text. A space or a question mark, such as 12S ribosomal RNA and
+    # mapk12 (provisional).
+    ("free_text", re.compile(r"[\s?]")),
+]
+
+
+def name_kind(gene_id: str, name: str) -> str:
+    """Return the kind of a gene's name.
+
+    The kinds of KINDS are tried in order, and the first that matches wins.
+    A name none matches is an irregular symbol, such as 14-3-3ε, 5-HT1A,
+    Su(var)2-HP2, cd80/86, and APOBEC3A_B.
+    """
+    if not name:
+        return "empty"
+    if name == gene_id:
+        return "gene_id"
+    for label, pattern in KINDS:
+        if pattern.search(name):
+            return label
+    return "irregular"
+
+
+# The kinds of name that a symbol regex can use. A placeholder, an ID, a
+# clone or ORF name, and free text do not count.
+USABLE = {
+    "trna_rrna",
+    "copy_suffix",
+    "mt_prefix",
+    "species_prefix",
+    "worm_style",
+    "uppercase",
+    "capitalized",
+    "lowercase",
+    "mixed_case",
+    "irregular",
+}
+
 # Pseudogene names such as RPL13AP17, RPLP0P2, and Rpl13a-ps1.
 PSEUDO_NAME = re.compile(r"([0-9][A-Z]?|P[0-9])P[0-9]+$|-ps[0-9]*$", re.I)
 # Antisense, divergent, intronic, and overlapping transcripts.
@@ -81,7 +189,7 @@ def symbol(gene_id: str, name: str) -> str:
 
 def named(gene_id: str, name: str) -> bool:
     """Return whether a gene has a symbol that a rule could match."""
-    return bool(name) and name != gene_id and not PLACEHOLDER.search(name)
+    return name_kind(gene_id, name) in USABLE
 
 
 def matches(category: str, variant: str, name: str) -> bool:
