@@ -1,0 +1,159 @@
+category	variant	side	group	gene_id	symbol	biotype
+ribosomal	literal	list	case	142987666	RpL19	protein_coding
+ribosomal	literal	list	case	142974026	RpL13	protein_coding
+ribosomal	literal	list	case	142978943	RpL35A	protein_coding
+ribosomal	literal	list	case	142979350	RpLP0	protein_coding
+ribosomal	literal	list	case	142979908	RpLP1	protein_coding
+ribosomal	literal	list	case	142979924	RpL10Ab	protein_coding
+ribosomal	literal	list	case	142980147	RpS8	protein_coding
+ribosomal	literal	list	case	142982388	RpL8	protein_coding
+ribosomal	literal	list	case	142982612	RpL30	protein_coding
+ribosomal	literal	list	case	142983398	RpS5	protein_coding
+ribosomal	literal	list	case	142984117	RpL5	protein_coding
+ribosomal	literal	list	case	142984901	RpL7A	protein_coding
+ribosomal	literal	list	case	142985245	RpS23	protein_coding
+ribosomal	literal	list	case	142987389	RpL35	protein_coding
+ribosomal	literal	list	case	142987444	RpL3	protein_coding
+ribosomal	literal	list	case	142987485	RpS18	protein_coding
+ribosomal	literal	list	case	142972170	RpL10	protein_coding
+ribosomal	literal	list	case	142972366	RpS15A	protein_coding
+ribosomal	literal	list	case	142972410	RpL23A	protein_coding
+ribosomal	literal	list	case	142972732	RpS4	protein_coding
+ribosomal	literal	list	case	142973025	RpL37-1	protein_coding
+ribosomal	literal	list	case	142973505	RpS14	protein_coding
+ribosomal	literal	list	case	142973665	RpL24	protein_coding
+ribosomal	literal	list	case	142974313	RpS2	protein_coding
+ribosomal	literal	list	case	142974376	RpS10b	protein_coding
+ribosomal	literal	list	case	142974473	RpL39	protein_coding
+ribosomal	literal	list	case	142974481	RpL31	protein_coding
+ribosomal	literal	list	case	142973975	RpL27A	protein_coding
+ribosomal	literal	list	case	142974056	RpL21	protein_coding
+ribosomal	literal	list	case	142974929	RpL38	protein_coding
+ribosomal	literal	list	case	142974738	RpL29	protein_coding
+ribosomal	literal	list	other	142974766	sta	protein_coding
+ribosomal	literal	list	case	142975080	RpL22	protein_coding
+ribosomal	literal	list	case	142975117	RpS24	protein_coding
+ribosomal	literal	list	case	142975588	RpL36A	protein_coding
+ribosomal	literal	list	case	142975450	RpL9	protein_coding
+ribosomal	literal	list	case	142975347	RpL40	protein_coding
+ribosomal	literal	list	case	142976241	RpL26	protein_coding
+ribosomal	literal	list	case	142975973	RpL18A	protein_coding
+ribosomal	literal	list	case	142976112	RpS30	protein_coding
+ribosomal	literal	list	case	142976072	RpS13	protein_coding
+ribosomal	literal	list	case	142975836	RpS27A	protein_coding
+ribosomal	literal	list	case	142976457	RpL15	protein_coding
+ribosomal	literal	list	case	142976974	RpS19a	protein_coding
+ribosomal	literal	list	case	142977777	RpL27	protein_coding
+ribosomal	literal	list	case	142978229	RpL14	protein_coding
+ribosomal	literal	list	case	142978388	RpL18	protein_coding
+ribosomal	literal	list	case	142978498	RpS28b	protein_coding
+ribosomal	literal	list	case	142978923	RpL36	protein_coding
+ribosomal	literal	list	case	142978856	RpS15	protein_coding
+ribosomal	literal	list	case	142978770	RpS6	protein_coding
+ribosomal	literal	list	case	142978864	RpS17	protein_coding
+ribosomal	literal	list	case	142978835	RpL17	protein_coding
+ribosomal	literal	list	case	142979118	RpL37A	protein_coding
+ribosomal	literal	list	case	142979392	RpL11	protein_coding
+ribosomal	literal	list	case	142979128	RpL13A	protein_coding
+ribosomal	literal	list	case	142979438	RpL34	protein_coding
+ribosomal	literal	list	case	142979459	RpS26	protein_coding
+ribosomal	literal	list	case	142979699	RpS9	protein_coding
+ribosomal	literal	list	case	142979871	RpL12	protein_coding
+ribosomal	literal	list	case	142980593	RpS16	protein_coding
+ribosomal	literal	list	case	142980605	RpL28	protein_coding
+ribosomal	literal	list	case	142980466	RpS3	protein_coding
+ribosomal	literal	list	case	142980947	RpS25	protein_coding
+ribosomal	literal	list	case	142980987	RpS29	protein_coding
+ribosomal	literal	list	case	142981903	RpLP2	protein_coding
+ribosomal	literal	list	case	142981492	RpL6	protein_coding
+ribosomal	literal	list	case	142982080	RpS27	protein_coding
+ribosomal	literal	list	case	142982916	RpS20	protein_coding
+ribosomal	literal	list	case	142982682	RpS7	protein_coding
+ribosomal	literal	list	case	142982939	RpS12	protein_coding
+ribosomal	literal	list	case	142982938	RpL7	protein_coding
+ribosomal	literal	list	case	142983072	RpS11	protein_coding
+ribosomal	literal	list	case	142984446	RpL23	protein_coding
+ribosomal	literal	list	case	142984608	RpS21	protein_coding
+ribosomal	literal	list	case	142984765	RpS3A	protein_coding
+ribosomal	literal	list	case	142985149	RpL32	protein_coding
+ribosomal	literal	list	case	142985370	RpL4	protein_coding
+ribosomal	insensitive	both		142987666	RpL19	protein_coding
+ribosomal	insensitive	regex	readthrough	142972834	RpLP0-like	protein_coding
+ribosomal	insensitive	both		142974026	RpL13	protein_coding
+ribosomal	insensitive	both		142978943	RpL35A	protein_coding
+ribosomal	insensitive	both		142979350	RpLP0	protein_coding
+ribosomal	insensitive	both		142979908	RpLP1	protein_coding
+ribosomal	insensitive	both		142979924	RpL10Ab	protein_coding
+ribosomal	insensitive	both		142980147	RpS8	protein_coding
+ribosomal	insensitive	both		142982388	RpL8	protein_coding
+ribosomal	insensitive	both		142982612	RpL30	protein_coding
+ribosomal	insensitive	both		142983398	RpS5	protein_coding
+ribosomal	insensitive	both		142984117	RpL5	protein_coding
+ribosomal	insensitive	both		142984901	RpL7A	protein_coding
+ribosomal	insensitive	both		142985245	RpS23	protein_coding
+ribosomal	insensitive	both		142987389	RpL35	protein_coding
+ribosomal	insensitive	both		142987444	RpL3	protein_coding
+ribosomal	insensitive	both		142987485	RpS18	protein_coding
+ribosomal	insensitive	both		142972170	RpL10	protein_coding
+ribosomal	insensitive	both		142972366	RpS15A	protein_coding
+ribosomal	insensitive	both		142972410	RpL23A	protein_coding
+ribosomal	insensitive	both		142972732	RpS4	protein_coding
+ribosomal	insensitive	both		142973025	RpL37-1	protein_coding
+ribosomal	insensitive	both		142973505	RpS14	protein_coding
+ribosomal	insensitive	both		142973665	RpL24	protein_coding
+ribosomal	insensitive	both		142974313	RpS2	protein_coding
+ribosomal	insensitive	both		142974376	RpS10b	protein_coding
+ribosomal	insensitive	both		142974473	RpL39	protein_coding
+ribosomal	insensitive	both		142974481	RpL31	protein_coding
+ribosomal	insensitive	both		142973975	RpL27A	protein_coding
+ribosomal	insensitive	both		142974056	RpL21	protein_coding
+ribosomal	insensitive	both		142974929	RpL38	protein_coding
+ribosomal	insensitive	both		142974738	RpL29	protein_coding
+ribosomal	insensitive	list	other	142974766	sta	protein_coding
+ribosomal	insensitive	both		142975080	RpL22	protein_coding
+ribosomal	insensitive	both		142975117	RpS24	protein_coding
+ribosomal	insensitive	both		142975588	RpL36A	protein_coding
+ribosomal	insensitive	both		142975450	RpL9	protein_coding
+ribosomal	insensitive	both		142975347	RpL40	protein_coding
+ribosomal	insensitive	both		142976241	RpL26	protein_coding
+ribosomal	insensitive	both		142975973	RpL18A	protein_coding
+ribosomal	insensitive	both		142976112	RpS30	protein_coding
+ribosomal	insensitive	both		142976072	RpS13	protein_coding
+ribosomal	insensitive	both		142975836	RpS27A	protein_coding
+ribosomal	insensitive	both		142976457	RpL15	protein_coding
+ribosomal	insensitive	both		142976974	RpS19a	protein_coding
+ribosomal	insensitive	both		142977777	RpL27	protein_coding
+ribosomal	insensitive	both		142978229	RpL14	protein_coding
+ribosomal	insensitive	both		142978388	RpL18	protein_coding
+ribosomal	insensitive	both		142978498	RpS28b	protein_coding
+ribosomal	insensitive	both		142978923	RpL36	protein_coding
+ribosomal	insensitive	both		142978856	RpS15	protein_coding
+ribosomal	insensitive	both		142978770	RpS6	protein_coding
+ribosomal	insensitive	both		142978864	RpS17	protein_coding
+ribosomal	insensitive	both		142978835	RpL17	protein_coding
+ribosomal	insensitive	regex	readthrough	142978879	RpL24-like	protein_coding
+ribosomal	insensitive	both		142979118	RpL37A	protein_coding
+ribosomal	insensitive	both		142979392	RpL11	protein_coding
+ribosomal	insensitive	both		142979128	RpL13A	protein_coding
+ribosomal	insensitive	both		142979438	RpL34	protein_coding
+ribosomal	insensitive	both		142979459	RpS26	protein_coding
+ribosomal	insensitive	both		142979699	RpS9	protein_coding
+ribosomal	insensitive	both		142979871	RpL12	protein_coding
+ribosomal	insensitive	both		142980593	RpS16	protein_coding
+ribosomal	insensitive	both		142980605	RpL28	protein_coding
+ribosomal	insensitive	both		142980466	RpS3	protein_coding
+ribosomal	insensitive	both		142980947	RpS25	protein_coding
+ribosomal	insensitive	both		142980987	RpS29	protein_coding
+ribosomal	insensitive	both		142981903	RpLP2	protein_coding
+ribosomal	insensitive	both		142981492	RpL6	protein_coding
+ribosomal	insensitive	both		142982080	RpS27	protein_coding
+ribosomal	insensitive	both		142982916	RpS20	protein_coding
+ribosomal	insensitive	both		142982682	RpS7	protein_coding
+ribosomal	insensitive	both		142982939	RpS12	protein_coding
+ribosomal	insensitive	both		142982938	RpL7	protein_coding
+ribosomal	insensitive	both		142983072	RpS11	protein_coding
+ribosomal	insensitive	both		142984446	RpL23	protein_coding
+ribosomal	insensitive	both		142984608	RpS21	protein_coding
+ribosomal	insensitive	both		142984765	RpS3A	protein_coding
+ribosomal	insensitive	both		142985149	RpL32	protein_coding
+ribosomal	insensitive	both		142985370	RpL4	protein_coding

@@ -1,0 +1,305 @@
+category	variant	side	group	gene_id	symbol	biotype
+mito	literal	regex	readthrough	ENSAOCG00000029683	MT-ATP6	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000002	ENSAOCG00000000002	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000003	ENSAOCG00000000003	Mt_rRNA
+mito	literal	list	unnamed	ENSAOCG00000000004	ENSAOCG00000000004	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000005	ENSAOCG00000000005	Mt_rRNA
+mito	literal	list	unnamed	ENSAOCG00000000006	ENSAOCG00000000006	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000007	ND1	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000008	ENSAOCG00000000008	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000009	ENSAOCG00000000009	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000010	ENSAOCG00000000010	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000011	ND2	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000012	ENSAOCG00000000012	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000013	ENSAOCG00000000013	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000014	ENSAOCG00000000014	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000015	ENSAOCG00000000015	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000016	ENSAOCG00000000016	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000017	COX1	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000018	ENSAOCG00000000018	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000019	ENSAOCG00000000019	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000020	COX2	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000021	ENSAOCG00000000021	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000022	ATP8	protein_coding
+mito	literal	list	other	ENSAOCG00000000023	ATP6	protein_coding
+mito	literal	list	other	ENSAOCG00000000024	COX3	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000025	ENSAOCG00000000025	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000026	ND3	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000027	ENSAOCG00000000027	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000028	ND4L	protein_coding
+mito	literal	list	other	ENSAOCG00000000029	ND4	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000030	ENSAOCG00000000030	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000031	ENSAOCG00000000031	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000032	ENSAOCG00000000032	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000033	ND5	protein_coding
+mito	literal	list	other	ENSAOCG00000000034	ND6	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000035	ENSAOCG00000000035	Mt_tRNA
+mito	literal	list	other	ENSAOCG00000000036	CYTB	protein_coding
+mito	literal	list	unnamed	ENSAOCG00000000037	ENSAOCG00000000037	Mt_tRNA
+mito	literal	list	unnamed	ENSAOCG00000000038	ENSAOCG00000000038	Mt_tRNA
+mito	insensitive	regex	readthrough	ENSAOCG00000029683	MT-ATP6	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000002	ENSAOCG00000000002	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000003	ENSAOCG00000000003	Mt_rRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000004	ENSAOCG00000000004	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000005	ENSAOCG00000000005	Mt_rRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000006	ENSAOCG00000000006	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000007	ND1	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000008	ENSAOCG00000000008	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000009	ENSAOCG00000000009	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000010	ENSAOCG00000000010	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000011	ND2	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000012	ENSAOCG00000000012	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000013	ENSAOCG00000000013	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000014	ENSAOCG00000000014	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000015	ENSAOCG00000000015	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000016	ENSAOCG00000000016	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000017	COX1	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000018	ENSAOCG00000000018	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000019	ENSAOCG00000000019	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000020	COX2	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000021	ENSAOCG00000000021	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000022	ATP8	protein_coding
+mito	insensitive	list	other	ENSAOCG00000000023	ATP6	protein_coding
+mito	insensitive	list	other	ENSAOCG00000000024	COX3	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000025	ENSAOCG00000000025	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000026	ND3	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000027	ENSAOCG00000000027	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000028	ND4L	protein_coding
+mito	insensitive	list	other	ENSAOCG00000000029	ND4	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000030	ENSAOCG00000000030	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000031	ENSAOCG00000000031	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000032	ENSAOCG00000000032	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000033	ND5	protein_coding
+mito	insensitive	list	other	ENSAOCG00000000034	ND6	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000035	ENSAOCG00000000035	Mt_tRNA
+mito	insensitive	list	other	ENSAOCG00000000036	CYTB	protein_coding
+mito	insensitive	list	unnamed	ENSAOCG00000000037	ENSAOCG00000000037	Mt_tRNA
+mito	insensitive	list	unnamed	ENSAOCG00000000038	ENSAOCG00000000038	Mt_tRNA
+ribosomal	literal	list	other	ENSAOCG00000012838	fgf18b	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000005505	rplp2l	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000014635	rpl13	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000032099	rpl12	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000018438	rps8a	protein_coding
+ribosomal	literal	both		ENSAOCG00000026240	RPL37A	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000008171	rpl5b	protein_coding
+ribosomal	literal	both		ENSAOCG00000019080	RPS28	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000001359	rps15	protein_coding
+ribosomal	literal	list	other	ENSAOCG00000034130	uba52	protein_coding
+ribosomal	literal	regex	other	ENSAOCG00000025281	RPS18	protein_coding
+ribosomal	literal	both		ENSAOCG00000002325	RPL24	protein_coding
+ribosomal	literal	both		ENSAOCG00000019406	RPL8	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000002816	rps12	protein_coding
+ribosomal	literal	regex	kinase	ENSAOCG00000013007	RPS6KC1	protein_coding
+ribosomal	literal	both		ENSAOCG00000015256	RPS7	protein_coding
+ribosomal	literal	both		ENSAOCG00000013813	RPL7L1	protein_coding
+ribosomal	literal	both		ENSAOCG00000027827	RPS29	protein_coding
+ribosomal	literal	list	other	ENSAOCG00000010222	faua	protein_coding
+ribosomal	literal	both		ENSAOCG00000020210	RPL36A	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000011218	rpl39	protein_coding
+ribosomal	literal	both		ENSAOCG00000015670	RPL26	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000007918	rpl23a	protein_coding
+ribosomal	literal	regex	kinase	ENSAOCG00000022999	RPS6KA4	protein_coding
+ribosomal	literal	both		ENSAOCG00000015320	RPS14	protein_coding
+ribosomal	literal	both		ENSAOCG00000033815	RPS18	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000031797	rps27.1	protein_coding
+ribosomal	literal	both		ENSAOCG00000014143	RPS19	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000033375	rplp1	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000012137	rpl30	protein_coding
+ribosomal	literal	both		ENSAOCG00000012405	RPL14	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000025679	rpl15	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000026221	rpl11	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000022136	rps24	protein_coding
+ribosomal	literal	both		ENSAOCG00000000282	RPS27A	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000019804	rpl37	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000019874	rpl28	protein_coding
+ribosomal	literal	both		ENSAOCG00000029448	RPL7A	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000014751	rpl17	protein_coding
+ribosomal	literal	both		ENSAOCG00000001669	RPL38	protein_coding
+ribosomal	literal	both		ENSAOCG00000022929	RPL19	protein_coding
+ribosomal	literal	both		ENSAOCG00000029019	RPL23	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000007195	rpsa	protein_coding
+ribosomal	literal	both		ENSAOCG00000010411	RPL19	protein_coding
+ribosomal	literal	both		ENSAOCG00000028317	RPL27	protein_coding
+ribosomal	literal	both		ENSAOCG00000022587	RPL3	protein_coding
+ribosomal	literal	both		ENSAOCG00000029269	RPS11	protein_coding
+ribosomal	literal	both		ENSAOCG00000002259	RPL3L	protein_coding
+ribosomal	literal	both		ENSAOCG00000007986	RPS2	protein_coding
+ribosomal	literal	both		ENSAOCG00000026036	RPS27L	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000001396	rpl36	protein_coding
+ribosomal	literal	list	other	ENSAOCG00000031686	uba52	protein_coding
+ribosomal	literal	both		ENSAOCG00000027437	RPL5	protein_coding
+ribosomal	literal	regex	kinase	ENSAOCG00000018926	RPS6KA1	protein_coding
+ribosomal	literal	regex	kinase	ENSAOCG00000006222	RPS6KA1	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000002123	rpl13a	protein_coding
+ribosomal	literal	regex	kinase	ENSAOCG00000003693	RPS6KL1	protein_coding
+ribosomal	literal	list	unnamed	ENSAOCG00000022332	ENSAOCG00000022332	protein_coding
+ribosomal	literal	both		ENSAOCG00000012472	RPS16	protein_coding
+ribosomal	literal	both		ENSAOCG00000025557	RPS20	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000013452	rpl7	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000017829	rpl21	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000005749	rpl22l1	protein_coding
+ribosomal	literal	both		ENSAOCG00000006471	RPL34	protein_coding
+ribosomal	literal	list	unnamed	ENSAOCG00000032214	ENSAOCG00000032214	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000019356	rps4x	protein_coding
+ribosomal	literal	both		ENSAOCG00000024591	RPL31	protein_coding
+ribosomal	literal	both		ENSAOCG00000033710	RPS27	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000022562	rpl4	protein_coding
+ribosomal	literal	both		ENSAOCG00000017461	RPL27A	protein_coding
+ribosomal	literal	both		ENSAOCG00000004688	RPS13	protein_coding
+ribosomal	literal	both		ENSAOCG00000014332	RPS17	protein_coding
+ribosomal	literal	both		ENSAOCG00000033965	RPS3A	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000013751	rpl9	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000010086	rps6	protein_coding
+ribosomal	literal	both		ENSAOCG00000004516	RPS15A	protein_coding
+ribosomal	literal	regex	kinase	ENSAOCG00000013401	RPS6KB2	protein_coding
+ribosomal	literal	regex	pseudogene_name	ENSAOCG00000011969	RPS19BP1	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000016302	rps23	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000031079	rps10	protein_coding
+ribosomal	literal	both		ENSAOCG00000020371	RPL22	protein_coding
+ribosomal	literal	both		ENSAOCG00000003922	RPLP0	protein_coding
+ribosomal	literal	both		ENSAOCG00000031540	RPS26	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000026926	rpl29	protein_coding
+ribosomal	literal	both		ENSAOCG00000028854	RPLP2	protein_coding
+ribosomal	literal	both		ENSAOCG00000003115	RPL35	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000033494	rpl6	protein_coding
+ribosomal	literal	both		ENSAOCG00000014560	RPS25	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000007269	rpl35a	protein_coding
+ribosomal	literal	both		ENSAOCG00000013654	RPS3	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000026217	rpl10	protein_coding
+ribosomal	literal	both		ENSAOCG00000018934	RPL22	protein_coding
+ribosomal	literal	both		ENSAOCG00000030427	RPS21	protein_coding
+ribosomal	literal	list	unnamed	ENSAOCG00000020945	ENSAOCG00000020945	protein_coding
+ribosomal	literal	both		ENSAOCG00000013690	RPL10A	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000008479	rpl18	protein_coding
+ribosomal	literal	both		ENSAOCG00000021159	RPS9	protein_coding
+ribosomal	literal	list	case	ENSAOCG00000029779	rps27.1	protein_coding
+ribosomal	literal	both		ENSAOCG00000020811	RPS19	protein_coding
+ribosomal	literal	both		ENSAOCG00000033586	RPLP2	protein_coding
+ribosomal	insensitive	list	other	ENSAOCG00000012838	fgf18b	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000005505	rplp2l	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000014635	rpl13	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000023559	rps6ka2	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000032099	rpl12	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000018438	rps8a	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000026240	RPL37A	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000008171	rpl5b	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000019080	RPS28	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000001359	rps15	protein_coding
+ribosomal	insensitive	list	other	ENSAOCG00000034130	uba52	protein_coding
+ribosomal	insensitive	regex	other	ENSAOCG00000025281	RPS18	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000002325	RPL24	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000019406	RPL8	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000002816	rps12	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000013007	RPS6KC1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000015256	RPS7	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000013813	RPL7L1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000027827	RPS29	protein_coding
+ribosomal	insensitive	list	other	ENSAOCG00000010222	faua	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000020210	RPL36A	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000011218	rpl39	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000002712	rps6kal	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000015670	RPL26	protein_coding
+ribosomal	insensitive	regex	like	ENSAOCG00000008744	rpl22l1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000007918	rpl23a	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000022999	RPS6KA4	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000000238	rps6kb1a	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000015320	RPS14	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000033815	RPS18	protein_coding
+ribosomal	insensitive	regex	other	ENSAOCG00000026354	rpl29	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000031797	rps27.1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000014143	RPS19	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000033375	rplp1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000012137	rpl30	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000012405	RPL14	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000025679	rpl15	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000026221	rpl11	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000024182	rps6kb1a	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000022136	rps24	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000000282	RPS27A	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000019804	rpl37	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000019874	rpl28	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000029448	RPL7A	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000014751	rpl17	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000001669	RPL38	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000023680	rps6kb1a	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000022929	RPL19	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000029019	RPL23	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000007195	rpsa	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000010411	RPL19	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000028317	RPL27	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000022587	RPL3	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000029269	RPS11	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000002259	RPL3L	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000007986	RPS2	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000026036	RPS27L	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000001396	rpl36	protein_coding
+ribosomal	insensitive	list	other	ENSAOCG00000031686	uba52	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000027437	RPL5	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000018926	RPS6KA1	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000006222	RPS6KA1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000002123	rpl13a	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000003693	RPS6KL1	protein_coding
+ribosomal	insensitive	regex	like	ENSAOCG00000033553	rplp2l	protein_coding
+ribosomal	insensitive	list	unnamed	ENSAOCG00000022332	ENSAOCG00000022332	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000012472	RPS16	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000025557	RPS20	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000013452	rpl7	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000017829	rpl21	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000018782	rps6ka3a	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000005749	rpl22l1	protein_coding
+ribosomal	insensitive	regex	other	ENSAOCG00000025324	rps27.1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000006471	RPL34	protein_coding
+ribosomal	insensitive	list	unnamed	ENSAOCG00000032214	ENSAOCG00000032214	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000019356	rps4x	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000024591	RPL31	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000033710	RPS27	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000022562	rpl4	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000017461	RPL27A	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000004688	RPS13	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000014332	RPS17	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000033965	RPS3A	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000013751	rpl9	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000010086	rps6	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000004516	RPS15A	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000013401	RPS6KB2	protein_coding
+ribosomal	insensitive	regex	pseudogene_name	ENSAOCG00000011969	RPS19BP1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000016302	rps23	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000031079	rps10	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000020371	RPL22	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000003922	RPLP0	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000031540	RPS26	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000026926	rpl29	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000028854	RPLP2	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000003115	RPL35	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000033494	rpl6	protein_coding
+ribosomal	insensitive	regex	kinase	ENSAOCG00000003270	rps6kb1b	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000014560	RPS25	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000007269	rpl35a	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000013654	RPS3	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000026217	rpl10	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000018934	RPL22	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000030427	RPS21	protein_coding
+ribosomal	insensitive	list	unnamed	ENSAOCG00000020945	ENSAOCG00000020945	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000013690	RPL10A	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000008479	rpl18	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000021159	RPS9	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000029779	rps27.1	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000020811	RPS19	protein_coding
+ribosomal	insensitive	both		ENSAOCG00000033586	RPLP2	protein_coding
+hemoglobin	literal	regex	other	ENSAOCG00000021197	HBS1L	protein_coding
+hemoglobin	literal	list	unnamed	ENSAOCG00000010791	ENSAOCG00000010791	protein_coding
+hemoglobin	literal	list	case	ENSAOCG00000010818	hbbe2	protein_coding
+hemoglobin	literal	list	unnamed	ENSAOCG00000010824	zgc:163057	protein_coding
+hemoglobin	literal	list	case	ENSAOCG00000004495	hbae1.1	protein_coding
+hemoglobin	literal	both		ENSAOCG00000004104	HBE1	protein_coding
+hemoglobin	literal	both		ENSAOCG00000025942	HBE1	protein_coding
+hemoglobin	literal	both		ENSAOCG00000031534	HBE1	protein_coding
+hemoglobin	insensitive	regex	other	ENSAOCG00000021197	HBS1L	protein_coding
+hemoglobin	insensitive	regex	other	ENSAOCG00000008465	hbegfa	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSAOCG00000010791	ENSAOCG00000010791	protein_coding
+hemoglobin	insensitive	both		ENSAOCG00000010818	hbbe2	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSAOCG00000010824	zgc:163057	protein_coding
+hemoglobin	insensitive	both		ENSAOCG00000004495	hbae1.1	protein_coding
+hemoglobin	insensitive	both		ENSAOCG00000004104	HBE1	protein_coding
+hemoglobin	insensitive	both		ENSAOCG00000025942	HBE1	protein_coding
+hemoglobin	insensitive	both		ENSAOCG00000031534	HBE1	protein_coding

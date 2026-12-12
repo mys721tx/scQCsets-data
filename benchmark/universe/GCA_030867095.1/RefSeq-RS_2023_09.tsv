@@ -1,0 +1,301 @@
+category	variant	side	group	gene_id	symbol	biotype
+mito	literal	list	other	64985248	KEF52_r01	rRNA
+mito	literal	list	other	64985258	KEF52_t01	tRNA
+mito	literal	list	other	64985259	KEF52_r02	rRNA
+mito	literal	list	other	64985260	KEF52_t02	tRNA
+mito	literal	list	other	808237	ND1	protein_coding
+mito	literal	list	other	64985249	KEF52_t03	tRNA
+mito	literal	list	other	64985261	KEF52_t04	tRNA
+mito	literal	list	other	64985262	KEF52_t05	tRNA
+mito	literal	list	other	808246	ND2	protein_coding
+mito	literal	list	other	64985250	KEF52_t06	tRNA
+mito	literal	list	other	64985263	KEF52_t07	tRNA
+mito	literal	list	other	64985264	KEF52_t08	tRNA
+mito	literal	list	other	64985265	KEF52_t09	tRNA
+mito	literal	list	other	64985266	KEF52_t10	tRNA
+mito	literal	list	other	808239	COX1	protein_coding
+mito	literal	list	other	64985251	KEF52_t11	tRNA
+mito	literal	list	other	64985267	KEF52_t12	tRNA
+mito	literal	list	other	808245	COX2	protein_coding
+mito	literal	list	other	64985252	KEF52_t13	tRNA
+mito	literal	list	other	808243	ATP8	protein_coding
+mito	literal	list	other	808244	ATP6	protein_coding
+mito	literal	list	other	808240	COX3	protein_coding
+mito	literal	list	other	64985253	KEF52_t14	tRNA
+mito	literal	list	other	808236	ND3	protein_coding
+mito	literal	list	other	64985254	KEF52_t15	tRNA
+mito	literal	list	other	808238	ND4L	protein_coding
+mito	literal	list	other	808235	ND4	protein_coding
+mito	literal	list	other	64985255	KEF52_t16	tRNA
+mito	literal	list	other	64985268	KEF52_t17	tRNA
+mito	literal	list	other	64985269	KEF52_t18	tRNA
+mito	literal	list	other	808242	ND5	protein_coding
+mito	literal	list	other	808247	ND6	protein_coding
+mito	literal	list	other	64985256	KEF52_t19	tRNA
+mito	literal	list	other	808241	CYTB	protein_coding
+mito	literal	list	other	64985257	KEF52_t20	tRNA
+mito	literal	list	other	64985270	KEF52_t21	tRNA
+mito	literal	list	other	64985271	KEF52_t22	tRNA
+mito	insensitive	list	other	64985248	KEF52_r01	rRNA
+mito	insensitive	list	other	64985258	KEF52_t01	tRNA
+mito	insensitive	list	other	64985259	KEF52_r02	rRNA
+mito	insensitive	list	other	64985260	KEF52_t02	tRNA
+mito	insensitive	list	other	808237	ND1	protein_coding
+mito	insensitive	list	other	64985249	KEF52_t03	tRNA
+mito	insensitive	list	other	64985261	KEF52_t04	tRNA
+mito	insensitive	list	other	64985262	KEF52_t05	tRNA
+mito	insensitive	list	other	808246	ND2	protein_coding
+mito	insensitive	list	other	64985250	KEF52_t06	tRNA
+mito	insensitive	list	other	64985263	KEF52_t07	tRNA
+mito	insensitive	list	other	64985264	KEF52_t08	tRNA
+mito	insensitive	list	other	64985265	KEF52_t09	tRNA
+mito	insensitive	list	other	64985266	KEF52_t10	tRNA
+mito	insensitive	list	other	808239	COX1	protein_coding
+mito	insensitive	list	other	64985251	KEF52_t11	tRNA
+mito	insensitive	list	other	64985267	KEF52_t12	tRNA
+mito	insensitive	list	other	808245	COX2	protein_coding
+mito	insensitive	list	other	64985252	KEF52_t13	tRNA
+mito	insensitive	list	other	808243	ATP8	protein_coding
+mito	insensitive	list	other	808244	ATP6	protein_coding
+mito	insensitive	list	other	808240	COX3	protein_coding
+mito	insensitive	list	other	64985253	KEF52_t14	tRNA
+mito	insensitive	list	other	808236	ND3	protein_coding
+mito	insensitive	list	other	64985254	KEF52_t15	tRNA
+mito	insensitive	list	other	808238	ND4L	protein_coding
+mito	insensitive	list	other	808235	ND4	protein_coding
+mito	insensitive	list	other	64985255	KEF52_t16	tRNA
+mito	insensitive	list	other	64985268	KEF52_t17	tRNA
+mito	insensitive	list	other	64985269	KEF52_t18	tRNA
+mito	insensitive	list	other	808242	ND5	protein_coding
+mito	insensitive	list	other	808247	ND6	protein_coding
+mito	insensitive	list	other	64985256	KEF52_t19	tRNA
+mito	insensitive	list	other	808241	CYTB	protein_coding
+mito	insensitive	list	other	64985257	KEF52_t20	tRNA
+mito	insensitive	list	other	64985270	KEF52_t21	tRNA
+mito	insensitive	list	other	64985271	KEF52_t22	tRNA
+ribosomal	literal	both		102560238	RPS7	protein_coding
+ribosomal	literal	both		102558334	RPS12	protein_coding
+ribosomal	literal	regex	kinase	102571036	RPS6KA2	protein_coding
+ribosomal	literal	list	unnamed	132244454	LOC132244454	protein_coding
+ribosomal	literal	regex	kinase	102561860	RPS6KC1	protein_coding
+ribosomal	literal	both		102567639	RPS27A	protein_coding
+ribosomal	literal	both		102563286	RPL24	protein_coding
+ribosomal	literal	both		102567144	RPL8	protein_coding
+ribosomal	literal	regex	kinase	102574678	RPS6KA3	protein_coding
+ribosomal	literal	list	unnamed	102566607	LOC102566607	protein_coding
+ribosomal	literal	both		102575743	RPL31	protein_coding
+ribosomal	literal	both		102572560	RPL21	protein_coding
+ribosomal	literal	both		102560988	RPS3	protein_coding
+ribosomal	literal	both		102560141	RPS11	protein_coding
+ribosomal	literal	list	unnamed	102562766	LOC102562766	protein_coding
+ribosomal	literal	both		102573464	RPL9	protein_coding
+ribosomal	literal	both		102572701	RPS3A	protein_coding
+ribosomal	literal	both		102563529	RPL7L1	protein_coding
+ribosomal	literal	both		102573335	RPL34	protein_coding
+ribosomal	literal	regex	kinase	102571014	RPS6KB2	protein_coding
+ribosomal	literal	both		102568692	RPLP2	protein_coding
+ribosomal	literal	both		102574714	RPS13	protein_coding
+ribosomal	literal	both		102573962	RPL27A	protein_coding
+ribosomal	literal	list	unnamed	102573729	LOC102573729	protein_coding
+ribosomal	literal	regex	kinase	102567459	RPS6KL1	protein_coding
+ribosomal	literal	regex	kinase	102576860	RPS6KA5	protein_coding
+ribosomal	literal	both		102564402	RPS29	protein_coding
+ribosomal	literal	both		102569364	RPLP1	protein_coding
+ribosomal	literal	both		102570353	RPL30	protein_coding
+ribosomal	literal	both		102575794	RPL7	protein_coding
+ribosomal	literal	both		102572284	RPS20	protein_coding
+ribosomal	literal	list	unnamed	132249453	LOC132249453	protein_coding
+ribosomal	literal	both		102562280	RPS6	protein_coding
+ribosomal	literal	both		102569222	RPS23	protein_coding
+ribosomal	literal	list	unnamed	102569453	LOC102569453	protein_coding
+ribosomal	literal	list	unnamed	102570976	LOC102570976	protein_coding
+ribosomal	literal	both		102570599	RPL37	protein_coding
+ribosomal	literal	both		106737744	RPL17	protein_coding
+ribosomal	literal	both		102559410	RPL18A	protein_coding
+ribosomal	literal	both		102559414	RPS16	protein_coding
+ribosomal	literal	regex	pseudogene_name	102564727	RPS19BP1	protein_coding
+ribosomal	literal	both		102562859	RPL3	protein_coding
+ribosomal	literal	both		102570249	RPL27	protein_coding
+ribosomal	literal	both		102568721	RPL19	protein_coding
+ribosomal	literal	both		102570589	RPL23	protein_coding
+ribosomal	literal	list	unnamed	132250088	LOC132250088	protein_coding
+ribosomal	literal	both		102573707	RPL37A	protein_coding
+ribosomal	literal	both		102559034	RPS8	protein_coding
+ribosomal	literal	both		102570163	RPL5	protein_coding
+ribosomal	literal	both		102570984	RPS9	protein_coding
+ribosomal	literal	both		102574860	RPL13A	protein_coding
+ribosomal	literal	both		102565445	RPL28	protein_coding
+ribosomal	literal	both		102573026	RPL18	protein_coding
+ribosomal	literal	both		132250881	RPSA	protein_coding
+ribosomal	literal	both		102567263	RPL14	protein_coding
+ribosomal	literal	both		102560414	RPL15	protein_coding
+ribosomal	literal	list	unnamed	132250681	LOC132250681	protein_coding
+ribosomal	literal	regex	kinase	102563194	RPS6KA1	protein_coding
+ribosomal	literal	both		102566695	RPL11	protein_coding
+ribosomal	literal	both		102559487	RPS24	protein_coding
+ribosomal	literal	both		102574354	RPL22L1	protein_coding
+ribosomal	literal	both		102559780	RPL35A	protein_coding
+ribosomal	literal	both		106737785	RPL38	protein_coding
+ribosomal	literal	both		102573302	RPL10	protein_coding
+ribosomal	literal	both		102567484	RPS4X	protein_coding
+ribosomal	literal	both		102564979	RPL36A	protein_coding
+ribosomal	literal	regex	kinase	102561736	RPS6KA6	protein_coding
+ribosomal	literal	both		102564315	RPL39	protein_coding
+ribosomal	literal	both		102560343	RPS21	protein_coding
+ribosomal	literal	both		102559186	RPL26L1	protein_coding
+ribosomal	literal	both		102561609	RPS14	protein_coding
+ribosomal	literal	both		102571773	RPL6	protein_coding
+ribosomal	literal	both		102572980	RPLP0	protein_coding
+ribosomal	literal	both		102558723	RPL13	protein_coding
+ribosomal	literal	both		102559701	RPL4	protein_coding
+ribosomal	literal	both		102565168	RPS27L	protein_coding
+ribosomal	literal	both		102563471	RPS17	protein_coding
+ribosomal	literal	both		102559774	RPS5	protein_coding
+ribosomal	literal	both		102561645	RPS18	protein_coding
+ribosomal	literal	both		102576835	RPL32	protein_coding
+ribosomal	literal	both		102563268	RPL12	protein_coding
+ribosomal	literal	both		102564258	RPL7A	protein_coding
+ribosomal	literal	both		102570187	RPL35	protein_coding
+ribosomal	literal	both		102558760	RPL22	protein_coding
+ribosomal	literal	list	unnamed	132244599	LOC132244599	protein_coding
+ribosomal	literal	both		102561343	RPS15A	protein_coding
+ribosomal	literal	both		102571271	RPL3L	protein_coding
+ribosomal	literal	both		102571731	RPS2	protein_coding
+ribosomal	literal	both		102574775	RPL23A	protein_coding
+ribosomal	literal	regex	kinase	106736874	RPS6KB1	protein_coding
+ribosomal	literal	list	unnamed	102569389	LOC102569389	protein_coding
+ribosomal	literal	both		102564462	RPL10A	protein_coding
+ribosomal	literal	both		102566414	RPS10	protein_coding
+ribosomal	literal	list	other	102560610	FAU	protein_coding
+ribosomal	literal	regex	kinase	102557866	RPS6KA4	protein_coding
+ribosomal	literal	both		102560463	RPS27	protein_coding
+ribosomal	literal	both		102573511	RPS19	protein_coding
+ribosomal	literal	list	other	102571399	UBA52	protein_coding
+ribosomal	literal	both		102571804	RPS15	protein_coding
+ribosomal	literal	both		106739155	RPS28	protein_coding
+ribosomal	literal	both		102569851	RPL36	protein_coding
+ribosomal	literal	both		102567074	RPS25	protein_coding
+ribosomal	insensitive	both		102560238	RPS7	protein_coding
+ribosomal	insensitive	both		102558334	RPS12	protein_coding
+ribosomal	insensitive	regex	kinase	102571036	RPS6KA2	protein_coding
+ribosomal	insensitive	list	unnamed	132244454	LOC132244454	protein_coding
+ribosomal	insensitive	regex	kinase	102561860	RPS6KC1	protein_coding
+ribosomal	insensitive	both		102567639	RPS27A	protein_coding
+ribosomal	insensitive	both		102563286	RPL24	protein_coding
+ribosomal	insensitive	both		102567144	RPL8	protein_coding
+ribosomal	insensitive	regex	kinase	102574678	RPS6KA3	protein_coding
+ribosomal	insensitive	list	unnamed	102566607	LOC102566607	protein_coding
+ribosomal	insensitive	both		102575743	RPL31	protein_coding
+ribosomal	insensitive	both		102572560	RPL21	protein_coding
+ribosomal	insensitive	both		102560988	RPS3	protein_coding
+ribosomal	insensitive	both		102560141	RPS11	protein_coding
+ribosomal	insensitive	list	unnamed	102562766	LOC102562766	protein_coding
+ribosomal	insensitive	both		102573464	RPL9	protein_coding
+ribosomal	insensitive	both		102572701	RPS3A	protein_coding
+ribosomal	insensitive	both		102563529	RPL7L1	protein_coding
+ribosomal	insensitive	both		102573335	RPL34	protein_coding
+ribosomal	insensitive	regex	kinase	102571014	RPS6KB2	protein_coding
+ribosomal	insensitive	both		102568692	RPLP2	protein_coding
+ribosomal	insensitive	both		102574714	RPS13	protein_coding
+ribosomal	insensitive	both		102573962	RPL27A	protein_coding
+ribosomal	insensitive	list	unnamed	102573729	LOC102573729	protein_coding
+ribosomal	insensitive	regex	kinase	102567459	RPS6KL1	protein_coding
+ribosomal	insensitive	regex	kinase	102576860	RPS6KA5	protein_coding
+ribosomal	insensitive	both		102564402	RPS29	protein_coding
+ribosomal	insensitive	both		102569364	RPLP1	protein_coding
+ribosomal	insensitive	both		102570353	RPL30	protein_coding
+ribosomal	insensitive	both		102575794	RPL7	protein_coding
+ribosomal	insensitive	both		102572284	RPS20	protein_coding
+ribosomal	insensitive	list	unnamed	132249453	LOC132249453	protein_coding
+ribosomal	insensitive	both		102562280	RPS6	protein_coding
+ribosomal	insensitive	both		102569222	RPS23	protein_coding
+ribosomal	insensitive	list	unnamed	102569453	LOC102569453	protein_coding
+ribosomal	insensitive	list	unnamed	102570976	LOC102570976	protein_coding
+ribosomal	insensitive	both		102570599	RPL37	protein_coding
+ribosomal	insensitive	both		106737744	RPL17	protein_coding
+ribosomal	insensitive	both		102559410	RPL18A	protein_coding
+ribosomal	insensitive	both		102559414	RPS16	protein_coding
+ribosomal	insensitive	regex	pseudogene_name	102564727	RPS19BP1	protein_coding
+ribosomal	insensitive	both		102562859	RPL3	protein_coding
+ribosomal	insensitive	both		102570249	RPL27	protein_coding
+ribosomal	insensitive	both		102568721	RPL19	protein_coding
+ribosomal	insensitive	both		102570589	RPL23	protein_coding
+ribosomal	insensitive	list	unnamed	132250088	LOC132250088	protein_coding
+ribosomal	insensitive	both		102573707	RPL37A	protein_coding
+ribosomal	insensitive	both		102559034	RPS8	protein_coding
+ribosomal	insensitive	both		102570163	RPL5	protein_coding
+ribosomal	insensitive	both		102570984	RPS9	protein_coding
+ribosomal	insensitive	both		102574860	RPL13A	protein_coding
+ribosomal	insensitive	both		102565445	RPL28	protein_coding
+ribosomal	insensitive	both		102573026	RPL18	protein_coding
+ribosomal	insensitive	both		132250881	RPSA	protein_coding
+ribosomal	insensitive	both		102567263	RPL14	protein_coding
+ribosomal	insensitive	both		102560414	RPL15	protein_coding
+ribosomal	insensitive	list	unnamed	132250681	LOC132250681	protein_coding
+ribosomal	insensitive	regex	kinase	102563194	RPS6KA1	protein_coding
+ribosomal	insensitive	both		102566695	RPL11	protein_coding
+ribosomal	insensitive	both		102559487	RPS24	protein_coding
+ribosomal	insensitive	both		102574354	RPL22L1	protein_coding
+ribosomal	insensitive	both		102559780	RPL35A	protein_coding
+ribosomal	insensitive	both		106737785	RPL38	protein_coding
+ribosomal	insensitive	both		102573302	RPL10	protein_coding
+ribosomal	insensitive	both		102567484	RPS4X	protein_coding
+ribosomal	insensitive	both		102564979	RPL36A	protein_coding
+ribosomal	insensitive	regex	kinase	102561736	RPS6KA6	protein_coding
+ribosomal	insensitive	both		102564315	RPL39	protein_coding
+ribosomal	insensitive	both		102560343	RPS21	protein_coding
+ribosomal	insensitive	both		102559186	RPL26L1	protein_coding
+ribosomal	insensitive	both		102561609	RPS14	protein_coding
+ribosomal	insensitive	both		102571773	RPL6	protein_coding
+ribosomal	insensitive	both		102572980	RPLP0	protein_coding
+ribosomal	insensitive	both		102558723	RPL13	protein_coding
+ribosomal	insensitive	both		102559701	RPL4	protein_coding
+ribosomal	insensitive	both		102565168	RPS27L	protein_coding
+ribosomal	insensitive	both		102563471	RPS17	protein_coding
+ribosomal	insensitive	both		102559774	RPS5	protein_coding
+ribosomal	insensitive	both		102561645	RPS18	protein_coding
+ribosomal	insensitive	both		102576835	RPL32	protein_coding
+ribosomal	insensitive	both		102563268	RPL12	protein_coding
+ribosomal	insensitive	both		102564258	RPL7A	protein_coding
+ribosomal	insensitive	both		102570187	RPL35	protein_coding
+ribosomal	insensitive	both		102558760	RPL22	protein_coding
+ribosomal	insensitive	list	unnamed	132244599	LOC132244599	protein_coding
+ribosomal	insensitive	both		102561343	RPS15A	protein_coding
+ribosomal	insensitive	both		102571271	RPL3L	protein_coding
+ribosomal	insensitive	both		102571731	RPS2	protein_coding
+ribosomal	insensitive	both		102574775	RPL23A	protein_coding
+ribosomal	insensitive	regex	kinase	106736874	RPS6KB1	protein_coding
+ribosomal	insensitive	list	unnamed	102569389	LOC102569389	protein_coding
+ribosomal	insensitive	both		102564462	RPL10A	protein_coding
+ribosomal	insensitive	both		102566414	RPS10	protein_coding
+ribosomal	insensitive	list	other	102560610	FAU	protein_coding
+ribosomal	insensitive	regex	kinase	102557866	RPS6KA4	protein_coding
+ribosomal	insensitive	both		102560463	RPS27	protein_coding
+ribosomal	insensitive	both		102573511	RPS19	protein_coding
+ribosomal	insensitive	list	other	102571399	UBA52	protein_coding
+ribosomal	insensitive	both		102571804	RPS15	protein_coding
+ribosomal	insensitive	both		106739155	RPS28	protein_coding
+ribosomal	insensitive	both		102569851	RPL36	protein_coding
+ribosomal	insensitive	both		102567074	RPS25	protein_coding
+hemoglobin	literal	regex	other	102565735	HBS1L	protein_coding
+hemoglobin	literal	list	unnamed	102563321	LOC102563321	protein_coding
+hemoglobin	literal	list	unnamed	106738221	LOC106738221	protein_coding
+hemoglobin	literal	list	unnamed	132249606	LOC132249606	protein_coding
+hemoglobin	literal	list	unnamed	102576565	LOC102576565	protein_coding
+hemoglobin	literal	list	unnamed	132243239	LOC132243239	protein_coding
+hemoglobin	literal	list	unnamed	102559263	LOC102559263	protein_coding
+hemoglobin	literal	list	unnamed	102559498	LOC102559498	protein_coding
+hemoglobin	literal	regex	other	102565343	HBEGF	protein_coding
+hemoglobin	literal	list	unnamed	102559155	LOC102559155	protein_coding
+hemoglobin	literal	list	unnamed	102559387	LOC102559387	protein_coding
+hemoglobin	insensitive	regex	other	102565735	HBS1L	protein_coding
+hemoglobin	insensitive	list	unnamed	102563321	LOC102563321	protein_coding
+hemoglobin	insensitive	list	unnamed	106738221	LOC106738221	protein_coding
+hemoglobin	insensitive	list	unnamed	132249606	LOC132249606	protein_coding
+hemoglobin	insensitive	list	unnamed	102576565	LOC102576565	protein_coding
+hemoglobin	insensitive	list	unnamed	132243239	LOC132243239	protein_coding
+hemoglobin	insensitive	list	unnamed	102559263	LOC102559263	protein_coding
+hemoglobin	insensitive	list	unnamed	102559498	LOC102559498	protein_coding
+hemoglobin	insensitive	regex	other	102565343	HBEGF	protein_coding
+hemoglobin	insensitive	list	unnamed	102559155	LOC102559155	protein_coding
+hemoglobin	insensitive	list	unnamed	102559387	LOC102559387	protein_coding
