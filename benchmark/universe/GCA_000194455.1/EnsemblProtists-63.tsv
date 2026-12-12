@@ -1,0 +1,130 @@
+category	variant	side	group	gene_id	symbol	biotype
+ribosomal	literal	list	case	CPARA_1gp003	rpl40	protein_coding
+ribosomal	literal	list	case	CPARA_1gp019	rps5	protein_coding
+ribosomal	literal	list	case	CPARA_1gp023	rpl23A	protein_coding
+ribosomal	literal	list	case	CPARA_1gp032	rps4	protein_coding
+ribosomal	literal	list	case	CPARA_1gp047	rpl6B	protein_coding
+ribosomal	literal	list	other	CPARA_1gp073	rla0	protein_coding
+ribosomal	literal	list	case	CPARA_1gp080	rps2	protein_coding
+ribosomal	literal	list	case	CPARA_1gp094	rps15A	protein_coding
+ribosomal	literal	list	case	CPARA_1gp127	rps6	protein_coding
+ribosomal	literal	list	case	CPARA_1gp131	rpl26	protein_coding
+ribosomal	literal	list	case	CPARA_1gp132	rps10B	protein_coding
+ribosomal	literal	list	case	CPARA_1gp141	rpl30	protein_coding
+ribosomal	literal	list	case	CPARA_1gp159	rps26	protein_coding
+ribosomal	literal	list	case	CPARA_1gp162	rps27	protein_coding
+ribosomal	literal	list	case	CPARA_2gp175	rpl40	protein_coding
+ribosomal	literal	list	case	CPARA_2gp185	rpl32	protein_coding
+ribosomal	literal	list	case	CPARA_2gp199	rpl17	protein_coding
+ribosomal	literal	list	case	CPARA_2gp200	rpl10A	protein_coding
+ribosomal	literal	list	case	CPARA_2gp204	rps9	protein_coding
+ribosomal	literal	list	case	CPARA_2gp207	rpl3	protein_coding
+ribosomal	literal	list	case	CPARA_2gp209	rps16	protein_coding
+ribosomal	literal	list	case	CPARA_2gp211	rps20	protein_coding
+ribosomal	literal	list	case	CPARA_2gp212	rps14	protein_coding
+ribosomal	literal	list	case	CPARA_2gp216	rpl7	protein_coding
+ribosomal	literal	list	case	CPARA_2gp230	rpl11B	protein_coding
+ribosomal	literal	list	case	CPARA_2gp231	rpl31	protein_coding
+ribosomal	literal	list	case	CPARA_2gp234	rpl8	protein_coding
+ribosomal	literal	list	case	CPARA_2gp237	rps24	protein_coding
+ribosomal	literal	list	case	CPARA_2gp258	rpl23	protein_coding
+ribosomal	literal	list	case	CPARA_2gp272	rpl13A	protein_coding
+ribosomal	literal	list	case	CPARA_2gp275	rps11	protein_coding
+ribosomal	literal	list	case	CPARA_2gp276	rpl18A	protein_coding
+ribosomal	literal	list	case	CPARA_2gp284	rpl14	protein_coding
+ribosomal	literal	list	other	CPARA_2gp298	rsp4	protein_coding
+ribosomal	literal	list	case	CPARA_2gp303	rpl9	protein_coding
+ribosomal	literal	list	case	CPARA_3gp333	rpl35A	protein_coding
+ribosomal	literal	list	case	CPARA_3gp334	rps30	protein_coding
+ribosomal	literal	list	case	CPARA_3gp349	rpl27A	protein_coding
+ribosomal	literal	list	case	CPARA_3gp360	rpl1	protein_coding
+ribosomal	literal	list	case	CPARA_3gp368	rps3	protein_coding
+ribosomal	literal	list	case	CPARA_3gp375	rps19	protein_coding
+ribosomal	literal	list	case	CPARA_3gp376	rpl21	protein_coding
+ribosomal	literal	list	case	CPARA_3gp377	rps17	protein_coding
+ribosomal	literal	list	case	CPARA_3gp386	rps8	protein_coding
+ribosomal	literal	list	case	CPARA_3gp391	rpl36	protein_coding
+ribosomal	literal	list	case	CPARA_3gp394	rps23	protein_coding
+ribosomal	literal	list	case	CPARA_3gp395	rpl15	protein_coding
+ribosomal	literal	list	case	CPARA_3gp396	rpl10	protein_coding
+ribosomal	literal	list	case	CPARA_3gp401	rps3A	protein_coding
+ribosomal	literal	list	case	CPARA_3gp404	rpl19	protein_coding
+ribosomal	literal	list	case	CPARA_3gp409	rpl18	protein_coding
+ribosomal	literal	list	case	CPARA_3gp410	rpl7A	protein_coding
+ribosomal	literal	list	case	CPARA_3gp419	rpl12	protein_coding
+ribosomal	literal	list	unnamed	CPARA_3gp428	CPARA_3gp428	protein_coding
+ribosomal	literal	list	case	CPARA_3gp437	rps29A	protein_coding
+ribosomal	literal	list	case	CPARA_3gp439	rpl27	protein_coding
+ribosomal	literal	list	case	CPARA_3gp443	rpl37A	protein_coding
+ribosomal	literal	list	case	CPARA_3gp444	rpl5	protein_coding
+ribosomal	literal	list	case	CPARA_3gp449	rps28	protein_coding
+ribosomal	literal	list	case	CPARA_3gp450	rps13	protein_coding
+ribosomal	literal	list	case	CPARA_3gp456	rpl13	protein_coding
+ribosomal	literal	list	case	CPARA_3gp460	rps15	protein_coding
+ribosomal	insensitive	both		CPARA_1gp003	rpl40	protein_coding
+ribosomal	insensitive	both		CPARA_1gp019	rps5	protein_coding
+ribosomal	insensitive	both		CPARA_1gp023	rpl23A	protein_coding
+ribosomal	insensitive	both		CPARA_1gp032	rps4	protein_coding
+ribosomal	insensitive	both		CPARA_1gp047	rpl6B	protein_coding
+ribosomal	insensitive	regex	other	CPARA_1gp063	rps15	protein_coding
+ribosomal	insensitive	list	other	CPARA_1gp073	rla0	protein_coding
+ribosomal	insensitive	both		CPARA_1gp080	rps2	protein_coding
+ribosomal	insensitive	both		CPARA_1gp094	rps15A	protein_coding
+ribosomal	insensitive	both		CPARA_1gp127	rps6	protein_coding
+ribosomal	insensitive	both		CPARA_1gp131	rpl26	protein_coding
+ribosomal	insensitive	both		CPARA_1gp132	rps10B	protein_coding
+ribosomal	insensitive	regex	other	CPARA_1gp138	rps27A	protein_coding
+ribosomal	insensitive	both		CPARA_1gp141	rpl30	protein_coding
+ribosomal	insensitive	both		CPARA_1gp159	rps26	protein_coding
+ribosomal	insensitive	both		CPARA_1gp162	rps27	protein_coding
+ribosomal	insensitive	both		CPARA_2gp175	rpl40	protein_coding
+ribosomal	insensitive	both		CPARA_2gp185	rpl32	protein_coding
+ribosomal	insensitive	both		CPARA_2gp199	rpl17	protein_coding
+ribosomal	insensitive	both		CPARA_2gp200	rpl10A	protein_coding
+ribosomal	insensitive	both		CPARA_2gp204	rps9	protein_coding
+ribosomal	insensitive	both		CPARA_2gp207	rpl3	protein_coding
+ribosomal	insensitive	both		CPARA_2gp209	rps16	protein_coding
+ribosomal	insensitive	both		CPARA_2gp211	rps20	protein_coding
+ribosomal	insensitive	both		CPARA_2gp212	rps14	protein_coding
+ribosomal	insensitive	both		CPARA_2gp216	rpl7	protein_coding
+ribosomal	insensitive	regex	other	CPARA_2gp227	rps25	protein_coding
+ribosomal	insensitive	both		CPARA_2gp230	rpl11B	protein_coding
+ribosomal	insensitive	both		CPARA_2gp231	rpl31	protein_coding
+ribosomal	insensitive	both		CPARA_2gp234	rpl8	protein_coding
+ribosomal	insensitive	both		CPARA_2gp237	rps24	protein_coding
+ribosomal	insensitive	both		CPARA_2gp258	rpl23	protein_coding
+ribosomal	insensitive	both		CPARA_2gp272	rpl13A	protein_coding
+ribosomal	insensitive	both		CPARA_2gp275	rps11	protein_coding
+ribosomal	insensitive	both		CPARA_2gp276	rpl18A	protein_coding
+ribosomal	insensitive	both		CPARA_2gp284	rpl14	protein_coding
+ribosomal	insensitive	list	other	CPARA_2gp298	rsp4	protein_coding
+ribosomal	insensitive	both		CPARA_2gp303	rpl9	protein_coding
+ribosomal	insensitive	both		CPARA_3gp333	rpl35A	protein_coding
+ribosomal	insensitive	both		CPARA_3gp334	rps30	protein_coding
+ribosomal	insensitive	both		CPARA_3gp349	rpl27A	protein_coding
+ribosomal	insensitive	both		CPARA_3gp360	rpl1	protein_coding
+ribosomal	insensitive	both		CPARA_3gp368	rps3	protein_coding
+ribosomal	insensitive	both		CPARA_3gp375	rps19	protein_coding
+ribosomal	insensitive	both		CPARA_3gp376	rpl21	protein_coding
+ribosomal	insensitive	both		CPARA_3gp377	rps17	protein_coding
+ribosomal	insensitive	both		CPARA_3gp386	rps8	protein_coding
+ribosomal	insensitive	both		CPARA_3gp391	rpl36	protein_coding
+ribosomal	insensitive	both		CPARA_3gp394	rps23	protein_coding
+ribosomal	insensitive	both		CPARA_3gp395	rpl15	protein_coding
+ribosomal	insensitive	both		CPARA_3gp396	rpl10	protein_coding
+ribosomal	insensitive	both		CPARA_3gp401	rps3A	protein_coding
+ribosomal	insensitive	both		CPARA_3gp404	rpl19	protein_coding
+ribosomal	insensitive	both		CPARA_3gp409	rpl18	protein_coding
+ribosomal	insensitive	both		CPARA_3gp410	rpl7A	protein_coding
+ribosomal	insensitive	both		CPARA_3gp419	rpl12	protein_coding
+ribosomal	insensitive	regex	other	CPARA_3gp421	rpl34	protein_coding
+ribosomal	insensitive	list	unnamed	CPARA_3gp428	CPARA_3gp428	protein_coding
+ribosomal	insensitive	both		CPARA_3gp437	rps29A	protein_coding
+ribosomal	insensitive	both		CPARA_3gp439	rpl27	protein_coding
+ribosomal	insensitive	both		CPARA_3gp443	rpl37A	protein_coding
+ribosomal	insensitive	both		CPARA_3gp444	rpl5	protein_coding
+ribosomal	insensitive	regex	other	CPARA_3gp448	rpl24	protein_coding
+ribosomal	insensitive	both		CPARA_3gp449	rps28	protein_coding
+ribosomal	insensitive	both		CPARA_3gp450	rps13	protein_coding
+ribosomal	insensitive	both		CPARA_3gp456	rpl13	protein_coding
+ribosomal	insensitive	both		CPARA_3gp460	rps15	protein_coding

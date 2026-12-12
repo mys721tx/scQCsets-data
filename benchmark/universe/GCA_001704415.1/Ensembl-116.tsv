@@ -1,0 +1,911 @@
+category	variant	side	group	gene_id	symbol	biotype
+mito	literal	list	unnamed	ENSCHIG00000000001	ENSCHIG00000000001	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000002	ENSCHIG00000000002	Mt_rRNA
+mito	literal	list	unnamed	ENSCHIG00000000003	ENSCHIG00000000003	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000004	ENSCHIG00000000004	Mt_rRNA
+mito	literal	list	unnamed	ENSCHIG00000000005	ENSCHIG00000000005	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000006	ND1	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000007	ENSCHIG00000000007	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000008	ENSCHIG00000000008	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000009	ENSCHIG00000000009	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000010	ND2	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000011	ENSCHIG00000000011	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000012	ENSCHIG00000000012	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000013	ENSCHIG00000000013	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000014	ENSCHIG00000000014	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000015	ENSCHIG00000000015	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000016	COX1	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000017	ENSCHIG00000000017	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000018	ENSCHIG00000000018	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000019	COX2	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000020	ENSCHIG00000000020	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000021	ATP8	protein_coding
+mito	literal	list	other	ENSCHIG00000000022	ATP6	protein_coding
+mito	literal	list	other	ENSCHIG00000000023	COX3	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000024	ENSCHIG00000000024	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000025	ND3	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000026	ENSCHIG00000000026	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000027	ND4L	protein_coding
+mito	literal	list	other	ENSCHIG00000000028	ND4	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000029	ENSCHIG00000000029	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000030	ENSCHIG00000000030	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000031	ENSCHIG00000000031	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000032	ND5	protein_coding
+mito	literal	list	other	ENSCHIG00000000033	ND6	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000034	ENSCHIG00000000034	Mt_tRNA
+mito	literal	list	other	ENSCHIG00000000035	CYTB	protein_coding
+mito	literal	list	unnamed	ENSCHIG00000000036	ENSCHIG00000000036	Mt_tRNA
+mito	literal	list	unnamed	ENSCHIG00000000037	ENSCHIG00000000037	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000001	ENSCHIG00000000001	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000002	ENSCHIG00000000002	Mt_rRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000003	ENSCHIG00000000003	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000004	ENSCHIG00000000004	Mt_rRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000005	ENSCHIG00000000005	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000006	ND1	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000007	ENSCHIG00000000007	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000008	ENSCHIG00000000008	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000009	ENSCHIG00000000009	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000010	ND2	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000011	ENSCHIG00000000011	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000012	ENSCHIG00000000012	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000013	ENSCHIG00000000013	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000014	ENSCHIG00000000014	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000015	ENSCHIG00000000015	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000016	COX1	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000017	ENSCHIG00000000017	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000018	ENSCHIG00000000018	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000019	COX2	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000020	ENSCHIG00000000020	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000021	ATP8	protein_coding
+mito	insensitive	list	other	ENSCHIG00000000022	ATP6	protein_coding
+mito	insensitive	list	other	ENSCHIG00000000023	COX3	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000024	ENSCHIG00000000024	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000025	ND3	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000026	ENSCHIG00000000026	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000027	ND4L	protein_coding
+mito	insensitive	list	other	ENSCHIG00000000028	ND4	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000029	ENSCHIG00000000029	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000030	ENSCHIG00000000030	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000031	ENSCHIG00000000031	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000032	ND5	protein_coding
+mito	insensitive	list	other	ENSCHIG00000000033	ND6	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000034	ENSCHIG00000000034	Mt_tRNA
+mito	insensitive	list	other	ENSCHIG00000000035	CYTB	protein_coding
+mito	insensitive	list	unnamed	ENSCHIG00000000036	ENSCHIG00000000036	Mt_tRNA
+mito	insensitive	list	unnamed	ENSCHIG00000000037	ENSCHIG00000000037	Mt_tRNA
+ribosomal	literal	list	unnamed	ENSCHIG00000015210	ENSCHIG00000015210	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013610	ENSCHIG00000013610	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017327	ENSCHIG00000017327	protein_coding
+ribosomal	literal	both		ENSCHIG00000011680	RPL24	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010591	ENSCHIG00000010591	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010607	ENSCHIG00000010607	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022855	ENSCHIG00000022855	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020425	ENSCHIG00000020425	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016904	ENSCHIG00000016904	protein_coding
+ribosomal	literal	both	retro	ENSCHIG00000015454	RPS3A	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000017278	RPS6KA5	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000016739	RPS6KL1	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010764	ENSCHIG00000010764	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000006564	ENSCHIG00000006564	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000004124	ENSCHIG00000004124	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000004630	ENSCHIG00000004630	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017509	ENSCHIG00000017509	protein_coding
+ribosomal	literal	both		ENSCHIG00000012945	RPS27L	protein_coding
+ribosomal	literal	both	retro	ENSCHIG00000011261	RPL36AL	protein_coding
+ribosomal	literal	both		ENSCHIG00000016738	RPS29	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000027190	ENSCHIG00000027190	protein_coding
+ribosomal	literal	both		ENSCHIG00000003323	RPL10L	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021262	ENSCHIG00000021262	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024418	ENSCHIG00000024418	protein_coding
+ribosomal	literal	both		ENSCHIG00000010546	RPLP1	protein_coding
+ribosomal	literal	both		ENSCHIG00000012421	RPL4	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026947	ENSCHIG00000026947	protein_coding
+ribosomal	literal	both		ENSCHIG00000023850	RPL31	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022577	ENSCHIG00000022577	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021473	ENSCHIG00000021473	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026735	ENSCHIG00000026735	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011530	ENSCHIG00000011530	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023509	ENSCHIG00000023509	protein_coding
+ribosomal	literal	both		ENSCHIG00000013743	RPS27A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012074	ENSCHIG00000012074	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019550	ENSCHIG00000019550	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009524	ENSCHIG00000009524	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003525	ENSCHIG00000003525	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024725	ENSCHIG00000024725	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003100	ENSCHIG00000003100	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019801	ENSCHIG00000019801	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023283	ENSCHIG00000023283	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009652	ENSCHIG00000009652	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024016	ENSCHIG00000024016	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012200	ENSCHIG00000012200	protein_coding
+ribosomal	literal	both		ENSCHIG00000023017	RPL12	protein_coding
+ribosomal	literal	both		ENSCHIG00000003945	RPL7A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020953	ENSCHIG00000020953	protein_coding
+ribosomal	literal	both		ENSCHIG00000021720	RPL21	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019809	ENSCHIG00000019809	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011020	ENSCHIG00000011020	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010411	ENSCHIG00000010411	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007754	ENSCHIG00000007754	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023018	ENSCHIG00000023018	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000025949	ENSCHIG00000025949	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005268	ENSCHIG00000005268	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007362	ENSCHIG00000007362	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008510	ENSCHIG00000008510	protein_coding
+ribosomal	literal	both		ENSCHIG00000013467	RPS21	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013487	ENSCHIG00000013487	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000001593	ENSCHIG00000001593	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011028	ENSCHIG00000011028	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000027151	ENSCHIG00000027151	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016542	ENSCHIG00000016542	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019947	ENSCHIG00000019947	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008889	ENSCHIG00000008889	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019993	ENSCHIG00000019993	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012579	ENSCHIG00000012579	protein_coding
+ribosomal	literal	both		ENSCHIG00000016945	RPL30	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020169	ENSCHIG00000020169	protein_coding
+ribosomal	literal	both		ENSCHIG00000008256	RPL7	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018448	ENSCHIG00000018448	protein_coding
+ribosomal	literal	both		ENSCHIG00000017184	RPS20	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023961	ENSCHIG00000023961	protein_coding
+ribosomal	literal	both		ENSCHIG00000025056	RPL8	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008368	ENSCHIG00000008368	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019797	ENSCHIG00000019797	protein_coding
+ribosomal	literal	both		ENSCHIG00000012342	RPS3	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020703	ENSCHIG00000020703	protein_coding
+ribosomal	literal	both		ENSCHIG00000018150	RPL27A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010925	ENSCHIG00000010925	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024170	ENSCHIG00000024170	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012359	ENSCHIG00000012359	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012272	ENSCHIG00000012272	protein_coding
+ribosomal	literal	both		ENSCHIG00000023276	RPS13	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017781	ENSCHIG00000017781	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012554	ENSCHIG00000012554	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005668	ENSCHIG00000005668	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009937	ENSCHIG00000009937	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000883	ENSCHIG00000000883	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011464	ENSCHIG00000011464	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011137	ENSCHIG00000011137	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013022	ENSCHIG00000013022	protein_coding
+ribosomal	literal	both		ENSCHIG00000024561	RPL22	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008095	ENSCHIG00000008095	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000014648	RPS6KC1	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023100	ENSCHIG00000023100	protein_coding
+ribosomal	literal	both		ENSCHIG00000015368	RPLP0	protein_coding
+ribosomal	literal	both		ENSCHIG00000015166	RPL6	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005694	ENSCHIG00000005694	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023312	ENSCHIG00000023312	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022454	ENSCHIG00000022454	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011371	ENSCHIG00000011371	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023272	ENSCHIG00000023272	protein_coding
+ribosomal	literal	both	retro	ENSCHIG00000010433	RPS27	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008793	ENSCHIG00000008793	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022912	ENSCHIG00000022912	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016648	ENSCHIG00000016648	protein_coding
+ribosomal	literal	both		ENSCHIG00000016445	RPS3A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021994	ENSCHIG00000021994	protein_coding
+ribosomal	literal	both		ENSCHIG00000001441	RPL13	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020063	ENSCHIG00000020063	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016478	ENSCHIG00000016478	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020417	ENSCHIG00000020417	protein_coding
+ribosomal	literal	both		ENSCHIG00000024160	RPS16	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021457	ENSCHIG00000021457	protein_coding
+ribosomal	literal	both	retro	ENSCHIG00000008355	RPS3A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000025321	ENSCHIG00000025321	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009521	ENSCHIG00000009521	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024613	ENSCHIG00000024613	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009240	ENSCHIG00000009240	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023357	ENSCHIG00000023357	protein_coding
+ribosomal	literal	both		ENSCHIG00000017451	RPL18	protein_coding
+ribosomal	literal	both		ENSCHIG00000021732	RPL13A	protein_coding
+ribosomal	literal	both		ENSCHIG00000027213	RPS11	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014292	ENSCHIG00000014292	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011248	ENSCHIG00000011248	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024124	ENSCHIG00000024124	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012246	ENSCHIG00000012246	protein_coding
+ribosomal	literal	both		ENSCHIG00000025540	RPL28	protein_coding
+ribosomal	literal	both		ENSCHIG00000024085	RPS9	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007367	ENSCHIG00000007367	protein_coding
+ribosomal	literal	both		ENSCHIG00000019536	RPS5	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018394	ENSCHIG00000018394	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000005906	RPS6KB1	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026795	ENSCHIG00000026795	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008335	ENSCHIG00000008335	protein_coding
+ribosomal	literal	both		ENSCHIG00000021757	RPL23A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003074	ENSCHIG00000003074	protein_coding
+ribosomal	literal	both		ENSCHIG00000025233	RPL26	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018202	ENSCHIG00000018202	protein_coding
+ribosomal	literal	both		ENSCHIG00000016076	RPL23	protein_coding
+ribosomal	literal	both		ENSCHIG00000022085	RPL19	protein_coding
+ribosomal	literal	both		ENSCHIG00000019558	RPL27	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026903	ENSCHIG00000026903	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003692	ENSCHIG00000003692	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000015998	ENSCHIG00000015998	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005073	ENSCHIG00000005073	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008613	ENSCHIG00000008613	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014296	ENSCHIG00000014296	protein_coding
+ribosomal	literal	both		ENSCHIG00000026897	RPL38	protein_coding
+ribosomal	literal	both		ENSCHIG00000020543	RPL11	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000015239	RPS6KA1	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000004229	ENSCHIG00000004229	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013797	ENSCHIG00000013797	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000001100	ENSCHIG00000001100	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003580	ENSCHIG00000003580	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009863	ENSCHIG00000009863	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012148	ENSCHIG00000012148	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003872	ENSCHIG00000003872	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011685	ENSCHIG00000011685	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021291	ENSCHIG00000021291	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010348	ENSCHIG00000010348	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022060	ENSCHIG00000022060	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021712	ENSCHIG00000021712	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010255	ENSCHIG00000010255	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011012	ENSCHIG00000011012	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000004992	ENSCHIG00000004992	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007457	ENSCHIG00000007457	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007633	ENSCHIG00000007633	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019721	ENSCHIG00000019721	protein_coding
+ribosomal	literal	both		ENSCHIG00000015371	RPL26L1	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000004863	ENSCHIG00000004863	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019971	ENSCHIG00000019971	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023711	ENSCHIG00000023711	protein_coding
+ribosomal	literal	both		ENSCHIG00000014444	RPL37	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008209	ENSCHIG00000008209	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024979	ENSCHIG00000024979	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012577	ENSCHIG00000012577	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000001904	ENSCHIG00000001904	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008026	ENSCHIG00000008026	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008060	ENSCHIG00000008060	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010682	ENSCHIG00000010682	protein_coding
+ribosomal	literal	both		ENSCHIG00000023561	RPS17	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012355	ENSCHIG00000012355	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021678	ENSCHIG00000021678	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016213	ENSCHIG00000016213	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011615	ENSCHIG00000011615	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008222	ENSCHIG00000008222	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007447	ENSCHIG00000007447	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017483	ENSCHIG00000017483	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026870	ENSCHIG00000026870	protein_coding
+ribosomal	literal	both		ENSCHIG00000011924	RPSA	protein_coding
+ribosomal	literal	both		ENSCHIG00000019403	RPL14	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010782	ENSCHIG00000010782	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021691	ENSCHIG00000021691	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023345	ENSCHIG00000023345	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010336	ENSCHIG00000010336	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010382	ENSCHIG00000010382	protein_coding
+ribosomal	literal	both		ENSCHIG00000013811	RPL29	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011523	ENSCHIG00000011523	protein_coding
+ribosomal	literal	both		ENSCHIG00000011099	RPL32	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010444	ENSCHIG00000010444	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021680	ENSCHIG00000021680	protein_coding
+ribosomal	literal	both		ENSCHIG00000010307	RPL7L1	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014696	ENSCHIG00000014696	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009800	ENSCHIG00000009800	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007771	ENSCHIG00000007771	protein_coding
+ribosomal	literal	both		ENSCHIG00000025943	RPL10A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007802	ENSCHIG00000007802	protein_coding
+ribosomal	literal	both		ENSCHIG00000026089	RPS10	protein_coding
+ribosomal	literal	both		ENSCHIG00000025263	RPS18	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012223	ENSCHIG00000012223	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019330	ENSCHIG00000019330	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000021743	ENSCHIG00000021743	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003085	ENSCHIG00000003085	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000015951	ENSCHIG00000015951	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009159	ENSCHIG00000009159	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011677	ENSCHIG00000011677	protein_coding
+ribosomal	literal	both		ENSCHIG00000020352	RPL3L	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022194	ENSCHIG00000022194	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014585	ENSCHIG00000014585	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020178	ENSCHIG00000020178	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026229	ENSCHIG00000026229	protein_coding
+ribosomal	literal	both		ENSCHIG00000022493	RPS15A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003828	ENSCHIG00000003828	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023715	ENSCHIG00000023715	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016157	ENSCHIG00000016157	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026324	ENSCHIG00000026324	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000713	ENSCHIG00000000713	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007956	ENSCHIG00000007956	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016117	ENSCHIG00000016117	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014737	ENSCHIG00000014737	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013021	ENSCHIG00000013021	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005190	ENSCHIG00000005190	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018263	ENSCHIG00000018263	protein_coding
+ribosomal	literal	both	retro	ENSCHIG00000014599	RPL15	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018508	ENSCHIG00000018508	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010271	ENSCHIG00000010271	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022177	ENSCHIG00000022177	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024143	ENSCHIG00000024143	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009632	ENSCHIG00000009632	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009094	ENSCHIG00000009094	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018829	ENSCHIG00000018829	protein_coding
+ribosomal	literal	both		ENSCHIG00000000315	RPS24	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000209	ENSCHIG00000000209	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008056	ENSCHIG00000008056	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010880	ENSCHIG00000010880	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007340	ENSCHIG00000007340	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020150	ENSCHIG00000020150	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010570	ENSCHIG00000010570	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010903	ENSCHIG00000010903	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000009327	RPS6KB2	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000002656	RPS6KA4	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017446	ENSCHIG00000017446	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010487	ENSCHIG00000010487	protein_coding
+ribosomal	literal	both		ENSCHIG00000017684	RPLP2	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026273	ENSCHIG00000026273	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000001509	ENSCHIG00000001509	protein_coding
+ribosomal	literal	both		ENSCHIG00000020368	RPS8	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016357	ENSCHIG00000016357	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008212	ENSCHIG00000008212	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000015938	ENSCHIG00000015938	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013344	ENSCHIG00000013344	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026828	ENSCHIG00000026828	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008135	ENSCHIG00000008135	protein_coding
+ribosomal	literal	both		ENSCHIG00000015380	RPL5	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012399	ENSCHIG00000012399	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000006454	ENSCHIG00000006454	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017520	ENSCHIG00000017520	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018629	ENSCHIG00000018629	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011166	ENSCHIG00000011166	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009267	ENSCHIG00000009267	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010668	ENSCHIG00000010668	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003203	ENSCHIG00000003203	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012890	ENSCHIG00000012890	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010301	ENSCHIG00000010301	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011972	ENSCHIG00000011972	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011903	ENSCHIG00000011903	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020370	ENSCHIG00000020370	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011047	ENSCHIG00000011047	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017505	ENSCHIG00000017505	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017227	ENSCHIG00000017227	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000002492	ENSCHIG00000002492	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022015	ENSCHIG00000022015	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014812	ENSCHIG00000014812	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022399	ENSCHIG00000022399	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010410	ENSCHIG00000010410	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013454	ENSCHIG00000013454	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011477	ENSCHIG00000011477	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000004998	ENSCHIG00000004998	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011790	ENSCHIG00000011790	protein_coding
+ribosomal	literal	both		ENSCHIG00000014348	RPS26	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014481	ENSCHIG00000014481	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016635	ENSCHIG00000016635	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011860	ENSCHIG00000011860	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007713	ENSCHIG00000007713	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005203	ENSCHIG00000005203	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013535	ENSCHIG00000013535	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000786	ENSCHIG00000000786	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010485	ENSCHIG00000010485	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016818	ENSCHIG00000016818	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010073	ENSCHIG00000010073	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016884	ENSCHIG00000016884	protein_coding
+ribosomal	literal	both		ENSCHIG00000025454	RPL3	protein_coding
+ribosomal	literal	regex	pseudogene_name	ENSCHIG00000020651	RPS19BP1	protein_coding
+ribosomal	literal	both		ENSCHIG00000013243	RPL34	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010225	ENSCHIG00000010225	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009913	ENSCHIG00000009913	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016018	ENSCHIG00000016018	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000013741	ENSCHIG00000013741	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010665	ENSCHIG00000010665	protein_coding
+ribosomal	literal	both		ENSCHIG00000011416	RPL9	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000027062	ENSCHIG00000027062	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011864	ENSCHIG00000011864	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007998	ENSCHIG00000007998	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016922	ENSCHIG00000016922	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008397	ENSCHIG00000008397	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014894	ENSCHIG00000014894	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000001076	ENSCHIG00000001076	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000008410	ENSCHIG00000008410	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010732	ENSCHIG00000010732	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007820	ENSCHIG00000007820	protein_coding
+ribosomal	literal	both		ENSCHIG00000014944	RPS23	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023409	ENSCHIG00000023409	protein_coding
+ribosomal	literal	both		ENSCHIG00000012469	RPS14	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000027122	ENSCHIG00000027122	protein_coding
+ribosomal	literal	both	retro	ENSCHIG00000023211	RPS15	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017534	ENSCHIG00000017534	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022572	ENSCHIG00000022572	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010010	ENSCHIG00000010010	protein_coding
+ribosomal	literal	both		ENSCHIG00000014701	RPL36	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000015838	ENSCHIG00000015838	protein_coding
+ribosomal	literal	both		ENSCHIG00000017787	RPS28	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000917	ENSCHIG00000000917	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019636	ENSCHIG00000019636	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009123	ENSCHIG00000009123	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000026964	ENSCHIG00000026964	protein_coding
+ribosomal	literal	both		ENSCHIG00000025646	RPL18A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010984	ENSCHIG00000010984	protein_coding
+ribosomal	literal	list	other	ENSCHIG00000024401	UBA52	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000004906	ENSCHIG00000004906	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011545	ENSCHIG00000011545	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000011279	ENSCHIG00000011279	protein_coding
+ribosomal	literal	both		ENSCHIG00000010409	RPS6	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016449	ENSCHIG00000016449	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023085	ENSCHIG00000023085	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000003454	ENSCHIG00000003454	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010369	ENSCHIG00000010369	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010112	ENSCHIG00000010112	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000027178	ENSCHIG00000027178	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023371	ENSCHIG00000023371	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000025219	ENSCHIG00000025219	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010457	ENSCHIG00000010457	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012581	ENSCHIG00000012581	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005169	ENSCHIG00000005169	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017863	ENSCHIG00000017863	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000015952	ENSCHIG00000015952	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000002451	ENSCHIG00000002451	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014582	ENSCHIG00000014582	protein_coding
+ribosomal	literal	both		ENSCHIG00000026929	RPS7	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000006697	ENSCHIG00000006697	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009503	ENSCHIG00000009503	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009117	ENSCHIG00000009117	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007926	ENSCHIG00000007926	protein_coding
+ribosomal	literal	both		ENSCHIG00000015149	RPS12	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000024852	ENSCHIG00000024852	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009557	ENSCHIG00000009557	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000016479	RPS6KA2	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000022832	ENSCHIG00000022832	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000012493	RPS6KA6	protein_coding
+ribosomal	literal	both		ENSCHIG00000023292	RPS4X	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019937	ENSCHIG00000019937	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012004	ENSCHIG00000012004	protein_coding
+ribosomal	literal	regex	kinase	ENSCHIG00000022418	RPS6KA3	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000016862	ENSCHIG00000016862	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000025186	ENSCHIG00000025186	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000017592	ENSCHIG00000017592	protein_coding
+ribosomal	literal	both	retro	ENSCHIG00000019833	RPL21	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020888	ENSCHIG00000020888	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000337	ENSCHIG00000000337	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000007648	ENSCHIG00000007648	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000005776	ENSCHIG00000005776	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019138	ENSCHIG00000019138	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000014765	ENSCHIG00000014765	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018931	ENSCHIG00000018931	protein_coding
+ribosomal	literal	both		ENSCHIG00000025389	RPL36A	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000020919	ENSCHIG00000020919	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000019877	ENSCHIG00000019877	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018671	ENSCHIG00000018671	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000266	ENSCHIG00000000266	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000000748	ENSCHIG00000000748	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000010962	ENSCHIG00000010962	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009813	ENSCHIG00000009813	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000006228	ENSCHIG00000006228	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000023557	ENSCHIG00000023557	protein_coding
+ribosomal	literal	both		ENSCHIG00000025239	RPL10	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012360	ENSCHIG00000012360	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000012834	ENSCHIG00000012834	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000009985	ENSCHIG00000009985	protein_coding
+ribosomal	literal	list	unnamed	ENSCHIG00000018406	ENSCHIG00000018406	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000015210	ENSCHIG00000015210	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013610	ENSCHIG00000013610	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017327	ENSCHIG00000017327	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000011680	RPL24	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010591	ENSCHIG00000010591	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010607	ENSCHIG00000010607	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022855	ENSCHIG00000022855	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020425	ENSCHIG00000020425	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016904	ENSCHIG00000016904	protein_coding
+ribosomal	insensitive	both	retro	ENSCHIG00000015454	RPS3A	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000017278	RPS6KA5	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000016739	RPS6KL1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010764	ENSCHIG00000010764	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000006564	ENSCHIG00000006564	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000004124	ENSCHIG00000004124	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000004630	ENSCHIG00000004630	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017509	ENSCHIG00000017509	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000012945	RPS27L	protein_coding
+ribosomal	insensitive	both	retro	ENSCHIG00000011261	RPL36AL	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000016738	RPS29	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000027190	ENSCHIG00000027190	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000003323	RPL10L	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021262	ENSCHIG00000021262	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024418	ENSCHIG00000024418	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000010546	RPLP1	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000012421	RPL4	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026947	ENSCHIG00000026947	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000023850	RPL31	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022577	ENSCHIG00000022577	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021473	ENSCHIG00000021473	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026735	ENSCHIG00000026735	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011530	ENSCHIG00000011530	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023509	ENSCHIG00000023509	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000013743	RPS27A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012074	ENSCHIG00000012074	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019550	ENSCHIG00000019550	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009524	ENSCHIG00000009524	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003525	ENSCHIG00000003525	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024725	ENSCHIG00000024725	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003100	ENSCHIG00000003100	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019801	ENSCHIG00000019801	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023283	ENSCHIG00000023283	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009652	ENSCHIG00000009652	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024016	ENSCHIG00000024016	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012200	ENSCHIG00000012200	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000023017	RPL12	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000003945	RPL7A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020953	ENSCHIG00000020953	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000021720	RPL21	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019809	ENSCHIG00000019809	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011020	ENSCHIG00000011020	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010411	ENSCHIG00000010411	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007754	ENSCHIG00000007754	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023018	ENSCHIG00000023018	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000025949	ENSCHIG00000025949	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005268	ENSCHIG00000005268	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007362	ENSCHIG00000007362	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008510	ENSCHIG00000008510	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000013467	RPS21	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013487	ENSCHIG00000013487	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000001593	ENSCHIG00000001593	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011028	ENSCHIG00000011028	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000027151	ENSCHIG00000027151	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016542	ENSCHIG00000016542	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019947	ENSCHIG00000019947	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008889	ENSCHIG00000008889	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019993	ENSCHIG00000019993	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012579	ENSCHIG00000012579	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000016945	RPL30	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020169	ENSCHIG00000020169	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000008256	RPL7	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018448	ENSCHIG00000018448	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000017184	RPS20	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023961	ENSCHIG00000023961	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025056	RPL8	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008368	ENSCHIG00000008368	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019797	ENSCHIG00000019797	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000012342	RPS3	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020703	ENSCHIG00000020703	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000018150	RPL27A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010925	ENSCHIG00000010925	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024170	ENSCHIG00000024170	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012359	ENSCHIG00000012359	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012272	ENSCHIG00000012272	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000023276	RPS13	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017781	ENSCHIG00000017781	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012554	ENSCHIG00000012554	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005668	ENSCHIG00000005668	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009937	ENSCHIG00000009937	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000883	ENSCHIG00000000883	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011464	ENSCHIG00000011464	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011137	ENSCHIG00000011137	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013022	ENSCHIG00000013022	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000024561	RPL22	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008095	ENSCHIG00000008095	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000014648	RPS6KC1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023100	ENSCHIG00000023100	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000015368	RPLP0	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000015166	RPL6	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005694	ENSCHIG00000005694	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023312	ENSCHIG00000023312	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022454	ENSCHIG00000022454	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011371	ENSCHIG00000011371	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023272	ENSCHIG00000023272	protein_coding
+ribosomal	insensitive	both	retro	ENSCHIG00000010433	RPS27	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008793	ENSCHIG00000008793	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022912	ENSCHIG00000022912	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016648	ENSCHIG00000016648	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000016445	RPS3A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021994	ENSCHIG00000021994	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000001441	RPL13	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020063	ENSCHIG00000020063	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016478	ENSCHIG00000016478	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020417	ENSCHIG00000020417	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000024160	RPS16	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021457	ENSCHIG00000021457	protein_coding
+ribosomal	insensitive	both	retro	ENSCHIG00000008355	RPS3A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000025321	ENSCHIG00000025321	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009521	ENSCHIG00000009521	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024613	ENSCHIG00000024613	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009240	ENSCHIG00000009240	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023357	ENSCHIG00000023357	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000017451	RPL18	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000021732	RPL13A	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000027213	RPS11	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014292	ENSCHIG00000014292	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011248	ENSCHIG00000011248	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024124	ENSCHIG00000024124	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012246	ENSCHIG00000012246	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025540	RPL28	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000024085	RPS9	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007367	ENSCHIG00000007367	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000019536	RPS5	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018394	ENSCHIG00000018394	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000005906	RPS6KB1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026795	ENSCHIG00000026795	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008335	ENSCHIG00000008335	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000021757	RPL23A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003074	ENSCHIG00000003074	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025233	RPL26	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018202	ENSCHIG00000018202	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000016076	RPL23	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000022085	RPL19	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000019558	RPL27	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026903	ENSCHIG00000026903	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003692	ENSCHIG00000003692	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000015998	ENSCHIG00000015998	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005073	ENSCHIG00000005073	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008613	ENSCHIG00000008613	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014296	ENSCHIG00000014296	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000026897	RPL38	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000020543	RPL11	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000015239	RPS6KA1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000004229	ENSCHIG00000004229	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013797	ENSCHIG00000013797	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000001100	ENSCHIG00000001100	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003580	ENSCHIG00000003580	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009863	ENSCHIG00000009863	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012148	ENSCHIG00000012148	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003872	ENSCHIG00000003872	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011685	ENSCHIG00000011685	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021291	ENSCHIG00000021291	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010348	ENSCHIG00000010348	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022060	ENSCHIG00000022060	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021712	ENSCHIG00000021712	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010255	ENSCHIG00000010255	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011012	ENSCHIG00000011012	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000004992	ENSCHIG00000004992	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007457	ENSCHIG00000007457	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007633	ENSCHIG00000007633	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019721	ENSCHIG00000019721	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000015371	RPL26L1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000004863	ENSCHIG00000004863	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019971	ENSCHIG00000019971	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023711	ENSCHIG00000023711	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000014444	RPL37	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008209	ENSCHIG00000008209	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024979	ENSCHIG00000024979	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012577	ENSCHIG00000012577	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000001904	ENSCHIG00000001904	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008026	ENSCHIG00000008026	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008060	ENSCHIG00000008060	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010682	ENSCHIG00000010682	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000023561	RPS17	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012355	ENSCHIG00000012355	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021678	ENSCHIG00000021678	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016213	ENSCHIG00000016213	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011615	ENSCHIG00000011615	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008222	ENSCHIG00000008222	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007447	ENSCHIG00000007447	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017483	ENSCHIG00000017483	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026870	ENSCHIG00000026870	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000011924	RPSA	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000019403	RPL14	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010782	ENSCHIG00000010782	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021691	ENSCHIG00000021691	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023345	ENSCHIG00000023345	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010336	ENSCHIG00000010336	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010382	ENSCHIG00000010382	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000013811	RPL29	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011523	ENSCHIG00000011523	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000011099	RPL32	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010444	ENSCHIG00000010444	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021680	ENSCHIG00000021680	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000010307	RPL7L1	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014696	ENSCHIG00000014696	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009800	ENSCHIG00000009800	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007771	ENSCHIG00000007771	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025943	RPL10A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007802	ENSCHIG00000007802	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000026089	RPS10	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025263	RPS18	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012223	ENSCHIG00000012223	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019330	ENSCHIG00000019330	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000021743	ENSCHIG00000021743	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003085	ENSCHIG00000003085	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000015951	ENSCHIG00000015951	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009159	ENSCHIG00000009159	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011677	ENSCHIG00000011677	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000020352	RPL3L	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022194	ENSCHIG00000022194	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014585	ENSCHIG00000014585	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020178	ENSCHIG00000020178	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026229	ENSCHIG00000026229	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000022493	RPS15A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003828	ENSCHIG00000003828	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023715	ENSCHIG00000023715	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016157	ENSCHIG00000016157	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026324	ENSCHIG00000026324	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000713	ENSCHIG00000000713	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007956	ENSCHIG00000007956	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016117	ENSCHIG00000016117	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014737	ENSCHIG00000014737	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013021	ENSCHIG00000013021	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005190	ENSCHIG00000005190	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018263	ENSCHIG00000018263	protein_coding
+ribosomal	insensitive	both	retro	ENSCHIG00000014599	RPL15	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018508	ENSCHIG00000018508	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010271	ENSCHIG00000010271	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022177	ENSCHIG00000022177	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024143	ENSCHIG00000024143	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009632	ENSCHIG00000009632	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009094	ENSCHIG00000009094	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018829	ENSCHIG00000018829	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000000315	RPS24	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000209	ENSCHIG00000000209	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008056	ENSCHIG00000008056	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010880	ENSCHIG00000010880	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007340	ENSCHIG00000007340	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020150	ENSCHIG00000020150	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010570	ENSCHIG00000010570	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010903	ENSCHIG00000010903	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000009327	RPS6KB2	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000002656	RPS6KA4	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017446	ENSCHIG00000017446	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010487	ENSCHIG00000010487	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000017684	RPLP2	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026273	ENSCHIG00000026273	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000001509	ENSCHIG00000001509	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000020368	RPS8	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016357	ENSCHIG00000016357	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008212	ENSCHIG00000008212	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000015938	ENSCHIG00000015938	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013344	ENSCHIG00000013344	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026828	ENSCHIG00000026828	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008135	ENSCHIG00000008135	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000015380	RPL5	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012399	ENSCHIG00000012399	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000006454	ENSCHIG00000006454	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017520	ENSCHIG00000017520	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018629	ENSCHIG00000018629	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011166	ENSCHIG00000011166	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009267	ENSCHIG00000009267	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010668	ENSCHIG00000010668	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003203	ENSCHIG00000003203	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012890	ENSCHIG00000012890	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010301	ENSCHIG00000010301	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011972	ENSCHIG00000011972	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011903	ENSCHIG00000011903	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020370	ENSCHIG00000020370	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011047	ENSCHIG00000011047	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017505	ENSCHIG00000017505	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017227	ENSCHIG00000017227	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000002492	ENSCHIG00000002492	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022015	ENSCHIG00000022015	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014812	ENSCHIG00000014812	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022399	ENSCHIG00000022399	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010410	ENSCHIG00000010410	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013454	ENSCHIG00000013454	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011477	ENSCHIG00000011477	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000004998	ENSCHIG00000004998	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011790	ENSCHIG00000011790	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000014348	RPS26	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014481	ENSCHIG00000014481	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016635	ENSCHIG00000016635	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011860	ENSCHIG00000011860	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007713	ENSCHIG00000007713	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005203	ENSCHIG00000005203	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013535	ENSCHIG00000013535	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000786	ENSCHIG00000000786	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010485	ENSCHIG00000010485	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016818	ENSCHIG00000016818	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010073	ENSCHIG00000010073	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016884	ENSCHIG00000016884	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025454	RPL3	protein_coding
+ribosomal	insensitive	regex	pseudogene_name	ENSCHIG00000020651	RPS19BP1	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000013243	RPL34	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010225	ENSCHIG00000010225	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009913	ENSCHIG00000009913	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016018	ENSCHIG00000016018	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000013741	ENSCHIG00000013741	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010665	ENSCHIG00000010665	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000011416	RPL9	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000027062	ENSCHIG00000027062	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011864	ENSCHIG00000011864	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007998	ENSCHIG00000007998	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016922	ENSCHIG00000016922	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008397	ENSCHIG00000008397	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014894	ENSCHIG00000014894	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000001076	ENSCHIG00000001076	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000008410	ENSCHIG00000008410	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010732	ENSCHIG00000010732	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007820	ENSCHIG00000007820	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000014944	RPS23	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023409	ENSCHIG00000023409	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000012469	RPS14	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000027122	ENSCHIG00000027122	protein_coding
+ribosomal	insensitive	both	retro	ENSCHIG00000023211	RPS15	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017534	ENSCHIG00000017534	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022572	ENSCHIG00000022572	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010010	ENSCHIG00000010010	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000014701	RPL36	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000015838	ENSCHIG00000015838	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000017787	RPS28	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000917	ENSCHIG00000000917	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019636	ENSCHIG00000019636	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009123	ENSCHIG00000009123	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000026964	ENSCHIG00000026964	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025646	RPL18A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010984	ENSCHIG00000010984	protein_coding
+ribosomal	insensitive	list	other	ENSCHIG00000024401	UBA52	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000004906	ENSCHIG00000004906	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011545	ENSCHIG00000011545	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000011279	ENSCHIG00000011279	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000010409	RPS6	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016449	ENSCHIG00000016449	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023085	ENSCHIG00000023085	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000003454	ENSCHIG00000003454	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010369	ENSCHIG00000010369	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010112	ENSCHIG00000010112	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000027178	ENSCHIG00000027178	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023371	ENSCHIG00000023371	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000025219	ENSCHIG00000025219	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010457	ENSCHIG00000010457	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012581	ENSCHIG00000012581	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005169	ENSCHIG00000005169	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017863	ENSCHIG00000017863	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000015952	ENSCHIG00000015952	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000002451	ENSCHIG00000002451	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014582	ENSCHIG00000014582	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000026929	RPS7	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000006697	ENSCHIG00000006697	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009503	ENSCHIG00000009503	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009117	ENSCHIG00000009117	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007926	ENSCHIG00000007926	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000015149	RPS12	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000024852	ENSCHIG00000024852	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009557	ENSCHIG00000009557	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000016479	RPS6KA2	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000022832	ENSCHIG00000022832	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000012493	RPS6KA6	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000023292	RPS4X	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019937	ENSCHIG00000019937	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012004	ENSCHIG00000012004	protein_coding
+ribosomal	insensitive	regex	kinase	ENSCHIG00000022418	RPS6KA3	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000016862	ENSCHIG00000016862	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000025186	ENSCHIG00000025186	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000017592	ENSCHIG00000017592	protein_coding
+ribosomal	insensitive	both	retro	ENSCHIG00000019833	RPL21	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020888	ENSCHIG00000020888	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000337	ENSCHIG00000000337	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000007648	ENSCHIG00000007648	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000005776	ENSCHIG00000005776	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019138	ENSCHIG00000019138	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000014765	ENSCHIG00000014765	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018931	ENSCHIG00000018931	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025389	RPL36A	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000020919	ENSCHIG00000020919	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000019877	ENSCHIG00000019877	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018671	ENSCHIG00000018671	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000266	ENSCHIG00000000266	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000000748	ENSCHIG00000000748	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000010962	ENSCHIG00000010962	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009813	ENSCHIG00000009813	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000006228	ENSCHIG00000006228	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000023557	ENSCHIG00000023557	protein_coding
+ribosomal	insensitive	both		ENSCHIG00000025239	RPL10	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012360	ENSCHIG00000012360	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000012834	ENSCHIG00000012834	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000009985	ENSCHIG00000009985	protein_coding
+ribosomal	insensitive	list	unnamed	ENSCHIG00000018406	ENSCHIG00000018406	protein_coding
+hemoglobin	literal	list	unnamed	ENSCHIG00000023338	ENSCHIG00000023338	protein_coding
+hemoglobin	literal	list	unnamed	ENSCHIG00000020145	ENSCHIG00000020145	protein_coding
+hemoglobin	literal	list	unnamed	ENSCHIG00000017796	ENSCHIG00000017796	protein_coding
+hemoglobin	literal	list	unnamed	ENSCHIG00000026687	ENSCHIG00000026687	protein_coding
+hemoglobin	literal	both		ENSCHIG00000018770	HBE1	protein_coding
+hemoglobin	literal	both		ENSCHIG00000024184	HBBC	protein_coding
+hemoglobin	literal	list	unnamed	ENSCHIG00000011479	ENSCHIG00000011479	protein_coding
+hemoglobin	literal	list	unnamed	ENSCHIG00000007292	ENSCHIG00000007292	protein_coding
+hemoglobin	literal	both		ENSCHIG00000024977	HBE1	protein_coding
+hemoglobin	literal	list	unnamed	ENSCHIG00000013233	ENSCHIG00000013233	protein_coding
+hemoglobin	literal	both		ENSCHIG00000018800	HBZ1	protein_coding
+hemoglobin	literal	both		ENSCHIG00000005573	HBM	protein_coding
+hemoglobin	literal	both		ENSCHIG00000024771	HBAI	protein_coding
+hemoglobin	literal	both		ENSCHIG00000019220	HBAII	protein_coding
+hemoglobin	literal	both		ENSCHIG00000011714	HBQ1	protein_coding
+hemoglobin	literal	regex	other	ENSCHIG00000022689	HBEGF	protein_coding
+hemoglobin	literal	regex	other	ENSCHIG00000010299	HBS1L	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSCHIG00000023338	ENSCHIG00000023338	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSCHIG00000020145	ENSCHIG00000020145	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSCHIG00000017796	ENSCHIG00000017796	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSCHIG00000026687	ENSCHIG00000026687	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000018770	HBE1	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000024184	HBBC	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSCHIG00000011479	ENSCHIG00000011479	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSCHIG00000007292	ENSCHIG00000007292	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000024977	HBE1	protein_coding
+hemoglobin	insensitive	list	unnamed	ENSCHIG00000013233	ENSCHIG00000013233	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000018800	HBZ1	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000005573	HBM	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000024771	HBAI	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000019220	HBAII	protein_coding
+hemoglobin	insensitive	both		ENSCHIG00000011714	HBQ1	protein_coding
+hemoglobin	insensitive	regex	other	ENSCHIG00000022689	HBEGF	protein_coding
+hemoglobin	insensitive	regex	other	ENSCHIG00000010299	HBS1L	protein_coding
