@@ -1,5 +1,35 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
+import pytest
+
 from lib import benchmark
+
+# The loader that reads raw/. The fixture puts a few approved symbols in
+# its place. The other tests then run without raw/.
+LOAD_HGNC = benchmark.hgnc_symbols
+HGNC = frozenset({"UNK", "KIAA0825", "C9orf72", "TP53", "RPL3"})
+
+
+@pytest.fixture(autouse=True)
+def hgnc(monkeypatch):
+    monkeypatch.setattr(benchmark, "hgnc_symbols", lambda: HGNC)
+
+
+def test_hgnc_symbols(tmp_path, monkeypatch):
+    path = tmp_path / "hgnc_complete_set.txt"
+    path.write_text(
+        "hgnc_id\tsymbol\tname\tstatus\n"
+        "HGNC:29369\tUNK\tunk zinc finger\tApproved\n"
+        "HGNC:1\tOLD1\told symbol\tEntry Withdrawn\n"
+    )
+    entry = {"url": "https://example.org/hgnc_complete_set.txt", "file": str(path)}
+    monkeypatch.setattr(
+        benchmark, "load_manifest", lambda: {"resources": {"hgnc_complete_set": entry}}
+    )
+    LOAD_HGNC.cache_clear()
+    try:
+        assert LOAD_HGNC() == {"UNK"}
+    finally:
+        LOAD_HGNC.cache_clear()
 
 
 def test_matches():
@@ -25,13 +55,22 @@ def test_named():
     assert not benchmark.named("1", "orf116-a")
     assert not benchmark.named("1", "zgc:114188")
     assert not benchmark.named("1", "MGC7604")
-    assert not benchmark.named("1", "mapk12 (provisional)")
+    assert benchmark.named("1", "mapk12 (provisional)")
+    assert not benchmark.named("1", "hypothetical protein")
+    assert not benchmark.named("1", "lncRNA:CR46535")
+    assert benchmark.named("1", "KIAA0825")
+    assert benchmark.named("1", "UNK")
+    assert not benchmark.named("1", "unk")
+    assert not benchmark.named("1", "tRNA")
+    assert not benchmark.named("1", "ncRNA")
 
 
 def test_name_kind():
     kinds = {
         "": "empty",
         "LOC100739087": "loc",
+        "LOC93463": "loc",
+        "LOC1": "uppercase",
         "VCUG_00003": "locus_tag",
         "KNAG0A03030": "systematic_id",
         "C1orf43": "clone_or_orf",
@@ -83,7 +122,38 @@ def test_name_kind():
         "n-TEttc1": "trna_rrna",
         "n-R5s209": "trna_rrna",
         "F56C11.t1": "trna_rrna",
-        "5SrRNA:CR33452": "trna_rrna",
+        "5S_rRNA": "trna_rrna",
+        # Placeholders, FlyBase IDs, and Rfam families.
+        "tRNA": "placeholder",
+        "trnA": "trna_rrna",
+        "ncRNA": "placeholder",
+        "unk": "placeholder",
+        "Unk": "placeholder",
+        # Approved HGNC symbols are usable in their exact case.
+        "UNK": "hgnc_symbol",
+        "KIAA0825": "hgnc_symbol",
+        "C9orf72": "hgnc_symbol",
+        "TP53": "uppercase",
+        "c18h3orf33": "clone_or_orf",
+        "KIAA9999": "systematic_id",
+        "hypothetical protein": "placeholder",
+        "unknown transcript": "placeholder",
+        "Y_RNA": "irregular",
+        "5SrRNA:CR33452": "systematic_id",
+        "lncRNA:CR46535": "systematic_id",
+        "snosnR60_Z15": "rna_family",
+        "snoZ279_R105_R108": "rna_family",
+        "sno_ZL1": "rna_family",
+        "SNORD53_SNORD92": "rna_family",
+        "ACEA_U3": "rna_family",
+        "Hammerhead_HH9": "rna_family",
+        "SOX2OT_exon1": "rna_family",
+        "MIAT_exon5_1": "rna_family",
+        "ZEB2_AS1_1": "rna_family",
+        "Tb09_snoRNA_0127": "locus_tag",
+        "snoU13": "mixed_case",
+        "unc-5": "worm_style",
+        "Unc5": "capitalized",
         "TRD-AS1": "uppercase",
         "rrn16": "trna_rrna",
         "12S rRNA": "trna_rrna",
@@ -111,6 +181,8 @@ def test_regex_group():
 
 
 def test_list_group():
-    assert benchmark.list_group("ribosomal", "literal", "1", "LOC1") == "unnamed"
+    assert (
+        benchmark.list_group("ribosomal", "literal", "1", "LOC100739087") == "unnamed"
+    )
     assert benchmark.list_group("ribosomal", "literal", "1", "Rpl3") == "case"
     assert benchmark.list_group("ribosomal", "insensitive", "1", "FAU") == "other"
