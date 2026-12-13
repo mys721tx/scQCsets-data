@@ -21,11 +21,12 @@ columns of lists.tsv:
   genes  The members of the list.
   pseudogenes  The members whose biotype names a pseudogene.
   named  The other members that carry a usable symbol. The kind of a
-         Name decides it. Symbols count in any case, as do tRNA and rRNA
-         names, and symbols with a copy number, a species prefix, or MT-.
-         An empty Name does not. Neither does a Name equal to the gene_id,
-         LOC123, a locus tag, a systematic ID, a clone or ORF name, or
-         free text.
+         Name decides it. Symbols count in any case, as do approved HGNC
+         symbols, tRNA and rRNA names, RNA family names, free text, and
+         symbols with a copy number, a species prefix, or MT-. An empty
+         Name does not. Neither does a Name equal to the gene_id,
+         LOC12345, a locus tag, a systematic ID, a clone or ORF name, or a
+         placeholder such as ncRNA or uncharacterized.
   literal, insensitive  The other members that each rule matches.
   retro  The other members that retro.py calls retrocopies.
   retro_matched  The retrocopies that the insensitive rule matches.

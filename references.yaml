@@ -251,6 +251,15 @@ resources:
     sha256: 7b1545d993fa9ff422927bff75259f22fd27ee9756c63fcf7b2102adde77cfe9
     md5: bc4ce67f5f2346f682cf59b2048e731f
     retrieved: "2026-12-11"
+  # Every approved HGNC symbol. The benchmark counts each as a usable
+  # symbol in any shape. The monthly archive keeps the file fixed.
+  hgnc_complete_set:
+    url: https://storage.googleapis.com/public-download-files/hgnc/archive/archive/monthly/tsv/hgnc_complete_set_2026-12-01.txt
+    version: "2026-12-01"
+    citation: Seal et al. 2023, Nucleic Acids Res 51:D1003-D1009, doi:10.1093/nar/gkac888
+    sha256: 93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f
+    md5: 85dc565196c99c0326337db6a590c6e0
+    retrieved: "2026-12-13"
   # The family names of the human ribosomal proteins. arabidopsis pairs
   # each Arabidopsis gene with the human members of its family. UniProt
   # serves only its current release. The file name keeps the release.

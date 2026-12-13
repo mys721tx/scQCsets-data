@@ -6,6 +6,7 @@ scripts/benchmark.py describes the rules, the passes, and the output.
 
 import re
 from collections import Counter
+from functools import cache
 from pathlib import Path
 
 from .build import (
@@ -17,7 +18,7 @@ from .build import (
     primary_seqids,
     target_gene,
 )
-from .common import ROOT, local_path, read_lines, read_tsv
+from .common import ROOT, load_manifest, local_path, read_lines, read_tsv
 
 BUNDLES = ROOT / "bundles"
 RETRO = ROOT / "retro"
@@ -40,8 +41,24 @@ PATTERNS = {
 # The kinds of gene names and their patterns. IDs and placeholders come
 # first. Gene symbols come last, split by case.
 KINDS = [
-    # LOC and a number, as RefSeq names a gene without a symbol.
-    ("loc", re.compile(r"^LOC[0-9]+$")),
+    # A name for a kind of gene or for no knowledge, such as tRNA, ncRNA,
+    # snoRNA, unk, and hypothetical protein. Case matters, because trnA is
+    # the chloroplast tRNA-Ala gene. Specific RNA names such as 5S_rRNA and
+    # Y_RNA stay names. UNK is also the HGNC symbol of a zinc finger gene.
+    # name_kind gives an HGNC symbol its own kind.
+    (
+        "placeholder",
+        re.compile(
+            r"^(t|r|nc|sn|sno|lnc|mi)RNA$|^(unk|Unk|UNK)$"
+            r"|(?i:hypothetical|uncharacteri[sz]ed|unknown)"
+        ),
+    ),
+    # FlyBase names of RNA genes without a symbol. The type of RNA and a CR
+    # annotation ID, such as lncRNA:CR46535 and 5SrRNA:CR33452.
+    ("systematic_id", re.compile(r"^[A-Za-z0-9]+:CR[0-9]+$")),
+    # LOC and a gene ID of five or more digits, as RefSeq names a gene
+    # without a symbol. LOC1 is the symbol of a yeast gene.
+    ("loc", re.compile(r"^LOC[0-9]{5,}$")),
     # Clone and ORF names, such as zgc:114188, si:ch211-1a2, unm_sa911,
     # MGC108497, 1110002E22Rik, orf116-a, C1orf43, and c9_10h17orf75.L.
     (
@@ -56,7 +73,7 @@ KINDS = [
     # trnfM, TrnE, TRND, tRNA-Ser, trnav-uac, Trnal-uaa1, Trnad-guc-2,
     # trnastop-uca, TRN-GTT5-1, n-TEttc1, n-R5s209, F56C11.t1, tM(CAU)Q1,
     # rrn16, rrnL, rrl, rnl-i1, 26rrn, 12S rRNA, 21S_RRNA, and
-    # 5SrRNA:CR33452. Case and the rRNA sizes matter. Symbols such as
+    # 5S_rRNA. Case and the rRNA sizes matter. Symbols such as
     # TRNT1, trnau1ap, TNRC6A, rrn3, rrs1, and rnls stay symbols.
     (
         "trna_rrna",
@@ -66,6 +83,18 @@ KINDS = [
             r"|^n-T[A-Z][a-z]{3}[0-9]+$|^n-R5[0-9.]*s[0-9]+$|^[A-Z0-9]+\.t[0-9]+$"
             r"|^(rrn(4\.5|5|5S|5\.8|12|16|18|23|26|28|L|S)|rrl|rrs|rns|rnl)([-_ (]|$)"
             r"|^[0-9]+rrn$|^[0-9.]+S[ _]?[rR][rR][nN][aA]|_[rR][rR][nN][aA]"
+        ),
+    ),
+    # Rfam names of RNA families, such as snosnR60_Z15, snoZ279_R105_R108,
+    # SNORD53_SNORD92, ACEA_U3, Plant_U3, Hammerhead_HH9, SOX2OT_exon1,
+    # MIAT_exon5_1, and ZEB2_AS1_1. Annotations across many clades share
+    # them. Locus tags such as Tb09_snoRNA_0127 stay locus tags.
+    (
+        "rna_family",
+        re.compile(
+            r"^sno[A-Za-z]*[0-9]+[a-z]?(_[A-Za-z]*[0-9]+[a-z]?)+$|^sno_[A-Z]+[0-9]+$"
+            r"|^SNORD[0-9]+_SNORD[0-9]+$|^[A-Za-z]+_U3$|^Hammerhead_HH[0-9]+$"
+            r"|^[A-Za-z0-9]+_(exon[0-9]+|AS[0-9])(_[0-9]+)?$"
         ),
     ),
     # A symbol and a copy number, such as Nad4L_1 and RPL7_2.
@@ -111,10 +140,25 @@ KINDS = [
     ("lowercase", re.compile(r"^[a-z][a-z0-9-]*(\.[a-z0-9]+)*(\.[LS])?$")),
     # Mixed case, such as RpL13A, mRpL3, rpsO, and nad4L.
     ("mixed_case", re.compile(r"^[A-Za-z][A-Za-z0-9.-]*$")),
-    # Free text. A space or a question mark, such as 12S ribosomal RNA and
-    # mapk12 (provisional).
+    # Free text. A space or a question mark, such as 5S ribosomal RNA,
+    # PDH-E1 BETA, Sox8/9/10 (SOX9), and mapk12 (provisional).
     ("free_text", re.compile(r"[\s?]")),
 ]
+
+
+@cache
+def hgnc_symbols() -> frozenset[str]:
+    """Return every approved HGNC symbol of the hgnc_complete_set resource."""
+    entry = load_manifest()["resources"]["hgnc_complete_set"]
+    if not local_path(entry).exists():
+        raise FileNotFoundError(
+            f"{local_path(entry)} is missing. Run scripts/download.py --resources."
+        )
+    lines = read_lines(entry)
+    header = next(lines).rstrip("\n").split("\t")
+    symbol, status = header.index("symbol"), header.index("status")
+    rows = (line.rstrip("\n").split("\t") for line in lines)
+    return frozenset(row[symbol] for row in rows if row[status] == "Approved")
 
 
 def name_kind(gene_id: str, name: str) -> str:
@@ -122,22 +166,31 @@ def name_kind(gene_id: str, name: str) -> str:
 
     The kinds of KINDS are tried in order, and the first that matches wins.
     A name none matches is an irregular symbol, such as 14-3-3ε, 5-HT1A,
-    Su(var)2-HP2, cd80/86, and APOBEC3A_B.
+    Su(var)2-HP2, cd80/86, and APOBEC3A_B. An approved HGNC symbol in its
+    exact case is always usable. One that the regexes call unusable is an
+    hgnc_symbol, such as KIAA0825, C9orf72, and UNK.
     """
     if not name:
         return "empty"
     if name == gene_id:
         return "gene_id"
+    kind = "irregular"
     for label, pattern in KINDS:
         if pattern.search(name):
-            return label
-    return "irregular"
+            kind = label
+            break
+    if kind not in USABLE and name in hgnc_symbols():
+        return "hgnc_symbol"
+    return kind
 
 
-# The kinds of name that a symbol regex can use. A placeholder, an ID, a
-# clone or ORF name, and free text do not count.
+# The kinds of name that a symbol regex can use. A placeholder, an ID, and a
+# clone or ORF name do not count.
 USABLE = {
+    "hgnc_symbol",
     "trna_rrna",
+    "rna_family",
+    "free_text",
     "copy_suffix",
     "mt_prefix",
     "species_prefix",
