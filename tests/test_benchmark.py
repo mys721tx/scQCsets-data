@@ -7,11 +7,13 @@ from lib import benchmark
 # its place. The other tests then run without raw/.
 LOAD_HGNC = benchmark.hgnc_symbols
 HGNC = frozenset({"UNK", "KIAA0825", "C9orf72", "TP53", "RPL3"})
+HGNC_LOWER = frozenset(symbol.lower() for symbol in HGNC)
 
 
 @pytest.fixture(autouse=True)
 def hgnc(monkeypatch):
     monkeypatch.setattr(benchmark, "hgnc_symbols", lambda: HGNC)
+    monkeypatch.setattr(benchmark, "hgnc_lower", lambda: HGNC_LOWER)
 
 
 def test_hgnc_symbols(tmp_path, monkeypatch):
@@ -129,13 +131,30 @@ def test_name_kind():
         "ncRNA": "placeholder",
         "unk": "placeholder",
         "Unk": "placeholder",
-        # Approved HGNC symbols are usable in their exact case.
+        # Approved HGNC symbols are usable in any case. unk and Unk stay
+        # placeholders.
         "UNK": "hgnc_symbol",
         "KIAA0825": "hgnc_symbol",
         "C9orf72": "hgnc_symbol",
+        "c9orf72": "hgnc_symbol",
+        "C9ORF72": "hgnc_symbol",
+        "kiaa0825": "lowercase",
         "TP53": "uppercase",
         "c18h3orf33": "clone_or_orf",
         "KIAA9999": "systematic_id",
+        # IDs, clone names, and locus tags that look like names.
+        "5.8SrRNA-Psi:CR45863": "systematic_id",
+        "5SrRNA-Psi:CR33416": "systematic_id",
+        "SPOM_SPNCRNA.2000": "systematic_id",
+        "LmjF27.1470": "systematic_id",
+        "RP11-400G3.5": "clone_or_orf",
+        "CTC-575C13.4": "clone_or_orf",
+        "GS1-600G8.3": "clone_or_orf",
+        "LL22NC01-81G9.3": "clone_or_orf",
+        "POX_rRNA045": "locus_tag",
+        "LinJ_27_rRNA1": "locus_tag",
+        "SSU_rRNA_eukarya": "trna_rrna",
+        "5_8S_rRNA": "trna_rrna",
         "hypothetical protein": "placeholder",
         "unknown transcript": "placeholder",
         "Y_RNA": "irregular",
