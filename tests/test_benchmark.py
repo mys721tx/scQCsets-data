@@ -6,7 +6,7 @@ from lib import benchmark
 # The loader that reads raw/. The fixture puts a few approved symbols in
 # its place. The other tests then run without raw/.
 LOAD_HGNC = benchmark.hgnc_symbols
-HGNC = frozenset({"UNK", "KIAA0825", "C9orf72", "TP53", "RPL3"})
+HGNC = frozenset({"UNK", "KIAA0825", "C9orf72", "CXorf38", "TP53", "RPL3"})
 HGNC_LOWER = frozenset(symbol.lower() for symbol in HGNC)
 
 
@@ -152,6 +152,17 @@ def test_name_kind():
         "GS1-600G8.3": "clone_or_orf",
         "LL22NC01-81G9.3": "clone_or_orf",
         "POX_rRNA045": "locus_tag",
+        "ColSpa_rRNA_065": "locus_tag",
+        "CXHXorf38": "clone_or_orf",
+        "cunhxorf58": "clone_or_orf",
+        "CXorf38": "hgnc_symbol",
+        "DKFZp451B082": "clone_or_orf",
+        "M5C1000I18Rik": "clone_or_orf",
+        "SPAC11E3.02c": "systematic_id",
+        "SPCC306.02c_2": "systematic_id",
+        "D7Ertd443e": "systematic_id",
+        "Dlx5": "capitalized",
+        "D2hgdh": "capitalized",
         "LinJ_27_rRNA1": "locus_tag",
         "SSU_rRNA_eukarya": "trna_rrna",
         "5_8S_rRNA": "trna_rrna",
