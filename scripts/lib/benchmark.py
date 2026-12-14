@@ -63,12 +63,15 @@ KINDS = [
     # Clone and ORF names, such as zgc:114188, si:ch211-1a2, unm_sa911,
     # MGC108497, 1110002E22Rik, orf116-a, C1orf43, and c9_10h17orf75.L.
     # Human clone names such as RP11-400G3.5, CTC-575C13.4, GS1-600G8.3,
-    # and LL22NC01-81G9.3 name a clone and a gene on it.
+    # and LL22NC01-81G9.3 name a clone and a gene on it. CXorf38 and
+    # CXHXorf38 name ORFs of the X chromosome. DKFZp451B082 names a DKFZ
+    # clone. M5C1000I18Rik names a RIKEN clone.
     (
         "clone_or_orf",
         re.compile(
             r"^(zgc|si|wu|im|sb|sc|cabz|ch|mgc|dkey|xb-gene|zmp|gb):|^unm_"
-            r"|^MGC[0-9]|^orf|[0-9]orf[0-9]|^ymf[0-9]|^[0-9][0-9A-Z]{5,}Rikl?[0-9]*$"
+            r"|^MGC[0-9]|^orf|[0-9]orf[0-9]|[0-9CH][XY]orf[0-9]|^ymf[0-9]"
+            r"|^[0-9A-Z][0-9A-Z]{5,}Rikl?[0-9]*$|^DKFZp[0-9]+[A-Z][0-9]+"
             r"|^(RP[0-9]+|CT[ABCD]|GS1|CH[0-9]+|LL[0-9XY]+NC[0-9]+)-[0-9A-Z]+\.[0-9]+$",
             re.I,
         ),
@@ -76,8 +79,8 @@ KINDS = [
     # tRNA and rRNA names of the nucleus or an organelle, such as trnC(gca),
     # trnfM, TrnE, TRND, tRNA-Ser, trnav-uac, Trnal-uaa1, Trnad-guc-2,
     # trnastop-uca, TRN-GTT5-1, n-TEttc1, n-R5s209, F56C11.t1, tM(CAU)Q1,
-    # rrn16, rrnL, rrl, rnl-i1, 26rrn, 12S rRNA, 21S_RRNA, and
-    # 5S_rRNA. Case and the rRNA sizes matter. Symbols such as
+    # rrn16, rrnL, rrl, rnl-i1, 26rrn, 12S rRNA, 21S_RRNA, 5S_rRNA, and
+    # SSU_rRNA_eukarya. Case and the rRNA sizes matter. Symbols such as
     # TRNT1, trnau1ap, TNRC6A, rrn3, rrs1, and rnls stay symbols.
     (
         "trna_rrna",
@@ -86,7 +89,7 @@ KINDS = [
             r"|^tRNA|^tnr[A-Z]\(|^TRN[A-Z]([(-]|$)|^t[A-Z]\(|^TR[A-Z]-[ACGTN]{3}[0-9]+-[0-9]+$"
             r"|^n-T[A-Z][a-z]{3}[0-9]+$|^n-R5[0-9.]*s[0-9]+$|^[A-Z0-9]+\.t[0-9]+$"
             r"|^(rrn(4\.5|5|5S|5\.8|12|16|18|23|26|28|L|S)|rrl|rrs|rns|rnl)([-_ (]|$)"
-            r"|^[0-9]+rrn$|^[0-9.]+S[ _]?[rR][rR][nN][aA]|_[rR][rR][nN][aA](_|$)"
+            r"|^[0-9]+rrn$|^[0-9.]+S[ _]?[rR][rR][nN][aA]|_[rR][rR][nN][aA](_[A-Za-z]|$)"
         ),
     ),
     # Rfam names of RNA families, such as snosnR60_Z15, snoZ279_R105_R108,
@@ -121,7 +124,8 @@ KINDS = [
     # Tb927.2.4890. The genes of a mito record named after the species, such
     # as CaalfMt44 and ChcroMp51. Leishmania genes such as LmjF27.1470.
     # PomBase RNA genes such as SPOM_SPNCRNA.2000 count too. Their
-    # underscore follows the species prefix.
+    # underscore follows the species prefix. SPAC11E3.02c and SPCC306.02c_2
+    # are PomBase systematic IDs. D7Ertd443e is an MGI DNA segment.
     (
         "systematic_id",
         re.compile(
@@ -129,6 +133,8 @@ KINDS = [
             r"|^([A-Z]{1,2}[0-9]{2,}[A-Z]?[0-9]*[A-Z]?|[0-9]+[A-Z][0-9]+)\.[0-9]+[a-z]?$"
             r"|^[A-Za-z]+[0-9][A-Za-z0-9]*(\.[A-Za-z]*[0-9][A-Za-z0-9]*){2,}$"
             r"|^[A-Z][a-z]{3,4}(Mt|Mp|Mr)[0-9]{2,}$"
+            r"|^SP(AC|BC|CC|AP|BP|CP|MIT|NCRNA|SNORNA|SNRNA|RRNA|TRNA)[A-Z0-9]*\.[0-9]"
+            r"|^D([0-9]{1,2}|X|Y)[A-Z][a-z]+[0-9]+e?$"
             r"|SPNCRNA\.[0-9]+$|^[A-Z][a-z]{2}[A-Z][0-9]{2}\.[0-9]{4}$"
         ),
     ),
