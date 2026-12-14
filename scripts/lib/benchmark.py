@@ -54,18 +54,22 @@ KINDS = [
         ),
     ),
     # FlyBase names of RNA genes without a symbol. The type of RNA and a CR
-    # annotation ID, such as lncRNA:CR46535 and 5SrRNA:CR33452.
-    ("systematic_id", re.compile(r"^[A-Za-z0-9]+:CR[0-9]+$")),
+    # annotation ID, such as lncRNA:CR46535, 5SrRNA:CR33452, and
+    # 5.8SrRNA-Psi:CR45863.
+    ("systematic_id", re.compile(r"^[A-Za-z0-9.()-]+:CR[0-9]+$")),
     # LOC and a gene ID of five or more digits, as RefSeq names a gene
     # without a symbol. LOC1 is the symbol of a yeast gene.
     ("loc", re.compile(r"^LOC[0-9]{5,}$")),
     # Clone and ORF names, such as zgc:114188, si:ch211-1a2, unm_sa911,
     # MGC108497, 1110002E22Rik, orf116-a, C1orf43, and c9_10h17orf75.L.
+    # Human clone names such as RP11-400G3.5, CTC-575C13.4, GS1-600G8.3,
+    # and LL22NC01-81G9.3 name a clone and a gene on it.
     (
         "clone_or_orf",
         re.compile(
             r"^(zgc|si|wu|im|sb|sc|cabz|ch|mgc|dkey|xb-gene|zmp|gb):|^unm_"
-            r"|^MGC[0-9]|^orf|[0-9]orf[0-9]|^ymf[0-9]|^[0-9][0-9A-Z]{5,}Rikl?[0-9]*$",
+            r"|^MGC[0-9]|^orf|[0-9]orf[0-9]|^ymf[0-9]|^[0-9][0-9A-Z]{5,}Rikl?[0-9]*$"
+            r"|^(RP[0-9]+|CT[ABCD]|GS1|CH[0-9]+|LL[0-9XY]+NC[0-9]+)-[0-9A-Z]+\.[0-9]+$",
             re.I,
         ),
     ),
@@ -82,7 +86,7 @@ KINDS = [
             r"|^tRNA|^tnr[A-Z]\(|^TRN[A-Z]([(-]|$)|^t[A-Z]\(|^TR[A-Z]-[ACGTN]{3}[0-9]+-[0-9]+$"
             r"|^n-T[A-Z][a-z]{3}[0-9]+$|^n-R5[0-9.]*s[0-9]+$|^[A-Z0-9]+\.t[0-9]+$"
             r"|^(rrn(4\.5|5|5S|5\.8|12|16|18|23|26|28|L|S)|rrl|rrs|rns|rnl)([-_ (]|$)"
-            r"|^[0-9]+rrn$|^[0-9.]+S[ _]?[rR][rR][nN][aA]|_[rR][rR][nN][aA]"
+            r"|^[0-9]+rrn$|^[0-9.]+S[ _]?[rR][rR][nN][aA]|_[rR][rR][nN][aA](_|$)"
         ),
     ),
     # Rfam names of RNA families, such as snosnR60_Z15, snoZ279_R105_R108,
@@ -115,7 +119,9 @@ KINDS = [
     # Olfr1289 have three letters or lowercase. Worm sequence names, such as
     # B0001.4, F12A3.4, Y54E10A.1, and 170F8.7. Names with two dots, such as
     # Tb927.2.4890. The genes of a mito record named after the species, such
-    # as CaalfMt44 and ChcroMp51.
+    # as CaalfMt44 and ChcroMp51. Leishmania genes such as LmjF27.1470.
+    # PomBase RNA genes such as SPOM_SPNCRNA.2000 count too. Their
+    # underscore follows the species prefix.
     (
         "systematic_id",
         re.compile(
@@ -123,6 +129,7 @@ KINDS = [
             r"|^([A-Z]{1,2}[0-9]{2,}[A-Z]?[0-9]*[A-Z]?|[0-9]+[A-Z][0-9]+)\.[0-9]+[a-z]?$"
             r"|^[A-Za-z]+[0-9][A-Za-z0-9]*(\.[A-Za-z]*[0-9][A-Za-z0-9]*){2,}$"
             r"|^[A-Z][a-z]{3,4}(Mt|Mp|Mr)[0-9]{2,}$"
+            r"|SPNCRNA\.[0-9]+$|^[A-Z][a-z]{2}[A-Z][0-9]{2}\.[0-9]{4}$"
         ),
     ),
     # MT- and the gene, as HGNC names the mito genes. FlyBase writes mt:.
@@ -161,14 +168,22 @@ def hgnc_symbols() -> frozenset[str]:
     return frozenset(row[symbol] for row in rows if row[status] == "Approved")
 
 
+@cache
+def hgnc_lower() -> frozenset[str]:
+    """Return every approved HGNC symbol in lowercase."""
+    return frozenset(symbol.lower() for symbol in hgnc_symbols())
+
+
 def name_kind(gene_id: str, name: str) -> str:
     """Return the kind of a gene's name.
 
     The kinds of KINDS are tried in order, and the first that matches wins.
     A name none matches is an irregular symbol, such as 14-3-3ε, 5-HT1A,
-    Su(var)2-HP2, cd80/86, and APOBEC3A_B. An approved HGNC symbol in its
-    exact case is always usable. One that the regexes call unusable is an
-    hgnc_symbol, such as KIAA0825, C9orf72, and UNK.
+    Su(var)2-HP2, cd80/86, and APOBEC3A_B. An approved HGNC symbol is
+    usable in any case. One that the regexes call unusable is an
+    hgnc_symbol, such as KIAA0825, C9orf72, c9orf72, and UNK. A placeholder
+    keeps its kind unless its case matches the symbol. unk and Unk stay
+    placeholders. UNK is a symbol.
     """
     if not name:
         return "empty"
@@ -179,7 +194,11 @@ def name_kind(gene_id: str, name: str) -> str:
         if pattern.search(name):
             kind = label
             break
-    if kind not in USABLE and name in hgnc_symbols():
+    if kind in USABLE:
+        return kind
+    if name in hgnc_symbols():
+        return "hgnc_symbol"
+    if kind != "placeholder" and name.lower() in hgnc_lower():
         return "hgnc_symbol"
     return kind
 
