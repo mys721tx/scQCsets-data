@@ -77,10 +77,12 @@ when its best member hit M and its best hit T are in-paralogs. That
 holds when M scores higher against T than the protein does. Their
 alignment must also cover at least 70% of M.
 
-A non-member wins a tie for the best hit. A protein also fails when its
-best hit is a member M and a non-member N scores at least 90% as high.
-Its hit on M must also lie within the part of M that N aligns to. It
-still passes when M and N are in-paralogs by the coverage rule.
+A member M wins a tie for the best hit with a non-member N when M and N
+are in-paralogs by the coverage rule. Human RPSA ties its retrocopy
+RPSA2 and wins. Otherwise the protein fails. A protein also fails when
+its best hit is a member M and a non-member N scores at least 90% as
+high. Its hit on M must also lie within the part of M that N aligns to.
+It still passes when M and N are in-paralogs by the coverage rule.
 
 Some members fuse ubiquitin to a ribosomal protein. A ubiquitin-like
 protein such as NEDD8 scores almost as high against plain ubiquitin as

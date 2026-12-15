@@ -1,0 +1,145 @@
+benchmark	category	variant	bundles	predicted	tp	fp	fn	contradicted	precision	recall	added	dropped
+impact	hemoglobin	chimera	304	2946	0	0	0	0			0	0
+impact	hemoglobin	distance	304	2949	0	0	0	0			3	0
+impact	hemoglobin	distance_oma	304	2893	0	0	0	0			3	56
+impact	hemoglobin	inparanoid	304	2934	0	0	0	0			0	12
+impact	hemoglobin	member	304	2946	0	0	0	0			0	0
+impact	hemoglobin	nonmember	304	2946	0	0	0	0			0	0
+impact	hemoglobin	normalized	304	2948	0	0	0	0			2	0
+impact	hemoglobin	oma	304	2896	0	0	0	0			0	50
+impact	hemoglobin	paralog	304	2946	0	0	0	0			0	0
+impact	hemoglobin	paralog_1pct	304	2946	0	0	0	0			0	0
+impact	hemoglobin	paralog_2pct	304	2946	0	0	0	0			0	0
+impact	hemoglobin	paralog_5pct	304	2946	0	0	0	0			0	0
+impact	hemoglobin	paralog_chimera	304	2946	0	0	0	0			0	0
+impact	hemoglobin	paralog_inparanoid	304	2934	0	0	0	0			0	12
+impact	hemoglobin	paralog_inparanoid_chimera	304	2934	0	0	0	0			0	12
+impact	hemoglobin	paralog_oma	304	2896	0	0	0	0			0	50
+impact	mito_ribosomal	chimera	304	27389	0	0	0	0			0	27
+impact	mito_ribosomal	distance	304	27514	0	0	0	0			108	10
+impact	mito_ribosomal	distance_oma	304	25701	0	0	0	0			1	1716
+impact	mito_ribosomal	inparanoid	304	26819	0	0	0	0			1	598
+impact	mito_ribosomal	member	304	27417	0	0	0	0			1	0
+impact	mito_ribosomal	nonmember	304	27416	0	0	0	0			0	0
+impact	mito_ribosomal	normalized	304	27420	0	0	0	0			7	3
+impact	mito_ribosomal	oma	304	25706	0	0	0	0			1	1711
+impact	mito_ribosomal	paralog	304	27416	0	0	0	0			0	0
+impact	mito_ribosomal	paralog_1pct	304	27415	0	0	0	0			0	1
+impact	mito_ribosomal	paralog_2pct	304	27415	0	0	0	0			0	1
+impact	mito_ribosomal	paralog_5pct	304	27412	0	0	0	0			0	4
+impact	mito_ribosomal	paralog_chimera	304	27389	0	0	0	0			0	27
+impact	mito_ribosomal	paralog_inparanoid	304	26818	0	0	0	0			0	598
+impact	mito_ribosomal	paralog_inparanoid_chimera	304	26804	0	0	0	0			0	612
+impact	mito_ribosomal	paralog_oma	304	25705	0	0	0	0			0	1711
+impact	ribosomal	chimera	304	78400	0	0	0	0			1	424
+impact	ribosomal	distance	304	77682	0	0	0	0			227	1368
+impact	ribosomal	distance_oma	304	69301	0	0	0	0			0	9522
+impact	ribosomal	inparanoid	304	74122	0	0	0	0			1	4702
+impact	ribosomal	member	304	78825	0	0	0	0			2	0
+impact	ribosomal	nonmember	304	78678	0	0	0	0			0	145
+impact	ribosomal	normalized	304	78575	0	0	0	0			26	274
+impact	ribosomal	oma	304	70880	0	0	0	0			0	7943
+impact	ribosomal	paralog	304	78823	0	0	0	0			0	0
+impact	ribosomal	paralog_1pct	304	78821	0	0	0	0			0	2
+impact	ribosomal	paralog_2pct	304	78821	0	0	0	0			0	2
+impact	ribosomal	paralog_5pct	304	78818	0	0	0	0			0	5
+impact	ribosomal	paralog_chimera	304	78399	0	0	0	0			0	424
+impact	ribosomal	paralog_inparanoid	304	74121	0	0	0	0			0	4702
+impact	ribosomal	paralog_inparanoid_chimera	304	73756	0	0	0	0			0	5067
+impact	ribosomal	paralog_oma	304	70880	0	0	0	0			0	7943
+loo	hemoglobin	chimera	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	distance	13	199	150	49	0	0	0.7538	1.0000	2	0
+loo	hemoglobin	distance_oma	13	196	149	47	1	0	0.7602	0.9933	2	3
+loo	hemoglobin	inparanoid	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	member	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	nonmember	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	normalized	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	oma	13	194	149	45	1	0	0.7680	0.9933	0	3
+loo	hemoglobin	paralog	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	paralog_1pct	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	paralog_2pct	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	paralog_5pct	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	paralog_chimera	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	paralog_inparanoid	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	paralog_inparanoid_chimera	13	197	150	47	0	0	0.7614	1.0000	0	0
+loo	hemoglobin	paralog_oma	13	194	149	45	1	0	0.7680	0.9933	0	3
+loo	mito_ribosomal	chimera	21	1568	1418	150	190	0	0.9043	0.8818	0	10
+loo	mito_ribosomal	distance	21	1608	1416	192	192	0	0.8806	0.8806	43	13
+loo	mito_ribosomal	distance_oma	21	1293	1197	96	411	0	0.9258	0.7444	0	285
+loo	mito_ribosomal	inparanoid	21	1420	1303	117	305	0	0.9176	0.8103	0	158
+loo	mito_ribosomal	member	21	1578	1418	160	190	0	0.8986	0.8818	0	0
+loo	mito_ribosomal	nonmember	21	1578	1418	160	190	0	0.8986	0.8818	0	0
+loo	mito_ribosomal	normalized	21	1612	1418	194	190	0	0.8797	0.8818	35	1
+loo	mito_ribosomal	oma	21	1296	1199	97	409	0	0.9252	0.7456	0	282
+loo	mito_ribosomal	paralog	21	1578	1418	160	190	0	0.8986	0.8818	0	0
+loo	mito_ribosomal	paralog_1pct	21	1578	1418	160	190	0	0.8986	0.8818	0	0
+loo	mito_ribosomal	paralog_2pct	21	1576	1418	158	190	0	0.8997	0.8818	0	2
+loo	mito_ribosomal	paralog_5pct	21	1570	1418	152	190	0	0.9032	0.8818	0	8
+loo	mito_ribosomal	paralog_chimera	21	1568	1418	150	190	0	0.9043	0.8818	0	10
+loo	mito_ribosomal	paralog_inparanoid	21	1420	1303	117	305	0	0.9176	0.8103	0	158
+loo	mito_ribosomal	paralog_inparanoid_chimera	21	1420	1303	117	305	0	0.9176	0.8103	0	158
+loo	mito_ribosomal	paralog_oma	21	1296	1199	97	409	0	0.9252	0.7456	0	282
+loo	ribosomal	chimera	21	3412	2336	1076	30	0	0.6846	0.9873	0	34
+loo	ribosomal	distance	21	3410	2314	1096	52	0	0.6786	0.9780	23	59
+loo	ribosomal	distance_oma	21	2958	2115	843	251	0	0.7150	0.8939	2	490
+loo	ribosomal	inparanoid	21	3195	2260	935	106	0	0.7074	0.9552	0	251
+loo	ribosomal	member	21	3446	2359	1087	7	0	0.6846	0.9970	0	0
+loo	ribosomal	nonmember	21	3446	2359	1087	7	0	0.6846	0.9970	0	0
+loo	ribosomal	normalized	21	3449	2356	1093	10	0	0.6831	0.9958	6	3
+loo	ribosomal	oma	21	3042	2188	854	178	0	0.7193	0.9248	0	404
+loo	ribosomal	paralog	21	3446	2359	1087	7	0	0.6846	0.9970	0	0
+loo	ribosomal	paralog_1pct	21	3446	2359	1087	7	0	0.6846	0.9970	0	0
+loo	ribosomal	paralog_2pct	21	3446	2359	1087	7	0	0.6846	0.9970	0	0
+loo	ribosomal	paralog_5pct	21	3446	2359	1087	7	0	0.6846	0.9970	0	0
+loo	ribosomal	paralog_chimera	21	3412	2336	1076	30	0	0.6846	0.9873	0	34
+loo	ribosomal	paralog_inparanoid	21	3195	2260	935	106	0	0.7074	0.9552	0	251
+loo	ribosomal	paralog_inparanoid_chimera	21	3163	2237	926	129	0	0.7072	0.9455	0	283
+loo	ribosomal	paralog_oma	21	3042	2188	854	178	0	0.7193	0.9248	0	404
+vgnc	hemoglobin	chimera	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	distance	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	distance_oma	16	147	22	125	2	0	1.0000	0.9167	0	2
+vgnc	hemoglobin	inparanoid	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	member	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	nonmember	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	normalized	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	oma	16	147	22	125	2	0	1.0000	0.9167	0	2
+vgnc	hemoglobin	paralog	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	paralog_1pct	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	paralog_2pct	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	paralog_5pct	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	paralog_chimera	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	paralog_inparanoid	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	paralog_inparanoid_chimera	16	149	22	127	2	0	1.0000	0.9167	0	0
+vgnc	hemoglobin	paralog_oma	16	147	22	125	2	0	1.0000	0.9167	0	2
+vgnc	mito_ribosomal	chimera	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	distance	16	1449	910	539	222	9	0.9902	0.8039	9	0
+vgnc	mito_ribosomal	distance_oma	16	1345	884	461	248	4	0.9955	0.7809	0	95
+vgnc	mito_ribosomal	inparanoid	16	1401	902	499	230	4	0.9956	0.7968	0	39
+vgnc	mito_ribosomal	member	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	nonmember	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	normalized	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	oma	16	1345	884	461	248	4	0.9955	0.7809	0	95
+vgnc	mito_ribosomal	paralog	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	paralog_1pct	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	paralog_2pct	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	paralog_5pct	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	paralog_chimera	16	1440	910	530	222	4	0.9956	0.8039	0	0
+vgnc	mito_ribosomal	paralog_inparanoid	16	1401	902	499	230	4	0.9956	0.7968	0	39
+vgnc	mito_ribosomal	paralog_inparanoid_chimera	16	1401	902	499	230	4	0.9956	0.7968	0	39
+vgnc	mito_ribosomal	paralog_oma	16	1345	884	461	248	4	0.9955	0.7809	0	95
+vgnc	ribosomal	chimera	16	4007	757	3250	186	7	0.9908	0.8028	0	24
+vgnc	ribosomal	distance	16	3993	745	3248	198	9	0.9881	0.7900	6	44
+vgnc	ribosomal	distance_oma	16	3378	717	2661	226	6	0.9917	0.7603	0	653
+vgnc	ribosomal	inparanoid	16	3654	749	2905	194	6	0.9921	0.7943	0	377
+vgnc	ribosomal	member	16	4031	763	3268	180	7	0.9909	0.8091	0	0
+vgnc	ribosomal	nonmember	16	4020	754	3266	189	7	0.9908	0.7996	0	11
+vgnc	ribosomal	normalized	16	4023	754	3269	189	8	0.9895	0.7996	3	11
+vgnc	ribosomal	oma	16	3428	741	2687	202	6	0.9920	0.7858	0	603
+vgnc	ribosomal	paralog	16	4031	763	3268	180	7	0.9909	0.8091	0	0
+vgnc	ribosomal	paralog_1pct	16	4031	763	3268	180	7	0.9909	0.8091	0	0
+vgnc	ribosomal	paralog_2pct	16	4031	763	3268	180	7	0.9909	0.8091	0	0
+vgnc	ribosomal	paralog_5pct	16	4031	763	3268	180	7	0.9909	0.8091	0	0
+vgnc	ribosomal	paralog_chimera	16	4007	757	3250	186	7	0.9908	0.8028	0	24
+vgnc	ribosomal	paralog_inparanoid	16	3654	749	2905	194	6	0.9921	0.7943	0	377
+vgnc	ribosomal	paralog_inparanoid_chimera	16	3632	743	2889	200	6	0.9920	0.7879	0	399
+vgnc	ribosomal	paralog_oma	16	3428	741	2687	202	6	0.9920	0.7858	0	603

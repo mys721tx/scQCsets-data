@@ -6,6 +6,7 @@ scripts/members.py describes each source and the BLAST search.
 
 import gzip
 import json
+import math
 import os
 import re
 import shutil
@@ -13,6 +14,7 @@ import subprocess
 import tempfile
 import zipfile
 from collections.abc import Iterator
+from dataclasses import dataclass
 from pathlib import Path
 from xml.etree import ElementTree
 
@@ -59,6 +61,13 @@ PARALOG_COVERAGE = 0.7
 NEAR_TIE = 0.9
 # A hit within this many residues of a shared part lies within it.
 SLACK = 10
+# InParanoid asks each aligned span to reach half of its protein. The
+# aligned residues must reach a quarter.
+INPARANOID_SPAN = 0.5
+INPARANOID_ALIGNED = 0.25
+# OMA asks the shorter aligned span to exceed this share of the longer
+# protein.
+OMA_LENGTH = 0.61
 REVERSE_TARGETS = "50"
 BLAST_FIELDS = "6 qseqid sseqid pident length evalue bitscore qstart qend sstart send"
 
@@ -450,6 +459,129 @@ class Blast:
             yield line.split("\t")
 
 
+@dataclass(frozen=True)
+class Rules:
+    """The choices of reciprocal that scripts/accuracy.py compares.
+
+    tie says who wins a tie for the best hit. With "paralog" the member
+    wins an exact tie only when the non-member is its in-paralog.
+    Otherwise the protein fails. With "member" the member always wins it.
+    With "nonmember" the non-member wins it. tolerance widens the
+    "paralog" rule to a non-member within that share of the member's
+    bitscore.
+
+    The defaults are the rules the snapshots use.
+
+    coverage names a test of the best member hit. With "inparanoid" each
+    aligned span must reach half of its protein. The aligned residues of
+    each protein must also reach a quarter of it. With "oma" the shorter
+    aligned span must exceed 61% of the longer protein. With None every
+    hit passes.
+
+    rank orders the hits of a protein. "bits" is the bitscore.
+    "normalized" divides it by the score that the lengths of the two
+    proteins predict. "distance" is the Kimura distance of the identity.
+    A shorter distance ranks first.
+
+    chimera drops a protein when another part of it hits a human protein.
+    That protein shares no alignment with the member. The other part
+    must reach CHIMERA_PART residues beyond the member hit.
+    """
+
+    tie: str = "paralog"
+    tolerance: float = 0.0
+    coverage: str | None = None
+    rank: str = "bits"
+    chimera: bool = False
+
+
+# A chimera's other part reaches at least this many residues past the
+# member hit.
+CHIMERA_PART = 50
+# The normalized rank fits its line to this share of the top hits of
+# each length bin.
+NORMALIZED_TOP = 0.05
+NORMALIZED_BIN = 1000
+
+
+def covered(rule: str, part: list[int], query_length: int, subject_length: int) -> bool:
+    """Tell whether the HSPs of a pair cover enough of both proteins.
+
+    part holds the first and last aligned residue of the query and the
+    subject. It then holds the aligned residues of each.
+    """
+    first, last, start, end, query_aligned, subject_aligned = part
+    query_span, subject_span = last - first + 1, end - start + 1
+    if rule == "inparanoid":
+        return (
+            query_span >= INPARANOID_SPAN * query_length
+            and subject_span >= INPARANOID_SPAN * subject_length
+            and query_aligned >= INPARANOID_ALIGNED * query_length
+            and subject_aligned >= INPARANOID_ALIGNED * subject_length
+        )
+    if rule == "oma":
+        shorter = min(query_span, subject_span)
+        return shorter > OMA_LENGTH * max(query_length, subject_length)
+    raise ValueError(f"unknown coverage rule {rule}")
+
+
+def kimura(pident: float) -> float:
+    """Return the Kimura protein distance of a percent identity."""
+    p = 1 - pident / 100
+    inner = 1 - p - 0.2 * p * p
+    return -math.log(inner) if inner > 0 else math.inf
+
+
+def length_fit(
+    hits: list[list[str]], target: dict[str, str], human: dict[str, str]
+) -> tuple[float, float]:
+    """Fit log10 bitscore to log10 of the product of the two lengths.
+
+    The fit takes the top hits of each length bin as OrthoFinder does. It
+    returns the slope and the intercept.
+    """
+    points = sorted(
+        (
+            math.log10(len(target[hit[0]]) * len(human[hit[1]])),
+            math.log10(float(hit[5])),
+        )
+        for hit in hits
+        if hit[0] in target and hit[1] in human and float(hit[5]) > 0
+    )
+    chosen = []
+    for begin in range(0, len(points), NORMALIZED_BIN):
+        group = sorted(points[begin : begin + NORMALIZED_BIN], key=lambda pt: -pt[1])
+        chosen += group[: max(1, int(len(group) * NORMALIZED_TOP))]
+    if len(chosen) < 2:
+        return 0.0, 0.0
+    mean_x = sum(x for x, _ in chosen) / len(chosen)
+    mean_y = sum(y for _, y in chosen) / len(chosen)
+    spread = sum((x - mean_x) ** 2 for x, _ in chosen)
+    if spread == 0:
+        return 0.0, mean_y
+    slope = sum((x - mean_x) * (y - mean_y) for x, y in chosen) / spread
+    return slope, mean_y - slope * mean_x
+
+
+def ranking(rank: str, hits: list[list[str]], target, human):
+    """Return a function that gives each hit its measure. Higher ranks first."""
+    if rank == "bits":
+        return lambda hit: float(hit[5])
+    if rank == "distance":
+        return lambda hit: -kimura(float(hit[2]))
+    if rank == "normalized":
+        slope, intercept = length_fit(hits, target, human)
+
+        def normalized(hit: list[str]) -> float:
+            if hit[0] not in target or hit[1] not in human:
+                return float(hit[5])
+            size = math.log10(len(target[hit[0]]) * len(human[hit[1]]))
+            return float(hit[5]) / 10 ** (slope * size + intercept)
+
+        return normalized
+    raise ValueError(f"unknown rank {rank}")
+
+
 def score(value: float) -> str:
     """Format a bitscore. A whole number gets no decimal point."""
     return str(int(value)) if value == int(value) else f"{value:.6g}"
@@ -464,27 +596,44 @@ def reciprocal(
     target_db: Path,
     gene_of: dict[str, str] | None = None,
     dbsize: int | None = None,
+    rules: Rules = Rules(),
 ) -> list[tuple]:
     """Return the target genes with a protein whose best human hit is a member.
 
     gene_of gives the gene of each target key. Without it each key is a
-    gene. dbsize sizes the database of the first search.
+    gene. dbsize sizes the database of the first search. rules picks the
+    tie, coverage, rank, and chimera rules. The default is the one the
+    snapshots use.
     """
     query = blast.fasta("members", human, members)
     found = blast.search(query, target_db, FORWARD_TARGETS, dbsize)
     candidates = {hit[1] for hit in found}
     query = blast.fasta("candidates", target, candidates)
-    # A member sorts before a non-member of the same score. The non-member
-    # then counts as a near rival.
+    hits = list(blast.search(query, human_db))
+    measure = ranking(rules.rank, hits, target, human)
+    # A member sorts before a non-member of the same rank. The non-member
+    # then counts as a near rival. The "nonmember" tie rule turns it around.
+    first = rules.tie != "nonmember"
     reverse = sorted(
-        blast.search(query, human_db),
+        hits,
         key=lambda hit: (
             hit[0],
-            -float(hit[5]),
-            hit[1] not in members,
+            -measure(hit),
+            (hit[1] in members) != first,
             "\t".join(hit),
         ),
     )
+    # The aligned part of each pair over all of its HSPs.
+    parts: dict[tuple[str, str], list[int]] = {}
+    for hit in reverse:
+        if len(hit) < 10:
+            continue
+        a, b, c, d = (int(field) for field in hit[6:10])
+        part = parts.setdefault((hit[0], hit[1]), [a, b, c, d, 0, 0])
+        part[0], part[1] = min(part[0], a), max(part[1], b)
+        part[2], part[3] = min(part[2], c), max(part[3], d)
+        part[4] += b - a + 1
+        part[5] += d - c + 1
 
     best = []
     seen = set()
@@ -504,12 +653,22 @@ def reciprocal(
 
     # A non-member that comes close to the best member hit is a near rival.
     near: dict[str, str] = {}
+    tied = set()
     for row in best:
         rival = outside.get(row[0])
         if row[1] == row[6] and rival:
             if float(rival[5]) >= NEAR_TIE * float(row[5]):
                 near[row[0]] = rival[1]
+            # A tie is judged by the measure that ranks the hits. Only a
+            # bitscore takes a tolerance.
+            if rules.rank == "bits":
+                if float(rival[5]) >= (1 - rules.tolerance) * float(row[5]):
+                    tied.add(row[0])
+            elif measure(rival) >= measure(row):
+                tied.add(row[0])
     rivals = {row[1] for row in best if row[1] != row[6] or row[0] in near}
+    if rules.chimera:
+        rivals |= {row[1] for row in best}
     paralogs: dict[tuple[str, str], float] = {}
     # The part of a member that a rival aligns to.
     shared: dict[tuple[str, str], tuple[int, int]] = {}
@@ -525,6 +684,21 @@ def reciprocal(
                 continue
             paralogs[pair] = max(paralogs.get(pair, float("-inf")), float(hit[5]))
 
+    def chimeric(key: str, member: str) -> bool:
+        """Tell whether another part of a protein hits an unrelated protein."""
+        own = parts.get((key, member))
+        if not own:
+            return False
+        for (query_key, other), part in parts.items():
+            if query_key != key or other == member:
+                continue
+            if (member, other) in shared or (member, other) in paralogs:
+                continue
+            beyond = max(0, own[0] - part[0]) + max(0, part[1] - own[1])
+            if beyond >= CHIMERA_PART:
+                return True
+        return False
+
     kept: dict[str, tuple] = {}
     for key, member, pident, length, evalue, bits, top_gene, top_bits in best:
         paralog = ""
@@ -536,6 +710,19 @@ def reciprocal(
                 start, end = span[key]
                 if start >= part[0] - SLACK and end <= part[1] + SLACK:
                     continue
+        # A member wins a tie only from its in-paralog. Human RPSA ties its
+        # retrocopy RPSA2 and wins. A fragment that ties a member and an
+        # unrelated protein fails.
+        if rules.tie == "paralog" and key in tied:
+            if (member, outside[key][1]) not in paralogs:
+                continue
+        known = key in target and member in human
+        if rules.coverage and (key, member) in parts and known:
+            lengths = len(target[key]), len(human[member])
+            if not covered(rules.coverage, parts[(key, member)], *lengths):
+                continue
+        if rules.chimera and chimeric(key, member):
+            continue
         if member != top_gene:
             pair_score = paralogs.get((member, top_gene))
             if pair_score is None or pair_score <= float(top_bits):
@@ -610,9 +797,15 @@ def drop_plastid(
     ref: dict,
     target: dict[str, str],
     outgroups: list[Path],
+    located: dict[str, str] | None = None,
 ) -> list[tuple]:
-    """Drop plastid genes by location, or by their best outgroup hit."""
-    located = organelle_genes(ref)
+    """Drop plastid genes by location, or by their best outgroup hit.
+
+    located gives the organelle sequence of each gene. Without it the
+    GFF3 is read.
+    """
+    if located is None:
+        located = organelle_genes(ref)
     query = blast.fasta("kept", target, {row[1] for row in rows})
     cyano, alpha = (best_scores(blast, query, db) for db in outgroups)
     kept = []

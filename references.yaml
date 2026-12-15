@@ -260,6 +260,17 @@ resources:
     sha256: 93072525b78fe9af096a1ce20faf94aaa2f82344ee45bf690bd7111cf8937d6f
     md5: 85dc565196c99c0326337db6a590c6e0
     retrieved: "2026-12-13"
+  # The VGNC genes of every species. scripts/accuracy.py checks the
+  # BLAST members of seven species against them. VGNC serves only its
+  # current file. The file name keeps the date it was fetched.
+  vgnc_gene_set:
+    url: https://storage.googleapis.com/public-download-files/vgnc/tsv/all/all_vgnc_gene_set_All.tsv
+    file: all_vgnc_gene_set_All_2026-12-08.tsv
+    version: "2026-12-08"
+    citation: Jones et al. 2023, Genome Biol 24:115, doi:10.1186/s13059-023-02957-2
+    sha256: 5f074ce3ba0c1d9e0fbb9e4f79c09e0d77bb37a271df5dae35943147a4d28bcd
+    md5: ead1734ffe3cefd28569243f1db81560
+    retrieved: "2026-12-11"
   # The family names of the human ribosomal proteins. arabidopsis pairs
   # each Arabidopsis gene with the human members of its family. UniProt
   # serves only its current release. The file name keeps the release.

@@ -316,6 +316,129 @@ def test_reciprocal_exact_tie_favors_the_member():
     ]
 
 
+def chimera_hits():
+    # T1 fuses part of the member H1 to S. S is no member. H1 and S tie
+    # and share no alignment. T2 is H1 itself and ties its in-paralog H2.
+    return {
+        ("members", "T"): ["H1 T1 0 0 0 115", "H1 T2 0 0 0 598"],
+        ("candidates", "H"): [
+            "T1 H1 80 66 1e-30 115 7 72 144 209",
+            "T1 S 36 236 1e-30 115 95 322 1 188",
+            "T2 H1 97 295 1e-180 598 1 295 1 295",
+            "T2 H2 97 295 1e-180 598 1 295 1 295",
+        ],
+        ("rivals", "H"): ["H1 H2 97 295 1e-180 595 1 295 1 295"],
+    }
+
+
+@pytest.mark.parametrize(
+    "rules, kept",
+    [
+        (members.Rules(), ["T2"]),
+        (members.Rules("member"), ["T1", "T2"]),
+        (members.Rules("nonmember"), []),
+    ],
+)
+def test_reciprocal_tie_rules(rules, kept):
+    human = {"H1": "M" * 295, "H2": "M" * 295, "S": "M" * 188}
+    rows = members.reciprocal(
+        FakeBlast(chimera_hits()), {"H1": "RPSA"}, human, "H", {}, "T", {}, rules=rules
+    )
+    assert [row[0] for row in rows] == kept
+
+
+@pytest.mark.parametrize(
+    "coverage, kept",
+    [(None, ["T1", "T2"]), ("inparanoid", ["T2"]), ("oma", ["T2"])],
+)
+def test_reciprocal_coverage_rules(coverage, kept):
+    human = {"H1": "M" * 295, "H2": "M" * 295, "S": "M" * 188}
+    target = {"T1": "M" * 348, "T2": "M" * 295}
+    rules = members.Rules("member", coverage=coverage)
+    rows = members.reciprocal(
+        FakeBlast(chimera_hits()),
+        {"H1": "RPSA"},
+        human,
+        "H",
+        target,
+        "T",
+        {},
+        rules=rules,
+    )
+    assert [row[0] for row in rows] == kept
+
+
+@pytest.mark.parametrize(
+    "rule, part, lengths, passes",
+    [
+        # The ubiquitin-like protein of the tie rerun. It passes InParanoid
+        # and fails OMA.
+        ("inparanoid", [1, 94, 8, 109, 94, 102], (133, 163), True),
+        ("oma", [1, 94, 8, 109, 94, 102], (133, 163), False),
+        ("inparanoid", [1, 40, 1, 295, 40, 295], (295, 295), False),
+        ("oma", [1, 295, 1, 295, 295, 295], (295, 295), True),
+    ],
+)
+def test_covered(rule, part, lengths, passes):
+    assert members.covered(rule, part, *lengths) is passes
+
+
+def test_reciprocal_chimera_rule():
+    # T1 hits H1 with residues 7 to 72 and S with residues 95 to 322. H1
+    # and S share no alignment. T2 also hits H2. H2 is an in-paralog of
+    # H1.
+    human = {"H1": "M" * 295, "H2": "M" * 295, "S": "M" * 188}
+    rows = members.reciprocal(
+        FakeBlast(chimera_hits()),
+        {"H1": "RPSA"},
+        human,
+        "H",
+        {},
+        "T",
+        {},
+        rules=members.Rules("member", chimera=True),
+    )
+    assert [row[0] for row in rows] == ["T2"]
+
+
+def test_reciprocal_distance_rank():
+    # T1 hits the non-member S with a higher bitscore. Its hit on H1 is
+    # closer by identity.
+    hits = {
+        ("members", "T"): ["H1 T1 0 0 0 90"],
+        ("candidates", "H"): [
+            "T1 S 40 300 1e-30 120 1 300 1 300",
+            "T1 H1 90 100 1e-20 90 1 100 1 100",
+        ],
+    }
+    human = {"H1": "M" * 100, "S": "M" * 300}
+    for rank, kept in [("bits", []), ("distance", ["T1"])]:
+        rules = members.Rules(rank=rank)
+        rows = members.reciprocal(
+            FakeBlast(hits), {"H1": "RPSA"}, human, "H", {}, "T", {}, rules=rules
+        )
+        assert [row[0] for row in rows] == kept
+
+
+def test_kimura():
+    assert members.kimura(100) == 0
+    assert members.kimura(0) == float("inf")
+    assert 0.1 < members.kimura(90) < 0.12
+
+
+def test_length_fit_recovers_a_line():
+    # Each bitscore is 10 times the square root of the product of lengths.
+    target = {f"T{n}": "M" * n for n in range(10, 200)}
+    human = {"H": "M" * 100}
+    hits = [
+        [key, "H", "0", "0", "0", str(10 * (len(seq) * 100) ** 0.5)]
+        for key, seq in target.items()
+    ]
+    slope, intercept = members.length_fit(hits, target, human)
+    assert abs(slope - 0.5) < 1e-6
+    assert abs(intercept - 1) < 1e-6
+
+
 def test_reciprocal_keeps_a_gene_by_any_protein():
     # G1 has a member model T1 and a longer neighbor T2 under one gene ID.
     hits = {
