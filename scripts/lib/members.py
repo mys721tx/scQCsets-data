@@ -474,10 +474,16 @@ def reciprocal(
     found = blast.search(query, target_db, FORWARD_TARGETS, dbsize)
     candidates = {hit[1] for hit in found}
     query = blast.fasta("candidates", target, candidates)
-    # A non-member sorts before a member of the same score.
+    # A member sorts before a non-member of the same score. The non-member
+    # then counts as a near rival.
     reverse = sorted(
         blast.search(query, human_db),
-        key=lambda hit: (hit[0], -float(hit[5]), hit[1] in members, "\t".join(hit)),
+        key=lambda hit: (
+            hit[0],
+            -float(hit[5]),
+            hit[1] not in members,
+            "\t".join(hit),
+        ),
     )
 
     best = []

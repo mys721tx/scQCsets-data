@@ -239,12 +239,12 @@ def test_reciprocal_shared_domain_is_not_a_paralog():
     hits = {
         ("members", "T"): ["U1 T1 0 0 0 90", "U1 T2 0 0 0 250"],
         ("candidates", "H"): [
-            "T1 U1 58 76 1e-20 90",
-            "T1 U2 58 76 1e-20 90",
-            "T2 U1 95 128 1e-60 250",
-            "T2 U2 95 76 1e-40 140",
+            "T1 U1 58 76 1e-20 90 1 76 1 76",
+            "T1 U2 58 76 1e-20 90 1 76 1 76",
+            "T2 U1 95 128 1e-60 250 1 128 1 128",
+            "T2 U2 95 76 1e-40 140 1 76 1 76",
         ],
-        ("rivals", "H"): ["U1 U2 100 76 1e-40 150"],
+        ("rivals", "H"): ["U1 U2 100 76 1e-40 150 1 76 1 76"],
     }
     human = {"U1": "M" * 128, "U2": "M" * 229}
     rows = members.reciprocal(FakeBlast(hits), {"U1": "UBA52"}, human, "H", {}, "T", {})
@@ -291,6 +291,28 @@ def test_reciprocal_near_rival():
         ("T3", "H1"),
         ("T4", "U1"),
         ("T5", "H1"),
+    ]
+
+
+def test_reciprocal_exact_tie_favors_the_member():
+    # H1 is RPSA. H2 is RPSA2, a full-length copy outside the list. T1 is
+    # RPSA and scores the same against both. T2 is a retrocopy that scores
+    # one bit lower against H2.
+    hits = {
+        ("members", "T"): ["H1 T1 0 0 0 598", "H1 T2 0 0 0 594"],
+        ("candidates", "H"): [
+            "T1 H2 97 295 1e-180 598 1 295 1 295",
+            "T1 H1 97 295 1e-180 598 1 295 1 295",
+            "T2 H1 96 295 1e-180 594 1 295 1 295",
+            "T2 H2 96 295 1e-180 593 1 295 1 295",
+        ],
+        ("rivals", "H"): ["H1 H2 97 295 1e-180 595 1 295 1 295"],
+    }
+    human = {"H1": "M" * 295, "H2": "M" * 295}
+    rows = members.reciprocal(FakeBlast(hits), {"H1": "RPSA"}, human, "H", {}, "T", {})
+    assert [(row[0], row[2], row[8]) for row in rows] == [
+        ("T1", "H1", "H1"),
+        ("T2", "H1", "H1"),
     ]
 
 
