@@ -7,7 +7,7 @@ version = "0.0.0"
 requires-python = ">=3.13"
 dependencies = [
     "biopython>=1.85",
-    "pycurl>=7.45",
+    "pycurl>=7.49.1",
     "ruamel.yaml>=0.18",
 ]
 
